@@ -19,6 +19,8 @@ Type: chapter summaries in small type, two-line drop capitals; footnotes (asteri
 Scan check: all 11 sheets and 12 leaves at full size (Opus subagent, 2026-11-29); frontispiece, title page and Chapter I opened by the session: good. Cover: no title, so `images/cover.jpg` is the title page.
 
 ## Decisions
+- Draft refused by the output filter on 19 pages, done by `ocr_fallback.py`: p0114, p0143, p0183–p0186, p0240–p0242, p0277, p0278, p0308, p0311, p0312, p0323, p0346, p0350, p0351, p0361 (audit them).
+- p0356 (〓 in the draft): letters dropped out of the type, gaps on the scan: “the ight” and “I h d” → `the [[corr ight|sight]]`, `I [[corr h d|had]]` (apply in `pages/`).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
