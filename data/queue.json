@@ -2581,11 +2581,13 @@
    "place": "London",
    "publisher": "J. J. Stockdale",
    "images": 212,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg catalogue (complete): nothing. Online Books Page: no items. Wikisource search: nothing. Open Library: the 1810 edition and the CIHM microfiche. Canadiana (oocihm.57316), HathiTrust: page images with OCR; distantreader.org raw OCR; Toronto Public Library scan: none a reading edition. Reprints: print-on-demand only (Forgotten Books 2018; British Library Historical Print Editions). Web search of an exact sentence: no text online. NOT checked: WorldCat. Re-checked 2026-11-28 (session): web search: Canadiana, HathiTrust, Toronto Public Library page images and raw OCR only.",
    "note": "Library of Congress scan, 500 ppi; clean OCR. The title page promises a chart of the ship's track: the scandata has one foldout leaf, presumably the chart: look at it in the scan check. Dedication, preface, then continuous narrative with no chapters seen: titled sections needed (toc_entries). Under 200 printed pages. The cruise of HMS Vestal in summer 1809, told by a young Royal Marines lieutenant: Madeira, the Azores, St. John's, Newfoundland (the fishery, the town, a captured Beothuk woman), the convoy home and prizes taken.",
-   "started": "2026-11-28"
+   "started": "2026-11-28",
+   "version": 1,
+   "published": "2026-11-28"
   },
   {
    "order": 273,
