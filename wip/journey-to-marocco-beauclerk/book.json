@@ -72,7 +72,53 @@
   "The chapters are numbered as printed: after Chapter XVII the numbers XVIII, XIX, and XX are each used twice, so the book’s 24 chapters end at XXI.",
   "The nine corrections of the book’s errata leaf are made in the text, each marked as a correction."
  ],
- "waivers": [],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "a blank leaf after the half-title (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "a blank leaf after the half-title (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0020",
+   "why": "the blank verso of the last page of the preface (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0109",
+   "why": "a loose handwritten slip photographed between pp. 84 and 85, not part of the book (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0110",
+   "why": "the blank back of the loose slip (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0255",
+   "why": "a tissue guard over the plate of the arsenal at Mogadore (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0256",
+   "why": "the back of that tissue guard (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0317",
+   "why": "a tissue guard over the plate of the interior of a Jew’s house (not drafted)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0318",
+   "why": "the back of that tissue guard (not drafted)"
+  }
+ ],
  "frontispiece": "p0010-1",
  "toc": {
   "subtitles": "all"
@@ -89,5 +135,9 @@
   "Tangier",
   "Jews of Morocco",
   "Gibraltar"
+ ],
+ "keep_hyphens": [
+  "p0144",
+  "p0360"
  ]
 }
