@@ -88,6 +88,7 @@ Do each work once and say on the queue row which entries it covers.
 
 | Date | What |
 |---|---|
+| 2026-11-28 | *Impressions of a Journey Round the World* (Peters, 1897; n 126) published from the UC scan: a diary of 1892–93, Japan in Chapters VII–IX (Nagasaki, the Inland Sea, Kobe, Nara, Kyoto, Lake Biwa, Nagoya, Tokio, Nikko, Kamakura), with specimens of English as written in Japan; romanizations as printed (Fujiama, Odzu, Kobé and Kobe); no Japanese script. Next due: two other books, then JATSI. |
 | 2026-11-28 | Nine narratives vetted by three Opus subagents (n 18, 33, 39, 41, 62, 78, 126, 181, 217): six queued at normal priority (Carlisle, Rough Notes, Bridges, Peters, Holliday, Miller); Tilley (Ganesha reprint) and Chapin (mixed: an editorial “we” and much compiled history) queued at lower priority; Laird `waiting` (the only scans are Google's, and vol. II has a smeared text page). |
 | 2026-11-28 | *“Round the World.”* (Fogg, 1872; n 32) published from the UC scan, transcribed afresh though the text is on Wikisource: letters to the Cleveland Leader, Japan in seven letters (Yokohama, Kamakura, Yeddo, the Inland Sea, Nagasaki); 28 mounted photographs with handwritten captions; the printed errata applied; no Japanese script. Next due: two other books, then JATSI. |
 | 2026-11-27 | *Impressions of Japan* (Rittner, 1904; n 171) published from the UC scan: eleven topical chapters, 33 photographs; macrons as printed (Nikkō and Nikko both occur); no Japanese script. |
