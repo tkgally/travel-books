@@ -4,7 +4,7 @@ IA: tourthroughparto00stee (Library of Congress; 212 images, p0000–p0211; 500 
 Eligibility: vetted 2026-11-28 (Opus subagent); re-checked 2026-11-28: Canadiana, HathiTrust, TPL, distantreader: page images or raw OCR only; print-on-demand reprints only.
 
 ## Status
-Stage (a) 2026-11-28 16:15 UTC: scan checked (good), Drive cache (17 parts), Opus draft running.
+Stage (b) 2026-11-28: draft, corrections, judge, pages/, sections, summary, crops done; Opus spot-read running.
 Next: corrections pass → review → judge → pages/; structure (no chapters: `toc_entries` as pages, 5–15 printed pages each).
 
 ## Page map
@@ -14,13 +14,21 @@ Type: round s (long s only in a few italic words); footnotes (some “—Editor.
 Scan check: all 6 sheets, 22 leaves at full size (Opus subagent); title, chart and p. 9 looked at by the session: good. Foxing, show-through; light printing and broken letters on some pages (pp. 25, 80, 95).
 
 ## Decisions
+- One division “# A Tour, &c.” (kind chapter) with 17 `toc_entries` of the editor's as pages (proposed by a Sonnet subagent reading the draft; starts checked by the compiler): 6–15 printed pages each, at [[break]]s and arrivals where possible.
+- The chart (p0010) stands between the title page and its verso, as bound: it shows after the title page's text. Cropped whole (cartouche and imprint), grey.
+- p0147 “Fruit and vegetables …” runs on after the price table, set flush in print: the markup has no run-on after a table, so it is a paragraph of its own (indented in the editions): known issue.
+- p0175: the space before a note mark at “concussion” closed (preflight spacing).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-28 | Opus | 194 | 11.86 | no refusals, no 〓 |
+| Corrections | 2026-11-28 | Sonnet | 194 | 6.16 | 14 changes |
+| Judge | 2026-11-28 | Opus | 1 spot | 0.04 | draft 1 |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 
 ## Known issues
+- p0147: the paragraph after the price table is flush in print, indented in the editions.
