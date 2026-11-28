@@ -1826,6 +1826,15 @@ class NoteTail(unittest.TestCase):
                  ("p0013", "[[page x]]\n[[fn cont]] the rest of a note.\n")]
         self.assertEqual(preflight.check_note_tail(pages), [])
 
+    def test_paragraph_opening_with_reference_is_not_a_note(self):
+        # *Through Luzon* p0170 (2026-11-28): a quoted letter whose paragraph begins with the note mark.
+        pages = [("p0170", "[[page 160]]\n[[fnref *]]“Senores, a letter in Spanish.”\n\nThe text goes on.\n\n[[fn *]] The letter in English.\n")]
+        self.assertEqual(preflight.check_note_tail(pages), [])
+
+    def test_body_after_note_still_listed_when_a_paragraph_opens_with_a_reference(self):
+        pages = [("p0171", "[[page 161]]\n[[fnref *]]A paragraph.\n\n[[fn *]] The note.\n\nA stray line of the note.\n")]
+        self.assertEqual(len(preflight.check_note_tail(pages)), 1)
+
     def test_observe(self):
         self.assertEqual(preflight.CHECKS["note-tail"][0], "observe")
 
