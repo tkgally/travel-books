@@ -610,7 +610,7 @@ def check_note_tail(pages):
         seen = False
         for ln in text.splitlines():
             s = ln.strip()
-            if s.startswith("[[fn"):
+            if s.startswith("[[fn") and not s.startswith("[[fnref"):
                 seen = True
             elif seen and s:
                 out.append(f"{leaf}: after the notes: {s[:60]!r}")
