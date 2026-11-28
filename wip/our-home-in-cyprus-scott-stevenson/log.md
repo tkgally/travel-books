@@ -4,10 +4,19 @@ IA: ourhomeincyprus0000stev (Claremont School of Theology copy, second edition 1
 Eligibility: re-checked 2026-11-29: web search finds only a Kessinger print-on-demand facsimile and a scan at the Sylvia Ioannou Foundation; no reading text, no real reprint (queue row).
 
 ## Status
-Stage reached: (a) scan fetched, page images made and cached in Drive; scan check by an Opus subagent running.
-Next step: page map from the scan check; then the draft (`ocr_claude.py --model opus … --pages a-b`).
+Stage reached: (a) done; Opus draft of leaves 6–414 running (`ocr_claude.py --model opus --prompt prompts/transcribe.md --images $B/pages --out $W/draft --workers 6 --pages 6-414`; resumable).
+Next step: after the draft, `grep -l 〓 draft/*.txt`, fallback for refused pages, normalize, Sonnet corrections pass.
 
 ## Page map
+p0000, p0419 colour cards (hidden) · p0001 front cover (no title: barcode label only) · p0002 inside cover, bookplate · p0003–p0005 endpapers, blanks · p0006 frontispiece “Cyprus: The Site of Ancient Paphos” (sideways) · p0007 title · p0008 verso (ornament, library stamp) · p0009 dedication · p0010 blank · p0011–p0017 Introduction (letter to her mother, Kyrenia, 1879) · p0018 blank · p0019–p0029 Contents · p0030 blank · p0031 List of Illustrations · p0032 blank · no half-title.
+Text pp. 1–332: p. 1 = p0033 (offset +32 to p. 8; +34 pp. 9–60; +36 pp. 61–94; +38 pp. 95–110; +40 pp. 111–196; +42 pp. 197–276; +44 pp. 277–282; +46 pp. 283–332).
+Chapters (leaf): I 33, II 49, III 61, IV 71, V 82, VI 100, VII 108, VIII 117, IX 130, X 140, XI 159, XII 171, XIII 181, XIV 190, XV 202, XVI 216, XVII 228, XVIII 236, XIX 254, XX 269, XXI 280, XXII 293, XXIII 305, XXIV 318, XXV 337, XXVI 344.
+Appendix p0365–p0378 (pp. 319–332: title, blank, its own contents, blank, text). Advertisements p0379–p0414. p0415–p0418 endpapers, pocket, back cover.
+Plates (picture leaf; blank leaf before): p0006 frontispiece, p0042 Bazaar at Larnaca, p0096 Ancient tomb / English tombs, St. Lazarus (two engravings), p0132 Kyrenia, p0150 Kythrea and Mount Pentadactylon, p0238 Nicosia, p0320 S.W. Gate of Famagusta, p0328 Harbour of Famagusta. Most sideways.
+**Map:** the title page says “With Illustrations and a Map”; no map, stub or fold in the scan, and the List of Illustrations lists none. Published without it (Tom, 2026-11-22: a missing map alone does not fail a book); said in `notes_on_text`.
+Marks left out: Beirut Literary Society stamp, pencilled call number and handwritten “Esme” on the title page; pencil and accession stamp on the dedication; USC library stamps at the feet of p0008, p0139, p0161, p0414; a pen hook on p0208.
+Type: chapter summaries in small type, two-line drop capitals; footnotes (asterisks: p0012, p0197, p0352, p0365 …); verse p0188–p0189; Turkish proverbs p0135; small-type quotation p0070; gravestone inscriptions in small capitals with superscripts (p0246, p0251); appendix tables (p0374, p0376–p0378). No Greek type, no errata list, no tissue guards.
+Scan check: all 11 sheets and 12 leaves at full size (Opus subagent, 2026-11-29); frontispiece, title page and Chapter I opened by the session: good. Cover: no title, so `images/cover.jpg` is the title page.
 
 ## Decisions
 
