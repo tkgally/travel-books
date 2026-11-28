@@ -88,6 +88,7 @@ Do each work once and say on the queue row which entries it covers.
 
 | Date | What |
 |---|---|
+| 2026-11-28 | *“Round the World.”* (Fogg, 1872; n 32) published from the UC scan, transcribed afresh though the text is on Wikisource: letters to the Cleveland Leader, Japan in seven letters (Yokohama, Kamakura, Yeddo, the Inland Sea, Nagasaki); 28 mounted photographs with handwritten captions; the printed errata applied; no Japanese script. Next due: two other books, then JATSI. |
 | 2026-11-27 | *Impressions of Japan* (Rittner, 1904; n 171) published from the UC scan: eleven topical chapters, 33 photographs; macrons as printed (Nikkō and Nikko both occur); no Japanese script. |
 | 2026-11-27 | *This Goodly Frame the Earth* (Tiffany, 1895; n 118) published from the Boston Public Library scan: a journey round the world, Japan in the first third; no Japanese script. Its marginal section numerals are small headings and the printed section titles are contents entries. |
 | 2026-11-26 | *Sunny Lands and Seas* (Wilkinson, 1883; n 65) published from the Cornell scan, p. 2 from the Google copy: letters from a round-the-world cruise of 1881–82, Japan in Chapters XII–XV (Nagasaki, Kobé, Kioto, Yokohama, a hara-kiri account); romanized words as printed (Kiôto and Kioto); no Japanese script. Next due: two other books, then JATSI. |
