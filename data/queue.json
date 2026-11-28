@@ -2548,10 +2548,11 @@
    "place": "Philadelphia",
    "publisher": "Franklin Book Company",
    "images": 252,
-   "eligibility": "Vetted 2026-11-27 (Opus subagent). Rule 1: Library of Congress scan with jp2.zip, complete. Rule 2: not in pg_catalog.csv (#12970 is a different book); Online Books Page nothing; web search of a sentence: nothing; Cornell's Southeast Asia Visions: page images and OCR only. Rule 3: only the 1901 edition found. Rule 4: first-person account of his 1898 journey. Not checked: Wikisource (rate-limited), Faded Page.",
+   "eligibility": "Vetted 2026-11-27 (Opus subagent). Rule 1: Library of Congress scan with jp2.zip, complete. Rule 2: not in pg_catalog.csv (#12970 is a different book); Online Books Page nothing; web search of a sentence: nothing; Cornell's Southeast Asia Visions: page images and OCR only. Rule 3: only the 1901 edition found. Rule 4: first-person account of his 1898 journey. Not checked: Wikisource (rate-limited), Faded Page. Re-checked 2026-11-28 (session): web search: no Wikisource or Gutenberg text (Gutenberg #12970 is C. De W. Willcox); Cornell and a UP Diliman PDF are scans.",
    "note": "Library of Congress scan, 300 ppi, colour, clean. 16 halftone plates (frontispiece and 15) on unnumbered leaves with blank backs (n7, 30, 41, 46, 65, 82, 101, 118, 137, 154, 178, 189, 194, 213, 218, 229); folding map of northern Luzon at n10. Preface; Dewey's two letters; 13 chapters (pp. 17–213); an appendix (pp. 214–236), an essay by another writer. A US Navy paymaster and a naval cadet ride from Manila across the Caraballos, down the Cagayan valley to Aparri, back by the Ilocos coast and Benguet, October–November 1898, through country held by Aguinaldo's government. Telegrams quoted in Spanish. Views of the period on Filipinos, strongest in the appendix.",
-   "status": "queued",
-   "checked": "2026-11-27"
+   "status": "in progress",
+   "checked": "2026-11-27",
+   "started": "2026-11-28"
   },
   {
    "order": 271,
@@ -2601,7 +2602,7 @@
    "images": 324,
    "status": "queued",
    "checked": "2026-11-28",
-   "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg catalogue (complete): nothing. Online Books Page: no items. Wikisource search: nothing. Open Library: the 1841 edition and a 2023 print-on-demand copy only; other print-on-demand copies; no Asian Educational Services or other real reprint found. Scan PDFs only at Tamil Digital Library and IA (in.ernet.dli.2015.23104); raw HathiTrust OCR on distantreader.org. Web search of an exact sentence: no text online. NOT checked: WorldCat; Sri Lankan reprint publishers.",
+   "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg catalogue (complete): nothing. Online Books Page: no items. Wikisource search: nothing. Open Library: the 1841 edition and a 2023 print-on-demand copy only; other print-on-demand copies; no Asian Educational Services or other real reprint found. Scan PDFs only at Tamil Digital Library and IA (in.ernet.dli.2015.23104); raw HathiTrust OCR on distantreader.org. Web search of an exact sentence: no text online. NOT checked: WorldCat; Sri Lankan reprint publishers. 2026-11-28 (session, before starting): a web search for reprints listed a Taylor & Francis page, ISBN 9781138605060, which could not be identified (403; no catalogue answer): settle that it is not an edition of this book before starting.",
    "note": "University of California scan, 500 ppi; clean OCR. No plates seen. 14 chapters with contents headnotes (pp. 1–292) and an appendix; a few footnotes. Written after the author's service in Ceylon, 1836–39: Colombo, Trincomalee and elephant shooting, Galle, the pearl fishery, Kandy, the Veddahs, coffee planting, Newera Ellia, Horton Plains, Adam's Peak and Anuradhapura. Chapters XIII–XIV are on history, trade and government. More description than personal narrative, with anecdotes and dry humour."
   },
   {
