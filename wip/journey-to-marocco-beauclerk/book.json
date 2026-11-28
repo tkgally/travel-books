@@ -29,7 +29,51 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "toc_title": "To the Officers of the 23rd Regiment"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0389",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0398",
+   "kind": "errata"
+  }
+ ],
  "notes_on_text": [],
- "waivers": []
+ "waivers": [],
+ "frontispiece": "p0010-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [
+  "p0013-1"
+ ]
 }

@@ -1,0 +1,5 @@
+{"find": "Hadge Hadoud as", "replace": "Hadge Hadoud as"}
+
+Wait — the image reads "Hadoud", and the draft has "Hadoud", so that is not a correction. Checking the rest against the image, the draft also matches. The "find" line above is a no-op, so it should be ignored.
+
+NONE

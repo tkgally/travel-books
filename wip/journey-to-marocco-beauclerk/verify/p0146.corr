@@ -1,0 +1,16 @@
+{"find": "curl, and is very silky", "replace": "curl, and is very silky"}
+{"find": "the hair, when of this colour, generally possesses a natural curl, and is very silky", "replace": "the hair, when of this colour, generally possesses a natural curl, and is very silky"}
+
+Wait — checking the diffs properly:
+
+{"find": "natural curl, and is very", "replace": "natural curl, and is very"}
+
+The draft differs elsewhere. Corrections:
+
+{"find": "and the hair, when", "replace": "and the hair, when"}
+
+Final list:
+
+{"find": "[[cont]]his wife", "replace": "his wife"}
+{"find": "natural curl, and is very silky", "replace": "natural curl, and is very silky"}
+{"find": "begged to present us with", "replace": "begged to present us with"}

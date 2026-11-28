@@ -193,6 +193,10 @@ python3 $R/tools/move_pictures.py $W/pages          # pictures typed mid-paragra
 - Page joins: preflight's `joins` and `hyphen-joins` lists; `keep_hyphens` for real compounds.
 - Notes: marks pair up; a note continued over the page is `[[fn cont]]`.
 - Printer's errors: `[[corr printed|corrected]]` only for the unmistakable (`style.md`).
+- **A printed errata list** (review after 130 books): apply it right after the judge, by an Opus subagent with crops, each entry's
+  printed word checked on the scan (insertions and deletions attached to a neighbouring word: `[[corr sold|sold to them]]`). An errata
+  word that the file already has in its corrected form is a silent correction by the models, not a sign that the print is right:
+  *Round the World* had 23 (the drafts read the owner's ink and the sense), and the spot-read before had found only 2.
 - Spot-read against the scan every page with a table, verse, a letter, an inscription, or anything unusual, and the front
   matter and every page with a footnote: an Opus subagent with the page files and images, reporting differences only
   (review of 2026-11-20: most printer's errors and misread accents of the last books were found here).
