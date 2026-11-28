@@ -2617,10 +2617,11 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 420,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-28",
-   "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg: complete pg_catalog.csv (pglaf mirror): nothing by her or of this title. Online Books Page: page images only (Google, archive.org). Wikisource title search: 0 hits. Exact-sentence web search: no text. Reprints: Franklin Classics 2018 and Creative Media Partners 2022 (print-on-demand) only. Sylvia Ioannou Foundation: a catalogue record (third edition), at most a scan. Not checked: WorldCat.",
-   "note": "IA scan of a Claremont School of Theology copy, second edition 1880, 360 ppi, clean. About 332 pp.: introduction (a letter to her mother), 26 chapters with summaries, an appendix (pp. 319–332), about 31 pp. of advertisements. 8 plates listed (frontispiece Site of ancient Paphos; facing pp. 9, 61, 95, 111, 197, 277, 283) and 'a map' on the title page: plate gaps at every listed position, the map not seen: check it at the scan check. The wife of the civil commissioner of Kyrenia: a year in a Turkish house at Kyrenia (1878–79) and rides across the island (Famagusta, the Karpass, Troödos, Mount Olympus in snow). Second book by this author on the shelf (Our Ride through Asia Minor)."
+   "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg: complete pg_catalog.csv (pglaf mirror): nothing by her or of this title. Online Books Page: page images only (Google, archive.org). Wikisource title search: 0 hits. Exact-sentence web search: no text. Reprints: Franklin Classics 2018 and Creative Media Partners 2022 (print-on-demand) only. Sylvia Ioannou Foundation: a catalogue record (third edition), at most a scan. Not checked: WorldCat. 2026-11-29 (session, before starting): pg_catalog.csv download cut off by the proxy (retried in the background); web search of title + reprint/ebook: Kessinger facsimile (ISBN 9781437264098, print on demand) and the Sylvia Ioannou Foundation scan (images, rights reserved) only; no reading text, no real reprint.",
+   "note": "IA scan of a Claremont School of Theology copy, second edition 1880, 360 ppi, clean. About 332 pp.: introduction (a letter to her mother), 26 chapters with summaries, an appendix (pp. 319–332), about 31 pp. of advertisements. 8 plates listed (frontispiece Site of ancient Paphos; facing pp. 9, 61, 95, 111, 197, 277, 283) and 'a map' on the title page: plate gaps at every listed position, the map not seen: check it at the scan check. The wife of the civil commissioner of Kyrenia: a year in a Turkish house at Kyrenia (1878–79) and rides across the island (Famagusta, the Karpass, Troödos, Mount Olympus in snow). Second book by this author on the shelf (Our Ride through Asia Minor).",
+   "started": "2026-11-29"
   },
   {
    "order": 275,
