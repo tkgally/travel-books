@@ -1,0 +1,42 @@
+# tess_compare: 216 pages; 23 word items; 15 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0024: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0025: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0031: 15 lines set closer from y 948 (gap under 0.96 of the book's 49): small type typed as body text?
+p0078: 29 lines set closer from y 273 (gap under 0.96 of the book's 49): small type typed as body text?
+p0080: 5 lines set closer from y 750 (gap under 0.96 of the book's 49): small type typed as body text?
+p0084: 16 lines set closer from y 892 (gap under 0.96 of the book's 49): small type typed as body text?
+p0093: 14 lines set closer from y 973 (gap under 0.96 of the book's 49): small type typed as body text?
+p0106: 18 lines set closer from y 768 (gap under 0.96 of the book's 49): small type typed as body text?
+p0112: 16 lines set closer from y 914 (gap under 0.96 of the book's 49): small type typed as body text?
+p0164: 29 lines set closer from y 293 (gap under 0.96 of the book's 49): small type typed as body text?
+p0183: 16 lines set closer from y 885 (gap under 0.96 of the book's 49): small type typed as body text?
+p0184: 16 lines set closer from y 905 (gap under 0.96 of the book's 49): small type typed as body text?
+p0196: 5 lines set closer from y 975 (gap under 0.96 of the book's 49): small type typed as body text?
+p0217: 16 lines set closer from y 939 (gap under 0.96 of the book's 49): small type typed as body text?
+p0236: 15 lines set closer from y 955 (gap under 0.96 of the book's 49): small type typed as body text?
+## Words
+p0023: print?   file “Scene”, tesseract “mcene”
+p0028: print?   file “appeared”, tesseract “peared”
+p0028: print?   file “surrounded”, tesseract “stirrounded”
+p0039: print?   file “proceeded”, tesseract “preceeded,”
+p0057: print?   file “pursue”, tesseract “purstie”
+p0060: print?   file “will”, tesseract “wil!”
+p0061: print?   file “all”, tesseract “ail”
+p0070: print?   file “looked”, tesseract “lookéd”
+p0081: print?   file “monarchs”, tesseract ““monarclis”
+p0106: print?   file “respecting”, tesseract “specting”
+p0130: print?   file “usually”, tesseract “ustially”
+p0144: print?   file “existing”, tesseract “éxisting”
+p0152: print?   file “Chapter”, tesseract “GHAPTER”
+p0152: print?   file “VIII”, tesseract “Vili”
+p0159: print?   file “this”, tesseract “thi$”
+p0185: print?   file “GENERAL”, tesseract “ENERAL”
+p0204: print?   file “had”, tesseract “hada”
+p0210: print?   file “FEW”, tesseract “EW”
+p0213: print?   file “completing”, tesseract “compieting”
+p0225: print?   file “cry”, tesseract “ery”
+p0227: print?   file “Anyhow”, tesseract “Anyhcw,”
+p0228: print?   file “Aguinaldo”, tesseract “guinaldo,”
+p0236: print?   file “twenty”, tesseract “twen-”

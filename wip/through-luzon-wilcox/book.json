@@ -1,0 +1,86 @@
+{
+ "id": "through-luzon-wilcox",
+ "version": 1,
+ "date": "2026-11-28",
+ "title": "Through Luzon on Highways and Byways",
+ "short_title": "Through Luzon on Highways and Byways",
+ "authors": [
+  {
+   "name": "Willis Bliss Wilcox",
+   "sort": "Wilcox, Willis Bliss"
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "Franklin Book Company",
+ "year": 1901,
+ "edition_statement": "First edition",
+ "regions": [
+  "Philippines"
+ ],
+ "period": "1898",
+ "source": {
+  "ia_identifier": "throughluzononhi00wilc",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   10,
+   11,
+   253
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-28",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0024",
+   "kind": "front",
+   "reading": true,
+   "title": "Letters from Admiral Dewey"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "notes_on_text": [
+  "The list of illustrations leaves out the plate “A Country Scene in the Cordilleras”; the folding map of Luzon has no printed title."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0014",
+   "why": "the blank back of the folding map (not drafted)"
+  }
+ ],
+ "summary": "Willis Bliss Wilcox, a paymaster in the United States Navy, set out in October 1898, a few months after the American capture of Manila, to travel through northern Luzon with Naval Cadet L. R. Sargent, on leave approved by Admiral Dewey with an order to report to him; the country was then held by Aguinaldo’s government. They went by rail to Bayambang and rode across the Caraballo mountains, down the valley of the Rio Magat and the Cagayan (Rio Grande) to Aparri, and back along the west coast by Vigan and the province of Benguet. The book describes old Manila, the towns and roads, the provincial officials who received them, and the Filipino forces, and gives Dewey’s letters, telegrams in Spanish, and a closing chapter of an English resident’s views. Its opinions of Filipinos are those of an American officer of 1898–1901.",
+ "subjects": [
+  "Philippines",
+  "Luzon",
+  "Philippine Revolution",
+  "United States Navy"
+ ],
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only."
+}

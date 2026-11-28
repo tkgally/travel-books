@@ -1,0 +1,70 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - note reference '*' (occurrence 1) has no note in division d014 (p0142…)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: insert …wehopedtoremainaday:[]→[*]…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0048: …nts were indus-|triously poundi… (hyphen removed; check)
+            - hyphen join at p0076: …ocks in the vi-|cinity and awai… (hyphen removed; check)
+            - hyphen join at p0088: …before the dis-|covery of the I… (hyphen removed; check)
+            - hyphen join at p0126: …a out of whirl-|pools, and thus… (hyphen removed; check)
+            - hyphen join at p0138: …ce and ingenui-|ty in working m… (hyphen removed; check)
+            - hyphen join at p0147: …et. He was pur-|suing his busin… (hyphen removed; check)
+            - hyphen join at p0200: …ling and hoist-|ed them out and… (hyphen removed; check)
+            - hyphen join at p0220: … different com-|munities, to sa… (hyphen removed; check)
+            - (and 22 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0227: page 17 after page 216 (p0226)
+            - p0228: page 218 after page 17 (p0227)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0170: closing ” with no opening “: '15 de Noviembre, 1898,”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0021: 'From Bayombong to Carranglan 32'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0170: after the notes: '[[center]] Kandon'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0084: “obsatcle” — “obstacle” is common (89; a letter dropped or transposed?)
+            - p0137: “brethern” — “brethren” is common (202; a letter dropped or transposed?)
+            - p0153: “permisison” — “permission” is common (448; a letter dropped or transposed?)
+            - p0162: “popualtion” — “population” is common (1345; a letter dropped or transposed?)
+            - p0174: “surounded” — “surrounded” is common (1451; a letter dropped or transposed?)
+            - p0179: “pemit” — “permit” is common (275; a letter dropped or transposed?)
+            - p0187: “rimitive” — “primitive” is common (406; a letter dropped or transposed?)
+            - p0212: “teritory” — “territory” is common (390; a letter dropped or transposed?)
+            - p0219: “seach” — “search” is common (636; a letter dropped or transposed?)
+            - p0236: “despoic” — “despotic” is common (47; a letter dropped or transposed?)
+            - p0238: “poulous” — “populous” is common (117; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: through-luzon-wilcox v1 — 4 to fix, 1 waived; to look at: hyphen-joins 9, folios 2, quote-balance 1, contents 1, note-tail 1, rare-forms 11 — tools@0c59a205 2026-11-28
