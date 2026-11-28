@@ -4,8 +4,8 @@ IA: journeytomorocco00beaurich (University of California Libraries; 408 images, 
 Eligibility: vetted 2026-11-28 (Opus subagent); re-checked 2026-11-28: web search finds only print-on-demand (Franklin Classics 2018, Creative Media Partners 2022); Gutenberg #73120 and #11297 are other books on Morocco.
 
 ## Status
-Stage (a) begun 2026-11-28 15:40 UTC: scan checked (good), Drive folder made, parts uploading, Opus draft running.
-Next: corrections pass (Sonnet) → review → judge → pages/.
+Stage (b) in progress 2026-11-28 16:10 UTC: draft, corrections, judge done; pages/ made; structure and summary written; plates cropped (images/); two Opus spot-reads running (front matter, notes, appendix, errata; preflight lists, judge spots, tess.txt).
+Next: apply the spot-reads' reports → preflight → build → rendered look → audit → publish. Meter: 33%.
 
 ## Page map
 p0001 cover · p0002 pastedown (bookplate, Kofoid gift) · p0003–p0006 endpapers, blanks · p0007 half-title · p0008–p0009 blank · p0010 frontispiece (lithograph, upright, no tissue) · p0011 title (pencil, perforated stamp) · p0012 verso (pencil only) · p0013 dedication (Prince of Wales feathers cut, blackletter “Ich Dien”) · p0014 blank · p0015 letter to the officers of the 23rd (signed Cork, December 1, 1827) · p0016 blank · p0017–p0019 Preface (pp. [v]?, vii, viii) · p0020 blank · p0021 = p. 1 … p0397 = p. 355 (THE END; imprint) · p0398 Errata (nine entries) · p0399–p0409 blanks, endpaper, date-due slips, back cover, colour card.
@@ -16,10 +16,20 @@ Tissue guards p0255–p0256, p0317–p0318 (not drafted). p0109–p0110: a loose
 Scan check: all 11 sheets; 48 leaves at full size (Opus subagent, 2026-11-28); frontispiece, title, Chapter I, p0387 looked at by the session: good. Foxing on prelims and plates; light show-through.
 
 ## Decisions
+- Contents: no printed contents; every chapter's head summary given in the contents (`toc.subtitles: all`), which also tells apart the chapters printed with the same number (XVIII, XIX, XX twice each: kept as printed, said in `notes_on_text`).
+- “# Journey to Marocco.” above Chapter I: a head-title, kind `front` (left out). The letter to the officers of the 23rd: kind `dedication`.
+- Dedication p0013: the feathers cut with “Ich Dien” cropped as an ornament; “23rd Regt.” (italic, either side of the cut) typed as a centred line before it.
+- p0386: two pictures (rat, spider), each with its caption; p0387, the printed note on them, stays in Chapter XXI.
+- p0147 “th[[supplied e]]” (worn type; the next page begins “other”).
+- p0398 (errata): the corrections pass added “THE END” and the imprint, which show through from p0397: draft kept.
+- Joins: the verifier's removal of `[[cont]]` at p0146 and p0206 not applied (both pages start flush, after a closed sentence on p0205: continuations).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-28 | Opus | 383 | 24.63 | no refusals; 〓 on p0147 (worn type) |
+| Corrections | 2026-11-28 | Sonnet | 383 | 12.41 | 34 changes; 2 `[[cont]]` removals not applied; show-through typed on p0398 |
+| Judge | 2026-11-28 | Opus | 15 spots | 0.61 | draft 7, verified 7, neither 1 |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

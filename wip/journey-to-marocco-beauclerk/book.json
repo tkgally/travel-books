@@ -67,7 +67,11 @@
    "kind": "errata"
   }
  ],
- "notes_on_text": [],
+ "notes_on_text": [
+  "The book has no printed contents; the contents of this edition give each chapter the summary printed at its head.",
+  "The chapters are numbered as printed: after Chapter XVII the numbers XVIII, XIX, and XX are each used twice, so the book’s 24 chapters end at XXI.",
+  "The nine corrections of the book’s errata leaf are made in the text, each marked as a correction."
+ ],
  "waivers": [],
  "frontispiece": "p0010-1",
  "toc": {
@@ -75,5 +79,15 @@
  },
  "ornaments": [
   "p0013-1"
+ ],
+ "summary": "In July 1826 the Sultan of Morocco asked the Governor of Gibraltar for a doctor, and Dr. Brown of the Royal Medical Staff was sent; Captain George Beauclerk went with him as one of two officers allowed to accompany the mission. The party rode down the Atlantic coast from Tangier by Larache, Salé, Rabat, Dar el Beda (Casablanca), and Azemmour to the city of Marrakesh, which the book calls Marocco, stayed there at the Sultan’s court, and went on to Mogador (Essaouira), where they took ship. The book describes the towns and the road, the escort, Moorish and Jewish households, a Jewish wedding, and audiences with the Sultan, and ends with chapters on the country’s revenue, forces, and peoples, and on Gibraltar. Eight lithographs after the author’s drawings illustrate it. Its descriptions of Jews, Arabs, and Black Africans are in the language and opinions of its time.",
+ "omitted_from_reading": "The half-title, the book’s title above Chapter I, and the errata leaf are in the JSON only.",
+ "subjects": [
+  "Morocco",
+  "Marrakesh",
+  "Mogador",
+  "Tangier",
+  "Jews of Morocco",
+  "Gibraltar"
  ]
 }
