@@ -22,6 +22,7 @@ Scan check: all 11 sheets; 48 leaves at full size (Opus subagent, 2026-11-28); f
 - p0386: two pictures (rat, spider), each with its caption; p0387, the printed note on them, stays in Chapter XXI.
 - p0147 “th[[supplied e]]” (worn type; the next page begins “other”).
 - p0398 (errata): the corrections pass added “THE END” and the imprint, which show through from p0397: draft kept.
+- Errata (p0398, nine entries) applied as `[[corr]]` by the spot-read on crops; three references in the errata are wrong and the correction went where the word stands: “260, 4” is p. 160 (p0190 “bewitching”), “185 vide note” is p. 186 (p0216), “165, 30” is line 10. “cherubum” in the errata: the page prints “cherubim” (p0319).
 - Joins: the verifier's removal of `[[cont]]` at p0146 and p0206 not applied (both pages start flush, after a closed sentence on p0205: continuations).
 
 ## Runs
