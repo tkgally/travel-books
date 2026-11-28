@@ -1,0 +1,10 @@
+judge opus: 9 spots on 9 pages: {'verified': 1, 'draft': 8}; cost $0.37
+p0007 #1 [verified, sure: medium] draft '[[page ?]]' | verified '[[page 525]]' | judge reads '[[page 525]]'
+p0114 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page 95]]' | judge reads '[[page ?]]'
+p0122 #1 [draft, sure: high] draft 'called Bibi-garb' | verified 'called Bibigarb' | judge reads 'called Bibi-garb'
+p0144 #1 [draft, sure: high] draft 'strian statutes' | verified 'strian statues' | judge reads 'strian statutes'
+p0262 #1 [draft, sure: medium] draft 'tel du Progrés.”' | verified 'tel du Progrès.”' | judge reads 'tel du Progrés.”'
+p0295 #1 [draft, sure: high] draft 'Mississipi' | verified 'Mississippi' | judge reads 'Mississipi'
+p0310 #1 [draft, sure: high] draft 'rmous. Ivory 45' | verified 'rmous. Ivory' | judge reads 'rmous. Ivory 45'
+p0312 #1 [draft, sure: medium] draft 'cosmopolitian' | verified 'cosmopolitan' | judge reads 'cosmopolitian'
+p0375 #1 [draft, sure: medium] draft 'THE word Buddha' | verified 'T<sc>he</sc> word Buddha' | judge reads 'THE word Buddha'

@@ -4,7 +4,7 @@ IA: impressionsofjou00peterich (University of California Libraries; 396 images, 
 Eligibility: vetted 2026-11-28 (Opus subagent): rules 2–4 met (print-on-demand reprints only). Taken 2026-11-28 as the JATSI book due.
 
 ## Status
-Stage (a) 2026-11-28 16:45 UTC: scan checked (good), Drive cache uploading, Opus draft running.
+Stage (b) 2026-11-28 17:05 UTC: draft, corrections, judge, pages/, structure, ornaments, summary done; Opus spot-read running. Next: its report → preflight → audit → rendered look → publish.
 
 ## Page map
 p0001 cover (gilt title, readable: `cover.jpg`) · p0002 pastedown (bookplate, Carpentier gift) · p0003 flyleaf (author's signature, owner's inscription 1941) · p0004 IA leaf · p0005 title · p0006 verso (stamp) · p0007–p0010 Preface (pp. [iii]–vi; signed London, December, 1896) · p0011–p0014 Contents (pp. [vii]–x) · p0015–p0387 text pp. 1–373 (offset 14 throughout) · p0388–p0397 endpapers, covers, colour card.
@@ -13,10 +13,17 @@ No illustrations. Footnotes (*), verse (Byron; “Excelsior” in pidgin p0196�
 Scan check: all 10 sheets, 22 leaves at full size (Opus subagent); cover, title, Chapter I by the session: good. Show-through on many leaves.
 
 ## Decisions
+- “Impressions of a Journey Round the World (Including …)” above Chapter I: a head-title, kind `front`. Chapter I's summary stands after the Byron epigraph, so its contents entry is a `toc_title` taken from the printed contents; the other chapters' summaries come from their heads (`toc.subtitles: all`, as the printed contents gives them in full).
+- The two poems in Chapter IX (“An Optimistic View of Japan”, “A Pessimistic View of Japan”) are `##` sections, not chapters; “The Doctrines of Buddha” a `##` section of the Appendix.
+- p0007: the draft's “[[page 525]]” was a library stamp: `[[page ?]]`.
+- Tailpieces (10, p0285 found by the crop subagent) cropped as ornaments.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-28 | Opus | 383 | 24.17 | no refusals, no 〓 |
+| Corrections | 2026-11-28 | Sonnet | 383 | 12.35 | 16 changes |
+| Judge | 2026-11-28 | Opus | 9 spots | 0.37 | draft 8, verified 1 |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
