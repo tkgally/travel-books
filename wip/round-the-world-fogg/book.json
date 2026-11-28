@@ -60,9 +60,13 @@
  ],
  "omitted_from_reading": "The printed contents and the errata leaf are in the JSON only.",
  "notes_on_text": [
-  "The corrections in the book’s errata leaf are made in the text, each marked as a correction."
+  "The corrections in the book’s errata leaf are made in the text, each marked as a correction.",
+  "The photographs are mounted prints. Their captions are given as written or printed on the mounts; the frontispiece portrait and one other photograph have none. The photograph of the Taj, mounted sideways in the scanned copy, is shown upright.",
+  "A former owner of the scanned copy inked in many of the errata; the printed text is transcribed, and the errata are applied as corrections.",
+  "The letters are numbered as printed: there are no letters Twenty-nine and Thirty-two, and the contents skip them too.",
+  "In 14 places letters that did not print in worn type are supplied from the context."
  ],
- "summary": "Wm. Perry Fogg of Cleveland, Ohio, left home in the autumn of 1870 to see “the strange and curious nations of the Orient,” and wrote these letters to the Cleveland Leader, where they first appeared. He went by rail to Salt Lake City and San Francisco, by steamer to Japan, where seven letters describe Yokohama, Kamakura, Yeddo, the Inland Sea, and Nagasaki, and on to Shanghai, Hong Kong, Canton, Singapore, and Penang. He crossed India from Calcutta by Benares, Lucknow, Agra, and Delhi to the hills at Mussoorie and Simla and to Bombay, and ended in Egypt, at Cairo and the Pyramids. The book was printed in 1872 as a souvenir for his friends, not for sale, with mounted photographs and a list of errata for the newspaper's misprints.",
+ "summary": "Wm. Perry Fogg of Cleveland, Ohio, left home in the autumn of 1870 to see “the strange and curious nations of the Orient,” and wrote these letters to the Cleveland Leader, where they first appeared. He went by rail to Salt Lake City and San Francisco, by steamer to Japan, where seven letters describe Yokohama, Kamakura, Yeddo, the Inland Sea, and Nagasaki, and on to Shanghai, Hong Kong, Canton, Singapore, and Penang. He crossed India from Calcutta by Benares, Lucknow, Agra, and Delhi to the hills at Mussoorie and Simla and to Bombay, and ended in Egypt, at Cairo and the Pyramids. The book was printed in 1872 as a souvenir for his friends, not for sale, with mounted photographs and a list of errata for the newspaper’s misprints.",
  "waivers": [
   {
    "check": "leaves",
@@ -358,6 +362,19 @@
    "check": "leaves",
    "match": "p0364",
    "why": "a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)"
+  },
+  {
+   "check": "spacing",
+   "match": "p0023",
+   "why": "ditto marks (“) in the errata table, printed as such"
+  },
+  {
+   "check": "spacing",
+   "match": "p0024",
+   "why": "ditto marks (“) in the errata table, printed as such"
   }
- ]
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
 }
