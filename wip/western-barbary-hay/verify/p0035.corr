@@ -1,0 +1,7 @@
+Differences: "Nazarene" is printed as "Nazarene" in the scan, while the draft has "Nazarene". The draft reads "Nazarene" too, so I'll check the rest. The draft has "Nazarene", the scan has "Nazarene". The italic run is "endearing terms." in the draft, while the scan italicises "endearing terms" only, with the full stop in roman.
+
+{"find": "<i>endearing terms.</i>", "replace": "<i>endearing terms.</i>"}
+
+Wait — checking that reply: the first correction replaces text with identical text, which is not a real change. The one real difference is the full stop.
+
+{"find": "<i>endearing terms.</i> Such", "replace": "<i>endearing terms</i>. Such"}

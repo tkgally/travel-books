@@ -31,8 +31,15 @@
   "Morocco"
  ],
  "period": "1839",
- "subjects": [],
- "summary": "TBD",
+ "subjects": [
+  "Arab horses",
+  "Folk tales, Arab",
+  "Hunting"
+ ],
+ "summary": [
+  "In August 1839 the author, the son of the British consul-general at Tangier, rode south toward Laraiche (Larache) on the Atlantic coast of Morocco, with a Moorish guard and Arab companions, to find a barb horse of pure blood for Queen Victoria. He did not get one, but wrote this account of the ride.",
+  "Much of the book is given to the stories his companions told on the way, above all the long tale of Alee the Six-fingered, a robber, and to scenes of the country: lion and boar hunts, locusts, Arab encampments, a synagogue at Laraiche, gipsies, and a visit to the Basha. The last chapter, an appendix, is on the English traveller John Davidson, who was murdered on a journey south from Morocco. A page of music, a “Moorish Ode” with its translation, ends the book."
+ ],
  "omitted_from_reading": "The printed contents and the book’s title printed above Chapter I are in the JSON only.",
  "notes_on_text": [
   "Transcribed from the copy at the New York Public Library, scanned by Google (Internet Archive: westernbarbaryi01haygoog)."
@@ -54,6 +61,13 @@
    "at": "p0017",
    "kind": "front",
    "n": 1
+  },
+  {
+   "at": "p0193",
+   "kind": "appendix"
   }
- ]
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
 }
