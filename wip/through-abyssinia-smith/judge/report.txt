@@ -1,8 +1,0 @@
-judge opus: 13 spots on 7 pages: {'verified': 10, 'draft': 2, 'draft (could not undo: edit by hand)': 1}; cost $0.33
-p0005 #1 [verified, sure: medium] draft '[[page ?]]' | verified '[[page 1]]' | judge reads '[[page 1]]'
-p0011 #1 [verified, sure: medium] draft 'Chap. I.\n\n[[center' | verified 'I.\n\n[[center' | judge reads 'I.\n\n[[center'
-p0093 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page 12]]' | judge reads '[[page ?]]'
-p0157 #1 [verified, sure: medium] draft '[[page ?]]' | verified '[[page 20]]' | judge reads '[[page 20]]'
-p0269 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page 34]]' | judge reads '[[page ?]]'
-p0271 #1 [verified, sure: medium] draft '| Monkullu |' | verified "| Monkullu' |" | judge reads "| Monkullu' |"
-p0274 #1 [draft (could not undo: edit by hand), sure: medium] draft '# Appendix III.\n\n' | verified '' | judge reads 'APPENDIX III.\n\n'

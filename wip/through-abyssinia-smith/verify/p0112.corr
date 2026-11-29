@@ -1,7 +1,0 @@
-Comparing the page image with the draft, I found one difference: the scan prints "the country from its geographical position" with no comma after "country", while the draft has one.
-
-{"find": "Unquestionably, the country from its geographical position, combined", "replace": "Unquestionably, the country from its geographical position, combined"}
-
-Wait, that replacement is identical to the find text, so it changes nothing. The draft does not have the comma I described, so the page and the draft agree on that passage. On the rest of the page I also found no differences.
-
-NONE
