@@ -18,7 +18,18 @@
  "source": {
   "ia_identifier": "wanderingsinwild00powe",
   "contributor": "University of Pittsburgh Library System",
-  "hidden_leaves": [0, 7, 8, 348, 349, 351, 352, 353, 354, 355]
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   348,
+   349,
+   351,
+   352,
+   353,
+   354,
+   355
+  ]
  },
  "history": [
   {
@@ -26,5 +37,74 @@
    "date": "2026-11-29",
    "note": "First publication."
   }
+ ],
+ "regions": [
+  "Papua New Guinea",
+  "Australia"
+ ],
+ "period": "1877–80",
+ "frontispiece": "p0006-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0275",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0275",
+   "kind": "appendix",
+   "n": 2
+  },
+  {
+   "at": "p0279",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0309",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0313",
+   "kind": "advertisements"
+  }
+ ],
+ "omitted_from_reading": "The cover, the printed contents, the list of illustrations, the book’s title above Chapter I, and the publisher’s catalogue at the end are in the JSON only.",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0018",
+   "why": "a second shot of the list of illustrations (p0016)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0020",
+   "why": "a second shot of the folding map (p0019), half folded"
+  }
+ ],
+ "keep_hyphens": [
+  "p0231",
+  "p0266"
  ]
 }
