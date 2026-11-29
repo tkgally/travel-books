@@ -153,7 +153,7 @@
   },
   {
    "at": "p0071",
-   "starts": "Puno, is the head",
+   "starts": "PUNO, is the head",
    "title": "Puno",
    "editor": false
   },
@@ -195,7 +195,7 @@
   },
   {
    "at": "p0151",
-   "starts": "On the fifth day",
+   "starts": "ON the fifth day",
    "title": "Guayaquil",
    "editor": false
   },
@@ -241,5 +241,21 @@
    "title": "Iquitos to Pará",
    "editor": false
   }
- ]
+ ],
+ "omitted_from_reading": "The errata leaf, the printed contents, the list of illustrations, and the book’s title printed above “In Bolivia” are in the JSON only.",
+ "notes_on_text": [
+  "The two corrections printed on the errata leaf (p. 61, “Jauja” for “Arroya”; p. 89, “but——. Here” for “but—— here”) are made in the text and marked as corrections.",
+  "The book has three parts, “In Bolivia,” “In Peru,” and “In Ecuador,” and an appendix. The contents of this edition add the places listed in the printed contents, which in the print are page references only; each begins at the nearest paragraph and is a page of its own in the web pages and the EPUB.",
+  "The plates carry the heading “Plate I,” “Plate II,” and so on; the headings are left out and the plates stand after the page they follow in the binding. Plates printed sideways are shown upright. On two plates two photographs share one caption and are shown as one picture.",
+  "On p. 63 a small zigzag drawn in the line of text (“we descended by a sharp [zigzag] the engine pulling …”) is shown after the paragraph.",
+  "The two folding maps, bound at the end, are shown at the end of the appendix; at the width of a page their names cannot be read, and the scan at the Internet Archive shows them in full."
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }

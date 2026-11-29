@@ -4,8 +4,7 @@ IA: alongandes00petr (Robarts – University of Toronto; 272 leaves, 500 ppi).
 Eligibility: re-checked 2026-11-29: vetted the same day (queue row); web search: print-on-demand reprints and the Spectator review of 1903 only.
 
 ## Status
-Stage (a): scan check good, Drive cache done (18 parts, folder 1_oZhh0G4V0x3gEJIAejGvE5DvNoP3Ajp), Opus draft started 2026-11-29 (leaves 6–265 without the 50 tissue-guard shots).
-Next: when the draft ends, normalize; full-size leaves for plates and maps; Sonnet corrections.
+Stage (c): preflight clean but for the audit record (now recorded); audit 30/30, 0 candidates; rendered look under way (Opus subagent). Next: settle the rendered look, preflight, publish.
 
 ## Page map
 p0000, p0271 colour targets · p0001 front cover · p0002–p0005 endpapers, flyleaves (p0003 a printer's imprint) · no half-title · p0006 frontispiece, folding plate "Mummified Head of Ecuatorian Indian. Natural Size." (sideways) · p0007 title (i) · p0008 errata (ii) · p0009–p0010 preface (iii–iv, italic, signed A.P.) · p0011 contents (v) · p0012 blank · p0013–p0014 list of illustrations (vii–viii) · p0015 = p. 1 "ALONG THE ANDES." head-title, "IN BOLIVIA." … p0261 = p. 147 · p0257 = p. 143 appendix "The Caouchou Trade in the Oriente of Ecuador" · p0262 printer's imprint · p0263 map of Bolivia and Peru (folding, opened) · p0264 blank · p0265 map "El Oriente, Ecuador" (folding, opened) · p0266–p0270 blanks, card pocket, back cover.
@@ -16,10 +15,26 @@ Type: running heads; folios at the head; drop capitals at the parts and the appe
 Scan check: all 7 sheets and about 20 leaves at full size (Opus subagent, 2026-11-29); frontispiece, title, p. 1 and plate I opened by the session: good. p. 147 a crease, readable.
 
 ## Decisions
+- `pages/` from `judge/`; "# In Peru." restored on p0071 (the verifier dropped it, the judge could not undo).
+- "PLATE N" headings removed by script from all 25 plates (as *Yankee on the Yangtze*); said in `notes_on_text`.
+- Image blocks of plates p0039, p0068, p0125, p0183 put into printed order (the draft's order differed; files renamed to match).
+- Two errata applied as [[corr]] (p0143 Jauja → Arroya; p0191 "but——. Here" → "but—— here", the full stop in the errata entry read as the entry's own).
+- p0145: a zigzag drawn in the line of text (a picture inside a sentence) made a block after the paragraph; said in `notes_on_text`.
+- The Spanish newspaper passage of pp. 80–81 is in the text type at full width: plain paragraphs, not a blockquote (the spot-read had wrapped it).
+- Tissue guards: IA hides them (`hidden_leaves` from leaves.json), so no waivers.
+- Contents: three parts (In Bolivia, In Peru, In Ecuador) and the appendix; the printed contents' places, which have no headings in the text, as `toc_entries` (`"editor": false`) at the nearest paragraph start (Ollantaytambo p. 32, Abancay p. 39, Ayacucho p. 49 and Iquitos p. 140: the page referred to has no paragraph start); each a page of its own.
+- Drop-capital openings: full capitals after the drop capital at all four (spot-read).
+- Cover: the front cover (title readable), with a library barcode sticker.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 210 | 13.88 | no refusals, no 〓 |
+| Corrections | 2026-11-29 | Sonnet | 210 | 6.93 | 9 changes |
+| Judge | 2026-11-29 | Opus | 9 spots | 0.37 | draft 4, verified 2, by hand 3 (plate headings, In Peru) |
+| Crops | 2026-11-29 | Opus subagent | 79 pictures + cover | — | order of 4 plates fixed |
+| Spot-read | 2026-11-29 | Opus subagent | front matter, openings, plates, table, Spanish, preflight lists, tess 58 | — | 12 edits; 7 printed errors marked |
+| Audit | 2026-11-29 | Opus | 6 | 0.34 | 30/30; 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
