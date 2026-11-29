@@ -4,7 +4,7 @@ IA: lifeinjapanassee00gard_0 (Princeton Theological Seminary, 500 ppi, 216 leave
 Eligibility (JATSI: only a good scan required): re-checked 2026-11-29 with the queue row's vetting of 2026-11-27 (no text elsewhere, a 2023 print-on-demand reprint only); rule 4 partly met (about a third first-person narrative; the rest description of Japan and a history of the Cumberland Presbyterian mission).
 
 ## Status
-Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache done (17 parts). Opus draft running: leaves 1-214.
+Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache done (17 parts). Drafted leaves 1-214. Stage (b): pages/ made, structure, metadata, crops done; two spot-reads running; next: preflight, audit, rendered look, publish.
 
 ## Page map (scan check, Opus subagent)
 p0000, p0215 IA cards (hidden) · p0001 cover · p0002 bookplate · p0003–p0007 blanks · p0008 frontispiece “Yokohama, near the Bay” (sideways) · p0009 half-title · p0011 title · p0012 copyright · p0013 contents (v) · p0014–p0016 list of illustrations · p0018 route map (sideways) · p0019 Introduction p. 1 · p0028 p. 10 · p0029 blank back of the folding map · p0030 folding map “Japan” · p0031 p. 11 (leaf = page + 20 from here) · p0123 p. 103 blank · p0207 p. 187, end · p0208–p0214 blanks, date-due slip, back cover. No preface, appendix, index or advertisements.
@@ -14,10 +14,22 @@ Japanese script: p0103 (a first-reader page, kana with drawings), p0104 (katakan
 Layout: running heads; no footnotes; the author's passport (p0044) set as a document; missionaries' letters in small type (e.g. p0158, p0168); tables (p0038, p0039, verb paradigms p0098–p0101, numbers p0102).
 
 ## Decisions
+- The four Japanese-script pages (pp. 83–86) given as pictures of the printed matter (the draft's own choice), with their English and romanized text typed; said in `notes_on_text`; assumed, question for Tom in `preferences.md`.
+- The route map (p0018, after the list of illustrations) a reading division “Map” of its own (preflight `omitted-edges` (d)); frontispiece p0008-1.
+- Pictures typed at a page top before the paragraph continuing from the page before: `move_pictures.py` extended (test), 44 pictures moved after their paragraphs; a blank line put after every `[[page]]` line first.
+- p0165: the Hail family block one picture, its four printed captions in one caption line (the crop's sub-captions painted out).
+- p0124: the plate's two caption lines (title and numbered key) joined.
+- 15 decorations (initials, head- and tail-pieces, borders) as `ornaments`; the drafts typed some decorated initials as pictures, others not (the letter is typed in the text either way).
+- p0044 passport: a stray [[break]] inside the document removed.
+- Period 1893 (her voyage out; the book describes the following years).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-29 | opus | 214 | 15.05 | no refusals |
+| corrections | 2026-11-29 | sonnet | 214 | 7.30 | |
+| judge | 2026-11-29 | opus | 22 spots | 0.75 | p0107 heading and p0169 misprint restored by hand |
+Scan check, crops (183 in two batches), two spot-reads, rendered look: Opus subagents. Drive uploads: Haiku subagent.
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

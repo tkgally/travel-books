@@ -442,3 +442,5 @@ goes to the to-do list for those sessions (`RESUME.md`).
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
+
+- **Pages printed in Japanese script** (*Life in Japan*, Gardner, 1900; 2026-11-29). Four pages (pp. 83–86) are a page of a Japanese first reader (kana beside small drawings), the katakana syllabary, the Lord’s Prayer set vertically with furigana, and a hymn with music. They are given as pictures of the printed pages, with the English and romanized text typed; the kana and kanji are not transcribed. Should such pages also have the Japanese text typed (vertical text would be given in reading order, without the furigana)? Assumed for now: pictures only; a new version can add the text.
