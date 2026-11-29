@@ -2977,10 +2977,11 @@
    "place": "Philadelphia",
    "publisher": "H. C. Carey & I. Lea",
    "images": 332,
-   "status": "queued",
+   "status": "waiting",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: none. Wikisource: rate-limited, not checked. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page, Wikisource.",
-   "note": "LoC scan (400 ppi). 302 pp. plus appendix; no plates found in the OCR. A dated travel diary from La Guaira and Caracas over the Venezuelan Andes (Mérida, Cúcuta) to Bogotá, then down the Magdalena to Cartagena; about half in Venezuela. Appendix A is about 20 pp. of tariff tables, some running across pages. The author is anonymous on the title page; the attribution is the catalogue's."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: none. Wikisource: rate-limited, not checked. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page, Wikisource. 2026-11-29 (session, before starting): web search and Wikisource: no text (scan PDFs at ada.uniandes.edu.co and a record at archivodigital.go.cr only).",
+   "note": "LoC scan (400 ppi). 302 pp. plus appendix; no plates found in the OCR. A dated travel diary from La Guaira and Caracas over the Venezuelan Andes (Mérida, Cúcuta) to Bogotá, then down the Magdalena to Cartagena; about half in Venezuela. Appendix A is about 20 pp. of tariff tables, some running across pages. The author is anonymous on the title page; the attribution is the catalogue's.",
+   "waiting_for": "Tom: the only IA scan (LoC) has the whole text, but of its three folding plates only the map “Colombia” is photographed whole (on hidden leaf p0012, a hand in the frame); the “Plan and Elevation of one of the better order of Houses” and the “Plan of the City of Bogota” with its key (1–82) were photographed only in part, and the key not at all (scan check 2026-11-29). Publish without those two plates, said in the notes (as for a missing map), or wait for another copy? Assumed: wait. The scan is cached in Drive (folder notes-on-colombia-bache)."
   },
   {
    "order": 295,

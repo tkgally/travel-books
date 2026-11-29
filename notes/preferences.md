@@ -437,3 +437,4 @@ goes to the to-do list for those sessions (`RESUME.md`).
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
+- ***Notes on Colombia*** (Bache, 1827; 2026-11-29). The only IA scan has the whole text and the folding map, but two other folding plates — a plan and elevation of a Colombian house, and the plan of Bogotá with its numbered key — were photographed only in part (the key not at all). Publish without them (said in the notes, as for a missing map), or wait for another copy? Assumed: wait (queue row `waiting`, scan cached in Drive). The appendix also has wide tables (one printed sideways, about 25 columns).
