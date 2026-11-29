@@ -1,0 +1,37 @@
+{
+ "id": "journal-ladys-travels-bridges",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Journal of a Lady’s Travels Round the World",
+ "short_title": "Journal of a Lady’s Travels Round the World",
+ "authors": [
+  {
+   "name": "F. D. Bridges",
+   "sort": "Bridges, F. D."
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1883,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "cihm_14325",
+  "contributor": "Canadiana.org; University of Alberta Libraries (CIHM microfiche)",
+  "hidden_leaves": [0, 1, 2, 3, 96, 193, 290, 387, 474],
+  "extra_leaves": {
+   "p0087a": {"ia_identifier": "journalaladystr00dgoog", "n": 87, "what": "p. 63, blurred in the microfiche scan"},
+   "p0184a": {"ia_identifier": "journalaladystr00dgoog", "n": 181, "what": "p. 147, blurred in the microfiche scan"},
+   "p0281a": {"ia_identifier": "journalaladystr00dgoog", "n": 275, "what": "p. 239, blurred in the microfiche scan"},
+   "p0378a": {"ia_identifier": "journalaladystr00dgoog", "n": 369, "what": "p. 331, blurred in the microfiche scan"},
+   "p0442a": {"ia_identifier": "journalaladystr00dgoog", "n": 430, "what": "p. 390, letters lost in the microfiche scan"}
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ]
+}
