@@ -2957,10 +2957,11 @@
    "place": "London",
    "publisher": "Gay and Bird",
    "images": 272,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: HathiTrust page images only. Wikisource: only a citation in the 1911 Britannica. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page.",
-   "note": "Toronto scan (500 ppi). viii + 147 pp. Frontispiece, 25 photo plates with several pictures each, and 2 maps (Bolivia and Peru; Ecuador): check all on the scan. Two errata printed on the leaf after the title page. A diary of 1902: Antofagasta, Oruro, Cochabamba, La Paz, Titicaca, Cuzco, Ayacucho and Lima by mule; then Quito, the Napo, the Aguarico, and Iquitos to Pará. Ends with notes on the rubber trade."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: HathiTrust page images only. Wikisource: only a citation in the 1911 Britannica. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page. 2026-11-29 (session, before starting): web search for reprints and texts: no reprint; the Spectator review of 1903 only.",
+   "note": "Toronto scan (500 ppi). viii + 147 pp. Frontispiece, 25 photo plates with several pictures each, and 2 maps (Bolivia and Peru; Ecuador): check all on the scan. Two errata printed on the leaf after the title page. A diary of 1902: Antofagasta, Oruro, Cochabamba, La Paz, Titicaca, Cuzco, Ayacucho and Lima by mule; then Quito, the Napo, the Aguarico, and Iquitos to Pará. Ends with notes on the rubber trade.",
+   "started": "2026-11-29"
   },
   {
    "order": 294,
@@ -2987,10 +2988,11 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 382,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none. Online Books Page: Google page images only. Faded Page: none. Wikisource: site-restricted web search only, nothing (API rate-limited). Exact-sentence web search: nothing. Reprints: Forgotten Books print on demand only. Not checked: WorldCat.",
-   "note": "Getty Research Institute scan, jp2.zip; a second scan, Toronto untroddenpathsin00walk (410 leaves): compare the two for plates before starting. 355 pp., 16 chapters, no list of illustrations; the title page says seventy-seven illustrations by the author, mostly in the text. Galatz, winter on the Danube, Bucharest, monasteries, Curtea de Argeș, Sinaia, the Carpathians. Some long quotations from Ubicini. Romanian place names in varying spellings."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none. Online Books Page: Google page images only. Faded Page: none. Wikisource: site-restricted web search only, nothing (API rate-limited). Exact-sentence web search: nothing. Reprints: Forgotten Books print on demand only. Not checked: WorldCat. 2026-11-29 (session, before starting): web search for reprints and texts: print-on-demand reprints and the Spectator review of 1889 only.",
+   "note": "Getty Research Institute scan, jp2.zip; a second scan, Toronto untroddenpathsin00walk (410 leaves): compare the two for plates before starting. 355 pp., 16 chapters, no list of illustrations; the title page says seventy-seven illustrations by the author, mostly in the text. Galatz, winter on the Danube, Bucharest, monasteries, Curtea de Argeș, Sinaia, the Carpathians. Some long quotations from Ubicini. Romanian place names in varying spellings.",
+   "started": "2026-11-29"
   },
   {
    "order": 296,
