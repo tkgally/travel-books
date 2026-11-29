@@ -1,0 +1,98 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0080: …their own silk-|worms, and spin… (hyphen removed; check)
+            - hyphen join at p0133: … was rather ex-|citing; it was … (hyphen removed; check)
+            - hyphen join at p0143: …e would inevit-|ably perish. A … (hyphen removed; check)
+            - hyphen join at p0213: … terribly over-|taxed the reven… (hyphen removed; check)
+            - hyphen join at p0258: …s, and a money-|box with a slit… (hyphen removed; check)
+            - (and 11 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (16)] contents: entries of the printed contents with no matching heading
+            - p0015: 'I. Galatz.'
+            - p0015: 'II. Winter on the Danube.'
+            - p0016: 'III. Ballads and Popular Superstitions in Roumania.'
+            - p0016: 'IV. The Monastery of Adam and Jassy.'
+            - p0016: 'V. Agàpia and the Monastery of Niamtz.'
+            - p0016: 'VI. Rishka and Baïa.'
+            - p0017: 'VII. Veratic—Balteteshti—Horaïtza.'
+            - p0017: 'VIII. Sécu and Sikla.'
+            - p0017: 'IX. Piatra—Durău—The Raft.'
+            - p0017: 'X. Bukurest—Cernica.'
+            - p0018: 'XI. Curtea D’Argesch.'
+            - p0018: 'XII. Sinaïa—Kronstadt (in Transylvania).'
+            - p0019: 'XIII. Campu-Lung—Namoështi—Rimnik—Valcëi.'
+            - p0019: 'XIV. Horézu and Bistritza.'
+            - p0019: 'XV. A Sketch of Roumanian History, and of the Times of the Voïvodes,'
+            - p0020: 'XVI. The Phanariots.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (27)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - adam: adam (p0073, p0074, p0076, p0080, p0092, p0093…); adâm (p0073)
+            - agapia: agàpia (p0016, p0078, p0084, p0085, p0088, p0090…); agâpia (p0089, p0097)
+            - arfundarah: arfundarah (p0139, p0280); arfundàrah (p0146)
+            - arnaota: arnaota (p0344); arnäota (p0267, p0302)
+            - buzeu: buzeu (p0334); buzëu (p0193)
+            - cantacuzene: cantacuzène (p0020, p0120, p0121, p0183, p0214, p0222…); cantaçuzène (p0148)
+            - ceres: ceres (p0037); cerés (p0015, p0023, p0025)
+            - coltea: coltea (p0182); cöltea (p0183)
+            - dulces: dulces (p0095); dulcés (p0079, p0112, p0116, p0136, p0155, p0197…)
+            - economa: economa (p0019, p0293); ecònoma (p0079, p0091, p0094, p0298, p0302)
+            - elena: elena (p0267); elèna (p0268); eléna (p0358)
+            - folticeni: folticeni (p0016, p0107); folticèni (p0122)
+            - hangu: hangū (p0157, p0159, p0169); hangŭ (p0017, p0153, p0169)
+            - horezu: horezu (p0297); horèzu (p0288, p0291); horézu (p0019, p0293, p0294, p0295, p0296, p0297…)
+            - hotel: hotel (p0017, p0132, p0152, p0175, p0179, p0181…); hôtel (p0181, p0189, p0194, p0219, p0222, p0223…)
+            - maica: maica (p0091); maïca (p0016, p0019, p0073, p0077, p0078, p0079…)
+            - manoli: manoli (p0018, p0203, p0211, p0217); manôli (p0070, p0071, p0072)
+            - melisse: mèlisse (p0142); mélisse (p0147)
+            - namoeshti: namoeshti (p0284); namoështi (p0019, p0263, p0270, p0273, p0280, p0281); namöeshti (p0271, p0272)
+            - negoe: negoë (p0018, p0203); negöe (p0020, p0211, p0212, p0213, p0214, p0216…)
+            - pelesch: pelesch (p0018, p0220, p0222, p0224, p0225, p0226…); pelèsch (p0227)
+            - roman: roman (p0014, p0019, p0034, p0036, p0042, p0055…); romàn (p0327); romān (p0175, p0176)
+            - secu: secu (p0355, p0370); sécu (p0017, p0138, p0139, p0140, p0141, p0142…)
+            - seibenburgen: seibenburgen (p0231); seïbenburgen (p0235)
+            - sinaia: sinaia (p0221); sinaïa (p0008, p0013, p0018, p0220, p0221, p0222…)
+            - valcei: valcei (p0213); valceï (p0267, p0286, p0293, p0344); valcëi (p0263)
+            - voivode: voivode (p0155); voïvode (p0034, p0087, p0090, p0094, p0183, p0212…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0041: “unset” — “sunset” is common (620; a letter dropped or transposed?)
+            - p0131: “spangle” — “spangled” is common (44; a letter dropped or transposed?)
+            - p0280: “toc” — “toe” is common (113)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Mrs. Walker, an English writer and artist, describes tr…
+            - book.json summary: …begins at Galatz on the Danube, with a winter there and a chapter on Romania…
+            - book.json summary: …history, the Phanariot princes, slavery and serfdom, and the mon…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: untrodden-paths-roumania-walker v1 — 0 to fix, 2 waived; to look at: hyphen-joins 6, contents 16, accents 27, rare-forms 3, serial-commas 3 — tools@ee938a19 2026-11-29

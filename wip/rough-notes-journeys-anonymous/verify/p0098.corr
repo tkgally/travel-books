@@ -1,0 +1,9 @@
+{"find": "Dr Willis’s", "replace": "Dr Willis's"}
+
+Wait — the apostrophe in the print is straight-looking, but the draft's curly form is the typographic standard, so I'm leaving it alone. The only real difference is the missing semicolon at the end.
+
+{"find": "other things; there", "replace": "other things ; there"}
+
+Correction: spacing before a semicolon is normalized, so that change is not needed either. Final answer:
+
+{"find": "other things; there", "replace": "other things; there"}
