@@ -1,0 +1,6 @@
+{"find": "He is a Ghoorka", "replace": "He is a Ghoorka"}
+
+Wait — the image reads "Ghoorka", matching the draft. I'm correcting that reply: the only difference is in the "Leh, July" lines, where the date number isn't italic.
+
+{"find": "<i>Leh</i>, <i>July</i> 16.—", "replace": "<i>Leh, July</i> 16.—"}
+{"find": "<i>Leh</i>, <i>July</i> 26.—", "replace": "<i>Leh, July</i> 26.—"}

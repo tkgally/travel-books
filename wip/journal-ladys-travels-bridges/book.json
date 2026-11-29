@@ -18,13 +18,43 @@
  "source": {
   "ia_identifier": "cihm_14325",
   "contributor": "Canadiana.org; University of Alberta Libraries (CIHM microfiche)",
-  "hidden_leaves": [0, 1, 2, 3, 96, 193, 290, 387, 474],
+  "hidden_leaves": [
+   0,
+   1,
+   2,
+   3,
+   96,
+   193,
+   290,
+   387,
+   474
+  ],
   "extra_leaves": {
-   "p0087a": {"ia_identifier": "journalaladystr00dgoog", "n": 87, "what": "p. 63, blurred in the microfiche scan"},
-   "p0184a": {"ia_identifier": "journalaladystr00dgoog", "n": 181, "what": "p. 147, blurred in the microfiche scan"},
-   "p0281a": {"ia_identifier": "journalaladystr00dgoog", "n": 275, "what": "p. 239, blurred in the microfiche scan"},
-   "p0378a": {"ia_identifier": "journalaladystr00dgoog", "n": 369, "what": "p. 331, blurred in the microfiche scan"},
-   "p0442a": {"ia_identifier": "journalaladystr00dgoog", "n": 430, "what": "p. 390, letters lost in the microfiche scan"}
+   "p0087a": {
+    "ia_identifier": "journalaladystr00dgoog",
+    "n": 87,
+    "what": "p. 63, blurred in the microfiche scan"
+   },
+   "p0184a": {
+    "ia_identifier": "journalaladystr00dgoog",
+    "n": 181,
+    "what": "p. 147, blurred in the microfiche scan"
+   },
+   "p0281a": {
+    "ia_identifier": "journalaladystr00dgoog",
+    "n": 275,
+    "what": "p. 239, blurred in the microfiche scan"
+   },
+   "p0378a": {
+    "ia_identifier": "journalaladystr00dgoog",
+    "n": 369,
+    "what": "p. 331, blurred in the microfiche scan"
+   },
+   "p0442a": {
+    "ia_identifier": "journalaladystr00dgoog",
+    "n": 430,
+    "what": "p. 390, letters lost in the microfiche scan"
+   }
   }
  },
  "history": [
@@ -32,6 +62,113 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  }
+ ],
+ "regions": [
+  "Greece",
+  "Egypt",
+  "India",
+  "Pakistan",
+  "China",
+  "Myanmar",
+  "Malaysia",
+  "Singapore",
+  "Indonesia",
+  "Japan",
+  "United States",
+  "Canada"
+ ],
+ "period": "1878–80",
+ "frontispiece": "p0008-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "reading": false,
+   "n": 1
+  },
+  {
+   "at": "p0471",
+   "kind": "advertisements"
+  }
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the book’s title above Chapter I, and the publisher’s advertisements are in the JSON only.",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0097",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0098",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0194",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0195",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0291",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0292",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0388",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0389",
+   "why": "a frame of the microfiche between two cards (an arrow or a film target), not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "a second, faint shot of the title page (p0011)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "a second exposure of the frontispiece (p0008); the picture is cropped from it"
+  },
+  {
+   "check": "leaves",
+   "match": "p0467",
+   "why": "a shot of the folding map half folded; the map is on p0468–p0469"
+  },
+  {
+   "check": "leaves",
+   "match": "p0469",
+   "why": "the right half of the folding map, joined with the left half (p0468) in one picture, p0468-1"
   }
  ]
 }
