@@ -1891,6 +1891,32 @@ class OmittedEdges(unittest.TestCase):
         pages[1] = ("p0023", "[[page ?]]\n\n# A Title.\n\n[[image: a band of leaves]]\n\n# Chapter I.\n\nText.\n")
         self.assertEqual(preflight.check_omitted_edges(pages, divs, {"p0023-1"}), [])
 
+    def test_plate_leaf_inside_left_out_list_listed(self):
+        # *Wanderings in a Wild Country* (2026-11-29), *Clark* and *Whittingham* before it: a folding map bound after
+        # the list of illustrations falls into that division and is in no edition; only the rendered looks saw it.
+        divs = [{"at": "p0009", "kind": "titlepage"}, {"at": "p0016", "kind": "illustrations"}]
+        pages = [("p0009", "[[page ?]]\n\n[[center]] A Title\n"),
+                 ("p0016", "[[page ?]]\n# List of Illustrations.\n\nA Hut <pref>9</pref>\n"),
+                 ("p0019", "[[page ?]]\n\n[[image: folding map of an island]]\n"),
+                 ("p0021", "[[page 1]]\n\n# Chapter I.\n\n[[image: a canoe]]\n[[caption]] A Canoe.\n\nText.\n")]
+        items = preflight.check_omitted_edges(pages, divs)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0019"])
+        # a reading division of its own, or the frontispiece list, brings it in: not listed
+        self.assertEqual(preflight.check_omitted_edges(pages, divs + [{"at": "p0019", "kind": "front", "title": "Map", "reading": True}]), [])
+        self.assertEqual(preflight.check_omitted_edges(pages, divs, frontispiece=["p0019-1"]), [])
+        # a picture printed on a later page of the list, among its entries, is the known case (said in
+        # omitted_from_reading: *Present-Day Japan*): not listed
+        pages[2] = ("p0019", "[[page xii]]\nA Castle <pref>305</pref>\n\n[[image: a helmet]]\n[[caption]] A Helmet.\n")
+        self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
+        # a picture alone on a leaf of the advertisements or the index (a back cover, an ornament) is not listed
+        tail = [{"at": "p0009", "kind": "titlepage"}, {"at": "p0300", "kind": "advertisements"}]
+        self.assertEqual(preflight.check_omitted_edges([("p0009", "[[page ?]]\n[[center]] A Title\n"),
+            ("p0300", "[[page ?]]\n# List of Books.\n\nA book.\n"), ("p0310", "[[page ?]]\n[[image: back cover]]\n")], tail), [])
+        # a picture printed on the list's own page is the known case (said in omitted_from_reading): not listed
+        pages[1] = ("p0016", "[[page ?]]\n# List of Illustrations.\n\n[[image: a band]]\n\nA Hut <pref>9</pref>\n")
+        pages[2] = ("p0019", "[[page ?]]\n[[blank]]\n")
+        self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
+
     def test_picture_in_front_matter_before_title_page_not_listed(self):
         # a frontispiece or a picture on a half-title before the title page is the usual case: not listed
         divs = [{"at": "p0005", "kind": "front"}, {"at": "p0009", "kind": "titlepage"}]

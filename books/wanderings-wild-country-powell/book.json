@@ -1,0 +1,137 @@
+{
+ "id": "wanderings-wild-country-powell",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Wanderings in a Wild Country",
+ "subtitle": "Or, Three Years amongst the Cannibals of New Britain",
+ "short_title": "Wanderings in a Wild Country",
+ "authors": [
+  {
+   "name": "Wilfred Powell",
+   "sort": "Powell, Wilfred"
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston, Searle, & Rivington",
+ "year": 1883,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "wanderingsinwild00powe",
+  "contributor": "University of Pittsburgh Library System",
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   348,
+   349,
+   351,
+   352,
+   353,
+   354,
+   355
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "regions": [
+  "Papua New Guinea",
+  "Australia"
+ ],
+ "period": "1878–79",
+ "frontispiece": "p0006-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0101",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Kininigunun—Build a house—Tor-Rarrabay—Native battle—Cruelty of women—Marriages—Mode of carrying infants—Start for Mount Beautemps Beaupré—Peculiarities of country—Horrible affair at Nucgunigu—The talking man and butcher—Tor-Rarrabay wishes to return—He decamps in the night—My cogitations—Pig-catching—My loneliness—Want of water—Refreshing sleep—Buy cocoa-nuts from women—Return to Kininigunun—Tor-Rarrabay’s astonishment at my return, and excuse for leaving me."
+  },
+  {
+   "at": "p0275",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0275",
+   "kind": "appendix",
+   "n": 2
+  },
+  {
+   "at": "p0279",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0309",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0313",
+   "kind": "advertisements"
+  }
+ ],
+ "omitted_from_reading": "The cover, the printed contents, the list of illustrations, the book’s title above Chapter I, and the publisher’s catalogue at the end are in the JSON only.",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0018",
+   "why": "a second shot of the list of illustrations (p0016)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0020",
+   "why": "a second shot of the folding map (p0019), half folded"
+  }
+ ],
+ "keep_hyphens": [
+  "p0231",
+  "p0266"
+ ],
+ "summary": "An account by Wilfred Powell, a British sailor and trader, of his years in the late 1870s in New Britain and the Duke of York Islands, now part of Papua New Guinea. He sails his ketch from Sydney by the coast of New Guinea, settles at Kininigunun, and describes the villages, trade, food, fishing, weapons, music, medicine, beliefs, and the secret society of the Duk-duk. He goes with the missionary George Brown to Spacious Bay and tells of the fighting that followed the killing of mission teachers in 1878. The last chapters follow a cruise along the north coast to Open Bay and beyond, which ends when his vessel is wrecked on a reef and stripped by the people. An appendix of notes on New Ireland and New Britain and a vocabulary close the book. It has many engravings from the author’s sketches and a folding map.",
+ "notes_on_text": [
+  "The vocabulary prints two words in one cell on two lines joined by a brace; here they are separated by a slash.",
+  "The publisher’s catalogue bound at the end (32 pages) is in the JSON only."
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
