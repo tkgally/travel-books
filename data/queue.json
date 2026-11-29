@@ -2882,11 +2882,13 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 205,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent). pg_catalog.csv (full): nothing by him (only the 1896 memoir of him, #71860, and Trotter #79468). Online Books Page: none. Wikisource and Faded Page: web searches only, nothing (Wikisource API rate-limited). Exact-sentence search: nothing. Qatar National Library has page images, which do not count. Reprints: Forgotten Books 2018 (print on demand) only; a Murray ‘new edition’ of 1861 exists. Not checked: WorldCat, a Wikisource title search. 2026-11-29 (session, before starting): pg_catalog.csv: only the 1896 memoir of him; web search: catalogue records, a Forgotten Books reprint, the QNL scan; no reading text, no real reprint.",
    "note": "NYPL Google scan, 600 ppi, bilevel but clear, jp2.zip. Use this copy: westernbarbaryi00haygoog is bound with Eastlake's Letters from the Shores of the Baltic. vi + 177 pp., 14 chapters, the last an appendix on the murdered traveller John Davidson. No plates; p. 177 is a ‘Moorish Ode’ in music notation, to be cropped as an image. A ride from Tangier toward Laraiche in search of a barb for Queen Victoria: boar and lion hunts, a visit to a harem, locusts, and long tales told by his Arab companions. Footnotes at the page foot. Google watermark on every page.",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 290,
