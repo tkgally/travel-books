@@ -532,6 +532,17 @@ def _compile_pages(cfg, pages, images=None):
                    for b in d["blocks"]) and d["kind"] == "chapter":
             d["kind"] = "part" if cfg.get("auto_parts", True) else d["kind"]
 
+    # a division with a heading, a subtitle and only an epigraph (verse or a quotation) before a chapter is a part
+    # title too (*The Burden of the Balkans*, 2026-11-29: "# Part I", its subtitle and a verse; the contents were flat)
+    if cfg.get("auto_parts", True):
+        for i, d in enumerate(divs[:-1]):
+            body = [b for b in d["blocks"] if b["type"] in ("paragraph", "quote", "verse", "table", "image")
+                    and b.get("role") != "subtitle"]
+            if (d["kind"] == "chapter" and divs[i + 1]["kind"] == "chapter" and body
+                    and all(b["type"] in ("verse", "quote") for b in body)
+                    and any(b.get("role") == "subtitle" for b in d["blocks"])):
+                d["kind"] = "part"
+
     # frontispiece (book.json "frontispiece": "p0010-1"): the image is moved from the front matter to the start of
     # the first reading division, so the reading editions show it (style.md, "What goes where")
     # A list (one per volume of a work in several volumes): each goes to the first reading division after it.
