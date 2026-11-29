@@ -1,0 +1,84 @@
+{
+ "id": "burden-of-balkans-durham",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "The Burden of the Balkans",
+ "short_title": "The Burden of the Balkans",
+ "authors": [
+  {
+   "name": "M. Edith Durham",
+   "sort": "Durham, M. Edith"
+  }
+ ],
+ "place": "London",
+ "publisher": "Edward Arnold",
+ "year": 1905,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "burdenbalkans00durhgoog",
+  "contributor": "New York Public Library (Google)",
+  "extra_leaves": {
+   "p0074a": {
+    "ia_identifier": "burdenofbalkans0000medu",
+    "n": 72,
+    "what": "printed p. 54, missing from the scan: its text taken from the Nelson reissue (pp. 71–72 of that edition, IA pages n72–n73), the two parts joined in one image"
+   }
+  }
+ },
+ "regions": [
+  "North Macedonia",
+  "Albania",
+  "Montenegro"
+ ],
+ "period": "1903–04",
+ "summary": "An account by the English artist and traveller M. Edith Durham of the peoples of the Balkans and of her travels in Macedonia and Albania in 1903 and 1904. Part I is a history of the peoples of the peninsula, Bulgars, Serbs, Greeks, and Albanians, and of their quarrels under Turkish rule. Part II describes her months with the British relief work in Macedonia after the rising of 1903, at Resna, on the shores of Lake Presba, and at Ochrida. Part III opens with a chapter on the Albanians and follows her journeys on horseback from Monastir to Tepelen, from Tepelen by Berat to Elbasan, from Elbasan to Skodra, and into the Mirdita. The book has her own drawings, a portrait of her as the frontispiece, and a map of her route.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "contents"
+  },
+  {
+   "at": "p0018",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0370",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0379",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0385",
+   "kind": "advertisements"
+  }
+ ],
+ "notes_on_text": [
+  "Printed page 54 is missing from the only scan of this edition. Its text is taken from the Nelson reissue of the book (pp. 71–72 of that edition), and the plate that faced it (“Djoka Vutchotich of Gusinje”) is left out.",
+  "On printed page 250 the first letters of many lines are smeared in the scan; they were read from the Nelson reissue.",
+  "Pages 165, 228, and 229 were first read by machine OCR (tesseract) and corrected by a model against the scan, because the model would not transcribe them directly; they were then checked like the others."
+ ],
+ "frontispiece": "p0009-1",
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only.",
+ "keep_hyphens": [
+  "p0130",
+  "p0302"
+ ]
+}

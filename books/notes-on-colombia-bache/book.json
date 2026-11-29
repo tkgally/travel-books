@@ -1,0 +1,96 @@
+{
+ "id": "notes-on-colombia-bache",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Notes on Colombia",
+ "subtitle": "Taken in the Years 1822–3. With an Itinerary of the Route from Caracas to Bogotá; and an Appendix",
+ "short_title": "Notes on Colombia",
+ "authors": [
+  {
+   "name": "An Officer of the United States’ Army [Richard Bache]",
+   "sort": "Bache, Richard"
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "H. C. Carey & I. Lea",
+ "year": 1827,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "notesoncolombiat00bach",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   13,
+   218,
+   219,
+   335,
+   336,
+   337
+  ]
+ },
+ "regions": [
+  "Venezuela",
+  "Colombia"
+ ],
+ "period": "1822–23",
+ "summary": "A journal of a journey through what are now Venezuela and Colombia, kept by a young American army officer, Richard Bache, who went out in 1822 with a party led by a United States citizen honoured by the Colombian congress, hoping for military employment that the end of the war made unnecessary. He sailed from New York in October 1822 to La Guayra, stayed some weeks in and around Caracas, and rode by Valencia, Barquisimeto, Truxillo, Mérida, and Cúcuta over the Andes to Bogotá; from there he went down the Magdalena river to Carthagena. Besides the dated entries there are chapters on the history and divisions of Colombia, its towns, churches, and houses, and the society of Caracas and Bogotá; itineraries of the two routes; and appendices on customs duties, the exports of La Guayra in 1823, and prices. The book has a folding map of Colombia.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0305",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0325",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0326",
+   "kind": "appendix"
+  }
+ ],
+ "notes_on_text": [
+  "The book’s two folding plates, a plan and elevation of a town house (facing p. 106) and a plan of Bogotá with its key (facing p. 222), are left out: the only scan of the book shows them only in part. The folding map of Colombia is shown whole.",
+  "Appendix B, a table printed sideways across the page, is set upright."
+ ],
+ "frontispiece": "p0012-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The half-title and the printed contents are in the JSON only.",
+ "keep_hyphens": [
+  "p0292"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}

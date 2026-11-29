@@ -122,6 +122,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Pen sketches with hand-lettered titles: the draft put the title in the `[[image:]]` description, not a `[[caption]]`, and the crop left it out, so the title was in no edition (*To the Golden East*, 9 of 32 sketches, 2026-11-29: caught by the rendered look). Ask the crop subagent whether each title is inside the crop, and give every titled picture a `[[caption]]`; preflight `image-titles` lists such pictures (since the review after 140 books).
 - A plate with two or three pictures and one printed caption: the draft made one `[[image:]]` for all of them and typed a title shared by two captioned pictures as a `[[center]]` line (preflight `conservation`, captions, caught it). One `[[image:]]` per crop; a shared title joins the last caption after a full stop (*The Newest Way Round the World*, 2026-11-29).
 - A small figure drawn inside a line of text (a zigzag in “by a sharp ⁄ the engine”, *Along the Andes* p. 63): the markup has no inline picture, and the draft's `[[image:]]` mid-sentence shows as markup (preflight `stray-markup`). Split the paragraph there with `[[cont]]`, let `move_pictures.py` put the picture after the paragraph, and say so in `notes_on_text`; check that the paragraph after a picture that ends a sentence with “thus:—” keeps its `[[cont]]` (caught by the rendered look).
+- Leaves IA hides that are second shots of text pages (*Notes on Colombia* p0218–p0219, pp. 198–199 again) are drafted when `--pages` spans them: delete their page files (preflight `folios` shows the repeat) or leave them out of `--pages`.
 - Tissue guards shot as extra leaves: IA usually hides them; copy `hidden_leaves` from `leaves.json` into `book.json` `source` before preflight instead of waiving each leaf (*Along the Andes*: 50).
 - Set `frontispiece` in book.json, with or without a caption (preflight follows moved images since 2026-11-19).
 - A plate with a label or sub-captions on separate lines: one `[[caption]]`, parts separated by full stops; several
@@ -247,6 +248,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 
 ## Trigger: appendices, documents, quoted articles
+- A table running over several pages with its column heads printed again at each page top: drop the repeated head row and start the next page's rows with `[[cont]]`, or the editions show one table per page with different widths (*Notes on Colombia*, departments, caught by the rendered look).
 
 - Each appendix as `## I. Title` in one Appendix division: `[[subtitle]]` after `##` renders as a plain paragraph.
 - Drafts type running heads ("APPENDIX.") as `#` headings on every page: list all `#` lines and delete them.
