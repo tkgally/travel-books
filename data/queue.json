@@ -3061,11 +3061,12 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company",
    "images": 274,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue; Online Books Page only HathiTrust page images (US only); Wikisource no hit; Faded Page and Darwin Online nothing found by web search; exact-sentence search (La Verna inn passage) no text; no reprint found. NOT checked: WorldCat; Faded Page's own search.",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue; Online Books Page only HathiTrust page images (US only); Wikisource no hit; Faded Page and Darwin Online nothing found by web search; exact-sentence search (La Verna inn passage) no text; no reprint found. NOT checked: WorldCat; Faded Page's own search. 2026-11-29 (session, before starting): vetted the same day; scan check good (all 15 illustrations, folios and running heads followed through).",
    "note": "Library of Congress copyright-deposit scan, 274 leaves, colour. 15 illustrations: frontispiece (Olympia) and, at each of the 7 chapter openings, a photo plate (counted in the pagination, often sideways) and a round head-piece photo. IA's page-number file is wrong for leaves 15–17. Seven first-person travel pieces by an American couple: Sicily in spring before the 1908 earthquake, Athens to Corfu by Olympia, the Casentino and La Verna, the Bergamasque Alps, the Alfieri centenary at Asti, Sabbioneta, a Tuscan farm.",
-   "order": 299
+   "order": 299,
+   "started": "2026-11-29"
   },
   {
    "ia": "leavesfromjourna00bige",
