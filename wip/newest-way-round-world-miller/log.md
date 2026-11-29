@@ -4,7 +4,7 @@ IA: newestwayroundwo00mill (Library of Congress, 400 ppi colour; 520 leaves, p00
 Eligibility: re-checked 2026-11-29: PG catalogue (pglaf mirror): nothing by her; web search: no text, no reprint (queue row). JATSI 217.
 
 ## Status
-Stage (a) done; draft (Opus, leaves 3–8 and 11–514) running.
+Stage (b): pages made, structure done; spot-read (Opus subagent) running; then preflight, audit, rendered look.
 
 ## Page map
 p0000 colour card · p0001 cover (title readable; 全球最新法 in the cover design) · p0002 LoC label · p0003 an uncaptioned photograph (the author?) before the half-title, not in the list of illustrations · p0004 blank · p0005 half-title · p0006–p0007 blank · p0008 frontispiece “The Autocrat of All the Russias” · p0009–p0010 tissue guard (hidden by IA; not drafted) · p0011 title (iii) · p0012 verso (copyright 1908; LoC stamp) · p0013 dedication (v) · p0014 blank · p0015 contents (vii) · p0016–p0018 list of illustrations (viii–x) · p0019–p0020 publishers' foreword (xi–xii) · part titles (each with a blank verso, paginated): p0021 Russia and Siberia (13), p0101 Korea and China (67), p0195 Siam and Singapore (135), p0223 Java (151), p0295 French Indo-China (209), p0341 Japan (245), p0425 America (311) · text to p0514 (p. 368, “The End”) · p0515–p0517 blank · p0518 back cover · p0519 colour card. No index, no advertisements.
@@ -15,10 +15,18 @@ Type: drop capitals and small capitals at chapter openings; verse “Hawaii Nei�
 Scan check: all 13 sheets, 11 leaves at full size, folios by OCR (Opus subagent, 2026-11-29); cover, frontispiece, title, the first part title and Chapter I opened by the session: good.
 
 ## Decisions
+- Chapter openings: full capitals as printed (the judge kept the draft's 20; five more listed by preflight `openings` for the spot-read).
+- Plates with one caption for two or three pictures: each picture its own `[[image:]]` (p0207, p0383); p0395's (a)/(b) captions split between their pictures; a title shared by two pictures (p0031, p0041, p0457, p0461) joined to the second caption after a full stop.
+- p0003 (a photograph before the half-title, not in the list of illustrations) and p0011's publisher's device cropped by the session; the device is an ornament.
+- Title page retyped line by line by the session; head-title above Chapter One `front` (n 1); seven part titles nest the chapters.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 510 (leaves 3–8, 11–514) | 32.70 | no refusals, no 〓 |
+| Corrections | 2026-11-29 | Sonnet | 510 | 16.44 | 27 changes |
+| Judge | 2026-11-29 | Opus | 22 spots | 0.96 | draft 21, verified 1 |
+| Crops | 2026-11-29 | Opus subagent | 70 leaves | — | 97 pictures and the cover |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
