@@ -143,6 +143,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   (UC copy) that IA's own page numbers did not show; another library's scan supplied them page by page.
 
 ## Trigger: a carelessly printed book
+- *Round the World in 1870* (2026-11-29, about 30 printed misprints): two spot-readers at once, one on `tess_compare.py`'s list and one on everything else, each told to edit only its own items, finished in ten minutes; they overlapped on two pages and differed once (p0416), so grep for a doubled `[[corr` and crop any page both touched.
 - A copy whose owner inked in the errata: the corrections pass typed the ink, not the print (*Round the World*, p0308, p0337, 2026-11-28; the spot-read undid it). Name the inked pages in the scan check and give them to the spot-read; the errata go in as `[[corr]]`.
   Applying the errata showed 23 more places where draft, corrections pass and judge had typed the owner's ink (“Dual” for printed “Duel”, “in olden” for “iden”, “pots” for “peats”): in an inked copy, apply the errata early, with each entry's printed word checked on a crop, and treat every errata word already “right” in the file as a misreading.
 

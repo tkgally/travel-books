@@ -2724,11 +2724,13 @@
    "place": "London",
    "publisher": "Henry S. King",
    "images": 442,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "JATSI 33. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; only a Palala Press print-on-demand copy; first-person narrative from his journal, Japan chs. XIV–XVIII (pp. 160–230, about 17%). 2026-11-29 (session, before starting): pg_catalog.csv nothing; web search: a scan PDF at the Tamil Digital Library and the IA scan only; no reading text, no reprint.",
    "note": "Cornell scan (Kirtas, 300 ppi), clean. Four of five maps present (Part of Japan n162, California n252, Yo-semite Valley n274, Rio de la Plata n350); the frontispiece world map is missing in every IA scan (also the two Google scans and dli.ministry.05800): say so in notes_on_text. Wry present-tense voice; a 13-month tour of 1870–71. Romanizations Osaca, Hakoni, Fusi-yama as printed.",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 281,
