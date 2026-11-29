@@ -56,9 +56,8 @@
             - p0150: “waite” — “waited” is common (515; a letter dropped or transposed?)
             - p0198: “alway” — “always” is common (5156; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …with letters from missionaries, an account of the Wilmina Girls’ School in Osaka and of the home life of …
-            - book.json notes_on_text: … pictures of the printed pages, with their English and romanized text typed…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -72,4 +71,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: life-in-japan-gardner v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 1, caption-tail 5, accents 9, rare-forms 6, serial-commas 2, image-titles 5 — tools@51437129 2026-11-29
+preflight PASS: life-in-japan-gardner v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 1, caption-tail 5, accents 9, rare-forms 6, serial-commas 1, image-titles 5 — tools@9db3a7b9 2026-11-29

@@ -4,7 +4,7 @@ IA: lifeinjapanassee00gard_0 (Princeton Theological Seminary, 500 ppi, 216 leave
 Eligibility (JATSI: only a good scan required): re-checked 2026-11-29 with the queue row's vetting of 2026-11-27 (no text elsewhere, a 2023 print-on-demand reprint only); rule 4 partly met (about a third first-person narrative; the rest description of Japan and a history of the Cumberland Presbyterian mission).
 
 ## Status
-Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache done (17 parts). Drafted leaves 1-214. Published v1 2026-11-29.
+Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache done (17 parts). Drafted leaves 1-214. Published v2 2026-11-29 (the Japanese text of pp. 83–86).
 
 ## Page map (scan check, Opus subagent)
 p0000, p0215 IA cards (hidden) · p0001 cover · p0002 bookplate · p0003–p0007 blanks · p0008 frontispiece “Yokohama, near the Bay” (sideways) · p0009 half-title · p0011 title · p0012 copyright · p0013 contents (v) · p0014–p0016 list of illustrations · p0018 route map (sideways) · p0019 Introduction p. 1 · p0028 p. 10 · p0029 blank back of the folding map · p0030 folding map “Japan” · p0031 p. 11 (leaf = page + 20 from here) · p0123 p. 103 blank · p0207 p. 187, end · p0208–p0214 blanks, date-due slip, back cover. No preface, appendix, index or advertisements.
@@ -39,5 +39,6 @@ Scan check, crops (183 in two batches), two spot-reads, rendered look: Opus suba
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-29 | PASS (see preflight.txt) | 30/30, 0 real | first publication |
+| 2 | 2026-11-29 | PASS tools@9db3a7b9 | as v1 (text unchanged except the Japanese added) | Tom: “Yes, please type the Japanese.” The Japanese of pp. 83–86 typed after the pictures by an Opus subagent from the full-size scan (8 + 5 lines, the prayer of about 200 characters, a heading and six stanzas), checked character by character by a Sonnet subagent: three doubtful glyphs in the hymn, all variant kana settled by the printed romanization or by the session on a crop (エ, not ヱ). Furigana and the words under the music not typed; old kana shapes and variant kana as standard kana (`notes_on_text`). |
 
 ## Known issues
