@@ -1,0 +1,3 @@
+Differences: "Galatz" is printed "Galatz" in the text, but the draft's image line says Galatz too, so that matches. "Funereal Customs." is printed as a small-caps heading without a period, and the draft adds a period. The text reads "I looked down" and "they are now preparing", and both match.
+
+{"find": "## Funereal Customs.", "replace": "## Funereal Customs"}

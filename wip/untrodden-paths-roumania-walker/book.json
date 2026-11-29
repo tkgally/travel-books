@@ -1,0 +1,80 @@
+{
+ "id": "untrodden-paths-roumania-walker",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Untrodden Paths in Roumania",
+ "short_title": "Untrodden Paths in Roumania",
+ "authors": [
+  {
+   "name": "Mrs. Walker",
+   "sort": "Walker, Mary Adelaide"
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1888,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "untroddenpathsin00walk_0",
+  "contributor": "Getty Research Institute",
+  "hidden_leaves": [
+   0,
+   381
+  ]
+ },
+ "regions": [
+  "Romania"
+ ],
+ "period": "1880s",
+ "subjects": [
+  "Monasteries",
+  "Folk songs, Romanian"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "the Getty Research Institute's digitization leaf, not part of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "a blank page (the verso of the Getty leaf in the scan's sequence); not transcribed"
+  }
+ ]
+}

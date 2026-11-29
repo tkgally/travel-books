@@ -1,0 +1,205 @@
+# tess_compare: 367 pages; 181 word items; 20 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 38 against the book's 61 (0.62): small type typed as body text?
+p0016: pitch 39 against the book's 61 (0.64): small type typed as body text?
+p0017: pitch 39 against the book's 61 (0.64): small type typed as body text?
+p0018: pitch 39 against the book's 61 (0.64): small type typed as body text?
+p0019: pitch 39 against the book's 61 (0.64): small type typed as body text?
+p0020: pitch 39 against the book's 61 (0.64): small type typed as body text?
+p0023: pitch 43 against the book's 61 (0.70): small type typed as body text?
+p0084: pitch 44 against the book's 61 (0.72): small type typed as body text?
+p0179: pitch 43 against the book's 61 (0.70): small type typed as body text?
+p0220: pitch 43 against the book's 61 (0.70): small type typed as body text?
+p0263: pitch 48 against the book's 61 (0.79): small type typed as body text?
+p0293: pitch 49 against the book's 61 (0.80): small type typed as body text?
+p0313: pitch 38 against the book's 61 (0.62): small type typed as body text?
+p0350: pitch 43 against the book's 61 (0.70): small type typed as body text?
+p0366: pitch 43 against the book's 61 (0.70): small type typed as body text?
+p0040: 9 lines set closer from y 748 (gap under 0.96 of the book's 61): small type typed as body text?
+p0053: 6 lines set closer from y 606 (gap under 0.96 of the book's 61): small type typed as body text?
+p0073: 7 lines set closer from y 972 (gap under 0.96 of the book's 61): small type typed as body text?
+p0153: 10 lines set closer from y 645 (gap under 0.96 of the book's 61): small type typed as body text?
+p0203: 9 lines set closer from y 676 (gap under 0.96 of the book's 61): small type typed as body text?
+## Words
+p0009: print?   file “ROUMANIA”, tesseract “ROUMANTA”
+p0013: print?   file “Eastern”, tesseract “Hastern”
+p0014: print?   file “language”, tesseract “laneuage”
+p0015: print?   file “Galatz”, tesseract “Gavarz.”
+p0015: print?   file “Winter”, tesseract “Wryter”
+p0015: print?   file “Danube”, tesseract “DANvusE.”
+p0016: print?   file “and”, tesseract “anp”
+p0016: print?   file “Popular”, tesseract “Popunar”
+p0016: print?   file “Roumania”, tesseract “Roumantra.”
+p0016: print?   file “Agàpia”, tesseract “AGAPIA”
+p0016: print?   file “Maïca”, tesseract “Maica”
+p0016: print?   file “and”, tesseract “anp”
+p0018: print?   file “Barbaric”, tesseract “Barbarie”
+p0018: print?   file “perfumed”, tesseract “perfuined”
+p0018: print?   file “Transylvania”, tesseract “Transyivania).”
+p0019: print?   file “Bistritza”, tesseract “Bistrirza.”
+p0019: print?   file “Roumanian”, tesseract “Roumantan”
+p0024: print?   file “great”, tesseract “ereat”
+p0024: print?   file “Galatz”, tesseract “Galata”
+p0026: print?   file “engaged”, tesseract “eneaged”
+p0029: print?   file “carried”, tesseract “earried.”
+p0032: print?   file “tendency”, tesseract “tendeney”
+p0032: print?   file “adverse”, tesseract “adyerse”
+p0034: print?   file “grace”, tesseract “erace”
+p0038: print?   file “aquatic”, tesseract “aquatie”
+p0039: print?   file “observation”, tesseract “cbservation.”
+p0045: print?   file “Baptism”, tesseract “Baptisin”
+p0045: print?   file “cross”, tesseract “eross”
+p0050: print?   file “struggle”, tesseract “strugele”
+p0052: print?   file “great”, tesseract “ereat”
+p0052: print?   file “sign”, tesseract “sien”
+p0052: print?   file “grave”, tesseract “graye.”
+p0062: print?   file “graceful”, tesseract “eraceful”
+p0063: print?   file “offering”, tesseract “offermg”
+p0066: print?   file “cry”, tesseract “ery,”
+p0066: print?   file “thou”, tesseract “theu”
+p0066: print?   file “starts”, tesseract “staris,”
+p0068: print?   file “cry”, tesseract “ery”
+p0071: print?   file “creeping”, tesseract “ereeping”
+p0072: print?   file “water”, tesseract “vater,”
+p0074: print?   file “amongst”, tesseract “amonest”
+p0076: print?   file “and”, tesseract “aud”
+p0077: print?   file “called”, tesseract “ealled”
+p0077: print?   file “Maïca”, tesseract “Maica”
+p0078: print?   file “Maïca”, tesseract “Maica”
+p0078: print?   file “Agàpia”, tesseract “Agapia.”
+p0079: print?   file “Maïca”, tesseract “Maica”
+p0080: print?   file “Maïca”, tesseract “Maica”
+p0082: print?   file “sufficiently”, tesseract “sufliciently”
+p0084: print?   file “Agàpia”, tesseract “AGAPIA”
+p0084: print?   file “Agàpia”, tesseract “Agapia”
+p0086: print?   file “baggage”, tesseract “bageage”
+p0086: print?   file “sufficiently”, tesseract “sutliciently”
+p0086: print?   file “great”, tesseract “ereat”
+p0088: print?   file “Roumania”, tesseract “Youmania.”
+p0088: print?   file “Agàpia”, tesseract “Agdpia,”
+p0090: print?   file “balcony”, tesseract “baleony”
+p0090: print?   file “figures”, tesseract “fieures;”
+p0090: print?   file “flight”, tesseract “flicht”
+p0090: print?   file “Agàpia”, tesseract “Agdpia”
+p0091: print?   file “Agàpia”, tesseract “Agapia,”
+p0091: print?   file “Maïca”, tesseract “Maica”
+p0091: print?   file “Maïca”, tesseract “Maica”
+p0091: print?   file “Maïca”, tesseract “Maica”
+p0092: print?   file “Maïca”, tesseract “Maica”
+p0092: print?   file “Agàpia”, tesseract “Agadpia”
+p0092: print?   file “Maïca”, tesseract “Maica”
+p0093: print?   file “Maïca”, tesseract “Maica”
+p0096: print?   file “Maïca”, tesseract “Maica”
+p0098: print?   file “glades”, tesseract “elades,”
+p0098: print?   file “Maïca”, tesseract “Maica”
+p0098: print?   file “Agàpia”, tesseract “Agipia”
+p0100: print?   file “Agàpia”, tesseract “Agapia,”
+p0104: print?   file “Agàpia”, tesseract “Agipia”
+p0106: print?   file “Agàpia”, tesseract “Agdpia”
+p0108: print?   file “length”, tesseract “leneth,”
+p0123: print?   file “scarlet”, tesseract “searlet”
+p0123: print?   file “strong”, tesseract “stroug”
+p0125: print?   file “Agàpia”, tesseract “Agipia,”
+p0126: print?   file “Agàpia”, tesseract “Agipia,”
+p0126: print?   file “Agàpia”, tesseract “Agapia.”
+p0129: print?   file “opposed”, tesseract “cpposed”
+p0129: print?   file “Agàpia”, tesseract “Agapia,”
+p0132: print?   file “table”, tesseract “¢adle”
+p0133: print?   file “Eastern”, tesseract “Hastern”
+p0134: print?   file “little”, tesseract “hittle”
+p0135: print?   file “Agàpia”, tesseract “Agapia”
+p0138: print?   file “Agàpia”, tesseract “Agipia.”
+p0138: print?   file “francs”, tesseract “franes.”
+p0144: print?   file “willing”, tesseract “willmg”
+p0152: print?   file “intending”, tesseract “mtending”
+p0157: print?   file “straggling”, tesseract “strageling”
+p0158: print?   file “the”, tesseract “tbe”
+p0162: print?   file “eggs”, tesseract “eges.”
+p0166: print?   file “falling”, tesseract “fallmg—”
+p0168: print?   file “the”, tesseract “dhe”
+p0168: print?   file “first”, tesseract “jirst”
+p0168: print?   file “struggling”, tesseract “strugeling”
+p0169: print?   file “inspect”, tesseract “imspect”
+p0181: print?   file “Hôtel”, tesseract “Hétel”
+p0181: print?   file “length”, tesseract “lenoth”
+p0184: print?   file “capital”, tesseract “eapital,”
+p0189: print?   file “Hôtel”, tesseract “Hétel”
+p0198: print?   file “foreground”, tesseract “forecround,”
+p0200: print?   file “aggrieved”, tesseract “agorieved”
+p0207: print?   file “Before”, tesseract “efore”
+p0210: print?   file “cracked”, tesseract “eracked”
+p0210: print?   file “Roumania”, tesseract “toumania,”
+p0210: print?   file “famous”, tesseract “fumous”
+p0211: print?   file “place”, tesseract “plaee.”
+p0212: print?   file “Radu”, tesseract “Rada”
+p0215: print?   file “must”, tesseract “musé”
+p0218: print?   file “struggle”, tesseract “strugele”
+p0220: print?   file “Sinaïa”, tesseract “SINATA”
+p0220: print?   file “Sinaïa”, tesseract “Sinaia”
+p0222: print?   file “Sinaïa”, tesseract “Sinaia”
+p0222: print?   file “Sinaïa”, tesseract “Sinaia”
+p0223: print?   file “Sinaïa”, tesseract “Sinaia,”
+p0223: print?   file “Hôtel”, tesseract “Hétel”
+p0223: print?   file “Sinaïa”, tesseract “Sinaia—”
+p0223: print?   file “Sinaïa”, tesseract “Sinaia”
+p0223: print?   file “Roumania”, tesseract “Rouwmania)”
+p0224: print?   file “Sinaïa”, tesseract “Sinaia.”
+p0225: print?   file “Sinaïa”, tesseract “Sinaia,”
+p0228: print?   file “Sinaïa”, tesseract “Sinaia”
+p0229: print?   file “crest”, tesseract “erest”
+p0230: print?   file “Sinaïa”, tesseract “Sinaia,”
+p0232: print?   file “Sinaïa”, tesseract “Sinaia”
+p0243: print?   file “well”, tesseract “weil”
+p0244: print?   file “Eastern”, tesseract “Hastern”
+p0248: print?   file “guidance”, tesseract “euidance”
+p0252: print?   file “Kronstadt”, tesseract “Kyvonstadt”
+p0253: print?   file “Hôtel”, tesseract “Hétel”
+p0257: print?   file “strength”, tesseract “streneth,”
+p0262: print?   file “scenery”, tesseract “seenery”
+p0266: print?   file “understand”, tesseract “anderstand)”
+p0271: print?   file “Maïca”, tesseract “Maica”
+p0276: print?   file “great”, tesseract “ereat”
+p0276: print?   file “never”, tesseract “neyer”
+p0276: print?   file “feeling”, tesseract “fecling”
+p0280: print?   file “Maïca”, tesseract “Maica”
+p0281: print?   file “Maïca”, tesseract “Maica”
+p0282: print?   file “grasp”, tesseract “erasp,”
+p0283: print?   file “Maïca”, tesseract “Maica”
+p0292: print?   file “slight”, tesseract “slght”
+p0294: print?   file “occupant”, tesseract “oceupant”
+p0296: print?   file “Maïca”, tesseract “Maica”
+p0298: print?   file “Maïca”, tesseract “Maica.”
+p0298: print?   file “Maïca”, tesseract “Maica”
+p0298: print?   file “Agàpia”, tesseract “Agapia”
+p0300: print?   file “Maïca”, tesseract “Maica”
+p0300: print?   file “Agàpia”, tesseract “Agapia.”
+p0301: print?   file “length”, tesseract “leneth”
+p0302: print?   file “Maïca”, tesseract “Maica,”
+p0302: print?   file “Maïca”, tesseract “Maica”
+p0303: print?   file “depôt”, tesseract “depét”
+p0304: print?   file “guide”, tesseract “euide,”
+p0307: print?   file “occurs”, tesseract “oceurs”
+p0308: print?   file “strength”, tesseract “streneth”
+p0310: print?   file “guests”, tesseract “ouests”
+p0313: print?   file “Sinaïa”, tesseract “‘Sinaia,’”
+p0321: print?   file “kingdom”, tesseract “kinedom”
+p0325: print?   file “cruelties”, tesseract “eruelties.”
+p0326: print?   file “occasion”, tesseract “oecasion”
+p0328: print?   file “reigned”, tesseract “reioned”
+p0337: print?   file “ornament”, tesseract “omament;”
+p0337: print?   file “Earrings”, tesseract “Harrings.”
+p0339: print?   file “struggle”, tesseract “strugele”
+p0340: print?   file “Voïvode”, tesseract “Votvode”
+p0342: print?   file “public”, tesseract “publie”
+p0343: print?   file “struggles”, tesseract “strugeles”
+p0344: print?   file “good”, tesseract “‘ood”
+p0344: print?   file “reign”, tesseract “reien”
+p0352: misread? file “crowniug”, tesseract “crowning”
+p0356: print?   file “forced”, tesseract “foreed”
+p0358: print?   file “Roumania”, tesseract “Rowmania.”
+p0365: print?   file “Eastern”, tesseract “Hastern”
+p0368: print?   file “applied”, tesseract “appiied”
+p0370: print?   file “struggles”, tesseract “strugeles”
+p0373: print?   file “century”, tesseract “eentury,”
+p0374: print?   file “meet”, tesseract “mect”
