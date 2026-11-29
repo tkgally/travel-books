@@ -1,0 +1,46 @@
+{
+ "p0119": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "forty six feet",
+   "replace": "forty-six feet",
+   "draft": "forty six feet",
+   "verified": "forty-six feet",
+   "context": "g from the plain to the north and south, at the distance of forty six feet from each other. Each flight is again divided into two. The"
+  }
+ ],
+ "p0140": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "inqusitive",
+   "replace": "inquisitive",
+   "draft": "inqusitive",
+   "verified": "inquisitive",
+   "context": " in the middle of the town indifferent. The people appeared inqusitive enough, and collected in the place to annoy us a little dur"
+  }
+ ],
+ "p0141": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "distance about 32 miles",
+   "replace": "distance 32 miles",
+   "draft": "distance about 32 miles",
+   "verified": "distance 32 miles",
+   "context": " neck, no tails, and leap like rabbits. Arrived at Trasnai, distance about 32 miles, at 9h. 40m. ⏎  ⏎ <i>Friday</i>, <i>9th.</i>—Made a short march"
+  }
+ ],
+ "p0233": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[fn cont]] sioned",
+   "replace": "<blockquote>\n[[cont]]sioned",
+   "draft": "[[fn cont]] sioned",
+   "verified": "<blockquote>\n[[cont]]sioned",
+   "context": "perhaps superior to many, who had not the same advantages. ⏎  ⏎ [[fn cont]] sioned by what he takes a deep interest in. In other respects they"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+judge opus: 4 spots on 4 pages: {'draft': 3, 'verified': 1}; cost $0.16
+p0119 #1 [draft, sure: medium] draft 'forty six feet' | verified 'forty-six feet' | judge reads 'forty six feet'
+p0140 #1 [draft, sure: medium] draft 'inqusitive' | verified 'inquisitive' | judge reads 'inqusitive'
+p0141 #1 [draft, sure: high] draft 'distance about 32 miles' | verified 'distance 32 miles' | judge reads 'distance about 32 miles'
+p0233 #1 [verified, sure: medium] draft '[[fn cont]] sioned' | verified '<blockquote>\n[[cont]]sioned' | judge reads 'sioned'
