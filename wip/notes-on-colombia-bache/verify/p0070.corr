@@ -1,8 +1,0 @@
-{"find": "republica de Colombia.</i> This", "replace": "republica de Colombia.</i> This"}
-{"find": "viva la republica de Colombia.", "replace": "viva la republica de Colombia."}
-
-Wait, those two lines change nothing. The draft reads "republica de Colombia", which matches the image. Here is the real correction list:
-
-{"find": "<i>viva la republica de Colombia.</i> This, it", "replace": "<i>viva la republica de Colombia.</i> This, it"}
-
-NONE
