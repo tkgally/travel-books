@@ -78,11 +78,20 @@
   "The chapter openings are printed with a large initial and the rest of the first word, or words, in capitals; they are given here in capitals."
  ],
  "keep_hyphens": [
+  "p0172",
   "p0321",
   "p0335",
   "p0388"
  ],
  "ornaments": [
   "p0009-1"
- ]
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "28/28",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
