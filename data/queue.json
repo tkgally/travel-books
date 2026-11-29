@@ -2858,11 +2858,13 @@
    "place": "New York",
    "publisher": "G. P. Putnam’s Sons",
    "images": 360,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "JATSI 78. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2 and 3 met: no text found (OBP: HathiTrust page images only); print-on-demand only. Rule 4 partly met: a tour of 1887–88 told in an editorial “we”, with long stretches of compiled history (mixed: lower priority). Japan ch. I (pp. 1–64, 20%). 2026-11-29 (session, before starting): web search: catalogue records and a print-on-demand reprint only.",
    "note": "Cornell scan (Kirtas, 300 ppi), clean; frontispiece photograph (Daibutsu), ornamental head- and tail-pieces; 12 chapters with run-in section heads in small capitals. Check the subtitle and publisher on the title page.",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 288,
