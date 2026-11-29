@@ -53,6 +53,7 @@ other book all five rules stand.
 - **Faded Page / Distributed Proofreaders Canada** author list; **A Celebration of Women Writers**. For books before
   1800 the **Text Creation Partnership** sets (EEBO-TCP, ECCO-TCP, Evans-TCP) cover nearly every seventeenth-century
   English travel book: a TCP text does not rule a book out (rule 2), but note it in the row.
+- **Darwin Online** (darwin-online.org.uk): its Beagle Library and Darwin's reading hold full edited texts of many travel books of 1780–1880, above all on South America and the Pacific; a book there fails rule 2 (Proctor's *Journey across the Cordillera*, 1825, rejected 2026-11-29 at the re-check before starting: the vetting's sentence search had missed it). A title search there, or a web search of the title with “darwin-online”.
 - **A web search** of a distinctive sentence from the book (in quotation marks), which finds texts on small
   sites.
 - **Reprints**: Open Library, a web search of title + author + "reprint"/"edition"; WorldCat when reachable.

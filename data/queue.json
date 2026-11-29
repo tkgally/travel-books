@@ -2943,10 +2943,11 @@
    "place": "London",
    "publisher": "Archibald Constable and Co.; Hurst, Robinson, and Co.",
    "images": 408,
-   "status": "queued",
+   "status": "rejected",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue (whole file): none. OBP: none. Wikisource search: no work. Quoted-sentence web search: no text. Reprints: Forgotten Books, Legare Street and BL Historical Print Editions only (print on demand); a Spanish translation, which does not count. Not checked: WorldCat, Faded Page.",
-   "note": "Toronto scan (Robarts, 500 ppi), clean. xx + 374 pp., 46 short chapters with run-in contents headings. No plates or appendix seen in the OCR; confirm a frontispiece on the scan. An agent for the Peruvian loan travels with his wife and infant from Buenos Aires over the pampas and the Andes, then lives in Lima during the war of independence: Bolívar, the royalist return, his escape by boat from Callao."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue (whole file): none. OBP: none. Wikisource search: no work. Quoted-sentence web search: no text. Reprints: Forgotten Books, Legare Street and BL Historical Print Editions only (print on demand); a Spanish translation, which does not count. Not checked: WorldCat, Faded Page. 2026-11-29 (session, before starting): REJECTED — rule 2: Darwin Online (darwin-online.org.uk, Beagle Library) has a full edited transcription of the 1825 text (OCR corrected and edited, 2014).",
+   "note": "Toronto scan (Robarts, 500 ppi), clean. xx + 374 pp., 46 short chapters with run-in contents headings. No plates or appendix seen in the OCR; confirm a frontispiece on the scan. An agent for the Peruvian loan travels with his wife and infant from Buenos Aires over the pampas and the Andes, then lives in Lima during the war of independence: Bolívar, the royalist return, his escape by boat from Callao.",
+   "rejected": "2026-11-29: a free reading text at Darwin Online (Beagle Library)"
   },
   {
    "order": 293,

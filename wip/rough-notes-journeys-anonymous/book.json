@@ -1,0 +1,83 @@
+{
+ "id": "rough-notes-journeys-anonymous",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Rough Notes of Journeys Made in the Years 1868, ’69, ’70, ’71, ’72, & ’73",
+ "subtitle": "In Syria, down the Tigris, India, Kashmir, Ceylon, Japan, Mongolia, Siberia, the United States, the Sandwich Islands, and Australasia",
+ "short_title": "Rough Notes of Journeys",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "Trübner & Co.",
+ "year": 1875,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "roughnotesofjour00unse",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   635
+  ]
+ },
+ "regions": [
+  "Israel",
+  "Palestine",
+  "Syria",
+  "Turkey",
+  "Iraq",
+  "India",
+  "Pakistan",
+  "Myanmar",
+  "China",
+  "Japan",
+  "Mongolia",
+  "Russia",
+  "Siberia",
+  "United States",
+  "Hawaii",
+  "New Zealand",
+  "Australia",
+  "Sri Lanka"
+ ],
+ "period": "1868–73",
+ "summary": [
+  "The diary of an unnamed traveller’s three long journeys between 1868 and 1873, written up in dated entries. The first tour went through Palestine to India, Burma, China, and Japan, then overland across Mongolia and Siberia to St. Petersburg. The second went across the United States to San Francisco, the Sandwich Islands, New Zealand, Australia, Tasmania, and Ceylon. The third went from Palestine through Aleppo and across Syria to Diarbekir, down the Tigris by raft and steamer to Baghdad and the Persian Gulf, up the Indus to Kashmir, and through India, China, and Japan to Australia.",
+  "The entries record routes, prices, wages, inns, mines, mills, missions, and the people the writer met. Japan comes in chapter IV (1869: Nagasaki, Hiogo, Osaka, Yokohama, Yeddo, and Kamakura) and chapters XX and XXI (1872–73: Hakone, Atami, Yeddo, Kobe, Osaka, and the Inland Sea). The book has no illustrations."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The half-title, the printed contents, and the heading “Travels in Palestine, &c.” printed above the First Tour are in the JSON only."
+}
