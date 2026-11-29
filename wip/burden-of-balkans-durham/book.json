@@ -1,0 +1,36 @@
+{
+ "id": "burden-of-balkans-durham",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "The Burden of the Balkans",
+ "short_title": "The Burden of the Balkans",
+ "authors": [
+  {
+   "name": "M. Edith Durham",
+   "sort": "Durham, M. Edith"
+  }
+ ],
+ "place": "London",
+ "publisher": "Edward Arnold",
+ "year": 1905,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "burdenbalkans00durhgoog",
+  "contributor": "New York Public Library (Google)",
+  "extra_leaves": {
+   "p0074a": {"ia_identifier": "burdenofbalkans0000medu", "n": 72, "what": "printed p. 54, missing from the scan: its text taken from the Nelson reissue (pp. 71–72 of that edition, IA pages n72–n73), the two parts joined in one image"}
+  }
+ },
+ "regions": ["North Macedonia", "Albania", "Montenegro"],
+ "period": "1903–04",
+ "summary": "",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [],
+ "notes_on_text": []
+}
