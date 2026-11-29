@@ -29,17 +29,31 @@
   }
  ],
  "regions": [
+  "Egypt",
   "India",
+  "Malaysia",
+  "Singapore",
+  "Hong Kong",
+  "Macau",
   "China",
   "Japan",
   "United States",
-  "Argentina",
+  "Panama",
+  "Peru",
+  "Chile",
   "Uruguay",
+  "Argentina",
   "Brazil"
  ],
  "period": "1869–71",
- "subjects": [],
- "summary": "TBD",
+ "subjects": [
+  "Voyages around the world",
+  "Steamship travel"
+ ],
+ "summary": [
+  "The author, a graduate of Trinity College, Cambridge, left Southampton on Christmas Day 1869 and was back in England thirteen months later, having gone round the world by steamer and rail. The book is taken from the journal he kept on the way and is written mostly in the present tense.",
+  "He crossed Egypt to India, where he saw Calcutta, the indigo country of Tirhoot, Benares, Lucknow, Agra, Delhi, and the Himalayas; then went by Penang and Singapore to Hong Kong, Canton, Shanghai, and up the Yangtze. Five chapters are on Japan: Nagasaki, the Inland Sea, Kobe and Osaka, Yokohama, Yedo, and a trip into the country. From San Francisco he visited the big trees and the Yosemite Valley, then went south by Panama, Peru, and Chile, through the Strait of Magellan to Uruguay and Argentina, and home by Rio de Janeiro."
+ ],
  "omitted_from_reading": "The half-title, the printed contents, the list of maps, and the book’s title printed above Chapter I are in the JSON only.",
  "notes_on_text": [
   "Transcribed from the copy at Cornell University Library (Internet Archive: cu31924023561933).",
