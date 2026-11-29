@@ -3036,6 +3036,51 @@
    "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none (her Through the Lands of the Serb and Twenty Years of Balkan Tangle are on PG; this book is not). Online Books Page: page images only. Wikisource: web search only, nothing. Scan-based copies that do not count: UMich (page images with OCR); CEEOL (subscription). Reprints: a Nelson cheap reissue (c. 1912, before 1914) and Creative Media Partners 2022 (print on demand). Not checked: WorldCat. 2026-11-29 (session, before starting): web search: CEEOL (subscription) and a 2022 print-on-demand reprint only.",
    "note": "Do the scan check first: this NYPL Google scan (bilevel) is of the Arnold first edition with a frontispiece, about 30 illustrations and a map at the end; its halftones will be poor. IA's colour scan burdenofbalkans0000medu (360 ppi) is the Nelson reissue with one plate only: do not mix the two editions. Part I (about 80 pp.) is Balkan history; Parts II and III are her 1903–04 relief journey through Macedonia (Resna, Presba, Ochrida) and across Albania (Monastir–Tepelen–Elbasan–Skodra, Mirdita).",
    "waiting_for": "Tom: the NYPL/Google scan of the Arnold edition lacks printed p. 54 and the plate “Djoka Vutchotich of Gusinje” facing it (leaf p0075 is the plate’s blank verso), and p. 250 (p0281) is a skewed rescan with the first letters of about 17 lines smeared (scan check 2026-11-29). The other IA copy, burdenofbalkans0000medu, is the Nelson reissue, reset with other pagination (Ch. II at p. 43, not 30). Supply p. 54’s text (and the p. 250 letters) from the Nelson reissue, said in the notes, without that plate? Or wait for another copy of the Arnold edition? Assumed: wait. Scan cached in Drive (folder burden-of-balkans-durham)."
+  },
+  {
+   "ia": "footpathhighwayo00morarich",
+   "slug": "footpath-highway-moran",
+   "title": "The Footpath and Highway; or, Wanderings of an American in Great Britain, in 1851 and ’52",
+   "author": "Benjamin Moran",
+   "year": 1853,
+   "place": "Philadelphia",
+   "publisher": "Lippincott, Grambo, and Co.",
+   "images": 450,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue (pglaf pg_catalog.csv.gz, to 2026-11-08; author/title grep); Online Books Page only HathiTrust page images; Wikisource no hit (rate-limited, one search); Faded Page and Darwin Online nothing found by web search; exact-sentence search (Leeds passage) no text; reprints only print-on-demand (Hutson Street Press, Creative Media Partners); distantreader.org has raw HathiTrust OCR (does not count). NOT checked: WorldCat; Faded Page's own search.",
+   "note": "UC Berkeley scan, 450 leaves, colour jp2; pp. 1–391 with no gaps, ending THE END, then publisher's advertisements. No illustrations. 44 chapters. An American mechanic, mostly on foot: the crossing, Ireland, Liverpool, Manchester, Sheffield, Leeds, the Midlands, London and the 1851 Exhibition, Scotland, Wales; cottages, workmen's lodgings, people met on the road.",
+   "order": 298
+  },
+  {
+   "ia": "landsofsummer00sull",
+   "slug": "lands-of-summer-sullivan",
+   "title": "Lands of Summer: Sketches in Italy, Sicily and Greece",
+   "author": "T. R. Sullivan",
+   "year": 1908,
+   "place": "Boston and New York",
+   "publisher": "Houghton, Mifflin and Company",
+   "images": 274,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue; Online Books Page only HathiTrust page images (US only); Wikisource no hit; Faded Page and Darwin Online nothing found by web search; exact-sentence search (La Verna inn passage) no text; no reprint found. NOT checked: WorldCat; Faded Page's own search.",
+   "note": "Library of Congress copyright-deposit scan, 274 leaves, colour. 15 illustrations: frontispiece (Olympia) and, at each of the 7 chapter openings, a photo plate (counted in the pagination, often sideways) and a round head-piece photo. IA's page-number file is wrong for leaves 15–17. Seven first-person travel pieces by an American couple: Sicily in spring before the 1908 earthquake, Athens to Corfu by Olympia, the Casentino and La Verna, the Bergamasque Alps, the Alfieri centenary at Asti, Sabbioneta, a Tuscan farm.",
+   "order": 299
+  },
+  {
+   "ia": "leavesfromjourna00bige",
+   "slug": "leaves-from-journal-bigelow",
+   "title": "Leaves from a Journal; or, Sketches of Rambles in Some Parts of North Britain and Ireland, Chiefly in the Year 1817",
+   "author": "Andrew Bigelow",
+   "year": 1821,
+   "place": "Boston",
+   "publisher": "Wells and Lilly",
+   "images": 336,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue; Online Books Page lists the 1821 Boston and 1824 Edinburgh editions as HathiTrust page images only; Wikisource no hit; Faded Page and Darwin Online nothing found by web search; exact-sentence search (Keswick inn passage) no text; only a 2011 print-on-demand paperback (ISBN 9781241615765). NOT checked: WorldCat; whether the 1824 Edinburgh edition differs in text.",
+   "note": "Library of Congress scan, 336 leaves; pp. 7–311 with no gaps, ending END. No illustrations. A young American (later a Boston minister) in 1817: Edinburgh, Loch Katrine, Lorn and the Highlands, Edinburgh to Dublin by the Lake District, Ireland, Melrose, Dryburgh (a guest of the Earl of Buchan). Letter-journal form, dated stages, inns and people.",
+   "order": 300
   }
  ],
  "rejected": [
