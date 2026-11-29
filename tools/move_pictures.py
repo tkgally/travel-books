@@ -6,6 +6,7 @@ picture at the exact line: `text… | [[image:]] + [[caption]] | [[cont]]rest…
 editions read better with the picture after the paragraph, and preflight `image-splits` fails the second form. This
 joins the two halves and puts the picture (with its caption) after the joined paragraph. Done by hand in *Vacation
 Days*, *Sunny Lands and Seas*, *Norway Nights* and *The Land of the Muskeg* before it was a tool (2026-11-26).
+Pictures at the top of a page before the paragraph that continues from the page before go after it (2026-11-29).
 
     python3 tools/move_pictures.py PAGES_DIR [--pages p0059,p0107]    rewrites the files; prints what it moved
 """
@@ -30,6 +31,17 @@ def move(text):
     out, i, n = [], 0, 0
     while i < len(blocks):
         b = blocks[i]
+        # pictures at the top of a page, before the paragraph that continues from the page before (*Life in Japan*):
+        # the [[cont]] paragraph goes first, so that it stays at the page top
+        if b.startswith("[[image:") and (not out or (out[-1].startswith("[[page") and "\n" not in out[-1].strip())):
+            j = i
+            while j < len(blocks) and blocks[j].startswith("[[image:"):
+                j += 1
+            if j < len(blocks) and CONT.match(blocks[j]):
+                out.append(blocks[j])
+                out.extend(blocks[i:j])
+                i, n = j + 1, n + (j - i)
+                continue
         if (b.startswith("[[image:") and out and i + 1 < len(blocks) and _is_text(_last_line(out[-1]))
                 and (CONT.match(blocks[i + 1])
                      or (re.match(r"[‘“(]?[a-z]", blocks[i + 1]) and not re.search(r"[.!?:;”’)\]—]\s*$", _last_line(out[-1]))))):
