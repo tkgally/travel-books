@@ -1938,6 +1938,25 @@ class CaptionTail(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["caption-tail"][0], "observe")
 
 
+class ImageTitles(unittest.TestCase):
+    """*To the Golden East* (2026-11-29): nine pen sketches whose hand-lettered titles the draft put in the picture's
+    description, with no `[[caption]]`; the crops left the titles out, so they were in no edition. Invented text."""
+
+    def test_lettered_title_without_caption_listed(self):
+        pages = [("p0454", "[[page ?]]\n[[image: pen drawing of a man with a staff, hand-lettered beneath “A Pilgrim”]]\n"),
+                 ("p0386", "[[page ?]]\n\n[[image: Pen drawing of a boat, with the title “A River Boat.”]]\n\nThe text goes on.\n")]
+        items = preflight.check_image_titles(pages)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0454", "p0386"])
+
+    def test_captioned_or_plain_pictures_pass(self):
+        pages = [("p0072", "[[page ?]]\n[[image: Pen drawing of a porter, hand-lettered title below]]\n[[caption]] A Porter\n"),
+                 ("p0090", "[[page ?]]\n[[image: a photograph of a street with shops]]\n")]
+        self.assertEqual(preflight.check_image_titles(pages), [])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["image-titles"][0], "observe")
+
+
 class LineBreaks(unittest.TestCase):
     """*Five Months in Labrador* p0029 (2026-11-27): “had a glimpse of two or” / “three half naked beings” on two lines
     with no blank line between, so the compiler made two paragraphs; only the rendered look saw it. Invented text."""
