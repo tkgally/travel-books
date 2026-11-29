@@ -3029,10 +3029,11 @@
    "place": "London",
    "publisher": "Edward Arnold",
    "images": 391,
-   "status": "queued",
+   "status": "waiting",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none (her Through the Lands of the Serb and Twenty Years of Balkan Tangle are on PG; this book is not). Online Books Page: page images only. Wikisource: web search only, nothing. Scan-based copies that do not count: UMich (page images with OCR); CEEOL (subscription). Reprints: a Nelson cheap reissue (c. 1912, before 1914) and Creative Media Partners 2022 (print on demand). Not checked: WorldCat.",
-   "note": "Do the scan check first: this NYPL Google scan (bilevel) is of the Arnold first edition with a frontispiece, about 30 illustrations and a map at the end; its halftones will be poor. IA's colour scan burdenofbalkans0000medu (360 ppi) is the Nelson reissue with one plate only: do not mix the two editions. Part I (about 80 pp.) is Balkan history; Parts II and III are her 1903–04 relief journey through Macedonia (Resna, Presba, Ochrida) and across Albania (Monastir–Tepelen–Elbasan–Skodra, Mirdita)."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none (her Through the Lands of the Serb and Twenty Years of Balkan Tangle are on PG; this book is not). Online Books Page: page images only. Wikisource: web search only, nothing. Scan-based copies that do not count: UMich (page images with OCR); CEEOL (subscription). Reprints: a Nelson cheap reissue (c. 1912, before 1914) and Creative Media Partners 2022 (print on demand). Not checked: WorldCat. 2026-11-29 (session, before starting): web search: CEEOL (subscription) and a 2022 print-on-demand reprint only.",
+   "note": "Do the scan check first: this NYPL Google scan (bilevel) is of the Arnold first edition with a frontispiece, about 30 illustrations and a map at the end; its halftones will be poor. IA's colour scan burdenofbalkans0000medu (360 ppi) is the Nelson reissue with one plate only: do not mix the two editions. Part I (about 80 pp.) is Balkan history; Parts II and III are her 1903–04 relief journey through Macedonia (Resna, Presba, Ochrida) and across Albania (Monastir–Tepelen–Elbasan–Skodra, Mirdita).",
+   "waiting_for": "Tom: the NYPL/Google scan of the Arnold edition lacks printed p. 54 and the plate “Djoka Vutchotich of Gusinje” facing it (leaf p0075 is the plate’s blank verso), and p. 250 (p0281) is a skewed rescan with the first letters of about 17 lines smeared (scan check 2026-11-29). The other IA copy, burdenofbalkans0000medu, is the Nelson reissue, reset with other pagination (Ch. II at p. 43, not 30). Supply p. 54’s text (and the p. 250 letters) from the Nelson reissue, said in the notes, without that plate? Or wait for another copy of the Arnold edition? Assumed: wait. Scan cached in Drive (folder burden-of-balkans-durham)."
   }
  ],
  "rejected": [
