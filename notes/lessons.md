@@ -117,6 +117,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Plates printed sideways: `crop_image.py --rotate 270` when the caption reads bottom to top along the right edge.
 - Printed music (*Aloha!*, a line and a full page): a picture (`[[image:]]`, crop with the words under the notes); the description gives the words as printed, and is checked on the scan like text.
 - “To face p. N” under a plate: not transcribed (the earlier books never kept it; the prompt says so since 2026-11-21). *Argentine Plains* kept 26, and the paragraph a plate interrupts was joined to that line, right-aligned (caught by the rendered look).
+- Pen sketches with hand-lettered titles: the draft put the title in the `[[image:]]` description, not a `[[caption]]`, and the crop left it out, so the title was in no edition (*To the Golden East*, 9 of 32 sketches, 2026-11-29: caught by the rendered look). Ask the crop subagent whether each title is inside the crop, and give every titled picture a `[[caption]]`.
 - Set `frontispiece` in book.json, with or without a caption (preflight follows moved images since 2026-11-19).
 - A plate with a label or sub-captions on separate lines: one `[[caption]]`, parts separated by full stops; several
   `[[caption]]` lines fail preflight `conservation` (it compares caption lines; the compiler joins them) [*Corona and Coronet*, 2026-11-19].
