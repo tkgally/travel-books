@@ -59,6 +59,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 | The corrections pass filled 12 blank plate versos with pictures it saw through the leaf (*Our Neighbourhood*, 2026-11-27; the length outliers showed it) | `corrections.py` does not replace a `[[blank]]`; `review.py` lists the proposal; test `test_corrections_keep_blank` |
 | Pictures typed mid-paragraph by the corrections pass or the draft (four books, by hand) | `tools/move_pictures.py` (run in stage 3); test `MovePictures` |
 | The compiler crashed (KeyError `leaf_end`) on a stray `[[caption]]` (a plate's credit line typed as a second caption) followed by the next page's `[[cont]]` [*Islam Lands*, 2026-11-26] | fixed; test `StrayCaptionThenCont`. Credit lines go in the one `[[caption]]`, after the caption and a full stop (as in *An Autumn Tour in Western Persia*) |
+| A part page with an epigraph (verse or a quotation under `# Part I` and its `[[subtitle]]`) compiled as a chapter, so the contents were flat [*The Burden of the Balkans*, 2026-11-29: caught by the rendered look] | compiler (a part when a chapter follows); test `test_part_with_epigraph` |
 | A `compile` waiver passed preflight, but test `Books` failed once the book was merged and stopped the deploy of the site; the cause was two footnote tables set as body text (preflight `note-tail`, read and not acted on) [*Brown Men and Women* v1, 2026-11-22] | `publish.py` refuses compile warnings other than hyphen joins; test `test_publish_refuses_compile_warnings`. A table in a footnote is made one line of its note |
 
 ## Always
@@ -202,7 +203,6 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A page that starts flush left after a closed sentence is still a continuation (`joins` lists it): look at the indent.
 
 - A head-piece printed above such a half-title goes after the half-title's `#` line, just above the chapter's: before it, it falls into the omitted division and the chapter opens without it (*A Summer in Prairie-Land*: caught by the rendered look).
-- A part page with an epigraph (verse under `# Part I` and its `[[subtitle]]`) compiles as a chapter, so the contents are flat: give it kind `part` in `divisions` (*The Burden of the Balkans*, caught by the rendered look).
 - A half-title printed above Chapter I on the same leaf: two `#` divisions at one `at`; `n` counts from 1, so the chapter is `"n": 2`. Without it the chapter's `toc_title` went to the half-title, which became a part with every chapter under it (*From West Africa to Palestine*, caught by the rendered look).
 
 - Chapters opened by a divisional leaf (number, title, summary) and then a page repeating number and title above an epigraph: the divisional leaf is the heading, the repeat is left out as a head-title (*A Sportswoman in India*, 2026-11-27); a drafted summary can come out as body text on one leaf (p0247): list the `[[subtitle]]` lines per leaf.

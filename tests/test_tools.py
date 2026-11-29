@@ -2196,6 +2196,22 @@ class Contents(unittest.TestCase):
         self.assertEqual(len(tree), 1)
         self.assertEqual([k[0] for k in tree[0][3]], ["Leaf I", "Leaf II"])
 
+    def test_part_with_epigraph(self):
+        # a part page with a verse or quoted epigraph under its title is still a part (*The Burden of the Balkans*,
+        # 2026-11-29: three part pages compiled as chapters and the contents were flat); a chapter that is only a
+        # poem, with no chapter after it, stays a chapter
+        pages = ["# Part I\n\n[[subtitle]] The Story of the People\n\n<verse>\nFor thrones and peoples\nare but waifs\n</verse>",
+                 "# Chapter I\n\nText.", "# Part II\n\n[[subtitle]] In the Lands\n\n<blockquote>\nA saying.\n</blockquote>",
+                 "# Chapter II\n\nMore.", "# Envoi\n\n[[subtitle]] A Last Word\n\n<verse>\nFarewell\n</verse>"]
+        book, _ = comp(pages)
+        self.assertEqual([d["kind"] for d in book["divisions"]], ["part", "chapter", "part", "chapter", "chapter"])
+        tree = rh.toc_tree(book)
+        self.assertEqual([n[0] for n in tree][:2], ["Part I. The Story of the People", "Part II. In the Lands"])
+        self.assertEqual([k[0] for k in tree[0][3]], ["Chapter I"])
+        # without a subtitle, a heading and a verse is a chapter (a short poem)
+        book, _ = comp(["# A Song\n\n<verse>\nLa la\n</verse>", "# Chapter I\n\nText."])
+        self.assertEqual([d["kind"] for d in book["divisions"]], ["chapter", "chapter"])
+
     def test_entries(self):
         pages = ["# Diary.\n\n<i>Sunday</i>, June 12<i>th</i>.—Paris.\n\n13<i>th</i>.—Calais.",
                  "[[page 2]]\n\n1<i>st</i> July.—London.\n\nIn the evening, the theatre."]
