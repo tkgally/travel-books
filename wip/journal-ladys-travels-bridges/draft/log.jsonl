@@ -453,3 +453,8 @@
 {"page": "p0470", "model": "opus", "corrections": null, "seconds": 4.8, "cost": 0.0610728, "completion_tokens": 153, "turns": 2, "attempts": 1}
 {"page": "p0471", "model": "opus", "corrections": null, "seconds": 15.8, "cost": 0.0923502, "completion_tokens": 1714, "turns": 2, "attempts": 1}
 {"page": "p0472", "model": "opus", "corrections": null, "seconds": 21.4, "cost": 0.10531739999999999, "completion_tokens": 2364, "turns": 2, "attempts": 1}
+{"page": "p0440", "model": "opus", "corrections": 4, "seconds": 9.1, "cost": 0.078012, "completion_tokens": 489, "turns": 2, "attempts": 1}
+{"page": "p0446", "model": "opus", "corrections": 9, "seconds": 11.4, "cost": 0.08386640000000001, "completion_tokens": 811, "turns": 2, "attempts": 1}
+{"page": "p0448", "model": "opus", "corrections": 6, "seconds": 9.3, "cost": 0.0793076, "completion_tokens": 597, "turns": 2, "attempts": 1}
+{"page": "p0449", "model": "opus", "corrections": 24, "seconds": 28.6, "cost": 0.131922, "completion_tokens": 3149, "turns": 2, "attempts": 1}
+{"page": "p0450", "model": "opus", "corrections": 10, "seconds": 12.3, "cost": 0.0851644, "completion_tokens": 880, "turns": 2, "attempts": 1}
