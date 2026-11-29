@@ -67,6 +67,7 @@ CHECKS = collections.OrderedDict([
     ("omitted-edges",   ("observe", "the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)")),
     ("running-heads",   ("observe", "a heading at a page top that repeats a heading of the page before: a running head typed as a heading?")),
     ("doubled-words",   ("observe", "a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading")),
+    ("image-titles",    ("observe", "a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
@@ -679,6 +680,27 @@ def check_caption_tail(pages):
     return out
 
 
+IMAGE_TITLE = re.compile(r"\b(?:hand-lettered|lettered|titled|with the (?:title|caption|words))\b", re.I)
+
+
+def check_image_titles(pages):
+    """A `[[image: …]]` whose description says the picture carries a lettered title or caption ("hand-lettered title
+    “A Leper”") and no `[[caption]]` line after it: the draft took the title for part of the drawing, the crop left it
+    out, and it was in no edition (*To the Golden East*, 9 of 32 pen sketches, caught by the rendered look; review
+    after 140 books). Give it a `[[caption]]`, or confirm that the title is inside the crop and says nothing more."""
+    out = []
+    for leaf, text in pages:
+        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        for i, ln in enumerate(lines):
+            m = re.match(r"\[\[image:(.*)\]\]$", ln)
+            if not m or not IMAGE_TITLE.search(m.group(1)):
+                continue
+            nxt = lines[i + 1] if i + 1 < len(lines) else ""
+            if not nxt.startswith("[[caption]]"):
+                out.append(f"{leaf}: {m.group(1).strip()[:70]!r}")
+    return out
+
+
 def check_line_breaks(pages):
     """Two text lines in a row (no blank line between) outside verse, quotations and tables, the first ending without a
     stop and the second starting in lower case: the compiler makes each line a paragraph, so a stray line break splits
@@ -1097,6 +1119,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["verse-joins"] = check_verse_joins(pages)
         res["openings"] = check_openings(pages)
         res["caption-tail"] = check_caption_tail(pages)
+        res["image-titles"] = check_image_titles(pages)
         res["line-breaks"] = check_line_breaks(pages)
         res["image-before-heading"] = check_image_before_heading(pages, set(cfg.get("ornaments") or []))
         # conservation
