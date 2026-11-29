@@ -17,10 +17,20 @@ Type: diary entries from Ch. IV with italic run-in dates; ruled tables with lead
 Scan check: all 8 sheets and 13 leaves at full size (Opus subagent, 2026-11-29); frontispiece, title and Chapter I opened by the session: good.
 
 ## Decisions
+- Chapters II–VII open with a leaf of number and italic title and then the chapter's first page repeating both: the leaves are `front` divisions, left out of the reading editions; the chapter heading is the one on the text page (`# Through Abyssinia.` above Chapter I is a head-title, `front`, n 1).
+- Appendices: one division (“Appendices”, p0269) with `## Appendix I.`–`## Appendix IV.`; “Appendix III.” is printed sideways beside the map (p0274).
+- p0273, the map photographed still folded, is not transcribed (waiver `leaves`); p0274, the map opened, is the picture.
+- The publisher's device on the half-title verso (p0006) is cropped as an ornament (left out with the half-title).
+- Plate numbers printed under plates (3, 14, 20, 24) are not folios: `[[page ?]]`.
+- Cover: the front cover's lettering is not the title (“The Queen's Sword of Honour”), so `cover.jpg` is the title page.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 273 (leaves 5–277) | 17.36 | no refusals, no 〓 |
+| Corrections | 2026-11-29 | Sonnet | 273 | 8.83 | 17 changes; 1 not applied (p0115, a comma: draft right per judge-free reading) |
+| Judge | 2026-11-29 | Opus | 13 spots | 0.33 | verified 10, draft 2, 1 by hand (plate numbers taken for folios: set `[[page ?]]`) |
+| Audit | 2026-11-29 | Opus | 6 | 0.34 | 30/30; no candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
