@@ -2744,11 +2744,13 @@
    "place": "London",
    "publisher": "Trübner",
    "images": 636,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "JATSI 39. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; only a 2016 print-on-demand copy; first-person diary with dated entries, Japan about 80–90 pp. (ch. IV, 1869; chs. XX–XXI, 1872–73), about 14%. 2026-11-29 (session, before starting): web search for the title: a British Museum catalogue record only; no reprint or text.",
    "note": "Library of Congress scan, 500 ppi, colour, excellent; 605 printed pages (long: plan two sessions). No illustrations, maps or index; long chapter summaries in the contents; occasional footnotes. The author is unnamed: give Anonymous. Also roughnotesjourn00syrigoog (worse).",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 282,
@@ -2943,10 +2945,11 @@
    "place": "London",
    "publisher": "Archibald Constable and Co.; Hurst, Robinson, and Co.",
    "images": 408,
-   "status": "queued",
+   "status": "rejected",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue (whole file): none. OBP: none. Wikisource search: no work. Quoted-sentence web search: no text. Reprints: Forgotten Books, Legare Street and BL Historical Print Editions only (print on demand); a Spanish translation, which does not count. Not checked: WorldCat, Faded Page.",
-   "note": "Toronto scan (Robarts, 500 ppi), clean. xx + 374 pp., 46 short chapters with run-in contents headings. No plates or appendix seen in the OCR; confirm a frontispiece on the scan. An agent for the Peruvian loan travels with his wife and infant from Buenos Aires over the pampas and the Andes, then lives in Lima during the war of independence: Bolívar, the royalist return, his escape by boat from Callao."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue (whole file): none. OBP: none. Wikisource search: no work. Quoted-sentence web search: no text. Reprints: Forgotten Books, Legare Street and BL Historical Print Editions only (print on demand); a Spanish translation, which does not count. Not checked: WorldCat, Faded Page. 2026-11-29 (session, before starting): REJECTED — rule 2: Darwin Online (darwin-online.org.uk, Beagle Library) has a full edited transcription of the 1825 text (OCR corrected and edited, 2014).",
+   "note": "Toronto scan (Robarts, 500 ppi), clean. xx + 374 pp., 46 short chapters with run-in contents headings. No plates or appendix seen in the OCR; confirm a frontispiece on the scan. An agent for the Peruvian loan travels with his wife and infant from Buenos Aires over the pampas and the Andes, then lives in Lima during the war of independence: Bolívar, the royalist return, his escape by boat from Callao.",
+   "rejected": "2026-11-29: a free reading text at Darwin Online (Beagle Library)"
   },
   {
    "order": 293,
@@ -2976,10 +2979,11 @@
    "place": "Philadelphia",
    "publisher": "H. C. Carey & I. Lea",
    "images": 332,
-   "status": "queued",
+   "status": "waiting",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: none. Wikisource: rate-limited, not checked. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page, Wikisource.",
-   "note": "LoC scan (400 ppi). 302 pp. plus appendix; no plates found in the OCR. A dated travel diary from La Guaira and Caracas over the Venezuelan Andes (Mérida, Cúcuta) to Bogotá, then down the Magdalena to Cartagena; about half in Venezuela. Appendix A is about 20 pp. of tariff tables, some running across pages. The author is anonymous on the title page; the attribution is the catalogue's."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: none. Wikisource: rate-limited, not checked. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page, Wikisource. 2026-11-29 (session, before starting): web search and Wikisource: no text (scan PDFs at ada.uniandes.edu.co and a record at archivodigital.go.cr only).",
+   "note": "LoC scan (400 ppi). 302 pp. plus appendix; no plates found in the OCR. A dated travel diary from La Guaira and Caracas over the Venezuelan Andes (Mérida, Cúcuta) to Bogotá, then down the Magdalena to Cartagena; about half in Venezuela. Appendix A is about 20 pp. of tariff tables, some running across pages. The author is anonymous on the title page; the attribution is the catalogue's.",
+   "waiting_for": "Tom: the only IA scan (LoC) has the whole text, but of its three folding plates only the map “Colombia” is photographed whole (on hidden leaf p0012, a hand in the frame); the “Plan and Elevation of one of the better order of Houses” and the “Plan of the City of Bogota” with its key (1–82) were photographed only in part, and the key not at all (scan check 2026-11-29). Publish without those two plates, said in the notes (as for a missing map), or wait for another copy? Assumed: wait. The scan is cached in Drive (folder notes-on-colombia-bache)."
   },
   {
    "order": 295,
@@ -3027,10 +3031,11 @@
    "place": "London",
    "publisher": "Edward Arnold",
    "images": 391,
-   "status": "queued",
+   "status": "waiting",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none (her Through the Lands of the Serb and Twenty Years of Balkan Tangle are on PG; this book is not). Online Books Page: page images only. Wikisource: web search only, nothing. Scan-based copies that do not count: UMich (page images with OCR); CEEOL (subscription). Reprints: a Nelson cheap reissue (c. 1912, before 1914) and Creative Media Partners 2022 (print on demand). Not checked: WorldCat.",
-   "note": "Do the scan check first: this NYPL Google scan (bilevel) is of the Arnold first edition with a frontispiece, about 30 illustrations and a map at the end; its halftones will be poor. IA's colour scan burdenofbalkans0000medu (360 ppi) is the Nelson reissue with one plate only: do not mix the two editions. Part I (about 80 pp.) is Balkan history; Parts II and III are her 1903–04 relief journey through Macedonia (Resna, Presba, Ochrida) and across Albania (Monastir–Tepelen–Elbasan–Skodra, Mirdita)."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none (her Through the Lands of the Serb and Twenty Years of Balkan Tangle are on PG; this book is not). Online Books Page: page images only. Wikisource: web search only, nothing. Scan-based copies that do not count: UMich (page images with OCR); CEEOL (subscription). Reprints: a Nelson cheap reissue (c. 1912, before 1914) and Creative Media Partners 2022 (print on demand). Not checked: WorldCat. 2026-11-29 (session, before starting): web search: CEEOL (subscription) and a 2022 print-on-demand reprint only.",
+   "note": "Do the scan check first: this NYPL Google scan (bilevel) is of the Arnold first edition with a frontispiece, about 30 illustrations and a map at the end; its halftones will be poor. IA's colour scan burdenofbalkans0000medu (360 ppi) is the Nelson reissue with one plate only: do not mix the two editions. Part I (about 80 pp.) is Balkan history; Parts II and III are her 1903–04 relief journey through Macedonia (Resna, Presba, Ochrida) and across Albania (Monastir–Tepelen–Elbasan–Skodra, Mirdita).",
+   "waiting_for": "Tom: the NYPL/Google scan of the Arnold edition lacks printed p. 54 and the plate “Djoka Vutchotich of Gusinje” facing it (leaf p0075 is the plate’s blank verso), and p. 250 (p0281) is a skewed rescan with the first letters of about 17 lines smeared (scan check 2026-11-29). The other IA copy, burdenofbalkans0000medu, is the Nelson reissue, reset with other pagination (Ch. II at p. 43, not 30). Supply p. 54’s text (and the p. 250 letters) from the Nelson reissue, said in the notes, without that plate? Or wait for another copy of the Arnold edition? Assumed: wait. Scan cached in Drive (folder burden-of-balkans-durham)."
   }
  ],
  "rejected": [
