@@ -110,5 +110,13 @@
   "East Asia",
   "Women travelers"
  ],
- "omitted_from_reading": "A photograph bound before the half-title (a woman in kimono with a samisen, probably the author; not in the list of illustrations), the half-title, the printed contents, the list of illustrations, and the book’s title above Chapter One are in the JSON only."
+ "omitted_from_reading": "A photograph bound before the half-title (a woman in kimono with a samisen, probably the author; not in the list of illustrations), the half-title, the printed contents, the list of illustrations, and the book’s title above Chapter One are in the JSON only.",
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
