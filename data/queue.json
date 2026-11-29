@@ -3180,12 +3180,14 @@
    "place": "London",
    "publisher": "Basil Montagu Pickering",
    "images": 290,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match; Online Books Page only HathiTrust page images; Wikisource none; Faded Page none (site: web search); Darwin Online none (web search); no hits for a sentence from p. 131 or for title + reprint. NOT checked: WorldCat. 2026-11-29 (session, before starting): web search: cited by historians of the famine; no text found.",
    "note": "Cornell scan (Kirtas, 300 ppi; photographed from Cornell's 2001 paper replacement copy), 290 leaves, jp2. Pages 3–265 complete per scandata. One plate, the frontispiece 'A Warrior of Aden'. 16 chapters: the voyage out by Malta, Suez, Ceylon and Bombay, then Bunder Abbas and Bushire, by caravan to Shiraz, Ispahan, Teheran and Resht during the famine of 1872, then the Caspian, Astrakhan and the Volga to Nizhny Novgorod, Moscow and home. Kirtas scan: look at the outer edge of every leaf at the scan check (lessons.md).",
    "order": 306,
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   }
  ],
  "rejected": [
