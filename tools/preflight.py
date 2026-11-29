@@ -319,7 +319,8 @@ def check_omitted_edges(pages, divisions=(), ornaments=()):
     chapter (*Letters from Jamaica*, *A Picnic Party*), a head-piece above a left-out running title was lost
     (*Across Central America*); (b) every `#` heading after the start of advertisements, index or back matter
     opens a new division, a reading chapter unless it has its own `divisions` entry (*In the Canaries with a
-    Camera*, *A Summer Tour in Finland*: catalogue parts became chapter pages)."""
+    Camera*, *A Summer Tour in Finland*: catalogue parts became chapter pages); (c) a picture, not an ornament,
+    inside a `front` division after the title page (the book's title printed above Chapter I) is in no edition."""
     def omitted(d):
         return d.get("reading") is False or (d.get("kind") in compile_book.NOT_READING and d.get("reading") is not True)
     entries = {(d["at"], d.get("n", 1)): d for d in divisions if d.get("at")}
@@ -332,10 +333,24 @@ def check_omitted_edges(pages, divisions=(), ornaments=()):
             if s <= leaf and (nxt is None or leaf < nxt):
                 return s
         return None
-    items, prev_omitted = [], True          # matter before the first heading is not read
+    title_at = min((d["at"] for d in divisions if d.get("at") and d.get("kind") == "titlepage"), default=None)
+    items, prev_omitted, in_front = [], True, False     # matter before the first heading is not read
     for leaf, text in pages:
         lines = text.splitlines()
         heads = [i for i, ln in enumerate(lines) if ln.startswith("# ")]
+        # (c) a picture inside a `front` division after the title page (a head-title above Chapter I) is lost
+        # from every edition (*Untrodden Paths in Roumania*, 2026-11-29); an ornament there opens the next division
+        k, n = 0, 0
+        for ln in lines:
+            if ln.startswith("# "):
+                k += 1
+                d = entries.get((leaf, k))
+                in_front = bool(d and d.get("kind") == "front" and omitted(d) and title_at and leaf > title_at)
+            elif ln.strip().startswith("[[image:"):
+                n += 1
+                if in_front and f"{leaf}-{n}" not in ornaments:
+                    items.append(f"{leaf}: picture {leaf}-{n} inside the left-out division {lines[heads[k - 1]][:40]!r}: "
+                                 "lost from the editions; put it after the next heading (and its [[subtitle]] lines)")
         for k, i in enumerate(heads, 1):
             d = entries.get((leaf, k))
             om = omitted(d) if d else False

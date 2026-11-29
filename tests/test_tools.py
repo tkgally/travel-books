@@ -1875,6 +1875,28 @@ class OmittedEdges(unittest.TestCase):
         divs = self.DIVS + [{"at": "p0200", "kind": "advertisements"}]
         self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
 
+    def test_picture_in_head_title_after_title_page_listed(self):
+        # *Untrodden Paths in Roumania* (2026-11-29): a head-piece drawing under the book's title printed above
+        # Chapter I (kind front, left out) was lost from every edition; only the rendered look saw it.
+        divs = [{"at": "p0009", "kind": "titlepage"}, {"at": "p0023", "kind": "front", "n": 1}]
+        pages = [("p0009", "[[page ?]]\n\n[[center]] A Title\n"),
+                 ("p0023", "[[page ?]]\n\n# A Title.\n\n[[image: huts by a river]]\n[[caption]] Huts\n\n# Chapter I.\n\nText.\n")]
+        items = preflight.check_omitted_edges(pages, divs)
+        self.assertEqual(len(items), 1)
+        self.assertTrue(items[0].startswith("p0023") and "picture" in items[0])
+        # after the chapter heading it is read: not listed
+        pages[1] = ("p0023", "[[page ?]]\n\n# A Title.\n\n# Chapter I.\n\n[[image: huts by a river]]\n\nText.\n")
+        self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
+        # an ornament there opens the chapter (compile_book): not listed
+        pages[1] = ("p0023", "[[page ?]]\n\n# A Title.\n\n[[image: a band of leaves]]\n\n# Chapter I.\n\nText.\n")
+        self.assertEqual(preflight.check_omitted_edges(pages, divs, {"p0023-1"}), [])
+
+    def test_picture_in_front_matter_before_title_page_not_listed(self):
+        # a frontispiece or a picture on a half-title before the title page is the usual case: not listed
+        divs = [{"at": "p0005", "kind": "front"}, {"at": "p0009", "kind": "titlepage"}]
+        pages = [("p0005", "[[page ?]]\n\n# Half-title\n\n[[image: a palace]]\n"), ("p0009", "[[page ?]]\n\n[[center]] A Title\n")]
+        self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
+
     def test_front_advertisements_do_not_reach_the_chapters(self):
         divs = [{"at": "p0013", "kind": "advertisements"}, {"at": "p0021", "kind": "contents"}]
         pages = [("p0013", "[[page ?]]\n# Books.\n"), ("p0021", "[[page ?]]\n# Contents\n"), ("p0027", "[[page 1]]\n# I\n\nText.\n")]
