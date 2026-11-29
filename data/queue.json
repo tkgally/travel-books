@@ -3102,11 +3102,12 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 352,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: HathiTrust and IA page images only; Wikisource title search: nothing; Faded Page (web search): nothing; Darwin Online title search: nothing; exact-sentence web search (p. 84): nothing. Reprints: Outlook Verlag 2024 and HardPress 2013, both print on demand. Rejected before queuing on 2026-11-20 only under the old rule 5 (illustrator J. Medland unidentified), moved from `rejected` on 2026-11-29 (rule 5 replaced 2026-11-26). NOT checked: WorldCat, Distributed Proofreaders in progress, Wikisource author search (rate-limited).",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: HathiTrust and IA page images only; Wikisource title search: nothing; Faded Page (web search): nothing; Darwin Online title search: nothing; exact-sentence web search (p. 84): nothing. Reprints: Outlook Verlag 2024 and HardPress 2013, both print on demand. Rejected before queuing on 2026-11-20 only under the old rule 5 (illustrator J. Medland unidentified), moved from `rejected` on 2026-11-29 (rule 5 replaced 2026-11-26). NOT checked: WorldCat, Distributed Proofreaders in progress, Wikisource author search (rate-limited). 2026-11-29 (session, before starting): web search of title: scans and catalogue records only, no text, no reprint other than print on demand.",
    "note": "University of Pittsburgh scan, 500 ppi, jp2, 352 leaves. Frontispiece, folding map (leaf 19), plates facing pp. 53, 178, 211, 220; list of illustrations 37 items, mostly woodcuts in the text, and the 'Sketch survey' map. 9 chapters (pp. 1–246), then an appendix of notes on New Ireland and New Britain and a vocabulary (pp. 247–~290). Sydney by the Louisiades to Blanche Bay; life at Kininigunun and inland; George Brown's punitive expedition of 1878 (ch. VI); a cruise of the north coast to Willaumez Island, where his vessel is wrecked and looted. Follow the folios through at the scan check.",
-   "order": 301
+   "order": 301,
+   "started": "2026-11-29"
   },
   {
    "ia": "campingamongcan01johngoog",
