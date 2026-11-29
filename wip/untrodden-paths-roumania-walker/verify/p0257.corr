@@ -1,7 +1,0 @@
-Two things need to change. The last word on the page is broken by a hyphen ("money-"), so the trailing hyphen stays. The draft also has "grizzling" where the print has "grizzling" on a new line, which matches, so that is fine.
-
-{"find": "and a money-", "replace": "and a money-"}
-
-Checking the rest of the page against the draft, I found no other differences. The "money-" entry above is identical to the draft, so no change is needed. The correct reply is therefore:
-
-NONE

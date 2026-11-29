@@ -1,0 +1,99 @@
+{
+ "id": "untrodden-paths-roumania-walker",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Untrodden Paths in Roumania",
+ "short_title": "Untrodden Paths in Roumania",
+ "authors": [
+  {
+   "name": "Mrs. Walker",
+   "sort": "Walker, Mary Adelaide"
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1888,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "untroddenpathsin00walk_0",
+  "contributor": "Getty Research Institute",
+  "hidden_leaves": [
+   0,
+   381
+  ]
+ },
+ "regions": [
+  "Romania"
+ ],
+ "period": "1884–87",
+ "subjects": [
+  "Monasteries",
+  "Folk songs, Romanian"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "the Getty Research Institute's digitization leaf, not part of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "a blank page (the verso of the Getty leaf in the scan's sequence); not transcribed"
+  }
+ ],
+ "summary": "Mrs. Walker, an English writer and artist, describes travels in Romania made in the 1880s, illustrated with her own drawings. She begins at Galatz on the Danube, with a winter there and a chapter on Romanian ballads and popular beliefs. In June 1884 she and two other women visited the convents and monasteries of Moldavia—Adam, Agàpia, Niamtz, Sécu, Bistritza, and others—staying in their guest-houses, and went down the Bistritza on a timber raft. In 1887 she went from Bukurest to Curtea d’Argesch, Sinaïa, and Kronstadt in Transylvania, and back through Campu-Lung, Rimnik, and Horézu. The last two chapters are a sketch of Romanian history, the Phanariot princes, slavery and serfdom, and the monasteries. The book has seventy-seven pictures, most of them pen drawings set in the text.",
+ "omitted_from_reading": "The half-title, the printed contents, and the book’s title printed above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "Most of the drawings carry a title lettered by hand on the drawing; these titles are given as the pictures’ captions, with their line breaks as spaces. Three pictures have captions in type. On three drawings of wall paintings the lettering is an inscription and is part of the picture; on one (“Old Church of …”) the second line of the lettering was not printed.",
+  "Three drawings of Galatz (pp. 27, 31, 32) are signed “C.G.C.” rather than “M.W.”",
+  "Two full-page pictures printed sideways on text pages (pp. 65 and 107) and the sideways frontispiece are shown upright.",
+  "Romanian names are spelled, and accented, as printed, which is not always the same way in different places."
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "ornaments": [
+  "p0375-1"
+ ]
+}
