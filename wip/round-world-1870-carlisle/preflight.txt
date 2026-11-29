@@ -1,14 +1,11 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 1 words (30–220 expected)
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-[       ok] straight-quotes: no straight ' or " in the text
-[ FAIL (3)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0019: alifornia ,, ,, 231'…
-            - p0019: he Yo-semité Valley ,, ,, 251'…
-            - p0019: es of the Rio de la Plata ,, ,, 325'…
+[ FAIL (1)] straight-quotes: no straight ' or " in the text
+            - text: …"e Agra Fort—The Taj—Akbar's Tomb—Futtehpoor Sikri—S"…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -18,21 +15,13 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0025: …cs of the hard-|fought siege of… (hyphen removed; check) — the book hyphenates other “hard-” words: keep_hyphens?
-            - hyphen join at p0050: …riety of fruit-|trees and shrub… (hyphen removed; check)
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0165: …mandarins down-|wards (or shall… (hyphen removed; check)
-            - hyphen join at p0185: …also, and well-|executed plans … (hyphen removed; check) — the book prints “well-executed” elsewhere: keep_hyphens?
-            - hyphen join at p0259: … be quite ‘non-|plussed,’ for h… (hyphen removed; check)
-            - hyphen join at p0265: … is the ground-|owl, who stands… (hyphen removed; check) — the book hyphenates other “ground-” words: keep_hyphens?
-            - hyphen join at p0285: …nce of seventy-|five miles over… (hyphen removed; check) — the book prints “seventy-five” elsewhere: keep_hyphens?
-            - hyphen join at p0290: …e little steam-|launch which ma… (hyphen removed; check) — the book hyphenates other “steam-” words: keep_hyphens?
             - hyphen join at p0376: … it was accumu-|lating for itse… (hyphen removed; check)
             - hyphen join at p0394: …ions and isola-|tions of the li… (hyphen removed; check)
             - (and 16 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (1)] folios: printed page numbers that break the sequence
-            - p0291: page 263 after page 265 (p0290)
+[       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
@@ -42,7 +31,7 @@
             - p0014: 'Indian Railways—Palkees—Indigo Planters—Indigo—Wild-fowl—The Ganges 34'
             - p0014: 'The Doorga Khond—The Ghâts—The Pilgrims—The Well of Knowledge—The Mosq'
             - p0014: 'The Cawnpore Intrenchment—The Boat Massacre—The Well—The Lucknow Resid'
-            - p0015: 'The Agra Fort—The Taj-Akbar’s Tomb—Futtehpoor Sikri—Sheik Selim’s Tomb'
+            - p0015: "The Agra Fort—The Taj—Akbar's Tomb—Futtehpoor Sikri—Sheik Selim’s Tomb"
             - p0015: 'The Chandnee Chowk—The Fort—The Dewans—The Jumna Musjid—The Khootab—Hu'
             - p0015: 'Dâk Horses—Dâk Discomforts—Deyra Doon—Up from the Plains—Mussoorie—Hil'
             - p0015: 'The Bay of Bengal—Penang—Singapore—Chinese Gardens—The China Sea 95'
@@ -59,10 +48,10 @@
             - p0017: 'The Voyage—Chinese Passengers—The Farallones—San Francisco—The City—It'
             - p0017: 'The San Joaquin Valley—Californian Corn-growing—Californian Heat—Gold-'
             - p0017: 'The Sierra Nevada—The Sentinel Dome—The Glacier Rock—Inspiration Point'
-            - p0017: 'tahoe lake, the napa valley, and san josé.'
+            - p0017: 'Tahoe Lake, the Napa Valley, and San José.'
             - p0017: 'The Pacific Railroad—Donner Lake—Tahoe—Sacramento—The Napa Valley—Cali'
             - p0017: 'The Voyage, as it is, and as it was—The Coast—Manzanilla—Acapulco—Pana'
-            - p0017: 'panama to valparaiso.'
+            - p0017: 'Panama to Valparaiso.'
             - p0017: 'Payta—A Dry and Thirsty Land—Callao—Lima—Its poor appearance—The Oroya'
             - p0018: 'Valparaiso—Its Earthquakes—Its Climate—Chilian Horses and Chilian Ride'
             - p0018: 'Down the Coast—Off Cape Pillar—The Entrance to the Strait—Glaciers and'
@@ -86,29 +75,20 @@
             - kobe: kobé (p0016, p0189, p0193, p0194, p0195, p0197…); kôbé (p0192)
             - me: me (p0038, p0242); mé (p0239, p0244)
             - taj: taj (p0015); tâj (p0086, p0087, p0088)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0327: “aud” in …out, aud filled with a great vari…
-[look (18)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0030: “searing” — “swearing” is common (61; a letter dropped or transposed?)
-            - p0043: “suprised” — “surprised” is common (656; a letter dropped or transposed?)
-            - p0049: “progres” — “progress” is common (946; a letter dropped or transposed?)
-            - p0050: “lnxurious” — “luxurious” is common (199)
             - p0126: “tallo” — “tallow” is common (42; a letter dropped or transposed?)
-            - p0136: “regulary” — “regularly” is common (212; a letter dropped or transposed?)
-            - p0175: “neglcct” — “neglect” is common (140)
-            - p0178: “brighest” — “brightest” is common (92; a letter dropped or transposed?)
-            - p0184: “runing” — “running” is common (1482; a letter dropped or transposed?)
-            - p0200: “aristocratie” — “aristocratic” is common (70)
-            - p0244: “prings” — “springs” is common (505; a letter dropped or transposed?)
-            - p0306: “conflagation” — “conflagration” is common (41; a letter dropped or transposed?)
-            - p0320: “chaiu” — “chain” is common (509)
-            - p0327: “aud” — “and” is common (341454)
             - p0329: “statu” — “statue” is common (311; a letter dropped or transposed?)
             - p0341: “huger” — “hunger” is common (163; a letter dropped or transposed?)
             - p0396: “easing” — “ceasing” is common (57; a letter dropped or transposed?)
             - p0413: “siu” — “sin” is common (201)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … of Trinity College, Cambridge, left Southampton on Christmas Day 1869 and was back in England …
+            - book.json summary: … England thirteen months later, having gone round the world by steamer and rail. The book is ta…
+            - book.json summary: …apan: Nagasaki, the Inland Sea, Kobe and Osaka, Yokohama, Yed…
+            - book.json summary: …uth by Panama, Peru, and Chile, through the Strait of Magellan to Uruguay and Argentina, and home …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -118,4 +98,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: round-world-1870-carlisle v1 — 5 to fix, 0 waived; to look at: hyphen-joins 11, folios 1, contents 35, accents 6, misprints 1, rare-forms 18, doubled-words 2 — tools@5eb984d3 2026-11-29
+preflight FAIL: round-world-1870-carlisle v1 — 2 to fix, 0 waived; to look at: hyphen-joins 4, contents 35, accents 6, rare-forms 6, serial-commas 4, doubled-words 2 — tools@58c874e6 2026-11-29
