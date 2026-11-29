@@ -1,0 +1,49 @@
+# tess_compare: 338 pages; 39 word items; 6 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0007: pitch 42 against the book's 51 (0.82): small type typed as body text?
+p0016: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0017: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0018: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0019: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0020: pitch 35 against the book's 51 (0.69): small type typed as body text?
+## Words
+p0007: print?   file “London”, tesseract “Lonpon.”
+p0023: print?   file “five”, tesseract “Jive”
+p0024: print?   file “third”, tesseract “¢hird,”
+p0026: print?   file “JAPAN”, tesseract “APAN”
+p0026: print?   file “country”, tesseract “eountry”
+p0039: print?   file “door”, tesseract “daor”
+p0040: print?   file “met”, tesseract “mét”
+p0065: print?   file “superstitions”, tesseract “superstitutions”
+p0074: print?   file “façade”, tesseract “fagade.”
+p0083: print?   file “own”, tesseract “awn”
+p0091: print?   file “receives”, tesseract “réceives”
+p0098: print?   file “years”, tesseract “yeats”
+p0104: print?   file “injuries”, tesseract “fhjuries”
+p0119: print?   file “discipline”, tesseract “diseipline.”
+p0146: print?   file “care”, tesseract “nocare”
+p0154: print?   file “some”, tesseract “soine”
+p0162: print?   file “acquaintance”, tesseract “acquaintartce”
+p0162: print?   file “upon”, tesseract “ypon”
+p0173: print?   file “base”, tesseract “hase,”
+p0173: print?   file “really”, tesseract “reaHy”
+p0186: print?   file “tonga”, tesseract “¢onga,”
+p0193: print?   file “morsel”, tesseract “moisel”
+p0193: print?   file “your”, tesseract “vour”
+p0206: print?   file “conquering”, tesseract “conquerirfg”
+p0211: print?   file “cañons”, tesseract “cafions”
+p0214: print?   file “best”, tesseract “kest”
+p0238: print?   file “façade”, tesseract “fagade,”
+p0240: print?   file “been”, tesseract “béen”
+p0241: print?   file “landing”, tesseract “ianding”
+p0264: print?   file “conversation”, tesseract “conversatién”
+p0268: print?   file “kitchen”, tesseract “ztchen”
+p0286: print?   file “enclose”, tesseract “enclosé,”
+p0300: print?   file “mediæval”, tesseract “medizval”
+p0306: print?   file “æsthetic”, tesseract “esthetic”
+p0308: print?   file “æsthetic”, tesseract “esthetic”
+p0312: print?   file “seven”, tesseract “séven”
+p0313: print?   file “accounted”, tesseract “accotinted”
+p0343: print?   file “squares”, tesseract “squarés”
+p0346: print?   file “them”, tesseract “thém”
