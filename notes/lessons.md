@@ -95,6 +95,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   whether that reader can see (first calibration: Sonnet 27/30, Opus 30/30).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- A picture's id is its leaf (`pNNNN-k`): it cannot be moved to the next page file to stand after a verse there; leave it at the page end (*Journal of a Lady’s Travels*, 2026-11-29: preflight caught the missing image).
 - A map bound after the list of illustrations falls into that division and is left out of the reading editions: give it to `frontispiece` (it then opens the first chapter) (*Clark*, 2026-11-27: caught by the rendered look). Since 2026-11-29 preflight `omitted-edges` lists such a plate (*Wanderings in a Wild Country*: a reading division “Map” of its own).
 - A folding chart bound before the title page falls into the front matter and is left out of the reading editions: list it in `frontispiece` (two halves: the right half first, as each goes to the same place) (*Whittingham*, 2026-11-27: caught by the rendered look).
 - Pictures printed on the contents or list-of-illustrations pages go wherever those pages go (left out of the reading editions): say so in `omitted_from_reading` (*Present-Day Japan*, 2026-11-22). Not yet said in *The Burden of the Balkans* (Skenderbeg’s Helmet, p. xii) and *Via Rhodesia* (p. xiii): at their next versions.

@@ -1,8 +1,0 @@
-{"find": "official report, a huge", "replace": "official report, a huge"}
-{"find": "days’ march", "replace": "days’ march"}
-
-Wait — checking differences: the draft has "(the official report, a huge volume ... is lying before me)", which matches the page. Page differences found: "Anglo Indian" matches. The only change is "the Queen and Ameer" vs "me) and the Queen" — the draft's "before me) and" is missing.
-
-{"find": "lying before me) and the Queen", "replace": "lying before me) and the Queen"}
-
-NONE
