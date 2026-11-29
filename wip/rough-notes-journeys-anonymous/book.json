@@ -79,5 +79,26 @@
  "toc": {
   "subtitles": "all"
  },
- "omitted_from_reading": "The half-title, the printed contents, and the heading “Travels in Palestine, &c.” printed above the First Tour are in the JSON only."
+ "omitted_from_reading": "The half-title, the printed contents, and the heading “Travels in Palestine, &c.” printed above the First Tour are in the JSON only.",
+ "notes_on_text": [
+  "The writer’s spellings of place names, which vary (Shanghae and Shanghai, Hakoni and Hakoñi, Atàmi and Atâmi), are kept as printed, as are the different wordings of the chapter summaries in the contents and at the chapter openings.",
+  "The routes of the three tours, printed in capitals under each tour’s heading, are given in upper and lower case.",
+  "A footnote of several paragraphs on pp. 553–554 is given as one paragraph.",
+  "Ditto marks in the tables are shown as „."
+ ],
+ "keep_hyphens": [
+  "p0167",
+  "p0339",
+  "p0341",
+  "p0516",
+  "p0607"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
