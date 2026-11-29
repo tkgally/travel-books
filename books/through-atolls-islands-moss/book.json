@@ -1,7 +1,7 @@
 {
  "id": "through-atolls-islands-moss",
- "version": 1,
- "date": "2026-11-22",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "Through Atolls and Islands in the Great South Sea",
  "short_title": "Through Atolls and Islands",
  "authors": [
@@ -140,6 +140,11 @@
    "version": 1,
    "date": "2026-11-22",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “the the” (p. 155) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "omitted_from_reading": "The half-title, the publisher’s advertisement, the printed contents, and the list of illustrations are in the JSON only.",
@@ -188,11 +193,12 @@
   }
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

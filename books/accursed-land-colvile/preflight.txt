@@ -44,11 +44,17 @@
             - ya: ya (p0090, p0120, p0121); yā (p0012)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0093: “bint” — “hint” is common (71)
+            - p0093: “bint” — “hint” is common (103)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: … peninsula from Suez to Akabah, surveyed and levelled part of the…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0092: “in in” in …be very freely indulged in in the desert,…
+            - p0297: “there there” in …is pleasant enough; but there there is alway…
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: accursed-land-colvile v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 7, rare-forms 1, serial-commas 1 — tools@0d705913 2026-11-26
+preflight PASS: accursed-land-colvile v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 7, rare-forms 1, serial-commas 1, doubled-words 2 — tools@afe8892f 2026-11-29

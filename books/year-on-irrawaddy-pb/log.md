@@ -38,6 +38,8 @@ Notes: many printer's errors (the preface says so) and a corrigenda slip of 13 i
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-11-29 | PASS: year-on-irrawaddy-pb v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, quote-balance 2, contents 1, rare-forms 2, serial-commas 2, doubled-words 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “a a” (p. 175): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - “Part. I.” is printed with the stop and left so.

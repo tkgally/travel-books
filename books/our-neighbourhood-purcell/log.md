@@ -34,6 +34,8 @@ Notes: one long small-type footnote p. 113 (leaf 211); pill placards pp. 68–69
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-27 | preflight PASS: our-neighbourhood-purcell v1 — 0 to fix, 40 waived; to look at: hyphen-joins 3, quote-balance 2, accents 4, rare-forms 3 — tools@c8e1dd80 2026-11-27 | 29/29, 0 real errors in 6 pages | First publication. |
+| 2 | 2026-11-29 | PASS: our-neighbourhood-purcell v2 — 0 to fix, 40 waived; to look at: hyphen-joins 3, quote-balance 2, accents 4, rare-forms 2, doubled-words 2 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “away away” (p. 11); “do do” (p. 121): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

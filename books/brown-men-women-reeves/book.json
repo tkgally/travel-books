@@ -1,7 +1,7 @@
 {
  "id": "brown-men-women-reeves",
- "version": 2,
- "date": "2026-11-22",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "Brown Men and Women",
  "subtitle": "or, The South Sea Islands in 1895 and 1896",
  "short_title": "Brown Men and Women",
@@ -114,6 +114,11 @@
    "version": 2,
    "date": "2026-11-22",
    "note": "The tables of the footnotes on pp. 25 and 111 given in their notes (they were set as body text, splitting the paragraph around them)."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “have have” (p. 272) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "keep_hyphens": [
@@ -128,7 +133,7 @@
   }
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",

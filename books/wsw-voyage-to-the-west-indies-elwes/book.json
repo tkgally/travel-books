@@ -1,7 +1,7 @@
 {
  "id": "wsw-voyage-to-the-west-indies-elwes",
- "version": 1,
- "date": "2026-11-20",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "W.S.W.",
  "subtitle": "A Voyage in That Direction to the West Indies",
  "short_title": "W.S.W.",
@@ -30,6 +30,11 @@
    "version": 1,
    "date": "2026-11-20",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "Printer’s errors marked: “a a” (p. 110); “the the” (p. 128) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "regions": [
@@ -91,12 +96,12 @@
   }
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-20",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
   "fixed": 0,
-  "note": "pages p0055, p0061, p0068, p0077, p0132, p0171; 1 other difference (heading capitals, by the style rule), not an error; a second audit of the footnote-log and verse pages p0017, p0142: 10/10, 0 other differences"
+  "note": "text unchanged except listed fixes"
  }
 }

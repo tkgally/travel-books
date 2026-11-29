@@ -1,7 +1,7 @@
 {
  "id": "embassy-to-china-staunton",
- "version": 5,
- "date": "2026-11-22",
+ "version": 6,
+ "date": "2026-11-29",
  "title": "An Authentic Account of an Embassy from the King of Great Britain to the Emperor of China",
  "short_title": "Embassy to China",
  "authors": [
@@ -112,6 +112,11 @@
    "version": 5,
    "date": "2026-11-22",
    "note": "Title page typed line by line as printed. (both volumes)"
+  },
+  {
+   "version": 6,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “the the” (p. 264) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "edition_statement": "First edition, in two quarto volumes with a folio volume of plates",
@@ -217,7 +222,7 @@
   "The leaves of pages 423–426 of the first volume are bound out of order in the scanned copy; they are read here in the right order."
  ],
  "audit": {
-  "version": 5,
+  "version": 6,
   "date": "2026-11-21",
   "pages": 6,
   "recall": "30/30",

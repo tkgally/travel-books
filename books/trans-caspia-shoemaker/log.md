@@ -37,6 +37,8 @@ Scan check: all 9 sheets 2026-11-21 (Opus subagent); ~25 pages at full or half s
 | 2 | 2026-11-21 | trans-caspia-shoemaker v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 1, contents 21, accents 1 — tools@28b48c1e 2026-11-21 | as v1 (text unchanged except listed fixes) | p. 30 “ean” → [[corr]] can (reader, issue #100) |
 | 3 | 2026-11-21 | trans-caspia-shoemaker v3 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 1, contents 21, accents 1 — tools@636b1b8d 2026-11-21 | as v2 (text unchanged except listed fixes) | “wili” for “will” (p. 91); a broken “l” read as “i”: “truiy” for “truly” (p. 4) (review after forty books, sweep checked on the scan) |
 | 4 | 2026-11-22 | PASS: trans-caspia-shoemaker v4 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 1, contents 21, caption-tail 1, accents 1, rare-forms 10, serial-commas 4 — tools@528b2324 2026-11-22 | as before (text unchanged except the title page) | Title page typed line by line as printed (checked on the scan by an Opus subagent; 01.html looked at for two) |
+| 5 | 2026-11-29 | PASS: trans-caspia-shoemaker v5 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 1, contents 21, caption-tail 1, accents 1, rare-forms 10, serial-commas 4, doubled-words 1 — tools@afe8892f 2026-11-29 | as v4 (text unchanged except listed fixes) | “the the” (p. 116): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

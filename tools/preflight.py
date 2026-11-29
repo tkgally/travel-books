@@ -66,6 +66,7 @@ CHECKS = collections.OrderedDict([
     ("line-breaks",     ("observe", "a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?")),
     ("omitted-edges",   ("observe", "the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)")),
     ("running-heads",   ("observe", "a heading at a page top that repeats a heading of the page before: a running head typed as a heading?")),
+    ("doubled-words",   ("observe", "a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
@@ -502,6 +503,49 @@ def check_missing_stop(pages):
                 if m.group(2) in ("He", "His") and m.group(1) in DIVINE_AFTER:
                     continue
                 out.append(f"{leaf}: “{m.group(1)} {m.group(2)}” in …{line[max(0, m.start() - 25):m.end() + 10].strip()}…")
+    return out
+
+
+DOUBLE_OK = {("had", "had"), ("that", "that")}
+DOUBLED = re.compile(r"\b(" + WORD + r")(?=(?:[ \t]+|[ \t]*\n[ \t]*)(" + WORD + r")\b)")   # overlapping pairs
+
+
+def _doubled_plain(t):
+    """Prose of a page for the doubled-word list: verse, tables, headings, [[corr]], markup and tags taken out."""
+    t = re.sub(r"<verse>.*?</verse>", "\n\n", t, flags=re.S)
+    t = "\n".join(l for l in t.split("\n") if not l.lstrip().startswith(("|", "#")))
+    t = re.sub(r"\[\[corr [^\]]*\]\]|\[\[image:[^\]]*\]\]|\[\[side:[^\]]*\]\]|\[\[page [^\]]*\]\]", " ; ", t)
+    t = re.sub(r"<i>.*?</i>", " ; ", t, flags=re.S)
+    t = re.sub(r"\[\[[^\]]*\]\]", "", t)
+    return re.sub(r"<[^>]+>", "", t)
+
+
+def check_doubled_words(pages):
+    """A word repeated with nothing between (“of | of” across a line end), in prose, or across a page join made by
+    [[cont]]: every stage copies it and no other check lists it (*A Journey to Marocco*: seven, found by a
+    spot-read's sweep, 2026-11-28). “had had” and “that that” are good English and not listed."""
+    out, last = [], ""
+    for leaf, t in pages:
+        plain = _doubled_plain(t)
+        def found(m, text):
+            a, b = m.group(1), m.group(2)
+            if a.lower() != b.lower() or (a.lower(), b.lower()) in DOUBLE_OK:
+                return
+            out.append(f"{leaf}: “{a} {b}” in …{' '.join(text[max(0, m.start() - 25):m.end() + 15].split())}…")
+        for m in DOUBLED.finditer(plain):
+            found(m, plain)
+        body = t.lstrip()
+        if body.startswith("[[page"):
+            body = body.split("\n", 1)[1].lstrip() if "\n" in body else ""
+        if body.startswith("[[cont]]") and last:
+            first = re.match(r"\s*(" + WORD + r")", _doubled_plain(body))
+            prev = re.search(r"(" + WORD + r")\s*$", last)
+            if first and prev:
+                joined = prev.group(1) + " " + first.group(1)
+                m = DOUBLED.match(joined)
+                if m:
+                    found(m, joined)
+        last = plain.rstrip() if plain.strip() else last
     return out
 
 
@@ -1032,6 +1076,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["accents"] = check_accents(pages)
         res["misprints"] = check_misprints(pages)
         res["missing-stop"] = check_missing_stop(pages)
+        res["doubled-words"] = check_doubled_words(pages)
         pub = os.path.join(os.path.dirname(HERE), "books")
         corpus = corpus_counts(pub)
         if os.path.normpath(os.path.dirname(bookdir)) == os.path.normpath(pub):

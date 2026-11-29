@@ -32,5 +32,7 @@ Notes: chapter summaries in small capitals; drop capitals; footnotes (* †), mo
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-28 | preflight PASS: across-central-america-boddam-whetham v1 — 0 to fix, 1 waived; to look at: hyphen-joins 4, caption-tail 1, accents 7, rare-forms 7, serial-commas 2, missing-stop 1 — tools@107a1591 2026-11-28 | 30/30; 0 real errors / 6 pages | waiver: leaves p0006 (IA notice). Spot-read: 34 printed misprints marked in all, openings, summaries; rendered look: Chapter I's head-piece had fallen into the JSON-only head title (moved below it). Total model cost $37.59 |
+| 2 | 2026-11-29 | PASS: across-central-america-boddam-whetham v2 — 0 to fix, 1 waived; to look at: hyphen-joins 4, caption-tail 1, accents 7, rare-forms 6, serial-commas 2, doubled-words 1, missing-stop 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “ride ride” (p0103): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues

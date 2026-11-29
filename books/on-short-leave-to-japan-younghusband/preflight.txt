@@ -18,22 +18,12 @@
             - hyphen join at p0243: … had the grati-|fication of mee… (hyphen removed; check)
             - hyphen join at p0258: …actically iden-|tical, three or… (hyphen removed; check)
             - (and 6 joins giving a word the book prints whole elsewhere: not listed)
-[look (12)] joins: page joins: missing [[cont]], or [[cont]] after a closed sentence
-            - p0027: [[cont]] after a closed sentence …'as systematically seized.' | 'One party of Chinamen ove'
-            - p0031: [[cont]] after a closed sentence …'r given by the bucketful.' | 'They also squirted goat’s'
-            - p0033: [[cont]] after a closed sentence …'Acheen, laying in stores.' | 'Acheen lies at the north '
-            - p0035: [[cont]] after a closed sentence …'tarted off for the falls.' | 'But we knew the ways of t'
-            - p0091: [[cont]] after a closed sentence …'iasm of Sir Edwin Arnold.' | 'Perhaps the views of old '
-            - p0093: [[cont]] after a closed sentence …'m—probably aides-de-camp.' | 'Next came part of the esc'
-            - p0109: [[cont]] after a closed sentence …'od upright of themselves.' | 'Large swords—two apiece—a'
-            - p0111: [[cont]] after a closed sentence …'nt—and then dies finally.' | 'After which, being out of'
+[ look (1)] joins: page joins: missing [[cont]]
             - p0161: no [[cont]] but the page before ends …'y Jingo, if we do,’ etc.—' and this one starts 'therefore invokes a real '
-            - p0191: [[cont]] after a closed sentence …'full-grown European male.' | 'Draught horses, draught d'
-            - p0236: [[cont]] after a closed sentence …'ourns of a week or under.' | 'At hotels where one atten'
-            - p0261: [[cont]] after a closed sentence …'rands of stout whip-cord.' | 'One blanket is carried un'
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [look (15)] contents: entries of the printed contents with no matching heading
             - p0013: 'The length of India by train in the hot season—Calcutta—A cyclone in D'
             - p0013: 'Penang—The Dutch war in Acheen—A fifty-year campaign—Enforced visit to'
@@ -50,6 +40,36 @@
             - p0016: 'Osaka—Dante’s Inferno—The river by night—Nara—The Daibutsu—A mermaid—T'
             - p0017: 'Financial—Expenses of journey to Japan—Curio buying—Hotels in India, C'
             - p0017: 'The army of Japan—The death of feudalism—Rise of the standing army—Jap'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (6)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - charge: charge (p0056, p0102, p0132, p0158, p0164, p0174…); chargé (p0242)
+            - hotel: hotel (p0013, p0014, p0015, p0016, p0019, p0041…); hôtel (p0070)
+            - piece: piece (p0067, p0104, p0117, p0158, p0159, p0161…); pièce (p0093)
+            - qua: qua (p0216); quâ (p0053)
+            - sake: sake (p0093, p0186); saké (p0169, p0202, p0252)
+            - sine: sine (p0053); sinê (p0216)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0077: “monter” — “monster” is common (198; a letter dropped or transposed?)
+            - p0084: “pough” — “plough” is common (112; a letter dropped or transposed?)
+            - p0226: “firework” — “fireworks” is common (82; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …f Penang, Singapore, Hong Kong, and Shanghai to Kobe and Yokohama.…
+            - book.json summary: …Tokyo, Nikko, Ikao, and Hakone, went along the Tokaido to Lake Biwa and Kyoto, and ended at …
+            - book.json summary: …Tokaido to Lake Biwa and Kyoto, and ended at Osaka and Nara. He writes abou…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0176: “in in” in …t day, and more streamed in in their place…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: on-short-leave-to-japan-younghusband v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 12, contents 15 — tools@df843f7 2026-11-20
+preflight PASS: on-short-leave-to-japan-younghusband v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, contents 15, accents 6, rare-forms 3, serial-commas 3, doubled-words 1 — tools@afe8892f 2026-11-29

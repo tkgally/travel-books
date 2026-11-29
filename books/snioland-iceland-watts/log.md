@@ -34,6 +34,8 @@ To take care of: running heads (topic heads on rectos); asterisk footnotes (p. 3
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS, 0 to fix, 0 waived; look: hyphen-joins 7 (read), accents 8 (all as printed, on crops), rare-forms 1 (necessaris: printed), serial-commas 4 (no lists) — tools@fad199f4 | 30/30; 0 real | spot-read and accents (Opus subagent, crops): Bruar À ×2, the date on p0038, two captions; rendered look: book page, title page, first section, Notes (narrow); Claude $20.97 |
+| 2 | 2026-11-29 | PASS: snioland-iceland-watts v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 8, rare-forms 2, serial-commas 4, doubled-words 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “a a” (p. 175): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - The endnote numerals are not linked to the notes (the markup has no endnotes).

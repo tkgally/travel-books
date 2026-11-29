@@ -2067,6 +2067,29 @@ class MissingStop(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["missing-stop"][0], "observe")
 
 
+class DoubledWords(unittest.TestCase):
+    """*A Journey to Marocco* (2026-11-28): seven words repeated across a line end (“of | of”), copied by every stage
+    and listed by no check; a spot-read's regex sweep found them. Preflight lists a word repeated with nothing
+    between, on a page or across a page join (review after 135 books)."""
+
+    def test_listed(self):
+        pages = [("p0001", "We went to the the town.\n\nIt was of\nof no use, and we left"),
+                 ("p0002", "[[cont]]left at once, as In in the morning.")]
+        items = preflight.check_doubled_words(pages)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0001", "p0001", "p0002", "p0002"])
+        self.assertIn("“the the”", items[0])
+
+    def test_not_listed(self):
+        pages = [("p0001", "He had had enough; that that was so; [[corr of of|of]] it; <i>bon bon</i> and a lamp. Lamp"),
+                 ("p0002", "<verse>\nCome, come away\n</verse>\n\n| a | a |\n[[image: a a picture]] [[fnref *]] [[fnref * again]]"),
+                 ("p0003", "Kow-tow, tow-path; [[page 12]] 12 men"),
+                 ("p0004", "[[cont]]a new page")]
+        self.assertEqual(preflight.check_doubled_words(pages), [])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["doubled-words"][0], "observe")
+
+
 class RareForms(unittest.TestCase):
     """Review after forty books: 15 printed misprints in 11 books (“hnndred”, “numher”, “entranee”), none marked;
     the collection itself serves as the dictionary."""

@@ -55,6 +55,8 @@ full size: the map (p0023–p0024). Problems: none in the text; the map's fold s
 | 2 | 2026-11-20 | preflight PASS: our-ride-through-asia-minor-scott-stevenson v2 — 0 to fix, 4 waived; to look at: hyphen-joins 1, accents 10 — tools@9de0b2b 2026-11-20 | record copied (text unchanged except listed fixes) | Accents checked on the scan at the review after twenty books (new preflight list `accents`). p0410: “Zêna” corrected to “Zéna” as printed (a clear acute). |
 | 3 | 2026-11-21 | our-ride-through-asia-minor-scott-stevenson v3 — 0 to fix, 4 waived; to look at: hyphen-joins 1, accents 10 — tools@636b1b8d 2026-11-21 | as v2 (text unchanged except listed fixes) | “eame” for “came” (p. 100) (review after forty books, sweep checked on the scan) |
 | 4 | 2026-11-21 | our-ride-through-asia-minor-scott-stevenson v4 — 0 to fix, 4 waived; to look at: hyphen-joins 1, accents 10, rare-forms 4 — tools@7614af67 2026-11-21 | as v3 (text unchanged except listed fixes) | “all” for “all.” (p. 247) (found by a sweep of all the books after a reader’s report (issue #117), checked on the scan). |
+| 5 | 2026-11-29 | PASS: our-ride-through-asia-minor-scott-stevenson v5 — 0 to fix, 4 waived; to look at: hyphen-joins 1, accents 10, rare-forms 4, serial-commas 7, doubled-words 1 — tools@afe8892f 2026-11-29 | as v4 (text unchanged except listed fixes) | “are are” (p. 217): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - The map's fold strip is missing from the scan (`notes_on_text`).

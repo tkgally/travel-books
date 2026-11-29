@@ -33,6 +33,8 @@ Notes: chapter synopses and index in small type; å ä ö frequent (Å sometimes
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-27 | preflight PASS: summer-tour-in-finland-waineman v1 — 0 to fix, 4 waived; to look at: folios 1, accents 7, rare-forms 1, serial-commas 4 — tools@430a8bef 2026-11-27 | 30/30, 0 real errors in 6 pages | First publication. |
+| 2 | 2026-11-29 | PASS: summer-tour-in-finland-waineman v2 — 0 to fix, 4 waived; to look at: folios 1, accents 7, serial-commas 4 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “a a” (p. 35): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - Draft (Opus, 429 pages, $29.66, 0 errors, 0 refused, no 〓); the three extra leaves merged in; draft p0122 (the cut-off plate) deleted: p0122a replaces it (waive `leaves` p0122, p0030, p0031, p0009, p0010).

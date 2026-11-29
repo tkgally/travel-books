@@ -49,6 +49,8 @@ Scan check: all sheets, 23 folios at full size (Opus subagent), 2026-11-21: GOOD
 | 3 | 2026-11-21 | parsons-holiday-allen v3 — 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, contents 11, verse-joins 1, accents 10 — tools@636b1b8d 2026-11-21 | as v2 (text unchanged except listed fixes) | “ignorancc” for “ignorance” (p. 222) (review after forty books, sweep checked on the scan) |
 | 4 | 2026-11-21 | parsons-holiday-allen v4 — 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, contents 11, verse-joins 1, accents 10, rare-forms 1, missing-stop 1 — tools@25267f47 2026-11-21 | as v3 (text unchanged except listed fixes) | “service” for “service.” (p. 35); “courtyard” for “courtyard.” (p. 40); “dismouted” for “dismounted” (p. 40) (found by a sweep of all the books after a reader’s report (issue #117), checked on the scan). |
 | 5 | 2026-11-22 | PASS, 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, contents 11, verse-joins 1, accents 10, rare-forms 3, serial-commas 2, missing-stop 1 — tools@ed86e62f 2026-11-22 | as v4 | 2 printer’s errors of a dropped or transposed letter marked and corrected: “decendants” for “descendants”, “clegyman” for “clergyman”. Found by the review after fifty-five books (`rare-forms` extended), each checked on the scan by an Opus subagent. |
+| 6 | 2026-11-29 | PASS: parsons-holiday-allen v6 — 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, contents 11, verse-joins 1, accents 10, serial-commas 2, doubled-words 1, missing-stop 1 — tools@afe8892f 2026-11-29 | as v5 (text unchanged except listed fixes) | “the the” (p. 84): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

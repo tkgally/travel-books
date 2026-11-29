@@ -54,6 +54,8 @@ Period racial language in running heads and the p. 70 note (Morant Bay).
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-20 | PASS — 0 to fix, 24 waived (spacing p0017, p0175: ditto marks); to look at: hyphen-joins 6 (read) — tools@2c267b5 | 30/30 + 10/10; 0 real errors / 8 pages | first publication; rendered look: book page, ch. I wide, ch. IX narrow |
+| 2 | 2026-11-29 | PASS: wsw-voyage-to-the-west-indies-elwes v2 — 0 to fix, 24 waived; to look at: hyphen-joins 6, accents 2, rare-forms 1, serial-commas 2 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “a a” (p. 110); “the the” (p. 128): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

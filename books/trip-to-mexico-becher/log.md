@@ -34,6 +34,8 @@ Scan check (Opus subagent, 2026-11-21): all sheets; folios followed; plates and 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-21 | trip-to-mexico-becher v1 — 0 to fix, 33 waived; to look at: hyphen-joins 8, quote-balance 1, contents 11, accents 11, rare-forms 2 — tools@86782255 2026-11-21 | 29/29; 0 real errors / 6 pages | first publication; waivers: 32 tissue-guard leaves, a ditto mark in the index; rare-forms 2 (hones, bard) real words |
+| 2 | 2026-11-29 | PASS: trip-to-mexico-becher v2 — 0 to fix, 33 waived; to look at: hyphen-joins 8, quote-balance 1, contents 11, openings 1, accents 11, rare-forms 6, serial-commas 4, doubled-words 3 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “and and” (p. 174): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - Footnotes printed in several paragraphs (a quoted letter in a note to Letter No. 8; Madame Calderon in Letter No. 4) are one paragraph each (notes_on_text).

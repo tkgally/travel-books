@@ -1,7 +1,7 @@
 {
  "id": "trans-caspia-shoemaker",
- "version": 4,
- "date": "2026-11-22",
+ "version": 5,
+ "date": "2026-11-29",
  "title": "Trans-Caspia",
  "subtitle": "The Sealed Provinces of the Czar",
  "short_title": "Trans-Caspia",
@@ -66,6 +66,11 @@
    "version": 4,
    "date": "2026-11-22",
    "note": "Title page typed line by line as printed."
+  },
+  {
+   "version": 5,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “the the” (p. 116) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "divisions": [
@@ -217,7 +222,7 @@
   "p0277"
  ],
  "audit": {
-  "version": 4,
+  "version": 5,
   "date": "2026-11-21",
   "pages": 6,
   "recall": "30/30",

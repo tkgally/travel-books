@@ -32,6 +32,8 @@ To take care of: verse (letter openings; “A New Year Garland” pp. 209–211)
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS: 0 to fix, 3 waived (spacing p0484 ditto marks; keep_hyphens) — tools@4a3b90bb 2026-11-22 | 30/30; 0 real / 6 pages | spot-read (Opus subagent: front matter, contents, verse, documents, appendix, blots against the UC copy, tesseract comparison p0035–p0481): 30 edits; printed misprints marked: aud, bnt, memhers, facc, arried, fonnd, covere, excedingly, Provice, Majesy, Hin, doos, ban, and two missing stops; small-capital initials in the contents and appendix; a stanza wrongly joined (p0243). Rendered look: book page, title page, Letter I, Letter XXVII. |
+| 2 | 2026-11-29 | PASS: china-and-japan-voyage-thither-lawrence v2 — 0 to fix, 3 waived; to look at: hyphen-joins 1, quote-balance 3, contents 87, verse-joins 1, accents 3, rare-forms 7, serial-commas 2, doubled-words 5, missing-stop 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “a a” (p. 189): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

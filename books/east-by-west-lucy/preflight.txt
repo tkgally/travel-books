@@ -49,10 +49,10 @@
             - sake: sake (p2031); saké (p1220, p1226, p1238, p1249, p1250, p2023…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p1281: “ber” — “her” is common (12533)
-            - p2175: “persiste” — “persisted” is common (57; a letter dropped or transposed?)
-            - p2193: “populate” — “populated” is common (86; a letter dropped or transposed?)
-            - p2326: “tanked” — “thanked” is common (91; a letter dropped or transposed?)
+            - p1281: “ber” — “her” is common (13056)
+            - p2175: “persiste” — “persisted” is common (61; a letter dropped or transposed?)
+            - p2193: “populate” — “populated” is common (90; a letter dropped or transposed?)
+            - p2326: “tanked” — “thanked” is common (98; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …o had worked for Isabella Bird, and went on by sea to Kobe and Kioto. From there th…
@@ -60,10 +60,15 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (4)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p1257: “at at” in …the roadside was sneered at at the time as…
+            - p2215: “one one” in …h of civilization. I met one one morning st…
+            - p2278: “to to” in …h determined him to move to to Futtehpore…
+            - p2340: “in in” in …oes not produce and deal in in increasing…
 [ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p1016: “others It” in …ish, and disappeared. At others It shook its head,…
             - p1025: “as She” in …to be found in “English as She is Spoke,” t…
             - p1128: “be His” in …mong us. But it will all be His direction, and with…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: east-by-west-lucy v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, accents 10, rare-forms 4, serial-commas 2, missing-stop 3 — tools@96e14a45 2026-11-28
+preflight PASS: east-by-west-lucy v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, accents 10, rare-forms 4, serial-commas 2, doubled-words 4, missing-stop 3 — tools@afe8892f 2026-11-29

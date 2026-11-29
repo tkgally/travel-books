@@ -49,6 +49,8 @@ problems: none.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-11-29 | PASS: adrift-in-new-zealand-elkington v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, joins 1, rare-forms 2, serial-commas 2, doubled-words 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “the the” (p. 20): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - p. 46 ends “But enough of other people’s ignorance,” and p. 47 begins a new paragraph after a plate: as printed.

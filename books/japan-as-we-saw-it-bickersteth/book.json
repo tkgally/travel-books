@@ -1,7 +1,7 @@
 {
  "id": "japan-as-we-saw-it-bickersteth",
- "version": 2,
- "date": "2026-11-22",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "Japan As We Saw It",
  "short_title": "Japan As We Saw It",
  "authors": [
@@ -50,6 +50,11 @@
    "version": 2,
    "date": "2026-11-22",
    "note": "A printer’s error of a dropped or transposed letter marked and corrected: “ashion” for “fashion”."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “the the” (p. 146) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "frontispiece": "p0006-1",
@@ -104,7 +109,7 @@
   "p0297"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-21",
   "pages": 6,
   "recall": "29/30",

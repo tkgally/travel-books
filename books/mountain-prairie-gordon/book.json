@@ -1,7 +1,7 @@
 {
  "id": "mountain-prairie-gordon",
- "version": 1,
- "date": "2026-11-27",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "Mountain and Prairie",
  "subtitle": "A Journey from Victoria to Winnipeg via Peace River Pass",
  "short_title": "Mountain and Prairie",
@@ -93,6 +93,11 @@
    "version": 1,
    "date": "2026-11-27",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “as as” across the page break (p. 289) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "subjects": [
@@ -101,11 +106,12 @@
   "Prairie travel"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-27",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

@@ -41,6 +41,9 @@
 [ look (2)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
             - p0013: after the caption: '[[center]] PHILADELPHIA'
             - p0017: after the caption: '[[center]] Chapter I.'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0353: opening in small capitals ('A<sc>bacus</sc>, <pref>237</pref>'); most chapters open in full capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -50,7 +53,9 @@
             - no: no (p0015, p0019, p0026, p0027, p0029, p0030…); nô (p0020, p0152, p0203, p0343, p0344, p0347…)
             - sake: sake (p0016, p0184, p0209, p0247, p0256, p0274…); saké (p0065, p0108, p0119, p0152, p0153)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0079: “remaking” — “remarking” is common (64; a letter dropped or transposed?)
+            - p0346: “darma” — “drama” is common (112; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …e of 1902. As her preface says, the letters are arranged by place and subject rather than …
@@ -59,7 +64,17 @@
             - book.json summary: …usoleums and festival at Nikko, with the life of Ieyasu and the persecution of t…
             - book.json summary: …ess, and Diet; and the theatre, from a Tokyo playhouse and the actor Danjuro to…
             - book.json omitted_from_reading: …and index are in the JSON only, with the four pictures printed on the pages of the contents and the list (“Japanese …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0056: “is is” in …about it, and what there is is horribly in…
+            - p0064: “Ta ta” in …e startled me by saying “Ta ta, madam,” by…
+            - p0132: “happens happens” in …surprise or horror; what happens happens, and t…
+            - p0152: “in in” in …ext we of the laity came in in troops and…
+            - p0316: “There there” in …ps below the front door. There there was the…
+            - p0340: “in in” in …ground, and finally goes in in an agony of…
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: present-day-japan-davidson v1 — 0 to fix, 2 waived; to look at: hyphen-joins 2, joins 3, quote-balance 1, contents 10, caption-tail 2, accents 5, serial-commas 6 — tools@5d7b83a2 2026-11-22
+preflight PASS: present-day-japan-davidson v2 — 0 to fix, 2 waived; to look at: hyphen-joins 2, joins 3, quote-balance 1, contents 10, caption-tail 2, openings 1, accents 5, rare-forms 2, serial-commas 6, doubled-words 6 — tools@afe8892f 2026-11-29

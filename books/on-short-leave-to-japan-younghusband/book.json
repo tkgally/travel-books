@@ -1,7 +1,7 @@
 {
  "id": "on-short-leave-to-japan-younghusband",
- "version": 1,
- "date": "2026-11-20",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "On Short Leave to Japan",
  "short_title": "On Short Leave to Japan",
  "authors": [
@@ -27,6 +27,11 @@
    "version": 1,
    "date": "2026-11-20",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “and and” (leaf p0204) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "regions": [
@@ -75,12 +80,12 @@
   "The signboards and the notice that the author copied are set in ruled boxes in the book; here they are centred lines or, for the two signboards side by side on page 41, a table."
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-20",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
   "fixed": 0,
-  "note": "p0089, p0096, p0108, p0122, p0220, p0249; one candidate (the heading 'Chapter VI', printed in capitals: regularized by policy)"
+  "note": "text unchanged except listed fixes"
  }
 }

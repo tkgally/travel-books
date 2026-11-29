@@ -1,7 +1,7 @@
 {
  "id": "eastern-seas-bax",
- "version": 3,
- "date": "2026-11-22",
+ "version": 4,
+ "date": "2026-11-29",
  "title": "The Eastern Seas",
  "collection": "jatsi",
  "authors": [
@@ -67,6 +67,11 @@
    "version": 3,
    "date": "2026-11-22",
    "note": "Title page typed line by line as printed."
+  },
+  {
+   "version": 4,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “as as” (p. 3) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "divisions": [
@@ -127,7 +132,7 @@
   "p0262"
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-21",
   "pages": 6,
   "recall": "30/30",

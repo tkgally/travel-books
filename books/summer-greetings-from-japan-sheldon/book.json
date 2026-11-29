@@ -1,7 +1,7 @@
 {
  "id": "summer-greetings-from-japan-sheldon",
- "version": 2,
- "date": "2026-11-22",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "Summer Greetings from Japan",
  "short_title": "Summer Greetings from Japan",
  "authors": [
@@ -39,6 +39,11 @@
    "version": 2,
    "date": "2026-11-22",
    "note": "Title page typed line by line as printed."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "Printer’s errors marked: “I I” (p. 61); “of of” (p. 85) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "regions": [
@@ -165,7 +170,7 @@
   "p0113"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-20",
   "pages": 6,
   "recall": "30/30",

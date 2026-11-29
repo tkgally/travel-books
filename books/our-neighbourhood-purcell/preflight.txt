@@ -38,14 +38,18 @@
             - sake: sake (p0039, p0103, p0113); saké (p0015, p0017, p0023, p0031, p0037, p0038…); sakê (p0045, p0114, p0116)
             - zojoji: zojoji (p0211); zojôji (p0202, p0208)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0098: “pieced” — “pierced” is common (108; a letter dropped or transposed?)
-            - p0108: “sieze” — “seize” is common (98; a letter dropped or transposed?)
-            - p0215: “ultivated” — “cultivated” is common (555; a letter dropped or transposed?)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0098: “pieced” — “pierced” is common (142; a letter dropped or transposed?)
+            - p0215: “ultivated” — “cultivated” is common (681; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0095: “Many many” in …efitting by its moral. “Many many years ago…
+            - p0154: “Many many” in …in this wise they say. Many many years ago…
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: our-neighbourhood-purcell v1 — 0 to fix, 40 waived; to look at: hyphen-joins 3, quote-balance 2, accents 4, rare-forms 3 — tools@c8e1dd80 2026-11-27
+preflight PASS: our-neighbourhood-purcell v2 — 0 to fix, 40 waived; to look at: hyphen-joins 3, quote-balance 2, accents 4, rare-forms 2, doubled-words 2 — tools@afe8892f 2026-11-29

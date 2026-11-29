@@ -33,6 +33,8 @@ No footnotes, tables, appendix, index or advertisements. Short verse and hymn li
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-11-29 | PASS: syria-from-the-saddle-terhune v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, openings 1, verse-joins 1, accents 7, rare-forms 1, serial-commas 3, doubled-words 1, missing-stop 5 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “the the” (p. 25): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - Rendered look (Opus subagent, 1280 and 390 px; EPUB nav): after the contents fix, no fault. The oval tail-piece photograph is cropped as a rectangle.

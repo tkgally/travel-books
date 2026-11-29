@@ -38,6 +38,8 @@ Scan check: all ten sheets and 16 leaves at full size (Opus subagent), folios fo
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS, 0 to fix, 2 waived; look: hyphen-joins 2 (real), joins 3 (list of illustrations pages), quote-balance 1 (quote over a page), contents 10 (summaries), caption-tail 2 (title page, contents), accents 5 (as printed), serial-commas 6 (no lists) — tools@5d7b83a2 | 30/30; 0 real | Claude $37.04 |
+| 2 | 2026-11-29 | PASS: present-day-japan-davidson v2 — 0 to fix, 2 waived; to look at: hyphen-joins 2, joins 3, quote-balance 1, contents 10, caption-tail 2, openings 1, accents 5, rare-forms 2, serial-commas 6, doubled-words 6 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “the the” (p. 285): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - The four pictures on the contents and list pages are not in the reading editions.

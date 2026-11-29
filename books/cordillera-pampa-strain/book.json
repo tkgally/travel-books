@@ -1,7 +1,7 @@
 {
  "id": "cordillera-pampa-strain",
- "version": 2,
- "date": "2026-11-22",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "Cordillera and Pampa, Mountain and Plain",
  "subtitle": "Sketches of a Journey in Chili, and the Argentine Provinces, in 1849",
  "short_title": "Cordillera and Pampa",
@@ -48,6 +48,11 @@
    "version": 2,
    "date": "2026-11-22",
    "note": "Printed “th” for “the” marked as a printer’s error (reported by a reader)."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “a a” (p. 167) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "waivers": [
@@ -107,7 +112,7 @@
   "The printed list of errata is applied: each correction is marked in the text and listed below."
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-22",
   "pages": 7,
   "recall": "33/34",
