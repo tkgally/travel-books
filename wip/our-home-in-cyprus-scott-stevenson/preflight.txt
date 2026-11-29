@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 1 words (30–220 expected)
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -15,50 +14,41 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0017: …made Assistant-|Commissioner of… (hyphen removed; check) — the book prints “assistant-commissioner” elsewhere: keep_hyphens?
-            - hyphen join at p0068: …oors; the snow-|capped mountain… (hyphen removed; check) — the book prints “snow-capped” elsewhere: keep_hyphens?
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0102: …the hope of im-|proving the rev… (hyphen removed; check)
             - hyphen join at p0145: … care to culti-|vate more than … (hyphen removed; check)
             - hyphen join at p0262: …ast of its com-|pleteness and l… (hyphen removed; check)
             - (and 11 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (3)] folios: printed page numbers that break the sequence
-            - p0367: page 21 after page 317 (p0363)
-            - p0370: page 324 after page 21 (p0367)
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0370: page 324 after page 317 (p0363)
             - p0386: page 4 after page 332 (p0378)
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
-[ look (5)] contents: entries of the printed contents with no matching heading
+[ look (1)] contents: entries of the printed contents with no matching heading
             - p0021: 'Life in Kyrenia.'
-            - p0026: 'A salt lake—An Eastern scene—Kiti and its turkeys—Scenic harmony of co'
-            - p0027: 'A new departure—Resolve to use tents—Our cavalcade—Halleel as a tent-p'
-            - p0027: 'The two roads to Kantara—A mountain pass—Kantara—Its scenery—An Easter'
-            - p0028: 'The Karpass district—Ruins of Gastria—St. Theodoro—Heptakomi—English s'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (4)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0011: opening in small capitals ('M<sc>y</sc> D<sc>earest</sc> M<sc>other<'); most chapters open in full capitals
-            - p0159: opening in small capitals ('T<sc>he</sc> Court was forbidden ground '); most chapters open in full capitals
-            - p0171: opening in small capitals ('I <sc>shall</sc> never forget my ride to'); most chapters open in full capitals
-            - p0202: opening in small capitals ('G<sc>alloping</sc> without drawing rein '); most chapters open in full capitals
 [ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0189: verse continued from p0188: stanzas before [5, 2] | here [3, 5, 5] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0007, p0011, p0012, p0013, p0014, p0015…); à (p0213, p0390)
-            - e: e (p0164, p0284, p0372, p0375, p0381, p0385…); é (p0380)
+            - e: e (p0164, p0246, p0284, p0372, p0375, p0381…); é (p0380)
             - hai: hai (p0028, p0128, p0154, p0280, p0290, p0297…); haï (p0176)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0013: “begining” — “beginning” is common (836; a letter dropped or transposed?)
-            - p0025: “thereo” — “thereof” is common (97; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0369: “aster” — “master” is common (900; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ia, the fever among the troops, the new administration and her husband’s court,…
+            - book.json summary: …ration and her husband’s court, visits to Turkish and Greek women, and a l…
+            - book.json summary: …arion, the monastery of Kykkou, Limassol and Mount Olympus, Kanta…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -66,4 +56,4 @@
             - p0135: “protect His” in …“May God protect His servant from the…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: our-home-in-cyprus-scott-stevenson v1 — 2 to fix, 4 waived; to look at: hyphen-joins 6, folios 3, contents 5, openings 4, verse-joins 1, accents 3, rare-forms 3, missing-stop 1 — tools@cd2fb4e3 2026-11-29
+preflight FAIL: our-home-in-cyprus-scott-stevenson v1 — 1 to fix, 4 waived; to look at: hyphen-joins 4, folios 2, contents 1, openings 1, verse-joins 1, accents 3, rare-forms 1, serial-commas 3, missing-stop 1 — tools@c1301f96 2026-11-29
