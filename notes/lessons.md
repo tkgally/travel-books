@@ -233,6 +233,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   continue: set the table as one line of the note, entries separated by semicolons, and say so (*W.S.W.*, 2026-11-20).
 
 - A note continued over the page arrives as a note with a new mark and no reference: make it `[[fn cont]]`.
+- A long note that fills the foot of the next pages in small type (no rule above it) was set as `<blockquote>` by the verifier and kept by the judge (*A Journey from Merut* p0233, 2026-11-29; the draft had `[[fn cont]]`): a judge spot that turns `[[fn cont]]` into a blockquote is looked at on the scan.
 - A signature under a note goes inside the note.
 - A summary of 80 characters or less goes into the chapter's title (pager, breadcrumb, page title) while longer ones stay
   in `toc_title`, so titles differ in length; with `"toc": {"subtitles": "all"}` the compiler keeps every title short (since 2026-11-21).
