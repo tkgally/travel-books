@@ -69,6 +69,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0242: verse continued from p0241: stanzas before [2] | here [6, 8, 8] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -77,19 +78,29 @@
             - fete: fete (p0268); fête (p0027)
             - kea: kea (p0395); këa (p0395)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0050: “haud” — “hand” is common (1808)
-            - p0134: “riggin” — “rigging” is common (53; a letter dropped or transposed?)
-            - p0135: “paining” — “painting” is common (111; a letter dropped or transposed?)
-            - p0221: “topping” — “stopping” is common (179; a letter dropped or transposed?)
-            - p0371: “equiped” — “equipped” is common (42; a letter dropped or transposed?)
-            - p0445: “inking” — “sinking” is common (71; a letter dropped or transposed?)
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0050: “haud” — “hand” is common (3903)
+            - p0134: “riggin” — “rigging” is common (85; a letter dropped or transposed?)
+            - p0135: “paining” — “painting” is common (224; a letter dropped or transposed?)
+            - p0235: “glaced” — “glanced” is common (84; a letter dropped or transposed?)
+            - p0345: “amphitheater” — “amphitheatre” is common (97; a letter dropped or transposed?)
+            - p0371: “equiped” — “equipped” is common (104; a letter dropped or transposed?)
+            - p0480: “harpened” — “sharpened” is common (41; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …the United States Marine Corps, written between March 1865 and August 1868 while he…
             - book.json summary: …ka at the opening of the ports, where a ship’s barge capsized and men were drowned. He…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (5)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0038: “one one” in …s a battery of ten guns, one one-hundred, a…
+            - p0193: “Chin chin” in …s always accompanied by “Chin chin,” which w…
+            - p0342: “on on” in …nds and the Chusan Group on on our port, a…
+            - p0410: “nine nine” in …tery of twenty-one guns; nine nine-inch and…
+            - p0410: “one one” in …guns; nine nine-inch and one one hundred po…
 [ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0463: “but He” in …the States by this time, but He who controls…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: china-and-japan-voyage-thither-lawrence v1 — 0 to fix, 3 waived; to look at: hyphen-joins 1, quote-balance 3, contents 87, verse-joins 1, accents 3, rare-forms 6, serial-commas 2, missing-stop 1 — tools@4a3b90bb 2026-11-22
+preflight PASS: china-and-japan-voyage-thither-lawrence v2 — 0 to fix, 3 waived; to look at: hyphen-joins 1, quote-balance 3, contents 87, verse-joins 1, accents 3, rare-forms 7, serial-commas 2, doubled-words 5, missing-stop 1 — tools@afe8892f 2026-11-29

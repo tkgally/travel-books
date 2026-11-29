@@ -1,7 +1,7 @@
 {
  "id": "western-wanderings-boddam-whetham",
- "version": 2,
- "date": "2026-11-22",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "Western Wanderings",
  "subtitle": "A Record of Travel in the Evening Land",
  "short_title": "Western Wanderings",
@@ -49,6 +49,11 @@
    "version": 2,
    "date": "2026-11-22",
    "note": "A printer’s error of a dropped or transposed letter marked and corrected: “ocasional” for “occasional”."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "Printer’s errors marked: “the the” (p. 71); “and and” (p. 126) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "subjects": [
@@ -114,7 +119,7 @@
   "p0317"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "28/29",

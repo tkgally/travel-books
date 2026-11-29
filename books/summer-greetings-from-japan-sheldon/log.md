@@ -40,6 +40,8 @@ seventeen). Three footnotes (p0074, p0082, p0102). Romanized words; no Japanese 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 2 | 2026-11-22 | PASS: summer-greetings-from-japan-sheldon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, joins 1, accents 3, rare-forms 2, serial-commas 2 — tools@e9870dae 2026-11-22 | as before (text unchanged except the title page) | Title page typed line by line as printed (checked on the scan by the session; 01.html looked at) |
+| 3 | 2026-11-29 | PASS: summer-greetings-from-japan-sheldon v3 — 0 to fix, 0 waived; to look at: hyphen-joins 2, joins 1, accents 3, rare-forms 2, serial-commas 2 — tools@afe8892f 2026-11-29 | as v2 (text unchanged except listed fixes) | “I I” (p. 61); “of of” (p. 85): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

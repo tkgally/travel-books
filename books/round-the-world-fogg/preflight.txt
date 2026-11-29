@@ -40,14 +40,13 @@
 [ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0029: “th” in …the credit of giving us th  best supper of tender s…
             - p0162: “ean” in …eir male competitors. I  ean over the rail, and befor…
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0074: “employe” — “employed” is common (828; a letter dropped or transposed?)
-            - p0162: “ean” — “can” is common (8764)
-            - p0170: “refered” — “referred” is common (253; a letter dropped or transposed?)
-            - p0213: “clining” — “clinging” is common (138; a letter dropped or transposed?)
-            - p0236: “strin” — “string” is common (306; a letter dropped or transposed?)
-            - p0313: “boney” — “honey” is common (129)
-            - p0361: “piaster” — “plaster” is common (113)
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0162: “ean” — “can” is common (9041)
+            - p0170: “refered” — “referred” is common (255; a letter dropped or transposed?)
+            - p0213: “clining” — “clinging” is common (140; a letter dropped or transposed?)
+            - p0236: “strin” — “string” is common (312; a letter dropped or transposed?)
+            - p0313: “boney” — “honey” is common (143)
+            - p0361: “piaster” — “plaster” is common (124)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …utta by Benares, Lucknow, Agra, and Delhi to the hills at Mussoorie and Simla and to Bombay,…
@@ -56,8 +55,12 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0065: “and and” in …treet Performers—Porters and and Coolies—Oh…
+            - p0228: “tom tom” in …alking or playing on the tom tom. The grea…
+            - p0233: “in in” in …as they stood waist-deep in in the water,…
 [ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0041: “time He” in …ed until in His own good time He has provided…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: round-the-world-fogg v1 — 0 to fix, 129 waived; to look at: hyphen-joins 4, quote-balance 2, contents 3, misprints 2, rare-forms 7, serial-commas 3, missing-stop 1 — tools@83f01590 2026-11-28
+preflight PASS: round-the-world-fogg v2 — 0 to fix, 129 waived; to look at: hyphen-joins 4, quote-balance 2, contents 3, misprints 2, rare-forms 6, serial-commas 3, doubled-words 3, missing-stop 1 — tools@afe8892f 2026-11-29

@@ -1,7 +1,7 @@
 {
  "id": "summer-tour-in-finland-waineman",
- "version": 1,
- "date": "2026-11-27",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "A Summer Tour in Finland",
  "short_title": "A Summer Tour in Finland",
  "authors": [
@@ -204,6 +204,11 @@
    "version": 1,
    "date": "2026-11-27",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “a a” (p. 35) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "waivers": [
@@ -239,11 +244,12 @@
   "p0172"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-27",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

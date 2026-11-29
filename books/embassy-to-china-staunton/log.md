@@ -121,6 +121,8 @@ cannot be separated). Say in `notes_on_text` which pictures come from the Getty 
 | 3 | 2026-11-21 | embassy-to-china-staunton v3 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 5, contents 27, accents 7, rare-forms 3 — tools@7614af67 2026-11-21 | as v2 (text unchanged except listed fixes) | “lake” for “lake.” (vol. I, p. 165) (found by a sweep of all the books after a reader’s report (issue #117), checked on the scan). |
 | 4 | 2026-11-22 | PASS, 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 5, contents 27, accents 7, rare-forms 16, serial-commas 3 — tools@ed86e62f 2026-11-22 | as v3 | 3 printer’s errors of a dropped or transposed letter marked and corrected: “stongest” for “strongest”, “contructed” for “constructed”, “particulary” for “particularly”. Found by the review after fifty-five books (`rare-forms` extended), each checked on the scan by an Opus subagent. |
 | 5 | 2026-11-22 | PASS: embassy-to-china-staunton v5 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 5, contents 27, accents 7, rare-forms 16, serial-commas 3 — tools@11181c6a 2026-11-22 | as before (text unchanged except the title page) | Title page typed line by line as printed (checked on the scan by an Opus subagent; 01.html looked at) |
+| 6 | 2026-11-29 | PASS: embassy-to-china-staunton v6 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 5, contents 27, accents 7, rare-forms 17, serial-commas 3 — tools@afe8892f 2026-11-29 | as v5 (text unchanged except listed fixes) | “the the” (p. 264): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

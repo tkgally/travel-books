@@ -68,6 +68,8 @@ note): not transcribed.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-20 | preflight PASS — 0 to fix, 0 waived; look: hyphen-joins 4, joins 12, contents 15 (the printed topic lists: explained) — tools@df843f7 | 30/30; 0 real errors in 6 pages | first publication; total Claude cost $24.38 |
+| 2 | 2026-11-29 | PASS: on-short-leave-to-japan-younghusband v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, contents 15, accents 6, rare-forms 3, serial-commas 3, doubled-words 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “and and” (p0204): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

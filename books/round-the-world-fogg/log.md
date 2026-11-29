@@ -35,5 +35,8 @@ Scan check: all 10 sheets, leaves at full size (Opus subagent, 2026-11-28): good
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-28 | PASS: round-the-world-fogg v1 — 0 to fix, 129 waived — tools@83f01590 2026-11-28 | 30/30; 1 real error (p0146 “Janusry” printed, marked) of 6 pages | waivers: 59 tissue guards (`leaves`), ditto marks on p0023–p0024 (`spacing`) |
+| 2 | 2026-11-29 | PASS: round-the-world-fogg v2 — 0 to fix, 129 waived; to look at: hyphen-joins 4, quote-balance 2, contents 3, misprints 2, rare-forms 6, serial-commas 3, doubled-words 3, missing-stop 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “and and” (p. 24); “Hong Hong” for “Hong Kong” (p0178); “the the” (p. 116); “the the” (p0223); “the the” (p. 200); “and and” (p. 226): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
+- p0065 (Chapter subtitle): “Porters and and Coolies” is printed so; left unmarked because a `[[corr]]` in a `[[subtitle]]` line is not rendered (lessons: chapter summaries).

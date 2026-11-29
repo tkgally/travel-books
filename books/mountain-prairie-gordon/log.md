@@ -34,6 +34,8 @@ Scan check (Opus subagent, 2026-11-27): all sheets, folios throughout, ~15 leave
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-27 | preflight PASS: mountain-prairie-gordon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, contents 1, accents 3, rare-forms 4, serial-commas 6 — tools@5480e13d 2026-11-27 | 30/30; 0 real errors / 6 pages | |
+| 2 | 2026-11-29 | PASS: mountain-prairie-gordon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, contents 1, accents 3, rare-forms 5, serial-commas 6 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “as as” across the page break (p. 289): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - p0025: a paragraph that runs on after verse starts a new paragraph (markup).

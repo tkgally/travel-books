@@ -1,7 +1,7 @@
 {
  "id": "our-neighbourhood-purcell",
- "version": 1,
- "date": "2026-11-27",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "“Our Neighbourhood”; or, Sketches in the Suburbs of Yedo",
  "short_title": "“Our Neighbourhood”",
  "authors": [
@@ -58,6 +58,11 @@
    "version": 1,
    "date": "2026-11-27",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "Printer’s errors marked: “away away” (p. 11); “do do” (p. 121) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "edition_statement": "First edition",
@@ -265,11 +270,12 @@
  ],
  "publisher": "[not named in the book]",
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-27",
   "pages": 6,
   "recall": "29/29",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

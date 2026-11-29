@@ -1,7 +1,7 @@
 {
  "id": "trip-to-mexico-becher",
- "version": 1,
- "date": "2026-11-21",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "A Trip to Mexico",
  "subtitle": "Being Notes of a Journey from Lake Erie to Lake Tezcuco and Back, with an Appendix, Containing and Being a Paper about the Ancient Nations and Races Who Inhabited Mexico, before and at the Time of the Spanish Conquest, and the Ancient Stone and Other Structures and Ruins of Ancient Cities Found There",
  "short_title": "A Trip to Mexico",
@@ -52,6 +52,11 @@
    "version": 1,
    "date": "2026-11-21",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “and and” (p. 174) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "divisions": [
@@ -313,12 +318,13 @@
   "p0271-1"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-21",
   "pages": 6,
   "recall": "29/29",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  },
  "leaf_order": [
   [

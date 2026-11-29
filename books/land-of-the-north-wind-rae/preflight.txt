@@ -25,6 +25,66 @@
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (24)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0016, p0017, p0018, p0019, p0020, p0021…); à (p0077, p0091, p0095)
+            - charge: charge (p0084, p0208); chargé (p0076)
+            - dog: dog (p0158, p0289, p0291, p0297, p0306, p0317…); dôg (p0372)
+            - kemi: kemi (p0084); kémi (p0018, p0019, p0029, p0085, p0124, p0127…)
+            - kouzoniemsky: kouzonièmsky (p0359); koûzoniemsky (p0199, p0202)
+            - kuloi: kuloi (p0319); kûloi (p0021, p0023, p0200, p0211, p0212, p0213…)
+            - luukos: luukos (p0128, p0129); lûukos (p0130, p0136)
+            - moujiks: moujiks (p0352); moûjiks (p0185, p0188, p0359, p0369)
+            - nikolaievitch: nikolaievitch (p0335, p0336); nikolaïevitch (p0188)
+            - passibo: passibo (p0246); passîbo (p0243)
+            - pietasaari: pietasâari (p0144); piétasâari (p0147)
+            - pinega: pinega (p0333); pînega (p0020, p0191, p0197, p0198, p0200, p0201…)
+            - pjoscha: pjoscha (p0252); pjôscha (p0325)
+            - preference: preference (p0036, p0231); préférence (p0249)
+            - prostje: prostje (p0246); prostjé (p0243)
+            - samoyedes: samoyedes (p0005, p0011, p0021, p0022, p0023, p0170…); samoyédes (p0190)
+            - sodertelje: sodertelje (p0019); södertelje (p0157, p0161)
+            - solombola: solómbola (p0020, p0345, p0347, p0351, p0357, p0359…); solômbola (p0175, p0184, p0185, p0190)
+            - syou: syou (p0246); syoû (p0247)
+            - tchai: tchaï (p0224, p0248); tchâi (p0329)
+            - tornea: tornea (p0086); torneå (p0018, p0019, p0029, p0077, p0084, p0085…)
+            - wasa: wasa (p0156, p0159); wâsa (p0019, p0140, p0142, p0147, p0148, p0149…)
+            - ya: ya (p0239, p0251, p0252, p0357); yà (p0239)
+            - yaya: yaya (p0239); yayà (p0239)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0079: “raies” — “raise” is common (254; a letter dropped or transposed?)
+            - p0085: “principall” — “principally” is common (300; a letter dropped or transposed?)
+            - p0089: “trafic” — “traffic” is common (323; a letter dropped or transposed?)
+            - p0154: “natura” — “natural” is common (1351; a letter dropped or transposed?)
+            - p0212: “uavigable” — “navigable” is common (98)
+            - p0262: “tern” — “fern” is common (187)
+            - p0284: “taked” — “talked” is common (276; a letter dropped or transposed?)
+            - p0284: “tinks” — “thinks” is common (220; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …y Kauto-keino with Lapp guides, came down the Muônio and Torneå rivers by boa…
+            - book.json summary: …nd the North Cape to Archangel, went up the Dvina and the Pînega, crossed …
+            - book.json summary: …moyedes of the Kânin peninsula, returning by the White Sea and the Solovetsk monast…
+            - book.json summary: …hey met, their tents, reindeer, food and travel, mosquitoes a…
+            - book.json summary: …nts, reindeer, food and travel, mosquitoes and weather, with a shor…
+            - book.json notes_on_text: …re printed in the line of text, a note marked with a flat and a note marked with a…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0117: “nous nous” in …kly made ready: and then nous nous débarassâ…
+            - p0136: “never never” in …ryol, and that he should never never see us o…
+            - p0159: “very very” in …hurch at Gamle Upsala is very very old—a qua…
+            - p0294: “long long” in …ith babies: but that was long long ago, and…
+            - p0319: “long long” in …dream that had happened long long ago. We p…
+            - p0365: “never never” in …gel, and vowed it should never never see our…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: land-of-the-north-wind-rae v1 — 0 to fix, 6 waived; to look at: hyphen-joins 4 — tools@3982785 2026-11-20
+preflight PASS: land-of-the-north-wind-rae v2 — 0 to fix, 6 waived; to look at: hyphen-joins 4, accents 24, rare-forms 8, serial-commas 6, doubled-words 6 — tools@afe8892f 2026-11-29

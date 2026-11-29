@@ -1,7 +1,7 @@
 {
  "id": "scouting-for-stanley-stevens",
- "version": 2,
- "date": "2026-11-22",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "Scouting for Stanley in East Africa",
  "short_title": "Scouting for Stanley in East Africa",
  "authors": [
@@ -43,6 +43,11 @@
    "version": 2,
    "date": "2026-11-22",
    "note": "A printer’s error of a dropped or transposed letter marked and corrected: “orginal” for “original”."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “the the” (p. 240) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "subjects": [
@@ -101,7 +106,7 @@
   "p0318"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "29/29",

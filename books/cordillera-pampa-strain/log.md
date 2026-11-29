@@ -38,6 +38,8 @@ Scan check: all 8 sheets, a dozen leaves at full size, folios followed (Opus sub
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS, 0 to fix, 1 waived; look: hyphen-joins 10 (real), folios 5 (broken digits, plus the added leaves), accents 6 (as printed), rare-forms 4 (laud, bating, ketch, colon: real words), serial-commas 2 (no lists), missing-stop 1 (verse) — tools@6193dfaa | 33/34; 0 real | Claude $32.60 |
 | 2 | 2026-11-22 | PASS, 0 to fix, 1 waived — tools@2454027b | as v1 | printed “th” for “the” (p. 2) marked `[[corr]]`, reported by a reader (issue #169); no model calls |
+| 3 | 2026-11-29 | PASS: cordillera-pampa-strain v3 — 0 to fix, 1 waived; to look at: hyphen-joins 10, folios 5, accents 6, rare-forms 2, serial-commas 2, missing-stop 1 — tools@afe8892f 2026-11-29 | as v2 (text unchanged except listed fixes) | “a a” (p. 167): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - The long footnote on p0299 is printed in three paragraphs; the markup has one.

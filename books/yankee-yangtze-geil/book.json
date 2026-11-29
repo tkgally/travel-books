@@ -1,7 +1,7 @@
 {
  "id": "yankee-yangtze-geil",
- "version": 1,
- "date": "2026-11-22",
+ "version": 2,
+ "date": "2026-11-29",
  "title": "A Yankee on the Yangtze",
  "subtitle": "Being a Narrative of a Journey from Shanghai through the Central Kingdom to Burma",
  "short_title": "A Yankee on the Yangtze",
@@ -79,6 +79,11 @@
    "version": 1,
    "date": "2026-11-22",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-11-29",
+   "note": "A printer’s error marked: “the the” (p. 307) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "divisions": [
@@ -148,13 +153,13 @@
   }
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 1,
   "fixed": 1,
-  "note": "the one real item a printer’s error left unmarked (“thcusand”, p. 109)"
+  "note": "text unchanged except listed fixes"
  },
  "toc": {
   "subtitles": "all"

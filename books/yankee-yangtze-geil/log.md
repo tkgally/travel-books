@@ -36,6 +36,8 @@ Scan check: all sheets and a dozen leaves at full size by an Opus subagent 2026-
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | preflight PASS: yankee-yangtze-geil v1 — 0 to fix, 13 waived — tools@3a1ce6ee 2026-11-22 | 30/30, 1 real (fixed) | first publication |
+| 2 | 2026-11-29 | PASS: yankee-yangtze-geil v2 — 0 to fix, 13 waived; to look at: hyphen-joins 3, quote-balance 2, contents 1, accents 2, rare-forms 8, serial-commas 5, doubled-words 2 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “the the” (p. 307): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 - The Sacred Edict (leaf p0133, an unnumbered page in Chapter V) is bound in the middle of a paragraph (pp. 82–83); its text is placed in p0137.txt after the end of that paragraph, and p0133.txt holds only the page marker.

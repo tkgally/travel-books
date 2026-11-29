@@ -37,8 +37,7 @@
             - said: said (p0026, p0027, p0037, p0060, p0063, p0070…); saïd (p0432)
             - uleaborg: uleaborg (p0212); uleåborg (p0018, p0023, p0224, p0238, p0246, p0247…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0044: “hoses” — “houses” is common (3121; a letter dropped or transposed?)
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …å, Viborg, the falls of Imatra, Sordavala and Lake Ladoga, Nyslott…
@@ -46,8 +45,11 @@
             - book.json summary: …ys, farm life, wedding customs, the Kalevala and its singers, Finnish…
             - book.json omitted_from_reading: …The half-title, the printed contents and list of illustration…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
 [   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0122', 'why': 'the plate “Imatra Hotel and Falls”, cut off at the edge in this copy; replaced by p0122a from the second scan'}
-preflight PASS: summer-tour-in-finland-waineman v1 — 0 to fix, 4 waived; to look at: folios 1, accents 7, rare-forms 1, serial-commas 4 — tools@430a8bef 2026-11-27
+preflight PASS: summer-tour-in-finland-waineman v2 — 0 to fix, 4 waived; to look at: folios 1, accents 7, serial-commas 4 — tools@afe8892f 2026-11-29

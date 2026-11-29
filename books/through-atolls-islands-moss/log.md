@@ -31,6 +31,8 @@ Scan check: all 10 contact sheets and a dozen leaves at full size by an Opus sub
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS: 0 to fix, 7 waived (leaves p0340–p0346, Appendix B) — tools@d95ffaf4 2026-11-22 | 30/30; 0 real / 6 pages | spot-read (Opus subagent, front matter, appendices, accents, tesseract comparison p0023–p0339): 14 fixes, printed misprints marked: ocky, Anarew, cf, mucn, posssession, aud, ubjects, populalation; “acrcss” a broken o (typed across); accents kept as printed where they vary (Ponape/Ponapè/Ponapê, Niuè/Niué, Kitè/Kité …); contents and chapter summaries differ in print in a dozen places, each kept as printed. Rendered look: book page, title page, Chapter I, Appendix A. |
+| 2 | 2026-11-29 | PASS: through-atolls-islands-moss v2 — 0 to fix, 7 waived; to look at: hyphen-joins 4, joins 2, folios 1, contents 3, accents 6, rare-forms 1, serial-commas 1, doubled-words 1 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “the the” (p. 155): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

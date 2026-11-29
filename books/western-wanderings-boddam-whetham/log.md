@@ -39,6 +39,8 @@ Chapter summaries under each title (as in the Contents). Book picture: the title
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS, 0 waived (tools@fe601438) | 28/29, 0 real / 6 pages | spot-read (front matter, captions, verse, tables, footnotes, foreign words, chapter openings): “duns”, ditto marks, a doubled dash; rendered look: a missing stop |
 | 2 | 2026-11-22 | PASS, 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 1, rare-forms 4, serial-commas 3, missing-stop 1 — tools@ed86e62f 2026-11-22 | as v1 | A printer’s error of a dropped or transposed letter marked and corrected: “ocasional” for “occasional”. Found by the review after fifty-five books (`rare-forms` extended), each checked on the scan by an Opus subagent. |
+| 3 | 2026-11-29 | PASS: western-wanderings-boddam-whetham v3 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 1, rare-forms 2, serial-commas 3, doubled-words 2, missing-stop 1 — tools@afe8892f 2026-11-29 | as v2 (text unchanged except listed fixes) | “the the” (p. 71); “and and” (p. 126): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+
 
 ## Known issues
 

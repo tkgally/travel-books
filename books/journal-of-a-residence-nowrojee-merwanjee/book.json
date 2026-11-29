@@ -1,7 +1,7 @@
 {
  "id": "journal-of-a-residence-nowrojee-merwanjee",
- "version": 7,
- "date": "2026-11-28",
+ "version": 8,
+ "date": "2026-11-29",
  "title": "Journal of a Residence of Two Years and a Half in Great Britain",
  "short_title": "Journal of a Residence in Great Britain",
  "authors": [
@@ -57,6 +57,11 @@
    "version": 7,
    "date": "2026-11-28",
    "note": "The publisher’s catalogue at the end no longer begins with lines shown at the end of the last chapter."
+  },
+  {
+   "version": 8,
+   "date": "2026-11-29",
+   "note": "Printer’s errors marked: “and and” (p. 34); “of of” (p. 168); “his his” (p. 272); “some some” across the page break (p. 316); “buildings buildings” across the page break (p. 423); “and and” (p. 436); “of of” (p. 489) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
   }
  ],
  "regions": [
@@ -171,7 +176,7 @@
   }
  ],
  "audit": {
-  "version": 7,
+  "version": 8,
   "date": "2026-11-21",
   "pages": 7,
   "recall": "35/35",
