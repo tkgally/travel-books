@@ -95,10 +95,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   whether that reader can see (first calibration: Sonnet 27/30, Opus 30/30).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
-
-- A map bound after the list of illustrations falls into that division and is left out of the reading editions: give it to `frontispiece` (it then opens the first chapter) (*Clark*, 2026-11-27: caught by the rendered look).
+- A map bound after the list of illustrations falls into that division and is left out of the reading editions: give it to `frontispiece` (it then opens the first chapter) (*Clark*, 2026-11-27: caught by the rendered look). Since 2026-11-29 preflight `omitted-edges` lists such a plate (*Wanderings in a Wild Country*: a reading division “Map” of its own).
 - A folding chart bound before the title page falls into the front matter and is left out of the reading editions: list it in `frontispiece` (two halves: the right half first, as each goes to the same place) (*Whittingham*, 2026-11-27: caught by the rendered look).
-- Pictures printed on the contents or list-of-illustrations pages go wherever those pages go (left out of the reading editions): say so in `omitted_from_reading` (*Present-Day Japan*, 2026-11-22).
+- Pictures printed on the contents or list-of-illustrations pages go wherever those pages go (left out of the reading editions): say so in `omitted_from_reading` (*Present-Day Japan*, 2026-11-22). Not yet said in *The Burden of the Balkans* (Skenderbeg’s Helmet, p. xii) and *Via Rhodesia* (p. xiii): at their next versions.
 - `ocr_claude.py --pages` takes leaf numbers (`7-355`), not names.
 - Tissue guards: the draft transcribes what shows through them (the whole title page; the frontispiece as an `[[image:]]` with its caption), so the text appears twice (*Sunny Australia*, 2026-11-23: seen as a length change on p0010). Empty those leaves to `[[page ?]]` and say so in `notes_on_text`; better, leave them out of `--pages` when the scan check names them.
 - Captions printed in small capitals: drafts type some as `<sc>…</sc>` in lower case and the rest in upper and lower
@@ -193,6 +192,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   on others; in both books so far the print had full capitals. Look at two openings on the scan and make all agree.
 
 ## Trigger: a printed contents with chapter summaries
+- A chapter with two `[[subtitle]]` lines (a short place title and the summary): the contents entry takes the first; set the division's `toc_title` to the summary the printed contents gives (*Wanderings in a Wild Country*, ch. IV, 2026-11-29: caught by the rendered look).
 
 - A chapter summary printed after an epigraph (heading, verse, then summary) is not taken as the chapter's `[[subtitle]]` by the compiler: give that chapter a `toc_title` from the printed contents (*Peters*, Chapter I, 2026-11-28).
 - Headnotes set in small capitals: drafts type proper names inside `<sc>` in lower case (“british sportsmen”, “mr. burrows”), which the editions' contents then show in lower case; two spot-reads passed them. Compare the capitals of each headnote with the printed contents (*A Summer in Norway*, 2026-11-25: five names, found by the rendered look).

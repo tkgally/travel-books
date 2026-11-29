@@ -312,7 +312,7 @@ def check_running_heads(pages, divisions=()):
     return items
 
 
-def check_omitted_edges(pages, divisions=(), ornaments=()):
+def check_omitted_edges(pages, divisions=(), ornaments=(), frontispiece=()):
     """The edges of a division left out of the reading editions, where the rendered looks kept finding faults
     (review after 125 books): (a) lines above the first `#` heading on the page where such a division starts end
     the division before — a catalogue's address and date printed above its title showed at the end of the last
@@ -320,7 +320,10 @@ def check_omitted_edges(pages, divisions=(), ornaments=()):
     (*Across Central America*); (b) every `#` heading after the start of advertisements, index or back matter
     opens a new division, a reading chapter unless it has its own `divisions` entry (*In the Canaries with a
     Camera*, *A Summer Tour in Finland*: catalogue parts became chapter pages); (c) a picture, not an ornament,
-    inside a `front` division after the title page (the book's title printed above Chapter I) is in no edition."""
+    inside a `front` division after the title page (the book's title printed above Chapter I) is in no edition;
+    (d) a picture on a later leaf of a left-out division after the title page (a folding map bound after the list
+    of illustrations: *Clark*, *Whittingham*, *Wanderings in a Wild Country*, 2026-11-29) is in no edition unless
+    `frontispiece` moves it."""
     def omitted(d):
         return d.get("reading") is False or (d.get("kind") in compile_book.NOT_READING and d.get("reading") is not True)
     entries = {(d["at"], d.get("n", 1)): d for d in divisions if d.get("at")}
@@ -335,9 +338,31 @@ def check_omitted_edges(pages, divisions=(), ornaments=()):
         return None
     title_at = min((d["at"] for d in divisions if d.get("at") and d.get("kind") == "titlepage"), default=None)
     items, prev_omitted, in_front = [], True, False     # matter before the first heading is not read
+    if isinstance(frontispiece, str):
+        frontispiece = [frontispiece]
+    cur = (False, None)                                 # (d): is the division in hand left out, and its first leaf
     for leaf, text in pages:
         lines = text.splitlines()
         heads = [i for i, ln in enumerate(lines) if ln.startswith("# ")]
+        if not heads and (leaf, 1) in entries:          # a division with no heading (a title page, a map)
+            d = entries[(leaf, 1)]
+            cur = (omitted(d) and d.get("kind") not in ("advertisements", "index", "back"), leaf)
+        # a leaf with nothing but pictures and their captions: a plate, not a page of the list it is bound in
+        plate = not any(ln.strip() and not re.match(r"\[\[(page [^\]]*|image:.*|caption.*|blank)\]?\]?", ln.strip())
+                        and not ln.strip().startswith(("[[image:", "[[caption]]")) for ln in lines)
+        k, n = 0, 0
+        for ln in lines:
+            if ln.startswith("# "):
+                k += 1
+                d = entries.get((leaf, k))
+                cur = (bool(d) and omitted(d) and d.get("kind") not in ("advertisements", "index", "back"), leaf)
+            elif ln.strip().startswith("[[image:"):
+                n += 1
+                pid = f"{leaf}-{n}"
+                if (plate and cur[0] and cur[1] and leaf > cur[1] and title_at and leaf > title_at
+                        and pid not in ornaments and pid not in frontispiece):
+                    items.append(f"{leaf}: picture {pid} on a leaf bound inside the left-out division that starts on "
+                                 f"{cur[1]}: in no edition; give it a reading division or list it in `frontispiece`")
         # (c) a picture inside a `front` division after the title page (a head-title above Chapter I) is lost
         # from every edition (*Untrodden Paths in Roumania*, 2026-11-29); an ornament there opens the next division
         k, n = 0, 0
@@ -1124,7 +1149,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["sc-caps"] = check_sc(pages)
         res["heading-caps"] = check_heading_caps(pages)
         res["running-heads"] = check_running_heads(pages, cfg.get("divisions") or [])
-        res["omitted-edges"] = check_omitted_edges(pages, cfg.get("divisions") or [], set(cfg.get("ornaments") or []))
+        res["omitted-edges"] = check_omitted_edges(pages, cfg.get("divisions") or [], set(cfg.get("ornaments") or []), cfg.get("frontispiece") or ())
         res["hyphen-joins"] = triage_hyphen_joins([w for w in warnings if w.startswith("hyphen join")], pages)
         res["compile"] = [w for w in warnings if not w.startswith("hyphen join")]
         res["folios"] = check_folios(pages)
