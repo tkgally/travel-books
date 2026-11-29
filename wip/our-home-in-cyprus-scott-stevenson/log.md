@@ -20,11 +20,21 @@ Scan check: all 11 sheets and 12 leaves at full size (Opus subagent, 2026-11-29)
 
 ## Decisions
 - Draft refused by the output filter on 19 pages, done by `ocr_fallback.py`: p0114, p0143, p0183–p0186, p0240–p0242, p0277, p0278, p0308, p0311, p0312, p0323, p0346, p0350, p0351, p0361 (audit them).
+- p0315 “remains ot an”: printed “ot” → `[[corr ot|of]]` (crop).
+- Structure: `# Our Home in Cyprus.` above Chapter I is a head-title (`front`, n 1); the appendix's own contents (p0367) and its repeated “Appendix.” heading (p0369) are `##` inside the Appendix division; `#` headings inside the advertisements made `##`; the contents' running “Contents.” on p0023 removed; asterisked items in the drawing-models advertisement (p0411): one note, `[[fnref * again]]` for the others; the running “Continued” heading on p0412 removed to keep the item's join.
+- Contents: chapter number, title and summary, `"toc": {"subtitles": "all"}` (as in the author's *Our Ride through Asia Minor*). Ch. VI is “Life at Kyrenia.” at its head and “Life in Kyrenia.” in the contents; Ch. I is “Introduction.” in the contents: headings as printed at the chapters.
+- The printer's device on the title verso (p0008) is shown small (`ornaments`).
+- Ditto marks in the list of illustrations typed „; in the Library of Contemporary Science advertisement (p0406) as printed ”: spacing waiver.
 - p0356 (〓 in the draft): letters dropped out of the type, gaps on the scan: “the ight” and “I h d” → `the [[corr ight|sight]]`, `I [[corr h d|had]]` (apply in `pages/`).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 409 (leaves 6–414) | 28.17 | 19 refused by the output filter → `ocr_fallback.py` (included); one 〓 (p0356, letters dropped from the type) |
+| Corrections | 2026-11-29 | Sonnet | 409 | 13.51 | 25 changes (15 words, 10 markup); 2 `[[cont]]` proposals not applied (p0079 draft right; p0361 added by hand) |
+| Judge | 2026-11-29 | Opus | 15 spots | 0.59 | draft 13 (chapter openings in full capitals, right), verified 1, 1 by hand |
+| Spot-read | 2026-11-29 | Opus subagent | front matter, 26 openings, notes, verse, inscriptions, appendix, 19 fallback pages, preflight and tess lists | — | 24 pages edited: 4 printed errors marked (begining, thereo, fiv, patato), openings in full capitals (5), summaries as `[[subtitle]]` (4), superscripts in inscriptions, appendix markup |
+| Audit | 2026-11-29 | Opus | 6 random + 19 fallback | 1.41 | 30/30 and 94/94; 1 candidate (P.M. in small capitals: right) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
