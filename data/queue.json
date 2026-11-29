@@ -3076,11 +3076,12 @@
    "place": "Boston",
    "publisher": "Wells and Lilly",
    "images": 336,
-   "status": "queued",
+   "status": "rejected",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue; Online Books Page lists the 1821 Boston and 1824 Edinburgh editions as HathiTrust page images only; Wikisource no hit; Faded Page and Darwin Online nothing found by web search; exact-sentence search (Keswick inn passage) no text; only a 2011 print-on-demand paperback (ISBN 9781241615765). NOT checked: WorldCat; whether the 1824 Edinburgh edition differs in text.",
    "note": "Library of Congress scan, 336 leaves; pp. 7–311 with no gaps, ending END. No illustrations. A young American (later a Boston minister) in 1817: Edinburgh, Loch Katrine, Lorn and the Highlands, Edinburgh to Dublin by the Lake District, Ireland, Melrose, Dryburgh (a guest of the Earl of Buchan). Letter-journal form, dated stages, inns and people.",
-   "order": 300
+   "order": 300,
+   "rejected": "2026-11-29: scan check — leaves p0091–p0102 (printed pp. 73–84) are a gathering of another book bound in by mistake (running heads “Memoir on the Antiquity of the United States”, “Miseries of Human Life”); the book’s own pp. 73–84 are missing, and this is the only IA copy. Take up again if another scan appears. Scan cached in Drive (folder leaves-from-journal-bigelow)."
   }
  ],
  "rejected": [
