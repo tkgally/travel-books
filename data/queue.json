@@ -3151,11 +3151,12 @@
    "place": "New York",
    "publisher": "New Amsterdam Book Co.",
    "images": 398,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match (only his Roughing it in Siberia, #76210); Online Books Page none; Wikisource title search none; Faded Page none (site: web search); Darwin Online none (web search); no hits for an exact sentence or for title + reprint (results are Burnaby's different A Ride to Khiva). An earlier magazine serial exists only as scans of the Wide World Magazine on IA. This US issue is of the 1899 Methuen book. NOT checked: WorldCat; DP work in progress.",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match (only his Roughing it in Siberia, #76210); Online Books Page none; Wikisource title search none; Faded Page none (site: web search); Darwin Online none (web search); no hits for an exact sentence or for title + reprint (results are Burnaby's different A Ride to Khiva). An earlier magazine serial exists only as scans of the Wide World Magazine on IA. This US issue is of the 1899 Methuen book. NOT checked: WorldCat; DP work in progress. 2026-11-29 (session, before starting): web search: no text, no reprint.",
    "note": "Boston Public Library scan, 398 leaves, 500 ppi, jp2. 31 chapters, pp. 1–312. A bicycle ride in 1899 from Catford through Belgium, the Rhine, Hungary, Galicia, Little Russia, Nizhny Novgorod and the Volga to Orenburg and Orsk, then across the Kirghiz steppe and the Kara Kum and Kizil Kum to Khiva, where the Khan receives him. 49 photographs on about 25 plates, mostly two to a plate. Scandata misses page numbers at pp. 81–94: count every plate and follow the folios at the scan check.",
-   "order": 304
+   "order": 304,
+   "started": "2026-11-29"
   },
   {
    "ia": "ridethroughislam00marsuoft",
