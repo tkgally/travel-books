@@ -64,5 +64,9 @@
  "notes_on_text": [
   "Each sketch opens with a leaf bearing its title, then a photograph, then the first page of text, where the title is printed again; the editions keep both, the first as the heading.",
   "The photographs have no captions on the plates; their titles are given only in the printed list of illustrations, which is in the JSON. The plates printed sideways are shown upright."
+ ],
+ "keep_hyphens": [
+  "p0143",
+  "p0202"
  ]
 }
