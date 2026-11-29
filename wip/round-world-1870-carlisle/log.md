@@ -16,10 +16,22 @@ Type: chapter title, section heading in capitals, small-type epigraph (verse, La
 Scan check: all 12 sheets, the four maps and several leaves at full size, text-block margins measured on all body leaves (no lost outer edge) (Opus subagent, 2026-11-29); half-title, title page and Chapter I opened by the session: good.
 
 ## Decisions
+- `# Round the World in 1870.` printed above Chapter I (p0020): a head-title, `front` (n 1), left out like the half-title.
+- Contents: “Chapter N. Title” as at the chapter heads; the printed contents (topics for each chapter) are in the JSON only. Ch. XXIV is “Down the West Coast” at its head and “Panama to Valparaiso” in the contents: the head is used.
+- Chapters V and VII have a second title line (“The City of Akbar.”, “The City of Shah Jehan.”), `[[subtitle]]` like the first.
+- Epigraphs: verse as `<verse>`, prose of several lines as `<blockquote>`, one-line prose as `[[center]]`.
+- p0291 `[[page 266]]` (the 6 broken in print). p0416 “healthby” (two spot-readers differed: “healtby” or “healthby”; the session's crop and the draft and judge read “healthby”).
+- “Honkong” (p0133) and the missing É of “Kobé” (p0193, the letter did not print) left as printed. The list of maps (p0019) as `<verse>`, ditto marks „.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 430 (leaves 6–435) | 29.37 | no refusals, no 〓 |
+| Corrections | 2026-11-29 | Sonnet | 430 | 14.36 | 17 changes; 1 `[[cont]]` proposal not applied (p0287) |
+| Judge | 2026-11-29 | Opus | 16 spots | 0.66 | draft 8, verified 5, 3 by hand; 9 printed misprints kept by the draft |
+| Spot-read A | 2026-11-29 | Opus subagent | front matter, 32 openings, notes, verse, judge and preflight lists | — | about 25 printed errors marked; epigraphs made alike; title-page lines; folio p0291 = 266 |
+| Spot-read B | 2026-11-29 | Opus subagent | the 106 items of `tess.txt` | — | 7 changes (dctail, lifè, itselt, ny, chaiu marked) |
+| Audit | 2026-11-29 | Opus | 6 | 0.34 | 30/30; no candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

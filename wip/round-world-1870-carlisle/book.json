@@ -94,5 +94,13 @@
   "p0265",
   "p0285",
   "p0290"
- ]
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
