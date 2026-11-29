@@ -1,7 +1,0 @@
-judge opus: 6 spots on 6 pages: {'draft': 5, 'verified': 1}; cost $0.28
-p0012 #1 [draft, sure: medium] draft 'nd an anchor, with the words "Aldi Discip. Anglus"]]' | verified 'nd an anchor]]' | judge reads 'nd an anchor, with the words "ALDI DISCIP. ANGLVS"]]'
-p0016 #1 [draft, sure: medium] draft 'THE tour, the' | verified 'T<sc>he</sc> tour, the' | judge reads 'THE tour, the'
-p0089 #1 [draft, sure: medium] draft 'THE intercourse' | verified 'T<sc>he</sc> intercourse' | judge reads 'THE intercourse'
-p0136 #1 [verified, sure: medium] draft 'also to be discarde' | verified 'also to. be discarde' | judge reads 'also to. be discarde'
-p0246 #1 [draft, sure: high] draft '“Padre S-Ag”' | verified '“Padre S-ag”' | judge reads '“Padre S-Ag”'
-p0284 #1 [draft, sure: medium] draft '[[center]] <sc>the end.</sc>' | verified '[[center]] THE END.' | judge reads '[[center]] <sc>the end.</sc>'
