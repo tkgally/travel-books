@@ -3162,12 +3162,14 @@
    "place": "London",
    "publisher": "Tinsley Brothers",
    "images": 236,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match; Online Books Page only HathiTrust page images; Wikisource none; Faded Page none (site: web search); Darwin Online none (web search); no hits for an exact sentence or for title + reprint. Qatar National Library has a scan only. NOT checked: WorldCat. 2026-11-29 (session, before starting): web search: catalogue records, a review, and a scanned copy in the University of Nebraska Omaha Afghanistan collection (page images, not a reading edition).",
    "note": "University of Toronto scan, 236 leaves, 400 ppi, jp2. Pages 1–214 complete per scandata; two leaves marked Delete between pp. 63 and 64 (look); publisher's advertisements at the end. No illustrations or map. Route sections instead of numbered chapters; notes at the end. A Bengal cavalry captain rides alone in 1872–73 from Constantinople by Poti, Tiflis and Baku, across the Caspian to Teheran, by chappar to Meshed, through Turkoman country to Herat, Kandahar and the Bolan Pass.",
    "order": 305,
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "ia": "cu31924090015763",

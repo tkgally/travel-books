@@ -1,0 +1,122 @@
+{
+ "id": "ride-through-islam-marsh",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "A Ride through Islam",
+ "subtitle": "Being a Journey through Persia and Afghanistan to India, viâ Meshed, Herat and Kandahar",
+ "short_title": "A Ride through Islam",
+ "authors": [
+  {
+   "name": "Hippisley Cunliffe Marsh",
+   "sort": "Marsh, Hippisley Cunliffe"
+  }
+ ],
+ "place": "London",
+ "publisher": "Tinsley Brothers",
+ "year": 1877,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "ridethroughislam00marsuoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   76,
+   77,
+   235,
+   236,
+   237,
+   238,
+   239
+  ]
+ },
+ "regions": [
+  "Turkey",
+  "Georgia",
+  "Azerbaijan",
+  "Iran",
+  "Afghanistan",
+  "Pakistan"
+ ],
+ "period": "1872–73",
+ "summary": "An account by Hippisley Cunliffe Marsh, a captain of the Bengal Cavalry, of his journey home to India overland from Constantinople, begun in August 1872. He went by steamer along the Black Sea coast to Poti, by rail and road through Tiflis to Baku, across the Caspian, and on to Teheran; from there he rode post, by chappar, to Meshed, and on through Turkoman country to Herat, where he was received by Yakoob Khan. He went on through Afghanistan to Candahar and down through the Bolan Pass to India. The sections describe the roads, post-houses, towns, and people, the famine of 1871 in Persia, and the politics of the frontier between Russia, Persia, Afghanistan, and British India, which the author discusses again in a closing chapter. Short notes follow at the end.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p0011-1",
+  "p0013-1",
+  "p0028-1",
+  "p0039-1",
+  "p0040-1",
+  "p0060-1",
+  "p0061-1",
+  "p0080-1",
+  "p0092-1",
+  "p0112-1",
+  "p0146-1",
+  "p0162-1",
+  "p0163-1",
+  "p0188-1",
+  "p0189-1",
+  "p0219-1",
+  "p0220-1",
+  "p0226-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0227",
+   "kind": "notes"
+  },
+  {
+   "at": "p0229",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0230",
+   "kind": "advertisements"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "keep_hyphens": [
+  "p0062",
+  "p0104",
+  "p0208"
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, the head-title above the first section, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The book’s own notes, printed at the end and keyed to pages, are given there as printed; footnotes are linked."
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
