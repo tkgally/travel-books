@@ -33,8 +33,15 @@
   "Cyprus"
  ],
  "period": "1878–79",
- "subjects": [],
- "summary": "TBD",
+ "subjects": [
+  "Cyprus under British administration",
+  "Monasteries",
+  "Travel on horseback"
+ ],
+ "summary": [
+  "Britain took over the administration of Cyprus from the Ottoman Empire in 1878. In September of that year the author landed at Larnaca to join her husband, Captain Andrew Scott-Stevenson of the Forty-Second Highlanders, who had been made civil commissioner of the district of Kyrenia. The book, introduced by a letter to her mother dated at Kyrenia in September 1879, describes their first year on the island.",
+  "It tells of life under canvas and then in a house at Kyrenia, the fever among the troops, the new administration and her husband’s court, visits to Turkish and Greek women, and a leper village. Much of it is an account of rides across the island: to Bellapaïs, Mount Hilarion, the monastery of Kykkou, Limassol and Mount Olympus, Kantara, Salamis, Famagusta, and the Karpass. An appendix lists the plants, animals, products, trade, and money of Cyprus, with a summary of its history."
+ ],
  "omitted_from_reading": "The printed contents, the list of illustrations, the book’s title printed above Chapter I, and the publisher’s advertisements are in the JSON only.",
  "notes_on_text": [
   "Transcribed from the copy at the Claremont School of Theology (Internet Archive: ourhomeincyprus0000stev).",
@@ -89,5 +96,9 @@
    "match": "p0406",
    "why": "Ditto marks (”) in the advertisement list of the Library of Contemporary Science, typed as printed (looked at on the scan)."
   }
+ ],
+ "keep_hyphens": [
+  "p0017",
+  "p0068"
  ]
 }
