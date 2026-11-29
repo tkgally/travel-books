@@ -278,6 +278,7 @@
 | A Year on the Irrawaddy v2 | 2026-11-29 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as v1 | 1 word printed twice, marked (found by the new `doubled-words` list at the review) |
 | Round the World in 1870 v1 (JATSI) | 2026-11-29 | 442 (430 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, map crops, two spot-reads (one on `tess_compare.py`'s list), rendered look by Opus subagents; Drive uploads (Haiku) | 16 | 8 / 5 / 0 (3 by hand) | 0 | 44.73 | 0 | PASS, 0 waived | 30/30; 0 / 6 (spot-reads: about 30 printed errors marked) | |
 | Through Abyssinia v1 | 2026-11-29 | 288 (273 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, plate crops, spot-read (with `tess_compare.py`), rendered look by Opus subagents; Drive uploads (Haiku) | 13 | 2 / 10 / 0 (1 by hand) | 0 | 26.86 | 0 | PASS, 1 waived | 30/30; 0 / 6 (spot-read: 3 printed errors marked) | |
+| Western Barbary v1 | 2026-11-29 | 205 (184 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, two spot-reads (one on `tess_compare.py`'s list; damaged letters from a second IA copy), rendered look by Opus subagents; cover and music crop by the session; Drive uploads (Haiku) | 15 | 10 / 3 / 1 (1 by hand) | 0 | 20.98 | 0 | PASS, 0 waived | 30/30; 0 / 6 (spot-reads: 2 printed errors marked, 9 misreadings or accents fixed) | |
 
 ## Calibrations
 
