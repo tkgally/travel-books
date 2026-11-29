@@ -430,6 +430,11 @@ goes to the to-do list for those sessions (`RESUME.md`).
 
 - **Do not add *From Monte to Mosul* unless the missing text can be found elsewhere** (printed p. 124 and the plate facing it, absent from the only IA scan). It stays `waiting` until another copy with that page turns up.
 
+## 2026-11-29 (answers on *Notes on Colombia* and *The Burden of the Balkans*)
+
+- ***Notes on Colombia*** (Bache, 1827): **publish without the missing items** — the two folding plates the only scan has only in part (the house plan and elevation; the plan of Bogotá with its key) are left out, and `notes_on_text` says so; the folding map, whole on hidden leaf p0012, is used.
+- ***The Burden of the Balkans*** (Durham, 1905): **take the missing text from the other edition** — printed p. 54 of the Arnold first edition and the letters smeared on p. 250 are supplied from the Nelson reissue (burdenofbalkans0000medu), said in `notes_on_text`; the plate facing p. 54 (“Djoka Vutchotich of Gusinje”), missing from the scan, is left out.
+
 ## Questions for Tom
 
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
@@ -437,5 +442,3 @@ goes to the to-do list for those sessions (`RESUME.md`).
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
-- ***Notes on Colombia*** (Bache, 1827; 2026-11-29). The only IA scan has the whole text and the folding map, but two other folding plates — a plan and elevation of a Colombian house, and the plan of Bogotá with its numbered key — were photographed only in part (the key not at all). Publish without them (said in the notes, as for a missing map), or wait for another copy? Assumed: wait (queue row `waiting`, scan cached in Drive). The appendix also has wide tables (one printed sideways, about 25 columns).
-- ***The Burden of the Balkans*** (Durham, 1905; 2026-11-29). The only IA scan of the Arnold first edition lacks printed p. 54 and the plate facing it, and p. 250 has the first letters of about 17 lines smeared. The other IA copy is the Nelson reissue, reset with different pages. May the text of p. 54 and the smeared letters be taken from the Nelson reissue (said in the notes; the one plate left out), or wait for another copy of the Arnold edition? Assumed: wait (queue row `waiting`, scan cached in Drive).
