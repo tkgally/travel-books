@@ -17,7 +17,60 @@
  "source": {
   "ia_identifier": "alongandes00petr",
   "contributor": "Robarts Library, University of Toronto",
-  "hidden_leaves": []
+  "hidden_leaves": [
+   0,
+   17,
+   18,
+   25,
+   26,
+   31,
+   32,
+   37,
+   38,
+   43,
+   44,
+   53,
+   54,
+   59,
+   60,
+   69,
+   70,
+   73,
+   74,
+   79,
+   80,
+   85,
+   86,
+   91,
+   92,
+   97,
+   98,
+   103,
+   104,
+   111,
+   112,
+   123,
+   124,
+   131,
+   132,
+   147,
+   148,
+   153,
+   154,
+   159,
+   160,
+   165,
+   166,
+   181,
+   182,
+   193,
+   194,
+   207,
+   208,
+   223,
+   224,
+   271
+  ]
  },
  "regions": [
   "Bolivia",
@@ -187,258 +240,6 @@
    "starts": "The steamer of the Booth Line",
    "title": "Iquitos to Pará",
    "editor": false
-  }
- ],
- "waivers": [
-  {
-   "check": "leaves",
-   "match": "p0017",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0018",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0025",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0026",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0031",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0032",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0037",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0038",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0043",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0044",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0053",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0054",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0059",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0060",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0069",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0070",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0073",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0074",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0079",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0080",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0085",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0086",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0091",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0092",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0097",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0098",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0103",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0104",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0111",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0112",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0123",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0124",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0131",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0132",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0147",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0148",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0153",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0154",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0159",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0160",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0165",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0166",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0181",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0182",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0193",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0194",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0207",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0208",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0223",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
-  },
-  {
-   "check": "leaves",
-   "match": "p0224",
-   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
   }
  ]
 }
