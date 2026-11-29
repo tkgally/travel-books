@@ -1,0 +1,27 @@
+# tess_compare: 353 pages; 18 word items; 5 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 47 against the book's 56 (0.84): small type typed as body text?
+p0016: pitch 47 against the book's 56 (0.84): small type typed as body text?
+p0017: pitch 29 against the book's 56 (0.52): small type typed as body text?
+p0018: pitch 33 against the book's 56 (0.59): small type typed as body text?
+p0203: 6 lines set closer from y 1320 (gap under 0.96 of the book's 56): small type typed as body text?
+## Words
+p0014: print?   file “London”, tesseract “Lonpon,”
+p0046: print?   file “Houses”, tesseract “Housts”
+p0046: print?   file “three”, tesseract “taree”
+p0050: print?   file “looked”, tesseract “leoked”
+p0113: print?   file “WHY”, tesseract “HY”
+p0145: print?   file “manœuvre”, tesseract “manceuvre”
+p0208: print?   file “Orenburg”, tesseract “Ovenburg”
+p0208: print?   file “route”, tesseract “voute”
+p0247: print?   file “Witch”, tesseract “WITCIL”
+p0249: print?   file “SOON”, tesseract “OON”
+p0249: print?   file “two”, tesseract “twe”
+p0261: print?   file “OSMAN”, tesseract “SMAN,”
+p0328: print?   file “grow”, tesseract “gtow”
+p0347: print?   file “AFTER”, tesseract “FTER”
+p0355: print?   file “export”, tesseract “éxport”
+p0356: print?   file “débris”, tesseract “débyis”
+p0357: print?   file “route”, tesseract “voute”
+p0388: print?   file “depôt”, tesseract “depdt”
