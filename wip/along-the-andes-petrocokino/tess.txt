@@ -1,0 +1,63 @@
+# tess_compare: 182 pages; 58 word items; 1 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0011: pitch 34 against the book's 43 (0.79): small type typed as body text?
+## Words
+p0009: print?   file “visited”, tesseract “vistted”
+p0013: print?   file “Peru”, tesseract “Perv.”
+p0013: print?   file “Old”, tesseract “OLp”
+p0014: print?   file “Peru”, tesseract “Perv.”
+p0014: print?   file “Scenes”, tesseract “Scenrs.”
+p0022: print?   file “lake”, tesseract “Jake”
+p0029: print?   file “only”, tesseract “ody”
+p0030: print?   file “cañon”, tesseract “cafion,”
+p0048: print?   file “depôt”, tesseract “depét”
+p0071: print?   file “façade”, tesseract “fagade”
+p0075: print?   file “Llamas”, tesseract “Iamas,”
+p0109: print?   file “caña”, tesseract “cafia,”
+p0113: print?   file “Landscape”, tesseract “Tandscape”
+p0116: print?   file “caña”, tesseract “cafia”
+p0138: print?   file “llamas”, tesseract “Jlamas”
+p0139: print?   file “muleteer”, tesseract “muletver”
+p0157: print?   file “ivory”, tesseract “‘“Gvory””
+p0176: print?   file “Caña”, tesseract “Cafia”
+p0177: print?   file “Table”, tesseract “TasLE”
+p0199: print?   file “caña”, tesseract “cafia”
+p0205: print?   file “caña”, tesseract ““cafia””
+p0211: print?   file “caña”, tesseract “cata.”
+p0211: print?   file “Señor”, tesseract “Sefor”
+p0212: print?   file “caña”, tesseract “cafia”
+p0214: print?   file “caña”, tesseract “cafa,”
+p0214: print?   file “caña”, tesseract “cafia,”
+p0215: print?   file “caña”, tesseract “cafia”
+p0220: print?   file “caña”, tesseract “cafia”
+p0222: print?   file “caña”, tesseract “cafia”
+p0231: print?   file “Señor”, tesseract “Sefor”
+p0232: print?   file “caña”, tesseract “cafia”
+p0233: print?   file “Señor”, tesseract “Sefior”
+p0233: print?   file “Señora”, tesseract “Sefiora”
+p0233: print?   file “caña”, tesseract “cafia”
+p0235: print?   file “Señor”, tesseract “Seftor”
+p0236: print?   file “Señor”, tesseract “Senor”
+p0236: print?   file “Señor”, tesseract “Sefior”
+p0236: print?   file “Señor”, tesseract “Sefior”
+p0236: print?   file “Señor”, tesseract “Sefior”
+p0238: print?   file “Señor”, tesseract “Sefor”
+p0238: print?   file “Señor”, tesseract “Sefior”
+p0238: print?   file “Señor”, tesseract “Senor”
+p0240: print?   file “Señor”, tesseract “Sefior”
+p0240: print?   file “Señor”, tesseract “Sefior”
+p0241: print?   file “Señor”, tesseract “Sefior”
+p0241: print?   file “Señor”, tesseract “Sefior”
+p0246: print?   file “caña”, tesseract “cafia”
+p0247: print?   file “caña”, tesseract “cafia”
+p0247: print?   file “caña”, tesseract “cafia”
+p0250: print?   file “caña”, tesseract “cafia”
+p0250: print?   file “caña”, tesseract “cafia”
+p0253: print?   file “fête”, tesseract “féte;”
+p0253: print?   file “Señor”, tesseract “Sefior”
+p0257: print?   file “Anyone”, tesseract “NYONE”
+p0257: print?   file “buy”, tesseract “dy”
+p0257: print?   file “caña”, tesseract “cafia,”
+p0258: print?   file “caña”, tesseract “cafia.”
+p0260: print?   file “caña”, tesseract “cafia,”

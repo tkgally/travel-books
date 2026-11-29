@@ -1,0 +1,101 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[page iv.]]",
+   "replace": "[[page iv]]",
+   "draft": "[[page iv.]]",
+   "verified": "[[page iv]]",
+   "context": "[[page iv.]] ⏎ [[cont]]<i>too late to correct, so 1 trust my readers will "
+  }
+ ],
+ "p0045": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] PLATE V.\n\n[[image: Photograph of the plaza",
+   "replace": "[[image: Photograph of the plaza",
+   "draft": "[[center]] PLATE V.\n\n[[image: Pho",
+   "verified": "[[image: Pho",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] PLATE V. ⏎  ⏎ [[image: Photograph of the plaza at Cochabamba, with a fountain, a column topped by a statue"
+  }
+ ],
+ "p0068": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] PLATE VIII\n\n",
+   "replace": "",
+   "draft": "[[center]] PLATE VIII\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] PLATE VIII ⏎  ⏎ [[image: Photograph of a large stone triumphal arch with pin"
+  }
+ ],
+ "p0071": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# In Peru.\n\n",
+   "replace": "",
+   "draft": "# In Peru.\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ # In Peru. ⏎  ⏎ P<sc>uno</sc>, is the head of the district of that name in P"
+  }
+ ],
+ "p0113": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] PLATE XV.",
+   "replace": "",
+   "draft": "[[center]] PLATE XV.",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] PLATE XV. ⏎  ⏎ [[image: Photograph of a village street with thatched adob"
+  }
+ ],
+ "p0145": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "tunelling",
+   "replace": "tunnelling",
+   "draft": "tunelling",
+   "verified": "tunnelling",
+   "context": "the track had been cut out of the solid rock, with miles of tunelling: all the time we had a beautiful view from the open trucks "
+  }
+ ],
+ "p0149": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] PLATE XVIII.\n\n",
+   "replace": "",
+   "draft": "[[center]] PLATE XVIII.\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] PLATE XVIII. ⏎  ⏎ [[image: two photographs of the Plaza at Lima, one above the"
+  }
+ ],
+ "p0155": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] PLATE XIX.\n\n",
+   "replace": "",
+   "draft": "[[center]] PLATE XIX.\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] PLATE XIX. ⏎  ⏎ [[image: Photograph of a town with a wide street and low roo"
+  }
+ ],
+ "p0209": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[caption]] Plate XXIV.\n\n[[image: Photograph of thatched houses",
+   "replace": "[[image: Photograph of thatched houses",
+   "draft": "[[caption]] Plate XXIV.\n\n[[image: Pho",
+   "verified": "[[image: Pho",
+   "context": "[[page ?]] ⏎  ⏎ [[caption]] Plate XXIV. ⏎  ⏎ [[image: Photograph of thatched houses among palms and banana plants, with a clearing in front]] ⏎ ["
+  }
+ ]
+}

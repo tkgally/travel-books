@@ -4,15 +4,441 @@
  "date": "2026-11-29",
  "title": "Along the Andes",
  "short_title": "Along the Andes",
- "authors": [{"name": "A. Petrocokino", "sort": "Petrocokino, A."}],
+ "authors": [
+  {
+   "name": "A. Petrocokino",
+   "sort": "Petrocokino, A."
+  }
+ ],
  "place": "London",
  "publisher": "Gay and Bird",
  "year": 1903,
  "edition_statement": "First edition",
- "source": {"ia_identifier": "alongandes00petr", "contributor": "Robarts Library, University of Toronto", "hidden_leaves": []},
- "regions": ["Bolivia", "Peru", "Ecuador", "Chile", "Brazil"],
+ "source": {
+  "ia_identifier": "alongandes00petr",
+  "contributor": "Robarts Library, University of Toronto",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "Bolivia",
+  "Peru",
+  "Ecuador",
+  "Chile",
+  "Brazil"
+ ],
  "period": "1902",
- "subjects": ["Andes", "Amazon River", "Rubber industry"],
+ "subjects": [
+  "Andes",
+  "Amazon River",
+  "Rubber industry"
+ ],
  "summary": "A British traveller’s account, written up from his diary, of a journey made in 1902. He went by railway from Antofagasta, on the coast of Chile, to Oruro in Bolivia, and from there to Cochabamba, La Paz, and Lake Titicaca. In Peru he rode with mules by way of Puno, Cuzco, Ollantaytambo, Abancay, Ayacucho, and Jauja to Lima. From Guayaquil he went up to Quito, climbed Pichincha, and then crossed the eastern Andes to Papallacta and went down the Napo and the Aguarico by canoe to the Amazon, ending the journey at Iquitos and Pará. He describes roads, inns, mines, churches, Inca remains, and the people he met, and he meant the book to show that these countries were not as wild as was commonly supposed. A short appendix gives notes on the rubber trade of eastern Ecuador. The book has twenty-five plates of the author’s photographs and two maps.",
- "history": [{"version": 1, "date": "2026-11-29", "note": "First publication."}]
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0008",
+   "kind": "errata"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0257",
+   "kind": "appendix"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0022",
+   "starts": "Nearing Oruro",
+   "title": "Oruro",
+   "editor": false
+  },
+  {
+   "at": "p0041",
+   "starts": "Cochabamba is a pretty",
+   "title": "Cochabamba",
+   "editor": false
+  },
+  {
+   "at": "p0051",
+   "starts": "Nearing La Paz",
+   "title": "La Paz",
+   "editor": false
+  },
+  {
+   "at": "p0063",
+   "starts": "Puerto Perez",
+   "title": "Chilelaya",
+   "editor": false
+  },
+  {
+   "at": "p0071",
+   "starts": "Puno, is the head",
+   "title": "Puno",
+   "editor": false
+  },
+  {
+   "at": "p0083",
+   "starts": "We arrived at Cuzco",
+   "title": "Cuzco",
+   "editor": false
+  },
+  {
+   "at": "p0090",
+   "starts": "My third day here",
+   "title": "Ollantaytambo",
+   "editor": false
+  },
+  {
+   "at": "p0107",
+   "starts": "At noon we reached the summit",
+   "title": "Abancay",
+   "editor": false
+  },
+  {
+   "at": "p0127",
+   "starts": "After an hour",
+   "title": "Ayacucho",
+   "editor": false
+  },
+  {
+   "at": "p0143",
+   "starts": "My landlord was most kind",
+   "title": "Jauja",
+   "editor": false
+  },
+  {
+   "at": "p0146",
+   "starts": "Lima is quite",
+   "title": "Arrival at Lima",
+   "editor": false
+  },
+  {
+   "at": "p0151",
+   "starts": "On the fifth day",
+   "title": "Guayaquil",
+   "editor": false
+  },
+  {
+   "at": "p0169",
+   "starts": "We had been told",
+   "title": "Quito",
+   "editor": false
+  },
+  {
+   "at": "p0172",
+   "starts": "Being strongly recommended",
+   "title": "Ascent of Mt. Pichincha",
+   "editor": false
+  },
+  {
+   "at": "p0177",
+   "starts": "The Start.",
+   "title": "Start for Papallacta across the Andes",
+   "editor": false
+  },
+  {
+   "at": "p0185",
+   "starts": "At the village I enquired",
+   "title": "Papallacta",
+   "editor": false
+  },
+  {
+   "at": "p0213",
+   "starts": "About five, I heard",
+   "title": "Napo",
+   "editor": false
+  },
+  {
+   "at": "p0235",
+   "starts": "I had a letter to the Civil Governor",
+   "title": "R. Aguarico",
+   "editor": false
+  },
+  {
+   "at": "p0254",
+   "starts": "The steamer of the Booth Line",
+   "title": "Iquitos to Pará",
+   "editor": false
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0017",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0018",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0025",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0026",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0031",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0032",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0037",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0038",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0043",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0044",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0053",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0054",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0059",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0060",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0069",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0070",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0073",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0074",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0079",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0080",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0085",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0086",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0091",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0092",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0097",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0098",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0103",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0104",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0111",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0112",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0123",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0124",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0131",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0132",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0147",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0148",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0153",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0154",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0159",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0160",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0165",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0166",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0181",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0182",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0193",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0194",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0207",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0208",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0223",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0224",
+   "why": "the tissue guard of the plate that follows, photographed by the scanner on a black ground; not a page of the book"
+  }
+ ]
 }

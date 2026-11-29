@@ -1,0 +1,10 @@
+judge opus: 9 spots on 9 pages: {'draft': 4, 'draft (could not undo: edit by hand)': 3, 'verified': 2}; cost $0.37
+p0010 #1 [draft, sure: high] draft '[[page iv.]]' | verified '[[page iv]]' | judge reads '[[page iv.]]'
+p0045 #1 [draft, sure: high] draft '[[center]] PLATE V.\n\n[[image: Pho' | verified '[[image: Pho' | judge reads '[[center]] PLATE V.\n\n[[image: Pho'
+p0068 #1 [draft (could not undo: edit by hand), sure: high] draft '[[center]] PLATE VIII\n\n' | verified '' | judge reads '[[center]] PLATE VIII\n\n'
+p0071 #1 [draft (could not undo: edit by hand), sure: high] draft '# In Peru.\n\n' | verified '' | judge reads '# IN PERU.\n\n'
+p0113 #1 [verified, sure: medium] draft '[[center]] PLATE XV.' | verified '' | judge reads ''
+p0145 #1 [draft, sure: high] draft 'tunelling' | verified 'tunnelling' | judge reads 'tunelling'
+p0149 #1 [draft (could not undo: edit by hand), sure: high] draft '[[center]] PLATE XVIII.\n\n' | verified '' | judge reads '[[center]] PLATE XVIII.\n\n'
+p0155 #1 [verified, sure: medium] draft '[[center]] PLATE XIX.\n\n' | verified '' | judge reads ''
+p0209 #1 [draft, sure: high] draft '[[caption]] Plate XXIV.\n\n[[image: Pho' | verified '[[image: Pho' | judge reads '[[caption]] Plate XXIV.\n\n[[image: Pho'
