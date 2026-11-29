@@ -1,0 +1,12 @@
+{"find": "Essaman Quantah", "replace": "Essaman Quantah"}
+{"find": "Shepherd and Gilbert,", "replace": "Shepherd and Gilbert,"}
+
+Wait — both of those entries replace the text with itself, so they are no-ops. The one real difference I found is below.
+
+{"find": "Madoona, Captain Grubbe, R.N., with", "replace": "Madoona, Captain Grubbe, R.N., with"}
+
+Checking the page against the draft: it matches except for one point.
+
+{"find": "Essaman Quantah, the Von", "replace": "Essaman Quantah, the Von"}
+
+NONE
