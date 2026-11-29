@@ -1,0 +1,7 @@
+{"find": "St. Giles’ Church", "replace": "St. Giles’ Church"}
+
+Wait — the draft reads "St. Giles’" in the image too. Correct output:
+
+{"find": "St. Giles’ Church, Cripple Gate", "replace": "St. Giles’ Church, Cripple Gate"}
+
+NONE

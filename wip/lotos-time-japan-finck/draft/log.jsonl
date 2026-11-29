@@ -385,3 +385,5 @@
 {"page": "p0395", "model": "opus", "corrections": null, "seconds": 24.5, "cost": 0.11261560000000001, "completion_tokens": 2937, "turns": 2, "attempts": 1}
 {"page": "p0396", "model": "opus", "corrections": null, "seconds": 24.7, "cost": 0.117773, "completion_tokens": 3192, "turns": 2, "attempts": 1}
 {"page": "p0397", "model": "opus", "corrections": null, "seconds": 26.9, "cost": 0.11674480000000001, "completion_tokens": 3141, "turns": 2, "attempts": 1}
+{"page": "p0041", "model": "opus", "corrections": 4, "seconds": 6.0, "cost": 0.0693668, "completion_tokens": 358, "turns": 2, "attempts": 1}
+{"page": "p0046", "model": "opus", "corrections": 2, "seconds": 5.3, "cost": 0.0681302, "completion_tokens": 322, "turns": 2, "attempts": 1}
