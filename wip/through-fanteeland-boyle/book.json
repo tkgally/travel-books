@@ -85,5 +85,13 @@
   "p0108",
   "p0142",
   "p0214"
- ]
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
