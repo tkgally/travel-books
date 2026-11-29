@@ -79,5 +79,11 @@
   "Gold Coast",
   "War correspondents"
  ],
- "omitted_from_reading": "The half-title, the printed contents, and the book’s title above Chapter I are in the JSON only."
+ "omitted_from_reading": "The half-title, the printed contents, and the book’s title above Chapter I are in the JSON only.",
+ "keep_hyphens": [
+  "p0061",
+  "p0108",
+  "p0142",
+  "p0214"
+ ]
 }
