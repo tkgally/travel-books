@@ -22,9 +22,12 @@
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
- "regions": [],
+ "regions": [
+  "Ireland",
+  "United Kingdom"
+ ],
  "period": "1851–52",
- "summary": "",
+ "summary": "Benjamin Moran, a young Philadelphian trained to a mechanical trade, crossed to Britain by sailing ship in 1851 and spent about a year travelling, mostly on foot, through England, Scotland, and Wales, after a short stay in Ireland. He sent sketches of the journey to American newspapers to help pay his way. The book describes Liverpool, Manchester, Sheffield, Leeds, and Birmingham and their workshops and working people; London and the Great Exhibition; the Lake country, Glasgow, Edinburgh, and the country of Burns and Scott; Wales; and the cathedral towns of the west and south. He visits the homes and graves of writers, lodges at wayside inns, and records farm wages, conversations with people met on the road, and English habits of speech. A preface by a friend, signed “C.,” introduces the book.",
  "history": [
   {
    "version": 1,
@@ -34,11 +37,27 @@
  ],
  "frontispiece": "p0008-1",
  "divisions": [
-  {"at": "p0011", "kind": "titlepage", "title": "Title Page"},
-  {"at": "p0015", "kind": "dedication"},
-  {"at": "p0017", "kind": "preface"},
-  {"at": "p0021", "kind": "contents"},
-  {"at": "p0405", "kind": "advertisements"}
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0405",
+   "kind": "advertisements"
+  }
  ],
  "omitted_from_reading": "",
  "notes_on_text": []
