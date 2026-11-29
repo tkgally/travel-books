@@ -1,0 +1,75 @@
+# tess_compare: 425 pages; 66 word items; 5 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 29 against the book's 41 (0.71): small type typed as body text?
+p0016: pitch 25 against the book's 41 (0.61): small type typed as body text?
+p0017: pitch 30 against the book's 41 (0.73): small type typed as body text?
+p0018: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0339: pitch 35 against the book's 41 (0.85): small type typed as body text?
+## Words
+p0013: print?   file “own”, tesseract “omn”
+p0015: print?   file “Holy”, tesseract “Hoty”
+p0015: print?   file “Glimpses”, tesseract “Guimpsks”
+p0015: print?   file “Coast”, tesseract “Coasr”
+p0015: print?   file “China”, tesseract “Cuina”
+p0015: print?   file “Bangkok”, tesseract “Banekow,”
+p0015: print?   file “Land”, tesseract “Lanp”
+p0015: print?   file “Glimpses”, tesseract “Guimpses”
+p0015: print?   file “and”, tesseract “anp”
+p0015: print?   file “and”, tesseract “aNp”
+p0015: print?   file “Some”, tesseract “Somz”
+p0015: print?   file “Sacred”, tesseract “Sacrep”
+p0015: print?   file “Land”, tesseract “Lanp”
+p0015: print?   file “Fruit”, tesseract “Fruir”
+p0015: print?   file “and”, tesseract “anp”
+p0015: print?   file “Flowers”, tesseract “Fiowers”
+p0016: print?   file “Mansion”, tesseract ““Mengion,”
+p0017: print?   file “and”, tesseract “aml.”
+p0018: print?   file “Dome”, tesseract “Deme”
+p0079: print?   file “with”, tesseract “wita”
+p0112: print?   file “tiring”, tesseract “tirmg.”
+p0114: print?   file “stifling”, tesseract “stiflmg.”
+p0118: print?   file “Emperor”, tesseract “Kmperor”
+p0118: print?   file “that”, tesseract “thet”
+p0121: print?   file “Each”, tesseract “Tach”
+p0149: print?   file “piece”, tesseract “piecé”
+p0153: print?   file “Court”, tesseract “Cowrt”
+p0157: print?   file “One”, tesseract “xe”
+p0170: print?   file “firing”, tesseract “firmg”
+p0186: print?   file “linen”, tesseract “lmen”
+p0214: print?   file “FORTUNATELY”, tesseract “ORTUNATKELY”
+p0238: print?   file “volcano”, tesseract “voleano,”
+p0254: print?   file “East”, tesseract “Kast”
+p0263: print?   file “joining”, tesseract “joiming”
+p0265: print?   file “land”, tesseract “Jand”
+p0279: print?   file “East”, tesseract “Kast,”
+p0281: print?   file “GLANCING”, tesseract “LANCING”
+p0283: print?   file “fêtes”, tesseract “fétes”
+p0284: print?   file “fêtes”, tesseract “fétes,”
+p0289: print?   file “Java”, tesseract “Jaya.”
+p0303: print?   file “all”, tesseract “ail”
+p0307: print?   file “Hanoi”, tesseract “Hanotv”
+p0325: print?   file “girl”, tesseract “gir]”
+p0344: print?   file “East”, tesseract “Kast”
+p0356: print?   file “BABIES”, tesseract “ABIES,”
+p0357: print?   file “sleeping”, tesseract “sleepmg”
+p0376: print?   file “looking”, tesseract “Jooking”
+p0379: print?   file “spring”, tesseract “sprmg,”
+p0391: print?   file “afflicted”, tesseract “afilicted”
+p0391: print?   file “nothing”, tesseract “nothng”
+p0391: print?   file “little”, tesseract “litile”
+p0399: print?   file “Hot”, tesseract “Hlot”
+p0401: print?   file “covered”, tesseract “covéred”
+p0408: print?   file “canvas”, tesseract “eanvas.”
+p0427: print?   file “tenderest”, tesseract “tenderes:;”
+p0428: print?   file “Captain”, tesseract “CartaIn”
+p0436: print?   file “volcano”, tesseract “voleano”
+p0438: print?   file “Volcano”, tesseract “Voleano”
+p0442: print?   file “them”, tesseract “therm”
+p0444: print?   file “BEFORE”, tesseract “EFORE”
+p0452: print?   file “Eastern”, tesseract “Hastern”
+p0456: print?   file “girl”, tesseract “gir]”
+p0464: print?   file “WHEN”, tesseract “VEEN”
+p0470: print?   file “Every”, tesseract “Kvery”
+p0493: print?   file “FROM”, tesseract “‘ROM”
+p0509: print?   file “carry”, tesseract “earry”
