@@ -1,45 +1,25 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
-[ FAIL (2)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0054: illegible mark 〓: 'The other day we breakfasted with the Ameer-i-K〓byr—an Oriental of the'
-            - p0337: illegible mark 〓: '<i>Hiogo 〓〓tel</i> (<i>Kobe</i>), <i>Japan</i>, <i>March</i> 12.—We st'
-[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0467-1 (Part of a folded world map showing eastern Africa, Arabia, Persia, the Indian Ocean, Madagascar, Japan, the Philippines, Australia, New Zealand and the western Pacific Ocean, with a route line drawn to Yeddo; Stanford's Geographical Establishment)
-            - missing image file for p0469-1 (Right half of a folding map of the world, showing Europe, Africa, Asia, the Indian Ocean, Australia, New Zealand and the western Pacific, with the author's route marked; the map's title and the publisher's imprint (John Murray, Albemarle Street) are cut off at the left)
-[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT text: insert …EANDPARLIAMENTSTREET[]→[[Illustration:PartofafoldedworldmapshowingeasternAfrica,Arab]TheWorld.London:John…
-            - JSON→ODT text: insert …ray,AlbemarleStreet.[]→[[Illustration:Righthalfofafoldingmapoftheworld,showingEurope]…
-[ FAIL (3)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'breakfasted with the Ameer-i-K〓byr—an Oriental of the old sch'…
-            - text: …' aureole does not fit.’ Hiogo 〓〓tel (Kobe), Japan, March 12.—'…
-            - text: …'aureole does not fit.’ Hiogo 〓〓tel (Kobe), Japan, March 12.—W'…
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[ FAIL (2)] links: every link inside the book's web pages and EPUB has a target
-            - web 28.html: missing image 'images/p0467-1.jpg'
-            - web 28.html: missing image 'images/p0469-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[ FAIL (2)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-aj16xbm3/books/journal-ladys-travels-bridges/journal-ladys-travels-bridges.epub/OEBPS/text/28.xhtml(33,296): Referenced resource "OEBPS/images/p0467-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-aj16xbm3/books/journal-ladys-travels-bridges/journal-ladys-travels-bridges.epub/OEBPS/text/28.xhtml(36,319): Referenced resource "OEBPS/images/p0469-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0048: …se how unspeak-|ably significan… (hyphen removed; check)
-            - hyphen join at p0059: …aceful Persian-|tiled dome of w… (hyphen removed; check)
-            - hyphen join at p0085: …uire of covert-|shooting celebr… (hyphen removed; check)
-            - hyphen join at p0159: …e of our women-|servants, not t… (hyphen removed; check) — the book prints “women-servants” elsewhere: keep_hyphens?
             - hyphen join at p0182: … of grain aban-|doned by some t… (hyphen removed; check)
             - hyphen join at p0203: …ed by the rapa-|city of the Mah… (hyphen removed; check)
-            - hyphen join at p0315: …with the ‘pull-|boy’ overhead, … (hyphen removed; check)
-            - hyphen join at p0334: …nd elaborately-|done hair (plen… (hyphen removed; check) — the book hyphenates other “elaborately-” words: keep_hyphens?
             - hyphen join at p0343: … taking precau-|tions to see th… (hyphen removed; check)
             - hyphen join at p0352: …vely slight ex-|penditure of bl… (hyphen removed; check)
-            - hyphen join at p0427: …ery few middle-|aged monsters, … (hyphen removed; check) — the book prints “middle-aged” elsewhere: keep_hyphens?
             - hyphen join at p0450: … of her sister-|hood, we imagin… (hyphen removed; check)
             - (and 16 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
@@ -47,12 +27,10 @@
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
-[ look (1)] contents: entries of the printed contents with no matching heading
-            - p0017: 'Seeing Cauton—New Year’s gifts—Reverence for parents—Confucius—Competi'
+[       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
-            - p0468: after the caption: '[[center]] London: John Murray, Albemarle Street.'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0471: opening in full capitals ('MEXICO TO-DAY: a Country with a Great Fu'); most chapters open in small capitals
@@ -67,30 +45,24 @@
             - hotel: hotel (p0271, p0274, p0276, p0282, p0283, p0285…); hôtel (p0386)
             - naga: naga (p0262); nâga (p0073, p0101, p0297)
             - voyage: voyage (p0017, p0038, p0042, p0043, p0080, p0191…); voyagé (p0023)
-[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0256: “tbe” in …ed in the use of hands,’ tbe evening is ‘children fee…
-            - p0295: “tbe” in …cigar, and chatters with tbe women keeping the number…
-            - p0348: “aud” in …everence for their dead, aud a curious disregard for…
-[look (17)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0056: “existe” — “existed” is common (284; a letter dropped or transposed?)
-            - p0056: “mariage” — “marriage” is common (400; a letter dropped or transposed?)
-            - p0081: “beaven” — “heaven” is common (505)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0056: “existe” — “existed” is common (286; a letter dropped or transposed?)
+            - p0056: “mariage” — “marriage” is common (404; a letter dropped or transposed?)
             - p0089: “comed” — “combed” is common (40; a letter dropped or transposed?)
             - p0138: “coule” — “couple” is common (980; a letter dropped or transposed?)
-            - p0148: “suing” — “using” is common (292; a letter dropped or transposed?)
-            - p0252: “demande” — “demanded” is common (317; a letter dropped or transposed?)
-            - p0256: “tbe” — “the” is common (762771)
-            - p0304: “specimes” — “specimens” is common (689; a letter dropped or transposed?)
-            - p0337: “tewnty” — “twenty” is common (4464; a letter dropped or transposed?)
-            - p0347: “downed” — “drowned” is common (224; a letter dropped or transposed?)
-            - p0348: “aud” — “and” is common (386811)
-            - p0368: “rouud” — “round” is common (6196)
-            - p0397: “firwood” — “firewood” is common (91; a letter dropped or transposed?)
-            - p0453: “waitin” — “waiting” is common (1400; a letter dropped or transposed?)
-            - p0453: “readin” — “reading” is common (630; a letter dropped or transposed?)
-            - p0463: “natur” — “nature” is common (1911; a letter dropped or transposed?)
+            - p0148: “suing” — “using” is common (295; a letter dropped or transposed?)
+            - p0252: “demande” — “demanded” is common (319; a letter dropped or transposed?)
+            - p0347: “downed” — “drowned” is common (225; a letter dropped or transposed?)
+            - p0397: “firwood” — “firewood” is common (94; a letter dropped or transposed?)
+            - p0453: “waitin” — “waiting” is common (1406; a letter dropped or transposed?)
+            - p0453: “readin” — “reading” is common (631; a letter dropped or transposed?)
+            - p0463: “natur” — “nature” is common (1923; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …usband, “H.”, from August 1878, kept for her mother and printed in extracts.…
+            - book.json summary: …ndia, where they see Hyderabad, the caves of Ellora and Ajanta, Delhi, Lahor…
+            - book.json summary: …e summer in Kashmir and Ladakh, where she stays at Leh and in the monastery of …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -101,4 +73,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: journal-ladys-travels-bridges v1 — 15 to fix, 10 waived; to look at: hyphen-joins 13, contents 1, caption-tail 1, openings 1, accents 8, misprints 3, rare-forms 17, doubled-words 2 — tools@0677b76c 2026-11-29
+preflight FAIL: journal-ladys-travels-bridges v1 — 1 to fix, 12 waived; to look at: hyphen-joins 7, openings 1, accents 8, rare-forms 11, serial-commas 3, doubled-words 2 — tools@5bee3d29 2026-11-29

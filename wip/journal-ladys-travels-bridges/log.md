@@ -22,6 +22,7 @@ Layout: running heads; chapter summaries in small type; journal entries opening 
 - Contents: `"toc": {"subtitles": "all"}` (the printed contents gives every summary).
 - Period 1878–80: the first entry is dated 30 August 1878; no later year is printed; Japan in spring and America in summer and autumn fit 1880 (the Spectator's review: about two and a half years). Assumed.
 - Spot-read 1 (p0004–p0250, Opus subagent): 9 fixes — printer's errors Cauton (contents), beaven; Ameer-i-Kabyr read under a blot; “nas” (damaged h) typed as meant; ditto marks „ in the list of illustrations; the invocation on p0116 a blockquote; two run-on paragraphs after verse ([[cont]]); keep_hyphens Persian-tiled, covert-shooting, women-servants.
+- Spot-read 2 (p0251–p0472, Opus subagent): 13 fixes — printer's errors tbe ×2, tewnty, specimes, aud, rouud, haye (a fallback page); “Ho” of Hotel faded in this copy: [[supplied Ho]] (p0337); a joined hyphen after a moved picture (p0455); two run-on paragraphs after verse; one straight apostrophe. The five fallback pages read whole: only “haye”. keep_hyphens pull-boy (assumed), elaborately-done, middle-aged.
 - Author: “F. D. Bridges” as on the title page; her full name not found.
 
 ## Runs
