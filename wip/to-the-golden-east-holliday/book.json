@@ -96,5 +96,13 @@
   "East Asia",
   "India"
  ],
- "omitted_from_reading": "The half-title and the display heading “Eastward Ho!” printed above Chapter I are in the JSON only."
+ "omitted_from_reading": "The half-title and the display heading “Eastward Ho!” printed above Chapter I are in the JSON only.",
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }

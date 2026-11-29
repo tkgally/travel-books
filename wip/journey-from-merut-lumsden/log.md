@@ -13,10 +13,20 @@ Type: footnotes * † in small type, some running over several pages (pp. 25–2
 Scan check: all 8 sheets, 13 leaves at full size (Opus subagent, 2026-11-29); title, p. 1, p. 25, itinerary p. 1, cover, map and plate opened by the session: good. Show-through and light foxing throughout; small-type note lines softer at p0232, p0254 (check at the spot-read).
 
 ## Decisions
+- The journal's heading “# Journey from India to Britain.” moved from p0015 onto the map leaf p0014, so that the map opens the journal (as for the plates of *Summer Greetings from Japan*); said in notes_on_text.
+- p0233: the judge took the verifier's `<blockquote>`; the scan shows the Madame de Staël extract is the footnote of p. 216 running on at the feet of pp. 217–218: the draft's `[[fn cont]]` restored.
+- The long note on pp. 25–28 (Burning of Widows; a letter to the India Gazette): every paragraph a `[[fn cont]]` line; `[[center]]`/`[[right]]` taken out of note lines (not allowed there).
+- Itinerary: header rows made one form (`Date. | Names of Places. | Distance. M. | F.`); every cell checked on the scan (Opus subagent); the printed grand total (9536 m 7 f) is 50 miles more than the rows (9486 m 7 f): kept as printed, said in notes_on_text.
+- Contents: 35 entries of the editor's (dates and places, 5–15 printed pages each), proposed by a Sonnet subagent from the text and the itinerary; the journal is split into pages at them. Itinerary as an appendix.
+- Title page typed line by line by the session from the scan.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 296 (leaves 5–300) | 19.23 | no refusals, no 〓 |
+| Corrections | 2026-11-29 | Sonnet | 296 | 9.48 | 43 changes |
+| Judge | 2026-11-29 | Opus | 4 spots | 0.16 | draft 3, verified 1 (p0233, undone: see Decisions) |
+| Itinerary check | 2026-11-29 | Opus subagent | p0289–p0300 | — | all cells as printed; printer's total 50 miles high |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

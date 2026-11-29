@@ -16,10 +16,24 @@ Type: chapter summaries in small capitals, drop capitals; 2 footnotes (* on p037
 Scan check: all 12 sheets, about 30 leaves at full size, folios by OCR of every top strip (Opus subagent, 2026-11-29); frontispiece, title, p0013, Chapter I, the cover opened by the session: good. Faint show-through p0315; gutter line p0055: harmless.
 
 ## Decisions
+- Running heads typed as `#` headings by the draft (11) deleted; “Eastward Ho!” above Chapter I is a display head, not a running head: division `front` (n 1), left out of the reading editions and said so.
+- Chapter openings: drop capital and the rest of the first word in full capitals (as printed, pp. 1, 50, 59); 20 openings typed in small capitals made capitals.
+- p0083, p0284 (pp. 48, 192): the verifier's removal of `[[cont]]` was right (indented on the scan).
+- Concert programme (p0276) taken out of `<blockquote>` (a table in a blockquote shows its pipes).
+- Contents: “Chapter N.” with the full summary (`"toc": {"subtitles": "all"}`); the Preface with its subtitle as one entry.
+- Opening quotation marks of inner paragraphs supplied in two long stories (p0081, p0082, p0125) as modern practice (preferences 2026-11-20); said in notes_on_text.
+- Crew table on p0013: the brace's “British.” given once (notes_on_text).
+- Left open: “taunt” in the Kipling epigraph (p0010) is printed so; kept as printed (Kipling wrote “taut”).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 472 (leaves 4–475) | 31.47 | no refusals, no 〓 |
+| Corrections | 2026-11-29 | Sonnet | 472 | 15.32 | 42 changes; 2 captions dropped (restored by hand) |
+| Judge | 2026-11-29 | Opus | 30 spots | 1.21 | draft 15, verified 8, neither 1, could not undo 6 (running heads and captions, by hand) |
+| Spot-read A | 2026-11-29 | Opus subagent | front matter, special pages, preflight lists, 42 chapter heads, 50 captions | — | 19 printed errors marked, 1 accent, 11 opening quotes supplied |
+| Spot-read B | 2026-11-29 | Opus subagent | the 151 items of `tess.txt` | — | 1 printed error marked (eveniug) |
+| Audit | 2026-11-29 | Opus | 6 | 0.35 | 30/30; 2 candidates, both our policy |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
