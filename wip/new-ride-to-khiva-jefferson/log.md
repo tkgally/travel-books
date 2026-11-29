@@ -4,7 +4,7 @@ IA: newridetokhiva00jeff (Boston Public Library, from the Massachusetts State Li
 Eligibility: re-checked 2026-11-29: web search: no text, no reprint (results are Burnaby's different *A Ride to Khiva*); the Wide World Magazine serial (1899) is another text, in scans only.
 
 ## Status
-Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache uploading (Haiku subagent). Opus draft running: leaves 1-6, 9-396.
+Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache uploading (Haiku subagent). Drafted leaves 1-6, 9-396. Stage (b)→(c): pages/ made, structure and metadata done; spot-read and audit running; next: rendered look, publish.
 
 ## Page map (scan check, Opus subagent)
 p0000, p0397 IA cards (hidden) · p0001 cover · p0002–p0004 endpapers · p0005 blank leaf, pencil notes · p0006 frontispiece “Khiva” (sideways) · p0007 second shot of the title, p0008 tissue (hidden) · p0009 title (library blind stamp, “WITHDRAWN”) · p0010 verso (stamps) · p0011 dedication · p0013–p0014 preface vii–viii · p0015–p0016 contents · p0017–p0018 list of illustrations · p0019 p. 1, Chapter I (the book's title above it) · p0392 p. 312, colophon · p0393–p0396 endpapers, back cover. No half-title, map, index or advertisements.
@@ -14,10 +14,20 @@ Plates (32 leaves, 51 photographs; s = sideways): 0006 s, 0023, 0037, 0063 s, 00
 Layout: running heads; drop capitals; no chapter summaries; German verse epigraph to ch. VI; a small table of distances p. 101; numbered proverbs pp. 245–246; no footnotes.
 
 ## Decisions
+- Chapter openings: a drop capital and the rest of the first word(s) in full capitals (checked on p0054); the drafts typed half of them as small capitals: all made full capitals (said in `notes_on_text`).
+- Head-title “A New Ride to Khiva” above Chapter I (p0019) kind `front`, left out; dedication with the title page.
+- Publisher's device on the title page cropped (ornament p0009-1); cover from the front cover (title readable).
+- Ditto marks in the list of illustrations typed „.
+- keep_hyphens police-master, semi-Oriental, trans-Caspian (the book prints them so elsewhere).
+- Photographs kept in their sepia colour (crop subagent).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-29 | opus | 394 | 24.87 | no refusals |
+| corrections | 2026-11-29 | sonnet | 394 | 12.60 | |
+| judge | 2026-11-29 | opus | 18 spots | 0.67 | 10 on chapter openings |
+Scan check, crops (49 and the cover), spot-read, rendered look: Opus subagents. Drive uploads: Haiku subagent.
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
