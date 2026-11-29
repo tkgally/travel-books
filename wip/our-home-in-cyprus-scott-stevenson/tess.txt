@@ -1,0 +1,109 @@
+# tess_compare: 336 pages; 87 word items; 18 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0140: pitch 32 against the book's 52 (0.62): small type typed as body text?
+p0189: pitch 36 against the book's 52 (0.69): small type typed as body text?
+p0202: pitch 32 against the book's 52 (0.62): small type typed as body text?
+p0236: pitch 32 against the book's 52 (0.62): small type typed as body text?
+p0280: pitch 32 against the book's 52 (0.62): small type typed as body text?
+p0293: pitch 33 against the book's 52 (0.63): small type typed as body text?
+p0318: pitch 33 against the book's 52 (0.63): small type typed as body text?
+p0344: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0367: pitch 34 against the book's 52 (0.65): small type typed as body text?
+p0377: pitch 33 against the book's 52 (0.63): small type typed as body text?
+p0378: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0033: 8 lines set closer from y 763 (gap under 0.96 of the book's 52): small type typed as body text?
+p0049: 9 lines set closer from y 634 (gap under 0.96 of the book's 52): small type typed as body text?
+p0071: 11 lines set closer from y 624 (gap under 0.96 of the book's 52): small type typed as body text?
+p0117: 10 lines set closer from y 615 (gap under 0.96 of the book's 52): small type typed as body text?
+p0269: 8 lines set closer from y 638 (gap under 0.96 of the book's 52): small type typed as body text?
+p0305: 5 lines set closer from y 732 (gap under 0.96 of the book's 52): small type typed as body text?
+p0337: 6 lines set closer from y 721 (gap under 0.96 of the book's 52): small type typed as body text?
+## Words
+p0054: print?   file “The”, tesseract “‘Fhe”
+p0062: print?   file “about”, tesseract “aboyt”
+p0072: print?   file “their”, tesseract “thea”
+p0084: print?   file “sold”, tesseract “sdéld”
+p0090: print?   file “bright”, tesseract “brigkt”
+p0098: print?   file “zaptieh”, tesseract “zaptiech”
+p0098: print?   file “without”, tesseract “zuithout”
+p0101: print?   file “high”, tesseract “xigh”
+p0106: print?   file “killed”, tesseract “killéd,”
+p0108: print?   file “VII”, tesseract “VIL.”
+p0110: print?   file “this”, tesseract “tiis”
+p0115: print?   file “zaptiehs”, tesseract “zaptichs”
+p0126: print?   file “zaptiehs”, tesseract “zaptichs,”
+p0138: print?   file “their”, tesseract “théir”
+p0144: print?   file “the”, tesseract “ine”
+p0146: print?   file “host”, tesseract “hgst”
+p0162: print?   file “bribes”, tesseract “drzbes.”
+p0173: print?   file “rude”, tesseract “tude”
+p0178: print?   file “where”, tesseract “wheré”
+p0184: print?   file “swollen”, tesseract “sivollen”
+p0186: print?   file “never”, tesseract “zever”
+p0191: print?   file “most”, tesseract “rnost”
+p0191: print?   file “zaptiehs”, tesseract “zaptichs,”
+p0193: print?   file “arrival”, tesseract “atrival,”
+p0193: print?   file “zaptieh”, tesseract “zaptich”
+p0194: print?   file “ripple”, tesseract “rippie”
+p0195: print?   file “zaptieh”, tesseract “zaptich,”
+p0199: print?   file “zaptieh”, tesseract “zaptiech”
+p0200: print?   file “winter”, tesseract “wzter”
+p0202: print?   file “Galloping”, tesseract “ALLOPING”
+p0208: print?   file “richest”, tesseract “tichest”
+p0210: print?   file “zaptiehs”, tesseract “zaptichs.”
+p0211: print?   file “inside”, tesseract “zvside”
+p0211: print?   file “with”, tesseract “wth”
+p0215: print?   file “zaptieh”, tesseract “zaptich”
+p0216: print?   file “Chapter”, tesseract “GHAPTER”
+p0223: print?   file “zaptieh”, tesseract “zaptich”
+p0225: print?   file “zaptieh”, tesseract “zaptich”
+p0226: print?   file “more”, tesseract “mofe”
+p0228: print?   file “welcome”, tesseract “welcoome—‘“‘”
+p0232: print?   file “hands”, tesseract “fands”
+p0233: print?   file “five”, tesseract “fiv.”
+p0242: print?   file “allowed”, tesseract “aJlowed”
+p0245: print?   file “very”, tesseract “avery”
+p0246: print?   file “undressed”, tesseract “wzdressed”
+p0246: print?   file “unwashed”, tesseract “uxwashed)”
+p0250: print?   file “ancient”, tesseract “anciend”
+p0254: print?   file “salt”, tesseract “sait”
+p0262: print?   file “some”, tesseract “sqgme”
+p0264: print?   file “seven”, tesseract “seveni”
+p0264: print?   file “depôt”, tesseract “depét”
+p0265: print?   file “and”, tesseract “antd”
+p0269: print?   file “WHOEVER”, tesseract “HOEVER”
+p0270: print?   file “meeting”, tesseract “mieeting”
+p0271: print?   file “débris”, tesseract “dédris”
+p0272: print?   file “disappear”, tesseract “disappéar,”
+p0277: print?   file “zaptieh”, tesseract “zaptich”
+p0278: print?   file “nice”, tesseract “wzce”
+p0283: print?   file “beau”, tesseract “deau”
+p0283: print?   file “ideal”, tesseract “zdeal”
+p0286: print?   file “some”, tesseract “somé”
+p0288: print?   file “corner”, tesseract “corher”
+p0291: print?   file “deputed”, tesseract “adeputed”
+p0293: print?   file “Chapter”, tesseract “CHAPRTERe”
+p0294: print?   file “zaptieh”, tesseract “zaptich”
+p0303: print?   file “remember”, tesseract “remémber”
+p0303: print?   file “zaptieh”, tesseract “zaptich,”
+p0307: print?   file “gusto”, tesseract “gwsto”
+p0313: print?   file “delicious”, tesseract “delicicus;”
+p0318: print?   file “FAMAGUSTA”, tesseract “AMAGUSTA”
+p0318: print?   file “zaptieh”, tesseract “zaptich”
+p0322: print?   file “from”, tesseract “ftom”
+p0323: print?   file “mediæval”, tesseract “medizeval”
+p0324: print?   file “Our”, tesseract “Qur”
+p0324: print?   file “surprise”, tesseract “stirprise,”
+p0332: print?   file “zaptieh”, tesseract “zaptich,”
+p0335: print?   file “naturally”, tesseract “xaturally”
+p0343: print?   file “underground”, tesseract “undergreund”
+p0349: print?   file “they”, tesseract “chey”
+p0352: print?   file “qualified”, tesseract “gualified,”
+p0353: print?   file “after”, tesseract “afer”
+p0353: print?   file “widows”, tesseract “wédows”
+p0355: print?   file “see”, tesseract “sce”
+p0358: print?   file “articles”, tesseract “articlese”
+p0362: print?   file “one”, tesseract “ove”
+p0362: print?   file “though”, tesseract “thoygh”
+p0377: print?   file “Cypriote”, tesseract “Cypricte”
