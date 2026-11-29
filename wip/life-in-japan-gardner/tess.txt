@@ -1,0 +1,83 @@
+# tess_compare: 197 pages; 58 word items; 20 pitch items; 1 empty items
+## Pages tesseract finds empty
+p0008: the file has 34 words, tesseract reads 6: a blank page with show-through typed as text?
+## Line pitch
+p0014: pitch 22 against the book's 35 (0.63): small type typed as body text?
+p0015: pitch 22 against the book's 35 (0.63): small type typed as body text?
+p0016: pitch 22 against the book's 35 (0.63): small type typed as body text?
+p0039: pitch 23 against the book's 35 (0.66): small type typed as body text?
+p0053: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0054: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0055: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0056: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0101: pitch 22 against the book's 35 (0.63): small type typed as body text?
+p0102: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0105: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0138: pitch 26 against the book's 35 (0.74): small type typed as body text?
+p0141: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0142: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0146: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0150: pitch 28 against the book's 35 (0.80): small type typed as body text?
+p0165: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0166: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0181: pitch 27 against the book's 35 (0.77): small type typed as body text?
+p0038: 14 lines set closer from y 623 (gap under 0.96 of the book's 35): small type typed as body text?
+## Words
+p0015: print?   file “Street”, tesseract “Strect”
+p0015: print?   file “Osaka”, tesseract “Osal”
+p0021: print?   file “the”, tesseract “tke”
+p0025: print?   file “little”, tesseract “ittle”
+p0033: print?   file “cryptomeria”, tesseract “eryptomeria,”
+p0034: print?   file “Elevation”, tesseract “Hlevation”
+p0034: print?   file “affects”, tesseract “iffects”
+p0041: print?   file “criminal”, tesseract “eriminal”
+p0046: print?   file “fresh”, tesseract “fresb”
+p0046: print?   file “stooping”, tesseract “stcoping”
+p0049: print?   file “suspended”, tesseract “suspendec”
+p0056: print?   file “Used”, tesseract “Usel”
+p0059: print?   file “FARMERS”, tesseract “ARMERS”
+p0064: print?   file “JAPAN”, tesseract “APAN”
+p0065: print?   file “Elegantly”, tesseract “Hlegantly”
+p0065: print?   file “etc”, tesseract “ete.”
+p0069: print?   file “they”, tesseract “tliey”
+p0070: print?   file “leaves”, tesseract “leayes.”
+p0071: print?   file “hibachi”, tesseract “Aibachi,”
+p0075: print?   file “manners”, tesseract “marners”
+p0078: print?   file “can”, tesseract “cin”
+p0083: print?   file “Each”, tesseract “Hach”
+p0088: print?   file “children”, tesseract “ehildren”
+p0090: print?   file “etc”, tesseract “ete.”
+p0091: print?   file “called”, tesseract “ealled”
+p0092: print?   file “scarcely”, tesseract “searcely”
+p0092: print?   file “etc”, tesseract “ete.,”
+p0097: print?   file “INSTEAD”, tesseract “MNSTEAD”
+p0107: print?   file “Even”, tesseract “Eyen”
+p0111: print?   file “either”, tesseract “cither”
+p0114: print?   file “church”, tesseract “chureh,”
+p0116: print?   file “salvation”, tesseract “salyation”
+p0118: print?   file “music”, tesseract “musie”
+p0129: print?   file “themselves”, tesseract “themselyes”
+p0139: print?   file “The”, tesseract “Zhe”
+p0142: print?   file “and”, tesseract “aud”
+p0142: print?   file “been”, tesseract “becn”
+p0143: print?   file “very”, tesseract “yery”
+p0143: print?   file “full”, tesseract “fuil”
+p0143: print?   file “ever”, tesseract “eyer”
+p0146: print?   file “Even”, tesseract “Eyen”
+p0148: print?   file “could”, tesseract “coula”
+p0149: print?   file “over”, tesseract “oyer”
+p0151: print?   file “her”, tesseract “ler”
+p0153: print?   file “from”, tesseract “froni”
+p0154: print?   file “battlefield”, tesseract “battiefield”
+p0158: print?   file “even”, tesseract “eyen”
+p0160: print?   file “hibachi”, tesseract “Aibachi”
+p0160: print?   file “leave”, tesseract “leaye”
+p0161: print?   file “hands”, tesseract “uands”
+p0165: print?   file “regularly”, tesseract “reguiarly”
+p0168: print?   file “villages”, tesseract “yillages.”
+p0168: print?   file “school”, tesseract “schoo]”
+p0180: print?   file “school”, tesseract “schcol.”
+p0180: print?   file “very”, tesseract “yery”
+p0180: print?   file “The”, tesseract ““Phe”
+p0183: print?   file “Wilmina”, tesseract “““Witmina”
+p0194: print?   file “Convention”, tesseract “Conyention”

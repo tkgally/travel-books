@@ -2823,6 +2823,19 @@ class MovePictures(unittest.TestCase):
                               "[[image: men and horses]]\n[[caption]] On the Road\n\nAt night it rained, and the tent leaked.\n\n"
                               "[[image: a tent]]\n[[caption]] Camp\n")
 
+    def test_picture_at_page_top_before_cont(self):
+        # *Life in Japan* (2026-11-29): a cut at the top of a page, typed before the paragraph that continues from
+        # the page before: the [[cont]] was no longer at the page top and the join was dropped
+        import move_pictures as mp
+        page = ("[[page 6]]\n\n[[image: a street]]\n[[caption]] A Street\n\n[[image: a bay]]\n[[caption]] A Bay\n\n"
+                "[[cont]]to go by train, for the sea was rough.\n\nThe trip was quiet.\n")
+        self.assertEqual(mp.move(page), ("[[page 6]]\n\n[[cont]]to go by train, for the sea was rough.\n\n"
+                                          "[[image: a street]]\n[[caption]] A Street\n\n[[image: a bay]]\n[[caption]] A Bay\n\n"
+                                          "The trip was quiet.\n", 2))
+        # a picture at the top before a new paragraph stays
+        page = "[[page 6]]\n\n[[image: a street]]\n[[caption]] A Street\n\nThe trip was quiet.\n"
+        self.assertEqual(mp.move(page), (page, 0))
+
     def test_left_alone(self):
         import move_pictures as mp
         for page in ("We camped.\n\n[[image: a tent]]\n[[caption]] Camp\n\nthe next day was fine.",   # closed sentence, no [[cont]]
