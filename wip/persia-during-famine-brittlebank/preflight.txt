@@ -1,0 +1,157 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (34)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0008-1 (ornamental headpiece of scrolling foliage with a mask at the centre)
+            - missing image file for p0008-2 (small ornament)
+            - missing image file for p0011-1 (Drawing of a bearded man standing on rocky ground with hills behind. He wears a draped cloak and a long white skirt, holds a spear and a curved stick, and carries a round shield.)
+            - missing image file for p0012-1 (Publisher's device: a dolphin twined round an anchor, with the words "Aldi Discip. Anglus")
+            - missing image file for p0016-1 (ornamental headpiece of scrollwork, foliage and an urn)
+            - missing image file for p0018-1 (ornamental headpiece of foliage scrolls with a winged figure)
+            - missing image file for p0020-1 (ornamental headpiece with scrollwork and figures)
+            - missing image file for p0032-1 (decorative floral tailpiece ornament)
+            - missing image file for p0033-1 (decorative headpiece of scrolling foliage and animal heads)
+            - missing image file for p0051-1 (ornamental headpiece of scrollwork and foliage)
+            - missing image file for p0078-1 (decorative headpiece of scrolling foliage, flowers and birds)
+            - missing image file for p0088-1 (tailpiece ornament of a flowering cyclamen plant)
+            - missing image file for p0089-1 (ornamental headpiece of scrollwork with two elephant heads)
+            - missing image file for p0105-1 (ornamental tailpiece of leaves)
+            - missing image file for p0106-1 (decorative headpiece of scrolling foliage, flowers and a central vase)
+            - missing image file for p0113-1 (tailpiece ornament of a spray of flowers and leaves)
+            - missing image file for p0114-1 (Decorative headpiece of scrolls, foliage, birds and an urn)
+            - missing image file for p0124-1 (tailpiece ornament of anemone flowers and leaves)
+            - missing image file for p0125-1 (ornamental headpiece of scrollwork)
+            - missing image file for p0137-1 (ornamental tailpiece of scrolling leaves)
+            - missing image file for p0138-1 (decorative headpiece of scrollwork with a winged head)
+            - missing image file for p0154-1 (tailpiece ornament of a sprig of bell-flowers)
+            - missing image file for p0155-1 (ornamental headpiece of scrollwork)
+            - missing image file for p0169-1 (ornamental headpiece with a face among scrollwork and animals)
+            - missing image file for p0184-1 (ornamental tailpiece of scrolling acanthus leaves)
+            - missing image file for p0185-1 (decorative headpiece of foliage, flowers and birds)
+            - missing image file for p0208-1 (tailpiece ornament of a sprig of flowers)
+            - missing image file for p0209-1 (decorative headpiece of scrolling foliage around a central vase)
+            - missing image file for p0243-1 (tailpiece ornament of a curling leafy spray with a bud)
+            - missing image file for p0244-1 (decorative headpiece of scrolling foliage, rosettes and a central vase)
+            - missing image file for p0261-1 (floral tailpiece ornament of a flowering plant)
+            - missing image file for p0262-1 (decorative headpiece)
+            - missing image file for p0278-1 (tailpiece ornament of interlaced leaves)
+            - missing image file for p0279-1 (decorative headpiece of scrollwork and foliage)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 92: …OUTANDHOMEBYWILLIAMBRITTLEBANKLONDONBASILMONTAGUPICKERING196… / …OUTANDHOMEBYWILLIAMBRITTLEBANK[Illustration:Publisher'sdevic…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (31)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0155-1.jpg'
+            - web 01.html: missing image 'images/p0012-1.jpg'
+            - web 01.html: missing image 'images/p0011-1.jpg'
+            - web 18.html: missing image 'images/p0279-1.jpg'
+            - web 05.html: missing image 'images/p0051-1.jpg'
+            - web 02.html: missing image 'images/p0016-1.jpg'
+            - web 03.html: missing image 'images/p0020-1.jpg'
+            - web 03.html: missing image 'images/p0032-1.jpg'
+            - web 08.html: missing image 'images/p0106-1.jpg'
+            - web 08.html: missing image 'images/p0113-1.jpg'
+            - web 09.html: missing image 'images/p0114-1.jpg'
+            - web 09.html: missing image 'images/p0124-1.jpg'
+            - web 04.html: missing image 'images/p0033-1.jpg'
+            - web 07.html: missing image 'images/p0089-1.jpg'
+            - web 07.html: missing image 'images/p0105-1.jpg'
+            - web 11.html: missing image 'images/p0138-1.jpg'
+            - web 11.html: missing image 'images/p0154-1.jpg'
+            - web 14.html: missing image 'images/p0185-1.jpg'
+            - web 14.html: missing image 'images/p0208-1.jpg'
+            - web 15.html: missing image 'images/p0209-1.jpg'
+            - web 15.html: missing image 'images/p0243-1.jpg'
+            - web 10.html: missing image 'images/p0125-1.jpg'
+            - web 10.html: missing image 'images/p0137-1.jpg'
+            - web 13.html: missing image 'images/p0169-1.jpg'
+            - web 13.html: missing image 'images/p0184-1.jpg'
+            - web 16.html: missing image 'images/p0244-1.jpg'
+            - web 16.html: missing image 'images/p0261-1.jpg'
+            - web 17.html: missing image 'images/p0262-1.jpg'
+            - web 17.html: missing image 'images/p0278-1.jpg'
+            - web 06.html: missing image 'images/p0078-1.jpg'
+            - web 06.html: missing image 'images/p0088-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/01.xhtml(11,157): Referenced resource "OEBPS/images/p0012-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/01.xhtml(16,228): Referenced resource "OEBPS/images/p0011-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/02.xhtml(7,121): Referenced resource "OEBPS/images/p0016-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/03.xhtml(7,115): Referenced resource "OEBPS/images/p0020-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/03.xhtml(16,103): Referenced resource "OEBPS/images/p0032-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/04.xhtml(7,125): Referenced resource "OEBPS/images/p0033-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/05.xhtml(7,113): Referenced resource "OEBPS/images/p0051-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/06.xhtml(7,127): Referenced resource "OEBPS/images/p0078-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/06.xhtml(15,115): Referenced resource "OEBPS/images/p0088-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/07.xhtml(7,125): Referenced resource "OEBPS/images/p0089-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/07.xhtml(18,97): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/08.xhtml(7,136): Referenced resource "OEBPS/images/p0106-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/08.xhtml(14,118): Referenced resource "OEBPS/images/p0113-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/09.xhtml(7,125): Referenced resource "OEBPS/images/p0114-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/09.xhtml(15,115): Referenced resource "OEBPS/images/p0124-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/10.xhtml(7,101): Referenced resource "OEBPS/images/p0125-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/10.xhtml(15,107): Referenced resource "OEBPS/images/p0137-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/11.xhtml(7,120): Referenced resource "OEBPS/images/p0138-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/11.xhtml(20,112): Referenced resource "OEBPS/images/p0154-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/12.xhtml(7,101): Referenced resource "OEBPS/images/p0155-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/13.xhtml(7,128): Referenced resource "OEBPS/images/p0169-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/13.xhtml(17,116): Referenced resource "OEBPS/images/p0184-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/14.xhtml(7,117): Referenced resource "OEBPS/images/p0185-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/14.xhtml(20,107): Referenced resource "OEBPS/images/p0208-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/15.xhtml(7,130): Referenced resource "OEBPS/images/p0209-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/15.xhtml(24,121): Referenced resource "OEBPS/images/p0243-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/16.xhtml(7,137): Referenced resource "OEBPS/images/p0244-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/16.xhtml(17,113): Referenced resource "OEBPS/images/p0261-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/17.xhtml(7,87): Referenced resource "OEBPS/images/p0262-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-fl98lsll/books/persia-during-famine-brittlebank/persia-during-famine-brittlebank.epub/OEBPS/text/17.xhtml(17,106): Referenced resource "OEBPS/images/p0278-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0221: …cion of a mous-|tache: and, at … (hyphen removed; check)
+            - hyphen join at p0227: …d every resist-|ance, though on… (hyphen removed; check)
+            - (and 15 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0014: no [[cont]] but the page before ends …'' and this one starts 'to'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0011, p0012, p0014, p0016, p0017, p0020…); à (p0027)
+            - arose: arose (p0120, p0272); aróse (p0063)
+            - via: via (p0089); viâ (p0105, p0114)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0212: “stetches” — “stretches” is common (284; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ung Englishman from Derbyshire, of a journey made between January and June 1872. He went o…
+            - book.json summary: … to Ceylon, Madras, and Bombay, then by steamer up the Persian Gulf to Bunder Abbas and Bushire. From there …
+            - book.json summary: …me of the great Persian famine, whose effects he describes in the towns and along the roads. He …
+            - book.json summary: …up the Volga to Nijni Novgorod, and by Moscow and St. Petersburg. The …
+            - book.json summary: …ngers, caravanserais, servants, Persian towns and officials, and the R…
+            - book.json notes_on_text: …e from a photocopy of the book, in which some letters are faint or broken; they were re…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0012: 'Publisher\'s device: a dolphin twined round an anchor, with the words "'
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0022: “periodicals He” in …ho was selling books and periodicals He found a ready s…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: persia-during-famine-brittlebank v1 — 98 to fix, 0 waived; to look at: hyphen-joins 3, joins 1, accents 3, rare-forms 1, serial-commas 6, image-titles 1, missing-stop 1 — tools@362e307a 2026-11-29

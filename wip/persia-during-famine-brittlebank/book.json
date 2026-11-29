@@ -1,0 +1,97 @@
+{
+ "id": "persia-during-famine-brittlebank",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Persia during the Famine",
+ "subtitle": "A Narrative of a Tour in the East and of the Journey Out and Home",
+ "short_title": "Persia during the Famine",
+ "authors": [
+  {
+   "name": "William Brittlebank",
+   "sort": "Brittlebank, William"
+  }
+ ],
+ "place": "London",
+ "publisher": "Basil Montagu Pickering",
+ "year": 1873,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "cu31924090015763",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "Malta",
+  "Egypt",
+  "Yemen",
+  "Sri Lanka",
+  "India",
+  "Iran",
+  "Russia"
+ ],
+ "period": "1872",
+ "summary": "A narrative by William Brittlebank, a young Englishman from Derbyshire, of a journey made between January and June 1872. He went out by Malta, Suez, and Aden to Ceylon, Madras, and Bombay, then by steamer up the Persian Gulf to Bunder Abbas and Bushire. From there he travelled by caravan inland to Shiraz and Ispahan and on to Teheran and Resht, at the time of the great Persian famine, whose effects he describes in the towns and along the roads. He came home across the Caspian to Astrakhan, up the Volga to Nijni Novgorod, and by Moscow and St. Petersburg. The book describes ships and fellow passengers, caravanserais, servants, Persian towns and officials, and the Russian river steamers. The frontispiece is a drawing of a warrior of Aden.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0011-1",
+ "ornaments": [
+  "p0008-1",
+  "p0008-2",
+  "p0012-1",
+  "p0016-1",
+  "p0018-1",
+  "p0020-1",
+  "p0032-1",
+  "p0033-1",
+  "p0051-1",
+  "p0078-1",
+  "p0088-1",
+  "p0089-1",
+  "p0105-1",
+  "p0106-1",
+  "p0113-1",
+  "p0114-1",
+  "p0124-1",
+  "p0125-1",
+  "p0137-1",
+  "p0138-1",
+  "p0154-1",
+  "p0155-1",
+  "p0169-1",
+  "p0184-1",
+  "p0185-1",
+  "p0208-1",
+  "p0209-1",
+  "p0243-1",
+  "p0244-1",
+  "p0261-1",
+  "p0262-1",
+  "p0278-1",
+  "p0279-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0016",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "contents"
+  }
+ ],
+ "omitted_from_reading": "The half-title and the printed contents are in the JSON only.",
+ "notes_on_text": [
+  "Each chapter and the preface open with a decorated initial, given here as an ordinary capital.",
+  "The scan was made from a photocopy of the book, in which some letters are faint or broken; they were read against the sense and the rest of the page."
+ ]
+}
