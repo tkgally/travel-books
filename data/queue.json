@@ -3061,12 +3061,14 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company",
    "images": 274,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue; Online Books Page only HathiTrust page images (US only); Wikisource no hit; Faded Page and Darwin Online nothing found by web search; exact-sentence search (La Verna inn passage) no text; no reprint found. NOT checked: WorldCat; Faded Page's own search. 2026-11-29 (session, before starting): vetted the same day; scan check good (all 15 illustrations, folios and running heads followed through).",
    "note": "Library of Congress copyright-deposit scan, 274 leaves, colour. 15 illustrations: frontispiece (Olympia) and, at each of the 7 chapter openings, a photo plate (counted in the pagination, often sideways) and a round head-piece photo. IA's page-number file is wrong for leaves 15–17. Seven first-person travel pieces by an American couple: Sicily in spring before the 1908 earthquake, Athens to Corfu by Olympia, the Casentino and La Verna, the Bergamasque Alps, the Alfieri centenary at Asti, Sabbioneta, a Tuscan farm.",
    "order": 299,
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "ia": "leavesfromjourna00bige",
@@ -3128,6 +3130,51 @@
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: IA and HathiTrust page images only; Wikisource phrase search: nothing; Faded Page (web search): nothing; Darwin Online: nothing; exact-sentence web search (p. 195): nothing. Raw HathiTrust OCR at distantreader.org (does not count). Reprints: Creative Media Partners/Legare Street 2023, print on demand. NOT checked: WorldCat, Distributed Proofreaders in progress.",
    "note": "Toronto scan, 400 ppi, jp2, 404 leaves (fallback fromsaranactomar00stevrich). 8 plates (portraits, Colinton manse). Introduction by G. W. Balfour (pp. ix–xvi). Part I, the winter at Saranac Lake (pp. 1–58); Part II, the cruise of the Casco (pp. 59–239): Nuku Hiva, the Tuamotus, Tahiti and Tautira, the voyage to Honolulu; conclusion pp. 240–258. The editor's endnotes (pp. 259–~310) are keyed by superscript numbers in the text (endnotes: `workflow.md` §Not yet solved, tried in Snioland), then an index and a Methuen catalogue.",
    "order": 303
+  },
+  {
+   "ia": "newridetokhiva00jeff",
+   "slug": "new-ride-to-khiva-jefferson",
+   "title": "A New Ride to Khiva",
+   "author": "Robert L. Jefferson",
+   "year": 1900,
+   "place": "New York",
+   "publisher": "New Amsterdam Book Co.",
+   "images": 398,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match (only his Roughing it in Siberia, #76210); Online Books Page none; Wikisource title search none; Faded Page none (site: web search); Darwin Online none (web search); no hits for an exact sentence or for title + reprint (results are Burnaby's different A Ride to Khiva). An earlier magazine serial exists only as scans of the Wide World Magazine on IA. This US issue is of the 1899 Methuen book. NOT checked: WorldCat; DP work in progress.",
+   "note": "Boston Public Library scan, 398 leaves, 500 ppi, jp2. 31 chapters, pp. 1–312. A bicycle ride in 1899 from Catford through Belgium, the Rhine, Hungary, Galicia, Little Russia, Nizhny Novgorod and the Volga to Orenburg and Orsk, then across the Kirghiz steppe and the Kara Kum and Kizil Kum to Khiva, where the Khan receives him. 49 photographs on about 25 plates, mostly two to a plate. Scandata misses page numbers at pp. 81–94: count every plate and follow the folios at the scan check.",
+   "order": 304
+  },
+  {
+   "ia": "ridethroughislam00marsuoft",
+   "slug": "ride-through-islam-marsh",
+   "title": "A Ride through Islam: Being a Journey through Persia and Afghanistan to India viâ Meshed, Herat, and Kandahar",
+   "author": "Hippisley Cunliffe Marsh",
+   "year": 1877,
+   "place": "London",
+   "publisher": "Tinsley Brothers",
+   "images": 236,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match; Online Books Page only HathiTrust page images; Wikisource none; Faded Page none (site: web search); Darwin Online none (web search); no hits for an exact sentence or for title + reprint. Qatar National Library has a scan only. NOT checked: WorldCat.",
+   "note": "University of Toronto scan, 236 leaves, 400 ppi, jp2. Pages 1–214 complete per scandata; two leaves marked Delete between pp. 63 and 64 (look); publisher's advertisements at the end. No illustrations or map. Route sections instead of numbered chapters; notes at the end. A Bengal cavalry captain rides alone in 1872–73 from Constantinople by Poti, Tiflis and Baku, across the Caspian to Teheran, by chappar to Meshed, through Turkoman country to Herat, Kandahar and the Bolan Pass.",
+   "order": 305
+  },
+  {
+   "ia": "cu31924090015763",
+   "slug": "persia-during-famine-brittlebank",
+   "title": "Persia during the Famine: A Narrative of a Tour in the East and of the Journey Out and Home",
+   "author": "William Brittlebank",
+   "year": 1873,
+   "place": "London",
+   "publisher": "Basil Montagu Pickering",
+   "images": 290,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue (whole) no match; Online Books Page only HathiTrust page images; Wikisource none; Faded Page none (site: web search); Darwin Online none (web search); no hits for a sentence from p. 131 or for title + reprint. NOT checked: WorldCat.",
+   "note": "Cornell scan (Kirtas, 300 ppi; photographed from Cornell's 2001 paper replacement copy), 290 leaves, jp2. Pages 3–265 complete per scandata. One plate, the frontispiece 'A Warrior of Aden'. 16 chapters: the voyage out by Malta, Suez, Ceylon and Bombay, then Bunder Abbas and Bushire, by caravan to Shiraz, Ispahan, Teheran and Resht during the famine of 1872, then the Caspian, Astrakhan and the Volga to Nizhny Novgorod, Moscow and home. Kirtas scan: look at the outer edge of every leaf at the scan check (lessons.md).",
+   "order": 306
   }
  ],
  "rejected": [

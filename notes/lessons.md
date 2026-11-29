@@ -115,6 +115,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A picture can split a sentence before a capitalized word ("chief of the | Easterlings", *By Fell and Fjord* p0224):
   preflight `image-splits` looks only for lower case after the picture; read the text before each picture (for the review).
 - A frontispiece printed sideways has no caption to show which way: crop it, look at both turns.
+- A photograph printed sideways can be described as some other picture by the draft (*Lands of Summer* p0020: “a river with a moored boat” for a road below Etna; caught by the rendered look). Ask the crop subagent to compare each `[[image:]]` description with its upright crop.
 - Plates printed sideways: `crop_image.py --rotate 270` when the caption reads bottom to top along the right edge.
 - Printed music (*Aloha!*, a line and a full page): a picture (`[[image:]]`, crop with the words under the notes); the description gives the words as printed, and is checked on the scan like text.
 - “To face p. N” under a plate: not transcribed (the earlier books never kept it; the prompt says so since 2026-11-21). *Argentine Plains* kept 26, and the paragraph a plate interrupts was joined to that line, right-aligned (caught by the rendered look).
