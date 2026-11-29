@@ -1,0 +1,92 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0042: …uld legally re-|sort, except Ga… (hyphen removed; check)
+            - hyphen join at p0106: …o adorn nor im-|prove society; … (hyphen removed; check)
+            - hyphen join at p0111: …nt. Gaming con-|sumes much time… (hyphen removed; check)
+            - hyphen join at p0179: …s at me, to be-|speak my approb… (hyphen removed; check)
+            - hyphen join at p0189: …mity of the sa-|vanna, and must… (hyphen removed; check)
+            - hyphen join at p0204: …inue. These sa-|gacious animals… (hyphen removed; check)
+            - hyphen join at p0223: …lfth, and thir-|teenth, in Rosa… (hyphen removed; check)
+            - hyphen join at p0255: …rgan; this dis-|tribution is mu… (hyphen removed; check)
+            - hyphen join at p0291: …would have dis-|graced the fami… (hyphen removed; check)
+            - hyphen join at p0292: …brilliant jack-|o-lanthorns mov… (hyphen removed; check)
+            - hyphen join at p0300: …d general Went-|worth, in 1739,… (hyphen removed; check)
+            - (and 35 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0218: page 198 after page 199 (p0217)
+            - p0305: page 36 after page 279 (p0303)
+            - p0306: page 282 after page 36 (p0305)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0042: closing ” with no opening “: 'Thus it was in time of actual war, that England laid the fou'
+            - p0054: closing ” with no opening “: 'Après le récit de tant de calamités, il est doux de reposer '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (2)] contents: entries of the printed contents with no matching heading
+            - p0022: 'Valley of Bogotá—City—Cathedral—Convent San-Francisco—Private houses—B'
+            - p0022: 'Journey—Departure from Bogotá—Facatativa—Villeta—Guaduas—Colonel Acost'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0019: opening in small capitals ('T<sc>he</sc> arrangement of the followin'); most chapters open in full capitals
+            - p0325: opening in small capitals ('R<sc>eturn</sc> of the E<sc>xports</sc> '); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (18)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0018, p0019, p0020, p0022, p0023, p0024…); à (p0031, p0054, p0055, p0233); á (p0282)
+            - assemble: assemble (p0116); assemblé (p0054)
+            - bogota: bogota (p0225, p0245, p0267); bogotá (p0015, p0018, p0022, p0053, p0055, p0060…)
+            - bolivar: bolivar (p0133, p0245); bolívar (p0021, p0022, p0062, p0120, p0137, p0138…)
+            - charges: charges (p0317, p0319, p0320, p0321); chargés (p0054)
+            - choco: choco (p0078, p0326); chocó (p0081)
+            - choconta: choconta (p0240, p0242); chocontá (p0081)
+            - cumana: cumana (p0324); cumaná (p0051, p0079, p0086, p0092, p0156)
+            - fusagasuga: fusagasuga (p0326); fusagasugá (p0081)
+            - jose: jose (p0167); josé (p0080, p0238, p0241, p0280)
+            - malaga: malaga (p0310); màlaga (p0080)
+            - moniquira: moniquira (p0326); moniquirà (p0080)
+            - novita: novita (p0078); nóvita (p0081)
+            - panama: panama (p0315, p0318, p0324); panamá (p0082)
+            - piece: piece (p0205, p0233, p0234, p0256, p0259, p0266); pièce (p0073)
+            - societe: societe (p0200); société (p0022, p0211)
+            - suata: suata (p0225); suatá (p0022, p0080, p0231, p0233, p0242)
+            - tachira: tachira (p0221, p0222); táchira (p0080)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0055: “offre” — “offer” is common (689; a letter dropped or transposed?)
+            - p0089: “plantin” — “planting” is common (122; a letter dropped or transposed?)
+            - p0134: “difficnlties” — “difficulties” is common (579)
+            - p0144: “beatiful” — “beautiful” is common (5077; a letter dropped or transposed?)
+            - p0153: “aligators” — “alligators” is common (66; a letter dropped or transposed?)
+            - p0273: “appaling” — “appalling” is common (93; a letter dropped or transposed?)
+            - p0277: “clifts” — “cliffs” is common (562)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[ look (1)] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+            - p0307: '## Table No. I.—<i>Continued.</i>' at the page top, also a heading on p0306: a running head?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: notes-on-colombia-bache v1 — 2 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, quote-balance 2, contents 2, openings 2, accents 18, rare-forms 7, running-heads 1 — tools@59be23a3 2026-11-29

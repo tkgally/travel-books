@@ -1,0 +1,46 @@
+{
+ "p0023": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE opportunity",
+   "replace": "T<sc>he</sc> opportunity",
+   "draft": "THE opportunity",
+   "verified": "T<sc>he</sc> opportunity",
+   "context": "le]] Voyage—La Guayra—Yellow Fever—Commercial Regulations. ⏎  ⏎ THE opportunity of accompanying a citizen of the United States, whose devot"
+  }
+ ],
+ "p0186": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# Chapter IX.",
+   "replace": "# Chapter IX",
+   "draft": "# Chapter IX.",
+   "verified": "# Chapter IX",
+   "context": "[[page ?]] ⏎ # Chapter IX. ⏎ [[subtitle]] Leave Truxillo—Farm-house—Valeria—Mendoza—Timo"
+  }
+ ],
+ "p0283": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "river Craré on",
+   "replace": "river Cararé on",
+   "draft": "river Craré on",
+   "verified": "river Cararé on",
+   "context": "forest. Left our breakfast house at 10½. At 1.40 passed the river Craré on the right bank—at 6, ⏎ "
+  }
+ ],
+ "p0295": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE lady of Mompos",
+   "replace": "T<sc>he</sc> lady of Mompos",
+   "draft": "THE lady of Mom",
+   "verified": "T<sc>he</sc> lady of Mom",
+   "context": "eave Barancas—Amatis—Turbaco—Itinerary—Arrival—Carthagena. ⏎  ⏎ THE lady of Mompos continued with our party. She, as well as her negro servant"
+  }
+ ]
+}

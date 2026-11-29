@@ -18,9 +18,20 @@
  "source": {
   "ia_identifier": "notesoncolombiat00bach",
   "contributor": "Library of Congress",
-  "hidden_leaves": [0, 13, 218, 219, 335, 336, 337]
+  "hidden_leaves": [
+   0,
+   13,
+   218,
+   219,
+   335,
+   336,
+   337
+  ]
  },
- "regions": ["Venezuela", "Colombia"],
+ "regions": [
+  "Venezuela",
+  "Colombia"
+ ],
  "period": "1822–23",
  "summary": "",
  "history": [
@@ -30,6 +41,41 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
- "notes_on_text": []
+ "divisions": [
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0305",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0325",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0326",
+   "kind": "appendix"
+  }
+ ],
+ "notes_on_text": [],
+ "frontispiece": "p0012-1",
+ "toc": {
+  "subtitles": "all"
+ }
 }

@@ -1,0 +1,4 @@
+judge opus: 4 spots on 4 pages: {'draft': 3, 'verified': 1}; cost $0.16
+p0023 #1 [draft, sure: high] draft 'THE opportunity' | verified 'T<sc>he</sc> opportunity' | judge reads 'THE opportunity'
+p0186 #1 [draft, sure: high] draft '# Chapter IX.' | verified '# Chapter IX' | judge reads '# Chapter IX.'
+p0295 #1 [draft, sure: medium] draft 'THE lady of Mom' | verified 'T<sc>he</sc> lady of Mom' | judge reads 'THE lady of Mom'
