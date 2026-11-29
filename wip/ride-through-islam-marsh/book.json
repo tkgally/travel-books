@@ -102,9 +102,21 @@
  "toc": {
   "subtitles": "all"
  },
- "keep_hyphens": ["p0062", "p0104", "p0208"],
+ "keep_hyphens": [
+  "p0062",
+  "p0104",
+  "p0208"
+ ],
  "omitted_from_reading": "The half-title, the printed contents, the head-title above the first section, and the publisher’s advertisements are in the JSON only.",
  "notes_on_text": [
   "The book’s own notes, printed at the end and keyed to pages, are given there as printed; footnotes are linked."
- ]
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
