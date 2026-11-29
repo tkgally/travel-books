@@ -4,7 +4,7 @@ IA: cihm_14325 (CIHM microfiche of UBC's copy, filmed for Canadiana; Alberta sca
 Eligibility: re-checked 2026-11-29: web search: Canadiana, UBC Open Collections and HathiTrust page images (with OCR) only; no text; Kessinger print on demand only.
 
 ## Status
-Started 2026-11-29 (session from 15:28 UTC). Scan check good (Opus subagent). Drive cache done (59 parts; the five Google leaves not yet cached: `drive_cache.py pack … --append`). Opus draft running: leaves 4-8, 11-95, 99-192, 196-289, 293-386, 390-472 (originals of the five weak leaves moved aside in the scratchpad).
+Started 2026-11-29 (session from 15:28 UTC). Drive cache done (60 parts, the five Google leaves in pages-060). Drafted leaves 4-8, 11-95, 99-192, 196-289, 293-386, 390-472 (the five weak microfiche leaves not drafted; their replacements pNNNNa drafted). Stage (b): pages/ made, structure and metadata done; two spot-read subagents running; next: preflight, build, rendered look, audit (+ the five fallback pages), publish.
 
 ## Page map (scan check, Opus subagent)
 p0000–p0003 film target, CIHM forms (hidden) · p0004 blank · p0005 half-title · p0006 imprint · p0008 frontispiece “Evening under the Old Palace, Leh” (p0009 a faint second shot of the title, p0010 a lighter second shot of the frontispiece: not drafted) · p0011 title · p0012 verso · p0013 dedication · p0015–p0019 contents vii–xi · p0021 list of illustrations · p0023–p0465 pp. 1–413, “The End” and imprint · p0467 map partly folded · p0468–p0469 world map, opened, in two overlapping halves · p0471–p0472 Murray advertisements · p0473 edge of a leaf, p0474 end target.
@@ -15,10 +15,22 @@ Plates: p0008 frontispiece; p0069 Sanchi (sideways, very dark); p0104 In the Him
 Layout: running heads; chapter summaries in small type; journal entries opening with an italic place and date; extracts from “H.'s Journal” (about pp. 145–155) closed by an “End of extract” line; a few footnotes, short verse and inscriptions, small-type quotations.
 
 ## Decisions
+- Five blurred microfiche leaves replaced by the Google scan's leaves (`source.extra_leaves`), said in `notes_on_text`.
+- Map: the two overlapping halves (p0468, p0469) joined into one picture p0468-1 (crop subagent, by cross-correlation; seam in the North Sea); p0467 (map half folded) and p0469 waived.
+- Frontispiece cropped from the lighter second exposure p0010 (p0008 nearly black, scratched); p0009, p0010 waived; fiche-card frames waived.
+- Head-title “A Lady’s Travels &c.” (p0023) kind `front`, left out. Dedication stays with the title page.
+- Contents: `"toc": {"subtitles": "all"}` (the printed contents gives every summary).
+- Period 1878–80: the first entry is dated 30 August 1878; no later year is printed; Japan in spring and America in summer and autumn fit 1880 (the Spectator's review: about two and a half years). Assumed.
+- Author: “F. D. Bridges” as on the title page; her full name not found.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-29 | opus | 455 | 33.44 | 5 refused: p0440, p0446, p0448, p0449, p0450 |
+| fallback | 2026-11-29 | tesseract + opus | 5 | 0.46 | the refused pages |
+| corrections | 2026-11-29 | sonnet | 455 | 16.56 | |
+| judge | 2026-11-29 | opus | 13 spots | 0.50 | p0472 heading restored by hand |
+Scan check, crops (19 and the map joined from two halves), two spot-reads, rendered look: Opus subagents. Drive uploads: Haiku subagent.
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
