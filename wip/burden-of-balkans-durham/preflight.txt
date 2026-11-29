@@ -1,0 +1,163 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (28)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0067-1 (pen sketch of a walled citadel with a tower and minaret on a rocky height above houses)
+            - missing image file for p0116-1 (Pen drawing of a tall clock-tower rising above tiled roofs of shops in a street, with a balconied house on the left and figures standing in the foreground)
+            - missing image file for p0148-1 (Drawing, printed sideways, of a room interior: a woman seated on the floor at the right, and men seated against the wall at the left, with a rifle propped against the wall behind them)
+            - missing image file for p0156-1 (Pen drawing of a narrow cobbled street between old houses with overhanging wooden balconies, with two figures talking in the middle distance)
+            - missing image file for p0164-1 (Pen drawing of a domed church with a slender bell-tower and tiled roofs, bare trees in the foreground, a lake and hills behind; signed by the artist and dated 1904)
+            - missing image file for p0180-1 (Pencil sketch, printed sideways on the page, of the town's houses with many windows and tiled roofs climbing a slope, with bare trees in the foreground)
+            - missing image file for p0216-1 (line drawing of a man's head in profile, wearing a skull-cap)
+            - missing image file for p0218-1 (drawing of two Albanian men in fustanella kilts, embroidered jackets and fezzes, standing before the doorway of a tiled-roof house, with rifles lying at their feet; signed by the artist)
+            - missing image file for p0232-1 (Painting, set sideways on the page, of a street corner in Dulcigno: a whitewashed house with a tiled roof, two figures in local dress in front of it, and a stone wall with a minaret and trees behind; signed by the artist and lettered “Dulcigno”)
+            - missing image file for p0248-1 (Drawing, printed sideways, of a rocky mountain with bare trees on its slopes, with figures in Albanian dress standing in the foreground)
+            - missing image file for p0257-1 (A Bektashite dervish standing, in a long white coat, sash and striped trousers)
+            - missing image file for p0272-1 (Pen drawing, printed sideways, of the ruined walls of a large building on a slope, with a bare tree at one end; signed and dated by the artist)
+            - missing image file for p0304-1 (Pen drawing, printed sideways, of a fortress gateway with a round-arched entrance in a stone wall on a rocky slope, with figures and a horse at the foot)
+            - missing image file for p0310-1 (Pen drawing of a moustached Albanian man standing on a rocky shore by a lake. He wears a small cap, a shaggy fringed jacket, a cartridge belt and close-fitting trousers, and carries a rifle over his shoulder. Signed by the artist and dated 1904)
+            - missing image file for p0314-1 (Pen drawing, printed sideways on the page, of a Moslem cemetery under large trees, with turbaned gravestones behind a low wall, people seated and walking on the road in front, and buildings in the distance)
+            - missing image file for p0319-1 (A man in a cap, embroidered jacket, sash and baggy trousers, carrying a tray of coffee cups and a pair of tongs)
+            - missing image file for p0321-1 (drawing of a standing Albanian peasant in a skull-cap, white kilt, sash and leggings, with a striped cloak over one shoulder)
+            - missing image file for p0327-1 (Pen drawing of two women in local costume, with headscarves, striped aprons and sandals, standing in a village street with houses and seated figures behind them)
+            - missing image file for p0333-1 (drawing of a veiled Moslem woman standing, wrapped in a long striped cloak, with full trousers and slippers)
+            - missing image file for p0336-1 (Pen drawing of a ruined castle on a hillside, with an ivy-covered tower topped by a small spire, crumbling walls, and a bare tree in the foreground)
+            - missing image file for p0339-1 (drawing of a veiled woman wrapped in a large white cloak with a dark striped and fringed shawl over her shoulders, wearing full baggy trousers)
+            - missing image file for p0342-1 (Pen drawing of a mosque at Skodra, a low building with a tiled roof and a tall slender minaret beside trees, signed by the artist; printed sideways on the page)
+            - missing image file for p0349-1 (drawing of a barefoot peasant seen from behind, wearing a hooded striped cloak)
+            - missing image file for p0354-1 (drawing of a barefoot peasant woman in a head-shawl, fleecy jacket and striped apron)
+            - missing image file for p0356-1 (Pen drawing of a church with a domed bell tower topped by a cross, reached by a sloping path between a wooden fence with a tall cross and a white wall, mountains behind)
+            - missing image file for p0364-1 (small drawing of a man in a fez and striped jacket, seen from behind)
+            - missing image file for p0367-1 (Folding map (left portion) of a tour in the Vilayets of Skodra, Monastir and Janina, showing the Adriatic coast from Cattaro and Montenegro south to Corfu, with Skodra, Alessio, Durazzo and Avlona, a scale of miles, and a key to route and railways)
+            - missing image file for p0368-1 (Folding map (right-hand portion) of Macedonia and Albania, showing Skoplje, Monastir, Ochrida, Lake Presba, Korcha, Kastoria and the Greek frontier; published by Edward Arnold)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 61634: …ittoplayagainontheTurkishside.TheCitadelofKruja.ChapterIIITh… / …ittoplayagainontheTurkishside.[Illustration:pensketchofawall…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (28)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0156-1.jpg'
+            - web 12.html: missing image 'images/p0164-1.jpg'
+            - web 12.html: missing image 'images/p0180-1.jpg'
+            - web 18.html: missing image 'images/p0349-1.jpg'
+            - web 18.html: missing image 'images/p0354-1.jpg'
+            - web 18.html: missing image 'images/p0356-1.jpg'
+            - web 18.html: missing image 'images/p0364-1.jpg'
+            - web 18.html: missing image 'images/p0367-1.jpg'
+            - web 18.html: missing image 'images/p0368-1.jpg'
+            - web 05.html: missing image 'images/p0067-1.jpg'
+            - web 11.html: missing image 'images/p0148-1.jpg'
+            - web 14.html: missing image 'images/p0216-1.jpg'
+            - web 14.html: missing image 'images/p0218-1.jpg'
+            - web 14.html: missing image 'images/p0232-1.jpg'
+            - web 15.html: missing image 'images/p0248-1.jpg'
+            - web 15.html: missing image 'images/p0257-1.jpg'
+            - web 15.html: missing image 'images/p0272-1.jpg'
+            - web 10.html: missing image 'images/p0116-1.jpg'
+            - web 16.html: missing image 'images/p0304-1.jpg'
+            - web 17.html: missing image 'images/p0310-1.jpg'
+            - web 17.html: missing image 'images/p0314-1.jpg'
+            - web 17.html: missing image 'images/p0319-1.jpg'
+            - web 17.html: missing image 'images/p0321-1.jpg'
+            - web 17.html: missing image 'images/p0327-1.jpg'
+            - web 17.html: missing image 'images/p0333-1.jpg'
+            - web 17.html: missing image 'images/p0336-1.jpg'
+            - web 17.html: missing image 'images/p0339-1.jpg'
+            - web 17.html: missing image 'images/p0342-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (28)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/05.xhtml(45,136): Referenced resource "OEBPS/images/p0067-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/10.xhtml(18,204): Referenced resource "OEBPS/images/p0116-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/11.xhtml(84,233): Referenced resource "OEBPS/images/p0148-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/12.xhtml(12,190): Referenced resource "OEBPS/images/p0156-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/12.xhtml(34,213): Referenced resource "OEBPS/images/p0164-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/12.xhtml(84,201): Referenced resource "OEBPS/images/p0180-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/14.xhtml(12,110): Referenced resource "OEBPS/images/p0216-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/14.xhtml(17,235): Referenced resource "OEBPS/images/p0218-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/14.xhtml(58,294): Referenced resource "OEBPS/images/p0232-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/15.xhtml(41,185): Referenced resource "OEBPS/images/p0248-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/15.xhtml(71,128): Referenced resource "OEBPS/images/p0257-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/15.xhtml(127,192): Referenced resource "OEBPS/images/p0272-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/16.xhtml(95,202): Referenced resource "OEBPS/images/p0304-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(12,294): Referenced resource "OEBPS/images/p0310-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(21,255): Referenced resource "OEBPS/images/p0314-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(33,161): Referenced resource "OEBPS/images/p0319-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(39,174): Referenced resource "OEBPS/images/p0321-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(73,210): Referenced resource "OEBPS/images/p0327-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(91,157): Referenced resource "OEBPS/images/p0333-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(104,197): Referenced resource "OEBPS/images/p0336-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(117,192): Referenced resource "OEBPS/images/p0339-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/17.xhtml(127,209): Referenced resource "OEBPS/images/p0342-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/18.xhtml(14,128): Referenced resource "OEBPS/images/p0349-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/18.xhtml(32,134): Referenced resource "OEBPS/images/p0354-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/18.xhtml(38,218): Referenced resource "OEBPS/images/p0356-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/18.xhtml(75,118): Referenced resource "OEBPS/images/p0364-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/18.xhtml(79,297): Referenced resource "OEBPS/images/p0367-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ttgs02iu/books/burden-of-balkans-durham/burden-of-balkans-durham.epub/OEBPS/text/18.xhtml(80,225): Referenced resource "OEBPS/images/p0368-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0079: … a great hæmor-|rhage, even ver… (hyphen removed; check)
+            - hyphen join at p0130: …not to come to-|morrow. But it … (hyphen removed; check) — the book prints “to-morrow” elsewhere: keep_hyphens?
+            - hyphen join at p0302: … The better-to-|do wear Europea… (hyphen removed; check)
+            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0012: no [[cont]] but the page before ends …'' and this one starts 'dedicated'
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0041: page 22 after page 23 (p0040)
+            - p0371: page 2 after page 331 (p0364)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0018: opening in full capitals ('PORTRAIT OF THE AUTHOR, BY SEYMOUR LUCAS'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0010, p0014, p0015, p0018, p0022, p0023…); à (p0040, p0311)
+            - armed: armed (p0050, p0088, p0097, p0120, p0193, p0219…); armèd (p0214)
+            - hotel: hotel (p0109, p0110, p0157, p0311); hôtel (p0210, p0347)
+            - la: la (p0158, p0311, p0354); là (p0071)
+            - ou: ou (p0022); où (p0271)
+            - receive: receive (p0097, p0113, p0123, p0226, p0228, p0253); reçeive (p0176)
+            - via: via (p0159); viâ (p0059, p0364)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0176: “iu” in …en of this sort practise iu most of the villages. Th…
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0069: “oue” — “one” is common (42247)
+            - p0104: “faile” — “failed” is common (505; a letter dropped or transposed?)
+            - p0112: “futter” — “flutter” is common (40; a letter dropped or transposed?)
+            - p0139: “euough” — “enough” is common (3548)
+            - p0169: “leanly” — “cleanly” is common (66; a letter dropped or transposed?)
+            - p0277: “stoues” — “stones” is common (1542)
+            - p0287: “visas” — “vistas” is common (52; a letter dropped or transposed?)
+            - p0301: “retried” — “retired” is common (452; a letter dropped or transposed?)
+            - p0354: “morta” — “mortal” is common (188; a letter dropped or transposed?)
+            - p0373: “hitter” — “bitter” is common (268)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0027: “in in” in …n invasion. Slavs poured in in irresistibl…
+            - p0197: “in in” in …him what should be done in in the present…
+            - p0229: “Moslems Moslems” in …en fight Christians, and Moslems Moslems. The C…
+            - p0244: “is is” in …cultivable land as there is is well worked…
+            - p0296: “did did” in …’ with great difficulty, did did not want t…
+            - p0346: “who who” in …ks.’ Up came an officer who who was hangin…
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0038: 'Line drawing of three haloed figures from frescoes in the church at De'
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: burden-of-balkans-durham v1 — 87 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, folios 2, openings 1, accents 7, misprints 1, rare-forms 10, doubled-words 6, image-titles 1 — tools@aa6db4d8 2026-11-29

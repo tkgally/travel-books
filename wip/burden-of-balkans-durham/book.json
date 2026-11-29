@@ -76,5 +76,9 @@
   "Pages 165, 228, and 229 were first read by machine OCR (tesseract) and corrected by a model against the scan, because the model would not transcribe them directly; they were then checked like the others."
  ],
  "frontispiece": "p0009-1",
- "omitted_from_reading": "The printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only."
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only.",
+ "keep_hyphens": [
+  "p0130",
+  "p0302"
+ ]
 }
