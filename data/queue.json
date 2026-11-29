@@ -2897,10 +2897,11 @@
    "place": "New York",
    "publisher": "A. C. Armstrong & Son",
    "images": 286,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "Vetted 2026-11-29 (Opus subagent). Rejected 2026-11-21 only because the author's birth could not be bounded; the rule of 2026-11-26 (no death dates needed) removes that reason, so the row is moved here from `rejected`. pg_catalog.csv: none. Online Books Page: none. Wikisource and Faded Page: web search only, nothing. Exact-sentence search: nothing. Reprints: Hansebooks 2019 (print on demand) only. Not checked: WorldCat. The London edition (T. Fisher Unwin, 1890) is the same book.",
-   "note": "UCLA scan, 400 ppi, colour, clean. About 280 pp., 7 chapters plus appendices I–IV (routes and distances, a short glossary). 10 illustrations and a folding map (leaf 274: check that it opens fully). A naval officer carries the Queen's letter and sword to King Yohannes in 1886: Massawa, the march through Tigray, the royal enclosure, made a chief of the Order of Solomon. The middle is partly route notes."
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). Rejected 2026-11-21 only because the author's birth could not be bounded; the rule of 2026-11-26 (no death dates needed) removes that reason, so the row is moved here from `rejected`. pg_catalog.csv: none. Online Books Page: none. Wikisource and Faded Page: web search only, nothing. Exact-sentence search: nothing. Reprints: Hansebooks 2019 (print on demand) only. Not checked: WorldCat. The London edition (T. Fisher Unwin, 1890) is the same book. 2026-11-29 (session, before starting): web search: IA scans (this and the Princeton copy of the London edition, throughabyssinia00smit_0) and raw HathiTrust OCR on distantreader.org only; no reading text, no reprint.",
+   "note": "UCLA scan, 400 ppi, colour, clean. About 280 pp., 7 chapters plus appendices I–IV (routes and distances, a short glossary). 10 illustrations and a folding map (leaf 274: check that it opens fully). A naval officer carries the Queen's letter and sword to King Yohannes in 1886: Massawa, the march through Tigray, the royal enclosure, made a chief of the Order of Solomon. The middle is partly route notes.",
+   "started": "2026-11-29"
   },
   {
    "order": 291,
