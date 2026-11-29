@@ -1,0 +1,5 @@
+{"find": "Colarados", "replace": "Colorados"}
+
+Wait — the draft's footnote says "Colarados" and the image reads "Colorados". The image's body text also reads "Colorados" in the second paragraph, which the draft already has correctly.
+
+{"find": "[[fnref 1]]", "replace": "[[fnref 1]]"}
