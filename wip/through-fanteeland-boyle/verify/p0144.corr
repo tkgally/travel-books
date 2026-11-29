@@ -1,7 +1,0 @@
-{"find": "at latest, every", "replace": "at latest, every"}
-
-Wait — the image reads "at latest," so that is already correct. The one difference I found is below.
-
-{"find": "at latest, every white", "replace": "at latest, every white"}
-
-NONE

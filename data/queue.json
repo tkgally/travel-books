@@ -2922,11 +2922,13 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 442,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent). pg_catalog.csv (full): only his orchid books. Online Books Page: none. Wikisource and Faded Page: web search only, nothing. Exact-sentence search: nothing. Reprints: Outlook Verlag 2024 (print on demand). Not checked: WorldCat. Re-checked 2026-11-29 (session): PG catalogue (pglaf mirror): only his orchid books; web search of the title: no text.",
    "note": "Library of Congress scan, 500 ppi, jp2.zip. About 411 pp.: preface, 12 chapters, then an appendix of 15 pp. (documents and tables of route distances, in columns). One folding map (right edge cut in the scan). The diary of a Daily Telegraph correspondent with Wolseley's 1873–74 campaign: Cape Coast, fever and carriers, the camp at the Prah, envoys, Coomassie. Ironic voice, contemptuous of the Fante in places (the views of its time, not the main matter). Footnotes at the page foot.",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 292,

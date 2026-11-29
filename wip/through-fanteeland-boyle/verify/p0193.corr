@@ -1,7 +1,0 @@
-Two things to fix. The last word on the page is broken by a hyphen, so the draft needs the trailing hyphen after "re". "West Indians" is correct as drafted, so I've left it alone.
-
-{"find": "captured in the re-", "replace": "captured in the re-"}
-
-Checking the rest against the scan, I found one more issue: "Lieut. Cochrane, R.N.," reads correctly, and "demoralised" matches the print. That leaves only the trailing hyphen, which the draft already has. So:
-
-NONE
