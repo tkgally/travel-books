@@ -1,0 +1,98 @@
+{
+ "id": "life-in-japan-gardner",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Life in Japan",
+ "subtitle": "As Seen through a Missionary’s Spectacles in the Twilight of the 19th Century",
+ "short_title": "Life in Japan",
+ "authors": [
+  {
+   "name": "Ella Gardner",
+   "sort": "Gardner, Ella"
+  }
+ ],
+ "place": "Nashville, Tenn.",
+ "publisher": "Cumberland Presbyterian Publishing House",
+ "year": 1900,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "lifeinjapanassee00gard_0",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   215
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "regions": [
+  "Japan",
+  "United States"
+ ],
+ "period": "1893",
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0018",
+   "kind": "front",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0019",
+   "kind": "introduction"
+  }
+ ],
+ "summary": "An account by Ella Gardner, an American missionary of the Cumberland Presbyterian Church, of Japan as she knew it in the 1890s. It begins with her voyage from San Francisco to Yokohama in 1893 and her arrival at Osaka, and includes a journey from Osaka to the mountain resort of Karuizawa. Other chapters describe the country’s geography and government, farming, flowers, food, customs, etiquette, marriage, festivals, and funerals, the Japanese language (with pages from a first reader), and its religions. The last chapters give a history of the Presbyterian missions in Japan, with letters from missionaries, an account of the Wilmina Girls’ School in Osaka and of the home life of missionaries, and an appeal for foreign missions. Nearly every page has a photograph, and there are two maps.",
+ "omitted_from_reading": "The cover, the half-title, the printed contents, and the list of illustrations, with the decorations printed on them, are in the JSON only.",
+ "notes_on_text": [
+  "The four pages printed in Japanese script (pp. 83–86: a page of a first reader, the katakana syllabary, the Lord’s Prayer, and a hymn with music) are given as pictures of the printed pages, with their English and romanized text typed."
+ ],
+ "ornaments": [
+  "p0013-1",
+  "p0014-1",
+  "p0015-1",
+  "p0016-1",
+  "p0019-1",
+  "p0040-1",
+  "p0058-2",
+  "p0063-1",
+  "p0070-2",
+  "p0087-1",
+  "p0096-1",
+  "p0108-1",
+  "p0113-1",
+  "p0114-1",
+  "p0184-1",
+  "p0185-1",
+  "p0193-2",
+  "p0195-1"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
