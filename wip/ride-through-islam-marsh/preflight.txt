@@ -1,82 +1,22 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[FAIL (19)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0009-1 (decorative headpiece of scrollwork and foliage with a cherub at the centre)
-            - missing image file for p0011-1 (decorative headpiece with scrollwork and two cherubs)
-            - missing image file for p0013-1 (ornamental headpiece of scrollwork with cherubs)
-            - missing image file for p0028-1 (ornamental headpiece of scrollwork and foliage with a woman's face in the centre)
-            - missing image file for p0039-1 (tailpiece ornament of leaves and flowers)
-            - missing image file for p0040-1 (ornamental headpiece with scrollwork and cherubs)
-            - missing image file for p0060-1 (ornamental tailpiece of scrollwork with two dolphin-like heads)
-            - missing image file for p0061-1 (ornamental headpiece with cherubs and foliage)
-            - missing image file for p0080-1 (ornamental headpiece with a woman's face among foliage)
-            - missing image file for p0092-1 (decorative headpiece of scrollwork and two birds)
-            - missing image file for p0112-1 (decorative headpiece of scrolling foliage with a cherub)
-            - missing image file for p0146-1 (ornamental headpiece of scrolling foliage with birds)
-            - missing image file for p0162-1 (ornamental tailpiece of foliage and birds)
-            - missing image file for p0163-1 (decorative headpiece of scrollwork with a cherub)
-            - missing image file for p0188-1 (decorative tailpiece of ivy leaves and scrollwork)
-            - missing image file for p0189-1 (decorative headpiece of scrolling foliage with birds)
-            - missing image file for p0219-1 (tailpiece vignette of a drooping branch with leaves and hanging flowers)
-            - missing image file for p0220-1 (ornamental headpiece of scrollwork and foliage with a face in a central medallion)
-            - missing image file for p0226-1 (decorative tailpiece ornament with scrollwork and foliage)
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT text: texts differ from character 319: …rs,chandosstreet,coventgarden.Preface.Thefirstnotesfromwhich… / …rs,chandosstreet,coventgarden.[Illustration:decorativeheadpi…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[FAIL (18)] links: every link inside the book's web pages and EPUB has a target
-            - web 12.html: missing image 'images/p0189-1.jpg'
-            - web 12.html: missing image 'images/p0219-1.jpg'
-            - web 05.html: missing image 'images/p0040-1.jpg'
-            - web 05.html: missing image 'images/p0060-1.jpg'
-            - web 02.html: missing image 'images/p0009-1.jpg'
-            - web 03.html: missing image 'images/p0013-1.jpg'
-            - web 08.html: missing image 'images/p0092-1.jpg'
-            - web 09.html: missing image 'images/p0112-1.jpg'
-            - web 04.html: missing image 'images/p0028-1.jpg'
-            - web 04.html: missing image 'images/p0039-1.jpg'
-            - web 07.html: missing image 'images/p0080-1.jpg'
-            - web 11.html: missing image 'images/p0163-1.jpg'
-            - web 11.html: missing image 'images/p0188-1.jpg'
-            - web 10.html: missing image 'images/p0146-1.jpg'
-            - web 10.html: missing image 'images/p0162-1.jpg'
-            - web 13.html: missing image 'images/p0220-1.jpg'
-            - web 13.html: missing image 'images/p0226-1.jpg'
-            - web 06.html: missing image 'images/p0061-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[FAIL (18)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/02.xhtml(7,141): Referenced resource "OEBPS/images/p0009-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/03.xhtml(7,114): Referenced resource "OEBPS/images/p0013-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/04.xhtml(7,147): Referenced resource "OEBPS/images/p0028-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/04.xhtml(27,107): Referenced resource "OEBPS/images/p0039-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/05.xhtml(7,115): Referenced resource "OEBPS/images/p0040-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/05.xhtml(32,129): Referenced resource "OEBPS/images/p0060-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/06.xhtml(7,112): Referenced resource "OEBPS/images/p0061-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/07.xhtml(7,121): Referenced resource "OEBPS/images/p0080-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/08.xhtml(7,115): Referenced resource "OEBPS/images/p0092-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/09.xhtml(7,122): Referenced resource "OEBPS/images/p0112-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/10.xhtml(7,119): Referenced resource "OEBPS/images/p0146-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/10.xhtml(26,108): Referenced resource "OEBPS/images/p0162-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/11.xhtml(7,115): Referenced resource "OEBPS/images/p0163-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/11.xhtml(35,116): Referenced resource "OEBPS/images/p0188-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/12.xhtml(7,119): Referenced resource "OEBPS/images/p0189-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/12.xhtml(45,138): Referenced resource "OEBPS/images/p0219-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/13.xhtml(7,148): Referenced resource "OEBPS/images/p0220-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-vs4huvol/books/ride-through-islam-marsh/ride-through-islam-marsh.epub/OEBPS/text/13.xhtml(16,124): Referenced resource "OEBPS/images/p0226-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0046: …uncouth and un-|washed, in rags… (hyphen removed; check)
-            - hyphen join at p0062: … With the aide-|de-camp we went… (hyphen removed; check) — the book hyphenates other “aide-” words: keep_hyphens?
             - hyphen join at p0102: …place, consist-|ing of a few fo… (hyphen removed; check)
-            - hyphen join at p0104: …; also the tin-|covered dome of… (hyphen removed; check)
-            - hyphen join at p0208: …-faced, Jewish-|looking young m… (hyphen removed; check)
             - (and 6 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
@@ -91,26 +31,19 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (5)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0009: opening in small capitals ('T<sc>he</sc> first notes from which the '); most chapters open in full capitals
-            - p0028: opening in small capitals ('N<sc>ow</sc> we were surrounded with all'); most chapters open in full capitals
-            - p0040: opening in small capitals ('H<sc>aving</sc> arrived at Tiflis, the c'); most chapters open in full capitals
-            - p0112: opening in small capitals ('I <sc>sent</sc> off my letter to our Vak'); most chapters open in full capitals
-            - p0163: opening in small capitals ('O<sc>ur</sc> first stage, after leaving '); most chapters open in full capitals
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
-[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - charge: charge (p0016, p0037, p0083, p0101, p0124, p0139…); chargé (p0083, p0090)
             - hotel: hotel (p0011, p0029, p0040, p0041, p0042, p0046…); hôtel (p0060)
-            - via: viá (p0222); viâ (p0007, p0020, p0100, p0195, p0198)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0086: “inaccesible” — “inaccessible” is common (111; a letter dropped or transposed?)
-            - p0127: “accompaneid” — “accompanied” is common (1158; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0184: “seil” — “sell” is common (427)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ng the Black Sea coast to Poti, by rail and road through Tiflis …
+            - book.json notes_on_text: …The book’s own notes, printed at the end and keyed to pages, are …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -118,8 +51,7 @@
             - p0095: “for for” in …ere I got my first fowl, for for the last…
             - p0195: “in in” in …bad fumes, it is brought in in a red glow.…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
-[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0105: “uninhabited It” in …tch of wilderness, quite uninhabited It is not a ste…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: ride-through-islam-marsh v1 — 59 to fix, 0 waived; to look at: hyphen-joins 6, contents 3, openings 5, accents 3, rare-forms 3, doubled-words 2, missing-stop 1 — tools@4a313cc9 2026-11-29
+preflight FAIL: ride-through-islam-marsh v1 — 1 to fix, 0 waived; to look at: hyphen-joins 3, contents 3, accents 2, rare-forms 1, serial-commas 2, doubled-words 2 — tools@213b624c 2026-11-29
