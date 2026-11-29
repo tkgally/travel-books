@@ -1,0 +1,106 @@
+{
+ "id": "round-world-1870-carlisle",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Round the World in 1870",
+ "subtitle": "An Account of a Brief Tour Made through India, China, Japan, California, and South America",
+ "short_title": "Round the World in 1870",
+ "authors": [
+  {
+   "name": "A. D. Carlisle",
+   "sort": "Carlisle, A. D."
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry S. King & Co.",
+ "year": 1872,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "cu31924023561933",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "regions": [
+  "Egypt",
+  "India",
+  "Malaysia",
+  "Singapore",
+  "Hong Kong",
+  "Macau",
+  "China",
+  "Japan",
+  "United States",
+  "Panama",
+  "Peru",
+  "Chile",
+  "Uruguay",
+  "Argentina",
+  "Brazil"
+ ],
+ "period": "1869–71",
+ "subjects": [
+  "Voyages around the world",
+  "Steamship travel"
+ ],
+ "summary": [
+  "The author, a graduate of Trinity College, Cambridge, left Southampton on Christmas Day 1869 and was back in England thirteen months later, having gone round the world by steamer and rail. The book is taken from the journal he kept on the way and is written mostly in the present tense.",
+  "He crossed Egypt to India, where he saw Calcutta, the indigo country of Tirhoot, Benares, Lucknow, Agra, Delhi, and the Himalayas; then went by Penang and Singapore to Hong Kong, Canton, Shanghai, and up the Yangtze. Five chapters are on Japan: Nagasaki, the Inland Sea, Kobe, Osaka, Yokohama, Yedo, and a trip into the country. From San Francisco he visited the big trees and the Yosemite Valley, then went south by Panama, Peru, and Chile, through the Strait of Magellan to Uruguay and Argentina, and home by Rio de Janeiro."
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, the list of maps, and the book’s title printed above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the copy at Cornell University Library (Internet Archive: cu31924023561933).",
+  "The list of maps names a frontispiece, “The World, on Mercator’s Projection”. It is missing from this copy and from every other scan on the Internet Archive."
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0012",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0020",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "keep_hyphens": [
+  "p0025",
+  "p0050",
+  "p0185",
+  "p0259",
+  "p0265",
+  "p0285",
+  "p0290"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-29",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}

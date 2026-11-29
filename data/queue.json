@@ -2724,11 +2724,13 @@
    "place": "London",
    "publisher": "Henry S. King",
    "images": 442,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "JATSI 33. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; only a Palala Press print-on-demand copy; first-person narrative from his journal, Japan chs. XIV–XVIII (pp. 160–230, about 17%). 2026-11-29 (session, before starting): pg_catalog.csv nothing; web search: a scan PDF at the Tamil Digital Library and the IA scan only; no reading text, no reprint.",
    "note": "Cornell scan (Kirtas, 300 ppi), clean. Four of five maps present (Part of Japan n162, California n252, Yo-semite Valley n274, Rio de la Plata n350); the frontispiece world map is missing in every IA scan (also the two Google scans and dli.ministry.05800): say so in notes_on_text. Wry present-tense voice; a 13-month tour of 1870–71. Romanizations Osaca, Hakoni, Fusi-yama as printed.",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 281,
@@ -2869,6 +2871,141 @@
    "eligibility": "JATSI 41. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; HardPress print-on-demand only; first-person letters and journal of 1872–74, Japan vol. I pp. 176–238 (about 11%). Rule 1 not met: only Google scans of the Oxford copy (vol. I ramblesaglobetr00lairgoog 374 leaves, vol. II ramblesaglobetr01lairgoog 412 leaves; bilevel, tif only): vol. II leaf 178 (p. 149) has a grey smear over the first characters of every line, and leaf 331 (between pp. 289 and 290) is a smeared page, perhaps a lost plate; the map folded unopened.",
    "note": "Two volumes, 40 mounted photographs, errata list in vol. I. Waiting for another scan of vol. II (look again at IA).",
    "waiting_for": "another scan of vol. II"
+  },
+  {
+   "order": 289,
+   "ia": "westernbarbaryi01haygoog",
+   "slug": "western-barbary-hay",
+   "title": "Western Barbary: Its Wild Tribes and Savage Animals",
+   "author": "John H. Drummond Hay",
+   "year": 1844,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 205,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). pg_catalog.csv (full): nothing by him (only the 1896 memoir of him, #71860, and Trotter #79468). Online Books Page: none. Wikisource and Faded Page: web searches only, nothing (Wikisource API rate-limited). Exact-sentence search: nothing. Qatar National Library has page images, which do not count. Reprints: Forgotten Books 2018 (print on demand) only; a Murray ‘new edition’ of 1861 exists. Not checked: WorldCat, a Wikisource title search.",
+   "note": "NYPL Google scan, 600 ppi, bilevel but clear, jp2.zip. Use this copy: westernbarbaryi00haygoog is bound with Eastlake's Letters from the Shores of the Baltic. vi + 177 pp., 14 chapters, the last an appendix on the murdered traveller John Davidson. No plates; p. 177 is a ‘Moorish Ode’ in music notation, to be cropped as an image. A ride from Tangier toward Laraiche in search of a barb for Queen Victoria: boar and lion hunts, a visit to a harem, locusts, and long tales told by his Arab companions. Footnotes at the page foot. Google watermark on every page."
+  },
+  {
+   "order": 290,
+   "ia": "throughabyssinia00smit",
+   "slug": "through-abyssinia-smith",
+   "title": "Through Abyssinia: An Envoy's Ride to the King of Zion",
+   "author": "F. Harrison Smith",
+   "year": 1890,
+   "place": "New York",
+   "publisher": "A. C. Armstrong & Son",
+   "images": 286,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). Rejected 2026-11-21 only because the author's birth could not be bounded; the rule of 2026-11-26 (no death dates needed) removes that reason, so the row is moved here from `rejected`. pg_catalog.csv: none. Online Books Page: none. Wikisource and Faded Page: web search only, nothing. Exact-sentence search: nothing. Reprints: Hansebooks 2019 (print on demand) only. Not checked: WorldCat. The London edition (T. Fisher Unwin, 1890) is the same book.",
+   "note": "UCLA scan, 400 ppi, colour, clean. About 280 pp., 7 chapters plus appendices I–IV (routes and distances, a short glossary). 10 illustrations and a folding map (leaf 274: check that it opens fully). A naval officer carries the Queen's letter and sword to King Yohannes in 1886: Massawa, the march through Tigray, the royal enclosure, made a chief of the Order of Solomon. The middle is partly route notes."
+  },
+  {
+   "order": 291,
+   "ia": "throughfanteelan00boyl",
+   "slug": "through-fanteeland-boyle",
+   "title": "Through Fanteeland to Coomassie: A Diary of the Ashantee Expedition",
+   "author": "Frederick Boyle",
+   "year": 1874,
+   "place": "London",
+   "publisher": "Chapman and Hall",
+   "images": 442,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). pg_catalog.csv (full): only his orchid books. Online Books Page: none. Wikisource and Faded Page: web search only, nothing. Exact-sentence search: nothing. Reprints: Outlook Verlag 2024 (print on demand). Not checked: WorldCat.",
+   "note": "Library of Congress scan, 500 ppi, jp2.zip. About 411 pp.: preface, 12 chapters, then an appendix of about 40 pp. (documents and tables of route distances, in columns). No illustrations found. The diary of a Daily Telegraph correspondent with Wolseley's 1873–74 campaign: Cape Coast, fever and carriers, the camp at the Prah, envoys, Coomassie. Ironic voice, contemptuous of the Fante in places (the views of its time, not the main matter). Footnotes at the page foot."
+  },
+  {
+   "order": 292,
+   "ia": "narrativeofjourn00procuoft",
+   "slug": "journey-across-cordillera-proctor",
+   "title": "Narrative of a Journey across the Cordillera of the Andes, and of a Residence in Lima and Other Parts of Peru, in the Years 1823 and 1824",
+   "author": "Robert Proctor",
+   "year": 1825,
+   "place": "London",
+   "publisher": "Archibald Constable and Co.; Hurst, Robinson, and Co.",
+   "images": 408,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue (whole file): none. OBP: none. Wikisource search: no work. Quoted-sentence web search: no text. Reprints: Forgotten Books, Legare Street and BL Historical Print Editions only (print on demand); a Spanish translation, which does not count. Not checked: WorldCat, Faded Page.",
+   "note": "Toronto scan (Robarts, 500 ppi), clean. xx + 374 pp., 46 short chapters with run-in contents headings. No plates or appendix seen in the OCR; confirm a frontispiece on the scan. An agent for the Peruvian loan travels with his wife and infant from Buenos Aires over the pampas and the Andes, then lives in Lima during the war of independence: Bolívar, the royalist return, his escape by boat from Callao."
+  },
+  {
+   "order": 293,
+   "ia": "alongandes00petr",
+   "slug": "along-the-andes-petrocokino",
+   "title": "Along the Andes",
+   "author": "A. Petrocokino [Ambrose Petrocokino]",
+   "year": 1903,
+   "place": "London",
+   "publisher": "Gay and Bird",
+   "images": 272,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: HathiTrust page images only. Wikisource: only a citation in the 1911 Britannica. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page.",
+   "note": "Toronto scan (500 ppi). viii + 147 pp. Frontispiece, 25 photo plates with several pictures each, and 2 maps (Bolivia and Peru; Ecuador): check all on the scan. Two errata printed on the leaf after the title page. A diary of 1902: Antofagasta, Oruro, Cochabamba, La Paz, Titicaca, Cuzco, Ayacucho and Lima by mule; then Quito, the Napo, the Aguarico, and Iquitos to Pará. Ends with notes on the rubber trade."
+  },
+  {
+   "order": 294,
+   "ia": "notesoncolombiat00bach",
+   "slug": "notes-on-colombia-bache",
+   "title": "Notes on Colombia, Taken in the Years 1822–3. With an Itinerary of the Route from Caracas to Bogotá; and an Appendix",
+   "author": "An Officer of the United States’ Army [Richard Bache]",
+   "year": 1827,
+   "place": "Philadelphia",
+   "publisher": "H. C. Carey & I. Lea",
+   "images": 332,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: none. Wikisource: rate-limited, not checked. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page, Wikisource.",
+   "note": "LoC scan (400 ppi). 302 pp. plus appendix; no plates found in the OCR. A dated travel diary from La Guaira and Caracas over the Venezuelan Andes (Mérida, Cúcuta) to Bogotá, then down the Magdalena to Cartagena; about half in Venezuela. Appendix A is about 20 pp. of tariff tables, some running across pages. The author is anonymous on the title page; the attribution is the catalogue's."
+  },
+  {
+   "order": 295,
+   "ia": "untroddenpathsin00walk_0",
+   "slug": "untrodden-paths-roumania-walker",
+   "title": "Untrodden Paths in Roumania",
+   "author": "Mrs. Walker [Mary Adelaide Walker]",
+   "year": 1888,
+   "place": "London",
+   "publisher": "Chapman and Hall",
+   "images": 382,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none. Online Books Page: Google page images only. Faded Page: none. Wikisource: site-restricted web search only, nothing (API rate-limited). Exact-sentence web search: nothing. Reprints: Forgotten Books print on demand only. Not checked: WorldCat.",
+   "note": "Getty Research Institute scan, jp2.zip; a second scan, Toronto untroddenpathsin00walk (410 leaves): compare the two for plates before starting. 355 pp., 16 chapters, no list of illustrations; the title page says seventy-seven illustrations by the author, mostly in the text. Galatz, winter on the Danube, Bucharest, monasteries, Curtea de Argeș, Sinaia, the Carpathians. Some long quotations from Ubicini. Romanian place names in varying spellings."
+  },
+  {
+   "order": 296,
+   "ia": "journeyfrommerut00lums",
+   "slug": "journey-from-merut-lumsden",
+   "title": "A Journey from Merut in India, to London, through Arabia, Persia, Armenia, Georgia, Russia, Austria, Switzerland, and France, during the Years 1819 and 1820",
+   "author": "Lieutenant Thomas Lumsden",
+   "year": 1822,
+   "place": "London",
+   "publisher": "Black, Kingsbury, Parbury, & Allen",
+   "images": 308,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none. Online Books Page: none. Faded Page: none. Wikisource: web search only, nothing. Exact-sentence web search: nothing. Reprint searches (incl. Elibron, Munshiram, Gregg, Asian Educational Services): none found. Qatar Digital Library holds a scan (does not count). A Georgian translation of the Georgian part is not an edition. Not checked: WorldCat.",
+   "note": "UCLA scan, 400 ppi. vii, 272 pp., plus a 12-page itinerary (tables). A hand-coloured folding map and an engraved plate are described by a dealer: check both in the scan. Dated journal entries: Calcutta, Ceylon, Muscat, Bushire, Shiraz, Isfahan, Tabriz, Ararat, Tiflis, Russia, Vienna. Terse at sea, lively on land."
+  },
+  {
+   "order": 297,
+   "ia": "burdenbalkans00durhgoog",
+   "slug": "burden-of-balkans-durham",
+   "title": "The Burden of the Balkans",
+   "author": "M. Edith Durham",
+   "year": 1905,
+   "place": "London",
+   "publisher": "Edward Arnold",
+   "images": 391,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none (her Through the Lands of the Serb and Twenty Years of Balkan Tangle are on PG; this book is not). Online Books Page: page images only. Wikisource: web search only, nothing. Scan-based copies that do not count: UMich (page images with OCR); CEEOL (subscription). Reprints: a Nelson cheap reissue (c. 1912, before 1914) and Creative Media Partners 2022 (print on demand). Not checked: WorldCat.",
+   "note": "Do the scan check first: this NYPL Google scan (bilevel) is of the Arnold first edition with a frontispiece, about 30 illustrations and a map at the end; its halftones will be poor. IA's colour scan burdenofbalkans0000medu (360 ppi) is the Nelson reissue with one plate only: do not mix the two editions. Part I (about 80 pp.) is Balkan history; Parts II and III are her 1903–04 relief journey through Macedonia (Resna, Presba, Ochrida) and across Albania (Monastir–Tepelen–Elbasan–Skodra, Mirdita)."
   }
  ],
  "rejected": [
@@ -3235,11 +3372,6 @@
   {
    "title": "Caroline Kirkland, Some African Highways (1908)",
    "why": "text at A Celebration of Women Writers",
-   "checked": "2026-11-21"
-  },
-  {
-   "title": "F. Harrison Smith, Through Abyssinia (1890), throughabyssinia00smit",
-   "why": "the author's birth cannot be bounded",
    "checked": "2026-11-21"
   },
   {
@@ -3899,6 +4031,81 @@
    "title": "H. E. Falk, A Winter Tour through India, Burmah and the Straits (1880)",
    "checked": "2026-11-28",
    "why": "108 pp., too short"
+  },
+  {
+   "title": "Heude, A Voyage up the Persian Gulf (1819), voyageuppersiang00heudiala",
+   "why": "the UCLA copy is the Gregg International 1970 facsimile, an established-press reprint",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Keppel, Personal Narrative of a Journey from India to England (1827)",
+   "why": "reprinted by Elibron Classics and Munshiram Manoharlal (2004)",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Mignan, Travels in Chaldaea (1829)",
+   "why": "antiquarian argument in the middle; only Google and BSB scans, BSB lines cut off",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "A. Wright, Adventures in Servia (1884)",
+   "why": "a jocular, embroidered tale; doubtful as straight nonfiction",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "H. C. Thomson, The Outgoing Turk (1897)",
+   "why": "mostly a description of the Austrian administration in Bosnia",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "P. O'Brien, Journal of a Residence in the Danubian Principalities (1854)",
+   "why": "mostly politics and treaty texts",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "F. W. von Herbert, By-paths in the Balkans (1906)",
+   "why": "essays, not a journey",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "E. R. Smith, The Araucanians (1855)",
+   "why": "reprinted by Kraus Reprint, 1971",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Byam, Wanderings in Some of the Western Republics of America (1850)",
+   "why": "by topic, not a journey",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Von Sack, A Narrative of a Voyage to Surinam (1810)",
+   "why": "the author's own translation of letters written in German",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Coffin, Journal of a Residence in Chili (1823)",
+   "why": "Google scans only",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "E. F. Knight, Madagascar in War Time (1896)",
+   "why": "Google scans have tif only; DLI copy not looked at",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Stutfield, El Maghreb (1886)",
+   "why": "only a Google scan, tif only",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Auldjo, Journal of a Visit to Constantinople (1835)",
+   "why": "on Project Gutenberg (#27484)",
+   "checked": "2026-11-29"
+  },
+  {
+   "title": "Hindlip, Sport and Travel: Abyssinia and British East Africa (1906)",
+   "why": "about 480 images, half sport; too long",
+   "checked": "2026-11-29"
   }
  ]
 }
