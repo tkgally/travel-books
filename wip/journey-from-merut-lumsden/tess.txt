@@ -1,0 +1,57 @@
+# tess_compare: 277 pages; 48 word items; 5 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0040: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0041: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0042: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0233: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0234: pitch 33 against the book's 49 (0.67): small type typed as body text?
+## Words
+p0015: print?   file “strong”, tesseract “strone”
+p0024: print?   file “are”, tesseract “aré”
+p0027: print?   file “accompanied”, tesseract “accompenied”
+p0027: print?   file “Thence”, tesseract “‘Fhence”
+p0045: print?   file “brought”, tesseract “Ibrought”
+p0058: print?   file “Colonel”, tesseract “lonel”
+p0062: print?   file “writer”, tesseract “wrifer,”
+p0068: print?   file “cannot”, tesseract “cunnot”
+p0073: print?   file “conveniently”, tesseract “ccnveniently”
+p0080: print?   file “led”, tesseract “Jed”
+p0083: print?   file “likely”, tesseract “Jikely”
+p0085: print?   file “three”, tesseract “¢hree”
+p0086: print?   file “who”, tesseract “whe”
+p0087: print?   file “order”, tesseract “erder”
+p0090: print?   file “valuable”, tesseract “faluable”
+p0090: print?   file “sea”, tesseract “sca-”
+p0094: print?   file “clothed”, tesseract “clethed”
+p0096: print?   file “appears”, tesseract “appearsto”
+p0097: print?   file “well”, tesseract “weli”
+p0117: print?   file “complexion”, tesseract “zomplexion”
+p0123: print?   file “subscribe”, tesseract “subseribe”
+p0126: print?   file “them”, tesseract “onthem.”
+p0127: print?   file “riding”, tesseract “viding”
+p0128: print?   file “twenty”, tesseract “twen-”
+p0128: print?   file “pilgrims”, tesseract “pilgrons”
+p0136: print?   file “III”, tesseract “JII.”
+p0152: print?   file “generally”, tesseract “generaily”
+p0165: print?   file “removal”, tesseract “remoyal,”
+p0170: print?   file “could”, tesseract “couid.”
+p0175: print?   file “letter”, tesseract “lettér”
+p0178: print?   file “understood”, tesseract “understcod”
+p0209: print?   file “whole”, tesseract “whoie,”
+p0211: print?   file “During”, tesseract “Durmg”
+p0214: print?   file “lands”, tesseract “Jands,”
+p0215: print?   file “and”, tesseract “aad”
+p0217: print?   file “who”, tesseract “avho”
+p0230: print?   file “various”, tesseract “varicus”
+p0230: print?   file “crossed”, tesseract “Wecrossed”
+p0233: print?   file “fête”, tesseract “féte,”
+p0233: print?   file “the”, tesseract “tlie”
+p0240: print?   file “was”, tesseract “Iwas”
+p0248: print?   file “over”, tesseract “oyer”
+p0260: print?   file “variety”, tesseract “yariety”
+p0264: print?   file “left”, tesseract “Jeft”
+p0266: print?   file “lake”, tesseract “Jake,”
+p0271: print?   file “seeing”, tesseract “seemg”
+p0279: print?   file “and”, tesseract “aud”
+p0280: print?   file “lost”, tesseract “Jost”

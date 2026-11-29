@@ -2798,11 +2798,13 @@
    "place": "Kilmarnock",
    "publisher": "A. N. Wallace (printer)",
    "images": 480,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "JATSI 181. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; no reprint found; first-person account of six months of 1902 on the tramp steamer Glamorganshire, Japan chs. XII–XVIII (about 50 pp., 15%). Re-checked 2026-11-29 (session): web search of title, author and ship: no text, no reprint.",
    "note": "Cornell scan (Kirtas, 300 ppi, grey), the only copy on IA; about 100–115 plate leaves (halftones, many sideways; the author's pen sketches with hand-lettered captions), no list of illustrations: map every plate at the scan check. Blackletter running heads. Lively, anecdotal; period slurs (state factually in the summary).",
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-29"
   },
   {
    "order": 285,

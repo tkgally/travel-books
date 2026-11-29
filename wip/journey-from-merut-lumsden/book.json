@@ -1,0 +1,263 @@
+{
+ "id": "journey-from-merut-lumsden",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "A Journey from Merut in India, to London",
+ "subtitle": "Through Arabia, Persia, Armenia, Georgia, Russia, Austria, Switzerland, and France, during the Years 1819 and 1820",
+ "short_title": "A Journey from Merut to London",
+ "authors": [
+  {
+   "name": "Thomas Lumsden",
+   "sort": "Lumsden, Thomas"
+  }
+ ],
+ "place": "London",
+ "publisher": "Black, Kingsbury, Parbury, & Allen; Oliver & Boyd, and Macredie, Skelly, & Co., Edinburgh",
+ "year": 1822,
+ "edition_statement": "First edition",
+ "regions": [
+  "India",
+  "Oman",
+  "Iran",
+  "Azerbaijan",
+  "Armenia",
+  "Georgia",
+  "Russia",
+  "Ukraine",
+  "Moldova",
+  "Poland",
+  "Czech Republic",
+  "Austria",
+  "Germany",
+  "Switzerland",
+  "France",
+  "United Kingdom"
+ ],
+ "period": "1819–20",
+ "source": {
+  "ia_identifier": "journeyfrommerut00lums",
+  "contributor": "University of California Libraries"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0289",
+   "kind": "appendix",
+   "toc_title": "Itinerary"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0015",
+   "starts": "A strong desire to revisit",
+   "title": "3 – 12 October 1819: Merut to Cawnpoor"
+  },
+  {
+   "at": "p0021",
+   "starts": "I arrived at the house",
+   "title": "12 – 21 October 1819: Cawnpoor and Lucknow"
+  },
+  {
+   "at": "p0031",
+   "starts": "Friday, 22d.—I arrived at",
+   "title": "22 October – 10 November 1819: Cawnpoor to Benares"
+  },
+  {
+   "at": "p0037",
+   "starts": "I had now got about",
+   "title": "11 – 19 November 1819: Benares to Colgong"
+  },
+  {
+   "at": "p0045",
+   "starts": "Saturday, 20th.—I went out",
+   "title": "20 November 1819 – 8 January 1820: Colgong to Calcutta, and Calcutta"
+  },
+  {
+   "at": "p0053",
+   "starts": "January 8, 1820.—I remained",
+   "title": "8 January – 14 February 1820: Calcutta to Bombay by sea"
+  },
+  {
+   "at": "p0061",
+   "starts": "At three o’clock in the",
+   "title": "14 February – 11 March 1820: Bombay"
+  },
+  {
+   "at": "p0070",
+   "starts": "March 1820, Sunday 12th. This",
+   "title": "12 March – 5 April 1820: Bombay to Muskat"
+  },
+  {
+   "at": "p0076",
+   "starts": "Thursday, 6th.—I rose early",
+   "title": "6 – 10 April 1820: Muskat"
+  },
+  {
+   "at": "p0084",
+   "starts": "Tuesday, 11th.—At noon this",
+   "title": "11 – 26 April 1820: Muskat to Bushire, and Bushire"
+  },
+  {
+   "at": "p0089",
+   "starts": "Thursday, 27th.—I enjoyed the",
+   "title": "27 April – 4 May 1820: Bushire to Kauzeroon"
+  },
+  {
+   "at": "p0096",
+   "starts": "Friday, 5th.—Leaving all superfluous",
+   "title": "5 – 6 May 1820: Shahpoor"
+  },
+  {
+   "at": "p0106",
+   "starts": "Sunday, 7th.—We arrived at",
+   "title": "7 – 14 May 1820: Kauzeroon to Shirauz, and Shirauz"
+  },
+  {
+   "at": "p0118",
+   "starts": "Monday, 15th—Marched to Zergoon,",
+   "title": "15 – 17 May 1820: Persepolis"
+  },
+  {
+   "at": "p0126",
+   "starts": "Thursday, 18th.—We made a",
+   "title": "18 – 26 May 1820: Persepolis to Mayar"
+  },
+  {
+   "at": "p0130",
+   "starts": "Saturday, 27th.—Moved off at",
+   "title": "27 – 31 May 1820: Ispahan"
+  },
+  {
+   "at": "p0138",
+   "starts": "Having sent off our baggage",
+   "title": "31 May – 13 June 1820: Ispahan to Parsin"
+  },
+  {
+   "at": "p0144",
+   "starts": "Wednesday, 14th.—We marched over",
+   "title": "14 – 24 June 1820: Khoremdera to Oojaun"
+  },
+  {
+   "at": "p0153",
+   "starts": "Sunday, 25th.—The first part",
+   "title": "25 June – 5 July 1820: Tabreez to Ghurghur"
+  },
+  {
+   "at": "p0158",
+   "starts": "Thursday, 6th.—Marched at 2h.",
+   "title": "6 – 19 July 1820: Armenia, Erivan, and Abberhaun"
+  },
+  {
+   "at": "p0174",
+   "starts": "Thursday, 20th.—Started about five",
+   "title": "20 – 31 July 1820: Caraclissia to Teflis, and Teflis"
+  },
+  {
+   "at": "p0184",
+   "starts": "Aug. 1st, Tuesday.—We remained",
+   "title": "1 – 16 August 1820: Teflis to Stawropol, over the Caucasus"
+  },
+  {
+   "at": "p0194",
+   "starts": "Thursday, 17th.—I rose at",
+   "title": "17 – 20 August 1820: Stawropol to Tcherkask"
+  },
+  {
+   "at": "p0200",
+   "starts": "Monday, 21st.—We set off",
+   "title": "21 – 24 August 1820: Rastov and Taganrog"
+  },
+  {
+   "at": "p0207",
+   "starts": "Friday, 25th.—After having received",
+   "title": "25 August – 2 September 1820: Taganrog to Odessa"
+  },
+  {
+   "at": "p0214",
+   "starts": "Sunday, 3d.—We dined with",
+   "title": "3 – 9 September 1820: Odessa, and on to Balta"
+  },
+  {
+   "at": "p0225",
+   "starts": "Sunday, 10th.—Reached Balta, a",
+   "title": "10 – 13 September 1820: Balta, Winnica, and Letchief"
+  },
+  {
+   "at": "p0230",
+   "starts": "We arrived at Radzwiloff, the",
+   "title": "14 – 17 September 1820: Radzwiloff and Brody; remarks on Russia"
+  },
+  {
+   "at": "p0237",
+   "starts": "Monday, 18th.—We found the",
+   "title": "18 – 22 September 1820: Lemberg and the road to Cracow"
+  },
+  {
+   "at": "p0242",
+   "starts": "Saturday, 23d.—This morning we",
+   "title": "23 – 30 September 1820: The salt mines near Cracow, Teschen, Olmutz, and Brunn"
+  },
+  {
+   "at": "p0252",
+   "starts": "Sunday, October 1st, 1820.—This morning",
+   "title": "1 – 4 October 1820: Vienna"
+  },
+  {
+   "at": "p0261",
+   "starts": "Thursday, 5th.—Having seen a",
+   "title": "5 – 9 October 1820: Vienna to Salzburg"
+  },
+  {
+   "at": "p0266",
+   "starts": "Tuesday, 10th.—This morning we",
+   "title": "10 – 16 October 1820: Salzburg, Munich, Constance, and Basle"
+  },
+  {
+   "at": "p0276",
+   "starts": "Tuesday, 17th.—We were obliged",
+   "title": "17 – 28 October 1820: Basle to Paris, and Paris"
+  },
+  {
+   "at": "p0284",
+   "starts": "In leaving Paris we, for",
+   "title": "28 – 31 October 1820: Paris to Calais, Dover, and London"
+  }
+ ],
+ "notes_on_text": [
+  "The book is one journal without chapters or a contents. The contents of this edition give it entries of the editor’s, by dates and places, and the reading editions give each entry a page of its own.",
+  "The folding map is bound before the first page of the journal and opens it in this edition.",
+  "The distances in the itinerary add up to 9486 miles 7 furlongs; the grand total printed at its end is 9536 miles 7 furlongs. Every row was checked against the scan, and the total is given as printed."
+ ],
+ "waivers": [],
+ "summary": "Thomas Lumsden, a lieutenant of the Bengal Horse Artillery, had served eleven years in India when he set out for home on leave. He left Merut on 3 October 1819 with Lieutenant A. Cameron, went down the Ganges by Cawnpoor, Lucknow, and Benares to Calcutta, and sailed to Bombay, Muskat, and Bushire. From there the two rode through Persia by Shirauz, Persepolis, Ispahan, and Tabreez, then through Armenia and Georgia, over the Caucasus, and across southern Russia to Odessa, and on through Galicia, Vienna, Munich, Switzerland, and Paris to London, which he reached on 31 October 1820. The book is his journal of the journey, with notes on roads, lodging, costs, and the people met. It has a map of the route, an engraved view in Armenia, and an itinerary of the stages and distances.",
+ "subjects": [
+  "Overland journeys to and from India",
+  "Iran",
+  "Caucasus",
+  "Russia"
+ ],
+ "omitted_from_reading": "The half-title is in the JSON only."
+}

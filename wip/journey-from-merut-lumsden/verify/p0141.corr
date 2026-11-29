@@ -1,0 +1,6 @@
+{"find": "distance about 32 miles", "replace": "distance 32 miles"}
+
+Wait — the image reads "distance about 32 miles", so I'll correct that.
+
+{"find": "<i>Thursday</i>, <i>8th.</i>", "replace": "<i>Thursday, 8th.</i>"}
+{"find": "<i>Friday</i>, <i>9th.</i>", "replace": "<i>Friday, 9th.</i>"}
