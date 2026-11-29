@@ -1,9 +1,0 @@
-{"find": "Mavriekie", "replace": "Mavriekie"}
-
-Wait — I need to check this against the image. The scan shows "Mavriekie", so no change is needed there. The only difference is "as interpreter".
-
-{"find": "to them as interpreter", "replace": "to them as interpreter"}
-
-I made two no-op entries by mistake, so here is the corrected list, which has one real change:
-
-{"find": "himself to them as interpreter", "replace": "himself to them as interpreter"}

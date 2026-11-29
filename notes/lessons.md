@@ -207,7 +207,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   (no scans), checked at each chapter opening, said in `notes_on_text` (*Autumn Tour in Western Persia*, 2026-11-20).
 
 ## Trigger: quotations set in the text type
-- A list of short lines (a menu, a list of flats) typed inside `<blockquote>` as one paragraph a line renders with the first line flush and the rest indented: type it as `<verse>` (*A Year on the Irrawaddy*, 2026-11-28: caught by the rendered look).
+- A list of short lines (a menu, a list of flats) typed inside `<blockquote>` as one paragraph a line renders with the first line flush and the rest indented: type it as `<verse>` (*A Year on the Irrawaddy*, 2026-11-28: caught by the rendered look). The same for such a list typed as plain paragraphs (an appendix's own contents, names printed in two columns): the editions justify and indent them (*Our Home in Cyprus*, 2026-11-29: caught by the rendered look; a candidate for a preflight list at the review).
 - Speeches or letters printed full width in italic are italic paragraphs, not `<blockquote>`: the drafts wrap some pages' parts and not others (*Our Journey to Japan*, 2026-11-23: caught by the rendered look). Check the indent on the scan before keeping a blockquote.
 
 - Letters, reports and newspaper extracts printed in the text type with a little space round them: drafts make some of
