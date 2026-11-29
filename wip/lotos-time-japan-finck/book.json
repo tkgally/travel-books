@@ -1,0 +1,51 @@
+{
+ "id": "lotos-time-japan-finck",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "Lotos-Time in Japan",
+ "short_title": "Lotos-Time in Japan",
+ "authors": [
+  {
+   "name": "Henry T. Finck",
+   "sort": "Finck, Henry T.",
+   "born": 1854,
+   "died": 1926
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1895,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "lotostimeinjapan00finc_0",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [0, 11, 12, 405]
+ },
+ "regions": [],
+ "period": "1890",
+ "summary": "",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {"at": "p0007", "kind": "front"},
+  {"at": "p0013", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0015", "kind": "dedication"},
+  {"at": "p0017", "kind": "preface"},
+  {"at": "p0021", "kind": "contents"},
+  {"at": "p0027", "kind": "illustrations"},
+  {"at": "p0395", "kind": "index"}
+ ],
+ "waivers": [
+  {"check": "leaves", "match": "p0116", "why": "a second shot of pp. 74–75 (the same as p0114–p0115); not transcribed"},
+  {"check": "leaves", "match": "p0117", "why": "a second shot of pp. 74–75 (the same as p0114–p0115); not transcribed"}
+ ],
+ "omitted_from_reading": "",
+ "notes_on_text": []
+}
