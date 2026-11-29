@@ -435,6 +435,10 @@ goes to the to-do list for those sessions (`RESUME.md`).
 - ***Notes on Colombia*** (Bache, 1827): **publish without the missing items** — the two folding plates the only scan has only in part (the house plan and elevation; the plan of Bogotá with its key) are left out, and `notes_on_text` says so; the folding map, whole on hidden leaf p0012, is used.
 - ***The Burden of the Balkans*** (Durham, 1905): **take the missing text from the other edition** — printed p. 54 of the Arnold first edition and the letters smeared on p. 250 are supplied from the Nelson reissue (burdenofbalkans0000medu), said in `notes_on_text`; the plate facing p. 54 (“Djoka Vutchotich of Gusinje”), missing from the scan, is left out.
 
+## 2026-11-29 (answer on pages printed in Japanese script)
+
+Tom: “Yes, please type the Japanese.” The pages of *Life in Japan* printed in Japanese script (pp. 83–86: a first-reader page, the katakana syllabary, the Lord’s Prayer set vertically, a hymn with music) get their Japanese text typed, besides the pictures of the printed pages; the same for such pages in later books.
+
 ## Questions for Tom
 
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
@@ -442,5 +446,3 @@ goes to the to-do list for those sessions (`RESUME.md`).
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
-
-- **Pages printed in Japanese script** (*Life in Japan*, Gardner, 1900; 2026-11-29). Four pages (pp. 83–86) are a page of a Japanese first reader (kana beside small drawings), the katakana syllabary, the Lord’s Prayer set vertically with furigana, and a hymn with music. They are given as pictures of the printed pages, with the English and romanized text typed; the kana and kanji are not transcribed. Should such pages also have the Japanese text typed (vertical text would be given in reading order, without the furigana)? Assumed for now: pictures only; a new version can add the text.

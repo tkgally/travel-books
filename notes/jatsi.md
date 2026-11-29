@@ -75,8 +75,10 @@ Do each work once and say on the queue row which entries it covers.
 - **Japanese words and names in the author's romanization** (Yedo, Tôkiyô, Kiôto, Hakodadi, jinrikisha, daimio):
   exactly the place where models write the familiar form. Macrons and circumflexes as printed. Every judge spot
   and audit candidate on such a word gets a crop. `regions` in `book.json` uses the modern names.
-- **Japanese script** (kanji, kana) printed in the text or on plates: untested (`workflow.md` §"Not yet solved").
-  Look for it at the scan check; a book with more than a few characters waits until a sample has been tried.
+- **Japanese script** (kanji, kana) printed in the text: **typed**, in reading order (Tom, 2026-11-29, *Life in Japan*): a page
+  printed in Japanese is shown as a picture and its text typed after it; vertical text in reading order; furigana and words
+  under music left out, old kana shapes and variant kana (hentaigana) as the standard kana, said in `notes_on_text`. The
+  transcriber is an Opus subagent on full-size crops, the checker a Sonnet subagent, character by character.
 - **Many halftone photographs** in the books after about 1895, often with captions set among the text.
 - **Reprints**: many of the better-known titles were reprinted in facsimile in the Ganesha / Edition Synapse sets
   *Japan in English* (2002–04; the National Diet Library catalogue lists the volumes), by Elibron, or by Kegan Paul:
