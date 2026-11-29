@@ -1,0 +1,45 @@
+{
+ "id": "footpath-highway-moran",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "The Footpath and Highway",
+ "subtitle": "or, Wanderings of an American in Great Britain, in 1851 and ’52",
+ "short_title": "The Footpath and Highway",
+ "authors": [
+  {
+   "name": "Benjamin Moran",
+   "sort": "Moran, Benjamin",
+   "born": 1820,
+   "died": 1886
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "Lippincott, Grambo, and Co.",
+ "year": 1853,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "footpathhighwayo00morarich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "regions": [],
+ "period": "1851–52",
+ "summary": "",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {"at": "p0011", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0015", "kind": "dedication"},
+  {"at": "p0017", "kind": "preface"},
+  {"at": "p0021", "kind": "contents"},
+  {"at": "p0405", "kind": "advertisements"}
+ ],
+ "omitted_from_reading": "",
+ "notes_on_text": []
+}
