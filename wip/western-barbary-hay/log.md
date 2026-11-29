@@ -15,10 +15,17 @@ Type: chapter synopses; small-capital openings; footnotes * † ‡ § (60 or mo
 Scan check: all 6 sheets and 14 leaves at full size (Opus subagent, 2026-11-29); title page and Chapter I opened by the session: good.
 
 ## Decisions
+- `# Western Barbary.` above Chapter I (p0017): head-title, `front` (n 1). The Moorish Ode (p0193): a division of kind `appendix`; the music a picture whose description gives the words under the notes.
+- Contents: “Chapter N.” with the synopsis in full (`"toc": {"subtitles": "all"}`).
+- Spaces before note references and at block edges removed (7 pages).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| Draft | 2026-11-29 | Opus | 184 (leaves 11–194) | 13.67 | no refusals; 〓 on p0018 and p0110 (damage) |
+| Corrections | 2026-11-29 | Sonnet | 184 | 6.39 | 19 changes |
+| Judge | 2026-11-29 | Opus | 15 spots | 0.53 | draft 10, verified 3, neither 1, 1 by hand (p0193 heading restored) |
+| Audit | 2026-11-29 | Opus | 6 | 0.39 | 30/30; 1 candidate (heading capitals: our rule) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
