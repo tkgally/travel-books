@@ -1,5 +1,0 @@
-{"find": "ROUND THE WORLD", "replace": "ROUND\n\n[[center]] THE WORLD"}
-
-Wait — the title is a single phrase across two lines, so it should stay as one paragraph.
-
-{"find": "ROUND THE WORLD", "replace": "ROUND THE WORLD"}
