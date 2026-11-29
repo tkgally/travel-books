@@ -26,6 +26,8 @@ Scan check: all 13 sheets, 11 leaves at full size, folios by OCR (Opus subagent,
 | Draft | 2026-11-29 | Opus | 510 (leaves 3–8, 11–514) | 32.70 | no refusals, no 〓 |
 | Corrections | 2026-11-29 | Sonnet | 510 | 16.44 | 27 changes |
 | Judge | 2026-11-29 | Opus | 22 spots | 0.96 | draft 21, verified 1 |
+| Spot-read | 2026-11-29 | Opus subagent | front matter, contents, list of illustrations, openings, verse, letter, every caption, preflight lists, the 66 items of `tess.txt` | — | 9 printed errors marked; 5 openings made capitals; 2 captions' italics; “Hawaii Nei” title a centred line |
+| Audit | 2026-11-29 | Opus | 6 | 0.35 | 30/30; 0 candidates |
 | Crops | 2026-11-29 | Opus subagent | 70 leaves | — | 97 pictures and the cover |
 
 ## Versions
@@ -33,3 +35,5 @@ Scan check: all 13 sheets, 11 leaves at full size, folios by OCR (Opus subagent,
 |---|---|---|---|---|
 
 ## Known issues
+- p0382 prints folio 230 for 280 (kept as printed).
+- p0395: whether “(a)” and “(b)” are italic is too small to settle; typed roman.
