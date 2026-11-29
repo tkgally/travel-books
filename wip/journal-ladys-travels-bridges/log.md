@@ -12,7 +12,7 @@ Fiche-card breaks (arrow, target, stub): p0096–p0098, p0193–p0195, p0290–p
 Leaf = page + 22 (pp. 1–46), +24 (47–71), +27 (72–76), +29 (77–92), +31 (93–122), +33 (123–128), +35 (129–134), +37 (135–155), +40 (156–182), +42 (183–244), +45 (245–308), +47 (309–339), +50 (340–384), +52 (385–413).
 Chapters (leaf/page): I 23/1, II 41/19, III 57/35, IV 77/53, V 92/68, VI 125/94, VII 140/109, VIII 160/127, IX 179/142, X 203/163, XI 225/183, XII 238/196, XIII 249/207, XIV 262/220, XV 281/239, XVI 303/258, XVII 317/272, XVIII 333/288, XIX 345/300, XX 359/312, XXI 371/324, XXII 383/336, XXIII 397/347, XXIV 407/357, XXV 421/371, XXVI 439/387, XXVII 452/400.
 Plates: p0008 frontispiece; p0069 Sanchi (sideways, very dark); p0104 In the Himalayas; p0122 Rajah's House and Chorten, Ladakh (sideways); p0154 Chortens, near Leh; p0162 The Lamasary, Hemyss; p0170 Devotional Exercises at Hemyss (sideways); p0223 Evening on the River, Srinagar; p0354 Japanese Schoolmaster and Scholars (very dark); p0435 Lake Tahoe. Woodcuts in the text: p0142, p0147, p0177 (Tibetan script in the picture), p0203, p0320, p0373, p0455, p0461.
-Layout: running heads; chapter summaries in small type; journal entries opening with an italic place and date; extracts from “H.'s Journal” (about pp. 145–155) closed by an “End of extract” line; a few footnotes, short verse and inscriptions, small-type quotations.
+Layout: running heads; chapter summaries in small type; journal entries opening with an italic place and date; extracts from “H.'s Journal” (pp. 144–158, p0181–p0198) in body type, each paragraph opening with ‘ (no “End of extract” line: spot-read); a few footnotes, short verse and inscriptions, small-type quotations.
 
 ## Decisions
 - Five blurred microfiche leaves replaced by the Google scan's leaves (`source.extra_leaves`), said in `notes_on_text`.
@@ -21,6 +21,7 @@ Layout: running heads; chapter summaries in small type; journal entries opening 
 - Head-title “A Lady’s Travels &c.” (p0023) kind `front`, left out. Dedication stays with the title page.
 - Contents: `"toc": {"subtitles": "all"}` (the printed contents gives every summary).
 - Period 1878–80: the first entry is dated 30 August 1878; no later year is printed; Japan in spring and America in summer and autumn fit 1880 (the Spectator's review: about two and a half years). Assumed.
+- Spot-read 1 (p0004–p0250, Opus subagent): 9 fixes — printer's errors Cauton (contents), beaven; Ameer-i-Kabyr read under a blot; “nas” (damaged h) typed as meant; ditto marks „ in the list of illustrations; the invocation on p0116 a blockquote; two run-on paragraphs after verse ([[cont]]); keep_hyphens Persian-tiled, covert-shooting, women-servants.
 - Author: “F. D. Bridges” as on the title page; her full name not found.
 
 ## Runs
