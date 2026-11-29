@@ -4,10 +4,16 @@ IA: cu31924023561933 (Cornell University Library, Kirtas scan, 300 ppi; 442 leav
 Eligibility: re-checked 2026-11-29: pg_catalog.csv nothing; web search: a scan PDF (Tamil Digital Library) and the IA scan only; no reading text, no reprint (queue row).
 
 ## Status
-Stage reached: (a) scan fetched, page images made; Drive upload and scan check running (subagents).
-Next step: page map from the scan check; then the Opus draft.
+Stage reached: (a) done; Opus draft of leaves 6–435 running (`ocr_claude.py --model opus --prompt prompts/transcribe.md --images $B/pages --out $W/draft --workers 6 --pages 6-435`; resumable).
+Next step: fallback for refused pages, 〓 check, normalize, Sonnet corrections pass.
 
 ## Page map
+p0000 front cover · p0001 bookplate · p0002 barcode slip · p0003 Cornell digitization notice · p0004–p0005 blank · p0006 half-title · p0007 its verso (printer's imprint) · p0008–p0009 blank (the frontispiece world map “The World, on Mercator's Projection” belongs here: absent in this and every IA scan) · p0010 title · p0011 verso (epigraph from Goldsmith) · p0012–p0013 Preface (v–vi, June 1871) · p0014–p0019 Contents (vii–xii; list of maps on p0019) · p0020 = p. 1 (half-title repeated above Chapter I) · last text page p0435 = p. 408 (colophon) · p0436–p0440 blank · p0441 back cover. No index, appendix, advertisements, errata.
+Offsets (leaf − page): p0020–p0161 19; p0164–p0251 21; p0254–p0273 23; p0276–p0349 25; p0352–p0435 27.
+Chapters (leaf): I 20, II 43, III 53, IV 62, V 71, VI 83, VII 92, VIII 101, IX 114, X 123, XI 133, XII 148, XIII 161, XIV 181, XV 193, XVI 209, XVII 220, XVIII 236, XIX 251, XX 262, XXI 276, XXII 286, XXIII 299, XXIV 308, XXV 324, XXVI 339, XXVII 349, XXVIII 364, XXIX 377, XXX 395, XXXI 412, XXXII 427.
+Maps (blank versos after each): p0162 Part of Japan, from a Native Map (folding, opened, a crease); p0252 California; p0274 The Yo-semité Valley (sideways); p0350 The Provinces of the Rio de la Plata (sideways; a smudge over a few labels).
+Type: chapter title, section heading in capitals, small-type epigraph (verse, Latin); opening words in small capitals, no drop capitals; numbered footnotes (p0231, p0239, p0309, p0326, p0333 …); short verse (p0037, p0103, p0432); sub-heading “Notes on Recent Events in Buenos Ayres” p0372. Romanizations (Yedo, Tocaido, Fusi-yama) as printed.
+Scan check: all 12 sheets, the four maps and several leaves at full size, text-block margins measured on all body leaves (no lost outer edge) (Opus subagent, 2026-11-29); half-title, title page and Chapter I opened by the session: good.
 
 ## Decisions
 
