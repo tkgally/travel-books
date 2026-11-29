@@ -3082,6 +3082,51 @@
    "note": "Library of Congress scan, 336 leaves; pp. 7–311 with no gaps, ending END. No illustrations. A young American (later a Boston minister) in 1817: Edinburgh, Loch Katrine, Lorn and the Highlands, Edinburgh to Dublin by the Lake District, Ireland, Melrose, Dryburgh (a guest of the Earl of Buchan). Letter-journal form, dated stages, inns and people.",
    "order": 300,
    "rejected": "2026-11-29: scan check — leaves p0091–p0102 (printed pp. 73–84) are a gathering of another book bound in by mistake (running heads “Memoir on the Antiquity of the United States”, “Miseries of Human Life”); the book’s own pp. 73–84 are missing, and this is the only IA copy. Take up again if another scan appears. Scan cached in Drive (folder leaves-from-journal-bigelow)."
+  },
+  {
+   "ia": "wanderingsinwild00powe",
+   "slug": "wanderings-wild-country-powell",
+   "title": "Wanderings in a Wild Country; or, Three Years amongst the Cannibals of New Britain",
+   "author": "Wilfred Powell",
+   "year": 1883,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, & Rivington",
+   "images": 352,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: HathiTrust and IA page images only; Wikisource title search: nothing; Faded Page (web search): nothing; Darwin Online title search: nothing; exact-sentence web search (p. 84): nothing. Reprints: Outlook Verlag 2024 and HardPress 2013, both print on demand. Rejected before queuing on 2026-11-20 only under the old rule 5 (illustrator J. Medland unidentified), moved from `rejected` on 2026-11-29 (rule 5 replaced 2026-11-26). NOT checked: WorldCat, Distributed Proofreaders in progress, Wikisource author search (rate-limited).",
+   "note": "University of Pittsburgh scan, 500 ppi, jp2, 352 leaves. Frontispiece, folding map (leaf 19), plates facing pp. 53, 178, 211, 220; list of illustrations 37 items, mostly woodcuts in the text, and the 'Sketch survey' map. 9 chapters (pp. 1–246), then an appendix of notes on New Ireland and New Britain and a vocabulary (pp. 247–~290). Sydney by the Louisiades to Blanche Bay; life at Kininigunun and inland; George Brown's punitive expedition of 1878 (ch. VI); a cruise of the north coast to Willaumez Island, where his vessel is wrecked and looted. Follow the folios through at the scan check.",
+   "order": 301
+  },
+  {
+   "ia": "campingamongcan01johngoog",
+   "slug": "camping-among-cannibals-st-johnston",
+   "title": "Camping among Cannibals",
+   "author": "Alfred St. Johnston",
+   "year": 1883,
+   "place": "London",
+   "publisher": "Macmillan and Co.",
+   "images": 343,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: HathiTrust page images only; Wikisource title search: nothing; Faded Page (web search): nothing; Darwin Online: nothing; exact-sentence web search (p. 159): nothing. Reprints: Creative Media Partners 2018, Kessinger, print on demand. NOT checked: WorldCat, Distributed Proofreaders in progress.",
+   "note": "Oxford copy, Google scan: bilevel tif zip, 343 leaves (no jp2: check that prep_pages.py reads it). Fallbacks: in.ernet.dli.2015.49070 (1886 Colonial Library issue, 600 ppi jp2, some smudged pages) and campingamongcan02johngoog. No illustrations; vi + 327 pp., 13 chapters. Diary-letters: by trading schooner to Tongatabu, Haapai and Vavau, then Samoa (Apia, a war camp at Faleula), then five chapters on Fiji, cruising the Viti Levu coast by cutter. Check the Google scan for missing pages.",
+   "order": 302
+  },
+  {
+   "ia": "fromsaranactomar00stevuoft",
+   "slug": "saranac-to-marquesas-stevenson",
+   "title": "From Saranac to the Marquesas and Beyond: Being Letters Written by Mrs. M. I. Stevenson during 1887–88, to Her Sister, Jane Whyte Balfour",
+   "author": "Mrs. M. I. Stevenson [Margaret Isabella Stevenson]; edited by Marie Clothilde Balfour",
+   "year": 1903,
+   "place": "London",
+   "publisher": "Methuen & Co.",
+   "images": 404,
+   "status": "queued",
+   "checked": "2026-11-29",
+   "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: IA and HathiTrust page images only; Wikisource phrase search: nothing; Faded Page (web search): nothing; Darwin Online: nothing; exact-sentence web search (p. 195): nothing. Raw HathiTrust OCR at distantreader.org (does not count). Reprints: Creative Media Partners/Legare Street 2023, print on demand. NOT checked: WorldCat, Distributed Proofreaders in progress.",
+   "note": "Toronto scan, 400 ppi, jp2, 404 leaves (fallback fromsaranactomar00stevrich). 8 plates (portraits, Colinton manse). Introduction by G. W. Balfour (pp. ix–xvi). Part I, the winter at Saranac Lake (pp. 1–58); Part II, the cruise of the Casco (pp. 59–239): Nuku Hiva, the Tuamotus, Tahiti and Tautira, the voyage to Honolulu; conclusion pp. 240–258. The editor's endnotes (pp. 259–~310) are keyed by superscript numbers in the text (endnotes: `workflow.md` §Not yet solved, tried in Snioland), then an index and a Methuen catalogue.",
+   "order": 303
   }
  ],
  "rejected": [
@@ -3353,11 +3398,6 @@
   {
    "title": "Edwin Clark, A Visit to South America (1878); Newman, Thrones and Palaces of Babylon and Nineveh (1876)",
    "why": "not mainly travel narrative (vetting by subagents, 2026-11-20)",
-   "checked": "2026-11-20"
-  },
-  {
-   "title": "W. Powell, Wanderings in a Wild Country (1883)",
-   "why": "illustrator J. Medland unidentified: a reserve if he can be (vetting by subagents, 2026-11-20)",
    "checked": "2026-11-20"
   },
   {
