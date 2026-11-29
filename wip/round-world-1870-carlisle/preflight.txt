@@ -1,0 +1,121 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: summary has 1 words (30–220 expected)
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (3)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0019: alifornia ,, ,, 231'…
+            - p0019: he Yo-semité Valley ,, ,, 251'…
+            - p0019: es of the Rio de la Plata ,, ,, 325'…
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0025: …cs of the hard-|fought siege of… (hyphen removed; check) — the book hyphenates other “hard-” words: keep_hyphens?
+            - hyphen join at p0050: …riety of fruit-|trees and shrub… (hyphen removed; check)
+            - hyphen join at p0165: …mandarins down-|wards (or shall… (hyphen removed; check)
+            - hyphen join at p0185: …also, and well-|executed plans … (hyphen removed; check) — the book prints “well-executed” elsewhere: keep_hyphens?
+            - hyphen join at p0259: … be quite ‘non-|plussed,’ for h… (hyphen removed; check)
+            - hyphen join at p0265: … is the ground-|owl, who stands… (hyphen removed; check) — the book hyphenates other “ground-” words: keep_hyphens?
+            - hyphen join at p0285: …nce of seventy-|five miles over… (hyphen removed; check) — the book prints “seventy-five” elsewhere: keep_hyphens?
+            - hyphen join at p0290: …e little steam-|launch which ma… (hyphen removed; check) — the book hyphenates other “steam-” words: keep_hyphens?
+            - hyphen join at p0376: … it was accumu-|lating for itse… (hyphen removed; check)
+            - hyphen join at p0394: …ions and isola-|tions of the li… (hyphen removed; check)
+            - (and 16 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0291: page 263 after page 265 (p0290)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (35)] contents: entries of the printed contents with no matching heading
+            - p0014: 'Gibraltar—Malta—Alexandria—The Isthmus of Suez—The Red Sea—Aden—Point '
+            - p0014: 'First Impressions—The Midân—The Burning Ghât—The Bazaar—Hockey—The Bot'
+            - p0014: 'Indian Railways—Palkees—Indigo Planters—Indigo—Wild-fowl—The Ganges 34'
+            - p0014: 'The Doorga Khond—The Ghâts—The Pilgrims—The Well of Knowledge—The Mosq'
+            - p0014: 'The Cawnpore Intrenchment—The Boat Massacre—The Well—The Lucknow Resid'
+            - p0015: 'The Agra Fort—The Taj-Akbar’s Tomb—Futtehpoor Sikri—Sheik Selim’s Tomb'
+            - p0015: 'The Chandnee Chowk—The Fort—The Dewans—The Jumna Musjid—The Khootab—Hu'
+            - p0015: 'Dâk Horses—Dâk Discomforts—Deyra Doon—Up from the Plains—Mussoorie—Hil'
+            - p0015: 'The Bay of Bengal—Penang—Singapore—Chinese Gardens—The China Sea 95'
+            - p0015: 'First Sight of China—Hongkong—A Chinese Dinner—A Chinese Theatre—Macao'
+            - p0015: 'View from the River—Canton Boats—Pawnbrokers—A Canton Market—Buddhist '
+            - p0015: 'Up the Coast—Shanghae—Its Climate—Chinhae—Chinese Ice-houses—Ningpo—Pa'
+            - p0016: 'Importance of the River—Chinkeang—Nankin—Porcelain Pagoda—Ming Tombs—W'
+            - p0016: 'Nagasaki Harbour—The Town—The Streets—The Shops—Sinto Temples—Tea-drin'
+            - p0016: 'Kobé—Arima—Foliage in Japan—Tea-houses—Hot Springs—Basket-work—The Moo'
+            - p0016: 'Yokohama and the Neighbourhood.'
+            - p0016: 'Kobé to Yokohama—O-o-Sima—Yokohama—Fires and Earthquakes—Climate—Curio'
+            - p0016: 'The Tocaido—Cangos and Norimons—Yaconins and Couriers—Sinagawa—Yedo—It'
+            - p0016: 'Preparations for Travelling—A Silk Village—Meyonachi—Koyias—Oyama—Odaw'
+            - p0017: 'The Voyage—Chinese Passengers—The Farallones—San Francisco—The City—It'
+            - p0017: 'The San Joaquin Valley—Californian Corn-growing—Californian Heat—Gold-'
+            - p0017: 'The Sierra Nevada—The Sentinel Dome—The Glacier Rock—Inspiration Point'
+            - p0017: 'tahoe lake, the napa valley, and san josé.'
+            - p0017: 'The Pacific Railroad—Donner Lake—Tahoe—Sacramento—The Napa Valley—Cali'
+            - p0017: 'The Voyage, as it is, and as it was—The Coast—Manzanilla—Acapulco—Pana'
+            - p0017: 'panama to valparaiso.'
+            - p0017: 'Payta—A Dry and Thirsty Land—Callao—Lima—Its poor appearance—The Oroya'
+            - p0018: 'Valparaiso—Its Earthquakes—Its Climate—Chilian Horses and Chilian Ride'
+            - p0018: 'Down the Coast—Off Cape Pillar—The Entrance to the Strait—Glaciers and'
+            - p0018: 'Monte Video—Its State of Siege—The opposing Armies—Effect of the War o'
+            - p0018: 'Its approaches by Water—Its Houses, Streets and Inhabitants—A Saladero'
+            - p0018: 'A model Estancia—A Locust Plague—Merlo—Chivilcoy—The Bragado—Horse-rac'
+            - p0019: 'The Parana de las Palmas—Rosario—The Central Argentine Railway—A Dead '
+            - p0019: 'The Bay—The City—The Negroes—Botafogo—Tijuca—Chinese View—Ray’s View—U'
+            - p0019: 'St. Paul’s Rocks—St. Vincent—Teneriffe—Lisbon—Finisterre—The Bay of Bi'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (6)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0010, p0012, p0013, p0015, p0016, p0017…); à (p0127, p0142, p0195, p0407); ā (p0247)
+            - chile: chile (p0018); chilé (p0331)
+            - dak: dak (p0097); dâk (p0015, p0090, p0102, p0107, p0110)
+            - kobe: kobé (p0016, p0189, p0193, p0194, p0195, p0197…); kôbé (p0192)
+            - me: me (p0038, p0242); mé (p0239, p0244)
+            - taj: taj (p0015); tâj (p0086, p0087, p0088)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0327: “aud” in …out, aud filled with a great vari…
+[look (18)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0030: “searing” — “swearing” is common (61; a letter dropped or transposed?)
+            - p0043: “suprised” — “surprised” is common (656; a letter dropped or transposed?)
+            - p0049: “progres” — “progress” is common (946; a letter dropped or transposed?)
+            - p0050: “lnxurious” — “luxurious” is common (199)
+            - p0126: “tallo” — “tallow” is common (42; a letter dropped or transposed?)
+            - p0136: “regulary” — “regularly” is common (212; a letter dropped or transposed?)
+            - p0175: “neglcct” — “neglect” is common (140)
+            - p0178: “brighest” — “brightest” is common (92; a letter dropped or transposed?)
+            - p0184: “runing” — “running” is common (1482; a letter dropped or transposed?)
+            - p0200: “aristocratie” — “aristocratic” is common (70)
+            - p0244: “prings” — “springs” is common (505; a letter dropped or transposed?)
+            - p0306: “conflagation” — “conflagration” is common (41; a letter dropped or transposed?)
+            - p0320: “chaiu” — “chain” is common (509)
+            - p0327: “aud” — “and” is common (341454)
+            - p0329: “statu” — “statue” is common (311; a letter dropped or transposed?)
+            - p0341: “huger” — “hunger” is common (163; a letter dropped or transposed?)
+            - p0396: “easing” — “ceasing” is common (57; a letter dropped or transposed?)
+            - p0413: “siu” — “sin” is common (201)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0125: “chow chow” in …one China boy, he makee chow chow, chop cho…
+            - p0125: “chop chop” in …boy, he makee chow chow, chop chop.’ You wil…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: round-world-1870-carlisle v1 — 5 to fix, 0 waived; to look at: hyphen-joins 11, folios 1, contents 35, accents 6, misprints 1, rare-forms 18, doubled-words 2 — tools@5eb984d3 2026-11-29

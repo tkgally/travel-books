@@ -1,0 +1,84 @@
+{
+ "id": "round-world-1870-carlisle",
+ "version": 1,
+ "date": "2026-11-29",
+ "title": "Round the World in 1870",
+ "subtitle": "An Account of a Brief Tour Made through India, China, Japan, California, and South America",
+ "short_title": "Round the World in 1870",
+ "authors": [
+  {
+   "name": "A. D. Carlisle",
+   "sort": "Carlisle, A. D."
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry S. King & Co.",
+ "year": 1872,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "cu31924023561933",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-29",
+   "note": "First publication."
+  }
+ ],
+ "regions": [
+  "India",
+  "China",
+  "Japan",
+  "United States",
+  "Argentina",
+  "Uruguay",
+  "Brazil"
+ ],
+ "period": "1869–71",
+ "subjects": [],
+ "summary": "TBD",
+ "omitted_from_reading": "The half-title, the printed contents, the list of maps, and the book’s title printed above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the copy at Cornell University Library (Internet Archive: cu31924023561933).",
+  "The list of maps names a frontispiece, “The World, on Mercator’s Projection”. It is missing from this copy and from every other scan on the Internet Archive."
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0012",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0020",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "keep_hyphens": [
+  "p0025",
+  "p0050",
+  "p0185",
+  "p0259",
+  "p0265",
+  "p0285",
+  "p0290"
+ ]
+}
