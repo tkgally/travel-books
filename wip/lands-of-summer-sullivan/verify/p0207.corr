@@ -1,0 +1,5 @@
+{"find": "By night, aglow with", "replace": "By night, aglow with"}
+
+Looking closer, the image reads "aglow", so that entry is not needed. Final list:
+
+{"find": "NONE", "replace": "NONE"}
