@@ -13,6 +13,7 @@ Pictures in the text: p0022, 29, 36, 37, 43, 83, 91, 92, 94, 95, 131, 132, 133, 
 Layout: running heads; chapter summaries in small type; footnotes; newspaper extracts in Ch. VI in small type with quotes at each line; text beside narrow pictures (p0239, p0245).
 
 ## Decisions
+- Crops (Opus subagent, 2026-11-29): 53 pictures, all --gray; sideways plates turned upright (--rotate 270: p0074, p0186 ×3, p0201, p0239, p0245, p0247 ×2); p0247 two views, two crops; captions and “Fig. N.” labels, p0091 “Front./Back.” and the p0200 key left as text. Cover from the front cover p0001 (title along the top). Captions to check on the scan: p0284 “TUR A LIM”, p0288 “AVE-NŬN”, p0287 “NEW BRITAIN A-LIMA”.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |

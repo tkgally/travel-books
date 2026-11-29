@@ -2764,10 +2764,11 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 471,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-28",
-   "eligibility": "JATSI 62. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found (HathiTrust, Canadiana: page images with OCR); Open Library's “1981” is the CIHM microfiche; Kessinger print-on-demand only; first-person dated journal 1878–81, Japan chs. XVII–XXI (about pp. 270–335, 16%).",
-   "note": "Text from the CIHM microfiche scan (Alberta copy of UBC's; 300 ppi grey, jp2; dark film borders); the 10 plates from the author's sketches and 8 woodcuts are better in the NYPL Google scan journalaladystr00dgoog (bilevel text, tif only): crop them there. A folding map at the end (NYPL leaf about 456) partly opened. Lively, witty journal; Greece, Egypt, India, Kashmir, Ladakh, Burma, Java, China, Japan (Nakasendo by kago), western America. Check the publisher on the title page."
+   "eligibility": "JATSI 62. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found (HathiTrust, Canadiana: page images with OCR); Open Library's “1981” is the CIHM microfiche; Kessinger print-on-demand only; first-person dated journal 1878–81, Japan chs. XVII–XXI (about pp. 270–335, 16%). 2026-11-29 (session, before starting): web search: Canadiana, UBC Open Collections and HathiTrust page images only; no text.",
+   "note": "Text from the CIHM microfiche scan (Alberta copy of UBC's; 300 ppi grey, jp2; dark film borders); the 10 plates from the author's sketches and 8 woodcuts are better in the NYPL Google scan journalaladystr00dgoog (bilevel text, tif only): crop them there. A folding map at the end (NYPL leaf about 456) partly opened. Lively, witty journal; Greece, Egypt, India, Kashmir, Ladakh, Burma, Java, China, Japan (Nakasendo by kago), western America. Check the publisher on the title page.",
+   "started": "2026-11-29"
   },
   {
    "order": 283,
