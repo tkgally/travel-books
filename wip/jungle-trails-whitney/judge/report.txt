@@ -1,0 +1,5 @@
+judge opus: 5 spots on 5 pages: {'draft': 4, 'verified': 1}; cost $0.22
+p0067 #1 [draft, sure: medium] draft 'WATERMEN more' | verified 'W<sc>atermen</sc> more' | judge reads 'WATERMEN more'
+p0095 #1 [draft, sure: high] draft 'THREE things' | verified 'T<sc>hree</sc> things' | judge reads 'THREE things'
+p0127 #1 [draft, sure: medium] draft 'WHEN we left' | verified 'W<sc>hen</sc> we left' | judge reads 'WHEN we left'
+p0157 #1 [draft, sure: medium] draft 'FOR two days' | verified 'F<sc>or</sc> two days' | judge reads 'FOR two days'
