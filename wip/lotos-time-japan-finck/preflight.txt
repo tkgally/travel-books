@@ -1,7 +1,6 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0139
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -15,16 +14,13 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0085: …lder, they dis-|card these, and… (hyphen removed; check)
             - hyphen join at p0124: …of topsy-turvi-|ness, and it be… (hyphen removed; check)
             - hyphen join at p0257: …ths being modi-|fied by certain… (hyphen removed; check)
-            - hyphen join at p0281: … Satow’s guide-|book, with appr… (hyphen removed; check)
-            - hyphen join at p0290: …hour to the Yu-|no-taki Cascade… (hyphen removed; check)
-            - hyphen join at p0304: …xample of self-|conscious awkwa… (hyphen removed; check) — the book hyphenates other “self-” words: keep_hyphens?
             - hyphen join at p0341: …: “The unfortu-|nate truth is t… (hyphen removed; check)
             - hyphen join at p0365: …r a small frac-|tion of a cent … (hyphen removed; check)
-            - (and 29 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 30 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
@@ -53,9 +49,8 @@
             - scene: scene (p0023, p0049, p0106, p0108, p0139, p0140…); scène (p0323)
             - so: so (p0017, p0018, p0030, p0031, p0032, p0033…); sō (p0280)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0060: “direc” — “direct” is common (657; a letter dropped or transposed?)
-            - p0070: “carrie” — “carried” is common (3012; a letter dropped or transposed?)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0070: “carrie” — “carried” is common (3031; a letter dropped or transposed?)
             - p0348: “aging” — “raging” is common (116; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
@@ -70,4 +65,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: lotos-time-japan-finck v1 — 2 to fix, 2 waived; to look at: hyphen-joins 9, contents 4, accents 9, rare-forms 3, serial-commas 2, doubled-words 1 — tools@000dd456 2026-11-29
+preflight FAIL: lotos-time-japan-finck v1 — 1 to fix, 2 waived; to look at: hyphen-joins 6, contents 4, accents 9, rare-forms 2, serial-commas 2, doubled-words 1 — tools@51954b29 2026-11-30
