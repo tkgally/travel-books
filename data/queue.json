@@ -3461,6 +3461,36 @@
    "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; not on PG Australia; Wikisource: author page only, title unlinked; Faded Page: none; State Library of NSW and lex-books: page-image PDFs only; LibriVox audio only; exact-sentence search ('taken up in a table-cloth and shot out'): nothing; reprints print on demand only; Murray reissues of 1861 and 1864 are before 1914. NOT checked: NLA, AustLit, Open Library, SETIS (refused).",
    "note": "UC (Kofoid copy) scan, 500 ppi. BOUND WITH Drummond Hay's Western Barbary (already published from another scan): use only leaves 1 to about 181 (Haygarth pp. 1–162, ending 'THE END' and the printer's line); the second run of folios is the other book. Murray's Home and Colonial Library, about 170 pp., no plates, 14 chapters. Eight years on a cattle and sheep station in south-eastern New South Wales: bushrangers, overlanders, Aboriginal visitors, a ride over the Snowy River to Omeo; chs. V–VIII partly practical advice on stock.",
    "order": 321
+  },
+  {
+   "ia": "westindiapickles00talb",
+   "slug": "west-india-pickles-talboys",
+   "title": "West India Pickles: Diary of a Cruise through the West Indies in the Yacht Josephine",
+   "author": "W. P. Talboys",
+   "year": 1876,
+   "place": "New York",
+   "publisher": "G. W. Carleton & Co.",
+   "images": 226,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv (full file, pglaf mirror, to 2026-11-08); Online Books Page: HathiTrust page images only; Wikisource (web search) and Faded Page: none; exact-sentence search ('the crest of every wave was aflame'): nothing; reprints print on demand only. NOT checked: Open Library (down), WorldCat. Copyright 1875; the title page reads 1876 (check).",
+   "note": "University of California scan, 500 ppi, jp2; the Getty copy (gri_33125000414090) has no jp2. 209 pp., page numbers continuous; about 30 captioned cuts in the text, no list. Dated diary of a schooner-yacht cruise from New York, winter 1874–75: Puerto Rico, St Croix, St Thomas, Saba, Guadeloupe, Martinique, St Lucia, Barbados, Trinidad (the Pitch Lake), La Guaira and Caracas, Santiago de Cuba, Havana, home by Charleston. Light, humorous voice. Racial slurs in the text and one running head (p. 96). The contents prints San Domingo 152 before Caribbean Sea 153 (as printed).",
+   "order": 322
+  },
+  {
+   "ia": "lettersfromwesti00lloy",
+   "slug": "letters-from-the-west-indies-lloyd",
+   "title": "Letters from the West Indies, during a Visit in the Autumn of MDCCCXXXVI, and the Spring of MDCCCXXXVII",
+   "author": "William Lloyd, M.D.",
+   "year": 1839,
+   "place": "London",
+   "publisher": "Darton and Harvey",
+   "images": 306,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; Online Books Page: none; Wikisource (web search) and Faded Page: none; exact-sentence search (‘nature’s fisherman practises no cruelty’): nothing (one passage quoted at raceandregency.org); no Cambridge Library Collection, Negro Universities Press or Kraus reprint found. NOT checked: WorldCat, Open Library. Date 1838 or 1839 by the catalogues: read the title page.",
+   "note": "Library of Congress scan, 500 ppi, jp2 (167 MB); the Southampton copy has no jp2. 'Directions for placing plates': a folding map facing the title and 10 lithographs after the author's sketches (pp. 19, 28, 32, 46, 56, 68, 80, 136, 170, 184): count them at the scan check. Letters I–XVI and an appendix of verse, pp. 1–263, page numbers continuous. A Quaker physician who went with Sturge, Harvey and Scoble to see the apprenticeship system after emancipation: Barbados, Demerara and Berbice, St Thomas, St Croix and Jamaica. Footnotes, a small table (p. 122), Latin tags.",
+   "order": 323
   }
  ],
  "rejected": [
@@ -4595,6 +4625,26 @@
   {
    "title": "Breton, Excursions in New South Wales, Western Australia, and Van Diemen’s Land (1834)",
    "why": "a free text at Project Gutenberg Australia; Johnson Reprint (1970) and Elibron editions",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Bishop, The Pampas and Andes (1869)",
+   "why": "on Gutenberg (#69091)",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Candler, Brief Notices of Hayti (1842)",
+   "why": "reprinted in the Cambridge Library Collection, 2010",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "J. Dennis Harris, A Summer on the Borders of the Caribbean Sea (1860)",
+   "why": "reprinted in Bell, ed., Black Separatism and the Caribbean, 1860 (University of Michigan Press, 1970)",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Geiger, A Peep at Mexico (1874)",
+   "why": "a reserve, not queued: passed the checks (print-on-demand reprints only) but reads like a guidebook; 45 photographs and 4 maps (peepatmexiconarr00geig)",
    "checked": "2026-11-30"
   }
  ]
