@@ -1,0 +1,46 @@
+# tess_compare: 298 pages; 29 word items; 13 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0011: pitch 47 against the book's 63 (0.75): small type typed as body text?
+p0012: pitch 46 against the book's 63 (0.73): small type typed as body text?
+p0013: pitch 47 against the book's 63 (0.75): small type typed as body text?
+p0014: pitch 46 against the book's 63 (0.73): small type typed as body text?
+p0015: pitch 47 against the book's 63 (0.75): small type typed as body text?
+p0198: pitch 39 against the book's 63 (0.62): small type typed as body text?
+p0199: pitch 37 against the book's 63 (0.59): small type typed as body text?
+p0200: pitch 40 against the book's 63 (0.63): small type typed as body text?
+p0017: 6 lines set closer from y 809 (gap under 0.96 of the book's 63): small type typed as body text?
+p0122: 5 lines set closer from y 600 (gap under 0.96 of the book's 63): small type typed as body text?
+p0139: 5 lines set closer from y 608 (gap under 0.96 of the book's 63): small type typed as body text?
+p0248: 7 lines set closer from y 682 (gap under 0.96 of the book's 63): small type typed as body text?
+p0265: 6 lines set closer from y 606 (gap under 0.96 of the book's 63): small type typed as body text?
+## Words
+p0012: print?   file “accidents”, tesseract “cidents”
+p0012: print?   file “Depôt”, tesseract “Depét—”
+p0012: print?   file “Appearance”, tesseract “pearance”
+p0017: print?   file “Ceylon”, tesseract “CryLon”
+p0020: print?   file “even”, tesseract “eyen”
+p0030: print?   file “terra”, tesseract “¢erva”
+p0047: print?   file “craft”, tesseract “eraft”
+p0059: print?   file “havoc”, tesseract “havoe”
+p0068: print?   file “regarded”, tesseract “garded”
+p0077: print?   file “moved”, tesseract “moyed”
+p0084: print?   file “cry”, tesseract “ery”
+p0099: print?   file “most”, tesseract “mest”
+p0099: print?   file “depôt”, tesseract “depdt”
+p0100: print?   file “depôt”, tesseract “depdt”
+p0101: print?   file “depôt”, tesseract “depdt”
+p0101: print?   file “depôt”, tesseract “depdét”
+p0102: misread? file “dák”, tesseract “dak”
+p0116: print?   file “depôt”, tesseract “depét,”
+p0143: print?   file “lions”, tesseract “ions”
+p0147: print?   file “inculcated”, tesseract “inculeated”
+p0183: print?   file “society”, tesseract “seciety”
+p0202: print?   file “influx”, tesseract “infiux”
+p0207: print?   file “landscape”, tesseract “landseape.”
+p0210: print?   file “occasion”, tesseract “oceasion,”
+p0244: print?   file “over”, tesseract “oyer”
+p0263: print?   file “lucrative”, tesseract “luerative”
+p0267: print?   file “causes”, tesseract “eauses”
+p0274: print?   file “occur”, tesseract “oceur”
+p0284: print?   file “depôt”, tesseract “depdt”

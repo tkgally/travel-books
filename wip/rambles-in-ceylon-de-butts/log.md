@@ -24,10 +24,17 @@ word in capitals and small capitals, no drop initial. Head title “Rambles in C
 Scan check: all sheets and twelve leaves at full size, Opus subagent, 2026-11-30: good.
 
 ## Decisions
+- 23 straight apostrophes left by the drafts (Dawson's, Adam's …) curled by script.
+- Head title “Rambles in Ceylon.” above Chapter I: kind `front`. The Appendix's half-title (p0307) opens the division; the
+  repeated “Appendix.” head on p0309 removed. Contents: the printed contents' chapter summaries in full (`toc.subtitles: all`).
+- Ditto marks in the revenue table typed „ (p0311).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-30 | Opus | 312 | 19.98 | no refusals, no errors |
+| corrections | 2026-11-30 | Sonnet | 312 | 10.23 | 19 changes |
+| judge | 2026-11-30 | Opus | 9 spots | 0.31 | 5 draft, 4 verified; accents to the spot-read |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

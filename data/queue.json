@@ -3371,6 +3371,51 @@
    "checked": "2026-11-29",
    "eligibility": "JATSI 184. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Harvard copy, Google scan, the only one at IA, jp2 600 ppi greyscale, text sharp, half-tones usable on the pages seen; 669 leaves, pp. 1–624 and index. Rule 2 met: not in pg_catalog.csv; Online Books Page none; Wikisource none (site web search); exact-sentence web search no match. Rule 3 met: print-on-demand only (Creative Media Partners 2023). Rule 4 met: first-person letters of a 1902–04 tour with his wife. Not checked: WorldCat, Distributed Proofreaders, NDL/CiNii.",
    "note": "Google notice leaves at the front; stamp and handwriting on the title leaf. 49 chapters in two parts with summaries; 31 half-tones on 16 plate leaves, often bound away from their pages (placement from the scan). Scandata page numbers wrong around pp. 351–363 (OCR folios in order). Very long (624 pp.). A retired Iowa businessman's letters: Europe, Egypt, Palestine, Greece, Turkey, Siberia, two and a half months in Japan in 1903, China, India and Ceylon. Lively and humorous. Late among the new rows."
+  },
+  {
+   "ia": "westafricanislan00elli",
+   "slug": "west-african-islands-ellis",
+   "title": "West African Islands",
+   "author": "A. B. Ellis [Alfred Burdon Ellis]",
+   "year": 1885,
+   "place": "London",
+   "publisher": "Chapman and Hall",
+   "images": 404,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL (2026-11-13; pg_catalog.csv unavailable, Gutenberg down): Ellis has only The Land of Fetish and History of the First West India Regiment; Online Books Page: no listing (HathiTrust page images only); Wikisource author page lists the title with no text; exact-sentence web search ('Porto Grande, the principal port of St. Vincent'): nothing; University of Ghana PDF scan and raw OCR at distantreader do not count; no reprint found. NOT checked: pg_catalog.csv, Open Library, WorldCat, Faded Page directly.",
+   "note": "UC Santa Barbara scan, 400 ppi, jp2. viii + 352 pp.; pp. 3–351 complete by IA's page map; publisher's advertisements at the end. No illustrations. Fifteen chapters on St Helena, Ascension, Fernando Po, the Isles de Los, St Vincent and San Antonio (Cape Verde), Gorée, Grand Canary, Teneriffe (the Peak) and Madeira, from visits on fifteen voyages in 1871–82: first-person scenes alternate with island history, in a dry, sardonic voice. Chapter headings of topics.",
+   "order": 316
+  },
+  {
+   "ia": "flightforlifeand00robe",
+   "slug": "flight-for-life-roberts",
+   "title": "A Flight for Life and an Inside View of Mongolia",
+   "author": "James Hudson Roberts",
+   "year": 1903,
+   "place": "Boston and Chicago",
+   "publisher": "The Pilgrim Press",
+   "images": 414,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL: no match (pg_catalog.csv unavailable); Online Books Page: no items; exact-sentence web search ('Gombo is a Mongol about thirty years old'): nothing; title + reprint search: nothing. NOT checked: pg_catalog.csv, Open Library, WorldCat, Wikisource directly (API rate-limited; web search only).",
+   "note": "Princeton Theological Seminary scan, 350 ppi, jp2. 401 pp., page map continuous from p. 8; a folding map (leaf 337, photographed whole) and the Appendixes half-title on unnumbered leaves after p. 331. No list of illustrations; one plate seen (leaf 5): count plates at the scan check. An American missionary's escape from the Boxers in 1900: from Kalgan with a caravan across the Gobi to Urga and Kiakhta, then by tarantass and the Siberian railway; plain day-by-day narrative. Chapters XIX–XXIII describe Mongol religion, language and history; appendices and a glossary; a Boxer placard in romanized Chinese at the start.",
+   "order": 317
+  },
+  {
+   "ia": "polargleamsaccou00peelrich",
+   "slug": "polar-gleams-peel",
+   "title": "Polar Gleams: An Account of a Voyage on the Yacht ‘Blencathra’",
+   "author": "Helen Peel",
+   "year": 1894,
+   "place": "London",
+   "publisher": "Edward Arnold",
+   "images": 312,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL: no match (pg_catalog.csv unavailable); Online Books Page: archive.org scans only; no Wikisource or Faded Page text (web search); exact-sentence search ('the odour of the Samoyede is peculiar to himself'): nothing; reprints print on demand only (British Library Historical Print Editions 2011, Trieste 2018). NOT checked: pg_catalog.csv, Open Library, WorldCat.",
+   "note": "UC scan (London first edition), 500 ppi, jp2; fallback Toronto copy of the Chicago McClurg issue (polargleamsaccou00peeluoft). xvii + 211 pp.; 18 illustrations listed (16 plates, 2 maps): check every plate at the scan check. An 1893 voyage by Norway, Vaygach and the Kara Sea to the Yenisei mouth (Samoyed camps, convict labour), then Archangel; Chapter X is Captain Wiggins’s overland journey home across Siberia. Preface by Lord Dufferin; Chapter XII (by Jackson) and the appendices by other hands.",
+   "order": 318
   }
  ],
  "rejected": [
@@ -4466,6 +4511,41 @@
    "title": "Hindlip, Sport and Travel: Abyssinia and British East Africa (1906)",
    "why": "about 480 images, half sport; too long",
    "checked": "2026-11-29"
+  },
+  {
+   "title": "Cumberland, Sport on the Pamirs and Turkistan Steppes (1895)",
+   "why": "a seller lists a facsimile hardback said not to be print on demand: probably a real reprint",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Matthews, Thirty Years in Madagascar (1904)",
+   "why": "a mission history; on Gutenberg (#70113)",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Bartram, Recollections of Seven Years’ Residence at the Mauritius (1830)",
+   "why": "only a Google bilevel scan, no jp2",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "S. P. Oliver, Madagascar and the Malagasy (1866)",
+   "why": "a folio of coloured plates",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Gowing, Five Thousand Miles in a Sledge (1889)",
+   "why": "only Google and DLI scans",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Mrs J. C. Lee, Across Siberia Alone",
+   "why": "the library scan's imprint is 1914",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Keller, Madagascar, Mauritius and the Other East-African Islands",
+   "why": "a translation",
+   "checked": "2026-11-30"
   }
  ]
 }

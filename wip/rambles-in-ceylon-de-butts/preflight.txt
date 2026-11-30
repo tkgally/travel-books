@@ -1,0 +1,71 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0311:  minor receipts'…
+            - p0311:  arrears of revenue of form'…
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0025: …erested in con-|templating the … (hyphen removed; check)
+            - hyphen join at p0038: …enjoy the cool-|ness of the mor… (hyphen removed; check)
+            - hyphen join at p0043: …A few pleasure-|boats, skimming… (hyphen removed; check)
+            - hyphen join at p0055: … who are repre-|sented either i… (hyphen removed; check)
+            - hyphen join at p0079: …, in the south-|eastern distric… (hyphen removed; check) — the book prints “south-eastern” elsewhere: keep_hyphens?
+            - hyphen join at p0178: …ath-like still-|ness seems to r… (hyphen removed; check)
+            - hyphen join at p0249: …ents were igno-|miniously expel… (hyphen removed; check)
+            - hyphen join at p0304: …nquins and ton-|johns, which ar… (hyphen removed; check)
+            - (and 32 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0016: 'APPENDIX Page 293'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0246: verse continued from p0245: stanzas before [7] | here [5] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0012, p0013, p0017, p0018, p0019…); à (p0268)
+            - dak: dák (p0102); dâk (p0124)
+            - regime: regime (p0278); régime (p0292)
+            - wanse: wanse (p0150, p0257); wansé (p0157, p0158)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0316: “aud” in …re thoroughly practical, aud the notes upon climate a…
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0303: “trival” — “trivial” is common (62; a letter dropped or transposed?)
+            - p0316: “aud” — “and” is common (415091)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …an officer of the British army, served in Ceylon from March 1836 to the end of 1840 and wrote this account o…
+            - book.json summary: …oad into the Kandian provinces, Kandy and its temples, Buddhis…
+            - book.json summary: …ble of the costs of an estate), the pass of Rambodde and the Caffre soldiers,…
+            - book.json summary: … and the ascent of Adam’s Peak, with anecdotes of army life and of hunting. The last…
+            - book.json summary: …es of the heights of mountains, latitudes and longitudes, and the …
+            - book.json summary: …ains, latitudes and longitudes, and the colony’s revenue and expenditure.…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: rambles-in-ceylon-de-butts v1 — 3 to fix, 0 waived; to look at: hyphen-joins 9, contents 1, verse-joins 1, accents 4, misprints 1, rare-forms 2, serial-commas 6 — tools@d2353f67 2026-11-30
