@@ -1,0 +1,111 @@
+{
+ "id": "jungle-trails-whitney",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "Jungle Trails and Jungle People",
+ "subtitle": "Travel, Adventure and Observation in the Far East",
+ "short_title": "Jungle Trails and Jungle People",
+ "authors": [
+  {
+   "name": "Caspar Whitney",
+   "sort": "Whitney, Caspar",
+   "born": 1862,
+   "died": 1929
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1905,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "jungletrailsjung00whitrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "Thailand",
+  "Malaysia",
+  "Indonesia",
+  "India"
+ ],
+ "period": "before 1905",
+ "summary": "Caspar Whitney, an American writer on sport who edited the magazine Outing, describes hunting journeys in Siam, the Malay Peninsula, Sumatra, and India. In Siam he watches the king’s elephant round-up at the old capital, travels the canals of Bangkok and the country beyond by house-boat, and hunts with Karens. In the Malay states he visits the Sakai, the forest people of the interior, and hunts rhinoceros and seladang (wild cattle) with Malay trackers; in Sumatra he follows elephant with the hunter Jin Abu; and the last chapter is on tiger hunting in India. Much of the book is about the people who went with him, their villages, and their ways. The book does not give the years of the journeys. It has thirty-seven photographs and drawings.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0252",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. In the Eye of Day: The Lost Seladang of Noa Anak"
+  },
+  {
+   "at": "p0397",
+   "kind": "advertisements"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "tissue guard over the frontispiece (verso); not transcribed"
+  }
+ ],
+ "omitted_from_reading": "The half-title, the book’s title printed above Chapter I, the printed contents and list of illustrations, and the publisher’s list of books at the end are in the JSON only.",
+ "notes_on_text": [
+  "The small-type second line of the caption of “At the Head Waters” (facing p. 268) is cut off at the foot of the scan; the list of illustrations gives it as “Disembarking from our dugout and setting out for the interior.”",
+  "The numbered keys printed under three plates of drawings (deer, wild pigs, wild cattle) are given in the captions."
+ ],
+ "keep_hyphens": [
+  "p0111",
+  "p0309"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-30",
+  "pages": 6,
+  "recall": "29/29",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
