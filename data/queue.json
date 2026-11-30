@@ -3416,6 +3416,51 @@
    "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL: no match (pg_catalog.csv unavailable); Online Books Page: archive.org scans only; no Wikisource or Faded Page text (web search); exact-sentence search ('the odour of the Samoyede is peculiar to himself'): nothing; reprints print on demand only (British Library Historical Print Editions 2011, Trieste 2018). NOT checked: pg_catalog.csv, Open Library, WorldCat.",
    "note": "UC scan (London first edition), 500 ppi, jp2; fallback Toronto copy of the Chicago McClurg issue (polargleamsaccou00peeluoft). xvii + 211 pp.; 18 illustrations listed (16 plates, 2 maps): check every plate at the scan check. An 1893 voyage by Norway, Vaygach and the Kara Sea to the Yenisei mouth (Samoyed camps, convict labour), then Archangel; Chapter X is Captain Wiggins’s overland journey home across Siberia. Preface by Lord Dufferin; Chapter XII (by Jackson) and the appendices by other hands.",
    "order": 318
+  },
+  {
+   "ia": "incidentsofcolle00dent",
+   "slug": "collectors-rambles-denton",
+   "title": "Incidents of a Collector’s Rambles in Australia, New Zealand, and New Guinea",
+   "author": "Sherman F. Denton",
+   "year": 1889,
+   "place": "Boston",
+   "publisher": "Lee and Shepard",
+   "images": 298,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv (full file, from the pglaf mirror); not on PG Australia; Wikisource, Faded Page: none; Online Books Page: HathiTrust page images only; raw OCR only at distantreader.org and BHL; exact-sentence searches ('They called father Mr. Dennis', 'Narinuma'): nothing; reprints print on demand only. NOT checked: ENZB (403), WorldCat. Listed among the rejected on 2026-11-20 as 'not fully vetted; possible later': now vetted.",
+   "note": "Boston Public Library scan (2024), 360 ppi, jp2; page numbers run 3–272 with no gaps. About 60 pen drawings by the author, many in the text, some full-page (some captions turned); no list of illustrations. 12 chapters. A young American naturalist travels with his father and brother collecting birds and insects: by emigrant train to San Francisco, New Zealand, Victoria and Queensland (1881–82), then Port Moresby and the Astrolabe Range in New Guinea, living in Papuan villages; ends with the father's death. Plain, lively narrative with dialogue.",
+   "order": 319
+  },
+  {
+   "ia": "southernworldjou00youniala",
+   "slug": "southern-world-young",
+   "title": "The Southern World: Journal of a Deputation from the Wesleyan Conference to Australia and Polynesia, Including Notices of a Visit to the Gold-Fields",
+   "author": "Rev. Robert Young",
+   "year": 1855,
+   "place": "London",
+   "publisher": "Hamilton, Adams, and Co.",
+   "images": 480,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; not on PG Australia; Online Books Page, Wikisource, Faded Page: none; NZETC: none found by web search; raw HathiTrust OCR at distantreader.org only; exact-sentence searches ('the Mrs. Hemans of Tonga', 'the poetic hair-dresser'): nothing; reprints: Forgotten Books print on demand only. This is the 'Third Thousand' of 1855 (first edition 1854, the same text per AustLit). NOT checked: ENZB (403), WorldCat.",
+   "note": "University of California scan, 400 ppi, jp2; pp. 5–455 continuous; notes A–L at the end; Google scans of 1854 and 1855 as fallbacks (southernworldjo01youngoog, southernworldjo00youngoog). Look for a frontispiece in the first leaves. 19 chapters; statistical tables in chs. V–VI and the notes. A Wesleyan minister's journal of an 18-month journey (1853–54): Lisbon, the Cape, Swan River, Adelaide, Melbourne, Sydney, the gold-fields, Auckland, Tonga, Vava'u and Fiji, home by Ceylon, Suez and Cairo. Strongly missionary in outlook, full of things seen and people met.",
+   "order": 320
+  },
+  {
+   "ia": "recollectionsofb00haygrich",
+   "slug": "bush-life-australia-haygarth",
+   "title": "Recollections of Bush Life in Australia, during a Residence of Eight Years in the Interior",
+   "author": "Henry William Haygarth",
+   "year": 1848,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 368,
+   "status": "queued",
+   "checked": "2026-11-30",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; not on PG Australia; Wikisource: author page only, title unlinked; Faded Page: none; State Library of NSW and lex-books: page-image PDFs only; LibriVox audio only; exact-sentence search ('taken up in a table-cloth and shot out'): nothing; reprints print on demand only; Murray reissues of 1861 and 1864 are before 1914. NOT checked: NLA, AustLit, Open Library, SETIS (refused).",
+   "note": "UC (Kofoid copy) scan, 500 ppi. BOUND WITH Drummond Hay's Western Barbary (already published from another scan): use only leaves 1 to about 181 (Haygarth pp. 1–162, ending 'THE END' and the printer's line); the second run of folios is the other book. Murray's Home and Colonial Library, about 170 pp., no plates, 14 chapters. Eight years on a cattle and sheep station in south-eastern New South Wales: bushrangers, overlanders, Aboriginal visitors, a ride over the Snowy River to Omeo; chs. V–VIII partly practical advice on stock.",
+   "order": 321
   }
  ],
  "rejected": [
@@ -4545,6 +4590,11 @@
   {
    "title": "Keller, Madagascar, Mauritius and the Other East-African Islands",
    "why": "a translation",
+   "checked": "2026-11-30"
+  },
+  {
+   "title": "Breton, Excursions in New South Wales, Western Australia, and Van Diemen’s Land (1834)",
+   "why": "a free text at Project Gutenberg Australia; Johnson Reprint (1970) and Elibron editions",
    "checked": "2026-11-30"
   }
  ]
