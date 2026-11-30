@@ -1,0 +1,100 @@
+{
+ "id": "circuit-of-globe-mclean",
+ "version": 1,
+ "date": "2026-11-30",
+ "collection": "jatsi",
+ "title": "A Circuit of the Globe",
+ "subtitle": "A Series of Letters of Travel across the American Continent, through the Hawaiian Republic, Japan, China, the Straits Settlements, Burma, India, Ceylon, Australia, Egypt, Palestine, Syria, Turkey, Greece, Italy, Switzerland, Germany, Scandinavia, France and England",
+ "short_title": "A Circuit of the Globe",
+ "authors": [
+  {
+   "name": "A. McLean",
+   "sort": "McLean, A."
+  }
+ ],
+ "place": "St. Louis",
+ "publisher": "Christian Publishing Company",
+ "year": 1897,
+ "edition_statement": "First edition",
+ "regions": [
+  "United States",
+  "Hawaii",
+  "Japan",
+  "China",
+  "Singapore",
+  "Myanmar",
+  "India",
+  "Sri Lanka",
+  "Australia",
+  "Egypt",
+  "Palestine",
+  "Lebanon",
+  "Syria",
+  "Turkey",
+  "Greece",
+  "Italy",
+  "Switzerland",
+  "Germany",
+  "Denmark",
+  "Norway",
+  "France",
+  "United Kingdom"
+ ],
+ "period": "1895–96",
+ "subjects": [
+  "Christian missions",
+  "Disciples of Christ",
+  "Voyages around the world"
+ ],
+ "summary": "A. McLean, corresponding secretary of the Foreign Christian Missionary Society of the Disciples of Christ, set out in July 1895 on a tour of about a year to the society’s missions and others. These 62 letters follow him across the American continent to Honolulu, then to Japan (Tokyo, Nikko, and the north as far as Akita), China (Shanghai and Nankin), Singapore, Burma, India, and Ceylon, to Australia (Melbourne, Adelaide, and Sydney), and home by Egypt, Palestine, Syria, Constantinople, Greece, Rome, Switzerland, Germany, Scandinavia, Paris, and London. Much of the book is about mission work, its schools, hospitals, orphanages, and preaching, and the missionaries he met, with descriptions of the places and people on the way. It has an introduction by J. H. Garrison and 56 plates, many of them portraits of missionaries.",
+ "source": {
+  "ia_identifier": "circuitofglobese00mcle",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   513
+  ]
+ },
+ "omitted_from_reading": "The list of illustrations (an index of subjects), the printed contents, the head title above Chapter I, and the index are in the JSON only.",
+ "notes_on_text": [
+  "A plate with two photographs is shown as one picture, with its captions joined; numbered portraits keep their printed key in the caption."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0499",
+   "kind": "index"
+  }
+ ],
+ "waivers": []
+}
