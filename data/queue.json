@@ -2710,11 +2710,13 @@
    "place": "New York",
    "publisher": "Charles Scribner's Sons",
    "images": 410,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-28",
    "eligibility": "Vetted 2026-11-28 (Opus subagent). pg_catalog.csv (complete): only his Musk-Ox, Bison, Sheep and Goat (#48694). Online Books Page: HathiTrust page images only. Wikisource: a Book Review Digest mention only. Reprints: print-on-demand (Legare Street 2021; paperbacks 2015 and 2010, the 2010 publisher not identified). Exact sentence not found. Not checked: WorldCat, Faded Page, DP, the publisher of ISBN 9780857926678. Re-checked 2026-11-30 (session, before starting): web search found HathiTrust and Cornell Southeast Asia Visions page images and print-on-demand reprints (Legare Street 2021, a 2015 paperback); ISBN 9780857926678 not found in any listing. No reading edition.",
    "note": "UC Berkeley scan, 500 ppi. 309 pp., 11 chapters; frontispiece and 36 photographs on about 31 plate leaves (some carry two): check every plate on the scan. Captions have a second line in small type. An American sporting writer's travel and hunting: the king's elephant kraal at Ayutthaya, Bangkok's klongs, Karens, the Sakai, Kelantan, Trengganu and Pahang, Sumatra with the hunter Jin Abu, a tiger chapter.",
-   "started": "2026-11-30"
+   "started": "2026-11-30",
+   "version": 1,
+   "published": "2026-11-30"
   },
   {
    "order": 280,

@@ -1,0 +1,10 @@
+{"find": "direction, and, dashing", "replace": "direction, and, dashing"}
+{"find": "Zem-Zem", "replace": "Zem-Zem"}
+
+Wait — I should output only the needed corrections. The one real difference is "Atlantic, as their limit in that direction, and, dashing", where the draft lacks "and,".
+
+{"find": "that direction, and, dashing", "replace": "that direction, and, dashing"}
+
+Correction: the draft reads "in that direction, and, dashing their", which matches the image. There are no differences.
+
+NONE
