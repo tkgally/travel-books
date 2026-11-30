@@ -4,7 +4,7 @@ IA: circuitofglobese00mcle (Princeton Theological Seminary; 514 leaves, 350 ppi)
 Eligibility: JATSI 125; vetted 2026-11-29 (queue row): all four rules met.
 
 ## Status
-Stage reached: (a) scan checked, Drive cache done, Opus draft running (leaves 8, 11–506).  Next: Sonnet pass, review, judge.
+Stage reached: (b) pages made, structure done, preflight run; spot-read (Opus subagent) running.  Next: settle it, audit, rendered look, publish.
 
 ## Page map
 p0000 colour card (hidden) · p0001 cover (title readable: picture = cover) · p0002–p0007 endpapers, blanks, inscription ·
@@ -29,10 +29,19 @@ Scan check: all sheets and a dozen leaves at full size, an edge check over all l
 contact-sheet labels are off by a leaf in places: go by the files.)
 
 ## Decisions
+- Plates (Opus subagents): each plate leaf one picture, captions and keys typed, not cropped; a plate with two photographs
+  whose captions are printed between them is cropped as two pictures stacked in one image (18 plates); sideways plates turned
+  upright (picture printed lower on the leaf comes out on the left). Each plate page: one `[[image:]]`, one `[[caption]]`
+  with the printed captions and key joined in printed order (33 pages merged by script; p0434's duplicated Leo XIII fixed;
+  p0382's title joined to its key).
+- Chapter headings as printed (“I.” with the title as `[[subtitle]]`); the head title above Chapter I is kind `front`.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-30 | Opus | 497 | 35.48 | no refusals, no errors |
+| corrections | 2026-11-30 | Sonnet | 497 | 16.83 | 20 changes |
+| judge | 2026-11-30 | Opus | 17 spots | 0.61 | 5 draft, 8 verified, plate pages by hand |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

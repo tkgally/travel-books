@@ -96,5 +96,9 @@
    "kind": "index"
   }
  ],
- "waivers": []
+ "waivers": [],
+ "keep_hyphens": [
+  "p0224",
+  "p0398"
+ ]
 }
