@@ -84,8 +84,12 @@
    "why": "a second shot of pp. 74–75 (the same as p0114–p0115); not transcribed"
   }
  ],
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title, the list of the author’s other books, the printed contents, the list of illustrations, and the index are in the JSON only.",
+ "notes_on_text": [
+  "The two short pieces of music printed in the text (pp. 87 and 185) are given as pictures.",
+  "Printed pages 74–75 were photographed twice in the scan; the second photographs are not used.",
+  "Two pages (printed pp. 11 and 16) were first read by machine OCR (Tesseract) and corrected by a model against the scan, because the model would not transcribe them directly; they then went through the same checks as the other pages."
+ ],
  "toc": {
   "subtitles": "all"
  },
