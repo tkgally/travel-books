@@ -1,7 +1,0 @@
-{"find": "“Wherein of antres", "replace": "“ Wherein of antres"}
-
-Wait, spacing after an opening quote is closed up under the rules, so that replacement is wrong. The correct output is:
-
-{"find": "<verse>\n“Wherein", "replace": "<verse>\n“Wherein"}
-
-NONE

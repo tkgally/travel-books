@@ -1,7 +1,0 @@
-Draft has "densely"; the image reads "densely" too. Everything else matches.
-
-{"find": "[[cont]]is densely", "replace": "is densely"}
-
-Wait — I need to check the first line properly: the page begins "is densely populated", which is a continuation, so `[[cont]]` stays.
-
-NONE

@@ -1,9 +1,0 @@
-judge opus: 9 spots on 7 pages: {'draft': 5, 'verified': 4}; cost $0.31
-p0011 #1 [draft, sure: high] draft '[[page ?]]' | verified '[[page viii]]' | judge reads '[[page ?]]'
-p0022 #1 [draft, sure: medium] draft 'Srēē' | verified 'Sreē' | judge reads 'Srēē'
-p0103 #1 [draft, sure: medium] draft '<i>vice versâ.</i>' | verified '<i>vice versá.</i>' | judge reads '<i>vice versâ.</i>'
-p0194 #1 [verified, sure: medium] draft 'i>ex cathedrâ</i>' | verified 'i>ex cathedrá</i>' | judge reads 'i>ex cathedrá</i>'
-p0225 #1 [verified, sure: medium] draft '<i>drunkay</i>' | verified '<i>drunkay,</i>' | judge reads '<i>drunkay,</i>'
-p0310 #1 [verified, sure: medium] draft '8° 33′ 0″' | verified '8° 33′ 0′' | judge reads '8° 33′ 0′'
-p0314 #1 [draft, sure: medium] draft '[[center]] OF' | verified '[[center]] <sc>of</sc>' | judge reads '[[center]] OF'
-p0314 #2 [draft, sure: medium] draft '[[center]] WITH' | verified '[[center]] <sc>with</sc>' | judge reads '[[center]] WITH'

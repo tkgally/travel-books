@@ -1,3 +1,0 @@
-Two differences: "Cutchivelly" is printed "Cutchivelly" (matches), and "wafted" matches. The text is "weathering", which matches. I found one real difference: the page begins with a paragraph indent rather than a continuation, as "attributed" is the first word. The scan shows no indent on that line, though, so the `[[cont]]` marker is correct.
-
-NONE
