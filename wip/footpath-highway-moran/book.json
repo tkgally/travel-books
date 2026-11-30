@@ -67,7 +67,8 @@
  "omitted_from_reading": "The running title above Chapter I, the printed contents, and the publisher’s catalogue at the end are in the JSON only.",
  "notes_on_text": [
   "The book has two title pages, an engraved one with a vignette and a printed one; both are given.",
-  "The last letters of “welcome” on p. 61 did not print; they are supplied."
+  "The last letters of “welcome” on p. 61 did not print; they are supplied.",
+  "A footnote on pp. 353–355, printed in eight paragraphs, is given as one paragraph."
  ],
  "toc": {
   "subtitles": "all"
@@ -87,5 +88,13 @@
    "match": "p0010",
    "why": "tissue guard over the frontispiece (verso); not transcribed"
   }
- ]
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-30",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }

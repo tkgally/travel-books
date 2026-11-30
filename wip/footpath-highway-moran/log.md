@@ -11,10 +11,20 @@ p0001 cover · p0002–p0007 bookplates, endpapers, IA leaf · p0008 frontispiec
 Plates: p0008 (frontispiece), p0011 (title vignette). Scan check: all 12 sheets looked at by an Opus subagent 2026-11-29, 17 leaves at full size; the session looked at p0008, p0011, p0013, p0025, p0403, p0405. Problems: none; spots touching words on p0106 (p. 94 "banqueting"), p0345, p0346 (p. 334 "inscription").
 
 ## Decisions
+- Title page division starts at the engraved title (p0011), so both title pages open the editions; the running title “The Footpath and Highway.” above Chapter I is a `front` division (left out).
+- Contents: the chapter headings with their own summaries (printed at each chapter, shorter than the contents' topic lists in places), `toc.subtitles: all`; “its” capitalized in headings.
+- Publisher's catalogue: `#` headings after the first made `##` so it stays one advertisements division.
+- p0073: “wel-” lost at the line end (type did not print): `w[[supplied el]]-`. p0430 (catalogue) a lost word end: `[[gap]]`.
+- Ditto marks in the catalogue (p0406) typed „.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-29 | opus | 431 | 31.24 | p0008, p0011–p0440; none refused |
+| corrections | 2026-11-29 | sonnet | 431 | 14.83 | 28 changes; 1 not applied (p0286 comma: real, applied) |
+| judge | 2026-11-29 | opus | 13 spots | 0.55 | draft 9, verifier 4; on the scan the judge was wrong 3 times (p0253 “east”, line-end hyphens added on p0181, p0313) |
+| spot-reads | 2026-11-30 | opus subagents | 64 pages + 240 tess items + lists | — | 7 misprints marked; p0243 mottoes not a blockquote; 25 `[[cont]]` after verse |
+| audit | 2026-11-30 | opus | 6 | 0.35 | 30/30, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

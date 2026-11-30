@@ -4,25 +4,7 @@
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[FAIL (18)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0406: M. COGSWELL, D. D., “ “ Education Society.'…
-            - p0406: ev. HUBBARD WINSLOW, “ “ Bowdoin street, Dorchester'…
-            - p0406: HOS. DEWITT, D. D., “ Dutch Ref. “ “ “'…
-            - p0406: ev. J. M. M‘KREBS, “ Presbyterian “ “ “'…
-            - p0406: ev. J. S. SPENCER, “ “ “ Brooklyn.'…
-            - p0406: . HUMPHREY, D. D., “ Amherst College.'…
-            - p0406: . D. GRIFFIN, D. D., “ Williamstown College.'…
-            - p0406: . WHEELER, D. D., “ University of Vermont, at '…
-            - p0406: . M. MATTHEWS, D. D., “ New York City University.'…
-            - p0406: EORGE E. PIERCE, D. D., “ Western Reserve College, O'…
-            - p0406: ev. Dr. BROWN, “ Jefferson College, Penn.'…
-            - p0406: HOS. H. SKINNER, D. D., “ Sac. Rhet. “ “'…
-            - p0406: ev. RALPH EMERSON, “ Eccl. Hist. “ “'…
-            - p0406: OEL HAWES, D. D., “ Congregational Church, Har'…
-            - p0406: . S. S. BEAMAN, D. D., “ Presbyterian Church, Troy,'…
-            - p0406: ev. E. N. KIRK, “ “ “ Albany, N. Y.'…
-            - p0406: ev. ORIN FOWLER, “ “ “ “ Fall River.'…
-            - p0406: ev. S. M. NOEL, “ “ “ Frankfort, Ky.'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -32,22 +14,19 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0074: …[supplied el]]-|come, such as S… (hyphen removed; check)
             - hyphen join at p0128: …ortunes of vir-|tuous Clarissa … (hyphen removed; check)
             - hyphen join at p0177: …o roll and wal-|low together on… (hyphen removed; check)
-            - hyphen join at p0192: …ngainly, tower-|looking abomina… (hyphen removed; check) — the book hyphenates other “tower-” words: keep_hyphens?
-            - hyphen join at p0217: …t at the horse-|race near at ha… (hyphen removed; check) — the book prints “horse-race” elsewhere: keep_hyphens?
             - hyphen join at p0353: …rots on a dung-|hill!—the usual… (hyphen removed; check)
             - (and 32 joins giving a word the book prints whole elsewhere: not listed)
 [ look (1)] joins: page joins: missing [[cont]]
             - p0205: no [[cont]] but the page before ends …' of him who rests below:—' and this one starts 'the body of'
 [ look (1)] folios: printed page numbers that break the sequence
             - p0405: page 1 after page 391 (p0403)
-[ FAIL (2)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0009: no page file
-            - p0010: no page file
-[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0243: closing ” with no opening “: 'Health and plenty be within this house.”'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [ look (9)] contents: entries of the printed contents with no matching heading
             - p0021: 'Liverpool—The ship’s fate 41'
@@ -69,35 +48,31 @@
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0011, p0013, p0015, p0017, p0018, p0019…); à (p0253)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (15)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[look (12)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0043: “somethin” — “something” is common (2540; a letter dropped or transposed?)
             - p0043: “hould” — “should” is common (8503; a letter dropped or transposed?)
             - p0045: “impregnate” — “impregnated” is common (53; a letter dropped or transposed?)
             - p0069: “clift” — “cliff” is common (452)
-            - p0086: “surpasss” — “surpasses” is common (42; a letter dropped or transposed?)
             - p0090: “craped” — “cramped” is common (67; a letter dropped or transposed?)
             - p0150: “enclos” — “enclose” is common (65; a letter dropped or transposed?)
             - p0150: “curst” — “crust” is common (95; a letter dropped or transposed?)
             - p0158: “canno” — “cannot” is common (3015; a letter dropped or transposed?)
             - p0176: “lauding” — “landing” is common (823)
-            - p0186: “betwen” — “between” is common (6688; a letter dropped or transposed?)
-            - p0216: “struetures” — “structures” is common (191)
             - p0236: “sears” — “scars” is common (45)
             - p0268: “minsters” — “ministers” is common (213; a letter dropped or transposed?)
-            - p0433: “anthor” — “author” is common (508)
+            - p0439: “anthor” — “author” is common (508)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-            - book.json summary: … trained to a mechanical trade, crossed to Britain by sailing ship in 1851 and spent about a year t…
-            - book.json summary: …, Manchester, Sheffield, Leeds, and Birmingham and their workshops and …
+            - book.json summary: …effield, Leeds, and Birmingham, with their workshops and working people; Lond…
             - book.json summary: …ke country, Glasgow, Edinburgh, and the country of Burns and Scott; Wales; and th…
+            - book.json notes_on_text: …The book has two title pages, an engraved one with a vignette and a printed one; both …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0366: “he he” in …strian’s’ assertion that he he did so woul…
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0406: “for For” in …ary of Am. Board of Com. for For. Missions.…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: footpath-highway-moran v1 — 21 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, folios 1, contents 9, accents 1, rare-forms 15, serial-commas 3, doubled-words 2 — tools@000dd456 2026-11-29
+preflight FAIL: footpath-highway-moran v1 — 1 to fix, 2 waived; to look at: hyphen-joins 5, joins 1, folios 1, quote-balance 1, contents 9, accents 1, rare-forms 12, serial-commas 3, doubled-words 1 — tools@8cb464b3 2026-11-30
