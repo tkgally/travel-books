@@ -3147,11 +3147,12 @@
    "place": "London",
    "publisher": "Methuen & Co.",
    "images": 404,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: IA and HathiTrust page images only; Wikisource phrase search: nothing; Faded Page (web search): nothing; Darwin Online: nothing; exact-sentence web search (p. 195): nothing. Raw HathiTrust OCR at distantreader.org (does not count). Reprints: Creative Media Partners/Legare Street 2023, print on demand. NOT checked: WorldCat, Distributed Proofreaders in progress.",
    "note": "Toronto scan, 400 ppi, jp2, 404 leaves (fallback fromsaranactomar00stevrich). 8 plates (portraits, Colinton manse). Introduction by G. W. Balfour (pp. ix–xvi). Part I, the winter at Saranac Lake (pp. 1–58); Part II, the cruise of the Casco (pp. 59–239): Nuku Hiva, the Tuamotus, Tahiti and Tautira, the voyage to Honolulu; conclusion pp. 240–258. The editor's endnotes (pp. 259–~310) are keyed by superscript numbers in the text (endnotes: `workflow.md` §Not yet solved, tried in Snioland), then an index and a Methuen catalogue.",
-   "order": 303
+   "order": 303,
+   "started": "2026-11-30"
   },
   {
    "ia": "newridetokhiva00jeff",
