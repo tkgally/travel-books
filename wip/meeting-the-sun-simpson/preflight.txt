@@ -1,18 +1,7 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (9)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[caption]] not after an image, kept as a centred line: p0055 'Columns at the End of the Appian Way, Br'
-            - [[caption]] not after an image, kept as a centred line: p0234 "Midnight Procession—The Bride's Tablet, "
-            - [[caption]] not after an image, kept as a centred line: p0283 'The House of Nails.'
-            - [[caption]] not after an image, kept as a centred line: p0287 'A God out of Repair.'
-            - [[caption]] not after an image, kept as a centred line: p0374 'The Peking Gazette.'
-            - [[cont]] with nothing to continue, treated as a new block: p0387
-            - [[cont]] not at the top of a page, dropped: p0387
-            - [[caption]] not after an image, kept as a centred line: p0502 'Medicine Flag, Found in the Lava Beds.'
-            - [[caption]] not after an image, kept as a centred line: p0521 '“Main Stake” Modoc Indian Woman.'
-[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON captions: delete …ondonNews.Heliotype.[FromtheIllustratedLondonNews.Heliotype.]→[]Girls'School,Peking.…
-            - pages→JSON captions: insert …,theBride'sTrousseau[]→[.Heliotype.FromtheIllustratedLondonNews].LakeMenzaleh,SuezCa…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
@@ -38,30 +27,16 @@
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0374: closing ” with no opening “: 'The Peking Gazette. less than ten years. After a period some'
-            - p0378: closing ” with no opening “: 'The request is granted.”'
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [ look (1)] contents: entries of the printed contents with no matching heading
             - p0014: 'XI.—Hongkong 99'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-[look (11)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
-            - p0037: after the caption: '[[right]] <i>From the</i> I<sc>llustrated</sc> L<sc>ondon</s'
-            - p0066: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News</sc>.'
-            - p0071: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News</sc>.'
-            - p0146: after the caption: '[[right]] <i>From the</i> I<sc>llustrated</sc> L<sc>ondon</s'
-            - p0229: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News</sc>.'
-            - p0259: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News.</sc>'
-            - p0408: after the caption: '[[right]] <i>From the</i> I<sc>llustrated</sc> L<sc>ondon</s'
-            - p0420: after the caption: '[[right]] <i>From the</i> I<sc>llustrated</sc> L<sc>ondon</s'
-            - p0498: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News</sc>.'
-            - p0511: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News</sc>.'
-            - p0516: after the caption: '[[right]] <i>From the</i> <sc>Illustrated London News</sc>.'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-            - p0387: verse continued from p0386: stanzas before [] | here [5, 5, 5] (a stanza ending at the page foot needs no [[cont]])
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - hotel: hotel (p0031, p0053, p0068, p0118, p0137, p0526…); hôtel (p0031)
@@ -73,19 +48,19 @@
             - via: via (p0179); viâ (p0023, p0028, p0033, p0061, p0106)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0018: “bothe” — “bother” is common (46; a letter dropped or transposed?)
-            - p0018: “aftre” — “after” is common (13399; a letter dropped or transposed?)
+            - p0018: “bothe” — “bother” is common (48; a letter dropped or transposed?)
+            - p0018: “aftre” — “after” is common (13504; a letter dropped or transposed?)
             - p0018: “summe” — “summer” is common (1799; a letter dropped or transposed?)
             - p0019: “hathe” — “bathe” is common (164)
-            - p0185: “tou” — “ton” is common (123)
+            - p0185: “tou” — “ton” is common (124)
             - p0205: “hunch” — “bunch” is common (185)
             - p0303: “knele” — “kneel” is common (80; a letter dropped or transposed?)
-            - p0303: “brede” — “breed” is common (216; a letter dropped or transposed?)
-            - p0317: “qnestion” — “question” is common (1474)
-            - p0326: “indicting” — “indicating” is common (104; a letter dropped or transposed?)
-            - p0422: “performanee” — “performance” is common (534)
-            - p0545: “materia” — “material” is common (722; a letter dropped or transposed?)
-            - p0545: “medica” — “medical” is common (285; a letter dropped or transposed?)
+            - p0303: “brede” — “breed” is common (218; a letter dropped or transposed?)
+            - p0326: “indicting” — “indicating” is common (105; a letter dropped or transposed?)
+            - p0405: “pocke” — “pocket” is common (400; a letter dropped or transposed?)
+            - p0405: “dic” — “die” is common (645)
+            - p0545: “materia” — “material” is common (727; a letter dropped or transposed?)
+            - p0545: “medica” — “medical” is common (288; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: … the Mont Cenis tunnel, Venice, and Brindisi to Alexandria and through the Suez Can…
@@ -94,13 +69,9 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (4)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0155: “Hong Hong” in …rigin of the race. From Hong Hong it is cus…
-            - p0254: “I I” in …ng-ti is kept. H Gate. I I Wall separat…
-            - p0254: “N N” in …r. M Gate-formed Hall. N N Houses for k…
-            - p0254: “U U” in …T Tunnel below roadway. U U Grove of Cyp…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: meeting-the-sun-simpson v1 — 12 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 2, contents 1, caption-tail 11, verse-joins 1, accents 7, rare-forms 13, serial-commas 3, doubled-words 4 — tools@7b0b04d6 2026-11-30
+preflight FAIL: meeting-the-sun-simpson v1 — 1 to fix, 0 waived; to look at: hyphen-joins 9, contents 1, accents 7, rare-forms 13, serial-commas 3 — tools@8ad22b62 2026-11-30
