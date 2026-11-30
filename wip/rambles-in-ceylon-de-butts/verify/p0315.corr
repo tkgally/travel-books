@@ -1,0 +1,6 @@
+{"find": "3<i>s.</i> 6<i>d., by William H. Allen & Co.,</i> 7, <i>Leadenhall", "replace": "3s. 6d., by William H. Allen & Co.,</i> <i>7, Leadenhall"}
+{"find": "<i>is published, price</i> 3s.", "replace": "<i>is published, price 3s."}
+
+Wait — the second correction conflicts with the first. Use this single correction instead:
+
+{"find": "<i>is published, price</i> 3<i>s.</i> 6<i>d., by William H. Allen & Co.,</i> 7, <i>Leadenhall Street;", "replace": "<i>is published, price 3s. 6d., by William H. Allen & Co., 7, Leadenhall Street;"}

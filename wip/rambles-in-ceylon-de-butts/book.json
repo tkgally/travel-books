@@ -17,19 +17,19 @@
  "regions": [
   "Sri Lanka"
  ],
- "period": "1836–39",
+ "period": "1836–40",
  "subjects": [
   "Ceylon",
   "Elephant hunting",
   "Coffee planting",
   "Adam’s Peak"
  ],
- "summary": "",
+ "summary": "Lieutenant De Butts, an officer of the British army, served in Ceylon from March 1836 to the end of 1840 and wrote this account of the island soon after he left it. He describes Colombo and Trincomalee, elephant shooting, Point de Galle, the road into the Kandian provinces, Kandy and its temples, Buddhism, the hill station of Newera Ellia, coffee planting (with a table of the costs of an estate), the pass of Rambodde and the Caffre soldiers, the Horton Plains, and the ascent of Adam’s Peak, with anecdotes of army life and of hunting. The last two chapters give a summary of the island’s history and an account of its government, and an appendix gives tables of the heights of mountains, latitudes and longitudes, and the colony’s revenue and expenditure.",
  "source": {
   "ia_identifier": "ramblesinceylon00deburich",
   "contributor": "University of California Libraries"
  },
- "omitted_from_reading": "",
+ "omitted_from_reading": "The half-title, the head title above Chapter I, the printed contents (whose chapter summaries are in the contents of this edition), and the publisher’s advertisements are in the JSON only.",
  "notes_on_text": [],
  "history": [
   {
@@ -38,6 +38,41 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
- "waivers": []
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0307",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0313",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "waivers": [],
+ "toc": {
+  "subtitles": "all"
+ }
 }

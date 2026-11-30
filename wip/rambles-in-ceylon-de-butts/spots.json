@@ -1,0 +1,97 @@
+{
+ "p0011": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page viii]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page viii]]",
+   "context": "[[page ?]] ⏎ # Contents. ⏎  ⏎ [[center]] Chapter I. ⏎  ⏎ Ancient name of Ceylon—"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Srēē",
+   "replace": "Sreē",
+   "draft": "Srēē",
+   "verified": "Sreē",
+   "context": "res inflicted with the sanction of law. But the ferocity of Srēē Wikremē Rajah Singha, who was the reigning monarch in 1815,"
+  }
+ ],
+ "p0103": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>vice versâ.</i>",
+   "replace": "<i>vice versá.</i>",
+   "draft": "<i>vice versâ.</i>",
+   "verified": "<i>vice versá.</i>",
+   "context": "[[page 87]] ⏎ [[cont]]trip from Galle to Colombo, and <i>vice versâ.</i> The whole extent of the Galle road runs parallel to, and ne"
+  }
+ ],
+ "p0194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>ex cathedrâ</i>",
+   "replace": "<i>ex cathedrá</i>",
+   "draft": "i>ex cathedrâ</i>",
+   "verified": "i>ex cathedrá</i>",
+   "context": "[[page 178]] ⏎ [[cont]]climate of Pusilava may be pronounced, <i>ex cathedrâ</i>, to be the most salubrious and delightful within the tropic"
+  }
+ ],
+ "p0225": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>drunkay</i>",
+   "replace": "<i>drunkay,</i>",
+   "draft": "<i>drunkay</i>",
+   "verified": "<i>drunkay,</i>",
+   "context": "’ If I get sleepy, ‘To the guard-room.’ When I get a little <i>drunkay</i>, ‘Take him to the guard-house.’” ⏎  ⏎ After passing this Caffre"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "<i>drunkay,</i>,",
+   "replace": "<i>drunkay,</i>",
+   "draft": "drunkay,</i>,",
+   "verified": "drunkay,</i>",
+   "context": "’ If I get sleepy, ‘To the guard-room.’ When I get a little <i>drunkay,</i>, ‘Take him to the guard-house.’” ⏎  ⏎ After passing this Caffre "
+  }
+ ],
+ "p0310": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "8° 33′ 0″",
+   "replace": "8° 33′ 0′",
+   "draft": "8° 33′ 0″",
+   "verified": "8° 33′ 0′",
+   "context": "oint Pedro | 9° 49′ 0″ | 80° 24′ | Norie. | ⏎ | Trincomalee | 8° 33′ 0″ | 81° 24′ | | ⏎  ⏎ [[break]] ⏎  ⏎ ## Statement of Revenue for the Y"
+  }
+ ],
+ "p0314": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] OF",
+   "replace": "[[center]] <sc>of</sc>",
+   "draft": "[[center]] OF",
+   "verified": "[[center]] <sc>of</sc>",
+   "context": "r]] SECOND EDITION. ⏎  ⏎ [[center]] SCENES AND CHARACTERISTICS ⏎  ⏎ [[center]] OF ⏎  ⏎ [[center]] HINDOSTAN, ⏎  ⏎ [[center]] WITH ⏎  ⏎ [[center]] SKETCHE"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[center]] WITH",
+   "replace": "[[center]] <sc>with</sc>",
+   "draft": "[[center]] WITH",
+   "verified": "[[center]] <sc>with</sc>",
+   "context": "ACTERISTICS ⏎  ⏎ [[center]] <sc>of</sc> ⏎  ⏎ [[center]] HINDOSTAN, ⏎  ⏎ [[center]] WITH ⏎  ⏎ [[center]] SKETCHES OF ANGLO-INDIAN SOCIETY. ⏎  ⏎ [[center]] B"
+  }
+ ]
+}
