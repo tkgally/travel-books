@@ -22,9 +22,14 @@
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
- "regions": [],
- "period": "",
- "summary": "",
+ "regions": [
+  "Thailand",
+  "Malaysia",
+  "Indonesia",
+  "India"
+ ],
+ "period": "before 1905",
+ "summary": "Caspar Whitney, an American writer on sport and editor of the magazine Outing, describes hunting journeys in Siam, the Malay Peninsula, Sumatra, and India. In Siam he watches the king’s elephant round-up at the old capital, travels the canals of Bangkok and the country beyond by house-boat, and hunts with Karens. In the Malay states he visits the Sakai, the forest people of the interior, and hunts rhinoceros and seladang (wild cattle) with Malay trackers; in Sumatra he follows elephant with the hunter Jin Abu; and the last chapter is on tiger hunting in India. Much of the book is about the people who went with him, their villages, and their ways. The book does not give the years of the journeys. It has thirty-seven photographs and drawings.",
  "history": [
   {
    "version": 1,
@@ -34,17 +39,47 @@
  ],
  "frontispiece": "p0008-1",
  "divisions": [
-  {"at": "p0005", "kind": "front"},
-  {"at": "p0011", "kind": "titlepage", "title": "Title Page"},
-  {"at": "p0013", "kind": "dedication"},
-  {"at": "p0015", "kind": "preface"},
-  {"at": "p0019", "kind": "contents"},
-  {"at": "p0021", "kind": "illustrations"},
-  {"at": "p0397", "kind": "advertisements"}
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0397",
+   "kind": "advertisements"
+  }
  ],
  "waivers": [
-  {"check": "leaves", "match": "p0009", "why": "tissue guard over the frontispiece; not transcribed"},
-  {"check": "leaves", "match": "p0010", "why": "tissue guard over the frontispiece (verso); not transcribed"}
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "tissue guard over the frontispiece (verso); not transcribed"
+  }
  ],
  "omitted_from_reading": "",
  "notes_on_text": []
