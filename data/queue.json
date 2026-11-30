@@ -2309,10 +2309,12 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Low, and Searle",
    "images": 172,
-   "status": "queued",
+   "status": "rejected",
    "checked": "2026-11-26",
-   "eligibility": "Vetted 2026-11-26 (Opus subagent). pg_catalog.csv: none. Online Books Page: none. Wikisource: none. Web search of a sentence and of title + reprint: Forgotten Books print-on-demand only; the session's own search found nothing at NZETC. NOT CHECKED: Early New Zealand Books (Auckland), which offers readable texts, refused scripted access (403): check it before starting. 2026-11-27: Early New Zealand Books (enzb.auckland.ac.nz) still not checked: the site answered 403 to the session; a web search found no ENZB page for the book. Settle before starting.",
-   "note": "University of California scan, 400 ppi, 172 leaves, about 124 pp.; a map (may be folded) and 14 autotype photographs of the Pink and White Terraces, Rotomahana and Ohinemutu, taken before the eruption of 1886. An Oxford graduate rides in 1872 from the Hot Lakes to Taupo and Napier, then lives in the bush at Hokianga and Kaipara."
+   "eligibility": "Vetted 2026-11-26 (Opus subagent). pg_catalog.csv: none. Online Books Page: none. Wikisource: none. Web search of a sentence and of title + reprint: Forgotten Books print-on-demand only; the session's own search found nothing at NZETC. NOT CHECKED: Early New Zealand Books (Auckland), which offers readable texts, refused scripted access (403): check it before starting. 2026-11-27: Early New Zealand Books (enzb.auckland.ac.nz) still not checked: the site answered 403 to the session; a web search found no ENZB page for the book. Settle before starting. 2026-11-30 (Opus subagent, extended web search): Early New Zealand Books has the full text as a reading edition, by chapter, with EPUB and PDF downloads (enzb.auckland.ac.nz/document/?wid=2402; wid=2405 'Part 1, p 3-22'); the site still answers 403 to scripted fetches, so completeness not opened. Rejected: a free digital reading edition exists (selection rule 2).",
+   "note": "University of California scan, 400 ppi, 172 leaves, about 124 pp.; a map (may be folded) and 14 autotype photographs of the Pink and White Terraces, Rotomahana and Ohinemutu, taken before the eruption of 1886. An Oxford graduate rides in 1872 from the Hot Lakes to Taupo and Napier, then lives in the bush at Hokianga and Kaipara.",
+   "rejected": "2026-11-30",
+   "reason": "A free reading edition exists: the full text, by chapter with EPUB and PDF downloads, at Early New Zealand Books (enzb.auckland.ac.nz, wid=2402). Found by an Opus subagent 2026-11-30."
   },
   {
    "order": 200,
@@ -2607,7 +2609,7 @@
    "images": 324,
    "status": "queued",
    "checked": "2026-11-28",
-   "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg catalogue (complete): nothing. Online Books Page: no items. Wikisource search: nothing. Open Library: the 1841 edition and a 2023 print-on-demand copy only; other print-on-demand copies; no Asian Educational Services or other real reprint found. Scan PDFs only at Tamil Digital Library and IA (in.ernet.dli.2015.23104); raw HathiTrust OCR on distantreader.org. Web search of an exact sentence: no text online. NOT checked: WorldCat; Sri Lankan reprint publishers. 2026-11-28 (session, before starting): a web search for reprints listed a Taylor & Francis page, ISBN 9781138605060, which could not be identified (403; no catalogue answer): settle that it is not an edition of this book before starting.",
+   "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg catalogue (complete): nothing. Online Books Page: no items. Wikisource search: nothing. Open Library: the 1841 edition and a 2023 print-on-demand copy only; other print-on-demand copies; no Asian Educational Services or other real reprint found. Scan PDFs only at Tamil Digital Library and IA (in.ernet.dli.2015.23104); raw HathiTrust OCR on distantreader.org. Web search of an exact sentence: no text online. NOT checked: WorldCat; Sri Lankan reprint publishers. 2026-11-28 (session, before starting): a web search for reprints listed a Taylor & Francis page, ISBN 9781138605060, which could not be identified (403; no catalogue answer): settle that it is not an edition of this book before starting. 2026-11-30 (Opus subagent): ISBN 9781138605060 is Lord Holden's 'Ceylon' (1939; Routledge Revivals 2019; openlibrary.org/isbn/9781138605060.json), not this book. No AES, Routledge or other real reprint found; modern copies print on demand only (9781019869840, 9781241077754). Settled: eligible.",
    "note": "University of California scan, 500 ppi; clean OCR. No plates seen. 14 chapters with contents headnotes (pp. 1–292) and an appendix; a few footnotes. Written after the author's service in Ceylon, 1836–39: Colombo, Trincomalee and elephant shooting, Galle, the pearl fishery, Kandy, the Veddahs, coffee planting, Newera Ellia, Horton Plains, Adam's Peak and Anuradhapura. Chapters XIII–XIV are on history, trade and government. More description than personal narrative, with anecdotes and dry humour."
   },
   {
@@ -3147,11 +3149,12 @@
    "place": "London",
    "publisher": "Methuen & Co.",
    "images": 404,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: IA and HathiTrust page images only; Wikisource phrase search: nothing; Faded Page (web search): nothing; Darwin Online: nothing; exact-sentence web search (p. 195): nothing. Raw HathiTrust OCR at distantreader.org (does not count). Reprints: Creative Media Partners/Legare Street 2023, print on demand. NOT checked: WorldCat, Distributed Proofreaders in progress.",
    "note": "Toronto scan, 400 ppi, jp2, 404 leaves (fallback fromsaranactomar00stevrich). 8 plates (portraits, Colinton manse). Introduction by G. W. Balfour (pp. ix–xvi). Part I, the winter at Saranac Lake (pp. 1–58); Part II, the cruise of the Casco (pp. 59–239): Nuku Hiva, the Tuamotus, Tahiti and Tautira, the voyage to Honolulu; conclusion pp. 240–258. The editor's endnotes (pp. 259–~310) are keyed by superscript numbers in the text (endnotes: `workflow.md` §Not yet solved, tried in Snioland), then an index and a Methuen catalogue.",
-   "order": 303
+   "order": 303,
+   "started": "2026-11-30"
   },
   {
    "ia": "newridetokhiva00jeff",
