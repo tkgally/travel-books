@@ -74,6 +74,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A page whose two readings differ in length by more than 5% needs a look (`review.py`): crop it before `pages/` is made. *Vacation Days* p0058: the Sonnet pass dropped two lines after a picture, the judge sided with it, and only the rendered look caught it (2026-11-22). Before publishing, compare each page's length in `draft/` and `pages/` by script.
 - `review.py`'s "not applied" corrections are unjudged and can be real: a dropped word (*Gentle Jehu* p0089 “are”) and a
   misread word (*Nile* p0206 “outang”). Crop every one.
+- A judge spot that adds a hyphen at a line end (“sign-” | “setting forth”) is read with the next line: the verifier and the judge took a speck for a hyphen twice in *The Footpath and Highway* (2026-11-30), which would have joined two words.
 - More reasoning effort is not better OCR; text-only clean-up without the image is not worth doing [p2e].
 - Take the bibliographic facts from the title page, not from IA's record.
 - Start the model runs first and do page-map work while they run — but only after the scan check has come back (a missing or damaged page found after the draft wastes it).

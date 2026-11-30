@@ -1,0 +1,99 @@
+{
+ "p0014": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>charles scribner’s sons</sc>",
+   "replace": "<sc>Charles scribner’s sons</sc>",
+   "draft": "<sc>charles scrib",
+   "verified": "<sc>Charles scrib",
+   "context": "ge ?]] ⏎  ⏎ [[center]] <sc>copyright, 1895, by</sc> ⏎  ⏎ [[center]] <sc>charles scribner’s sons</sc> ⏎  ⏎ [[center]] Norwood Press: ⏎  ⏎ [[center]] J. S. Cushing & Co.—"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Tōkyō at its Toilet",
+   "replace": "Tōkyo at its Toilet",
+   "draft": "Tōkyō at its Toil",
+   "verified": "Tōkyo at its Toil",
+   "context": "c> M<sc>orning till</sc> M<sc>idnight</sc> <pref>54</pref> ⏎  ⏎ Tōkyō at its Toilet—Dogs and Chickens—Fish Market—Dangerous Wells—Nap Time—A Fo"
+  }
+ ],
+ "p0086": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Tōkyō",
+   "replace": "Tōkyo",
+   "draft": "Tōkyō",
+   "verified": "Tōkyo",
+   "context": " paper lantern. ⏎  ⏎ You cannot spend an hour in the streets of Tōkyō without coming to the conclusion that the Japanese are inde"
+  }
+ ],
+ "p0256": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "scattering interminable",
+   "replace": "scattering, interminable",
+   "draft": "scattering interminabl",
+   "verified": "scattering, interminabl",
+   "context": "[[page 206]] ⏎  ⏎ The scattering interminable suburbs of Hakodate made me impatient; for to get back to t"
+  }
+ ],
+ "p0259": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "pealed slices",
+   "replace": "peeled slices",
+   "draft": "pealed slices",
+   "verified": "peeled slices",
+   "context": "bor. After we had had some tea, the girl brought in a dozen pealed slices of a kind of muskmelon. Mr. Yabi, still pale from seasickne"
+  }
+ ],
+ "p0315": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Tōkyō girls",
+   "replace": "Tōkyo girls",
+   "draft": "Tōkyō girls",
+   "verified": "Tōkyo girls",
+   "context": "id the general impression among his countrymen was that the Tōkyō girls are more lively, the Kyōto girls more gentle and pretty. Bu"
+  }
+ ],
+ "p0345": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "décolleté dresses",
+   "replace": "decolleté dresses",
+   "draft": "décolleté dres",
+   "verified": "decolleté dres",
+   "context": "Japanese the sight of our dazzling ballrooms, with girls in décolleté dresses, clasped in the arms of their partners, and whirling to the"
+  }
+ ],
+ "p0381": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in Tōkyō for months",
+   "replace": "in Tōkyo for months",
+   "draft": "in Tōkyō for months",
+   "verified": "in Tōkyo for months",
+   "context": "e <i>Tōkyō Times</i>, “have been members of college classes in Tōkyō for months before accident made their rank known to their foreign teac"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "of a Tōkyō or",
+   "replace": "of a Tōkyo or",
+   "draft": "of a Tōkyō or",
+   "verified": "of a Tōkyo or",
+   "context": ", have no place in the Japanese way of thinking. The alcove of a Tōkyō or Kyōto drawing-room holds one picture and one flower vase, w"
+  }
+ ]
+}
