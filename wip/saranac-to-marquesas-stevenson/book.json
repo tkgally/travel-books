@@ -33,7 +33,7 @@
   "Marquesas Islands",
   "Tahiti"
  ],
- "summary": "Margaret Isabella Stevenson, the widowed mother of Robert Louis Stevenson, went with her son and his family to America in August 1887, and in June 1888 sailed with them from San Francisco on the chartered yacht <i>Casco</i>. These are her letters to her sister, Jane Whyte Balfour, in Scotland. Part I gives extracts from the winter at Saranac Lake in the Adirondacks, with visits to New York, Newport, Boston, and Manasquan. Part II gives the journal-letters of the cruise in full: Nuku Hiva and Hiva Oa in the Marquesas, Fakarava in the Tuamotus, Papeete, and a long stay at Tautira on Tahiti, and then the voyage to Honolulu. She writes of the islanders and their chiefs, the missionaries, life on board, and her son’s health. The letters were edited by Marie Clothilde Balfour, with an introduction by George W. Balfour and 89 notes of the editor’s.",
+ "summary": "Margaret Isabella Stevenson, the widowed mother of Robert Louis Stevenson, went with her son and his family to America in August 1887, and in June 1888 sailed with them from San Francisco on the chartered yacht Casco. These are her letters to her sister, Jane Whyte Balfour, in Scotland. Part I gives extracts from the winter at Saranac Lake in the Adirondacks, with visits to New York, Newport, Boston, and Manasquan. Part II gives the journal-letters of the cruise in full: Nuku Hiva and Hiva Oa in the Marquesas, Fakarava in the Tuamotus, Papeete, and a long stay at Tautira on Tahiti, and then the voyage to Honolulu. She writes of the islanders and their chiefs, the missionaries, life on board, and her son’s health. The letters were edited by Marie Clothilde Balfour, with an introduction by George W. Balfour and 89 notes of the editor’s.",
  "source": {
   "ia_identifier": "fromsaranactomar00stevuoft",
   "contributor": "University of Toronto",
@@ -93,7 +93,8 @@
   },
   {
    "at": "p0299",
-   "kind": "notes"
+   "kind": "notes",
+   "split": true
   },
   {
    "at": "p0351",
@@ -166,7 +167,7 @@
   },
   {
    "at": "p0089",
-   "starts": "Yacht ‘Casco,’ San Francisco Bay",
+   "starts": "[The reference figures",
    "title": "From San Francisco to the Marquesas, June–July 1888"
   },
   {
@@ -218,6 +219,21 @@
    "at": "p0264",
    "starts": "November 28",
    "title": "Tautira, November–December 1888"
+  },
+  {
+   "at": "p0299",
+   "starts": "1. Pilot-birds",
+   "title": "Notes 1–30"
+  },
+  {
+   "at": "p0320",
+   "starts": "31. Stanislas",
+   "title": "Notes 31–60"
+  },
+  {
+   "at": "p0338",
+   "starts": "61. Change of Religion",
+   "title": "Notes 61–89"
   }
  ],
  "keep_hyphens": [
