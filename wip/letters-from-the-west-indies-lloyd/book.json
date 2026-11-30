@@ -1,0 +1,151 @@
+{
+ "id": "letters-from-the-west-indies-lloyd",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "Letters from the West Indies",
+ "subtitle": "During a Visit in the Autumn of MDCCCXXXVI, and the Spring of MDCCCXXXVII",
+ "short_title": "Letters from the West Indies",
+ "authors": [
+  {
+   "name": "William Lloyd, M.D.",
+   "sort": "Lloyd, William"
+  }
+ ],
+ "place": "London",
+ "publisher": "Darton and Harvey",
+ "year": 1839,
+ "edition_statement": "First edition (undated; 1839 by the Library of Congress)",
+ "regions": [
+  "Barbados",
+  "Guyana",
+  "US Virgin Islands",
+  "Jamaica",
+  "United States"
+ ],
+ "period": "1836–37",
+ "subjects": [
+  "Emancipation",
+  "Apprenticeship system",
+  "Quakers",
+  "British Guiana"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "lettersfromwesti00lloy",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   217,
+   218,
+   305
+  ]
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": null,
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0010",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter",
+   "toc_title": "Letter I. Embark at Falmouth—Extracts from Sea Journal—Arrival at Barbadoes."
+  },
+  {
+   "at": "p0022",
+   "kind": "chapter",
+   "toc_title": "Letter II. Remarks on Barbadoes—Visit to the House of Assembly and Gaol."
+  },
+  {
+   "at": "p0033",
+   "kind": "chapter",
+   "toc_title": "Letter III. Departure for Demerara—Arrival there."
+  },
+  {
+   "at": "p0050",
+   "kind": "chapter",
+   "toc_title": "Letter IV. Description of George Town—Elucidations of the Apprenticeship System."
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "toc_title": "Letter V. Observations on Missionary Services—And on a Sugar Estate."
+  },
+  {
+   "at": "p0085",
+   "kind": "chapter",
+   "toc_title": "Letter VI. Visit to New Amsterdam Berbice River—Occurrences there."
+  },
+  {
+   "at": "p0106",
+   "kind": "chapter",
+   "toc_title": "Letter VII. Continuation of Proceedings at New Amsterdam—W. Lloyd leaves J. Scoble to pursue his Investigations—Sails for George Town and Barbadoes."
+  },
+  {
+   "at": "p0129",
+   "kind": "chapter",
+   "toc_title": "Letter VIII. Incidents at Barbadoes—Proceeds in the Northern Mail Boat to St. Thomas’s—Arrival there—Sails for Santa Cruz."
+  },
+  {
+   "at": "p0148",
+   "kind": "chapter",
+   "toc_title": "Letter IX. Description of Santa Cruz—Allusions to American Invalids."
+  },
+  {
+   "at": "p0167",
+   "kind": "chapter",
+   "toc_title": "Letter X. Leaves Santa Cruz for St. Thomas’s—St. Thomas for Jamaica—Pleasant Voyage—Meets his friends Joseph Sturge and Thomas Harvey in Kingston."
+  },
+  {
+   "at": "p0185",
+   "kind": "chapter",
+   "toc_title": "Letter XI. Various Occurrences during a few days tarriance at Kingston."
+  },
+  {
+   "at": "p0203",
+   "kind": "chapter",
+   "toc_title": "Letter XII. Accompanies T. H. on a visit to St. Thomas in the East, et cet."
+  },
+  {
+   "at": "p0227",
+   "kind": "chapter",
+   "toc_title": "Letter XIII. Continuation of the Journey—Various Incidents—Return to Kingston."
+  },
+  {
+   "at": "p0251",
+   "kind": "chapter",
+   "toc_title": "Letter XIV. Excursion into the Port Royal Mountains—also to Spanish Town and Sligo Ville."
+  },
+  {
+   "at": "p0274",
+   "kind": "chapter",
+   "toc_title": "Letter XV. Embarks from Jamaica—Arrival at New York, with Remarks thereon."
+  },
+  {
+   "at": "p0293",
+   "kind": "appendix"
+  }
+ ],
+ "waivers": []
+}

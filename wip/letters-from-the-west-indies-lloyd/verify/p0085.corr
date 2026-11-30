@@ -1,0 +1,9 @@
+{"find": "</i> 1837.", "replace": "</i> 1837."}
+
+Wait — that is unchanged; the correct entry is:
+
+{"find": "1st.,</i> 1837.", "replace": "1st.,</i> 1837."}
+
+I could not find a difference in that line, so the real correction is only the ornament below the heading:
+
+{"find": "# Letter VI.\n", "replace": "# Letter VI.\n\n[[image: small ornamental rule]]\n"}
