@@ -45,8 +45,13 @@
    }
   }
  },
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title, the head title above Part I, the printed contents and list of illustrations, the index, and the publisher’s catalogue (dated October 1908) are in the JSON only.",
+ "notes_on_text": [
+  "The dedication (p. v) is missing from the scan of the Toronto copy; it is taken from another scan of the same edition (University of California, fromsaranactomar00stevrich).",
+  "The editor’s 89 notes are printed at the end of the book, keyed by superscript numbers in the text. In this edition the numbers are kept as printed but are not linked to the notes, which follow the Conclusion.",
+  "The contents entries within Part I and Part II, are added in this edition (the printed contents has none): each names the places and months of a group of letters, and each is a page of its own in the reading editions.",
+  "Each plate’s caption, with the verse or quotation and the photographer’s credit printed under it, is given as one caption."
+ ],
  "history": [
   {
    "version": 1,
@@ -100,7 +105,33 @@
    "title": "Advertisements"
   }
  ],
- "waivers": [],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009: no page file",
+   "why": "tissue guard over the frontispiece (shows the plate through): not drafted"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010: no page file",
+   "why": "verso of the tissue guard: blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0354: no page file",
+   "why": "blank leaf after the index"
+  },
+  {
+   "check": "leaves",
+   "match": "p0355: no page file",
+   "why": "blank leaf after the index"
+  },
+  {
+   "check": "leaves",
+   "match": "p0356: no page file",
+   "why": "blank leaf before the publisher's catalogue"
+  }
+ ],
  "frontispiece": "p0008-1",
  "toc_entries": [
   {
@@ -188,5 +219,10 @@
    "starts": "November 28",
    "title": "Tautira, November–December 1888"
   }
+ ],
+ "keep_hyphens": [
+  "p0088",
+  "p0150",
+  "p0200"
  ]
 }

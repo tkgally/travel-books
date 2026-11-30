@@ -5,8 +5,10 @@ Eligibility: re-checked 2026-11-30: web search of title + reprint finds only pri
 Blackwell's facsimile 2010, a 358-page paperback); no modern edition, no free reading text (vetting of 2026-11-29 in the queue row).
 
 ## Status
-Stage reached: (a) scan checked, Opus draft running (leaves 5–8, 11–353, 357–394; p0011a included).  Next step: Drive upload of
-the extra leaf (`drive_cache.py pack … --append`), fallback for refused pages, Sonnet pass.
+Stage reached: (b) draft, Sonnet pass, judge (50 spots: 44 draft — letter openings in full capitals, as printed, checked on a
+crop — 5 verified, 1 catalogue), `pages/` made, structure and contents done, preflight run (FAIL only on the audit). Spot-read
+(Opus subagent) running. Next: settle its report, preflight, build and look, `audit_sample.py --n 6`, publish.
+Meter at this checkpoint: 23% (229,125), 0.5 h.
 
 ## Page map
 p0001 cover (plain cloth, no title: picture = title page) · p0002 bookplate · p0003–p0004 inscription, a copied press notice ·
@@ -28,6 +30,11 @@ dedication leaf (supplied). Copy is a later issue of the 1903 sheets (catalogue 
 ## Decisions
 - Endnotes (89, pp. 259–310, keyed by superscript numerals in the text): as in *Snioland* — a “Notes” division in the reading
   editions, the numerals kept as `<sup>N</sup>`, not linked (assumed; the markup has no endnotes, `workflow.md` §Not yet solved).
+- Contents: the printed contents has only Introduction, Part I, Part II, Conclusion, Notes, Index. Part I (58 pp.) gets 6 entries
+  and Part II (180 pp.) 11, of the editor's (places and months of a group of letters), each a page of its own; the Conclusion
+  (19 pp.) none. The head title above Part I is kind `front`; the catalogue's title made its `#` heading.
+- Plate captions joined into one `[[caption]]` each, verse lines separated by “ / ”; p0295 “KALAKANA” → `[[corr]]` Kalakaua
+  (a turned u; the text prints Kalakaua on p. 53). List of illustrations: ditto marks typed „.
 - Dedication supplied from the other scan of the same edition (`source.extra_leaves`, `notes_on_text`).
 
 - Crops (Opus subagent, 2026-11-30, looked at; a sample by the session): 8 plates `pNNNN-1.jpg` (--gray), `cover.jpg` = title
@@ -37,6 +44,9 @@ dedication leaf (supplied). Copy is a later issue of the 1903 sheets (catalogue 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-30 | Opus | 386 (+1 redo of p0011a) | 29.58 | no refusals, no errors |
+| corrections | 2026-11-30 | Sonnet | 386 (+1) | 13.56 | 68 changes |
+| judge | 2026-11-30 | Opus | 50 spots | 2.20 | |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
