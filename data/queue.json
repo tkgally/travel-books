@@ -3488,11 +3488,12 @@
    "place": "London",
    "publisher": "Darton and Harvey",
    "images": 306,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-30",
    "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; Online Books Page: none; Wikisource (web search) and Faded Page: none; exact-sentence search (‘nature’s fisherman practises no cruelty’): nothing (one passage quoted at raceandregency.org); no Cambridge Library Collection, Negro Universities Press or Kraus reprint found. NOT checked: WorldCat, Open Library. Date 1838 or 1839 by the catalogues: read the title page.",
    "note": "Library of Congress scan, 500 ppi, jp2 (167 MB); the Southampton copy has no jp2. 'Directions for placing plates': a folding map facing the title and 10 lithographs after the author's sketches (pp. 19, 28, 32, 46, 56, 68, 80, 136, 170, 184): count them at the scan check. Letters I–XVI and an appendix of verse, pp. 1–263, page numbers continuous. A Quaker physician who went with Sturge, Harvey and Scoble to see the apprenticeship system after emancipation: Barbados, Demerara and Berbice, St Thomas, St Croix and Jamaica. Footnotes, a small table (p. 122), Latin tags.",
-   "order": 323
+   "order": 323,
+   "started": "2026-11-30"
   }
  ],
  "rejected": [
