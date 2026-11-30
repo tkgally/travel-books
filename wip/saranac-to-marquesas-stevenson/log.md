@@ -11,7 +11,7 @@ the extra leaf (`drive_cache.py pack … --append`), fallback for refused pages,
 ## Page map
 p0001 cover (plain cloth, no title: picture = title page) · p0002 bookplate · p0003–p0004 inscription, a copied press notice ·
 p0005 half-title (handwriting over it) · p0006–p0007 blanks · p0008 frontispiece (Colinton Manse, with verse) · p0009–p0010 tissue
-guard (not drafted) · p0011 title (iii) · **p0011a dedication (v), from fromsaranactomar00stevrich n9** (the Toronto copy's leaf
+guard (not drafted) · p0011 title (iii) · **p0011a dedication (v), from fromsaranactomar00stevrich n10** (the Toronto copy's leaf
 iv–v was not photographed; its verso and the title verso are blank) · p0012 epigraph, R.L.S. (vi) · p0013 contents (vii) · p0014
 list of illustrations (viii) · p0015–p0026 introduction ix–xx (G. W. Balfour; a postscript signed M. C. B. with verse) · p0027 blank ·
 p0028 plate G. W. Balfour (faces p. 1) · p0029 Part I, p. 1 · p0089 Part II, p. 59 · p0278 Conclusion, p. 240 · p0299–p0350 Notes

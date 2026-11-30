@@ -40,7 +40,7 @@
   "extra_leaves": {
    "p0011a": {
     "ia_identifier": "fromsaranactomar00stevrich",
-    "n": 9,
+    "n": 10,
     "what": "the dedication (p. v), a leaf the Toronto copy's scan lacks"
    }
   }
@@ -54,6 +54,139 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
- "waivers": []
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011a",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0029",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0299",
+   "kind": "notes"
+  },
+  {
+   "at": "p0351",
+   "kind": "index"
+  },
+  {
+   "at": "p0357",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "waivers": [],
+ "frontispiece": "p0008-1",
+ "toc_entries": [
+  {
+   "at": "p0029",
+   "starts": "It is not proposed",
+   "title": "The voyage to New York, August–September 1887"
+  },
+  {
+   "at": "p0040",
+   "starts": "Newport, September 20",
+   "title": "Newport and Plattsburg, September–October 1887"
+  },
+  {
+   "at": "p0048",
+   "starts": "October 27",
+   "title": "Saranac Lake, October 1887–February 1888"
+  },
+  {
+   "at": "p0062",
+   "starts": "Boston, March 3",
+   "title": "Boston and Saranac, March 1888"
+  },
+  {
+   "at": "p0070",
+   "starts": "Albany, April 15",
+   "title": "Albany, New York, and Manasquan, April–May 1888"
+  },
+  {
+   "at": "p0079",
+   "starts": "New York, June 1",
+   "title": "New York and San Francisco, June 1888"
+  },
+  {
+   "at": "p0089",
+   "starts": "Yacht ‘Casco,’ San Francisco Bay",
+   "title": "From San Francisco to the Marquesas, June–July 1888"
+  },
+  {
+   "at": "p0104",
+   "starts": "Yacht ‘Casco,’ Anaho Bay",
+   "title": "Anaho Bay, Nuka-hiva, July 1888"
+  },
+  {
+   "at": "p0118",
+   "starts": "Anaho Bay, Nuka-hiva, July 29",
+   "title": "Anaho Bay, July–August 1888"
+  },
+  {
+   "at": "p0138",
+   "starts": "Tai-o-hae, Nuka-hiva",
+   "title": "Tai-o-hae, Nuka-hiva, August 1888"
+  },
+  {
+   "at": "p0152",
+   "starts": "Yacht ‘Casco,’ Taahauku",
+   "title": "Taahauku, Hiva-oa, August 1888"
+  },
+  {
+   "at": "p0166",
+   "starts": "Yacht ‘Casco,’",
+   "title": "Hiva-oa, and on to the Paumotus, August–September 1888"
+  },
+  {
+   "at": "p0181",
+   "starts": "Fakarava, September 10",
+   "title": "Fakarava, in the Paumotus, September 1888"
+  },
+  {
+   "at": "p0202",
+   "starts": "Papeete",
+   "title": "Papeete, Tahiti, September–October 1888"
+  },
+  {
+   "at": "p0223",
+   "starts": "Tautira, Tahiti",
+   "title": "Tautira, Tahiti, November 1888"
+  },
+  {
+   "at": "p0240",
+   "starts": "On shore at Tautira",
+   "title": "On shore at Tautira, November 1888"
+  },
+  {
+   "at": "p0264",
+   "starts": "November 28",
+   "title": "Tautira, November–December 1888"
+  }
+ ]
 }
