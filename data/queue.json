@@ -3059,12 +3059,14 @@
    "place": "Philadelphia",
    "publisher": "Lippincott, Grambo, and Co.",
    "images": 450,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in the complete PG catalogue (pglaf pg_catalog.csv.gz, to 2026-11-08; author/title grep); Online Books Page only HathiTrust page images; Wikisource no hit (rate-limited, one search); Faded Page and Darwin Online nothing found by web search; exact-sentence search (Leeds passage) no text; reprints only print-on-demand (Hutson Street Press, Creative Media Partners); distantreader.org has raw HathiTrust OCR (does not count). NOT checked: WorldCat; Faded Page's own search. Re-checked 2026-11-29 (session, before starting): a web search of title and author found only print-on-demand reprints (Forgotten Books) and raw HathiTrust OCR at distantreader.org (does not count); no reading edition.",
    "note": "UC Berkeley scan, 450 leaves, colour jp2; pp. 1–391 with no gaps, ending THE END, then publisher's advertisements. No illustrations. 44 chapters. An American mechanic, mostly on foot: the crossing, Ireland, Liverpool, Manchester, Sheffield, Leeds, the Midlands, London and the 1851 Exhibition, Scotland, Wales; cottages, workmen's lodgings, people met on the road.",
    "order": 298,
-   "started": "2026-11-29"
+   "started": "2026-11-29",
+   "version": 1,
+   "published": "2026-11-30"
   },
   {
    "ia": "landsofsummer00sull",
