@@ -3352,11 +3352,13 @@
    "place": "St. Louis",
    "publisher": "Christian Publishing Company",
    "images": 514,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "JATSI 125. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Princeton Theological Seminary scan, jp2, 350 ppi, 514 images, complete (pp. 1–384 with index); circuitofglobe00mcle (Library of Congress, 400 ppi) as fallback. Rule 2 met: not in pg_catalog.csv; Online Books Page none; Wikisource none (site web search); exact-sentence web search no match. Rule 3 met: only the 1897 edition found. Rule 4 met: first-person letters of a 1895–96 tour of mission stations. Not checked: WorldCat, Distributed Proofreaders, NDL/CiNii.",
    "note": "62 short chapters, an introduction by J. H. Garrison and an index. About 56 half-tone plate leaves, most with several numbered portraits of missionaries; the list of illustrations a two-column table (layout work). A Disciples of Christ mission secretary's year-long tour: ten chapters on Japan (Tokyo, inns, Nikko, the north to Akita), then China, India, Australia, Egypt, Palestine, Turkey and Europe. Plain, much mission business, with things seen.",
-   "started": "2026-11-30"
+   "started": "2026-11-30",
+   "version": 1,
+   "published": "2026-11-30"
   },
   {
    "order": 315,
