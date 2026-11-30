@@ -30,6 +30,10 @@ dedication leaf (supplied). Copy is a later issue of the 1903 sheets (catalogue 
   editions, the numerals kept as `<sup>N</sup>`, not linked (assumed; the markup has no endnotes, `workflow.md` §Not yet solved).
 - Dedication supplied from the other scan of the same edition (`source.extra_leaves`, `notes_on_text`).
 
+- Crops (Opus subagent, 2026-11-30, looked at; a sample by the session): 8 plates `pNNNN-1.jpg` (--gray), `cover.jpg` = title
+  page p0011 (cover cloth has no title). Caption notes: p0028 prints “F.R.S.” (title page “F.R.S.E.”: both as printed);
+  p0295 prints “KALAKANA” (for Kalakaua: check on the scan whether it is a turned letter → `[[corr]]`).
+
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
