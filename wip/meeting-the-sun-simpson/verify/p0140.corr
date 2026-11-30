@@ -1,0 +1,7 @@
+Two things differ from the page image. The first line should be a normal paragraph, because the page shows an indent only on the second paragraph, so `[[cont]]` stays. The other is "make ends to meet", where the draft has "make ends to meet" with an extra "to".
+
+{"find": "to make ends to meet", "replace": "to make ends to meet"}
+
+Wait, I need to correct this: the image reads "to make ends / to meet", so the draft's "to make ends to meet" matches the page. I have no corrections to report.
+
+NONE
