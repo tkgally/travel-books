@@ -52,6 +52,7 @@ CHECKS = collections.OrderedDict([
     ("image-splits",    ("enforce", "a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)")),
     ("contents",        ("observe", "entries of the printed contents with no matching heading")),
     ("site-text",       ("enforce", "book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or \"")),
+    ("site-tags",       ("observe", "book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed")),
     ("note-tail",       ("observe", "text after a page's notes that is not a note (a table or paragraph of a note set as body text)")),
     ("caption-tail",    ("observe", "a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?")),
     ("image-before-heading", ("observe", "a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?")),
@@ -1022,10 +1023,9 @@ def check_wellformed(out_dir, slug, epub_bytes, odt_bytes):
     return items
 
 
-def check_site_text(cfg):
-    """Straight quotes in the book.json text that the site and the editions show as it is written (the compiler
-    curls the quotes of the page files, not these): West Coast of Africa, 2026-11-20."""
-    items, fields = [], []
+def site_text_fields(cfg):
+    """(where, text) for every book.json field the site shows as written: titles, summary, notes, contents entries."""
+    fields = []
     for k in ("title", "subtitle", "short_title", "summary", "notes_on_text", "omitted_from_reading", "edition_statement"):
         v = cfg.get(k)
         for x in (v if isinstance(v, list) else [v] if v else []):
@@ -1037,8 +1037,25 @@ def check_site_text(cfg):
     for e in cfg.get("toc_entries", []):
         if e.get("title"):
             fields.append((f"toc_entries {e.get('at')}", e["title"]))
-    for where, x in fields:
+    return fields
+
+
+def check_site_text(cfg):
+    """Straight quotes in the book.json text that the site and the editions show as it is written (the compiler
+    curls the quotes of the page files, not these): West Coast of Africa, 2026-11-20."""
+    items = []
+    for where, x in site_text_fields(cfg):
         for m in re.finditer(r"['\"]", x if isinstance(x, str) else ""):
+            items.append(f"book.json {where}: …{x[max(0, m.start() - 30):m.end() + 20]}…")
+    return items
+
+
+def check_site_tags(cfg):
+    """Markup in the book.json text the site shows: the site escapes it, so `<i>Casco</i>` in a summary showed its tags
+    as text (*From Saranac to the Marquesas*, 2026-11-30, caught by the rendered look). Write the name plain."""
+    items = []
+    for where, x in site_text_fields(cfg):
+        for m in re.finditer(r"</?[A-Za-z][A-Za-z0-9]*(?:\s[^<>]*)?>|\[\[[^\]]*\]\]", x if isinstance(x, str) else ""):
             items.append(f"book.json {where}: …{x[max(0, m.start() - 30):m.end() + 20]}…")
     return items
 
@@ -1133,6 +1150,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         epub_path, odt_path = os.path.join(bdir, slug + ".epub"), os.path.join(bdir, slug + ".odt")
         res["meta"] = check_meta(cfg, bookdir)
         res["site-text"] = check_site_text(cfg)
+        res["site-tags"] = check_site_tags(cfg)
         res["serial-commas"] = check_serial_commas(cfg)
         res["markup"] = check_markup(pages)
         res["accents"] = check_accents(pages)

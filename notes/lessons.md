@@ -79,6 +79,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Take the bibliographic facts from the title page, not from IA's record.
 - Start the model runs first and do page-map work while they run — but only after the scan check has come back (a missing or damaged page found after the draft wastes it).
 - Screenshots are for layout only; preflight and the audit are for the text.
+- A split division whose `#` heading is followed by a line before the first entry's block (a centred note under a part title): put the first `toc_entries` entry at that line, or the division's first page is its heading alone (*From Saranac to the Marquesas*, Part II, 2026-11-30: caught by the rendered look).
 - Read the generated contents as a reader would before publishing: the first three books went out with
   chapter entries unlike one another (long summaries dropped) and a 90-page diary as one entry; Tom asked for
   contents decided book by book (`workflow.md` stage 4 "Contents") [2026-11-19].
@@ -96,6 +97,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   whether that reader can see (first calibration: Sonnet 27/30, Opus 30/30).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
 - A picture's id is its leaf (`pNNNN-k`): it cannot be moved to the next page file to stand after a verse there; leave it at the page end (*Journal of a Lady’s Travels*, 2026-11-29: preflight caught the missing image).
 - A map bound after the list of illustrations falls into that division and is left out of the reading editions: give it to `frontispiece` (it then opens the first chapter) (*Clark*, 2026-11-27: caught by the rendered look). Since 2026-11-29 preflight `omitted-edges` lists such a plate (*Wanderings in a Wild Country*: a reading division “Map” of its own).
 - A folding chart bound before the title page falls into the front matter and is left out of the reading editions: list it in `frontispiece` (two halves: the right half first, as each goes to the same place) (*Whittingham*, 2026-11-27: caught by the rendered look).
@@ -241,6 +243,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Pictures set into the text column (halftones, wood engravings, sketches): the Sonnet pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
 
 ## Trigger: footnotes
+- Endnote numbers in the text (`<sup>N</sup>`): list them by script for a gap or a repeat. In *From Saranac to the Marquesas* (2026-11-30) the gap was a misread (37 typed 87), and one repeat was printed (88 twice): settle each on the scan.
 
 - A table inside a footnote (a ship's log) ends the page as a body block, so the next page's `[[cont]]` has nothing to
   continue: set the table as one line of the note, entries separated by semicolons, and say so (*W.S.W.*, 2026-11-20).
