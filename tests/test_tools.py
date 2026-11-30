@@ -2038,6 +2038,14 @@ class SiteText(unittest.TestCase):
     def test_every_quote_in_a_field_listed(self):
         self.assertEqual(len(preflight.check_site_text({"summary": "The Sun's and the Rajah's"})), 2)
 
+    def test_tags_in_book_json_listed(self):
+        """*From Saranac to the Marquesas* (2026-11-30): `<i>Casco</i>` in the summary showed its tags on the book page."""
+        cfg = {"title": "A Book", "summary": "On the yacht <i>Casco</i> in 1888.",
+               "toc_entries": [{"at": "p0020", "title": "Notes [[corr a|b]]"}]}
+        items = preflight.check_site_tags(cfg)
+        self.assertEqual(len(items), 3)
+        self.assertEqual(preflight.check_site_tags({"summary": "A yacht, 3 < 4 > 2, and “Casco”."}), [])
+
     def test_curly_quotes_pass(self):
         cfg = {"title": "A Book", "summary": "The book’s “title”.", "omitted_from_reading": "All in the JSON."}
         self.assertEqual(preflight.check_site_text(cfg), [])
