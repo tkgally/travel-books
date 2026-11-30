@@ -30,7 +30,10 @@
   "contributor": "University of California Libraries"
  },
  "omitted_from_reading": "The half-title, the head title above Chapter I, the printed contents (whose chapter summaries are in the contents of this edition), and the publisher’s advertisements are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The verse quotations indent some of their lines in print (alternate lines of a stanza); the editions set every line flush.",
+  "In the Appendix, the revenue table runs over two printed pages and is given as one table; its dot leaders are left out."
+ ],
  "history": [
   {
    "version": 1,

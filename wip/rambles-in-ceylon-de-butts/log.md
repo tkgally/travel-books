@@ -27,6 +27,10 @@ Scan check: all sheets and twelve leaves at full size, Opus subagent, 2026-11-30
 - 23 straight apostrophes left by the drafts (Dawson's, Adam's …) curled by script.
 - Head title “Rambles in Ceylon.” above Chapter I: kind `front`. The Appendix's half-title (p0307) opens the division; the
   repeated “Appendix.” head on p0309 removed. Contents: the printed contents' chapter summaries in full (`toc.subtitles: all`).
+- Spot-read (Opus subagent): 13 edits — 5 printed errors marked (Fith, trival, aud, a broken double prime in the latitudes, and
+  ex cathedrâ restored against the judge), five paragraphs run on after verse given `[[cont]]`, the coffee-estate year heads made
+  alike, the revenue table joined over p0310–p0311 (5 columns) and dot leaders left out. The “Appendix.” head on p0309 stays
+  left out (the half-title p0307 opens the division). “pleasure-boats” keeps its hyphen at the page join (p0043).
 - Ditto marks in the revenue table typed „ (p0311).
 
 ## Runs
@@ -35,6 +39,7 @@ Scan check: all sheets and twelve leaves at full size, Opus subagent, 2026-11-30
 | draft | 2026-11-30 | Opus | 312 | 19.98 | no refusals, no errors |
 | corrections | 2026-11-30 | Sonnet | 312 | 10.23 | 19 changes |
 | judge | 2026-11-30 | Opus | 9 spots | 0.31 | 5 draft, 4 verified; accents to the spot-read |
+| audit | 2026-11-30 | Opus | 6 pages | 0.34 | 30/30, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
