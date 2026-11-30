@@ -513,7 +513,8 @@ def _compile_pages(cfg, pages, images=None):
             whole = t
             if h and i < len(d["blocks"]) and d["blocks"][i].get("role") == "subtitle":
                 sub = inline.plain(d["blocks"][i]["text"]).strip()
-                whole = t.rstrip(".") + ". " + sub
+                # a heading ending in ? or ! takes no added full stop (“Are the Japanese Topsy-Turvy?.”, *Lotos-Time*)
+                whole = (t if t.endswith(("?", "!")) else t.rstrip(".") + ".") + " " + sub
                 # with "toc": {"subtitles": "all"} every title stays the heading alone, so that the pager and page
                 # titles are alike (*Caucasus*, *Jaunt in Japan*, *Sailor's Visit*: short summaries had gone into
                 # some titles and long ones not; review 2026-11-21)

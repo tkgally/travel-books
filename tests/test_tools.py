@@ -2210,6 +2210,14 @@ class Contents(unittest.TestCase):
         self.assertEqual(d2["toc_title"], "Chapter II. The River")
         self.assertEqual([n[0] for n in rh.toc_tree(book)], ["Chapter I. " + self.LONG, "Chapter II. The River"])
 
+    def test_question_heading_with_subtitle(self):
+        # “Are the Japanese Topsy-Turvy?. Two Comic Incidents” (*Lotos-Time in Japan*, 2026-11-30: rendered look)
+        pages = ["# Are They Topsy-Turvy?\n\n[[subtitle]] Two Comic Incidents\n\nText.", "# Chapter II.\n\n[[subtitle]] The River\n\nMore."]
+        book, _ = comp(pages, toc={"subtitles": "all"})
+        self.assertEqual([n[0] for n in rh.toc_tree(book)], ["Are They Topsy-Turvy? Two Comic Incidents", "Chapter II. The River"])
+        book, _ = comp(pages)
+        self.assertEqual(book["divisions"][0]["title"], "Are They Topsy-Turvy? Two Comic Incidents")
+
     def test_toc_title_in_divisions(self):
         book, _ = comp(["# Diary.\n\nText."], divisions=[{"at": "p0001", "kind": "chapter", "toc_title": "The Diary"}])
         self.assertEqual(book["divisions"][0]["title"], "Diary")
