@@ -29,7 +29,7 @@
   "Quakers",
   "British Guiana"
  ],
- "summary": "",
+ "summary": "William Lloyd, a physician, went to the West Indies in the autumn of 1836 with Joseph Sturge, Thomas Harvey, and John Scoble, who were looking into the working of the apprenticeship that followed the abolition of slavery. The letters, written as a journal, are addressed to his father (the last to his mother) and go from the voyage out by Falmouth to Barbados, then Demerara and Berbice, St. Croix (Santa Cruz) and St. Thomas, and Jamaica, and end with his passage to New York in 1837. He writes of apprentices and planters, missionaries and their chapels and schools, prisons, estates, towns, and scenery, with quotations of verse; eleven lithographs from his sketches and an appendix of verse are included.",
  "source": {
   "ia_identifier": "lettersfromwesti00lloy",
   "contributor": "Library of Congress",
@@ -40,8 +40,13 @@
    305
   ]
  },
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The book’s directions for placing the plates and its printed contents (whose letter summaries are in the contents of this edition) are in the JSON only.",
+ "notes_on_text": [
+  "The folding map that the book’s directions place facing the title page is not in the scanned copy.",
+  "The book’s printed list of errata has been applied: each correction is marked and listed with the other corrections on this page.",
+  "Four of the plates show no title in the scan (an engraved title at the inner edge of the leaf is lost, or there is none); their captions, in square brackets, are taken from the book’s “Directions for placing plates”. Two plates are bound in each other’s places: the view of New Amsterdam with Crab Island stands at p. 80 and the view up the Berbice River at p. 68.",
+  "The other plate captions are those engraved on the plates; where the end of one is lost at the edge of the leaf, it is given as far as it can be read."
+ ],
  "history": [
   {
    "version": 1,
