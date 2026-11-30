@@ -4,9 +4,7 @@
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0311:  minor receipts'…
-            - p0311:  arrears of revenue of form'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -16,12 +14,10 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0025: …erested in con-|templating the … (hyphen removed; check)
             - hyphen join at p0038: …enjoy the cool-|ness of the mor… (hyphen removed; check)
-            - hyphen join at p0043: …A few pleasure-|boats, skimming… (hyphen removed; check)
             - hyphen join at p0055: … who are repre-|sented either i… (hyphen removed; check)
-            - hyphen join at p0079: …, in the south-|eastern distric… (hyphen removed; check) — the book prints “south-eastern” elsewhere: keep_hyphens?
             - hyphen join at p0178: …ath-like still-|ness seems to r… (hyphen removed; check)
             - hyphen join at p0249: …ents were igno-|miniously expel… (hyphen removed; check)
             - hyphen join at p0304: …nquins and ton-|johns, which ar… (hyphen removed; check)
@@ -47,11 +43,8 @@
             - dak: dák (p0102); dâk (p0124)
             - regime: regime (p0278); régime (p0292)
             - wanse: wanse (p0150, p0257); wansé (p0157, p0158)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0316: “aud” in …re thoroughly practical, aud the notes upon climate a…
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0303: “trival” — “trivial” is common (62; a letter dropped or transposed?)
-            - p0316: “aud” — “and” is common (415091)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …an officer of the British army, served in Ceylon from March 1836 to the end of 1840 and wrote this account o…
@@ -68,4 +61,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: rambles-in-ceylon-de-butts v1 — 3 to fix, 0 waived; to look at: hyphen-joins 9, contents 1, verse-joins 1, accents 4, misprints 1, rare-forms 2, serial-commas 6 — tools@d2353f67 2026-11-30
+preflight FAIL: rambles-in-ceylon-de-butts v1 — 1 to fix, 0 waived; to look at: hyphen-joins 7, contents 1, verse-joins 1, accents 4, serial-commas 6 — tools@53c4a90b 2026-11-30
