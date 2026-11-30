@@ -3239,11 +3239,13 @@
    "place": "London",
    "publisher": "Longmans, Green, Reader, and Dyer",
    "images": 560,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "JATSI 36. Vetted 2026-11-29 (Opus subagent). Rule 1 met: india.history.resource.92871 (copy of the Bombay Branch, Royal Asiatic Society; greyscale, 300 ppi, jp2, clean text; 560 images); two Google bilevel scans (meetingsunajour00unkngoog, meetingsunajour00spargoog) as fallbacks. Rule 2 met: not in the full pg_catalog.csv (2026-11-08); The Online Books Page lists only Google page images; Wikisource only the DNB article on Simpson (site web search; API rate-limited); a web search of a p. 340 sentence found nothing. Rule 3 met as far as checked: CiNii lists only 1874 London and 1877 Boston; no Ganesha, Elibron or other facsimile found; print-on-demand only; a 2017 Blurb hardcover (ISBN 9781389597435) not identified as reset or scan: check before starting. Rule 4 met: first-person narrative of an eastward journey round the world, 1872–73. Not checked: WorldCat, Distributed Proofreaders in progress. Re-checked 2026-11-30 (session, before starting): the 2017 ISBN 9781389597435 is in Creative Media Partners' print-on-demand range and is found in no listing; no reading edition found.",
    "note": "About 48 illustrations: heliotype frontispiece (Fujiyama) and many full-page wood engravings on separate leaves, some sideways; plans of Peking and the Temple of Heaven. The page-number file suggests pp. 307–311 photographed twice (leaves 417–426): use one set; check every plate against the list. An illustrated-newspaper artist's journey east by Mont Cenis, Egypt, Ceylon and Singapore to Peking for the Emperor's marriage, a month in Japan, the Pacific, the Modoc lava-beds, Yosemite and the Mammoth Cave. About 413 pp.",
-   "started": "2026-11-30"
+   "started": "2026-11-30",
+   "version": 1,
+   "published": "2026-11-30"
   },
   {
    "order": 309,
