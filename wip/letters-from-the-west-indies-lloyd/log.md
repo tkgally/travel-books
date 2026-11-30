@@ -5,7 +5,7 @@ Eligibility: vetted 2026-11-30 (Opus subagent; queue row): not on Gutenberg, Onl
 reading text found; no real reprint found. Title page undated (LC pencil “c1839?”; catalogues give 1838 or 1839).
 
 ## Status
-Stage reached: (a) scan checked, Opus draft running (leaves 5–216, 219–299).  Next: Sonnet pass, review, judge, errata list.
+Stage reached: (c) audit done; rendered look running. Next: publish.
 
 ## Page map
 p0000 colour card (hidden) · p0001 cover (blank cloth: picture = title page) · p0002 LC bookplate · p0003–p0004 blank ·
@@ -25,11 +25,25 @@ Footnotes * † on many pages; verse quotations in small type; a table p0150 (p.
 Scan check: all sheets and a dozen leaves at full size, Opus subagent, 2026-11-30: good except the missing map.
 
 ## Decisions
+- Captions: the plates' engraved titles as printed; four plates show none in the scan (a title at the gutter lost, or none) and
+  get the wording of the “Directions for placing plates” in square brackets (assumed). p0093 and p0107 are bound in each
+  other's places (p0107 shows Crab Island and its title begins “N…”): captions follow the pictures; said in `notes_on_text`.
+- Letters' contents entries: the printed contents' summary of each letter (`toc_title`).
+- Errata list applied by an Opus subagent (all ten printed readings confirmed on the scan, none silently corrected).
+- Spot-reads (two Opus subagents): about 20 printed errors marked (a carelessly printed book), p0292 set `[[blank]]` (the
+  draft had typed show-through), p0206 a `[[cont]]` removed, verse joins checked. Eight paragraphs after verse are printed
+  flush but begin new sentences: left as ordinary paragraphs (assumed; the compositor's habit).
+- 40 straight apostrophes curled (by script, then by `normalize.py`, which now does it).
+- “Yon sun” (p0299) restored on the scan; “Church” (p0010, list of plates) not clearly misprinted: left.
 - Published without the folding map (Tom, 2026-11-22: a missing map alone does not hold a book back), said in `notes_on_text`.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-30 | Opus | 293 | 19.60 | no refusals, no errors |
+| corrections | 2026-11-30 | Sonnet | 293 | 9.67 | 44 changes |
+| judge | 2026-11-30 | Opus | 29 spots | 0.90 | 21 draft (printed forms kept), 6 verified |
+| audit | 2026-11-30 | Opus | 6 pages | 0.34 | 30/30, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
