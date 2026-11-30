@@ -4,7 +4,7 @@ IA: india.history.resource.92871 (Bombay Branch, Royal Asiatic Society copy, Dig
 Eligibility: re-checked 2026-11-30; JATSI 36. The 2017 ISBN 9781389597435 is a print-on-demand number (Creative Media Partners range), in no listing.
 
 ## Status
-Stage reached: (a) scan checked, draft starting.   Next step: draft (Opus), Drive cache, plate crops; p0405 lost letters from a Google scan.
+Stage reached: (c) audit done; rendered look running.   Next step: publish.py meeting-the-sun-simpson.
 
 ## Page map
 p0000 cover (no title) · p0001 bookplate, IA note · p0002–p0003 blank (black) · p0004 half-title · p0005 printer's imprint · p0006 blank · p0007 frontispiece “Fujiyama” (heliotype, sideways, stained) · p0008 title · p0009 verso (barcode) · p0010–p0012 preface (v–vii) · p0013 blank · p0014–p0015 contents (ix–x, 30 chapters) · p0016–p0017 list of illustrations (xi–xii) · p0018 = p. 1 (offset 17, +2 or +3 after each plate) · p0556 = p. 413, THE END · p0557–p0559 barcode leaf, IA notice, back cover. No index, no advertisements. Folios checked on every leaf: pp. 1–413 complete; no duplicates (IA's scandata misnumbers p0417–p0421).
@@ -13,10 +13,20 @@ Scan check: all 14 sheets by an Opus subagent 2026-11-30, ~20 leaves at full siz
 Structure: 30 chapters, number and title, no summaries; footnotes; a table p0535.
 
 ## Decisions
+- The book's title above Chapter I (p0018) a `front` division. Keys of the two plans (p0185, p0254) as `<verse>` lists; “# Plan of Peking.” made `##` so it is not a division.
+- Captions: title, then the credits printed on the plate (“Heliotype.”, “From the Illustrated London News.”, “W. Simpson.”) in one `[[caption]]` line.
+- p0405 (p. 295): letters that did not print at the line ends `[[supplied]]`; p0549 (p. 406) “Step[hen],” [who had] supplied (the Mammoth Cave guide Stephen Bishop).
+- p0270 caption partly in the binding: “North Altar, Temple of Heaven.” (the list of illustrations agrees).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-11-30 | opus | 553 | 36.76 | p0004–p0556; p0099, p0153, p0154, p0320, p0382 refused by the output filter; 67 black plate versos drafted as notes → `[[blank]]` by script (mean brightness 0) |
+| fallback | 2026-11-30 | tesseract + opus | 5 | 0.37 | pp. 59, 104, 105, 230, 275 |
+| corrections | 2026-11-30 | sonnet | 553 | 18.26 | 53 changes |
+| judge | 2026-11-30 | opus | 43 spots | 0.83 | draft 28, verifier 12, neither 2; judge wrong on “Macon” (circumflex), p0549 (sided with 〓 against the supplied letters); contents layout spots (draft) |
+| spot-reads | 2026-11-30 | opus subagents | ~60 pages + 442 tess items + captions + lists | — | 10 printed errors marked (expərience, impcrfect, entircly, secm, Trecs, qnestion, performanee, Hong Hong …); plate captions and credit lines made one form (48); p0387 side-by-side poem as a table; p0405 lost letters supplied; 5 `[[cont]]` after verse |
+| audit | 2026-11-30 | opus | 6 + 5 fallback | 0.63 | 29/29 + 25/25; no candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
