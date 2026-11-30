@@ -1,0 +1,14 @@
+judge opus: 13 spots on 13 pages: {'draft': 9, 'verified': 4}; cost $0.55
+p0028 #1 [draft, sure: medium] draft 'sun set tomewhat' | verified 'sun set somewhat' | judge reads 'sun set tomewhat'
+p0047 #1 [draft, sure: high] draft 'remimber me' | verified 'remember me' | judge reads 'remimber me'
+p0073 #1 [draft, sure: medium] draft 'w[[supplied el]]-' | verified 'wel-' | judge reads "w.l (the letters after 'w' are broken or faint and can't be read; probably 'wel-')"
+p0144 #1 [draft, sure: medium] draft 'Stratford-on Avon' | verified 'Stratford-on-Avon' | judge reads 'Stratford-on Avon'
+p0181 #1 [verified, sure: medium] draft 're is a sign' | verified 're is a sign-' | judge reads 're is a sign-'
+p0191 #1 [draft, sure: medium] draft 'It’s elaborate' | verified 'Its elaborate' | judge reads 'It’s elaborate'
+p0232 #1 [draft, sure: high] draft 'itt, and Canning;' | verified 'itt, and Caning;' | judge reads 'itt, and Canning;'
+p0253 #1 [verified, sure: low] draft 'iles to the east of' | verified 'iles to the cast of' | judge reads 'iles to the cast of'
+p0280 #1 [draft, sure: medium] draft 'Battlefield Church' | verified 'Battle-field Church' | judge reads 'Battlefield Church'
+p0313 #1 [verified, sure: medium] draft 'the elevated' | verified 'the elevated-' | judge reads 'the elevated-'
+p0351 #1 [draft, sure: high] draft 'conquerer' | verified 'conqueror' | judge reads 'conquerer'
+p0430 #1 [draft, sure: medium] draft 'Price Two D[[gap]]' | verified 'Price Two D' | judge reads 'Price Two D[[gap]]'
+p0431 #1 [verified, sure: medium] draft 'With 391 beautiful' | verified 'With 891 beautiful' | judge reads 'With 891 beautiful'
