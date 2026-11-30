@@ -1,9 +1,0 @@
-{"find": "missed everything and seen nothing", "replace": "missed everything and seen nothing"}
-
-Wait, I need to check the draft: it reads "might have missed everything and seen nothing" in the image, but the draft has "everything and seen nothing" as "everything and seen nothing". The image reads "might have missed everything and / seen nothing", so the draft is the same. Let me redo the diff properly.
-
-{"find": "missed everything and seen nothing", "replace": "missed everything and seen nothing"}
-
-I found no real differences on that line. The only one is the next line, where the draft says "seen nothing" without "and".
-
-NONE
