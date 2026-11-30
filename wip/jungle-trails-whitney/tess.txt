@@ -1,0 +1,45 @@
+# tess_compare: 358 pages; 29 word items; 12 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0021: pitch 33 against the book's 52 (0.63): small type typed as body text?
+p0022: pitch 33 against the book's 52 (0.63): small type typed as body text?
+p0023: pitch 33 against the book's 52 (0.63): small type typed as body text?
+p0135: pitch 18 against the book's 52 (0.35): small type typed as body text?
+p0179: pitch 27 against the book's 52 (0.52): small type typed as body text?
+p0263: pitch 16 against the book's 52 (0.31): small type typed as body text?
+p0397: pitch 26 against the book's 52 (0.50): small type typed as body text?
+p0398: pitch 26 against the book's 52 (0.50): small type typed as body text?
+p0399: pitch 26 against the book's 52 (0.50): small type typed as body text?
+p0400: pitch 26 against the book's 52 (0.50): small type typed as body text?
+p0067: 6 lines set closer from y 1381 (gap under 0.96 of the book's 52): small type typed as body text?
+p0327: 8 lines set closer from y 1156 (gap under 0.96 of the book's 52): small type typed as body text?
+## Words
+p0011: print?   file “GROUNDS”, tesseract “GROUEDE)”
+p0021: print?   file “LOTUS”, tesseract “HOTUS”
+p0022: print?   file “scaffolding”, tesseract “seaffolding”
+p0022: print?   file “from”, tesseract “froin”
+p0048: print?   file “manœuvres”, tesseract “manceuvres”
+p0060: print?   file “water”, tesseract “wate.”
+p0069: print?   file “nations”, tesseract “tions.”
+p0095: print?   file “THREE”, tesseract “HREE”
+p0112: print?   file “cry”, tesseract “ery”
+p0117: print?   file “body”, tesseract “hody”
+p0128: print?   file “implements”, tesseract “plements.”
+p0212: print?   file “cry”, tesseract “ery”
+p0216: print?   file “around”, tesseract “arounc”
+p0252: print?   file “Eye”, tesseract “HYE”
+p0305: print?   file “Even”, tesseract “Hven”
+p0326: print?   file “audiences”, tesseract “diences,”
+p0333: print?   file “jungle”, tesseract “JUNG”
+p0352: print?   file “manœuvre”, tesseract “maneeuvre”
+p0397: print?   file “Illustrated”, tesseract “TIlustrated.”
+p0398: print?   file “Field”, tesseract “Fierp.”
+p0399: print?   file “Sir”, tesseract “Srr”
+p0399: print?   file “Lee”, tesseract “Ler”
+p0399: print?   file “Bird”, tesseract “Birp”
+p0399: print?   file “Bird”, tesseract “Btrp”
+p0399: print?   file “Captain”, tesseract “Caprarn”
+p0399: print?   file “John”, tesseract “Joun”
+p0399: print?   file “Captain”, tesseract “Caprain”
+p0399: print?   file “John”, tesseract “JouN”
+p0400: print?   file “Ford”, tesseract “Forp.”
