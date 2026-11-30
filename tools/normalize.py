@@ -7,10 +7,13 @@ What it does (project text policy: the words are the book's, the spacing is mode
   * no space before ; : ! ? , . and none just inside quotation marks or brackets;
   * old spaced contractions closed up (do n't -> don't, I 'll -> I'll, 't is stays);
   * spaced dashes closed up (word — word -> word—word), -- and --- -> —, doubled spaces -> one;
+  * a straight apostrophe between two letters curled (Adam's -> Adam’s): drafts of books printed about 1840, whose
+    apostrophe is nearly upright, typed many straight (Rambles in Ceylon 23, Letters from the West Indies about 40, 2026-11-30);
   * <sc>TEXT IN CAPITALS</sc> -> <sc>text in capitals</sc> (small capitals are typed in lower case);
   * tags closed and reopened across a space merged (<i>a</i> <i>b</i> -> <i>a b</i>); empty tags removed;
   * code fences and trailing spaces removed; one blank line between paragraphs; file ends with a newline.
-It never changes a letter (except the case inside <sc>) or a punctuation mark other than hyphens-as-dashes.
+It never changes a letter (except the case inside <sc>) or a punctuation mark other than hyphens-as-dashes and the
+apostrophe's form.
 """
 import os, re, sys
 
@@ -29,6 +32,7 @@ def norm_text(s):
     s = re.sub(r"(?<=\S) +([”)\]])", r"\1", s)
     s = re.sub(r"\b([A-Za-z]+) (n[’']t)\b", r"\1\2", s)
     s = re.sub(r"\b([A-Za-z]+) ([’'](?:ll|ve|re|d|m|s))\b", r"\1\2", s)
+    s = re.sub(r"(?<=[A-Za-z])'(?=[a-z])", "’", s)
     s = re.sub(r"<sc>(.*?)</sc>", lambda m: "<sc>" + (m.group(1).lower() if not re.search(r"[a-z]", m.group(1)) and len(re.sub(r"[^A-Za-z]", "", m.group(1))) > 1 else m.group(1)) + "</sc>", s)
     for t in ("i", "b", "sc"):
         s = re.sub(rf"</{t}>( ?)<{t}>", r"\1", s)

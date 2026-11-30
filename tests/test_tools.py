@@ -356,7 +356,7 @@ class Sample(unittest.TestCase):
 class Normalize(unittest.TestCase):
     def test_spacing(self):
         self.assertEqual(normalize.norm_page("[[page 3]]\n\n\n“ Well ! ” said he ; “ I do n't know .”  Then -- nothing."),
-                         "[[page 3]]\n\n“Well!” said he; “I don't know.” Then—nothing.\n")
+                         "[[page 3]]\n\n“Well!” said he; “I don’t know.” Then—nothing.\n")
 
     def test_small_caps_lowered_and_tags_merged(self):
         self.assertEqual(normalize.norm_text("T<sc>HE MORNING</sc> was <i>very</i> <i>fine</i>"), "T<sc>he morning</sc> was <i>very fine</i>")
@@ -365,6 +365,11 @@ class Normalize(unittest.TestCase):
     def test_space_before_note_reference(self):
         self.assertEqual(normalize.norm_text("covered with thorns [[fnref *]] and flowers. 52,000. [[fnref †]]"),
                          "covered with thorns[[fnref *]] and flowers. 52,000.[[fnref †]]")
+
+    def test_apostrophe_between_letters_curled(self):
+        """*Rambles in Ceylon* and *Letters from the West Indies* (2026-11-30): drafts typed straight apostrophes."""
+        self.assertEqual(normalize.norm_text("Adam's Peak, I don't know, o'er"), "Adam’s Peak, I don’t know, o’er")
+        self.assertEqual(normalize.norm_text("the planters' cause, 'Tis so, '86"), "the planters' cause, 'Tis so, '86")
 
     def test_letters_never_change(self):
         s = "He shewed us the waggon to-day, . . . and Mr. B——'s connexion."
