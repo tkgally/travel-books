@@ -23,10 +23,22 @@ Scan check: all sheets, ~15 leaves full size, corners of every leaf by script, O
 frontispiece, title, first journal page checked by the session.
 
 ## Decisions
+- Picture for the book's page: the title page (the cover has no title). The publisher's notice before the title page (p0009)
+  is a left-out `front` division; the epigraph (p0015) a `dedication` division titled “Epigraph”.
+- The journal (pp. 19–209) has no chapters and the printed contents lists the running heads with pages: 14 `toc_entries` of the
+  editor's, each starting at a dated entry, titled with the dates and the printed contents' place names (spellings as printed:
+  Aguadella, Guadaloupe, Barbadoes, Laguayra); the division is split at them. Said in `notes_on_text`.
+- The corrections pass put 12 pictures mid-sentence; `move_pictures.py` put them after their paragraphs; p0056 needed a `[[cont]]`
+  first (preflight `image-splits`). A leftover “conse- quence” (p0067) joined. The title page's device (p0011) cropped as an ornament.
+- Crops (Opus subagent, 41): the head-piece on p0019 is cut at the top edge of the scan itself.
+- `places.json`: Puerto Rico and Saint Lucia added (Central America and the Caribbean).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-02 | Opus | 209 | 14.20 | no refusals, no errors |
+| corrections | 2026-12-02 | Sonnet | 209 | 7.11 | 36 changes (12 pictures moved mid-sentence) |
+| judge | 2026-12-02 | Opus | 21 spots | 0.65 | 16 verified (picture moves), 5 draft |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
