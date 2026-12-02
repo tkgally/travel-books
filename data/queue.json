@@ -3416,11 +3416,12 @@
    "place": "London",
    "publisher": "Edward Arnold",
    "images": 312,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-30",
-   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL: no match (pg_catalog.csv unavailable); Online Books Page: archive.org scans only; no Wikisource or Faded Page text (web search); exact-sentence search ('the odour of the Samoyede is peculiar to himself'): nothing; reprints print on demand only (British Library Historical Print Editions 2011, Trieste 2018). NOT checked: pg_catalog.csv, Open Library, WorldCat.",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL: no match (pg_catalog.csv unavailable); Online Books Page: archive.org scans only; no Wikisource or Faded Page text (web search); exact-sentence search ('the odour of the Samoyede is peculiar to himself'): nothing; reprints print on demand only (British Library Historical Print Editions 2011, Trieste 2018). NOT checked: pg_catalog.csv, Open Library, WorldCat. Re-checked 2026-12-02: not in pg_catalog.csv (full file, pglaf mirror); web search finds only raw OCR (distantreader) and page images (Toronto Public Library).",
    "note": "UC scan (London first edition), 500 ppi, jp2; fallback Toronto copy of the Chicago McClurg issue (polargleamsaccou00peeluoft). xvii + 211 pp.; 18 illustrations listed (16 plates, 2 maps): check every plate at the scan check. An 1893 voyage by Norway, Vaygach and the Kara Sea to the Yenisei mouth (Samoyed camps, convict labour), then Archangel; Chapter X is Captain Wiggins’s overland journey home across Siberia. Preface by Lord Dufferin; Chapter XII (by Jackson) and the appendices by other hands.",
-   "order": 318
+   "order": 318,
+   "started": "2026-12-02"
   },
   {
    "ia": "incidentsofcolle00dent",
