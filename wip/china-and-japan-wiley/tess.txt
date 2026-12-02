@@ -1,0 +1,51 @@
+# tess_compare: 493 pages; 43 word items; 4 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0240: pitch 37 against the book's 50 (0.74): small type typed as body text?
+p0241: pitch 38 against the book's 50 (0.76): small type typed as body text?
+p0459: pitch 31 against the book's 50 (0.62): small type typed as body text?
+p0455: 12 lines set closer from y 655 (gap under 0.96 of the book's 50): small type typed as body text?
+## Words
+p0023: print?   file “From”, tesseract “Hom”
+p0027: print?   file “City”, tesseract “Czty”
+p0028: print?   file “horses”, tesseract “harses”
+p0032: print?   file “why”, tesseract “whv”
+p0044: print?   file “Tokio”, tesseract “Zokio”
+p0045: print?   file “Jinrikishas”, tesseract “/iurikishas,”
+p0057: print?   file “offering”, tesseract “offerirg”
+p0099: print?   file “Public”, tesseract “Publi¢”
+p0105: print?   file “Sixth”, tesseract “Szxth”
+p0116: print?   file “feet”, tesseract “Yeet”
+p0121: print?   file “contains”, tesseract “€ontains”
+p0130: print?   file “sheep”, tesseract “sheép”
+p0157: print?   file “Kiang”, tesseract “Kzang”
+p0159: print?   file “fields”, tesseract “trelds”
+p0159: print?   file “are”, tesseract “dre”
+p0161: print?   file “ornaments”, tesseract “naments,”
+p0192: print?   file “jinrikisha”, tesseract “jzurikisha,”
+p0200: print?   file “cannon”, tesseract “canngn”
+p0240: print?   file “Sites”, tesseract “Stites,”
+p0257: print?   file “each”, tesseract “tach”
+p0293: print?   file “another”, tesseract “anothér”
+p0298: print?   file “inscriptions”, tesseract “scriptions”
+p0310: print?   file “reach”, tesseract “areach”
+p0326: print?   file “they”, tesseract “athey”
+p0353: print?   file “stand”, tesseract “estant”
+p0355: print?   file “six”, tesseract “stu-”
+p0360: print?   file “ken”, tesseract “ez”
+p0366: print?   file “Tokio”, tesseract “Zokio”
+p0375: print?   file “Ozaka”, tesseract “UZAKA,.”
+p0392: print?   file “Tokio”, tesseract “Zokio”
+p0393: print?   file “might”, tesseract “niight”
+p0417: print?   file “last”, tesseract “Jast”
+p0427: print?   file “before”, tesseract “béfore”
+p0439: print?   file “mediæval”, tesseract “medizval”
+p0460: print?   file “Japan”, tesseract “/apan”
+p0500: print?   file “literati”, tesseract “Uiterati”
+p0504: print?   file “which”, tesseract “wltich”
+p0505: print?   file “energy”, tesseract “exergy”
+p0505: print?   file “national”, tesseract “atonal”
+p0511: print?   file “taught”, tesseract “taugh®”
+p0515: print?   file “reason”, tesseract “veason.”
+p0533: print?   file “below”, tesseract “belew”
+p0543: print?   file “many”, tesseract “mafy”
