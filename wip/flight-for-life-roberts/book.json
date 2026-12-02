@@ -40,7 +40,8 @@
  "omitted_from_reading": "The printed contents and the index are in the JSON only.",
  "notes_on_text": [
   "The itinerary in Appendix E is printed sideways across five pages; it is given here as a table.",
-  "A footnote printed in two paragraphs (p. 155) is given as one paragraph."
+  "A footnote printed in two paragraphs (p. 155) is given as one paragraph.",
+  "On p. 344 (Appendix B) the printer set a line from lower on the page in place of another (“five or six soldiers. On July 27 the missionaries sent a messenger to”); the words of the missing line are not known, and the page is given as printed."
  ],
  "history": [
   {
@@ -96,7 +97,13 @@
    "kind": "index"
   }
  ],
- "waivers": [],
+ "waivers": [
+  {
+   "check": "misprints",
+   "match": "p0213",
+   "why": "the letters “th” named in a note on pronunciation (“like th in thou”), as printed"
+  }
+ ],
  "keep_hyphens": [
   "p0062",
   "p0157",
