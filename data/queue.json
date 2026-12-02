@@ -3402,12 +3402,14 @@
    "place": "Boston and Chicago",
    "publisher": "The Pilgrim Press",
    "images": 414,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-30",
    "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL: no match (pg_catalog.csv unavailable); Online Books Page: no items; exact-sentence web search ('Gombo is a Mongol about thirty years old'): nothing; title + reprint search: nothing. NOT checked: pg_catalog.csv, Open Library, WorldCat, Wikisource directly (API rate-limited; web search only). Re-checked 2026-12-02: not in pg_catalog.csv (full file, pglaf mirror); web search: no text found.",
    "note": "Princeton Theological Seminary scan, 350 ppi, jp2. 401 pp., page map continuous from p. 8; a folding map (leaf 337, photographed whole) and the Appendixes half-title on unnumbered leaves after p. 331. No list of illustrations; one plate seen (leaf 5): count plates at the scan check. An American missionary's escape from the Boxers in 1900: from Kalgan with a caravan across the Gobi to Urga and Kiakhta, then by tarantass and the Siberian railway; plain day-by-day narrative. Chapters XIX–XXIII describe Mongol religion, language and history; appendices and a glossary; a Boxer placard in romanized Chinese at the start.",
    "order": 317,
-   "started": "2026-12-02"
+   "started": "2026-12-02",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "ia": "polargleamsaccou00peelrich",
