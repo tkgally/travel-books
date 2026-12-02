@@ -3488,12 +3488,14 @@
    "place": "New York",
    "publisher": "G. W. Carleton & Co.",
    "images": 226,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-30",
    "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv (full file, pglaf mirror, to 2026-11-08); Online Books Page: HathiTrust page images only; Wikisource (web search) and Faded Page: none; exact-sentence search ('the crest of every wave was aflame'): nothing; reprints print on demand only. NOT checked: Open Library (down), WorldCat. Copyright 1875; the title page reads 1876 (check). Re-checked 2026-12-02: not in pg_catalog.csv (full file, pglaf mirror).",
    "note": "University of California scan, 500 ppi, jp2; the Getty copy (gri_33125000414090) has no jp2. 209 pp., page numbers continuous; about 30 captioned cuts in the text, no list. Dated diary of a schooner-yacht cruise from New York, winter 1874–75: Puerto Rico, St Croix, St Thomas, Saba, Guadeloupe, Martinique, St Lucia, Barbados, Trinidad (the Pitch Lake), La Guaira and Caracas, Santiago de Cuba, Havana, home by Charleston. Light, humorous voice. Racial slurs in the text and one running head (p. 96). The contents prints San Domingo 152 before Caribbean Sea 153 (as printed).",
    "order": 322,
-   "started": "2026-12-02"
+   "started": "2026-12-02",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "ia": "lettersfromwesti00lloy",
