@@ -1,0 +1,172 @@
+{
+ "id": "west-india-pickles-talboys",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "West India Pickles",
+ "subtitle": "Diary of a Cruise through the West Indies in the Yacht Josephine",
+ "short_title": "West India Pickles",
+ "authors": [
+  {
+   "name": "W. P. Talboys",
+   "sort": "Talboys, W. P."
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. W. Carleton & Co.",
+ "year": 1876,
+ "edition_statement": "First edition (title page dated 1876; copyright 1875)",
+ "regions": [
+  "Puerto Rico",
+  "US Virgin Islands",
+  "Guadeloupe",
+  "Martinique",
+  "Saint Lucia",
+  "Barbados",
+  "Trinidad and Tobago",
+  "Venezuela",
+  "Cuba",
+  "United States"
+ ],
+ "period": "1874–75",
+ "subjects": [
+  "Yachting",
+  "Caribbean"
+ ],
+ "summary": "W. P. Talboys, a member of the New York Yacht Club, kept this diary of a winter cruise in the yacht Josephine with a few friends, from New York in November 1874 to February 1875. They call at Puerto Rico, St. Croix and St. Thomas, Saba, Guadeloupe, Martinique, St. Lucia, Barbados, Tobago, and Trinidad, where they visit the Pitch Lake and San Fernando; go to La Guaira and Caracas in Venezuela; and then sail by Santiago de Cuba to Havana and home by Charleston, through storms. The tone is light and joking, and there are about thirty-six engravings of people and places. His descriptions of Black people and of Chinese and Indian workers use the racial terms and attitudes of the time.",
+ "source": {
+  "ia_identifier": "westindiapickles00talb",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   46,
+   47,
+   225,
+   226,
+   227,
+   228,
+   229
+  ]
+ },
+ "omitted_from_reading": "The publisher’s notice before the title page and the printed contents (whose place headings are used in the contents of this edition) are in the JSON only.",
+ "notes_on_text": [
+  "The journal has no chapters; its contents in this edition are the editor’s, with dates and the place headings of the printed contents, which are the book’s running heads."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0027",
+   "starts": "November 7th",
+   "title": "7–16 November: Leaving New York; at sea"
+  },
+  {
+   "at": "p0038",
+   "starts": "November 17th",
+   "title": "17–19 November: Porto Rico; Aguadella"
+  },
+  {
+   "at": "p0048",
+   "starts": "November 20th",
+   "title": "20–26 November: Santa Cruz; St. Thomas"
+  },
+  {
+   "at": "p0064",
+   "starts": "November 27th",
+   "title": "27 November – 2 December: Saba Island; Guadaloupe"
+  },
+  {
+   "at": "p0073",
+   "starts": "December 3d",
+   "title": "3–7 December: Basse Terre; Martinique"
+  },
+  {
+   "at": "p0087",
+   "starts": "December 8th",
+   "title": "8–14 December: St. Lucia; Barbadoes"
+  },
+  {
+   "at": "p0101",
+   "starts": "December 15th",
+   "title": "15–19 December: Tobago; Trinidad; Port of Spain"
+  },
+  {
+   "at": "p0113",
+   "starts": "December 20th",
+   "title": "20–27 December: The Pitch Lake; San Fernando"
+  },
+  {
+   "at": "p0129",
+   "starts": "December 28th",
+   "title": "28–29 December: South America; Laguayra; Caracas"
+  },
+  {
+   "at": "p0151",
+   "starts": "December 30th",
+   "title": "30 December – 5 January: Life in Caracas; the Caribbean Sea; San Domingo"
+  },
+  {
+   "at": "p0164",
+   "starts": "January 6th",
+   "title": "6–12 January: Santiago de Cuba"
+  },
+  {
+   "at": "p0183",
+   "starts": "January 13th",
+   "title": "13–21 January: The southern coast of Cuba; Havana"
+  },
+  {
+   "at": "p0197",
+   "starts": "January 22d",
+   "title": "22–31 January: Life in Havana; departure; heavy weather"
+  },
+  {
+   "at": "p0208",
+   "starts": "February 1st",
+   "title": "1–16 February: Charleston; Beaufort; the end of the cruise"
+  }
+ ],
+ "ornaments": [],
+ "waivers": []
+}
