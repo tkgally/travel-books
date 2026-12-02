@@ -27,6 +27,13 @@ Scan check: all sheets and ~15 leaves at full size, Opus subagent, 2026-12-02: g
   (“draft kept: the verifier dropped a picture”, where the verifier had moved it): removed by hand.
 - p0131: two drawings printed overlapping, one caption (“Our House”): two crops, the overlap painted out.
 - Two descriptions corrected after the crops (p0137, p0175).
+- Spot-read (Opus subagent): 13 changes — æ restored in four Latin names where the corrections pass and judge had made œ
+  (Petrœca stays œ, Petroeca on p0120 as printed); “Nelsôn” (p. 79) marked `[[corr]]`; straight apostrophes in dialect curled;
+  small capitals on the title page; en dashes in the contents. Dialect forms (stoppin’, ’ungry, har, ’andsome) are the author's.
+- p0220 (p. 202): the lower right corner is torn away (eight line ends; missed by the scan check, no 〓 in the draft); the
+  spot-read inferred the letters as `[[supplied]]`; the session read them on the UC copy (incidentsofcolle00dentrich, page n219):
+  all eight as inferred, so typed plain and said in `notes_on_text`.
+- `keep_hyphens`: tail-feathers (p0059), reddish-brown (p0204).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
@@ -34,6 +41,7 @@ Scan check: all sheets and ~15 leaves at full size, Opus subagent, 2026-12-02: g
 | draft | 2026-12-02 | Opus | 283 | 18.90 | no refusals, no errors |
 | corrections | 2026-12-02 | Sonnet | 283 | 9.45 | 51 changes (27 pictures moved mid-sentence) |
 | judge | 2026-12-02 | Opus | 47 spots | 1.17 | 43 verified (picture moves; ligatures æ/œ to settle), 3 draft, 1 picture kept |
+| audit | 2026-12-02 | Opus | 6 pages | 0.36 | 30/30, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
