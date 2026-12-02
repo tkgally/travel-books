@@ -3267,11 +3267,13 @@
    "place": "Cincinnati",
    "publisher": "Hitchcock and Walden",
    "images": 566,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "JATSI 49. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Library of Congress scan, 600 ppi, jp2 zip and scandata, 566 images (also a Google scan and a DLI copy). Rule 2 met: not in the PG catalogue (complete mirror file); Online Books Page: no listing; exact sentence (p. 381) found nothing. Rule 3 met: no edition after 1914 found. NOT checked: Wikisource (rate-limited), WorldCat. Rule 4 partly met: first-person narrative of an 1877–78 tour, but chapters XXIX–XXXIII (pp. 436–547, about a fifth) are essays on Christianity and the religions and women of China and Japan. Re-checked 2026-12-02: not in pg_catalog.csv (full file, pglaf mirror).",
    "note": "Pages 547, no index; about 60 wood engravings in the text pages; 3 maps in the pagination (to be confirmed). Contents misprint: XXX at 462, XXXI at 458. A Methodist bishop's visitation from San Francisco to Yokohama, Peking, Kiukiang, Foochow and Canton, then Hakodate, Kobe, Osaka, the Inland Sea, Nagasaki and Tokyo; plain and earnest. Long: after Finck.",
-   "started": "2026-12-02"
+   "started": "2026-12-02",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "order": 310,
