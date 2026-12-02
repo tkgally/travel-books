@@ -117,6 +117,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Tissue guards over plates show the plate or the facing text through: leave them out of the draft (they invite ghost text) and waive each in `leaves`.
 - A picture printed above a chapter's `#` heading (a head-piece photograph) ends the previous chapter unless it is an ornament: put its `[[image:]]` after the heading (*Trans-Caspia* p0166: caught by the rendered look); and after the `[[subtitle]]` line, or the chapter's title drops out of the contents (*An Artist in the Himalayas*: 8 chapters, caught by reading the compiled contents).
 - A `toc_title` written by hand is plain text: its italics are lost.
+- A book with a head-piece over every chapter: the draft left out two of 33 and the crop subagents, working from the draft's image lines, did not see it; the spot-read did (*China and Japan*, 2026-12-02). Count the head-pieces against the chapters by script (`grep -B3 '^# '`).
 - Decorative chapter head-pieces and tail-pieces: drafts mark each as `[[image:]]`; keep them, crop them, list them
   in `book.json` `ornaments` (shown small; Tom, 2026-11-20).
 - A picture can split a sentence before a capitalized word ("chief of the | Easterlings", *By Fell and Fjord* p0224):
