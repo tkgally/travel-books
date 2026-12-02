@@ -40,7 +40,6 @@
  },
  "omitted_from_reading": "The printed contents and list of illustrations, and the book’s title printed above Chapter I, are in the JSON only.",
  "notes_on_text": [
-  "The printed contents give the pages of Chapters XXX and XXXI as 462 and 458; they begin on pages 452 and 468.",
   "Three engravings have no printed caption in this copy (the Great Wall, a temple of Confucius, and the scene the list of illustrations calls “Canton Peddler”); their captions, in square brackets, are taken from the list of illustrations."
  ],
  "history": [
@@ -151,7 +150,25 @@
   "p0460-1",
   "p0476-1",
   "p0499-1",
-  "p0528-1"
+  "p0528-1",
+  "p0259-1",
+  "p0426-1"
  ],
- "waivers": []
+ "waivers": [],
+ "keep_hyphens": [
+  "p0058",
+  "p0132",
+  "p0150",
+  "p0168",
+  "p0196",
+  "p0459"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "29/29",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
