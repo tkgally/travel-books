@@ -273,6 +273,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Tables printed sideways (*Through Fanteeland*, 11 pages of route tables, 2026-11-29): make upright copies of those leaves in the scratchpad and give them to the draft, the corrections pass (`--images` that folder, `--pages` those leaves) and the judge (a folder of links to all leaves with the upright ones in their place); the drafts were then clean. Ditto marks came out as ” and ,, — set them as „ (preflight `spacing` lists the ” forms).
 - Inscriptions in capitals without word spaces (Greek, *Across Persia*, 2026-11-27) overflow a 390 px screen: type them as `<verse>` (one printed line a line) and give the book `css_extra` `.book .verse .line { overflow-wrap: anywhere; }`; the rendered look measures `scrollWidth`.
 
+- A glossary of pronunciations in dictionary marks (macron, breve, circumflex, primes; *A Flight for Life*, 35 pages): the draft and the corrections pass differed on breve against macron in 20 spots, and the judge took the macron by habit. An Opus subagent reading every mark on 3x crops of the full-resolution leaves changed about 120 marks in all directions (and 61 stress marks typed as ' or ’). Give such pages that pass every time; the 1800 px leaves are not enough.
+
 ## Trigger: quotations in another language
 
 - Drafts close up the printed space after an elided Italian article ("l’ affare" → "l’affare") in some places and keep it
