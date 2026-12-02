@@ -3440,12 +3440,14 @@
    "place": "Boston",
    "publisher": "Lee and Shepard",
    "images": 298,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-30",
    "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv (full file, from the pglaf mirror); not on PG Australia; Wikisource, Faded Page: none; Online Books Page: HathiTrust page images only; raw OCR only at distantreader.org and BHL; exact-sentence searches ('They called father Mr. Dennis', 'Narinuma'): nothing; reprints print on demand only. NOT checked: ENZB (403), WorldCat. Listed among the rejected on 2026-11-20 as 'not fully vetted; possible later': now vetted. Re-checked 2026-12-02: not in pg_catalog.csv (full file, pglaf mirror).",
    "note": "Boston Public Library scan (2024), 360 ppi, jp2; page numbers run 3–272 with no gaps. About 60 pen drawings by the author, many in the text, some full-page (some captions turned); no list of illustrations. 12 chapters. A young American naturalist travels with his father and brother collecting birds and insects: by emigrant train to San Francisco, New Zealand, Victoria and Queensland (1881–82), then Port Moresby and the Astrolabe Range in New Guinea, living in Papuan villages; ends with the father's death. Plain, lively narrative with dialogue.",
    "order": 319,
-   "started": "2026-12-02"
+   "started": "2026-12-02",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "ia": "southernworldjou00youniala",

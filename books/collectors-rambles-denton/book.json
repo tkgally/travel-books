@@ -1,0 +1,97 @@
+{
+ "id": "collectors-rambles-denton",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "Incidents of a Collector’s Rambles in Australia, New Zealand, and New Guinea",
+ "short_title": "A Collector’s Rambles",
+ "authors": [
+  {
+   "name": "Sherman F. Denton",
+   "sort": "Denton, Sherman F."
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Lee and Shepard",
+ "year": 1889,
+ "edition_statement": "First edition (1889)",
+ "regions": [
+  "United States",
+  "New Zealand",
+  "Australia",
+  "Papua New Guinea"
+ ],
+ "period": "1881–83",
+ "subjects": [
+  "Natural history collecting",
+  "Birds",
+  "Maori",
+  "Papuans"
+ ],
+ "summary": "Sherman F. Denton, an artist to the United States Fish Commission when the book appeared, went out in 1881 with his father, William Denton, and his brother Shelley to collect birds, insects, and other specimens. They cross America by emigrant train to San Francisco and sail to New Zealand, then work in Victoria and Queensland, and finally go to New Guinea, where they live among the people of the villages inland from Port Moresby. The book tells of their camps, hunting and skinning, the animals and plants they found, and the people they met, with much dialogue; it ends with the father’s death of fever in New Guinea in 1883. Denton illustrated it with his own pen drawings.",
+ "source": {
+  "ia_identifier": "incidentsofcolle00dent",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   297
+  ]
+ },
+ "omitted_from_reading": "The printed contents and the book’s title printed above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The lower right corner of page 202 is torn away in the copy scanned; the letters lost there are read from another scan of the same edition at the Internet Archive (incidentsofcolle00dentrich)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "waivers": [],
+ "keep_hyphens": [
+  "p0059",
+  "p0204"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
