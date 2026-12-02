@@ -31,6 +31,11 @@ frontispiece, title, first journal page checked by the session.
 - The corrections pass put 12 pictures mid-sentence; `move_pictures.py` put them after their paragraphs; p0056 needed a `[[cont]]`
   first (preflight `image-splits`). A leftover “conse- quence” (p0067) joined. The title page's device (p0011) cropped as an ornament.
 - Crops (Opus subagent, 41): the head-piece on p0019 is cut at the top edge of the scan itself.
+- Spot-read (Opus subagent): title page as four printed lines; a space after “L——” as printed (9 places); 44 pages' dates made
+  `<i>Month</i> N<i>th.</i>—` as printed; `[[cont]]` on seven flush-left continuations after verse, one stanza join undone;
+  6 printed misprints marked (a a, aud, galieries, sland, banishnent, adtional). Session: “we we” at a line end marked;
+  “sweetness. and” typed with the comma set (its tail did not print). “might might” (a joke about a stutterer) and “in in” waived.
+  The entry for 16 February stands before 13 February as printed (noted).
 - `places.json`: Puerto Rico and Saint Lucia added (Central America and the Caribbean).
 
 ## Runs
@@ -39,6 +44,7 @@ frontispiece, title, first journal page checked by the session.
 | draft | 2026-12-02 | Opus | 209 | 14.20 | no refusals, no errors |
 | corrections | 2026-12-02 | Sonnet | 209 | 7.11 | 36 changes (12 pictures moved mid-sentence) |
 | judge | 2026-12-02 | Opus | 21 spots | 0.65 | 16 verified (picture moves), 5 draft |
+| audit | 2026-12-02 | Opus | 6 pages | 0.36 | 30/30, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

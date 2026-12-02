@@ -186,5 +186,13 @@
    "match": "p0182",
    "why": "“we turn in in perfect quiet”: correct English"
   }
- ]
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
