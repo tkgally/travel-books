@@ -1,0 +1,82 @@
+{
+ "id": "china-and-japan-wiley",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "China and Japan",
+ "subtitle": "A Record of Observations Made during a Residence of Several Years in China, and a Tour of Official Visitation to the Missions of Both Countries in 1877–78",
+ "short_title": "China and Japan",
+ "authors": [
+  {
+   "name": "I. W. Wiley",
+   "sort": "Wiley, I. W."
+  }
+ ],
+ "place": "Cincinnati",
+ "publisher": "Hitchcock and Walden",
+ "year": 1879,
+ "edition_statement": "First edition (1879)",
+ "regions": [
+  "China",
+  "Japan"
+ ],
+ "period": "1877–78",
+ "subjects": [
+  "Missions",
+  "Methodist Episcopal Church",
+  "Peking",
+  "Foochow"
+ ],
+ "collection": "jatsi",
+ "summary": "Isaac William Wiley, a bishop of the Methodist Episcopal Church who had been a missionary physician at Foochow in the early 1850s, set out in July 1877 with his wife and daughter on an official visit to his church’s missions in China and Japan. He sails from San Francisco to Shanghai and goes on to Peking, which he describes at length, to Kiukiang on the Yangtze, and to Foochow, where he organizes a conference and writes of the city, its history, a wedding, temples, Confucius, and the monastery of the Bubbling Spring; then by Hong Kong to Canton. In Japan he travels between Yokohama and Nagasaki by Kobe and the Inland Sea, sails north to Hakodate in the snow, and describes Yokohama and Tokyo. The last five chapters are essays on Christianity in China and Japan, the religions of both countries, and the position of women. About sixty wood engravings and three maps illustrate the text.",
+ "source": {
+  "ia_identifier": "chinajapanrecord00wile",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   546,
+   547,
+   567
+  ]
+ },
+ "omitted_from_reading": "The printed contents and list of illustrations, and the book’s title printed above Chapter I, are in the JSON only.",
+ "notes_on_text": [
+  "The printed contents give the pages of Chapters XXX and XXXI as 462 and 458; they begin on pages 452 and 468."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Pronunciation"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  }
+ ],
+ "ornaments": [],
+ "waivers": []
+}
