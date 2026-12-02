@@ -193,6 +193,7 @@ python3 $R/tools/move_pictures.py $W/pages          # pictures typed mid-paragra
 - Page joins: preflight's `joins` and `hyphen-joins` lists; `keep_hyphens` for real compounds.
 - Notes: marks pair up; a note continued over the page is `[[fn cont]]`.
 - Printer's errors: `[[corr printed|corrected]]` only for the unmistakable (`style.md`).
+- **Pages of marked pronunciations or many accents** (a glossary, a pronunciation key, a vocabulary; review after 165 books): an Opus subagent reads every mark on 3x crops of the full-resolution leaves (`prep_pages.py --full`), not on the 1800 px pages; the judge sides with the more usual mark (*Rambles in Ceylon* “cathedrâ”, *A Flight for Life* about 120 marks in its glossary).
 - **A printed errata list** (review after 130 books): apply it right after the judge, by an Opus subagent with crops, each entry's
   printed word checked on the scan (insertions and deletions attached to a neighbouring word: `[[corr sold|sold to them]]`). An errata
   word that the file already has in its corrected form is a silent correction by the models, not a sign that the print is right:
