@@ -365,8 +365,9 @@ def check_omitted_edges(pages, divisions=(), ornaments=(), frontispiece=()):
                     items.append(f"{leaf}: picture {pid} on a leaf bound inside the left-out division that starts on "
                                  f"{cur[1]}: in no edition; give it a reading division or list it in `frontispiece`")
         # (c) a picture inside a `front` division after the title page (a head-title above Chapter I) is lost
-        # from every edition (*Untrodden Paths in Roumania*, 2026-11-29); an ornament there opens the next division
-        k, n = 0, 0
+        # from every edition (*Untrodden Paths in Roumania*, 2026-11-29); an ornament there opens the next division.
+        # Only on the heading's own leaf: a plate on a later leaf of the division is (d) above (*Polar Gleams*).
+        k, n, in_front = 0, 0, False
         for ln in lines:
             if ln.startswith("# "):
                 k += 1
