@@ -19,10 +19,21 @@ question-and-answer passage p0232–p0233. Captions in small capitals.
 Scan check: all sheets and ~15 leaves at full size, Opus subagent, 2026-12-02: good; frontispiece, title, Chapter I checked by the session.
 
 ## Decisions
+- Picture for the book's page: the title page (the cover has no title); stamp and pencil painted out in the crop.
+- The book's title printed above Chapter I: a left-out `front` division (`n` 1), the chapter `n` 2. Chapters have no titles,
+  only summaries: `"toc": {"subtitles": "all"}`.
+- Pictures set in the text column: the corrections pass put 27 mid-sentence (`[[cont]]` after the caption) and the judge agreed
+  each time; `move_pictures.py` put them after their paragraphs. The judge also kept a second copy of the p0165 mudskipper
+  (“draft kept: the verifier dropped a picture”, where the verifier had moved it): removed by hand.
+- p0131: two drawings printed overlapping, one caption (“Our House”): two crops, the overlap painted out.
+- Two descriptions corrected after the crops (p0137, p0175).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-02 | Opus | 283 | 18.90 | no refusals, no errors |
+| corrections | 2026-12-02 | Sonnet | 283 | 9.45 | 51 changes (27 pictures moved mid-sentence) |
+| judge | 2026-12-02 | Opus | 47 spots | 1.17 | 43 verified (picture moves; ligatures æ/œ to settle), 3 draft, 1 picture kept |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
