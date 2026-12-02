@@ -49,7 +49,8 @@
  },
  "omitted_from_reading": "The publisher’s notice before the title page and the printed contents (whose place headings are used in the contents of this edition) are in the JSON only.",
  "notes_on_text": [
-  "The journal has no chapters; its contents in this edition are the editor’s, with dates and the place headings of the printed contents, which are the book’s running heads."
+  "The journal has no chapters; its contents in this edition are the editor’s, with dates and the place headings of the printed contents, which are the book’s running heads.",
+  "The entry for 16 February stands before the entry for 13 February, as printed."
  ],
  "history": [
   {
@@ -174,5 +175,16 @@
   "p0027-1",
   "p0011-1"
  ],
- "waivers": []
+ "waivers": [
+  {
+   "check": "doubled-words",
+   "match": "p0151",
+   "why": "“what might might happen to a confirmed stutterer”: the author's joke, as printed"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0182",
+   "why": "“we turn in in perfect quiet”: correct English"
+  }
+ ]
 }
