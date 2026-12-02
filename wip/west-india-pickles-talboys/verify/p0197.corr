@@ -1,7 +1,0 @@
-Two changes are needed. "Elysées" should read "Elysées" with the accent as printed, which the draft has as "Elysées" already, so only the following differ: "Alexandre" should be "Alexandre" (matches), so I checked the rest.
-
-The draft's "ménu" matches the print. The draft's "Champs Elysées" matches too. The "I" in the "Bourbon, but I" line matches.
-
-Two differences remain:
-
-{"find": "Champs Elysées", "replace": "Champs Elysées"}
