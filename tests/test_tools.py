@@ -1896,6 +1896,20 @@ class OmittedEdges(unittest.TestCase):
         pages[1] = ("p0023", "[[page ?]]\n\n# A Title.\n\n[[image: a band of leaves]]\n\n# Chapter I.\n\nText.\n")
         self.assertEqual(preflight.check_omitted_edges(pages, divs, {"p0023-1"}), [])
 
+    def test_plate_after_half_title_in_body_listed_once(self):
+        # *Polar Gleams* (2026-12-02): a half-title before a late chapter (kind front, left out) with the chapter's
+        # portrait bound two leaves later: preflight crashed (IndexError on the later leaf, which has no heading).
+        # The plate is in no edition: listed once, as a plate inside a left-out division; `frontispiece` brings it in.
+        divs = [{"at": "p0009", "kind": "titlepage"}, {"at": "p0241", "kind": "front", "title": "Half-title"}]
+        pages = [("p0009", "[[page ?]]\n\n[[center]] A Title\n"),
+                 ("p0240", "[[page 182]]\n\nText.\n"),
+                 ("p0241", "[[page ?]]\n\n# A Letter.\n"),
+                 ("p0244", "[[page ?]]\n[[image: a portrait]]\n[[caption]] F. G. Jackson.\n"),
+                 ("p0245", "[[page 185]]\n# Chapter XII\n\nText.\n")]
+        items = preflight.check_omitted_edges(pages, divs)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0244"])
+        self.assertEqual(preflight.check_omitted_edges(pages, divs, frontispiece=["p0244-1"]), [])
+
     def test_plate_leaf_inside_left_out_list_listed(self):
         # *Wanderings in a Wild Country* (2026-11-29), *Clark* and *Whittingham* before it: a folding map bound after
         # the list of illustrations falls into that division and is in no edition; only the rendered looks saw it.

@@ -1,0 +1,97 @@
+# tess_compare: 345 pages; 74 word items; 19 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0113: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0187: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0341: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0343: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0345: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0347: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0349: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0351: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0353: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0355: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0357: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0342: 17 lines set closer from y 821 (gap under 0.96 of the book's 51): small type typed as body text?
+p0344: 30 lines set closer from y 251 (gap under 0.96 of the book's 51): small type typed as body text?
+p0348: 8 lines set closer from y 172 (gap under 0.96 of the book's 51): small type typed as body text?
+p0350: 19 lines set closer from y 172 (gap under 0.96 of the book's 51): small type typed as body text?
+p0352: 30 lines set closer from y 197 (gap under 0.96 of the book's 51): small type typed as body text?
+p0354: 30 lines set closer from y 138 (gap under 0.96 of the book's 51): small type typed as body text?
+p0356: 8 lines set closer from y 150 (gap under 0.96 of the book's 51): small type typed as body text?
+p0358: 19 lines set closer from y 167 (gap under 0.96 of the book's 51): small type typed as body text?
+## Words
+p0034: print?   file “etc”, tesseract “ete.”
+p0045: print?   file “official”, tesseract “cfficial”
+p0052: print?   file “quieted”, tesseract “quicted”
+p0064: print?   file “land”, tesseract “Jand”
+p0078: print?   file “butter”, tesseract “buttér”
+p0080: print?   file “rice”, tesseract “tice,”
+p0089: print?   file “against”, tesseract “ayainst”
+p0093: print?   file “handles”, tesseract “hondles”
+p0106: print?   file “large”, tesseract “Iarge”
+p0117: print?   file “rifles”, tesseract “rifies”
+p0125: print?   file “prairie”, tesseract “pfairie”
+p0137: print?   file “left”, tesseract “leit”
+p0150: print?   file “between”, tesseract “bétween”
+p0151: print?   file “Kalgan”, tesseract “Katcan”
+p0152: print?   file “and”, tesseract “andl”
+p0154: print?   file “one”, tesseract “ene”
+p0185: print?   file “thousand”, tesseract “thotisand”
+p0186: print?   file “Nästegard”, tesseract “Nastegard”
+p0187: print?   file “far”, tesseract “iar”
+p0201: print?   file “connection”, tesseract “connectjon”
+p0201: print?   file “Nästegard”, tesseract “Nastegard,”
+p0201: print?   file “monasteries”, tesseract “monasteties”
+p0216: print?   file “mule”, tesseract “muley”
+p0225: print?   file “China”, tesseract “Chirta.”
+p0240: print?   file “reeking”, tesseract “recking”
+p0247: print?   file “Nästegard”, tesseract “Nastegard,”
+p0251: print?   file “Nästegard”, tesseract “Nastegard”
+p0251: print?   file “Nästegard”, tesseract “Nastegard”
+p0253: print?   file “left”, tesseract “leit”
+p0262: print?   file “Nästegard”, tesseract “Nastegard”
+p0264: print?   file “left”, tesseract “leit”
+p0267: print?   file “Nästegard”, tesseract “Nastegard”
+p0273: print?   file “Nästegard”, tesseract “Nastegard”
+p0273: print?   file “Nästegard”, tesseract “Nastegard”
+p0274: print?   file “Nästegard”, tesseract “Nastegard”
+p0275: print?   file “Nästegard”, tesseract “Nastegard”
+p0275: print?   file “Nästegard”, tesseract “Nastegard”
+p0275: print?   file “hours”, tesseract “hotirs.”
+p0276: print?   file “Nästegard”, tesseract “Nastegard”
+p0276: print?   file “Nästegard”, tesseract “Nastegard”
+p0277: print?   file “Nästegard”, tesseract “Nastegard”
+p0278: print?   file “Nästegard”, tesseract “Nastegard”
+p0278: print?   file “Nästegard”, tesseract “Nastegard”
+p0279: print?   file “Nästegard”, tesseract “Nastegard”
+p0280: print?   file “Nästegard”, tesseract “Niastegard”
+p0283: print?   file “Nästegard”, tesseract “Nastegard”
+p0283: print?   file “Nästegard”, tesseract “Nastegard”
+p0283: print?   file “Nästegard”, tesseract “Nastegard”
+p0285: print?   file “Nästegard”, tesseract “Nastegard”
+p0289: print?   file “caravan”, tesseract “-carayan”
+p0289: print?   file “with”, tesseract “witii”
+p0291: print?   file “thankful”, tesseract “thankiul”
+p0291: print?   file “After”, tesseract “Aiter”
+p0294: print?   file “Nästegard”, tesseract “Nastegard”
+p0294: print?   file “Nästegard”, tesseract “Nastegard,”
+p0296: print?   file “Nästegard”, tesseract “Nastegard”
+p0304: print?   file “Nästegard”, tesseract “Nastegard”
+p0304: print?   file “our”, tesseract “otf”
+p0305: print?   file “Nästegard”, tesseract “Nastegard”
+p0306: print?   file “steep”, tesseract “sieep”
+p0308: print?   file “Nästegard”, tesseract “Nastegard”
+p0309: print?   file “unexpected”, tesseract “tnexpected”
+p0313: print?   file “attached”, tesseract “tached,”
+p0315: print?   file “Nästegard”, tesseract “Nastegard”
+p0317: print?   file “Nästegard”, tesseract “Nastegard”
+p0318: print?   file “little”, tesseract “jittle”
+p0323: print?   file “and”, tesseract “atd”
+p0324: print?   file “Nästegard”, tesseract “Nastegard”
+p0333: print?   file “Nästegard”, tesseract “Nastegard”
+p0333: print?   file “Nästegard”, tesseract “Nastegard”
+p0334: print?   file “Nästegard”, tesseract “Nastegard!”
+p0341: print?   file “Nästegard”, tesseract “Nastegard”
+p0354: print?   file “should”, tesseract “shouid”
+p0356: print?   file “Heaven”, tesseract “Heayen.?”

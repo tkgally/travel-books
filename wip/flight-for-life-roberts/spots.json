@@ -1,0 +1,255 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page ?]]\n\n# Contents.",
+   "draft": "[[page ?]]",
+   "verified": "[[page ?]]\n\n# Contents.",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] XXI ⏎  ⏎ [[center]] <sc>The Rise of the Mongol Empi"
+  }
+ ],
+ "p0062": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "rain had fallen during",
+   "replace": "rain had\n\n[[image: photograph of a Western woman standing with a group of Chinese girls in padded jackets]]\n[[caption]] <sc>Girls’ Boarding School, Kalgan.—Miss Engh and Pupils</sc>\n\nfallen during",
+   "draft": "rain had fallen durin",
+   "verified": "rain had\n\n[[image: photograph of a Western woman standing with a group of Chinese girls in padded jackets]]\n[[caption]] <sc>Girls’ Boarding School, Kalgan.—Miss Engh and Pupils</sc>\n\nfallen durin",
+   "context": " in August. On the occasion of our journey, as scarcely any rain had fallen during an entire year, there was little verdure to be seen. Neithe"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": " waving\n\n[[image: photograph of a Western woman standing with a group of Chinese girls in padded jackets]]\n[[caption]] <sc>Girls’ Boarding School, Kalgan.—Miss Engh and Pupils</sc>",
+   "replace": " waving",
+   "draft": " waving\n\n[[image: photograph of a Western woman standing with a group of Chinese girls in padded jackets]]\n[[caption]] <sc>Girls’ Boarding School, Kalgan.—Miss Engh and Pupils</sc>",
+   "verified": " waving",
+   "context": "e responsible and worthy of death. It was believed that by a waving ⏎  ⏎ [[image: photograph of a Western woman standing with a group of Chinese girls in padded jackets]] ⏎ [[caption]] <sc>Girls’ Boarding School, Kalgan.—Miss Engh and Pupils</sc> ⏎ "
+  }
+ ],
+ "p0087": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "day’s journey, he leaves his horse in exchange for a fresh one. The horses are not injured, as each one can rest and graze the most of the time. In due season the rider comes back by the same route, and brings each horse back to its owner. This is the common method of traveling, and speaks well for the",
+   "replace": "day’s",
+   "draft": "day’s journey, he leaves his horse in exchange for a fresh one. The horses are not injured, as each one can rest and graze the most of the time. In due season the rider comes back by the same route, and brings each horse back to its owner. This is the common method of traveling, and speaks well for the",
+   "verified": "day’s",
+   "context": "ys of horses to any distance, for, at the beginning of each day’s journey, he leaves his horse in exchange for a fresh one. The horses are not injured, as each one can rest and graze the most of the time. In due season the rider comes back by the same route, and brings each horse back to its owner. This is the common method of traveling, and speaks well for the ⏎  ⏎ [[image: photograph of two Chinese women standing in a gar"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "Mrs. Yen in Mourning",
+   "replace": "Mrs. Yen in Mourning\n\n[[cont]] journey, he leaves his horse in exchange for a fresh one. The horses are not injured, as each one can rest and graze the most of the time. In due season the rider comes back by the same route, and brings each horse back to its owner. This is the common method of traveling, and speaks well for the",
+   "draft": " in Mourning",
+   "verified": " in Mourning\n\n[[cont]] journey, he leaves his horse in exchange for a fresh one. The horses are not injured, as each one can rest and graze the most of the time. In due season the rider comes back by the same route, and brings each horse back to its owner. This is the common method of traveling, and speaks well for the",
+   "context": "gan Women</sc> ⏎ [[caption]] Bible Woman in White ⏎ [[caption]] Mrs. Yen in Mourning ⏎ "
+  }
+ ],
+ "p0197": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "depresses one’s self-respect, and makes it almost impossible to aspire to live a noble life.",
+   "replace": "depresses one’s",
+   "draft": "resses one’s self-respect, and makes it almost impossible to aspire to live a noble life.",
+   "verified": "resses one’s",
+   "context": "ss than human in the near future, destroys the moral sense, depresses one’s self-respect, and makes it almost impossible to aspire to live a noble life. ⏎  ⏎ [[image: Photograph of an armoured, seated idol on a carve"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[caption]] <sc>Idols in Temple.—Kalgan</sc>",
+   "replace": "[[caption]] <sc>Idols in Temple.—Kalgan</sc>\n\n[[cont]]self-respect, and makes it almost impossible to aspire to live a noble life.",
+   "draft": "—Kalgan</sc>",
+   "verified": "—Kalgan</sc>\n\n[[cont]]self-respect, and makes it almost impossible to aspire to live a noble life.",
+   "context": " throne, with smaller figures on either side, in a temple]] ⏎ [[caption]] <sc>Idols in Temple.—Kalgan</sc> ⏎  ⏎ This religion never is at its best, except in books, that "
+  }
+ ],
+ "p0247": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Beautiful,” the Consulate at Urga",
+   "replace": "Beautiful,” The Consulate at Urga",
+   "draft": "Beautiful,” the Consulate",
+   "verified": "Beautiful,” The Consulate",
+   "context": "[[page 243]] ⏎  ⏎ # Chapter XXIV ⏎  ⏎ [[subtitle]] In the “House Beautiful,” the Consulate at Urga ⏎  ⏎ Our stay in Urga was only four days. The consul-general, a"
+  }
+ ],
+ "p0355": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Yŭcho",
+   "replace": "Yücho",
+   "draft": "Yŭcho",
+   "verified": "Yücho",
+   "context": "[[page 349]] ⏎  ⏎ # Appendix C ⏎  ⏎ ## A Boxer Prayer from Yŭcho ⏎  ⏎ The god of wealth, who adds to our happiness sends down th"
+  }
+ ],
+ "p0357": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# Appendix D\n\n[[subtitle]] Mongolia Before the Mongols\n\nThe people",
+   "replace": "# Appendix D\n\n## Mongolia Before the Mongols\n\nThe people",
+   "draft": "Appendix D\n\n[[subtitle]] Mongolia Be",
+   "verified": "Appendix D\n\n## Mongolia Be",
+   "context": "[[page 351]] ⏎  ⏎ # Appendix D ⏎  ⏎ [[subtitle]] Mongolia Before the Mongols ⏎  ⏎ The people living north of China in ancient times were called Hsiung-n"
+  }
+ ],
+ "p0366": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "(băg-dăd′)",
+   "replace": "(bāg-dād′)",
+   "draft": "(băg-dăd′)",
+   "verified": "(bāg-dād′)",
+   "context": "rin of Hara Oso, who governs only seventy families. ⏎  ⏎ BAGDAD (băg-dăd′), a city in Mesopotamia, by the Tigris River. ⏎  ⏎ BAIKAL (bai′-"
+  }
+ ],
+ "p0369": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "chăk′-hā<i>r</i>",
+   "replace": "chāk′-hā<i>r</i>",
+   "draft": "chăk′-hā<i>r</i",
+   "verified": "chāk′-hā<i>r</i",
+   "context": "l name by which Peking was known among Europeans. ⏎  ⏎ CHAKHAR (chăk′-hā<i>r</i>), the tribe of Mongols living near Kalgan. They call themse"
+  }
+ ],
+ "p0372": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "(ĕ<i>r</i>′-tai)",
+   "replace": "(ē<i>r</i>′-tai)",
+   "draft": "(ĕ<i>r</i>′-ta",
+   "verified": "(ē<i>r</i>′-ta",
+   "context": "nected with the American Board Mission at Kalgan. ⏎  ⏎ ERH T’AI (ĕ<i>r</i>′-tai), Mon., the second Post Station on the official route to Urg"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "(ĕ<i>r</i>t′-nĭ",
+   "replace": "(ē<i>rt</i>′-nĭ",
+   "draft": "(ĕ<i>r</i>t′-nĭ",
+   "verified": "(ē<i>rt</i>′-nĭ",
+   "context": "l route to Urga, about 35 miles N. W. of Kalgan. ⏎  ⏎ ERTNI OBO (ĕ<i>r</i>t′-nĭ ŏ′-bŏ), Mon., Precious Altar, or Treasure Mountain, the nam"
+  }
+ ],
+ "p0379": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "(kăl′-kā)",
+   "replace": "(kāl′-kā)",
+   "draft": "(kăl′-kā)",
+   "verified": "(kāl′-kā)",
+   "context": " the Mongol emperors; the same as khan and hagang. ⏎  ⏎ KHALKHA (kăl′-kā), Mon. n., a tribe of Mongols in N. Mongolia. ⏎  ⏎ KHAN (kān), M"
+  }
+ ],
+ "p0382": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "(lŭnd'-bĕrg)",
+   "replace": "(lūnd'-bērg)",
+   "draft": "(lŭnd'-bĕrg)",
+   "verified": "(lūnd'-bērg)",
+   "context": "[[page 376]] ⏎  ⏎ LUNDBERG (lŭnd'-bĕrg), Mr. and Mrs., Swedish missionaries of the Christian Allian"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "(lŭnd'-quĭst)",
+   "replace": "(lūnd'-quĭst)",
+   "draft": "(lŭnd'-quĭst)",
+   "verified": "(lūnd'-quĭst)",
+   "context": "he Christian Alliance, killed by Boxers in 1900. ⏎  ⏎ LUNDQUIST (lŭnd'-quĭst), Mr. and Mrs., Swedish missionaries of the same Mission who"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "(măn'-chŭ)",
+   "replace": "(mān'-chū)",
+   "draft": "(măn'-chŭ)",
+   "verified": "(mān'-chū)",
+   "context": " City,” a place in N. Mongolia, just S. of Kiachta. ⏎  ⏎ MANCHU (măn'-chŭ), a native of Manchuria, or member of the ruling race in Chi"
+  },
+  {
+   "n": 4,
+   "kind": "punctuation",
+   "find": "(măng'-gŭ)",
+   "replace": "(māng'-gū)",
+   "draft": "(măng'-gŭ)",
+   "verified": "(māng'-gū)",
+   "context": " member of the ruling race in China; their language. ⏎  ⏎ MANGU (măng'-gŭ), the Mongol emperor who preceded Kublai Khan; d. 1259. ⏎  ⏎ MAR"
+  },
+  {
+   "n": 5,
+   "kind": "punctuation",
+   "find": "(mă'-<i>r</i>ă-gă)",
+   "replace": "(mā'-<i>r</i>ā-gā)",
+   "draft": "(mă'-<i>r</i>ă-gă)",
+   "verified": "(mā'-<i>r</i>ā-gā)",
+   "context": " Mongol emperor who preceded Kublai Khan; d. 1259. ⏎  ⏎ MARAGHA (mă'-<i>r</i>ă-gă), a city in Mesopotamia (or Persia?) where Hulagu let his as"
+  },
+  {
+   "n": 6,
+   "kind": "punctuation",
+   "find": "bă-yĭ-<i>r</i>ă",
+   "replace": "bā-yĭ-<i>r</i>ā",
+   "draft": "bă-yĭ-<i>r</i>ă",
+   "verified": "bā-yĭ-<i>r</i>ā",
+   "context": " ⏎  ⏎ MEN (mên), Chi. n., a door. ⏎  ⏎ MENDE BAYARA (mên'-d<i>e</i> bă-yĭ-<i>r</i>ă), “Peace and Joy,” the name of a camel-driver, the father o"
+  }
+ ],
+ "p0384": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "nai′-măn",
+   "replace": "nai′-mān",
+   "draft": "nai′-măn",
+   "verified": "nai′-mān",
+   "context": "ailway leaves Lake Baikal for the East. ⏎  ⏎ [[break]] ⏎  ⏎ NAIMAN (nai′-măn), a tribe of Mongols defeated by Genghis Khan in 1206-8 A.D"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "nai′-ăn",
+   "replace": "nai′-ān",
+   "draft": "nai′-ăn",
+   "verified": "nai′-ān",
+   "context": "accompanied the Larson caravan from Urga to Sweden. ⏎  ⏎ NAYAN (nai′-ăn), a prince of the family of Kublai Khan, who led a revolt i"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "mū-hăm′-mĕd",
+   "replace": "mū-hām′-mĕd",
+   "draft": "mū-hăm′-mĕd",
+   "verified": "mū-hām′-mĕd",
+   "context": "OSKOFSKAIYA (mŏs-kŏf-skai′-yā), Rus., of Moscow. ⏎  ⏎ MUHAMMED (mū-hăm′-mĕd), the king of Khuarezm, in Turkestan, defeated and pursued "
+  }
+ ],
+ "p0387": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "p’ĕn-tzŭ",
+   "replace": "p’ên-tzŭ",
+   "draft": "p’ĕn-tzŭ",
+   "verified": "p’ên-tzŭ",
+   "context": "sā), Mon. n., a dish; the word is borrowed from the Chinese p’ĕn-tzŭ. ⏎  ⏎ “PERFECTION,” a small Chinese city called Wan Ch’üan Hsie"
+  }
+ ]
+}
