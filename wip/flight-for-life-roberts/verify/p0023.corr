@@ -1,0 +1,8 @@
+Two differences from the image: "Tientsin" before the heading is fine, but "among whom" should be "among whom" with a comma only after "present", and "T'ungcho" uses a straight apostrophe in print.
+
+{"find": "present, among", "replace": "present, among"}
+{"find": "T’ungcho", "replace": "T’ungcho"}
+
+Correction: on re-checking, both of those are identical to the draft, so no change is needed.
+
+NONE
