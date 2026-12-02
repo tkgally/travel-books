@@ -1,0 +1,62 @@
+{
+ "id": "polar-gleams-peel",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "Polar Gleams",
+ "subtitle": "An Account of a Voyage on the Yacht ‘Blencathra’",
+ "short_title": "Polar Gleams",
+ "authors": [
+  {
+   "name": "Helen Peel",
+   "sort": "Peel, Helen"
+  }
+ ],
+ "place": "London",
+ "publisher": "Edward Arnold",
+ "year": 1894,
+ "edition_statement": "First edition (London, 1894)",
+ "regions": [
+  "Norway",
+  "Russia",
+  "Siberia"
+ ],
+ "period": "1893",
+ "subjects": [
+  "Arctic voyages",
+  "Kara Sea",
+  "Samoyeds",
+  "Great Siberian Railway"
+ ],
+ "summary": "Helen Peel sailed from London in July 1893 on the steam yacht Blencathra, which went as convoy to the Orestes, a steamer under contract with the Russian government to carry rails for the Great Siberian Railway by sea to the mouth of the Yenisei, in a fleet led by Captain Joseph Wiggins. She describes the Norwegian coast, Tromsø and the Lapps, Vardø and its whaling, Novaya Zemlya and Vaygach, the Samoyeds and their camps, the Kara Sea, Golchika and the convicts who unloaded the ships, and the return by Archangel and the Solovetsky monastery. Lord Dufferin wrote the preface. Wiggins adds two chapters, on his journey home overland across Siberia in winter and on Nansen’s expedition; Frederick G. Jackson adds a letter on his plans for Franz Josef Land; and there are appendices on the railway and extracts from the yacht’s log.",
+ "source": {
+  "ia_identifier": "polargleamsaccou00peelrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title, the printed contents and list of illustrations, the half-title before Frederick G. Jackson’s letter, and the publisher’s catalogue at the end are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [],
+ "toc": {
+  "subtitles": "all"
+ },
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece (the portrait shows through); not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "back of the tissue guard (the title page shows through); not transcribed"
+  }
+ ]
+}

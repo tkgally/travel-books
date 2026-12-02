@@ -1,0 +1,8 @@
+judge opus: 7 spots on 3 pages: {'draft': 7}; cost $0.14
+p0013 #1 [draft, sure: medium] draft '[[center]] <sc>affectionately dedicated</sc>' | verified '[[center]] AFFECTIONATELY DEDICATED' | judge reads '[[center]] <sc>affectionately dedicated</sc>'
+p0013 #2 [draft, sure: medium] draft '[[center]] <sc>to my father,</sc>' | verified '[[center]] TO MY FATHER,' | judge reads '[[center]] <sc>to my father,</sc>'
+p0013 #3 [draft, sure: medium] draft '[[center]] <sc>in delightful remembrance</sc>' | verified '[[center]] IN DELIGHTFUL REMEMBRANCE' | judge reads '[[center]] <sc>in delightful remembrance</sc>'
+p0013 #4 [draft, sure: medium] draft '[[center]] <sc>of a cruise</sc>' | verified '[[center]] OF A CRUISE' | judge reads '[[center]] <sc>of a cruise</sc>'
+p0013 #5 [draft, sure: medium] draft '[[center]] <sc>through arctic seas.</sc>' | verified '[[center]] THROUGH ARCTIC SEAS.' | judge reads '[[center]] <sc>through arctic seas.</sc>'
+p0021 #1 [draft, sure: medium] draft '. . . . . . . et' | verified '. . . . . . et' | judge reads '. . . . . . . et'
+p0188 #1 [draft, sure: high] draft 'Sövig' | verified 'Söv\xadig' | judge reads 'Sövig'
