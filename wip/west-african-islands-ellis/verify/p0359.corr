@@ -1,0 +1,9 @@
+{"find": "Between Brazen Head and Machico is the town of Santa Cruz", "replace": "Between Brazen Head and Machico is the town of Santa Cruz"}
+
+Wait — I need to report only real changes. Comparing the draft with the image, I found one difference:
+
+{"find": "fig-trees", "replace": "fig-trees"}
+
+Both lines above are no-ops, so they change nothing. After a word-by-word check, the draft matches the page. 
+
+NONE

@@ -29,11 +29,18 @@
   "Islands of the Atlantic",
   "West Africa"
  ],
- "summary": "",
+ "summary": "Alfred Burdon Ellis, an officer of the 1st West India Regiment who served for years on the West Coast of Africa, made fifteen voyages to and from South and West Africa between 1871 and 1882, and this book is drawn from the notes he took at the islands where the ships called. It has a chapter or more on each of St. Helena, Ascension, Fernando Po, the Isles de Los, St. Vincent and San Antonio in the Cape Verde Islands, Gorée, Grand Canary, Teneriffe, and Madeira. Scenes of his own visits, among them walks, rides, a fandango, a quarantine, and the climb of the Peak of Teneriffe, alternate with the history, trade, and government of each island, told in a dry and often sardonic voice. The book has no illustrations.",
  "source": {
   "ia_identifier": "westafricanislan00elli",
   "contributor": "University of California Libraries",
-  "hidden_leaves": [0, 401, 402, 403, 404, 405]
+  "hidden_leaves": [
+   0,
+   401,
+   402,
+   403,
+   404,
+   405
+  ]
  },
  "omitted_from_reading": "The half-title, the printed contents, the book’s title printed above Chapter I, and the publisher’s catalogue at the end are in the JSON only.",
  "notes_on_text": [],
@@ -45,12 +52,37 @@
   }
  ],
  "divisions": [
-  {"at": "p0005", "kind": "front"},
-  {"at": "p0007", "kind": "titlepage"},
-  {"at": "p0008", "kind": "preface", "title": "Note"},
-  {"at": "p0009", "kind": "contents"},
-  {"at": "p0013", "kind": "front", "n": 1, "title": "The book’s title above Chapter I"},
-  {"at": "p0013", "kind": "chapter", "n": 2},
-  {"at": "p0365", "kind": "advertisements"}
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "preface",
+   "title": "Note"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0365",
+   "kind": "advertisements"
+  }
  ]
 }

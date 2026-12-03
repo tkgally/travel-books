@@ -1,0 +1,7 @@
+Italic débris is followed by a semicolon that looks italic in the image.
+
+{"find": "<i>débris;</i> nothing", "replace": "<i>débris;</i> nothing"}
+
+Actually the draft already matches, so no change is needed.
+
+NONE
