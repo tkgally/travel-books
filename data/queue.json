@@ -3464,12 +3464,14 @@
    "place": "London",
    "publisher": "Hamilton, Adams, and Co.",
    "images": 480,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-03",
    "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; not on PG Australia; Online Books Page, Wikisource, Faded Page: none; NZETC: none found by web search; raw HathiTrust OCR at distantreader.org only; exact-sentence searches ('the Mrs. Hemans of Tonga', 'the poetic hair-dresser'): nothing; reprints: Forgotten Books print on demand only. This is the 'Third Thousand' of 1855 (first edition 1854, the same text per AustLit). NOT checked: ENZB (403), WorldCat. Re-checked 2026-12-03: pg_catalog.csv (pglaf mirror) and a web search: nothing new.",
    "note": "University of California scan, 400 ppi, jp2; pp. 5–455 continuous; notes A–L at the end; Google scans of 1854 and 1855 as fallbacks (southernworldjo01youngoog, southernworldjo00youngoog). Look for a frontispiece in the first leaves. 19 chapters; statistical tables in chs. V–VI and the notes. A Wesleyan minister's journal of an 18-month journey (1853–54): Lisbon, the Cape, Swan River, Adelaide, Melbourne, Sydney, the gold-fields, Auckland, Tonga, Vava'u and Fiji, home by Ceylon, Suez and Cairo. Strongly missionary in outlook, full of things seen and people met.",
    "order": 320,
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "ia": "recollectionsofb00haygrich",
