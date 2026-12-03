@@ -106,7 +106,9 @@ LibreOffice (`soffice`) is in the image; preflight needs it for the ODT check.
    (`create_file`: `title` = part name, `parentId` = the folder, `contentMimeType: application/zip`,
    `disableConversionToGoogleType: true`, `base64Content` = the `sha256:…:path` string printed), recording
    each returned id: `drive_cache.py setid $W/source.json pages-003.zip <id>`. About 20 uploads for a 300-page
-   book. Then delete `$B/src/*_jp2.zip` only after the full-size leaves for illustrations are extracted
+   book. **Give the uploads to a Haiku or Sonnet subagent** (the `todo` list, the folder id, the `setid` command): each
+   upload costs the session about 700 tokens of context, and 83 uploads done in the session took 15% of the window
+   (2026-12-03). Then delete `$B/src/*_jp2.zip` only after the full-size leaves for illustrations are extracted
    (step 6) — or keep it for the session.
    Later sessions: `python3 $R/tools/drive_cache.py fetch $W/source.json $B/pages`.
 6. Full-size leaves for every page with an illustration, and for the cover:

@@ -1,7 +1,0 @@
-The last word on the page is broken by a hyphen, so the trailing hyphen stays: "un-".
-
-{"find": "primeval forest, un-\n", "replace": "primeval forest, un-"}
-
-Actually the draft's text ends "un-" followed by a blank line, which is not a real difference, so no change is needed there.
-
-NONE

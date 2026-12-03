@@ -1,0 +1,46 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Around the World via Siberia</sc>",
+   "replace": "<sc>Around the World Via Siberia</sc>",
+   "draft": "d the World via Siberia</",
+   "verified": "d the World Via Siberia</",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <sc>Around the World via Siberia</sc> ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] NICHOLAS SENN, M. D., Ph. D., LL"
+  }
+ ],
+ "p0149": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "large ornate Moorish-style building with domed towers and arched windows, seen from the street",
+   "replace": "large ornate carved wooden building with domed turrets and arched windows, seen from the street",
+   "draft": "arge ornate Moorish-style building with domed towers and arched",
+   "verified": "arge ornate carved wooden building with domed turrets and arched",
+   "context": "[[page ?]] ⏎ [[image: Photograph, printed sideways, of a large ornate Moorish-style building with domed towers and arched windows, seen from the street]] ⏎ [[caption]] Irkutsk Museum. ⏎ "
+  }
+ ],
+ "p0181": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "four funnels",
+   "replace": "three funnels",
+   "draft": "four funnels",
+   "verified": "three funnels",
+   "context": "raph, printed sideways, of a large ice-breaker steamer with four funnels sending out smoke, seen side-on, with ice in the foreground"
+  }
+ ],
+ "p0228": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Phædrus",
+   "replace": "Phœdrus",
+   "draft": "Phædrus",
+   "verified": "Phœdrus",
+   "context": "oor seldom change anything except the name of their master.—Phædrus.</i> ⏎ </blockquote> ⏎  ⏎ Although the water of the Amur was quit"
+  }
+ ]
+}

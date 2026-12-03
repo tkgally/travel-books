@@ -1,5 +1,0 @@
-judge opus: 5 spots on 5 pages: {'verified': 3, 'draft': 2}; cost $0.21
-p0130 #1 [draft, sure: medium] draft '<i>boná fide</i>' | verified '<i>bonâ fide</i>' | judge reads '<i>boná fide</i>'
-p0372 #1 [draft, sure: high] draft '[<i>In November.</i>' | verified '<i>[In November.]</i>' | judge reads '[<i>In November.</i>'
-p0373 #1 [verified, sure: medium] draft 'DOWN SOUTH. Demy' | verified 'DOWN SOUTH, Demy' | judge reads 'DOWN SOUTH, Demy'
-p0376 #1 [verified, sure: medium] draft 'Edited by W. <sc>Armstro' | verified 'Edited by W: <sc>Armstro' | judge reads 'Edited by W: <sc>Armstro'
