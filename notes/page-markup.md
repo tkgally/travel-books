@@ -16,7 +16,7 @@ models (`prompts/_format.md` is the wording they get), edited by the session, re
 | `[[break]]` | a break between paragraphs marked by space or an ornament |
 | `[[image: description]]` | illustration; file `images/pNNNN-k.jpg` (k-th image on the leaf); the description is the alt text |
 | `[[caption]] text` | printed caption of the image just before |
-| `[[fnref *]]` / `[[fn *]] text` | note reference / note (at the end of the page file); the k-th reference with a mark pairs with the k-th note with that mark in the division |
+| `[[fnref *]]` / `[[fn *]] text` | note reference / note (at the end of the page file, or just before a `#` heading lower on the page when the note belongs to the division that ends there); the k-th reference with a mark pairs with the k-th note with that mark in the division |
 | `[[fnref * again]]` | a second printed reference to the note last referenced with that mark (one note, two marks in the text) |
 | `[[fn cont]] text` | continuation of the previous page's last note |
 | `<blockquote>` … `</blockquote>` (own lines) | set-off prose, one paragraph per line; `[[right]]`/`[[center]]` allowed at line start |

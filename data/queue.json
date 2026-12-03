@@ -2468,11 +2468,13 @@
    "place": "Yokohama",
    "publisher": "“Japan Gazette” Office",
    "images": 146,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-03",
    "checked": "2026-11-27",
    "eligibility": "JATSI 64. Vetted 2026-11-27 (Opus subagent). Rule 1 met: Cornell scan (Kirtas), 300 ppi, greyscale, jp2.zip, the only IA scan; folding map present on two overlapping leaves. Rule 2 met: pg_catalog.csv, Online Books Page and Wikisource nothing; HathiTrust page images. Rule 3 UNCERTAIN: Nabu (about 2010) print-on-demand and a xerographic reprint (CiNii); Antigonos / Outlook Verlag paperbacks of 2024 may be re-typeset: check before starting. Rule 4 met: first-person journeys, partly written as notes for travellers.",
-   "note": "Quarto in two columns of small type, ii + 119 + vii pp. but about 148,000 words: needs a look at how the tools handle two columns. Appendix of distances in tables; long footnotes quoting reports; pencil notes on endpapers and appendix. 22 chapters: Hakodate, volcanoes, Iturup, the coasts, Sapporo, the Ainu, the colonization commission, a chapter on Miss Bird. Dense but authoritative."
+   "note": "Quarto in two columns of small type, ii + 119 + vii pp. but about 148,000 words: needs a look at how the tools handle two columns. Appendix of distances in tables; long footnotes quoting reports; pencil notes on endpapers and appendix. 22 chapters: Hakodate, volcanoes, Iturup, the coasts, Sapporo, the Ainu, the colonization commission, a chapter on Miss Bird. Dense but authoritative.",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "order": 230,
