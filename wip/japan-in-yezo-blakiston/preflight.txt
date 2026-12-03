@@ -1,30 +1,10 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 1 words (30–220 expected)
-[ FAIL (2)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0021: illegible mark 〓: '[[fn *]] The ‘Kaitakushi’ was a special department instituted in 1871 '
-            - p0078: illegible mark 〓: '[[fn *]] I have elsewhere remarked upon the little that has been scien'
-[FAIL (11)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0062
-            - note reference '*' (occurrence 1) has no note in division d004 (p0014…)
-            - note '*' on p0021 has no reference in division d007
-            - note reference '*' (occurrence 8) has no note in division d013 (p0045…)
-            - note '*' on p0055 has no reference in division d014
-            - note reference '*' (occurrence 5) has no note in division d016 (p0060…)
-            - note '*' on p0073 has no reference in division d017
-            - note reference '*' (occurrence 5) has no note in division d018 (p0074…)
-            - note '*' on p0096 has no reference in division d020
-            - note reference '*' (occurrence 17) has no note in division d023 (p0105…)
-            - note '*' on p0123 has no reference in division d024
-[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON text: texts differ from character 14307: …lesscopyandperhapsimproveupon.ThelandoneithersideoftheStrait… / …lesscopyandperhapsimproveupon.*ThelandoneithersideoftheStrai…
-            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
-[ FAIL (2)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - notes: …'pent. It was abolished by Daij〓kwan notification dated 8th Fe'…
-            - notes: …'y and south-east coast in summ〓r:—‘Nisin,’ herring, a great r'…
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0061: ld Alluvium ,, ,,'…
-            - p0061: ew Volcanic Rocks ,, ,,'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -61,71 +41,44 @@
             - p0013: 'Sapporo and its vicinity: Works of colonization commission: Sapporo cl'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (4)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0061: after the notes: '| <i>New Alluvium</i> perhaps up to | 100 | ft. in thickness'
-            - p0066: after the notes: '<i>Erratum.</i> In the foot note to Chap. XIII, <i>Japan Gaz'
-            - p0109: after the notes: '“Three or four of the high central peaks (probably volcanic)'
-            - p0123: after the notes: '| | | H. | M. | |'
+[ look (7)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0016: after the notes: '# II.'
+            - p0021: after the notes: '# IV.'
+            - p0051: after the notes: '# XII.'
+            - p0066: after the notes: '# XV.'
+            - p0079: after the notes: '# XVII.'
+            - p0086: after the notes: '# XVIII.'
+            - p0121: after the notes: '# XXI.'
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
-            - ainu: ainu (p0012, p0013, p0026, p0027, p0031, p0032…); ainù (p0068)
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - kaitakushi: kaitakushi (p0021, p0024, p0029, p0035, p0042, p0043…); kāitakushi (p0073)
             - miso: miso (p0125); misō (p0126)
             - regime: regime (p0042, p0098, p0102); règime (p0053)
             - resume: resume (p0049, p0098, p0115); résumé (p0054)
-            - that: that (p0014, p0015, p0016, p0017, p0018, p0019…); thát (p0061)
             - yunai: yunai (p0071); yûnai (p0071)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0058: “uot” in …animals have had to swim uot less than fifteen Englis…
-[look (29)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0014: “sucession” — “succession” is common (546; a letter dropped or transposed?)
-            - p0017: “induling” — “indulging” is common (87; a letter dropped or transposed?)
-            - p0018: “twent” — “twenty” is common (5333; a letter dropped or transposed?)
-            - p0022: “companious” — “companions” is common (725)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0031: “inu” — “inn” is common (865)
-            - p0033: “stongest” — “strongest” is common (192; a letter dropped or transposed?)
-            - p0035: “actnal” — “actual” is common (556)
-            - p0041: “subist” — “subsist” is common (65; a letter dropped or transposed?)
             - p0045: “tate” — “fate” is common (646)
-            - p0048: “minntes” — “minutes” is common (2167)
-            - p0053: “geueral” — “general” is common (3032)
-            - p0058: “uot” — “not” is common (55813)
             - p0059: “maste” — “master” is common (1251; a letter dropped or transposed?)
-            - p0061: “fford” — “afford” is common (705; a letter dropped or transposed?)
-            - p0063: “colapse” — “collapse” is common (46; a letter dropped or transposed?)
-            - p0073: “indiference” — “indifference” is common (208; a letter dropped or transposed?)
-            - p0081: “upou” — “upon” is common (16093)
-            - p0083: “mases” — “masses” is common (692; a letter dropped or transposed?)
             - p0084: “treed” — “freed” is common (104)
-            - p0088: “arrangment” — “arrangement” is common (602; a letter dropped or transposed?)
-            - p0089: “mountaiuous” — “mountainous” is common (290)
-            - p0094: “occurreuce” — “occurrence” is common (254)
-            - p0094: “iudividually” — “individually” is common (47)
-            - p0096: “vally” — “valley” is common (3894; a letter dropped or transposed?)
-            - p0114: “stirke” — “strike” is common (435; a letter dropped or transposed?)
-            - p0118: “pairie” — “prairie” is common (335; a letter dropped or transposed?)
             - p0121: “hankers” — “bankers” is common (48)
             - p0123: “souther” — “southern” is common (1133; a letter dropped or transposed?)
-            - p0129: “correspoding” — “corresponding” is common (216; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Thomas Wright Blakiston, a former army officer who traded and lived at Hakodate fo…
+            - book.json summary: …writes of routes and distances, harbours and fisheries, the Ainu,…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (5)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0019: “on on” in …however, managed to hold-on on deck, and b…
-            - p0043: “to to” in …t although they are said to to be apt at l…
-            - p0074: “on on” in …thing necessary to carry on on a pretty ex…
-            - p0074: “in in” in …as they would be placed in in Yezo, would…
-            - p0119: “to to” in …produce of Yezo in 1874 to to be:—Kas, Oi…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
-[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0045: “velocity It” in …out through it with some velocity It is a favouri…
-            - p0047: “inadvertence But” in …dy to bear the blame for inadvertence But as to opinio…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: japan-in-yezo-blakiston v1 — 21 to fix, 3 waived; to look at: hyphen-joins 2, quote-balance 1, contents 15, note-tail 4, accents 7, misprints 1, rare-forms 29, doubled-words 5, missing-stop 2 — tools@b493bbd07 2026-12-03
+preflight FAIL: japan-in-yezo-blakiston v1 — 1 to fix, 3 waived; to look at: hyphen-joins 2, quote-balance 1, contents 15, note-tail 7, accents 5, rare-forms 6, serial-commas 2, doubled-words 1 — tools@85949c5d6 2026-12-03

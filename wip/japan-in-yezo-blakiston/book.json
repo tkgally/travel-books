@@ -31,7 +31,9 @@
  },
  "omitted_from_reading": "The printed contents and the book’s title above Chapter I are in the JSON only.",
  "notes_on_text": [
-  "The folding map was scanned in two overlapping halves; both are shown, after the title page."
+  "The folding map was scanned in two overlapping halves; both are shown, after the title page.",
+  "Only some chapters are titled in print; the contents of this edition give every chapter the first topic of its entry in the printed contents.",
+  "Tables printed inside footnotes (pp. 48 and 110) are given as one line of the note, their rows separated by semicolons."
  ],
  "history": [
   {
@@ -58,7 +60,114 @@
   {
    "at": "p0014",
    "kind": "chapter",
+   "toc_title": "Chapter I. Retrospect of Hakodate",
    "n": 2
+  },
+  {
+   "at": "p0016",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Impressions on landing in Yezo"
+  },
+  {
+   "at": "p0018",
+   "kind": "chapter",
+   "toc_title": "Chapter III. A trip to Awomori"
+  },
+  {
+   "at": "p0021",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Excursions to the Volcano and Lakes"
+  },
+  {
+   "at": "p0021",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Volcano of Komagatake",
+   "n": 2
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Second visit to volcano of Komagatake"
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Cape Esan and Volcano Bay"
+  },
+  {
+   "at": "p0028",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. A happy recollection"
+  },
+  {
+   "at": "p0035",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. A visit to Eturup"
+  },
+  {
+   "at": "p0040",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The south-east coast"
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. The eastern part of the island"
+  },
+  {
+   "at": "p0051",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Tsugaru Strait"
+  },
+  {
+   "at": "p0056",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. Matsumai to Esashi"
+  },
+  {
+   "at": "p0060",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. Esashi along the west coast"
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. Otaru viâ Iwanai"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. The Mororan route to Sapporo"
+  },
+  {
+   "at": "p0079",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. West of Cape Erimo"
+  },
+  {
+   "at": "p0086",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. The North-east coast"
+  },
+  {
+   "at": "p0097",
+   "kind": "chapter",
+   "toc_title": "Chapter XIX. Cape Soya to the Iskari"
+  },
+  {
+   "at": "p0105",
+   "kind": "chapter",
+   "toc_title": "Chapter XX. The north shore of Volcano Bay"
+  },
+  {
+   "at": "p0121",
+   "kind": "chapter",
+   "toc_title": "Chapter XXI. The Iskari valley"
+  },
+  {
+   "at": "p0124",
+   "kind": "chapter",
+   "toc_title": "Chapter XXII. Sapporo and its vicinity"
   },
   {
    "at": "p0134",
