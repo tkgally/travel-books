@@ -1,6 +1,0 @@
-{"find": "20<i>th.</i>—Sailed", "replace": "20<i>th.</i>—Sailed"}
-{"find": "20<i>th.</i>—Sailed", "replace": "20<i>th.</i>—Sailed"}
-
-Wait, I made an error: the draft's `20th.` has no italic tags, so the `find` text must match that.
-
-{"find": "20th.—Sailed", "replace": "20<i>th.</i>—Sailed"}
