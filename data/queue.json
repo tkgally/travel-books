@@ -3378,11 +3378,13 @@
    "place": "Chicago",
    "publisher": "Fleming H. Revell Company",
    "images": 669,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-03",
    "eligibility": "JATSI 184. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Harvard copy, Google scan, the only one at IA, jp2 600 ppi greyscale, text sharp, half-tones usable on the pages seen; 669 leaves, pp. 1–624 and index. Rule 2 met: not in pg_catalog.csv; Online Books Page none; Wikisource none (site web search); exact-sentence web search no match. Rule 3 met: print-on-demand only (Creative Media Partners 2023). Rule 4 met: first-person letters of a 1902–04 tour with his wife. Not checked: WorldCat, Distributed Proofreaders, NDL/CiNii. Re-checked 2026-12-03: pg_catalog.csv (pglaf mirror) and a web search: print on demand only (Nabu, ISBN 9781165818662).",
    "note": "Google notice leaves at the front; stamp and handwriting on the title leaf. 49 chapters in two parts with summaries; 31 half-tones on 16 plate leaves, often bound away from their pages (placement from the scan). Scandata page numbers wrong around pp. 351–363 (OCR folios in order). Very long (624 pp.). A retired Iowa businessman's letters: Europe, Egypt, Palestine, Greece, Turkey, Siberia, two and a half months in Japan in 1903, China, India and Ceylon. Lively and humorous. Late among the new rows.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "ia": "westafricanislan00elli",

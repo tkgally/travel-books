@@ -226,6 +226,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Chapters with no title but a long printed summary (*Around the World via Siberia*, 2026-12-03): `toc.subtitles: all` makes entries of 5–8 lines at 1280 px for the longest
   (the rendered look called the contents too long); kept as printed in v1. A later version may give short `toc_title`s of the editor's (places), said in `notes_on_text`.
 
+- A book whose chapters print only long summaries may still have short chapter titles in its printed contents (*Two Years in Three Continents*, 2026-12-03: a log planned editor's titles before anyone read the contents page): give each chapter that title as `toc_title` (“Chapter N. Title”), by script from the contents table.
+
 ## Trigger: no printed contents, chapters without titles
 
 - Numbered sections without titles made pages by `toc_entries`: anchor each entry on the numeral heading (`"starts": "IV"`), not on the first words of the text, or each numeral is left at the end of the page before (*Sunny Australia*, 2026-11-23: caught by the rendered look).
