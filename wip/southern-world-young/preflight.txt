@@ -4,9 +4,7 @@
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0376: ther Protestants .'…
-            - p0376: oman Catholics .'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -14,17 +12,11 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the sampled audit of this version
-            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the sampled audit of this version
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0029: … psaltery, dul-|cimer, and all … (hyphen removed; check)
             - hyphen join at p0115: …maid or washer-|woman, she woul… (hyphen removed; check)
-            - hyphen join at p0179: …ter’s dwelling-|house is detach… (hyphen removed; check) — the book prints “dwelling-house” elsewhere: keep_hyphens?
-            - hyphen join at p0219: …inciple of non-|interference, a… (hyphen removed; check) — the book prints “non-interference” elsewhere: keep_hyphens?
-            - hyphen join at p0257: …. Every school-|teacher in the … (hyphen removed; check) — the book prints “school-teacher” elsewhere: keep_hyphens?
-            - hyphen join at p0275: …ders and local-|preachers, we r… (hyphen removed; check) — the book prints “local-preachers” elsewhere: keep_hyphens?
             - hyphen join at p0359: …ick were inter-|changed between… (hyphen removed; check)
-            - hyphen join at p0399: …en to the gold-|fields, some of… (hyphen removed; check) — the book prints “gold-fields” elsewhere: keep_hyphens?
             - hyphen join at p0407: …rcise an edify-|ing ministry wi… (hyphen removed; check)
             - (and 13 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
@@ -75,4 +67,4 @@
             - p0461: “us His” in …He has given us His word and His M…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: southern-world-young v1 — 3 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 1, contents 9, accents 2, serial-commas 3, missing-stop 6 — tools@a6dbc5e01 2026-12-03
+preflight PASS: southern-world-young v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 1, contents 9, accents 2, serial-commas 3, missing-stop 6 — tools@2411c067a 2026-12-03

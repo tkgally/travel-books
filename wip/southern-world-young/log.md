@@ -4,8 +4,8 @@ IA: southernworldjou00youniala (University of California, Los Angeles copy; 480 
 Eligibility: re-checked 2026-12-03: pg_catalog.csv (pglaf mirror): nothing; web search: HathiTrust record, raw OCR at distantreader.org (does not count), print on demand only.
 
 ## Status
-Stage reached: (b) judge done, pages made, two spot-reads running; preflight had 12 to fix (summary, a stain on p0054, a note table on p0376).
-Next step: after the spot-reads: preflight, build, audit, rendered look, publish.
+Stage reached: (c) preflight PASS, audit 30/30; rendered look running.
+Next step: publish.py.
 
 ## Page map
 p0001–p0004 cover, bookplate, endpapers · p0005 half-title (i; an 1860 handwritten presentation inscription at the top) · p0006 blank · p0007 title (iii) · p0008 verso blank · p0009–p0010 Preface (v–vi, London, 20 Sept. 1854; library stamp and call number on p0009) · p0011–p0016 Contents (vii–xii, with the list of Notes A–L) · p0017 = p. 1, Chapter I, under the running title "Journal of a Deputation to Australia and Polynesia"; offset 16 throughout · text ends p0456 (p. 440) · Notes A–L p0457–p0472 (pp. 441–456; L ends with the printer's imprint) · p0473 blank · p0474–p0479 return slip, endpaper, back cover, colour targets. No index, no advertisements, no plates.
@@ -17,6 +17,8 @@ Scan check: all 12 contact sheets, 11 pages at full size, every folio by tessera
 - Front matter: half-title `front` (its handwritten inscription not typed); the book's title above Chapter I `front` (n 1).
 - Contents: the chapters have no titles, only long summaries; the contents of the editions give short titles of the editor's, from the places in each summary (`toc_title`), said in `notes_on_text` (lesson from *Around the World via Siberia*, the same day).
 - Notes A–L: one appendix division "Notes", in the reading editions.
+- Spot-read A (Opus subagent): 9 printed misprints marked (forciby, pasenger, greatl, subjeet, everthing, nevetheless, distanee, ied, examplar); the p0054 stain supplied as “ex[tort]ion”, “evi[nced]” (the gap holds about four letters; looked at by the session on the full-size leaf), p0415 “Nov[e]mber”; the p0376 footnote table made one line of its note; small-type letters of native Christians p0197–p0199, p0205–p0206 wrapped as blockquotes; title page line by line; the contents' “PAGE.” and a misprinted page number (42 for 427, `pref to`); summaries' first words alike. Left as printed: “Hurl-gates”, a stray closing quote p0327, “beche”/“bêche”. Spot-read B (Opus subagent): all 200 tesseract items were tesseract's errors; three words with a damaged n (“and”, “offenders”) left as words.
+- keep_hyphens: dwelling-house, non-interference, school-teacher, local-preachers, gold-fields. Dot leaders in two rows of the p0376 table removed by the session.
 - Spot-read in two parts (a carelessly printed book: 8 rare-forms, 197 tesseract items): A on special pages and preflight's lists, B on the tesseract list.
 
 ## Runs
@@ -25,6 +27,7 @@ Scan check: all 12 contact sheets, 11 pages at full size, every folio by tessera
 | draft | 2026-12-03 | opus | 468 | 34.31 | no refusals, no errors |
 | corrections | 2026-12-03 | sonnet | 468 | 16.30 | 35 changes (29 markup); 5 not applied |
 | judge | 2026-12-03 | opus | 6 spots | 0.26 | draft 4, verified 2 |
+| audit | 2026-12-03 | opus | 6 | 0.36 | 30/30, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
