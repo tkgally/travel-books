@@ -58,7 +58,9 @@
   "hidden_leaves": []
  },
  "omitted_from_reading": "The printed contents, the list of illustrations, the book’s title above Chapter I, and the index are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The note on p. 193 has no reference mark in print; the mark after the chapter’s first sentence is the editor’s."
+ ],
  "history": [
   {
    "version": 1,
@@ -97,7 +99,248 @@
   {
    "at": "p0019",
    "kind": "chapter",
-   "n": 2
+   "n": 2,
+   "toc_title": "Chapter I. Touring Through Ireland and Scotland"
+  },
+  {
+   "at": "p0037",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Interesting Characteristics English Towns and Cities"
+  },
+  {
+   "at": "p0051",
+   "kind": "chapter",
+   "toc_title": "Chapter III. Paris the Beautiful, Its Palaces and Art"
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. A Visit to Belgium and Holland Cities"
+  },
+  {
+   "at": "p0076",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Holland Continued—Includes Visit to Denmark"
+  },
+  {
+   "at": "p0083",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Touring in the Mountains of Norway"
+  },
+  {
+   "at": "p0095",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Stockholm—Baltic Sea Trip—St. Petersburg"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Moscow—Russian Country and Its Peasant Life"
+  },
+  {
+   "at": "p0118",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. What One Sees in Berlin and Dresden"
+  },
+  {
+   "at": "p0129",
+   "kind": "chapter",
+   "toc_title": "Chapter X. Six Other German Cities and the Rhine District"
+  },
+  {
+   "at": "p0139",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. A Pathetic Chapter of Personal History"
+  },
+  {
+   "at": "p0142",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Switzerland via Heidelberg and Strasburg"
+  },
+  {
+   "at": "p0154",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. Italy’s Ancient Cities—Milan—Venice"
+  },
+  {
+   "at": "p0166",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. Three Weeks in Florence—Her Art and Heroes"
+  },
+  {
+   "at": "p0177",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. Rome and Her Ruins—Her Ancient Suburbs and Monuments"
+  },
+  {
+   "at": "p0197",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. Naples and Her Interesting Neighbors"
+  },
+  {
+   "at": "p0209",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. A Month in Spain—Gibraltar—Granada—The Alhambra"
+  },
+  {
+   "at": "p0224",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. Seville—Her History—Her Artists and Cathedral—Cordova’s Mosque—Madrid, the Capital City"
+  },
+  {
+   "at": "p0236",
+   "kind": "chapter",
+   "toc_title": "Chapter XIX. Ancient Toledo—Palace of the Royal Dead of Spain"
+  },
+  {
+   "at": "p0248",
+   "kind": "chapter",
+   "toc_title": "Chapter XX. Mediterranean Trip—Egypt—600 Miles up the Nile"
+  },
+  {
+   "at": "p0261",
+   "kind": "chapter",
+   "toc_title": "Chapter XXI. Egypt’s Ancient Cities, Monuments and Temples"
+  },
+  {
+   "at": "p0276",
+   "kind": "chapter",
+   "toc_title": "Chapter XXII. Our Tour Through Palestine—Visit in Syria"
+  },
+  {
+   "at": "p0298",
+   "kind": "chapter",
+   "toc_title": "Chapter XXIII. The Greek and His Once Great Cities"
+  },
+  {
+   "at": "p0315",
+   "kind": "chapter",
+   "toc_title": "Chapter XXIV. The Greece One Sees To-day in a Five Weeks’ Tour"
+  },
+  {
+   "at": "p0323",
+   "kind": "chapter",
+   "toc_title": "Chapter XXV. Cities of the Turk—Smyrna and Constantinople"
+  },
+  {
+   "at": "p0338",
+   "kind": "chapter",
+   "toc_title": "Chapter XXVI. Home of the Sultan and His Repulsive Environment"
+  },
+  {
+   "at": "p0351",
+   "kind": "chapter",
+   "toc_title": "Chapter XXVII. Bulgaria-Hungary, Its Country, People and Cities"
+  },
+  {
+   "at": "p0360",
+   "kind": "chapter",
+   "toc_title": "Chapter XXVIII. Vienna—The Austrian and His Capital City"
+  },
+  {
+   "at": "p0374",
+   "kind": "chapter",
+   "toc_title": "Chapter XXIX. Vienna as Seen During a Five Weeks’ Sojourn"
+  },
+  {
+   "at": "p0383",
+   "kind": "chapter",
+   "toc_title": "Chapter XXX. Among the Bohemians—Unique Prague and Carlsbad"
+  },
+  {
+   "at": "p0403",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXI. Bavaria—Old Nuremberg—A Week in Munich"
+  },
+  {
+   "at": "p0420",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXII. En Route to Japan—Charming Moravia—The Trans-Siberian Route"
+  },
+  {
+   "at": "p0432",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXIII. Russia’s Great Wheat Fields—Picturesque Siberia, Central Asia, Manchuria, Country and Cities"
+  },
+  {
+   "at": "p0445",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXIV. Across Japan Sea Into the “Sunrise Land”"
+  },
+  {
+   "at": "p0457",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXV. The Real Jap in His Own Island Home"
+  },
+  {
+   "at": "p0469",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXVI. The New Japan as Seen From Tokio"
+  },
+  {
+   "at": "p0482",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXVII. Present Habits and Customs, Japanese People"
+  },
+  {
+   "at": "p0497",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXVIII. Yokahama—Kioto, the Old Capital and Its Institutions"
+  },
+  {
+   "at": "p0510",
+   "kind": "chapter",
+   "toc_title": "Chapter XXXIX. Pay of Japanese Soldiers—Visit to Osaka—Kobe College, Etc."
+  },
+  {
+   "at": "p0525",
+   "kind": "chapter",
+   "toc_title": "Chapter XL. “Homeward Bound”—Shanghai—China’s Financial System"
+  },
+  {
+   "at": "p0537",
+   "kind": "chapter",
+   "toc_title": "Chapter XLI. Hong Kong—China as Seen at Canton, During Ten Days"
+  },
+  {
+   "at": "p0550",
+   "kind": "chapter",
+   "toc_title": "Chapter XLII. Habits and Customs of the Celestial—“The Malayan”"
+  },
+  {
+   "at": "p0562",
+   "kind": "chapter",
+   "toc_title": "Chapter XLIII. Touring India and Ceylon—Madura and South India"
+  },
+  {
+   "at": "p0578",
+   "kind": "chapter",
+   "toc_title": "Chapter XLIV. Trichinopoly—Madras—Bombay and the Parsee"
+  },
+  {
+   "at": "p0589",
+   "kind": "chapter",
+   "toc_title": "Chapter XLV. Hindoo Religion, Life and Customs as Seen at Bombay"
+  },
+  {
+   "at": "p0602",
+   "kind": "chapter",
+   "toc_title": "Chapter XLVI. Ruins of Ancient Delhi—The Taj Mahal of Agra"
+  },
+  {
+   "at": "p0619",
+   "kind": "chapter",
+   "toc_title": "Chapter XLVII. Benares, India’s Religious Center—Mighty Himalayas"
+  },
+  {
+   "at": "p0632",
+   "kind": "chapter",
+   "toc_title": "Chapter XLVIII. Observations En Route, India, Ceylon—Steamer Guests—Aden, Suez, Naples and a First Visit to Genoa"
+  },
+  {
+   "at": "p0645",
+   "kind": "chapter",
+   "toc_title": "Chapter XLIX. Backward Glances Along the Corridors of Memory"
   },
   {
    "at": "p0658",
@@ -106,5 +349,9 @@
  ],
  "ornaments": [
   "p0005-1"
+ ],
+ "keep_hyphens": [
+  "p0503",
+  "p0513"
  ]
 }
