@@ -1,0 +1,11 @@
+judge opus: 12 spots on 12 pages: {'draft': 8, 'verified': 4}; cost $0.54
+p0007 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page ?]]\n\n[[image: handwritten signature, Mary E. Taylor]]' | judge reads '[[page ?]]'
+p0014 #1 [verified, sure: medium] draft 'experiehce' | verified 'experience' | judge reads 'experience'
+p0087 #1 [verified, sure: low] draft 'Thc team' | verified 'The team' | judge reads 'The team'
+p0112 #1 [draft, sure: high] draft 'splendor as' | verified 'splendour as' | judge reads 'splendor as'
+p0129 #1 [draft, sure: high] draft 'f the Norseman and now' | verified 'f the Norsemen and now' | judge reads 'f the Norseman and now'
+p0141 #1 [draft, sure: medium] draft 'a wide board, then' | verified 'a wide, board, then' | judge reads 'a wide board, then'
+p0235 #1 [draft, sure: high] draft 'transscribe' | verified 'transcribe' | judge reads 'transscribe'
+p0423 #1 [draft, sure: medium] draft 'side by side with' | verified 'side by-side with' | judge reads 'side by side with'
+p0543 #1 [draft, sure: high] draft 'barbarbous' | verified 'barbarous' | judge reads 'barbarbous'
+p0630 #1 [draft, sure: high] draft 'Darjealing' | verified 'Darjeling' | judge reads 'Darjealing'
