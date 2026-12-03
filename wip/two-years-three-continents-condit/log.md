@@ -1,0 +1,26 @@
+# Two Years in Three Continents — Edgar M. Condit (1904)
+
+IA: twoyearsinthree00condgoog (Harvard copy, Google scan, 600 ppi greyscale, 669 leaves; the only IA scan).
+Eligibility: re-checked 2026-12-03: pg_catalog.csv (pglaf mirror): nothing; web search: print on demand only (Nabu, ISBN 9781165818662). JATSI 184.
+
+## Status
+Stage reached: (a) scan GOOD; Drive cache packed (47 parts), uploads by a Sonnet subagent; Opus draft running (`--pages 5-662`).
+Next step: when the draft ends: normalize, Sonnet corrections pass, review, judge; crops of the 16 plates.
+
+## Page map
+p0000 Google notice · p0001 cover · p0002 pastedown · p0003 tipped-in handwritten letter from Condit (1917; not typed) · p0004 flyleaf · p0005 title (no frontispiece, no half-title) · p0006 verso (copyright 1904; Harvard stamp) · p0007 dedication (a handwritten signature: not typed) · p0008 blank · p0009–p0010 Contents (Part I, Part II; no Part II divider leaf in the text) · p0011 Illustrations · p0012 blank · p0013–p0017 Prefatory Note pp. 9–13 · p0018 blank · p0019 = p. 15: the book's title and subtitle above Chapter I · offset +4, +2 after each plate leaf and its blank · 49 chapters, each with an italic synopsis (I p0019 … XXXII p0420 Trans-Siberian … XXXV p0457 Japan … XLIX p0645) · p0657 p. 621 (The End.) · p0658–p0662 Index pp. 622–626 · p0663–p0668 flyleaves, covers. No advertisements.
+Plates (16 leaves, 14 with two pictures): p0025 p0053 p0089 p0098 (two ovals, caption sideways) p0113 p0185 p0218 p0255 p0290 p0330 p0365 p0388 p0487 p0571 p0605 p0614 (Taj Mahal, sideways). Blanks in range: p0008 p0012 p0018 p0026 p0054 p0090 p0097 p0114 p0186 p0217 p0256 p0289 p0329 p0366 p0387 p0488 p0572 p0606 p0613.
+Verse: p0021, p0608, p0618, Ch. XLIX p0646–p0655. Index in two columns. No footnotes or tables.
+Scan check: all 17 contact sheets, about 20 leaves at full size, every running head by tesseract (Opus subagent), 2026-12-03: pp. 9–626 complete; problems: none.
+
+## Decisions
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
