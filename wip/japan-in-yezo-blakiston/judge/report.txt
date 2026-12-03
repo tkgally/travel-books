@@ -1,0 +1,13 @@
+judge opus: 13 spots on 9 pages: {'draft': 10, 'verified': 3}; cost $0.45
+p0014 #1 [draft, sure: high] draft 'occassional visit' | verified 'occasional visit' | judge reads 'occassional visit'
+p0043 #1 [verified, sure: medium] draft 'two mouths about' | verified 'two months about' | judge reads 'two months about'
+p0043 #2 [verified, sure: low] draft 'Shirannka' | verified 'Shiranuka' | judge reads 'Shiranuka'
+p0054 #1 [draft, sure: high] draft 'to ‘Governor Kur' | verified 'to Governor Kur' | judge reads 'to ‘Governor Kur'
+p0054 #2 [draft, sure: high] draft '‘of a more ‘rigid scruti' | verified '‘of a more rigid scruti' | judge reads '‘of a more ‘rigid scruti'
+p0054 #3 [draft, sure: high] draft 'schemes ‘submitted fo' | verified 'schemes submitted fo' | judge reads 'schemes ‘submitted fo'
+p0054 #4 [draft, sure: high] draft 'consi‘deration' | verified 'consideration' | judge reads 'consi‘deration'
+p0064 #1 [draft, sure: medium] draft 'judiciusly' | verified 'judiciously' | judge reads 'judiciusly'
+p0073 #1 [draft, sure: medium] draft 'utmost indiference.' | verified 'utmost indifference.' | judge reads 'utmost indiference.'
+p0084 #1 [draft, sure: medium] draft 'n undertaken it' | verified 'n undertaken. it' | judge reads 'n undertaken it'
+p0086 #1 [draft, sure: medium] draft '# XVIII.' | verified '# XVIII' | judge reads '# XVIII.'
+p0110 #1 [draft, sure: medium] draft 'Sappore college' | verified 'Sapporo college' | judge reads 'Sappore college'
