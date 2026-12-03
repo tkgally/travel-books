@@ -1735,6 +1735,43 @@ class Refusal(unittest.TestCase):
         self.assertIn("no draft", rec["error"])
 
 
+class Quarters(unittest.TestCase):
+    """A two-column page is sent as the whole page plus each column's two halves, in reading order."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_quarters_geometry_and_prompt(self):
+        from PIL import Image
+        from types import SimpleNamespace
+        from unittest import mock
+        import ocr_claude
+        img = os.path.join(self.tmp, "p0040.jpg")
+        Image.new("L", (1000, 2000), 255).save(img)
+        q = ocr_claude.make_quarters(img, os.path.join(self.tmp, "q"), "p0040")
+        self.assertEqual([os.path.basename(x) for x in q], ["p0040-lt.png", "p0040-lb.png", "p0040-rt.png", "p0040-rb.png"])
+        sizes = [Image.open(x).size for x in q]
+        self.assertEqual(sizes[0], (530, 1120))      # left column with a strip past the middle; top half with overlap
+        self.assertEqual(sizes[3], (530, 1120))
+        seen = {}
+
+        def fake_run(cmd, **k):
+            seen["prompt"] = cmd[2]
+            class R:
+                stdout = json.dumps({"is_error": False, "result": "[[page 27]]\n\nText.", "usage": {}})
+            return R()
+        args = SimpleNamespace(out=self.tmp, context_text=None, halves=False, quarters=True, corrections=False, model="opus")
+        with mock.patch.object(ocr_claude.subprocess, "run", fake_run):
+            rec = ocr_claude.do_page(args, "prompt", img)
+        self.assertNotIn("error", rec)
+        p = seen["prompt"]
+        self.assertTrue(p.index("p0040-lt.png") < p.index("p0040-lb.png") < p.index("p0040-rt.png") < p.index("p0040-rb.png"))
+        self.assertIn("left column to its foot", p)
+
+
 class Leaves(unittest.TestCase):
     """A leaf with no page file inside the run (a refused draft) is listed; folios alone cannot see it."""
 

@@ -20,6 +20,8 @@ corrections pass proposed no change to the Opus draft, and the audit found no re
 Victorian printing the draft is nearly right and the later stages are a net, not a rewrite.
 API-equivalent cost per page: draft ≈ $0.07, corrections ≈ $0.035, audit ≈ $0.06 per audited page.
 
+Pages printed in two columns of small type (*Japan in Yezo*, 2026-12-03): page images at `--height 3000` and `ocr_claude.py --quarters` (the whole page plus each column's top and bottom halves). On four sample pages it differed from a whole-page draft of the same 3000 px images in three words, and was right each time on the scan (a printed “detatched” and a stray accent that the whole-page draft normalized); cost about $0.21 a page against $0.11.
+
 To try when a book is harder (older type, poor scan, heavy italics): two independent drafts (Opus and Sonnet)
 with Opus judging every difference (p2e's method for eighteenth-century books), or `--halves` on the draft.
 Before changing who does what for all books: 12–16 pages, both pipelines, `tools/score.py`, result in

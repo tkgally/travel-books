@@ -41,6 +41,23 @@ def make_halves(img, d, name, overlap=0.06):
     return os.path.abspath(a), os.path.abspath(b)
 
 
+def make_quarters(img, d, name, overlap=0.06, gutter=0.03):
+    """A page printed in two columns: each column's top and bottom half (overlapping), in reading order
+    (left top, left bottom, right top, right bottom), so the model sees small type at higher magnification."""
+    from PIL import Image
+    os.makedirs(d, exist_ok=True)
+    paths = [os.path.join(d, f"{name}-{k}.png") for k in ("lt", "lb", "rt", "rb")]
+    if not all(os.path.exists(x) for x in paths):
+        im = Image.open(img)
+        w, h = im.size
+        cols = [(0, int(w * (0.5 + gutter))), (int(w * (0.5 - gutter)), w)]
+        rows = [(0, int(h * (0.5 + overlap))), (int(h * (0.5 - overlap)), h)]
+        boxes = [(c[0], r[0], c[1], r[1]) for c in cols for r in rows]
+        for box, x in zip(boxes, paths):
+            im.crop(box).save(x)
+    return [os.path.abspath(x) for x in paths]
+
+
 def page_numbers(spec):
     """'20-35' or '116-118,128-129' -> the leaf numbers"""
     out = []
@@ -63,7 +80,17 @@ def do_page(args, prompt, img):
             return {"page": name, "model": args.model, "error": "no draft to correct (skipped)"}
         if os.path.exists(ctx):
             p += "\n\n<draft>\n" + open(ctx, encoding="utf-8").read() + "\n</draft>\n"
-    if args.halves:
+    if getattr(args, "quarters", False):
+        q = make_quarters(img, os.path.join(args.out, "_quarters"), name)
+        p += (f"\n\nThe page is printed in two columns and is supplied as five image files; open all five with the Read tool. "
+              f"{os.path.abspath(img)} is the whole page (use it for layout: headings, notes, anything set across both columns). "
+              f"{q[0]} and {q[1]} are the top and bottom halves of the left column, {q[2]} and {q[3]} of the right column, "
+              "at higher magnification (halves overlap by a few lines, and each column image shows a strip of the other "
+              "column at its edge: read overlapping lines only once, and each column only from its own images). "
+              "Read the left column to its foot, then the right column. Read the text from the column images. "
+              + ("Then reply with the corrections list only." if args.corrections else
+                 "Then reply with the transcription only (start your reply with the [[page N]] line)."))
+    elif args.halves:
         a, b = make_halves(img, os.path.join(args.out, "_halves"), name)
         p += (f"\n\nThe page is supplied as three image files; open all three with the Read tool. "
               f"{os.path.abspath(img)} is the whole page (use it for layout). "
@@ -123,6 +150,8 @@ def main():
     ap.add_argument("--pages")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--context-text", default=None)
+    ap.add_argument("--quarters", action="store_true",
+                    help="a page in two columns: send each column's top and bottom halves as well as the whole page")
     ap.add_argument("--halves", action="store_true",
                     help="also give the model the top and bottom halves of the page (higher effective resolution)")
     ap.add_argument("--corrections", action="store_true",
