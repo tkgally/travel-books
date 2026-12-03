@@ -174,6 +174,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A misprint split by a line-end hyphen (“disre-|pect”) is silently corrected by the draft, the verifier and the judge alike (*Surface Japan* p. 29); only the spot-read's tesseract comparison found it. “Tranquilty” on the same page was listed by no check (no “tranquility” in the collection to compare with).
 
+- A book set with many turned n (“geueral”, “minntes”, “uot”: *Japan in Yezo*, about 20): a turned n shows the u's spur at the top right; a worn n does not. Look at doubtful ones on the full-resolution leaf (`prep_pages.py --full`).
+
 ## Trigger: broken type
 - A ligature dropped out of the type (“twenty-|ve” for “twenty-five”, *Whittingham* p0143): every stage typed the fragment; only the rendered look saw it. grep `-ve\b`, ` ve `, `-nd\b` for fragments of fi, fl, ff.
 - A printer who scattered stray accents over English words (“globé”, “thé”, *From Europe to Paraguay*, 1877: 56): the drafts copy some and drop most; tesseract misses them. A page-by-page pass for marks over x-height letters (connected components, then the JP2 at 5–8x) found half of them; a second copy of the edition settles whether a mark is printed or a speck.
@@ -260,6 +262,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 ## Trigger: footnotes
 - Endnote numbers in the text (`<sup>N</sup>`): list them by script for a gap or a repeat. In *From Saranac to the Marquesas* (2026-11-30) the gap was a misread (37 typed 87), and one repeat was printed (88 twice): settle each on the scan.
 
+- A chapter that ends on a page where the next one begins (two-column books, *Japan in Yezo*: 7 pages): its notes, typed at the page end, fall into the next chapter and nothing pairs. Put such a `[[fn]]` line just before the next chapter's `#` heading on that page (the compiler accepts it there).
 - A table inside a footnote (a ship's log) ends the page as a body block, so the next page's `[[cont]]` has nothing to
   continue: set the table as one line of the note, entries separated by semicolons, and say so (*W.S.W.*, 2026-11-20).
 
