@@ -77,5 +77,46 @@
    "kind": "chapter",
    "n": 2
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0331"
+ ],
+ "waivers": [
+  {
+   "check": "doubled-words",
+   "match": "p0347",
+   "why": "“Beri beri”: the disease, printed without a hyphen"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0360",
+   "why": "“beri beri”: the disease, printed without a hyphen"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0352",
+   "why": "“cared for for three months”: correct English"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0385",
+   "why": "“appealed to to prevent”: correct English"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0557",
+   "why": "“behind her her native dress”: correct English"
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "toc": {
+  "subtitles": "all"
+ }
 }
