@@ -15,6 +15,7 @@ Special: chapter summaries under every heading; large plain initials; footnotes 
 Scan check (Opus subagent, 2026-12-03): all 11 sheets, every folio by tesseract (head and foot strips), edge and foot montages, about 15 leaves at full size: good. The session looked at p0001, p0008, p0009, p0031.
 
 ## Decisions
+- Crops (Opus subagent, 2026-12-03): 51 files (cover in colour; plates and drawings `--gray`; sideways plates turned `--rotate 270`; two-picture leaves -1 upper, -2 lower). Captions on the plates are in small capitals and include credit lines “Photo by] [F. A. Knowles, Esq.” (p0078, p0111, p0175-2 for both pictures), “Photo by] [Rev. A. L. Kitching.” (p0136, p0223, p0252) and explanatory lines in parentheses; the drawings have a title and a roman explanation; the route map p0168 has no caption (its key is on p0169). Show-through shows in the drawings' frames and on the map. Check the draft's `[[caption]]` lines against the crop report (scratchpad john/cropwork/plates.txt, draw.txt) after the judge.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |

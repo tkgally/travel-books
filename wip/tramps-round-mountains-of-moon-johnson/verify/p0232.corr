@@ -1,0 +1,7 @@
+Two things need fixing: the footnote mark and the last paragraph.
+
+{"find": "[[fn 1]] See", "replace": "[[fn 1]] See"}
+
+Correction: the page matches the draft except for the footnote tag, which should be `[[fn 1]]`, as it already is. No changes are needed.
+
+NONE

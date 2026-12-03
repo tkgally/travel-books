@@ -1,0 +1,283 @@
+{
+ "p0012": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[right]] <sc>the author.</sc>",
+   "replace": "[[right]] THE AUTHOR.",
+   "draft": "[[right]] <sc>the author.</sc>",
+   "verified": "[[right]] THE AUTHOR.",
+   "context": "ood of man, that the volume is commended to its readers by ⏎  ⏎ [[right]] <sc>the author.</sc> ⏎ "
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "HAVING lately",
+   "replace": "H<sc>aving</sc> lately",
+   "draft": "HAVING lately",
+   "verified": "H<sc>aving</sc> lately",
+   "context": "[[page vii]] ⏎  ⏎ # Introduction ⏎  ⏎ HAVING lately returned, for the second time, from a brief visit to Uganda"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "enlightment",
+   "replace": "enlightenment",
+   "draft": "enlightment",
+   "verified": "enlightenment",
+   "context": "opelessness—The problem to be faced—Social reform—Spiritual enlightment—Official prohibition—The system rotten—Our responsibility—P"
+  }
+ ],
+ "p0025": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "well</sc>” <pref>15",
+   "replace": "well</sc> „ <pref>15",
+   "draft": "well</sc>” <pref>15",
+   "verified": "well</sc> „ <pref>15",
+   "context": "> ⏎  ⏎ <sc>a bit of native mombasa—mohammedan mosque and sacred well</sc>” <pref>15</pref> ⏎  ⏎ <sc>swahili beauties of mombasa—pounding and grindi"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "corn</sc>” <pref>17",
+   "replace": "corn</sc> „ <pref>17",
+   "draft": "corn</sc>” <pref>17",
+   "verified": "corn</sc> „ <pref>17",
+   "context": "ref> ⏎  ⏎ <sc>swahili beauties of mombasa—pounding and grinding corn</sc>” <pref>17</pref> ⏎  ⏎ <sc>map of british eastern equatorial africa</sc>” "
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "africa</sc>” <pref>21",
+   "replace": "africa</sc> „ <pref>21",
+   "draft": "africa</sc>” <pref>21",
+   "verified": "africa</sc> „ <pref>21",
+   "context": "c> „ <pref>17</pref> ⏎  ⏎ <sc>map of british eastern equatorial africa</sc>” <pref>21</pref> ⏎  ⏎ <sc>relics from tribes met with on the railway</sc>"
+  },
+  {
+   "n": 4,
+   "kind": "punctuation",
+   "find": "kind</sc>” <pref>34",
+   "replace": "kind</sc> „ <pref>34",
+   "draft": "kind</sc>” <pref>34",
+   "verified": "kind</sc> „ <pref>34",
+   "context": "dug-out” on the albert edward lake, with one of the “crazy” kind</sc>” <pref>34</pref> ⏎  ⏎ <sc>a hungry brute</sc>” <pref>37</pref> ⏎  ⏎ <sc>exter"
+  },
+  {
+   "n": 5,
+   "kind": "punctuation",
+   "find": "brute</sc>” <pref>37",
+   "replace": "brute</sc> „ <pref>37",
+   "draft": "brute</sc>” <pref>37",
+   "verified": "brute</sc> „ <pref>37",
+   "context": "ne of the “crazy” kind</sc> „ <pref>34</pref> ⏎  ⏎ <sc>a hungry brute</sc>” <pref>37</pref> ⏎  ⏎ <sc>exterior of toro hospital, with boys of the sta"
+  },
+  {
+   "n": 6,
+   "kind": "punctuation",
+   "find": "gardening</sc>” <pref>60",
+   "replace": "gardening</sc> „ <pref>60",
+   "draft": "rdening</sc>” <pref>60",
+   "verified": "rdening</sc> „ <pref>60",
+   "context": "ref> ⏎  ⏎ <sc>exterior of toro hospital, with boys of the staff gardening</sc>” <pref>60</pref> ⏎ "
+  }
+ ],
+ "p0027": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>graceful semliki waterbuck</sc>",
+   "replace": "GRACEFUL SEMLIKI WATERBUCK",
+   "draft": "<sc>graceful semliki waterbuck</sc>",
+   "verified": "GRACEFUL SEMLIKI WATERBUCK",
+   "context": "[[page xxi]] ⏎  ⏎ <sc>graceful semliki waterbuck</sc> <i>Facing</i> <pref>114</pref> ⏎  ⏎ <sc>a lion caught prowling "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>a lion caught prowling too near the government fort</sc>” <pref>114</pref>",
+   "replace": "A LION CAUGHT PROWLING TOO NEAR THE GOVERNMENT FORT <pref>114</pref>",
+   "draft": "<sc>a lion caught prowling too near the government fort</sc>” <pref>114</",
+   "verified": "A LION CAUGHT PROWLING TOO NEAR THE GOVERNMENT FORT <pref>114</",
+   "context": " ⏎ GRACEFUL SEMLIKI WATERBUCK <i>Facing</i> <pref>114</pref> ⏎  ⏎ <sc>a lion caught prowling too near the government fort</sc>” <pref>114</pref> ⏎  ⏎ <sc>“in this way i have been transported scores of times a"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>“in this way i have been transported scores of times across rivers and swamps, and only once been deposited unexpectedly”</sc>” <pref>120</pref>",
+   "replace": "“IN THIS WAY I HAVE BEEN TRANSPORTED SCORES OF TIMES ACROSS RIVERS AND SWAMPS, AND ONLY ONCE BEEN DEPOSITED UNEXPECTEDLY” <pref>120</pref>",
+   "draft": "<sc>“in this way i have been transported scores of times across rivers and swamps, and only once been deposited unexpectedly”</sc>” <pref>120<",
+   "verified": "“IN THIS WAY I HAVE BEEN TRANSPORTED SCORES OF TIMES ACROSS RIVERS AND SWAMPS, AND ONLY ONCE BEEN DEPOSITED UNEXPECTEDLY” <pref>120<",
+   "context": "GHT PROWLING TOO NEAR THE GOVERNMENT FORT <pref>114</pref> ⏎  ⏎ <sc>“in this way i have been transported scores of times across rivers and swamps, and only once been deposited unexpectedly”</sc>” <pref>120</pref> ⏎  ⏎ <sc>poor old blind kakuli being led to his seat outside hi"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "<sc>poor old blind kakuli being led to his seat outside his church</sc>” <pref>128</pref>",
+   "replace": "POOR OLD BLIND KAKULI BEING LED TO HIS SEAT OUTSIDE HIS CHURCH <pref>128</pref>",
+   "draft": "<sc>poor old blind kakuli being led to his seat outside his church</sc>” <pref>128</",
+   "verified": "POOR OLD BLIND KAKULI BEING LED TO HIS SEAT OUTSIDE HIS CHURCH <pref>128</",
+   "context": "ND ONLY ONCE BEEN DEPOSITED UNEXPECTEDLY” <pref>120</pref> ⏎  ⏎ <sc>poor old blind kakuli being led to his seat outside his church</sc>” <pref>128</pref> ⏎  ⏎ <sc>medicine-man’s stock-in-trade</sc> <pref>130</pref> ⏎  ⏎ <"
+  },
+  {
+   "n": 5,
+   "kind": "words",
+   "find": "<sc>medicine-man’s stock-in-trade</sc>",
+   "replace": "<sc>Medicine-man’s stock-in-trade</sc>",
+   "draft": "<sc>medicine-man’",
+   "verified": "<sc>Medicine-man’",
+   "context": " BEING LED TO HIS SEAT OUTSIDE HIS CHURCH <pref>128</pref> ⏎  ⏎ <sc>medicine-man’s stock-in-trade</sc> <pref>130</pref> ⏎  ⏎ <sc>the embodiment of evil spirits</sc> <"
+  },
+  {
+   "n": 6,
+   "kind": "words",
+   "find": "<sc>the embodiment of evil spirits</sc>",
+   "replace": "THE EMBODIMENT OF EVIL SPIRITS",
+   "draft": "<sc>the embodiment of evil spirits</sc>",
+   "verified": "THE EMBODIMENT OF EVIL SPIRITS",
+   "context": "> ⏎  ⏎ <sc>Medicine-man’s stock-in-trade</sc> <pref>130</pref> ⏎  ⏎ <sc>the embodiment of evil spirits</sc> <pref>137</pref> ⏎  ⏎ <sc>“i finished the alphabet on the secon"
+  },
+  {
+   "n": 7,
+   "kind": "words",
+   "find": "<sc>“i finished the alphabet on the second day”—some poor people take weeks</sc>” <pref>148</pref>",
+   "replace": "“I FINISHED THE ALPHABET ON THE SECOND DAY”—SOME POOR PEOPLE TAKE WEEKS <pref>148</pref>",
+   "draft": "<sc>“i finished the alphabet on the second day”—some poor people take weeks</sc>” <pref>148</",
+   "verified": "“I FINISHED THE ALPHABET ON THE SECOND DAY”—SOME POOR PEOPLE TAKE WEEKS <pref>148</",
+   "context": "30</pref> ⏎  ⏎ THE EMBODIMENT OF EVIL SPIRITS <pref>137</pref> ⏎  ⏎ <sc>“i finished the alphabet on the second day”—some poor people take weeks</sc>” <pref>148</pref> ⏎  ⏎ <sc>“let us build a new church, a square building”</sc>” <"
+  },
+  {
+   "n": 8,
+   "kind": "words",
+   "find": "<sc>“let us build a new church, a square building”</sc>” <pref>149</pref>",
+   "replace": "“LET US BUILD A NEW CHURCH, A SQUARE BUILDING” <pref>149</pref>",
+   "draft": "<sc>“let us build a new church, a square building”</sc>” <pref>149<",
+   "verified": "“LET US BUILD A NEW CHURCH, A SQUARE BUILDING” <pref>149<",
+   "context": "E SECOND DAY”—SOME POOR PEOPLE TAKE WEEKS <pref>148</pref> ⏎  ⏎ <sc>“let us build a new church, a square building”</sc>” <pref>149</pref> ⏎  ⏎ <sc>hawser across the swift stream of victoria nile for fe"
+  },
+  {
+   "n": 9,
+   "kind": "words",
+   "find": "<sc>hawser across the swift stream of victoria nile for ferrying parties across; cattle swim alongside</sc>” <pref>152</pref>",
+   "replace": "HAWSER ACROSS THE SWIFT STREAM OF VICTORIA NILE FOR FERRYING PARTIES ACROSS; CATTLE SWIM ALONGSIDE <pref>152</pref>",
+   "draft": "<sc>hawser across the swift stream of victoria nile for ferrying parties across; cattle swim alongside</sc>” <pref>152</",
+   "verified": "HAWSER ACROSS THE SWIFT STREAM OF VICTORIA NILE FOR FERRYING PARTIES ACROSS; CATTLE SWIM ALONGSIDE <pref>152</",
+   "context": "US BUILD A NEW CHURCH, A SQUARE BUILDING” <pref>149</pref> ⏎  ⏎ <sc>hawser across the swift stream of victoria nile for ferrying parties across; cattle swim alongside</sc>” <pref>152</pref> ⏎  ⏎ <sc>balega wristlet and knife</sc> <pref>159</pref> ⏎  ⏎ <sc>c"
+  },
+  {
+   "n": 10,
+   "kind": "words",
+   "find": "<sc>balega wristlet and knife</sc>",
+   "replace": "BALEGA WRISTLET AND KNIFE",
+   "draft": "<sc>balega wristlet and knife</sc>",
+   "verified": "BALEGA WRISTLET AND KNIFE",
+   "context": "ING PARTIES ACROSS; CATTLE SWIM ALONGSIDE <pref>152</pref> ⏎  ⏎ <sc>balega wristlet and knife</sc> <pref>159</pref> ⏎  ⏎ <sc>cannibal bahuku at home, with a mutor"
+  },
+  {
+   "n": 11,
+   "kind": "words",
+   "find": "<sc>cannibal bahuku at home, with a mutoro visitor to give confidence</sc>” <pref>161</pref>",
+   "replace": "CANNIBAL BAHUKU AT HOME, WITH A MUTORO VISITOR TO GIVE CONFIDENCE <pref>161</pref>",
+   "draft": "<sc>cannibal bahuku at home, with a mutoro visitor to give confidence</sc>” <pref>161</",
+   "verified": "CANNIBAL BAHUKU AT HOME, WITH A MUTORO VISITOR TO GIVE CONFIDENCE <pref>161</",
+   "context": "ref>152</pref> ⏎  ⏎ BALEGA WRISTLET AND KNIFE <pref>159</pref> ⏎  ⏎ <sc>cannibal bahuku at home, with a mutoro visitor to give confidence</sc>” <pref>161</pref> ⏎  ⏎ <sc>an elephant-tusk hunting horn</sc> <pref>171</pref> ⏎ "
+  },
+  {
+   "n": 12,
+   "kind": "words",
+   "find": "<sc>an elephant-tusk hunting horn</sc>",
+   "replace": "AN ELEPHANT-TUSK HUNTING HORN",
+   "draft": "<sc>an elephant-tusk hunting horn</sc>",
+   "verified": "AN ELEPHANT-TUSK HUNTING HORN",
+   "context": " WITH A MUTORO VISITOR TO GIVE CONFIDENCE <pref>161</pref> ⏎  ⏎ <sc>an elephant-tusk hunting horn</sc> <pref>171</pref> ⏎ "
+  }
+ ],
+ "p0029": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>poisoned arrows of banyali (cannibal) tribe</sc>",
+   "replace": "POISONED ARROWS OF BANYALI (CANNIBAL) TRIBE",
+   "draft": "<sc>poisoned arrows of banyali (cannibal) tribe</sc>",
+   "verified": "POISONED ARROWS OF BANYALI (CANNIBAL) TRIBE",
+   "context": "[[page xxiii]] ⏎  ⏎ <sc>poisoned arrows of banyali (cannibal) tribe</sc> <pref>269</pref> ⏎  ⏎ <sc>congo bows and arrows in kabarole—for"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>congo bows and arrows in kabarole—for sale</sc>",
+   "replace": "CONGO BOWS AND ARROWS IN KABAROLE—FOR SALE",
+   "draft": "<sc>congo bows and arrows in kabarole—for sale</sc>",
+   "verified": "CONGO BOWS AND ARROWS IN KABAROLE—FOR SALE",
+   "context": "ISONED ARROWS OF BANYALI (CANNIBAL) TRIBE <pref>269</pref> ⏎  ⏎ <sc>congo bows and arrows in kabarole—for sale</sc> <i>Facing</i> <pref>287</pref> ⏎  ⏎ <sc>a unique sale—the first"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>a unique sale—the first auction in toro, to dispose of exhibits of native work</sc>",
+   "replace": "A UNIQUE SALE—THE FIRST AUCTION IN TORO, TO DISPOSE OF EXHIBITS OF NATIVE WORK",
+   "draft": "<sc>a unique sale—the first auction in toro, to dispose of exhibits of native work</sc>",
+   "verified": "A UNIQUE SALE—THE FIRST AUCTION IN TORO, TO DISPOSE OF EXHIBITS OF NATIVE WORK",
+   "context": "ARROWS IN KABAROLE—FOR SALE <i>Facing</i> <pref>287</pref> ⏎  ⏎ <sc>a unique sale—the first auction in toro, to dispose of exhibits of native work</sc> „ <pref>303</pref> ⏎  ⏎ <sc>king daudi kasagama, with the katik"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "<sc>king daudi kasagama, with the katikiro on his right, kimbugwe on left, and council of chiefs</sc>",
+   "replace": "KING DAUDI KASAGAMA, WITH THE KATIKIRO ON HIS RIGHT, KIMBUGWE ON LEFT, AND COUNCIL OF CHIEFS",
+   "draft": "<sc>king daudi kasagama, with the katikiro on his right, kimbugwe on left, and council of chiefs</sc>",
+   "verified": "KING DAUDI KASAGAMA, WITH THE KATIKIRO ON HIS RIGHT, KIMBUGWE ON LEFT, AND COUNCIL OF CHIEFS",
+   "context": ", TO DISPOSE OF EXHIBITS OF NATIVE WORK „ <pref>303</pref> ⏎  ⏎ <sc>king daudi kasagama, with the katikiro on his right, kimbugwe on left, and council of chiefs</sc> „ <pref>305</pref> ⏎ "
+  }
+ ],
+ "p0069": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "four small pointed oval wooden shields",
+   "replace": "three small pointed oval wooden shields",
+   "draft": "four small point",
+   "verified": "three small point",
+   "context": "[[page ?]] ⏎  ⏎ [[image: Two crossed Kikuyu spears with four small pointed oval wooden shields, and a small cylindrical cigarette box standing at the foot"
+  }
+ ],
+ "p0082": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "WHEN Speke visited",
+   "replace": "W<sc>hen</sc> Speke visited",
+   "draft": "WHEN Speke visit",
+   "verified": "W<sc>hen</sc> Speke visit",
+   "context": "dministration of justice—Family prayer—The Quaker victory. ⏎  ⏎ WHEN Speke visited Uganda in 1861, and first raised the veil that had shrouded"
+  }
+ ],
+ "p0089": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "for comfort quite",
+   "replace": "for comfort. quite",
+   "draft": "for comfort quite",
+   "verified": "for comfort. quite",
+   "context": " the inspection of all Mr. Rowling’s ingenious contrivances for comfort quite an education. The house was rendered mosquito proof by perf"
+  }
+ ],
+ "p0230": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "endevoured",
+   "replace": "endeavoured",
+   "draft": "endevoured",
+   "verified": "endeavoured",
+   "context": "d our language of Lutoro, though without speaking it, and I endevoured to get from him a simple vocabulary; I gave him the word fo"
+  }
+ ]
+}
