@@ -1,0 +1,27 @@
+# Japan in Yezo — T. W. B. [Thomas Wright Blakiston] (1883)
+
+IA: cu31924064362084 (Cornell copy, Kirtas, 300 ppi jp2, 146 leaves; the only IA scan). JATSI 64.
+Eligibility: re-checked 2026-12-03: pg_catalog.csv nothing; reprints only print on demand (Nabu about 2010; Outlook Verlag 2024; Antigonos 2025).
+
+## Status
+Stage reached: (a) scan checked, page map written, pages made at 3000 px (two columns of small type), Drive cache uploading (Sonnet subagent), Opus draft running with `--quarters` (leaves 12–132, 134–140) and plain (4, 6, 7).
+Next step: after the draft, blank page files for p0005, p0011, p0133; `grep -l 〓 draft/*.txt`; normalize; Sonnet corrections with `--quarters` too; review; judge. Page images: `python3 tools/drive_cache.py fetch wip/japan-in-yezo-blakiston/source.json $S/yezo/pages3` (the cache holds the 3000 px pages).
+
+## Page map
+p0000 front board · p0001–p0003 bookplate, barcode, Cornell card (not drafted; before the title page) · p0004 title page (cover.jpg: the board has no title) · p0005 blank · p0006–p0007 folding map “Yezo. Outline Sketch from a Japanese Map” in two overlapping halves (crops p0006-1, p0007-1) · p0008–p0010 owner's handwritten subject index (not typed; waived) · p0011 blank · p0012–p0013 Contents [i–ii] (owner's signature not typed) · p0014–p0132 text pp. 1–119 (offset +13); p0014 “Japan in Yezo” and “(Reprinted from the ‘Japan Gazette’ of February 3rd, 1883.)” across both columns above Chapter I · chapters: I p0014, II p0016, III p0018, IV p0021, V p0021 (no title), VI p0025, VII p0027, VIII p0028, IX p0035, X p0040, XI p0045, XII p0051, XIII p0056, XIV p0060, XV p0066, XVI p0074, XVII p0079, XVIII p0086, XIX p0097, XX p0105 (Miss Bird), XXI p0121, XXII p0124 · p0133 blank · p0134–p0140 Appendix pp. i–vii: “Distances on Travelled Routes in Yezo”, 11 itinerary tables (pencil notes on p0140 not typed) · p0141–p0145 blanks, back board.
+Special: two columns of small type; frequent footnotes (* † ‡) per column, some continued over the page; an earthquake table in a footnote across both columns (p0123); an “Erratum” footnote on p0059 (and perhaps p0066); running quotation marks in long quotations; “* * *”; romanized Japanese and Ainu words, few accents; no Japanese script.
+Scan check (Opus subagent, 2026-12-03): all 4 sheets, every folio, every leaf's outer edge and foot, a dozen leaves at full size: good. The session looked at p0004, p0006, p0007, p0014.
+
+## Decisions
+- Two columns: pages at `--height 3000` and `ocr_claude.py --quarters` (new; calibrated on p0040, p0060, p0080, p0100 against a whole-page draft: three differences, quarters right each time; `notes/workflow.md`).
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+| calibration | 2026-12-03 | opus | 4+4 | 1.28 | quarters vs whole page |
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
