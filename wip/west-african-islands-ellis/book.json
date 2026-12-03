@@ -84,5 +84,35 @@
    "at": "p0365",
    "kind": "advertisements"
   }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "keep_hyphens": [
+  "p0150",
+  "p0171",
+  "p0340"
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0386",
+   "why": "ditto marks printed as two small commas (,,) in the catalogue's price table; looked at on the scan"
+  },
+  {
+   "check": "spacing",
+   "match": "p0387",
+   "why": "ditto marks printed as two small commas (,,) in the catalogue's price table; looked at on the scan"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0063",
+   "why": "“Ay ay, sir!”: as printed"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0184",
+   "why": "“bringing with her her wardrobe”: correct English, as printed"
+  }
  ]
 }
