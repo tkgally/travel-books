@@ -441,6 +441,12 @@ class Corrections(unittest.TestCase):
         self.assertTrue(judge.must_look("draft", "high", plain))
         self.assertTrue(judge.must_look("verified", "medium", plain))
 
+    def test_judge_ae_oe_spot_always_reported(self):
+        s = {"n": 1, "find": "Phædrus", "replace": "Phœdrus", "draft": "Phædrus", "verified": "Phœdrus"}
+        self.assertTrue(judge.must_look("verified", "high", s))
+        same = {"n": 2, "find": "Cæsar said", "replace": "Cæsar said,", "draft": "said", "verified": "said,"}
+        self.assertFalse(judge.must_look("verified", "high", same))
+
     def test_judge_apply(self):
         spots = [{"n": 1, "find": "we shew", "replace": "we show", "draft": "shew", "verified": "show"},
                  {"n": 2, "find": "so, then", "replace": "so; then", "draft": "so, t", "verified": "so; t"}]
