@@ -1,0 +1,27 @@
+# Tramps round the Mountains of the Moon — T. Broadwood Johnson (1908)
+
+IA: trampsroundmoun00john (University of Toronto copy, 400 ppi jp2, 418 leaves).
+Eligibility: re-checked 2026-12-03: pg_catalog.csv nothing; web search: a Spectator review (1908), no text elsewhere; reprints print on demand only (queue row).
+
+## Status
+Stage reached: (a) scan checked, page map written, Drive cache complete, Opus draft of leaves 8–410 running, crops by an Opus subagent running.
+Next step: after the draft, `grep -l 〓 draft/*.txt`, p0057 (blank back of the map, show-through) and other blanks → `[[blank]]`, normalize, Sonnet corrections, review, judge. Page images: `python3 tools/drive_cache.py fetch wip/tramps-round-mountains-of-moon-johnson/source.json $S/john/pages`.
+
+## Page map
+p0000 colour card (hidden) · p0001 cover (title readable: cover.jpg) · p0002 bookplate · p0003–p0004 blank · p0005 half-title · p0006 publisher's advertisements · p0007 blank (not drafted: before the title page) · p0008 frontispiece “Daudi Kasagama of Toro” · p0009 title · p0010 verso (library stamp, call number in ink: not typed) · p0011–p0012 Preface v–vi · p0013–p0014 Introduction by T. F. Victor Buxton vii–viii · p0015–p0023 Contents ix–xvii · p0024 blank · p0025–p0029 Illustrations xix–xxiii · p0030 blank · p0031 = p. 1 Introductory Chapter · chapters I p0044, II p0056, III p0071, IV p0082, V p0087, VI p0098, VII p0109, VIII p0118, IX p0131, X p0166, XI p0198, XII p0208, XIII p0213, XIV p0239, XV p0259, XVI p0280, XVII p0295, XVIII p0304, XIX p0320, XX p0335, XXI p0348, XXII p0361, XXIII p0369, XXIV p0384 · p. 307 p0401 · p0402 blank · Index pp. 309–316 p0403–p0410 · p0411–p0414 blanks, pocket, back cover · p0415–p0417 hidden.
+Offset +30 at p. 1, +2 after each plate leaf and its blank (+4 at pp. 148/149), +98 at the end.
+Plates (32 leaves, each with a blank back; two pictures on p0103, p0148, p0162, p0175; many sideways): p0008 p0036 p0048 p0052 p0058 (folding map, one wide leaf; p0057 its blank back with show-through) p0073 p0078 p0103 p0107 p0111 p0136 p0148 p0151 p0156 p0162 p0171 p0175 p0183 p0193 p0215 p0218 p0223 p0234 p0252 p0262 p0300 p0317 p0321 p0344 p0350 p0376 p0394 p0398. Full-page line drawings on text pages (no folio): p0069 p0143 p0196 p0203 p0231 p0245 p0291 p0301 p0311 p0316 p0327 p0357; a route map p0168 with its key on p0169.
+Special: chapter summaries under every heading; large plain initials; footnotes on about 13 pages; a hymn (p0043) and a Bible passage (p0401); a Stanley journal extract (p0113); Lunyoro and Swahili words; signature numerals at the foot of some pages (not text).
+Scan check (Opus subagent, 2026-12-03): all 11 sheets, every folio by tesseract (head and foot strips), edge and foot montages, about 15 leaves at full size: good. The session looked at p0001, p0008, p0009, p0031.
+
+## Decisions
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
