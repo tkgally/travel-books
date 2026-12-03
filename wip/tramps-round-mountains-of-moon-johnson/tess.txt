@@ -1,0 +1,75 @@
+# tess_compare: 368 pages; 25 word items; 45 pitch items; 1 empty items
+## Pages tesseract finds empty
+p0168: the file has 408 words, tesseract reads 0: a blank page with show-through typed as text?
+## Line pitch
+p0015: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0016: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0017: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0018: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0019: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0020: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0021: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0022: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0023: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0069: pitch 27 against the book's 41 (0.66): small type typed as body text?
+p0143: pitch 27 against the book's 41 (0.66): small type typed as body text?
+p0162: pitch 31 against the book's 41 (0.76): small type typed as body text?
+p0166: pitch 35 against the book's 41 (0.85): small type typed as body text?
+p0196: pitch 27 against the book's 41 (0.66): small type typed as body text?
+p0213: pitch 36 against the book's 41 (0.88): small type typed as body text?
+p0259: pitch 35 against the book's 41 (0.85): small type typed as body text?
+p0316: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0403: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0404: pitch 30 against the book's 41 (0.73): small type typed as body text?
+p0405: pitch 32 against the book's 41 (0.78): small type typed as body text?
+p0406: pitch 31 against the book's 41 (0.76): small type typed as body text?
+p0407: pitch 31 against the book's 41 (0.76): small type typed as body text?
+p0408: pitch 31 against the book's 41 (0.76): small type typed as body text?
+p0409: pitch 31 against the book's 41 (0.76): small type typed as body text?
+p0410: pitch 27 against the book's 41 (0.66): small type typed as body text?
+p0031: 12 lines set closer from y 715 (gap under 0.96 of the book's 41): small type typed as body text?
+p0044: 7 lines set closer from y 693 (gap under 0.96 of the book's 41): small type typed as body text?
+p0056: 9 lines set closer from y 685 (gap under 0.96 of the book's 41): small type typed as body text?
+p0071: 5 lines set closer from y 653 (gap under 0.96 of the book's 41): small type typed as body text?
+p0082: 6 lines set closer from y 657 (gap under 0.96 of the book's 41): small type typed as body text?
+p0087: 9 lines set closer from y 666 (gap under 0.96 of the book's 41): small type typed as body text?
+p0098: 7 lines set closer from y 703 (gap under 0.96 of the book's 41): small type typed as body text?
+p0109: 6 lines set closer from y 651 (gap under 0.96 of the book's 41): small type typed as body text?
+p0118: 6 lines set closer from y 675 (gap under 0.96 of the book's 41): small type typed as body text?
+p0131: 9 lines set closer from y 683 (gap under 0.96 of the book's 41): small type typed as body text?
+p0198: 6 lines set closer from y 670 (gap under 0.96 of the book's 41): small type typed as body text?
+p0239: 8 lines set closer from y 653 (gap under 0.96 of the book's 41): small type typed as body text?
+p0280: 9 lines set closer from y 689 (gap under 0.96 of the book's 41): small type typed as body text?
+p0295: 5 lines set closer from y 682 (gap under 0.96 of the book's 41): small type typed as body text?
+p0304: 9 lines set closer from y 694 (gap under 0.96 of the book's 41): small type typed as body text?
+p0320: 7 lines set closer from y 670 (gap under 0.96 of the book's 41): small type typed as body text?
+p0335: 6 lines set closer from y 694 (gap under 0.96 of the book's 41): small type typed as body text?
+p0348: 6 lines set closer from y 726 (gap under 0.96 of the book's 41): small type typed as body text?
+p0369: 9 lines set closer from y 755 (gap under 0.96 of the book's 41): small type typed as body text?
+p0384: 9 lines set closer from y 676 (gap under 0.96 of the book's 41): small type typed as body text?
+## Words
+p0009: print?   file “AND”, tesseract “anp”
+p0013: print?   file “HAVING”, tesseract “AVING”
+p0016: print?   file “volcano”, tesseract “voleano—”
+p0021: print?   file “Belgian”, tesseract “BeLciaN”
+p0021: print?   file “Through”, tesseract “THrRouGH”
+p0021: print?   file “Pygmy”, tesseract “PycGmy”
+p0021: print?   file “Pygmy”, tesseract “PyGmMy”
+p0021: print?   file “Good”, tesseract “Goop”
+p0021: print?   file “Hands”, tesseract “Hanps”
+p0056: print?   file “AFTER”, tesseract “FTER”
+p0087: print?   file “GOOD”, tesseract “OOD”
+p0098: print?   file “BEFORE”, tesseract “EFORE”
+p0153: print?   file “served”, tesseract “sefved”
+p0198: print?   file “FROM”, tesseract “ROM”
+p0218: print?   file “Let”, tesseract ““TET”
+p0249: misread? file “warrior’s”, tesseract “warriors”
+p0259: print?   file “TOWARDS”, tesseract “OWARDS”
+p0316: print?   file “Pygmy”, tesseract “Pyemy”
+p0320: print?   file “least”, tesseract “Jeast”
+p0335: print?   file “NEXT”, tesseract “EXT”
+p0361: print?   file “BEFORE”, tesseract “EFORE”
+p0369: print?   file “The”, tesseract “—tThe”
+p0382: print?   file “made”, tesseract “fhade”
+p0385: print?   file “edge”, tesseract “édge”
+p0386: print?   file “heedless”, tesseract “heedJess”
