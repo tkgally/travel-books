@@ -1,0 +1,88 @@
+{
+ "p0038": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "BUT, of course",
+   "replace": "B<sc>ut</sc>, of course",
+   "draft": "BUT, of course",
+   "verified": "B<sc>ut</sc>, of course",
+   "context": "cient Palace of the Ruriks—National Pride of the Russians. ⏎  ⏎ BUT, of course, one of the first places you go to see is the Kremlin. It m"
+  }
+ ],
+ "p0143": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ONE morning",
+   "replace": "O<sc>ne</sc> morning",
+   "draft": "ONE morning",
+   "verified": "O<sc>ne</sc> morning",
+   "context": "e Count—The Family Roof-tree—Impromptu Dinner in the Wood. ⏎  ⏎ ONE morning I was sitting in the shaded breakfast-room when the landlor"
+  }
+ ],
+ "p0224": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE Moskwa",
+   "replace": "T<sc>he</sc> Moskwa",
+   "draft": "THE Moskwa",
+   "verified": "T<sc>he</sc> Moskwa",
+   "context": "Shop-keepers of Moscow—Chorus-singing—Well-to-do Peasants. ⏎  ⏎ THE Moskwa, after flowing into the city from the Sparrow Hills, and wa"
+  }
+ ],
+ "p0259": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ANY one going",
+   "replace": "A<sc>ny</sc> one going",
+   "draft": "ANY one going",
+   "verified": "A<sc>ny</sc> one going",
+   "context": " and Shopping—A Young Noble and his Wife—Decline of Nijni. ⏎  ⏎ ANY one going to Moscow would be considered as leaving a prime part of hi"
+  }
+ ],
+ "p0363": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[right]] 13, G<sc>reat</sc> M<sc>arlborough</sc> S<sc>treet</sc>.\n\n",
+   "replace": "",
+   "draft": "[[right]] 13, G<sc>reat</sc> M<sc>arlborough</sc> S<sc>treet</sc>.\n\n",
+   "verified": "",
+   "context": "[[page 3]] ⏎  ⏎ [[right]] 13, G<sc>reat</sc> M<sc>arlborough</sc> S<sc>treet</sc>. ⏎  ⏎ # Messrs. Hurst and Blackett’s New Works—<i>Continued.</i> ⏎  ⏎ "
+  }
+ ],
+ "p0364": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "organizations, and especially",
+   "replace": "organizations’ and especially",
+   "draft": "rganizations, and especia",
+   "verified": "rganizations’ and especia",
+   "context": "deals with men and things connected with our ecclesiastical organizations, and especially with the Church of England. It is easy for anyone of ordina"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "common ken, and has",
+   "replace": "common ken’ and has",
+   "draft": "common ken, and has",
+   "verified": "common ken’ and has",
+   "context": "an, however, has discovered lodes which were not within the common ken, and has shown how rich they are in amusing stories. We have no hesi"
+  }
+ ],
+ "p0368": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "OF THE AMOOR, <sc>and the Russian",
+   "replace": "OF THE <sc>Amoor, and the Russian",
+   "draft": "OF THE AMOOR, <sc>and the Russ",
+   "verified": "OF THE <sc>Amoor, and the Russ",
+   "context": "tions.”—<i>Times.</i> ⏎ </blockquote> ⏎  ⏎ TRAVELS IN THE REGIONS OF THE AMOOR, <sc>and the Russian Acquisitions on the Confines of India and China</sc>. By T."
+  }
+ ]
+}
