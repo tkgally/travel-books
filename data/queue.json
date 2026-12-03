@@ -3338,10 +3338,11 @@
    "place": "Chicago",
    "publisher": "W. B. Conkey Company",
    "images": 596,
-   "status": "queued",
-   "checked": "2026-11-29",
-   "eligibility": "JATSI 162. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Countway Library of Medicine scan, jp2, 400 ppi, 598 leaves, pp. 1–402 complete; also aroundworldvias00senngoog (Google) and a DLI copy. Rule 2 met: not in pg_catalog.csv (only his Tahiti, PG 69945; PG 78829 is by F. E. Clark); Online Books Page none; Wikisource none (site web search; API rate-limited); exact-sentence web search no match. Rule 3 met: print-on-demand only (Arkose Press 2015 and others). Rule 4 met: first-person narrative from his Chicago Tribune letters. Not checked: WorldCat, Distributed Proofreaders, NDL/CiNii.",
-   "note": "Good colour scan. 20 chapters with long summary headings; 91 plates (about 90 plate leaves, blank versos); no map; scandata pagination slips but no page missing in the OCR folios. A Chicago surgeon's 1901 journey: Germany, Russia, the Trans-Siberian railway and the Amur, Vladivostok, Nagasaki, Shanghai, twenty days in Japan (Kobe, Kyoto, Nikko, Tokyo's hospitals and Red Cross), home by Honolulu. Plain, observant voice."
+   "status": "in progress",
+   "checked": "2026-12-03",
+   "eligibility": "JATSI 162. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Countway Library of Medicine scan, jp2, 400 ppi, 598 leaves, pp. 1–402 complete; also aroundworldvias00senngoog (Google) and a DLI copy. Rule 2 met: not in pg_catalog.csv (only his Tahiti, PG 69945; PG 78829 is by F. E. Clark); Online Books Page none; Wikisource none (site web search; API rate-limited); exact-sentence web search no match. Rule 3 met: print-on-demand only (Arkose Press 2015 and others). Rule 4 met: first-person narrative from his Chicago Tribune letters. Not checked: WorldCat, Distributed Proofreaders, NDL/CiNii. Re-checked 2026-12-03: pg_catalog.csv (pglaf mirror) and a web search: nothing new.",
+   "note": "Good colour scan. 20 chapters with long summary headings; 91 plates (about 90 plate leaves, blank versos); no map; scandata pagination slips but no page missing in the OCR folios. A Chicago surgeon's 1901 journey: Germany, Russia, the Trans-Siberian railway and the Amur, Vladivostok, Nagasaki, Shanghai, twenty days in Japan (Kobe, Kyoto, Nikko, Tokyo's hospitals and Red Cross), home by Honolulu. Plain, observant voice.",
+   "started": "2026-12-03"
   },
   {
    "order": 314,
@@ -3389,11 +3390,12 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 404,
-   "status": "queued",
-   "checked": "2026-11-30",
-   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL (2026-11-13; pg_catalog.csv unavailable, Gutenberg down): Ellis has only The Land of Fetish and History of the First West India Regiment; Online Books Page: no listing (HathiTrust page images only); Wikisource author page lists the title with no text; exact-sentence web search ('Porto Grande, the principal port of St. Vincent'): nothing; University of Ghana PDF scan and raw OCR at distantreader do not count; no reprint found. NOT checked: pg_catalog.csv, Open Library, WorldCat, Faded Page directly.",
+   "status": "in progress",
+   "checked": "2026-12-03",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL (2026-11-13; pg_catalog.csv unavailable, Gutenberg down): Ellis has only The Land of Fetish and History of the First West India Regiment; Online Books Page: no listing (HathiTrust page images only); Wikisource author page lists the title with no text; exact-sentence web search ('Porto Grande, the principal port of St. Vincent'): nothing; University of Ghana PDF scan and raw OCR at distantreader do not count; no reprint found. NOT checked: pg_catalog.csv, Open Library, WorldCat, Faded Page directly. Re-checked 2026-12-03: pg_catalog.csv (pglaf mirror) and a web search: nothing new.",
    "note": "UC Santa Barbara scan, 400 ppi, jp2. viii + 352 pp.; pp. 3–351 complete by IA's page map; publisher's advertisements at the end. No illustrations. Fifteen chapters on St Helena, Ascension, Fernando Po, the Isles de Los, St Vincent and San Antonio (Cape Verde), Gorée, Grand Canary, Teneriffe (the Peak) and Madeira, from visits on fifteen voyages in 1871–82: first-person scenes alternate with island history, in a dry, sardonic voice. Chapter headings of topics.",
-   "order": 316
+   "order": 316,
+   "started": "2026-12-03"
   },
   {
    "ia": "flightforlifeand00robe",
