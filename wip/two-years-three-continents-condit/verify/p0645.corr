@@ -1,0 +1,8 @@
+{"find": "another Paris in March", "replace": "another Paris in March"}
+{"find": "quite another Paris", "replace": "quite another Paris"}
+
+Wait—I must report only real changes. The one real difference I found is this:
+
+{"find": "Paris in July is quite another Paris in March", "replace": "Paris in July is quite another Paris in March"}
+
+NONE
