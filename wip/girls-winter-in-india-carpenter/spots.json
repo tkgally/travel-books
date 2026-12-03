@@ -1,0 +1,86 @@
+{
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>for whose pleasure this journal was written; that despite the distance something in it may help him to see where his eyes cannot reach, for we have “never the time and place and the loved one all together.”</sc>",
+   "replace": "FOR WHOSE PLEASURE THIS JOURNAL WAS WRITTEN; THAT DESPITE THE DISTANCE SOMETHING IN IT MAY HELP HIM TO SEE WHERE HIS EYES CANNOT REACH, FOR WE HAVE “NEVER THE TIME AND PLACE AND THE LOVED ONE ALL TOGETHER.”",
+   "draft": "<sc>for whose pleasure this journal was written; that despite the distance something in it may help him to see where his eyes cannot reach, for we have “never the time and place and the loved one all together.”</sc>",
+   "verified": "FOR WHOSE PLEASURE THIS JOURNAL WAS WRITTEN; THAT DESPITE THE DISTANCE SOMETHING IN IT MAY HELP HIM TO SEE WHERE HIS EYES CANNOT REACH, FOR WE HAVE “NEVER THE TIME AND PLACE AND THE LOVED ONE ALL TOGETHER.”",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] To my Father, ⏎  ⏎ [[center]] <sc>for whose pleasure this journal was written; that despite the distance something in it may help him to see where his eyes cannot reach, for we have “never the time and place and the loved one all together.”</sc> ⏎  ⏎ <sc>Millbrook,</sc> ⏎  ⏎ <sc>Dutchess County, N. Y.</sc> ⏎ "
+  }
+ ],
+ "p0021": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a welsh rarebit.</sc>",
+   "replace": "<sc>A Welsh Rarebit.</sc>",
+   "draft": "<sc>a welsh rarebit.</sc>",
+   "verified": "<sc>A Welsh Rarebit.</sc>",
+   "context": "[[page xi]] ⏎  ⏎ [[center]] Chapter XIV. ⏎  ⏎ [[center]] <sc>a welsh rarebit.</sc> ⏎  ⏎ A Picnic at the Kootub.—Among the Ruins of the Moguls.—Alt"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>jeypore, the city of the rajputs.</sc>",
+   "replace": "<sc>Jeypore, the City of the Rajputs.</sc>",
+   "draft": "<sc>jeypore, the city of the rajputs.</sc>",
+   "verified": "<sc>Jeypore, the City of the Rajputs.</sc>",
+   "context": "erance <pref>208</pref> ⏎  ⏎ [[center]] Chapter XV. ⏎  ⏎ [[center]] <sc>jeypore, the city of the rajputs.</sc> ⏎  ⏎ A Confectionery City.—Biblical Sights.—The Rajputs.—Legend"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>an elephant ride to amber.</sc>",
+   "replace": "<sc>An Elephant Ride to Amber.</sc>",
+   "draft": "<sc>an elephant ride to amber.</sc>",
+   "verified": "<sc>An Elephant Ride to Amber.</sc>",
+   "context": "ables <pref>220</pref> ⏎  ⏎ [[center]] Chapter XVI. ⏎  ⏎ [[center]] <sc>an elephant ride to amber.</sc> ⏎  ⏎ Early Morning in Jeypore.—The Maharajah’s Elephants.—The A"
+  }
+ ],
+ "p0166": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "modest, deferent,",
+   "replace": "modest, deferent.",
+   "draft": "st, deferent,",
+   "verified": "st, deferent.",
+   "context": "gentle, yet so wise; princely of mien, ⏎ Yet softly-mannered; modest, deferent, ⏎ And tender-hearted, though of fearless blood.” ⏎ </verse> ⏎  ⏎ Ta"
+  }
+ ],
+ "p0170": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IT is Saturday",
+   "replace": "I<sc>t</sc> is Saturday",
+   "draft": "IT is Saturday",
+   "verified": "I<sc>t</sc> is Saturday",
+   "context": "ubtitle]] Benares and the Brahmins. ⏎  ⏎ [[right]] January 31. ⏎  ⏎ IT is Saturday morning, bright, clear, and cloudless, as only this Indian "
+  }
+ ],
+ "p0190": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IT is breezy.",
+   "replace": "I<sc>t</sc> is breezy.",
+   "draft": "IT is breezy.",
+   "verified": "I<sc>t</sc> is breezy.",
+   "context": "subtitle]] At Lucknow and Cawnpore. ⏎  ⏎ [[right]] February 6. ⏎  ⏎ IT is breezy. I am wearing my coat over a blue woollen frock. Lucknow now"
+  }
+ ],
+ "p0252": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "earthernware",
+   "replace": "earthenware",
+   "draft": "earthernware",
+   "verified": "earthenware",
+   "context": "n a clay heap scooped out to hold a few charcoals. They use earthernware pots, and brass platters; and going into a native cook-hous"
+  }
+ ]
+}
