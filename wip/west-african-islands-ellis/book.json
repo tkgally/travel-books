@@ -1,0 +1,56 @@
+{
+ "id": "west-african-islands-ellis",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "West African Islands",
+ "short_title": "West African Islands",
+ "authors": [
+  {
+   "name": "A. B. Ellis",
+   "sort": "Ellis, A. B."
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1885,
+ "edition_statement": "First edition (1885)",
+ "regions": [
+  "Saint Helena",
+  "Ascension Island",
+  "Equatorial Guinea",
+  "Guinea",
+  "Cape Verde",
+  "Senegal",
+  "Spain (Canary Islands)",
+  "Madeira"
+ ],
+ "period": "1871–82",
+ "subjects": [
+  "Islands of the Atlantic",
+  "West Africa"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "westafricanislan00elli",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0, 401, 402, 403, 404, 405]
+ },
+ "omitted_from_reading": "The half-title, the printed contents, the book’s title printed above Chapter I, and the publisher’s catalogue at the end are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0008", "kind": "preface", "title": "Note"},
+  {"at": "p0009", "kind": "contents"},
+  {"at": "p0013", "kind": "front", "n": 1, "title": "The book’s title above Chapter I"},
+  {"at": "p0013", "kind": "chapter", "n": 2},
+  {"at": "p0365", "kind": "advertisements"}
+ ]
+}
