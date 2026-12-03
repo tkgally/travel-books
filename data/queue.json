@@ -3583,9 +3583,11 @@
    "images": 294,
    "eligibility": "Vetted 2026-12-03 (Opus subagent). pg_catalog.csv (full): none. Online Books Page: HathiTrust page images only. Wikisource API: 0 hits. Open Library: the 1892 edition and an LC microfilm (1989) only. Exact-sentence web search: none (a Scroll.in article quotes short passages). Not checked: Faded Page, WorldCat.",
    "note": "UNC Chapel Hill scan, 500 ppi. Frontispiece and 11 plates present. Scandata has no page numbers for leaves 83–112 but the OCR running heads run unbroken (pp. 59–84). About 245 pp., 16 chapters: Naples, Suez, Aden, Ceylon, Bombay, Allahabad, Calcutta, Benares, Lucknow, Cawnpore, Agra, Fatehpur Sikri, Delhi, Jeypore, Amber, 1890–91. A journal written for her father, in a lively present tense.",
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-03",
-   "checked": "2026-12-03"
+   "checked": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "ia": "trampsroundmoun00john",

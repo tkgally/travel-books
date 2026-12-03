@@ -1,9 +1,0 @@
-judge opus: 8 spots on 6 pages: {'verified': 1, 'draft': 7}; cost $0.27
-p0015 #1 [verified, sure: medium] draft '<sc>for whose pleasure this journal was written; that despite the distance something in it may help him to see where his eyes cannot reach, for we have “never the time and place and the loved one all together.”</sc>' | verified 'FOR WHOSE PLEASURE THIS JOURNAL WAS WRITTEN; THAT DESPITE THE DISTANCE SOMETHING IN IT MAY HELP HIM TO SEE WHERE HIS EYES CANNOT REACH, FOR WE HAVE “NEVER THE TIME AND PLACE AND THE LOVED ONE ALL TOGETHER.”' | judge reads 'FOR WHOSE PLEASURE THIS JOURNAL WAS WRITTEN; THAT DESPITE THE DISTANCE SOMETHING IN IT MAY HELP HIM TO SEE WHERE HIS EYES CANNOT REACH, FOR WE HAVE “NEVER THE TIME AND PLACE AND THE LOVED ONE ALL TOGETHER.”'
-p0021 #1 [draft, sure: medium] draft '<sc>a welsh rarebit.</sc>' | verified '<sc>A Welsh Rarebit.</sc>' | judge reads '<sc>a welsh rarebit.</sc>'
-p0021 #2 [draft, sure: medium] draft '<sc>jeypore, the city of the rajputs.</sc>' | verified '<sc>Jeypore, the City of the Rajputs.</sc>' | judge reads '<sc>jeypore, the city of the rajputs.</sc>'
-p0021 #3 [draft, sure: medium] draft '<sc>an elephant ride to amber.</sc>' | verified '<sc>An Elephant Ride to Amber.</sc>' | judge reads '<sc>an elephant ride to amber.</sc>'
-p0166 #1 [draft, sure: low] draft 'st, deferent,' | verified 'st, deferent.' | judge reads 'st, deferent,'
-p0170 #1 [draft, sure: medium] draft 'IT is Saturday' | verified 'I<sc>t</sc> is Saturday' | judge reads 'IT is Saturday'
-p0190 #1 [draft, sure: medium] draft 'IT is breezy.' | verified 'I<sc>t</sc> is breezy.' | judge reads 'IT is breezy.'
-p0252 #1 [draft, sure: high] draft 'earthernware' | verified 'earthenware' | judge reads 'earthernware'

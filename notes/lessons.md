@@ -128,6 +128,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A photograph printed sideways can be described as some other picture by the draft (*Lands of Summer* p0020: “a river with a moored boat” for a road below Etna; caught by the rendered look). Ask the crop subagent to compare each `[[image:]]` description with its upright crop.
 - A sideways plate with two pictures, turned upright, puts the picture printed lower on the leaf on the left: the joined caption follows the upright picture left to right. One of eight was typed the other way (*A Circuit of the Globe* p0434, 2026-11-30: caught by the rendered look); ask the crop subagent which picture is on the left and compare. Pictures put together outside `crop_image.py` (two photographs stacked in PIL) were saved above quality 75: run `crop_image.py --shrink` on the images folder after such crops (test `ImageLimits` caught ten).
 - Plates printed sideways: `crop_image.py --rotate 270` when the caption reads bottom to top along the right edge.
+- A footnote that is itself music (“Sometimes sung thus” and two bars, its mark inside the music above: *A Girl’s Winter in India* p. 185): make the bars an `[[image:]]` with the note as its `[[caption]]` (mark ¹ kept), not `[[fn]]`, which has no reference in the text.
 - Printed music (*Aloha!*, a line and a full page): a picture (`[[image:]]`, crop with the words under the notes); the description gives the words as printed, and is checked on the scan like text.
 - “To face p. N” under a plate: not transcribed (the earlier books never kept it; the prompt says so since 2026-11-21). *Argentine Plains* kept 26, and the paragraph a plate interrupts was joined to that line, right-aligned (caught by the rendered look).
 - Pen sketches with hand-lettered titles: the draft put the title in the `[[image:]]` description, not a `[[caption]]`, and the crop left it out, so the title was in no edition (*To the Golden East*, 9 of 32 sketches, 2026-11-29: caught by the rendered look). Ask the crop subagent whether each title is inside the crop, and give every titled picture a `[[caption]]`; preflight `image-titles` lists such pictures (since the review after 140 books).
@@ -370,6 +371,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A subagent's report of lost text is checked with `grep` on the page file before anything is re-run (*Land of the
   North Wind* p0317: "11 lines missing" were there; its view of the line was cut).
 
+- Never `git stash` while a subagent is writing a file in the repo (Drive `setid`, a spot-read): the stash took four part ids and the subagent's later writes went to the reverted file; merged by hand (2026-12-03). Commit with `git add` instead.
 - CI (`pages.yml`) installs only Pillow before the tests: a test that needs another package must add it there (a test importing `crop_image` broke the deploy on 2026-11-19).
 - `sleep` in a foreground command is blocked: run long commands in the background and do other work meanwhile.
 - `publish.py` runs preflight again: `export EPUBCHECK_JAR=…` in the same command, or it fails on epubcheck.
