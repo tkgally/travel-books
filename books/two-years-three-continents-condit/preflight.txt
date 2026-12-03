@@ -1,0 +1,118 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0059: …ons. Here igno-|miniously peris… (hyphen removed; check)
+            - hyphen join at p0071: …alive and flop-|ping about, are… (hyphen removed; check)
+            - hyphen join at p0127: …nest contempla-|tion than you c… (hyphen removed; check)
+            - hyphen join at p0198: … more than ham-|lets to-day. Th… (hyphen removed; check)
+            - hyphen join at p0264: …tone and brick-|bats. Another c… (hyphen removed; check)
+            - hyphen join at p0409: … slow and plod-|ding German. Th… (hyphen removed; check)
+            - hyphen join at p0485: …es over the in-|step. All he wa… (hyphen removed; check)
+            - hyphen join at p0561: …His kind provi-|dences which ha… (hyphen removed; check)
+            - (and 45 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (51)] contents: entries of the printed contents with no matching heading
+            - p0009: '(For full index see Page 622.)'
+            - p0009: 'Prefatory Note of the Author'
+            - p0009: 'Touring Through Ireland and Scotland'
+            - p0009: 'Interesting Characteristics English Towns and Cities'
+            - p0009: 'Paris the Beautiful, Its Palaces and Art'
+            - p0009: 'A Visit to Belgium and Holland Cities'
+            - p0009: 'Holland Continued—Includes Visit to Denmark'
+            - p0009: 'Touring in the Mountains of Norway'
+            - p0009: 'Stockholm—Baltic Sea Trip—St. Petersburg'
+            - p0009: 'Moscow—Russian Country and Its Peasant Life'
+            - p0009: 'What One Sees in Berlin and Dresden'
+            - p0009: 'Six Other German Cities and the Rhine District'
+            - p0009: 'Switzerland via Heidelberg and Strasburg'
+            - p0009: 'Italy’s Ancient Cities—Milan—Venice'
+            - p0009: 'Three Weeks in Florence—Her Art and Heroes'
+            - p0009: 'Rome and Her Ruins—Her Ancient Suburbs and Monuments'
+            - p0009: 'Naples and Her Interesting Neighbors'
+            - p0009: 'A Month in Spain—Gibraltar—Granada—The Alhambra'
+            - p0009: 'Seville—Her History—Her Artists and Cathedral—Cordova’s Mosque—Madrid,'
+            - p0009: 'Ancient Toledo—Palace of the Royal Dead of Spain'
+            - p0009: 'Mediterranean Trip—Egypt—600 Miles up the Nile'
+            - p0009: 'Egypt’s Ancient Cities, Monuments and Temples'
+            - p0009: 'Our Tour Through Palestine—Visit in Syria'
+            - p0009: 'The Greek and His Once Great Cities'
+            - p0009: 'The Greece One Sees To-day in a Five Weeks’ Tour'
+            - p0009: 'Cities of the Turk—Smyrna and Constantinople'
+            - p0009: 'Home of the Sultan and His Repulsive Environment'
+            - p0009: 'Bulgaria-Hungary, Its Country, People and Cities'
+            - p0009: 'Vienna—The Austrian and His Capital City'
+            - p0009: 'Vienna as Seen During a Five Weeks’ Sojourn'
+            - p0009: 'Among the Bohemians—Unique Prague and Carlsbad'
+            - p0009: 'Bavaria—Old Nuremberg—A Week in Munich'
+            - p0010: 'En Route to Japan—Charming Moravia—The Trans-Siberian Route'
+            - p0010: 'Russia’s Great Wheat Fields—Picturesque Siberia, Central Asia, Manchur'
+            - p0010: 'Across Japan Sea Into the “Sunrise Land”'
+            - p0010: 'The Real Jap in His Own Island Home'
+            - p0010: 'The New Japan as Seen From Tokio'
+            - p0010: 'Present Habits and Customs, Japanese People'
+            - p0010: 'Yokahama—Kioto, the Old Capital and Its Institutions'
+            - p0010: 'Pay of Japanese Soldiers—Visit to Osaka—Kobe College, Etc.'
+            … 11 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - cafes: cafes (p0063, p0064, p0272, p0345, p0357, p0392); cafés (p0051)
+            - chute: chute (p0344); chûte (p0511)
+            - eminence: eminence (p0038, p0214, p0281, p0295, p0310, p0624…); éminence (p0237)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0023: “ither” — “either” is common (3863; a letter dropped or transposed?)
+            - p0121: “workins” — “workings” is common (40; a letter dropped or transposed?)
+            - p0321: “nighty” — “nightly” is common (81; a letter dropped or transposed?)
+            - p0489: “cookey” — “cookery” is common (51; a letter dropped or transposed?)
+            - p0597: “histed” — “hoisted” is common (187; a letter dropped or transposed?)
+            - p0643: “dimension” — “dimensions” is common (291; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … Italy, and Spain, up the Nile, and on to Palestine and Syria, Greece, Const…
+            - book.json summary: …by Shanghai, Hong Kong, Canton, and the Malay peninsula to Ceylon and India, returning by …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0142: “it it” in …shing a thunderbolt into it it was again c…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[look (12)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0019: “under His” in …is but the merest speck under His great firmament…
+            - p0099: “so He” in …good to Eliza and me and so He answered our praye…
+            - p0102: “if He” in …I promised the Lord that if He would see us sa…
+            - p0152: “even He” in …dest landscapes of which even He as maker and…
+            - p0215: “when He” in …which Christ illustrated when He said, “Say unt…
+            - p0244: “if He” in …tin—he promised God that if He would give his…
+            - p0263: “camel He” in …a homelier animal than a camel He had so far ke…
+            - p0284: “when He” in …n the time of the Master when He used to so fre…
+            - p0292: “all His” in …that darkest of hours in all His earthly experienc…
+            - p0331: “only His” in …aic, thus suggesting not only His patient and repea…
+            - p0331: “but His” in …this great congregation, but His forgiving spirit to…
+            - p0473: “were His” in …God while the deep mists were His hiding place.…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: two-years-three-continents-condit v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, contents 51, accents 3, rare-forms 6, serial-commas 2, doubled-words 1, missing-stop 12 — tools@b3274ab03 2026-12-03
