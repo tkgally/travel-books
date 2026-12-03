@@ -69,6 +69,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   passages [p2e]. Two differently biased readings, differences judged.
 - **Models silently restore what they think the text should be**: modern spellings, familiar place-names,
   regular grammar. A familiar title too: “Ta-ra-ra-ra-boom-de-ay” typed with three “ra” by every stage (*A Woman Alone*, 2026-11-22; found by the spot-read's tesseract comparison). The check is a second reading with a different bias, never the same model again [p2e].
+- A spot-reader's own `[[corr]]` marks are read by the session before they stand: in *West African Islands* (2026-12-03) it marked a comma after the year on the
+  title page, a comma in the contents and a colon in the catalogue, none unmistakable; taken out (`style.md`: only unmistakable errors).
 - **Readers and judges are wrong about 1 time in 6–30** on the changes they propose [p2e]. A proposed change
   to a letter is looked at on a crop before it is accepted, above all one towards the more usual form.
 - A page whose two readings differ in length by more than 5% needs a look (`review.py`): crop it before `pages/` is made. *Vacation Days* p0058: the Sonnet pass dropped two lines after a picture, the judge sided with it, and only the rendered look caught it (2026-11-22). Before publishing, compare each page's length in `draft/` and `pages/` by script.
@@ -220,6 +222,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Chapters opened by a divisional leaf (number, title, summary) and then a page repeating number and title above an epigraph: the divisional leaf is the heading, the repeat is left out as a head-title (*A Sportswoman in India*, 2026-11-27); a drafted summary can come out as body text on one leaf (p0247): list the `[[subtitle]]` lines per leaf.
 - Sections numbered by a roman numeral set into their first lines, titled only in the contents (*This Goodly Frame the Earth*, 2026-11-27): the draft typed the numerals four ways (`## I.`, `[[side: I.]]`, run-in “I.”, `[[center]]`); make them one form by script and check that each chapter's run has no gap. The printed section titles become `toc_entries` (`"editor": false`); where a chapter numeral “I.” stands just above section “I.”, point the entry at the first words of the paragraph, or it lands on the chapter heading.
+
+- Chapters with no title but a long printed summary (*Around the World via Siberia*, 2026-12-03): `toc.subtitles: all` makes entries of 5–8 lines at 1280 px for the longest
+  (the rendered look called the contents too long); kept as printed in v1. A later version may give short `toc_title`s of the editor's (places), said in `notes_on_text`.
 
 ## Trigger: no printed contents, chapters without titles
 
