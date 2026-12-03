@@ -1,0 +1,6 @@
+judge opus: 6 spots on 6 pages: {'draft': 4, 'verified': 2}; cost $0.26
+p0083 #1 [draft, sure: low] draft '“Hurl-gates,”' | verified '“Hurlgates,”' | judge reads '“Hurl-gates,”'
+p0132 #1 [draft, sure: medium] draft '| „ | 594 |  | 32 |' | verified '| „ | 594 | „ | 32 |' | judge reads '| „ | 594 |  | 32 |'
+p0207 #1 [draft, sure: high] draft 'examplar' | verified 'exemplar' | judge reads 'examplar'
+p0376 #1 [verified, sure: medium] draft '[[fn †]] Jews 790 976\n\n' | verified '' | judge reads ''
+p0472 #1 [draft, sure: low] draft '## Note L.' | verified '# Note L.' | judge reads 'NOTE L.'
