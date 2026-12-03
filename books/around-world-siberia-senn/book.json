@@ -1,0 +1,122 @@
+{
+ "id": "around-world-siberia-senn",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "Around the World via Siberia",
+ "short_title": "Around the World via Siberia",
+ "authors": [
+  {
+   "name": "Nicholas Senn",
+   "sort": "Senn, Nicholas"
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "W. B. Conkey Company",
+ "year": 1902,
+ "edition_statement": "First edition (copyright 1902)",
+ "regions": [
+  "Germany",
+  "Russia",
+  "Siberia",
+  "China",
+  "Japan",
+  "Hawaii"
+ ],
+ "period": "1901",
+ "subjects": [
+  "Trans-Siberian Railway",
+  "Medicine",
+  "Red Cross"
+ ],
+ "collection": "jatsi",
+ "summary": "Nicholas Senn, a Chicago surgeon and professor at Rush Medical College, went round the world in the summer and autumn of 1901, leaving New York on 21 July, and wrote of the journey in letters to the Chicago Tribune, collected here. He crosses Germany and Russia, describes Siberia, Irkutsk and its institutions, Lake Baikal, and the Russian prisons, and goes down the Amur by steamer to Khabarovsk and Vladivostok, with a chapter on the Great Siberian Railway. From Nagasaki he goes to Shanghai and writes on China past and present, then spends twenty days in Japan, at Kobe, Kyoto, Nikko, Hakone, and Tokyo, where he visits hospitals and the Red Cross Society. He comes home by Honolulu. Each chapter opens with an epigraph. Ninety photographs illustrate the book.",
+ "source": {
+  "ia_identifier": "aroundworldviasi01senn",
+  "contributor": "Francis A. Countway Library of Medicine",
+  "hidden_leaves": [
+   0,
+   593,
+   594,
+   595,
+   596,
+   597
+  ]
+ },
+ "omitted_from_reading": "The printed contents and list of illustrations, and the book’s title printed above Chapter I, are in the JSON only.",
+ "notes_on_text": [
+  "The plate of Japanese lantern makers has no printed caption; its caption, in square brackets, is taken from the list of illustrations (a label in the photograph gives the same words)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "keep_hyphens": [
+  "p0331"
+ ],
+ "waivers": [
+  {
+   "check": "doubled-words",
+   "match": "p0347",
+   "why": "“Beri beri”: the disease, printed without a hyphen"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0360",
+   "why": "“beri beri”: the disease, printed without a hyphen"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0352",
+   "why": "“cared for for three months”: correct English"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0385",
+   "why": "“appealed to to prevent”: correct English"
+  },
+  {
+   "check": "doubled-words",
+   "match": "p0557",
+   "why": "“behind her her native dress”: correct English"
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "toc": {
+  "subtitles": "all"
+ }
+}

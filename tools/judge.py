@@ -161,6 +161,11 @@ def must_look(who, sure, spot):
         return True
     if IMAGE_LINE.search(spot.get("find", spot.get("draft", ""))) or IMAGE_LINE.search(spot.get("replace", spot.get("verified", ""))):
         return True
+    # æ and œ: the judge gave printed æ as œ four times in *A Collector's Rambles* and sided with a verifier's œ
+    # for a printed æ in *Around the World via Siberia* (“Phædrus”, 2026-12-03): every such spot is looked at.
+    d, v = spot.get("draft", spot.get("find", "")), spot.get("verified", spot.get("replace", ""))
+    if d != v and any(c in d + v for c in "æœÆŒ"):
+        return True
     return who != "verified" or sure != "high"
 
 
