@@ -14,6 +14,7 @@ Verse: p0021, p0608, p0618, Ch. XLIX p0646–p0655. Index in two columns. No foo
 Scan check: all 17 contact sheets, about 20 leaves at full size, every running head by tesseract (Opus subagent), 2026-12-03: pp. 9–626 complete; problems: none.
 
 ## Decisions
+- Crops (Opus subagent): 30 pictures on 16 plate leaves, `-1` upper and `-2` lower on every two-picture leaf; p0098 one crop of both ovals (wife above, author below: the draft's description said side by side — fix after the judge); p0614 turned upright; cover = the front cover (title readable; a library label at its corner). Captions as printed (in capitals; to be typed in upper and lower case): p0218 “Interior of Mosque, Cordova, Spain. (See page 213.)”, p0388 “Bridge at Prague, Bohemia. The ‘Pilgrim’s Mecca’.”, p0571-2 “… (See page 547.)”, p0290-1 and p0365-2 with “(See page …)” — check the draft's captions against these after the judge.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
