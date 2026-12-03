@@ -1,0 +1,98 @@
+{
+ "id": "girls-winter-in-india-carpenter",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "A Girl’s Winter in India",
+ "short_title": "A Girl’s Winter in India",
+ "authors": [
+  {
+   "name": "Mary Thorn Carpenter",
+   "sort": "Carpenter, Mary Thorn"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Anson D. F. Randolph & Company",
+ "year": 1892,
+ "edition_statement": "First edition (copyright 1892)",
+ "regions": [
+  "Italy",
+  "Egypt",
+  "Yemen",
+  "Sri Lanka",
+  "India"
+ ],
+ "period": "1890–91",
+ "subjects": [
+  "India -- Description and travel"
+ ],
+ "summary": "Mary Thorn Carpenter, a young American, kept this journal of a winter journey to India for her father, to whom the book is dedicated. The year is printed only as “18—”; the journey was probably made in 1890–91. She travels by Naples, Port Said, the Suez Canal, and Aden to Ceylon, then from Bombay across northern India by rail: Allahabad, Calcutta, Benares, Lucknow and Cawnpore, Agra and the Taj Mahal, Fatehpur Sikri, Delhi, and Jeypore, with an elephant ride to Amber, and ends at Bombay on her last night in India. She writes of hotels, servants, prices, bazaars, temples, missions and mission schools, Hindu customs, and Indian music, and quotes Hindustani hymns with their printed music. Twelve photographs illustrate the book.",
+ "source": {
+  "ia_identifier": "girlswinterinind00carp",
+  "contributor": "University of North Carolina at Chapel Hill",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   291,
+   292,
+   293,
+   294,
+   295
+  ]
+ },
+ "omitted_from_reading": "The printed contents and list of illustrations, and the book’s title above Chapter I, are in the JSON only.",
+ "notes_on_text": [
+  "The printed music of five Hindustani hymns and songs (pp. 184–188) is shown as pictures; the words printed under the notes are given in each picture’s description.",
+  "On p. 185 a footnote, “Sometimes sung thus,” introduces two bars of music; its reference mark stands in the music above, so the note is given here as the caption of those two bars."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "ornaments": [],
+ "keep_hyphens": [
+  "p0099"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
