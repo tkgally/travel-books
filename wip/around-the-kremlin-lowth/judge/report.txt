@@ -1,9 +1,0 @@
-judge opus: 8 spots on 7 pages: {'draft': 5, 'draft (could not undo: edit by hand)': 1, 'verified': 2}; cost $0.30
-p0038 #1 [draft, sure: medium] draft 'BUT, of course' | verified 'B<sc>ut</sc>, of course' | judge reads 'BUT, of course'
-p0143 #1 [draft, sure: medium] draft 'ONE morning' | verified 'O<sc>ne</sc> morning' | judge reads 'ONE morning'
-p0224 #1 [draft, sure: medium] draft 'THE Moskwa' | verified 'T<sc>he</sc> Moskwa' | judge reads 'THE Moskwa'
-p0259 #1 [draft, sure: medium] draft 'ANY one going' | verified 'A<sc>ny</sc> one going' | judge reads 'ANY one going'
-p0363 #1 [draft (could not undo: edit by hand), sure: high] draft '[[right]] 13, G<sc>reat</sc> M<sc>arlborough</sc> S<sc>treet</sc>.\n\n' | verified '' | judge reads '[[right]] 13, G<sc>reat</sc> M<sc>arlborough</sc> S<sc>treet</sc>.\n\n'
-p0364 #1 [verified, sure: medium] draft 'rganizations, and especia' | verified 'rganizations’ and especia' | judge reads 'rganizations’ and especia'
-p0364 #2 [verified, sure: medium] draft 'common ken, and has' | verified 'common ken’ and has' | judge reads 'common ken’ and has'
-p0368 #1 [draft, sure: high] draft 'OF THE AMOOR, <sc>and the Russ' | verified 'OF THE <sc>Amoor, and the Russ' | judge reads 'OF THE AMOOR, <sc>and the Russ'

@@ -1,0 +1,179 @@
+{
+ "id": "around-the-kremlin-lowth",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "Around the Kremlin",
+ "subtitle": "or, Pictures of Life in Moscow",
+ "short_title": "Around the Kremlin",
+ "authors": [
+  {
+   "name": "G. T. Lowth [George T. Lowth]",
+   "sort": "Lowth, George T."
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1868,
+ "edition_statement": "First edition (1868)",
+ "regions": [
+  "Russia"
+ ],
+ "period": "1860s",
+ "subjects": [
+  "Moscow (Russia) -- Description and travel"
+ ],
+ "summary": "George T. Lowth, the author of “The Wanderer in Arabia,” spent a summer in Moscow in the 1860s, some years after the coronation of Alexander II and the freeing of the serfs, and describes the city as he walked and drove through it. He writes of the Kremlin and its walls, the Kitai Gorod and its bazaars, churches, convents, and the Foundling Hospital, hotels, markets, the police, and the streets and boulevards, and of journeys out of the city: to a count’s estate by tarantass, to the fair at Nijni Novgorod, and to the convent of Troitsa. He comments on the peasantry after emancipation, the nobility, officials, and the administration of justice, and closes with Russian progress. The title page carries an engraving of a Moscow house porter.",
+ "source": {
+  "ia_identifier": "aroundkremlinorp00lowt_0",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   385
+  ]
+ },
+ "omitted_from_reading": "The half-title, the printed contents, the book’s title above Chapter I, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The chapters have no titles, only long printed summaries of their topics; the short titles in the contents of this edition are the editor’s, taken from those summaries.",
+  "The footnote on p. 238 is printed in three paragraphs (an introduction, a quoted letter, and a comment); it is given here as one paragraph."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter",
+   "toc_title": "Chapter I. Moscow and Its Past; the Invasion of 1812",
+   "n": 2
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "Chapter II. The Kremlin, the Kitai Gorod, and the Streets"
+  },
+  {
+   "at": "p0038",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Kremlin Walls, Towers, and Gates"
+  },
+  {
+   "at": "p0050",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. The Emperor in Moscow; the Iberian Mother"
+  },
+  {
+   "at": "p0067",
+   "kind": "chapter",
+   "toc_title": "Chapter V. A Walk in Moscow and Its Environs"
+  },
+  {
+   "at": "p0083",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Cattle, the Thief Market, and the Police"
+  },
+  {
+   "at": "p0100",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Hotels Old and New"
+  },
+  {
+   "at": "p0119",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Foundling Hospital"
+  },
+  {
+   "at": "p0143",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. A Visit to Count L———’s Estate"
+  },
+  {
+   "at": "p0170",
+   "kind": "chapter",
+   "toc_title": "Chapter X. Return to Moscow; the Freed Peasantry"
+  },
+  {
+   "at": "p0187",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. The Twerskaia and the “West End”"
+  },
+  {
+   "at": "p0207",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Paving, Villas, and the Agricultural College"
+  },
+  {
+   "at": "p0224",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. The Simonoff Convent"
+  },
+  {
+   "at": "p0245",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. The Bazaars of the Kitai Gorod"
+  },
+  {
+   "at": "p0259",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. Nijni Novgorod and Its Fair"
+  },
+  {
+   "at": "p0287",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. Russian Nobles and Their Hospitals"
+  },
+  {
+   "at": "p0307",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. The Convent of Troitsa"
+  },
+  {
+   "at": "p0327",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. Troitsa: the Monastery and Its Church"
+  },
+  {
+   "at": "p0352",
+   "kind": "chapter",
+   "toc_title": "Chapter XIX. Justice, Officials, and National Progress"
+  },
+  {
+   "at": "p0361",
+   "kind": "advertisements"
+  }
+ ],
+ "ornaments": [],
+ "keep_hyphens": [
+  "p0057"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
