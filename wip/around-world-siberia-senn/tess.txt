@@ -1,0 +1,39 @@
+# tess_compare: 489 pages; 28 word items; 7 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0009: pitch 33 against the book's 41 (0.80): small type typed as body text?
+p0010: pitch 34 against the book's 41 (0.83): small type typed as body text?
+p0011: pitch 34 against the book's 41 (0.83): small type typed as body text?
+p0012: pitch 34 against the book's 41 (0.83): small type typed as body text?
+p0346: pitch 34 against the book's 41 (0.83): small type typed as body text?
+p0347: pitch 34 against the book's 41 (0.83): small type typed as body text?
+p0348: 9 lines set closer from y 250 (gap under 0.96 of the book's 41): small type typed as body text?
+## Words
+p0007: print?   file “World”, tesseract “WorRLD”
+p0015: print?   file “Flags”, tesseract “Hlags),”
+p0017: print?   file “free”, tesseract “Sree”
+p0026: print?   file “that”, tesseract “thal”
+p0129: print?   file “cane”, tesseract “acane”
+p0156: print?   file “nine”, tesseract “niné”
+p0171: print?   file “Russians”, tesseract “Hussiats;”
+p0180: print?   file “after”, tesseract “aiter”
+p0205: print?   file “Sacrifice”, tesseract “SACRIFICI”
+p0205: print?   file “the”, tesseract “THI”
+p0224: print?   file “their”, tesseract “theiy”
+p0224: print?   file “beautiful”, tesseract “beautitul”
+p0245: print?   file “bluffs”, tesseract “blufis”
+p0252: print?   file “are”, tesseract “aie”
+p0295: print?   file “Yet”, tesseract “Vet”
+p0297: print?   file “cause”, tesseract “causé”
+p0317: print?   file “Shanghai”, tesseract “SHANGHAIT.”
+p0333: print?   file “colleague”, tesseract “colleagué”
+p0347: print?   file “etc”, tesseract “ete:”
+p0369: print?   file “European”, tesseract “SUROPEAN”
+p0391: print?   file “vanquished”, tesseract “vanguished,—”
+p0412: print?   file “gods”, tesseract “pode:”
+p0445: print?   file “temple”, tesseract “templé,”
+p0468: print?   file “all”, tesseract “adl”
+p0545: print?   file “Society”, tesseract “Scciety”
+p0545: print?   file “visitor”, tesseract “visitcr”
+p0565: print?   file “rôle”, tesseract “réle”
+p0584: print?   file “heir”, tesseract “hetr,”
