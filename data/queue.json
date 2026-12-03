@@ -3390,12 +3390,14 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 404,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-03",
    "eligibility": "Vetted 2026-11-30 (Opus subagent). GUTINDEX.ALL (2026-11-13; pg_catalog.csv unavailable, Gutenberg down): Ellis has only The Land of Fetish and History of the First West India Regiment; Online Books Page: no listing (HathiTrust page images only); Wikisource author page lists the title with no text; exact-sentence web search ('Porto Grande, the principal port of St. Vincent'): nothing; University of Ghana PDF scan and raw OCR at distantreader do not count; no reprint found. NOT checked: pg_catalog.csv, Open Library, WorldCat, Faded Page directly. Re-checked 2026-12-03: pg_catalog.csv (pglaf mirror) and a web search: nothing new.",
    "note": "UC Santa Barbara scan, 400 ppi, jp2. viii + 352 pp.; pp. 3–351 complete by IA's page map; publisher's advertisements at the end. No illustrations. Fifteen chapters on St Helena, Ascension, Fernando Po, the Isles de Los, St Vincent and San Antonio (Cape Verde), Gorée, Grand Canary, Teneriffe (the Peak) and Madeira, from visits on fifteen voyages in 1871–82: first-person scenes alternate with island history, in a dry, sardonic voice. Chapter headings of topics.",
    "order": 316,
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "ia": "flightforlifeand00robe",

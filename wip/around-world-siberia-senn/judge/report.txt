@@ -1,0 +1,5 @@
+judge opus: 4 spots on 4 pages: {'draft': 3, 'verified': 1}; cost $0.18
+p0007 #1 [draft, sure: high] draft 'd the World via Siberia</' | verified 'd the World Via Siberia</' | judge reads 'd the World via Siberia</'
+p0149 #1 [draft, sure: medium] draft 'arge ornate Moorish-style building with domed towers and arched' | verified 'arge ornate carved wooden building with domed turrets and arched' | judge reads 'arge ornate Moorish-style building with domed towers and arched'
+p0181 #1 [draft, sure: medium] draft 'four funnels' | verified 'three funnels' | judge reads 'four funnels'
+p0228 #1 [verified, sure: low] draft 'Phædrus' | verified 'Phœdrus' | judge reads 'Phœdrus'
