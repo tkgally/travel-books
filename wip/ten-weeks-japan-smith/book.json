@@ -25,7 +25,7 @@
   "contributor": "Cornell University Library",
   "hidden_leaves": []
  },
- "omitted_from_reading": "The half-title, the printed contents and list of illustrations, and the index are in the JSON only.",
+ "omitted_from_reading": "The half-title, the printed contents and list of illustrations (with its erratum, which is applied), the book’s title printed above Chapter I, and the index are in the JSON only.",
  "notes_on_text": [],
  "history": [
   {
@@ -34,7 +34,11 @@
    "note": "First publication."
   }
  ],
- "frontispiece": "p0009-1",
+ "frontispiece": [
+  "p0009-1",
+  "p0027-1",
+  "p0026-1"
+ ],
  "divisions": [
   {
    "at": "p0006",
@@ -57,7 +61,22 @@
    "kind": "illustrations"
   },
   {
+   "at": "p0028",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0028",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
    "at": "p0498",
+   "kind": "index"
+  },
+  {
+   "at": "p0500",
    "kind": "index"
   }
  ]
