@@ -3488,11 +3488,12 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 368,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-30",
-   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; not on PG Australia; Wikisource: author page only, title unlinked; Faded Page: none; State Library of NSW and lex-books: page-image PDFs only; LibriVox audio only; exact-sentence search ('taken up in a table-cloth and shot out'): nothing; reprints print on demand only; Murray reissues of 1861 and 1864 are before 1914. NOT checked: NLA, AustLit, Open Library, SETIS (refused).",
+   "eligibility": "Vetted 2026-11-30 (Opus subagent): not in pg_catalog.csv; not on PG Australia; Wikisource: author page only, title unlinked; Faded Page: none; State Library of NSW and lex-books: page-image PDFs only; LibriVox audio only; exact-sentence search ('taken up in a table-cloth and shot out'): nothing; reprints print on demand only; Murray reissues of 1861 and 1864 are before 1914. NOT checked: NLA, AustLit, Open Library, SETIS (refused). Re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Haygarth; web search: State Library of NSW page-image PDF, LibriVox audio, no text edition.",
    "note": "UC (Kofoid copy) scan, 500 ppi. BOUND WITH Drummond Hay's Western Barbary (already published from another scan): use only leaves 1 to about 181 (Haygarth pp. 1–162, ending 'THE END' and the printer's line); the second run of folios is the other book. Murray's Home and Colonial Library, about 170 pp., no plates, 14 chapters. Eight years on a cattle and sheep station in south-eastern New South Wales: bushrangers, overlanders, Aboriginal visitors, a ride over the Snowy River to Omeo; chs. V–VIII partly practical advice on stock.",
-   "order": 321
+   "order": 321,
+   "started": "2026-12-04"
   },
   {
    "ia": "westindiapickles00talb",
