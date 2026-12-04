@@ -3571,10 +3571,11 @@
    "place": "London",
    "publisher": "Macmillan and Co.",
    "images": 388,
-   "eligibility": "Vetted 2026-12-03 (Opus subagent). pg_catalog.csv (full): no Bigham. Online Books Page: none. Wikisource API: 0 hits. Exact-sentence web search: none; raw HathiTrust OCR at distantreader.org and an excerpt of chs. VII–VIII on fundamentalarmenology.am do not count. Reprints: British Library Historical Print Editions 2011 (print on demand) only. Not checked: Faded Page, WorldCat.",
+   "eligibility": "Vetted 2026-12-03 (Opus subagent). pg_catalog.csv (full): no Bigham. Online Books Page: none. Wikisource API: 0 hits. Exact-sentence web search: none; raw HathiTrust OCR at distantreader.org and an excerpt of chs. VII–VIII on fundamentalarmenology.am do not count. Reprints: British Library Historical Print Editions 2011 (print on demand) only. Not checked: Faded Page, WorldCat. Re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Bigham; web search: raw HathiTrust OCR (distantreader), a Qatar National Library catalogue record, booksellers; no reading edition or reprint after 1914.",
    "note": "UC Santa Barbara scan, 400 ppi. Frontispiece and 33 plates present (scandata pairs match the list); 4 folding maps at the end, scanned as foldouts. About 270 pp. and index; 5 parts, 37 short chapters: Constantinople, Asia Minor, Persia north to south, Luristan, the Karun, Baghdad, Khorasan, Bokhara, Samarkand, the Alai to Kashgar, the steppe, 1895–96. A young Guards officer's dry, quick voice; scenes as dialogue.",
-   "status": "queued",
-   "checked": "2026-12-03"
+   "status": "in progress",
+   "checked": "2026-12-03",
+   "started": "2026-12-04"
   },
   {
    "ia": "girlswinterinind00carp",
