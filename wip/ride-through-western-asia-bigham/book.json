@@ -42,7 +42,11 @@
   ]
  },
  "omitted_from_reading": "The half-title, the printed contents and list of illustrations, the book’s title printed above Chapter I, and the index are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The frontispiece, “The Shah returning to Teheran,” is marked “To face page 122”; it stands before the title page, as bound in the scanned copy.",
+  "The caption of the plate “Custom House, Irkestan” is lost at the edge of the scanned leaf; it is taken from the list of illustrations.",
+  "The four folding maps at the end of the book are shown after the glossary, where they are bound; their place names cannot be read at the size of these editions, and the scan at the Internet Archive shows them in full."
+ ],
  "history": [
   {
    "version": 1,
@@ -126,5 +130,8 @@
    "match": "p0371",
    "why": "folding map of the railways of Asia, folded view; the opened map is p0372"
   }
+ ],
+ "keep_hyphens": [
+  "p0221"
  ]
 }

@@ -1,9 +1,6 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0090
-            - [[cont]] with nothing to continue, treated as a new block: p0190
-            - missing image file for p0006-1 (publisher's monogram device above a decorative rule)
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -17,20 +14,13 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0221: …bazar, and old-|fashioned house… (hyphen removed; check)
+[ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - (and 12 joins giving a word the book prints whole elsewhere: not listed)
-[       ok] joins: page joins: missing [[cont]]
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0020: no [[cont]] but the page before ends …'s at takht i bostan „ 186' and this one starts 'kirghiz women and yurt To'
 [       ok] folios: printed page numbers that break the sequence
-[ FAIL (6)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0355: no page file
-            - p0356: no page file
-            - p0365: no page file
-            - p0367: no page file
-            - p0369: no page file
-            - p0371: no page file
-[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0299: closing ” with no opening “: 'We drove across the Zarafshan, guided through the ford by a '
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
@@ -57,17 +47,12 @@
             - starosta: starosta (p0294, p0297); stárosta (p0362)
             - via: via (p0059); viâ (p0118, p0231, p0252, p0263, p0275, p0324…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0167: “basts” — “beasts” is common (613; a letter dropped or transposed?)
-            - p0227: “eventully” — “eventually” is common (321; a letter dropped or transposed?)
-            - p0248: “neary” — “nearly” is common (4808; a letter dropped or transposed?)
-            - p0285: “familia” — “familiar” is common (834; a letter dropped or transposed?)
-            - p0285: “feuda” — “feudal” is common (218; a letter dropped or transposed?)
-            - p0289: “regio” — “region” is common (965; a letter dropped or transposed?)
+            - p0285: “familia” — “familiar” is common (840; a letter dropped or transposed?)
+            - p0289: “regio” — “region” is common (971; a letter dropped or transposed?)
             - p0303: “parte” — “parted” is common (278; a letter dropped or transposed?)
-            - p0309: “corne” — “corner” is common (1280; a letter dropped or transposed?)
-            - p0310: “conditon” — “condition” is common (1453; a letter dropped or transposed?)
-            - p0362: “subect” — “subject” is common (1903; a letter dropped or transposed?)
+            - p0309: “corne” — “corner” is common (1284; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …spahan, Persepolis, and Shiraz, then west to Shuster and down the Karun, and …
@@ -76,11 +61,9 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0191: “a a” in …e through what is really a a wild mountai…
-            - p0289: “the the” in …n ironical proverb. Here the the rival expo…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: ride-through-western-asia-bigham v1 — 10 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 1, accents 14, rare-forms 10, serial-commas 3, doubled-words 2 — tools@31bdb098c 2026-12-04
+preflight FAIL: ride-through-western-asia-bigham v1 — 1 to fix, 6 waived; to look at: hyphen-joins 1, joins 1, accents 14, rare-forms 5, serial-commas 3 — tools@1665a284e 2026-12-04
