@@ -3697,11 +3697,13 @@
    "place": "Edinburgh and London",
    "publisher": "William Blackwood and Sons",
    "images": 206,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-04",
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no match. Online Books Page: none. Celebration of Women Writers: none. Open Library: 1862 Blackwood and a Creative Media Partners print-on-demand copy (2023). Web search: IA, Biblioteca Nacional de Portugal (page images), HathiTrust record. Exact-sentence web search (p. 107): nothing. NOT fully checked: Wikisource (API rate-limited; a site web search found nothing: check again before starting), Faded Page, WorldCat. Re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Lady Dunbar; web search: Biblioteca Nacional de Portugal page images, IA, a print-on-demand listing; Wikisource API rate-limited again, a web search of the title found nothing there.",
    "note": "Library of Congress scan, 600 ppi colour, 206 leaves; pp. 1 (leaf 15) to 184 (leaf 198) unbroken. Half-title, title, ‘Advertisement’ (published for charity), 3 pp. contents. No illustrations. 8 chapters: by diligence, steamer, rail and mule — Barcelona and Montserrat, Valencia, Alicante, Malaga, Gibraltar and Tangier, Granada, Cadiz and Jerez, Holy Week and the fair at Seville, Cordova, then Lisbon and Cintra. Plain journal prose. Other copies: familytourroundc00dunbuoft (Toronto), a Google scan.",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "ia": "narrativeofsprin00smit",

@@ -179,6 +179,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A book set with many turned n (“geueral”, “minntes”, “uot”: *Japan in Yezo*, about 20): a turned n shows the u's spur at the top right; a worn n does not. Look at doubtful ones on the full-resolution leaf (`prep_pages.py --full`).
 
 ## Trigger: broken type
+- Letters that failed to print are a printer's error (`An [[corr ly|early]] start`); a letter hidden by a reader's ink blot is `[[supplied]]`, settled where possible by another copy's OCR text (no image download needed: `<id>_djvu.txt`) (*A Family Tour*, 2026-12-04).
 - A ligature dropped out of the type (“twenty-|ve” for “twenty-five”, *Whittingham* p0143): every stage typed the fragment; only the rendered look saw it. grep `-ve\b`, ` ve `, `-nd\b` for fragments of fi, fl, ff.
 - A printer who scattered stray accents over English words (“globé”, “thé”, *From Europe to Paraguay*, 1877: 56): the drafts copy some and drop most; tesseract misses them. A page-by-page pass for marks over x-height letters (connected components, then the JP2 at 5–8x) found half of them; a second copy of the edition settles whether a mark is printed or a speck.
 
