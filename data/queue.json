@@ -3290,11 +3290,13 @@
    "place": "London",
    "publisher": "Hatchards",
    "images": 666,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "JATSI 30. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Cornell (Wason) scan of the first edition, 300 ppi Kirtas, high-contrast but clean, jp2, 666 images; also UC antipodesroundwo00frerrich, 400 ppi grey, of the ‘Second Edition, Corrected’ (1870, same pagination, a preface of corrections), and a DLI copy. Rule 2 met: not in the PG catalogue (complete mirror file); Online Books Page lists only the IA second edition; Darwin Online nothing; exact sentence (p. 436) found nothing. Rule 3 met: print-on-demand only. NOT checked: Wikisource (rate-limited), WorldCat. Rule 4 met: first-person narrative from letters home of a journey with her father from Bombay in 1865. Re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Frere; IA search: three scans, two of the first edition (Cornell, DLI) and the UC second edition, which lacks pp. 234–235. Edition chosen: the first (the copy JATSI lists), from the Cornell scan.",
    "note": "Pages xii + 633, 20 chapters; Japan chs. XVII–XVIII (pp. 386–498). 7 lithograph plates (frontispiece ‘Japanese Bettoe’; Canton, Ningpo, Tung Hoo, Manchu-Tartary, Great Wall, Summer Palace), all present; the UC grey scan may be better for the plates. Decide before starting: the first edition (JATSI's link) or the corrected second edition of the same year. Lively and observant: Australia, New Zealand, Ceylon, China and Peking, Nagasaki, Yokohama and Yedo, home by San Francisco. Long (666 leaves).",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "order": 311,
