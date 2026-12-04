@@ -1,0 +1,96 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] with nothing to continue, treated as a new block: p0318
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0067: …tured and kind-|hearted as we g… (hyphen removed; check)
+            - hyphen join at p0072: …ment may be ex-|are, on an aver… (hyphen removed; check)
+            - hyphen join at p0174: …heir unwilling-|ness to move; f… (hyphen removed; check)
+            - hyphen join at p0364: … mud and white-|washed, looking… (hyphen removed; check) — the book prints “white-washed” elsewhere: keep_hyphens?
+            - hyphen join at p0399: … a respectably-|dressed girl ca… (hyphen removed; check)
+            - hyphen join at p0476: …who, in a high-|pitched voice, … (hyphen removed; check) — the book prints “high-pitched” elsewhere: keep_hyphens?
+            - hyphen join at p0511: …ed at the made-|road we found t… (hyphen removed; check) — the book hyphenates other “made-” words: keep_hyphens?
+            - hyphen join at p0518: …tements of cap-|turing some of … (hyphen removed; check)
+            - hyphen join at p0530: … on the splash-|board. They alw… (hyphen removed; check)
+            - hyphen join at p0562: …a pair of wise-|looking owls, b… (hyphen removed; check)
+            - hyphen join at p0570: … quiet sitting-|room. The cabin… (hyphen removed; check) — the book prints “sitting-room” elsewhere: keep_hyphens?
+            - hyphen join at p0580: … bustle, hurry-|scurry, rushing… (hyphen removed; check) — the book prints “hurry-scurry” elsewhere: keep_hyphens?
+            - hyphen join at p0658: …, with a steam-|engine to move … (hyphen removed; check) — the book hyphenates other “steam-” words: keep_hyphens?
+            - (and 35 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (2)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0071: after the notes: '‘The formidable difficulties in the way of forming a railway'
+            - p0073: after the notes: '‘The stone viaduct, which carries the railway line across Kn'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (11)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0010, p0014, p0015, p0016, p0017…); à (p0157, p0270, p0412, p0458, p0475, p0618)
+            - cortege: cortège (p0327); cortége (p0461)
+            - dais: dais (p0597); daïs (p0036)
+            - debris: débris (p0429, p0618); dêbris (p0404, p0453, p0474)
+            - here: here (p0020, p0021, p0025, p0033, p0034, p0035…); hère (p0388)
+            - ideal: ideal (p0017, p0199, p0537, p0594); idéal (p0520)
+            - kou: kou (p0357, p0362, p0363, p0379); kôu (p0367, p0394, p0395); kōu (p0382, p0384)
+            - pie: pie (p0374); pié (p0458)
+            - ta: ta (p0363, p0385, p0388); tä (p0373)
+            - tan: tan (p0381, p0388); tān (p0382, p0385)
+            - tu: tu (p0376, p0382, p0384); tū (p0371, p0374)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0146: “thousan” — “thousand” is common (4002; a letter dropped or transposed?)
+            - p0350: “slily” — “silly” is common (56; a letter dropped or transposed?)
+            - p0526: “mashes” — “marshes” is common (94; a letter dropped or transposed?)
+            - p0529: “caned” — “canned” is common (55; a letter dropped or transposed?)
+            - p0599: “ation” — “nation” is common (1223; a letter dropped or transposed?)
+            - p0603: “feartul” — “fearful” is common (435)
+            - p0606: “riling” — “railing” is common (99; a letter dropped or transposed?)
+            - p0629: “underling” — “underlying” is common (41; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Alice Frere and her father, who had lived in India for thirty-five years and held posts in its go…
+            - book.json summary: …d held posts in its government, left Bombay in April 1865 with an Indo-Portuguese servant and went home to England…
+            - book.json summary: …ealand, Tasmania, and Adelaide, then visited Ceylon and stayed long in China…
+            - book.json summary: …hina: Canton, Shanghai, Ningpo, a journey into Manchuria and Mongolia, and Peking…
+            - book.json summary: …rs describe Nagasaki, Yokohama, and Yedo in the late summer and autumn of 1866. They…
+            - book.json omitted_from_reading: …The half-title, the printed contents and list of plates, and …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (8)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0081: “ditto ditto” in …volume of another, and a ditto ditto, of some…
+            - p0143: “in in” in …my father a coat,’ and, in in short, ever…
+            - p0214: “chop chop” in …alkee my one piecee man, chop chop, topside…
+            - p0305: “besides besides” in …t as possible. Mons. G., besides besides being…
+            - p0391: “and and” in …willow in the courtyard, and and beautiful…
+            - p0518: “in in” in …in the wind we might get in in nine or ten…
+            - p0522: “been been” in …could most probably have been been saved.…
+            - p0595: “have have” in …keep her quiet, it might have have been extr…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0448: “gold The” in …ne of the most brilliant gold The poor little re…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: antipodes-round-world-frere v1 — 2 to fix, 0 waived; to look at: hyphen-joins 14, note-tail 2, accents 11, rare-forms 8, serial-commas 6, doubled-words 8, missing-stop 1 — tools@23cb59888 2026-12-04
