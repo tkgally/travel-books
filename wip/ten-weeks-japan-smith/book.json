@@ -82,5 +82,9 @@
    "at": "p0500",
    "kind": "index"
   }
+ ],
+ "keep_hyphens": [
+  "p0058",
+  "p0168"
  ]
 }
