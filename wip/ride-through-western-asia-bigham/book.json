@@ -91,5 +91,40 @@
    "at": "p0373",
    "kind": "index"
   }
+ ],
+ "ornaments": [
+  "p0006-1"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0355",
+   "why": "a blank leaf with a pasted library slip (Mudie’s), not part of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0356",
+   "why": "the back of the library slip leaf, blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0365",
+   "why": "folding map of Asia Minor, folded view; the opened map is p0366"
+  },
+  {
+   "check": "leaves",
+   "match": "p0367",
+   "why": "folding map of Western Asia, folded view; the opened map is p0368"
+  },
+  {
+   "check": "leaves",
+   "match": "p0369",
+   "why": "folding map of Persia, folded view; the opened map is p0370"
+  },
+  {
+   "check": "leaves",
+   "match": "p0371",
+   "why": "folding map of the railways of Asia, folded view; the opened map is p0372"
+  }
  ]
 }

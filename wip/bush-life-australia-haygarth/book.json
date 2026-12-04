@@ -131,5 +131,17 @@
  "subjects": [
   "Pastoral life",
   "Settlers"
- ]
+ ],
+ "keep_hyphens": [
+  "p0033",
+  "p0086"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
