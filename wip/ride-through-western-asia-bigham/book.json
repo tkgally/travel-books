@@ -1,0 +1,95 @@
+{
+ "id": "ride-through-western-asia-bigham",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "A Ride through Western Asia",
+ "short_title": "A Ride through Western Asia",
+ "authors": [
+  {
+   "name": "Clive Bigham",
+   "sort": "Bigham, Clive"
+  }
+ ],
+ "place": "London",
+ "publisher": "Macmillan and Co.",
+ "year": 1897,
+ "edition_statement": "First edition (1897)",
+ "regions": [
+  "Turkey",
+  "Iran",
+  "Iraq",
+  "Turkmenistan",
+  "Uzbekistan",
+  "Kyrgyzstan",
+  "China",
+  "Kazakhstan",
+  "Russia"
+ ],
+ "period": "1895–96",
+ "summary": "Clive Bigham, a young officer of the Grenadier Guards, left London in June 1895, when the troubles in Armenia had closed the Asiatic provinces of Turkey to Europeans, and rode across Asia Minor by Angora, Sivas, Erzerum, and Bayazid into Persia. From Tabreez he went by the Caspian coast to Teheran and south through Ispahan, Persepolis, and Shiraz, then west to Shuster and down the Karun, and up the Tigris to Baghdad. He crossed Persia again through Kurdistan and Khorasan to Meshed, and went on through Russian Central Asia to Bokhara, Samarkand, and Ferghana, over the Alai into China at Kashgar, through the Tian Shan, and across the steppe to the Trans-Siberian Railway, reaching London a year and a month after he set out. The thirty-three chapters are short accounts of roads, towns, officials, and fellow travellers. The book has thirty-four photographs, four folding maps, and a glossary of words.",
+ "source": {
+  "ia_identifier": "ridethroughweste00mers",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   385,
+   386,
+   387,
+   388,
+   389
+  ]
+ },
+ "omitted_from_reading": "The half-title, the printed contents and list of illustrations, the book’s title printed above Chapter I, and the index are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0359",
+   "kind": "glossary"
+  },
+  {
+   "at": "p0373",
+   "kind": "index"
+  }
+ ]
+}
