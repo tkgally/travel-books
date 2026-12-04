@@ -1,0 +1,147 @@
+{
+ "id": "bush-life-australia-haygarth",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "Recollections of Bush Life in Australia",
+ "subtitle": "During a Residence of Eight Years in the Interior",
+ "short_title": "Bush Life in Australia",
+ "authors": [
+  {
+   "name": "Henry William Haygarth",
+   "sort": "Haygarth, Henry William"
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1848,
+ "edition_statement": "First edition (1848)",
+ "regions": [
+  "Australia"
+ ],
+ "period": "1830s–40s",
+ "summary": "Henry William Haygarth came out to New South Wales as a young man and spent eight years on a cattle and sheep station in the far south-east of the colony, beyond its settled boundaries. This short book, published in Murray’s Home and Colonial Library after his return to England, describes the journey up from Sydney, the buildings and economy of a station, the settlers and the convict and free labourers, a visit from bushrangers, the Aborigines of the district, mustering and branding cattle, breaking horses, hunting, a ride over the mountains and across the Snowy River to the plain of Omio (Omeo), and the overlanders who drove stock to new country. Several chapters are practical accounts of sheep, cattle, and horses, with advice to intending emigrants.",
+ "source": {
+  "ia_identifier": "recollectionsofb00haygrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The printed contents and the book’s title printed above the Introduction are in the JSON only.",
+ "notes_on_text": [
+  "The chapters have no titles, only long summaries of their topics, printed in the contents and at the head of each chapter. The contents of this edition give each chapter a short title of the editor’s, made from the first topics of its summary; the summaries are printed in full at the head of the chapters.",
+  "A word on p. 1 is partly lost to damage in the scanned copy; it is read as “all” (“and by all extravagant expectations were entertained”)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above the Introduction"
+  },
+  {
+   "at": "p0013",
+   "kind": "introduction",
+   "n": 2
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "toc_title": "Chapter I. Early Impressions of Australia; Start for the Interior"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "Chapter II. A Head Station in the Interior; Forming a New Station"
+  },
+  {
+   "at": "p0034",
+   "kind": "chapter",
+   "toc_title": "Chapter III. Society in the Inland Districts"
+  },
+  {
+   "at": "p0047",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Bushrangers; Buchan Charley"
+  },
+  {
+   "at": "p0055",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Sheep Farming; Shearing; Diseases among Sheep"
+  },
+  {
+   "at": "p0067",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Bush Cattle"
+  },
+  {
+   "at": "p0085",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. The Half-wild Horses of the Interior"
+  },
+  {
+   "at": "p0097",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Economy of a Station; Sunday in the Far Districts"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Expedition in Pursuit of Stray Cattle"
+  },
+  {
+   "at": "p0114",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Aborigines"
+  },
+  {
+   "at": "p0127",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Incidents of Daily Life; Sporting in the Bush"
+  },
+  {
+   "at": "p0136",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Australian Scenery; Trip to Lake Omio"
+  },
+  {
+   "at": "p0154",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. The Overlanders"
+  },
+  {
+   "at": "p0165",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. Female Society in the Bush; Hints to Emigrants"
+  }
+ ],
+ "subjects": [
+  "Pastoral life",
+  "Settlers"
+ ],
+ "keep_hyphens": [
+  "p0033",
+  "p0086"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}

@@ -1,0 +1,53 @@
+# tess_compare: 324 pages; 33 word items; 16 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0016: pitch 39 against the book's 46 (0.85): small type typed as body text?
+p0019: pitch 39 against the book's 46 (0.85): small type typed as body text?
+p0020: pitch 15 against the book's 46 (0.33): small type typed as body text?
+p0359: pitch 36 against the book's 46 (0.78): small type typed as body text?
+p0360: pitch 37 against the book's 46 (0.80): small type typed as body text?
+p0361: pitch 36 against the book's 46 (0.78): small type typed as body text?
+p0362: pitch 36 against the book's 46 (0.78): small type typed as body text?
+p0363: pitch 36 against the book's 46 (0.78): small type typed as body text?
+p0373: pitch 29 against the book's 46 (0.63): small type typed as body text?
+p0374: pitch 29 against the book's 46 (0.63): small type typed as body text?
+p0375: pitch 29 against the book's 46 (0.63): small type typed as body text?
+p0376: pitch 28 against the book's 46 (0.61): small type typed as body text?
+p0377: pitch 28 against the book's 46 (0.61): small type typed as body text?
+p0378: pitch 29 against the book's 46 (0.63): small type typed as body text?
+p0379: pitch 29 against the book's 46 (0.63): small type typed as body text?
+p0380: pitch 31 against the book's 46 (0.67): small type typed as body text?
+## Words
+p0012: print?   file “and”, tesseract “anp”
+p0012: print?   file “Limited”, tesseract “LimiTep,”
+p0019: print?   file “List”, tesseract “EISt”
+p0019: print?   file “Illustrations”, tesseract “MELUSTRATIONS”
+p0023: print?   file “Towards”, tesseract “Towarps”
+p0031: print?   file “Travels”, tesseract “(Zvavels”
+p0037: print?   file “depôt”, tesseract “depét”
+p0094: print?   file “Persia”, tesseract “bersias”
+p0100: print?   file “camp”, tesseract “incamp.”
+p0106: print?   file “Bayazid”, tesseract “Bayazip,”
+p0115: print?   file “North”, tesseract “NORE”
+p0115: print?   file “South”, tesseract “SOULE”
+p0117: print?   file “There”, tesseract “Tuere”
+p0126: print?   file “out”, tesseract “Oli”
+p0131: print?   file “Tabreez”, tesseract “TasrREEZ,”
+p0136: print?   file “depôt”, tesseract “depét”
+p0177: print?   file “manœuvres”, tesseract “manceuvres.”
+p0189: print?   file “mediæval”, tesseract “medizval”
+p0208: print?   file “depôt”, tesseract “depét”
+p0245: print?   file “Before”, tesseract “Brrore”
+p0252: print?   file “viâ”, tesseract “vzé”
+p0252: print?   file “The”, tesseract “Zhe”
+p0253: print?   file “Meshed”, tesseract “Mesuep”
+p0253: print?   file “fête”, tesseract “féte”
+p0255: print?   file “Meshed”, tesseract “MrsHep,”
+p0275: print?   file “viâ”, tesseract “vz@”
+p0294: print?   file “Posting”, tesseract “Postinc”
+p0307: print?   file “the”, tesseract “AHL”
+p0319: print?   file “There”, tesseract “Tuere”
+p0333: print?   file “viâ”, tesseract “vzé”
+p0339: print?   file “VIII”, tesseract “Vili”
+p0360: print?   file “Head”, tesseract “"ead”
+p0362: print?   file “Serai”, tesseract “Serat.”
