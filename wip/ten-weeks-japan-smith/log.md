@@ -4,8 +4,8 @@ IA: cu31924023219714 (Cornell University Library, Wason collection; 522 leaves, 
 Eligibility: re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing; web search: no text edition; two short extracts reprinted in a Cambridge collection (not an edition). JATSI 19; rule 3 not met (Ganesha / Edition Synapse facsimile, 2002): a JATSI book, done all the same (CLAUDE.md).
 
 ## Status
-Stage reached: (b) — pages made from the judge; crops done; two spot-reads (Opus subagents, split at p0260) running with the preflight failures to fix.
-Next step: settle the spot-reads' reports; preflight; audit; rendered look; publish.
+Stage reached: (c) — preflight PASS, audit 29/29; rendered look by subagent.
+Next step: publish.
 
 ## Page map
 p0000 cover · p0001–p0003 library inserts · p0004–p0005 blanks · p0006 half-title · p0007 verso (printer) · p0008 blank · p0009 frontispiece “The Japanese Ambassadors at Washington” · p0010–p0011 blanks · p0012 title · p0013 verso · p0014–p0015 Preface (v–vi) · p0016–p0024 Contents (vii–xv) · p0025 Illustrations and Erratum (p. 251: for “Kanagawa” read “Yokuhama”) · p0026–p0027 folding map in two halves · p0028 = p. 1 … p0496 = p. 441 · p0497 blank · p0498 Index half-title · p0500–p0514 Index pp. 445–459 (THE END, printer) · p0515–p0521 blanks, back cover.
@@ -19,6 +19,9 @@ Scan check (Opus subagent), 2026-12-04: all contact sheets; folios OCR'd on all 
 - Divisions: half-title `front`; title page with the frontispiece; preface; contents and list of illustrations left out; the book's title above Chapter I `front` (n 1); 30 chapters and the Conclusion; the index (its half-title p0498 and p0500) left out. Each chapter prints a short title and a summary: the contents entries take the short title.
 - The two halves of the map (p0026–p0027) follow the list of illustrations, so would be left out with it: `frontispiece` lists them after the frontispiece, east half first so that they stand west, east at the start of Chapter I (lessons, plates).
 - Judge spots settled on crops: p0216 “neighing” (dropped by the draft, restored by the verifier); p0050 a line the draft dropped above the long note; printed misprints marked: p0285 demonstratious, p0506 “et scq”, p0093 a stray full stop (“separates. man”); left as printed: p0032 “Gambodia”, Budhist throughout, Unsen-yama (so five times), p0506 “schools 95” without a comma.
+- Spot-read A (p0006–p0260): map caption on the first half; plate captions from the list of illustrations (p0096, p0142, p0204); the long Kaempfer notes (p0050–p0051, p0080–p0081) and the Goa extract (p0235) set as notes (`[[fn cont]]`), not body text; p0213 a book list in small type a blockquote; p0024 small capitals; p0184 Fondesi-yama (hyphen at a line end kept, as the book's other -yama names). No marks added. Its subtitle capitals after hyphens (Semi-Nudity …) put back as drafted: the drafts typed both forms, a known minor inconsistency.
+- Spot-read B (p0261–p0514): p0266 spacing; p0278 the g of Nagasaki failed to print: `[[corr Na asaki|Nagasaki]]`; p0286 `[[corr ofkne eling|of kneeling]]`; captions from the list (p0325, p0392, p0450), p0308's engraved caption; p0368–p0369 a long note's continuation set as `[[fn cont]]`; the daimio tables p0412–p0414 cleaned (repeated heads, dittos „); p0473 the quoted article's headline centred small capitals; p0503 misprinted folio 48 typed [[page 448]], index number 64 read under a broken digit; p0505 page numbers tagged; Iïkamong, Kibīko. The meteorological table p0484 as a 13-column table. Its report that the printer's line on p0515 was not drafted: p0515 added (the same three lines as the half-title verso p0007).
+- keep_hyphens: lotus-flower, slowly-repeated, fellow-practitioners.
 - The printed erratum applied: p0290 `[[corr Kanagawa|Yokuhama]]`.
 
 ## Runs
@@ -27,6 +30,7 @@ Scan check (Opus subagent), 2026-12-04: all contact sheets; folios OCR'd on all 
 | draft | 2026-12-04 | opus | 509 | 34.89 | no refusals; 〓 on p0278 (a damaged letter) and p0503 (index number) |
 | corrections | 2026-12-04 | sonnet | 509 | 17.07 | 34 changes; 2 not applied (one real: “neighing”) |
 | judge | 2026-12-04 | opus | 20 spots | 0.60 | draft 14, verified 5, 1 could not undo |
+| audit | 2026-12-04 | opus | 6 | 0.35 | 29/29, 0 candidates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
