@@ -1,0 +1,42 @@
+# The Antipodes and Round the World — Alice M. Frere (1870)
+
+IA: cu31924023252616 (Cornell University Library, Wason collection; 666 leaves, Kirtas 300 ppi, high contrast). Other scans looked at: antipodesroundwo00frerrich (UC, 400 ppi grey, the "Second Edition, Corrected", 1870, with a preface to the second edition): lacks the leaf of pp. 234–235 (two leaves turned at once), so not used; fetched once, not cached in Drive (not this book's scan). india.history.resource.107164 (Asiatic Society of Bombay): the first edition (OCR text only looked at).
+Eligibility: re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Frere. JATSI 30; rules 1–4 met (queue row).
+
+## Status
+Stage reached: published v1, 2026-12-04.
+Next step: none.
+
+## Page map
+p0000 front cover · p0001 Wason bookplate · p0002 barcode leaf · p0003 Cornell digitization notice · p0004 half-title · p0005–p0006 blanks · p0007 frontispiece “Japanese Bettoe (Horse-keeper)” · p0008 title (library stamp at the foot) · p0009 verso (printer) · p0010 dedication “To the dear father … A. M. C.” · p0011 blank · p0012 Contents · p0013 List of Plates · p0014 = p. 1 (Chapter I under the book's title) … p0658 = p. 633 · p0659 blank · p0660 printer's colophon · p0661–p0665 endpapers, back cover. No preface, index or advertisements.
+Offsets (leaf = page + n): pp. 1–204 +13 · 205–262 +15 · 263–272 +17 · 273–314 +19 · 315–370 +21 · 371–382 +23 · 383–633 +25.
+Chapters (leaf): I p0014 · II p0027 · III p0040 · IV p0058 · V p0070 · VI p0084 · VII p0098 · VIII p0114 · IX p0131 · X p0141 · XI p0149 · XII p0157 · XIII p0205 · XIV p0269 · XV p0321 · XVI p0344 · XVII p0411 (Japan) · XVIII p0437 · XIX p0524 · XX p0577.
+Plates (7, blank backs): p0007 frontispiece · p0218 Canton · p0278 Ningpo · p0290 Tung Hoo · p0335 Manchu Tartary · p0392 Great Wall · p0407 Summer Palace (five printed sideways).
+Woodcuts in the text (26 leaves): p0042 p0159 p0174 p0179 p0193 p0209 p0215 p0222 p0229(2) p0237 p0256(3) p0275 p0276 p0277 p0280 p0288 p0299 p0300(2) p0306 p0309 p0316(2) p0319 p0322 p0356 p0467(3) p0490.
+Footnotes on about 60 pages. Verse here and there; p0317 (p. 298) Chinese fortune slips set with braces; p0583 (p. 558) a handbill in display type; letters pp. 408–409.
+Scan check (Opus subagent), 2026-12-04: all contact sheets; running heads OCR'd on all 666 leaves; about 30 leaves at full size; ink margins measured on every leaf: complete; text sharp; woodcuts and plates usable.
+
+## Decisions
+- Divisions: half-title `front`; title page with the frontispiece; dedication; contents and list of plates left out; the book's title above Chapter I `front` (n 1); 20 chapters with their printed short titles; the printer's colophon (p0659) stays at the end of the last chapter, as in other books.
+- Judge spots settled on crops: p0390 printed “night partly” → `[[corr night|might]]`; p0584 `[[corr cathredrals|cathedrals]]`; p0472 attachés (acute, the judge sided with the draft's ê); p0391 Crétins and p0565 “word; but” as the verifier read; p0087 “of making” and p0612 “of another” (dropped by the draft, restored).
+- Spot-read A (p0004–p0340, Opus subagent): title page lines split as printed; p0141 opening without small capitals as printed; p0071/p0073 a long note's tail lines joined into its `[[fn]]` lines (the cause of the odd hyphen join on p0072); p0218 italic sub-caption into the caption line; p0290 caption plain; p0317 the fortune slips (indented, with braces) as two blockquotes, p0318 the “Answers” in small type a blockquote of its own (its `[[cont]]` removed: a centred heading cannot continue a paragraph); `[[cont]]` after verse on p0137 and p0220. Misprints marked: p0143 “in in”, p0305 “besides besides”. Its mark for a missing closing quote after ‘cumshaw (p0245) taken out (not unmistakable).
+- Spot-read B (p0341–p0659): p0406 caption plain; p0433 date on two lines; hère → here (p0388, a speck); dêbris → débris (p0404 ×2, p0453, p0474); p0565 a card in three short lines as verse, “Dʳ”. Misprints marked: p0391 “and and”, p0522 “been been”, p0595 “have have”, p0603 feartul, p0448 a missing full stop before “The poor little reptile”. About 40 romanized Japanese words on 28 pages of chs. XVII–XVIII checked on crops: all as printed (Simonasaki, Kagosima, Fusi-yama, harikari, Dibutz …). Broken type kept as the word (alreadv, uever).
+- keep_hyphens: kind-hearted, white-washed, respectably-dressed, high-pitched, made-road, splash-board, wise-looking, sitting-room, hurry-scurry, steam-engine.
+- Rendered look (Opus subagent): the Canton plate (p0218) fell between “…the nursery rhyme:” and the verse that goes on with the sentence: `leaf_order` reads p0220 before the plate leaf. Brace groups of the fortune slips (p0317) shown as plain text; long notes in one paragraph (said in `notes_on_text`); credit lines run on after captions as in other books.
+- Edition (assumed): the first edition, which JATSI lists, from the Cornell scan; the UC scan of the corrected second edition lacks pp. 234–235, and taking that leaf from the first edition would mix two editions. The second edition's changes (its preface; two corrections the author lists, pp. 625 and 631) are not in this text: say so in `notes_on_text`.
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+| draft | 2026-12-04 | opus | 657 | 46.01 | no refusals, no errors, no 〓 |
+| corrections | 2026-12-04 | sonnet | 657 | 22.65 | 39 changes (18 markup, 18 words); 2 not applied (both real: words the draft dropped) |
+| judge | 2026-12-04 | opus | 21 spots | 0.73 | verified 14, draft 6, neither 1 |
+| audit | 2026-12-04 | opus | 6 | 0.36 | 30/30, 0 candidates |
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+| 1 | 2026-12-04 | preflight PASS: antipodes-round-world-frere v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 9, rare-forms 7, serial-commas 6, doubled-words 3 — tools@278820bd5 2026-12-04 | 6 pages, 30/30, 0 real errors | rendered look (Opus subagent): one plate moved by `leaf_order` |
+
+## Known issues
+The brace groups of the Chinese fortune slips (p. 298) are shown as plain lines; notes of several paragraphs are run together.
