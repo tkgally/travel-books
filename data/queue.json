@@ -3310,10 +3310,11 @@
    "place": "London",
    "publisher": "Longman, Green, Longman, and Roberts",
    "images": 522,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
-   "eligibility": "JATSI 19. Vetted 2026-11-22 and 2026-11-29 (Opus subagents). Rule 1 met: Cornell scan (Kirtas, 300 ppi, jp2, 522 images), clean; pp. ix–xv and 3–459 without gaps; frontispiece, folding map and 7 woodcuts present; Google scans as fallbacks. Rule 2 met: not in pg_catalog.csv (2026-11-08); none at The Online Books Page; none on Wikisource (site web search); a web search of a p. 224 sentence found nothing. Rule 3 NOT met (lower priority): Ganesha / Edition Synapse, ‘Japan in English … 1860–69’, v. 11 (2002; CiNii BA55653925); also print-on-demand. Rule 4 met: first-person record of the Bishop of Victoria's visit of 1860, with stretches compiled from informants.",
-   "note": "Frontispiece; folding map in two overlapping halves (leaves 26–27); 7 woodcuts on plates; an erratum on the list of illustrations (p. 251). Contents give long chapter summaries. Five weeks at Nagasaki and stays at Kanagawa and Yedo, 1860. Plain layout, few plates: an easy book."
+   "eligibility": "JATSI 19. Vetted 2026-11-22 and 2026-11-29 (Opus subagents). Rule 1 met: Cornell scan (Kirtas, 300 ppi, jp2, 522 images), clean; pp. ix–xv and 3–459 without gaps; frontispiece, folding map and 7 woodcuts present; Google scans as fallbacks. Rule 2 met: not in pg_catalog.csv (2026-11-08); none at The Online Books Page; none on Wikisource (site web search); a web search of a p. 224 sentence found nothing. Rule 3 NOT met (lower priority): Ganesha / Edition Synapse, ‘Japan in English … 1860–69’, v. 11 (2002; CiNii BA55653925); also print-on-demand. Rule 4 met: first-person record of the Bishop of Victoria's visit of 1860, with stretches compiled from informants. Re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing; web search: no text edition; two short extracts (pp. 249–267, 427–428) are reprinted in a Cambridge collection on treaty-port Japan (extracts, not an edition).",
+   "note": "Frontispiece; folding map in two overlapping halves (leaves 26–27); 7 woodcuts on plates; an erratum on the list of illustrations (p. 251). Contents give long chapter summaries. Five weeks at Nagasaki and stays at Kanagawa and Yedo, 1860. Plain layout, few plates: an easy book.",
+   "started": "2026-12-04"
   },
   {
    "order": 312,
