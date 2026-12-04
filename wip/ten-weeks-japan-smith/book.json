@@ -28,7 +28,8 @@
  "omitted_from_reading": "The half-title, the printed contents and list of illustrations (with its erratum, which is applied), the book’s title printed above Chapter I, and the index are in the JSON only.",
  "notes_on_text": [
   "The printed erratum (p. 251, “Kanagawa” for “Yokuhama”) is applied and listed among the corrections.",
-  "Six of the eight plates have no engraved title; their captions are taken from the list of illustrations. The map, in two halves, is shown at the start of Chapter I, where it faces page 1."
+  "Six of the eight plates have no engraved title; their captions are taken from the list of illustrations. The map, in two halves, is shown at the start of Chapter I, where it faces page 1.",
+  "On p. 239 the letter g of “Nagasaki” failed to print; it is supplied and listed among the corrections."
  ],
  "history": [
   {
@@ -85,6 +86,15 @@
  ],
  "keep_hyphens": [
   "p0058",
-  "p0168"
- ]
+  "p0168",
+  "p0453"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "29/29",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
