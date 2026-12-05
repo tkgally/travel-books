@@ -152,5 +152,13 @@
    "match": "p0279",
    "why": "a duplicate shot of p. 257, cut off; the good shot is p0281"
   }
- ]
+ ],
+ "audit": {
+  "version": 2,
+  "date": "2026-12-05",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }
