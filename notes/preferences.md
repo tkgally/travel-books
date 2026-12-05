@@ -439,6 +439,14 @@ goes to the to-do list for those sessions (`RESUME.md`).
 
 Tom: “Yes, please type the Japanese.” The pages of *Life in Japan* printed in Japanese script (pp. 83–86: a first-reader page, the katakana syllabary, the Lord’s Prayer set vertically, a hymn with music) get their Japanese text typed, besides the pictures of the printed pages; the same for such pages in later books.
 
+## 2026-12-05 (answer on *The Antipodes and Round the World*)
+
+- **Replace *The Antipodes and Round the World* (Frere, 1870; v1 from the first edition, Cornell scan `cu31924023252616`) with the
+  “Second Edition, Corrected”** of the same year, from the University of California scan `antipodesroundwo00frerrich` (or another IA
+  scan of that edition), **with the missing pages (pp. 234–235, one leaf: two leaves turned at once in the UC scan) taken from the
+  first edition.** A task for a future session: a new version of the book (`notes/errata.md` row, the book's log). The mixing of
+  editions for that leaf is Tom's decision; `notes_on_text` says which pages come from the first edition.
+
 ## Questions for Tom
 
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
