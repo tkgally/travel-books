@@ -1,7 +1,7 @@
 {
  "id": "antipodes-round-world-frere",
- "version": 1,
- "date": "2026-12-04",
+ "version": 2,
+ "date": "2026-12-05",
  "title": "The Antipodes and Round the World",
  "subtitle": "Or, Travels in Australia, New Zealand, Ceylon, China, Japan, and California",
  "short_title": "The Antipodes and Round the World",
@@ -14,7 +14,7 @@
  "place": "London",
  "publisher": "Hatchards",
  "year": 1870,
- "edition_statement": "First edition (1870)",
+ "edition_statement": "Second edition, corrected (1870)",
  "regions": [
   "Australia",
   "New Zealand",
@@ -28,81 +28,130 @@
  "collection": "jatsi",
  "summary": "Alice Frere and her father, who had lived in India for thirty-five years and held posts in its government, left Bombay in April 1865 with an Indo-Portuguese servant and went home to England the long way round. The book is made from her letters home, which she had kept as diaries. They spent months in Australia (Melbourne, the Ballarat goldfields, Sydney, the Blue Mountains, Brisbane, and Westbrook), New Zealand, Tasmania, and Adelaide, then visited Ceylon and stayed long in China: Canton, Shanghai, Ningpo, a journey into Manchuria and Mongolia, and Peking. Two chapters describe Nagasaki, Yokohama, and Yedo in the late summer and autumn of 1866. They crossed the Pacific to San Francisco and went on through the United States to New York. She describes dress, food, houses, and customs closely, as she says at the start she meant to. The book has seven lithograph plates and many small woodcuts in the text.",
  "source": {
-  "ia_identifier": "cu31924023252616",
-  "contributor": "Cornell University Library",
-  "hidden_leaves": []
+  "ia_identifier": "antipodesroundwo00frerrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   66,
+   67,
+   250,
+   251,
+   332,
+   333,
+   677,
+   678,
+   679,
+   680,
+   681
+  ],
+  "extra_leaves": {
+   "p0257a": {
+    "ia_identifier": "cu31924023252616",
+    "n": 249,
+    "what": "p. 234, from the first edition (missing from this copy: two leaves turned at once)"
+   },
+   "p0257b": {
+    "ia_identifier": "cu31924023252616",
+    "n": 250,
+    "what": "p. 235, from the first edition"
+   }
+  }
  },
  "omitted_from_reading": "The half-title, the printed contents and list of plates, and the book’s title printed above Chapter I are in the JSON only.",
  "notes_on_text": [
-  "This is the first edition of 1870. A second edition, “corrected,” appeared the same year with a preface in which the author answers a reviewer and corrects two statements (on pp. 625 and 631); it is not followed here, because the only scan of it at the Internet Archive lacks two pages.",
-  "Footnotes printed in more than one paragraph (the long note on the Blue Mountains railway, pp. 58–63, and a note on pp. 574–575) are set as one paragraph each. The plate of the British Consul’s residence at Canton, bound in the middle of a sentence, is placed after that paragraph."
+  "This is the “Second Edition, Corrected,” of 1870, from the University of California copy. Pages 234–235 are missing from that copy (two leaves were turned at once when it was scanned) and are taken from the first edition (Cornell University copy), by Tom Gally’s decision. Version 1 of this digital edition was made from the first edition.",
+  "The second edition adds a preface, dated Suez, February 1870, in which the author answers a reviewer, with a postscript of May 1870 correcting two statements on pp. 625 and 631 (the text of those pages is unchanged). It differs from the first edition in many small ways: spellings in -ize become -ise (realise, pulverised); some names are spelled differently (Peking for Pekin, Caltura for Kalkura); words and phrases are changed (verbena for bergamot, tradesmen for shopkeepers), a few sentences are recast or cut, and punctuation is altered; pp. 4–13 are reset with a footnote added; and two small woodcuts are added (a ‘stink-pot’, p. 198, and “The Chief Yaconin,” p. 467).",
+  "Footnotes printed in more than one paragraph (the long note on the Blue Mountains railway, pp. 58–63, and a note on pp. 574–575) are set as one paragraph each. The plate of the British Consul’s residence at Canton, bound in the middle of a word, is placed after that paragraph."
  ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-04",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-05",
+   "note": "Transcribed afresh from the “Second Edition, Corrected” of 1870 (University of California copy) in place of the first edition (Tom Gally’s decision), with pp. 234–235, missing from that copy, from the first edition; the Preface to the Second Edition added; pictures cropped from the new scan."
   }
  ],
- "frontispiece": "p0007-1",
+ "frontispiece": "p0008-1",
  "divisions": [
   {
-   "at": "p0004",
+   "at": "p0005",
    "kind": "front"
   },
   {
-   "at": "p0008",
+   "at": "p0009",
    "kind": "titlepage"
   },
   {
-   "at": "p0010",
+   "at": "p0011",
    "kind": "dedication"
   },
   {
-   "at": "p0012",
+   "at": "p0013",
    "kind": "contents"
   },
   {
-   "at": "p0013",
+   "at": "p0015",
    "kind": "illustrations"
   },
   {
-   "at": "p0014",
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
    "kind": "front",
    "n": 1,
    "title": "The book’s title above Chapter I"
   },
   {
-   "at": "p0014",
+   "at": "p0019",
    "kind": "chapter",
    "n": 2
   }
  ],
  "keep_hyphens": [
-  "p0067",
-  "p0364",
-  "p0399",
-  "p0476",
-  "p0511",
-  "p0530",
-  "p0562",
-  "p0570",
-  "p0580",
-  "p0658"
+  "p0074",
+  "p0375",
+  "p0410",
+  "p0487",
+  "p0522",
+  "p0541",
+  "p0573",
+  "p0581",
+  "p0591",
+  "p0669"
  ],
- "audit": {
-  "version": 1,
-  "date": "2026-12-04",
-  "pages": 6,
-  "recall": "30/30",
-  "real_errors": 0,
-  "fixed": 0
- },
  "leaf_order": [
   [
-   "p0220",
-   "p0218",
-   "p0219"
+   "p0227",
+   "p0225",
+   "p0226"
   ]
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "the Internet Archive's card, not part of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "a blank leaf with a library blind stamp"
+  },
+  {
+   "check": "leaves",
+   "match": "p0278",
+   "why": "a blurred re-shot of p. 256 in the scan; the good shot is p0280"
+  },
+  {
+   "check": "leaves",
+   "match": "p0279",
+   "why": "a duplicate shot of p. 257, cut off; the good shot is p0281"
+  }
  ]
 }

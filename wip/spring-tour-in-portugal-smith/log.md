@@ -25,3 +25,4 @@ Stamps: p0225 (p. 201) foot stamp touches “from its habit”, legible; p0244 s
 |---|---|---|---|---|
 
 ## Known issues
+p0150: [[supplied ;]] after 'Miguelite attack' (a stop that failed to print; looked at by the session) — apply after the judge
