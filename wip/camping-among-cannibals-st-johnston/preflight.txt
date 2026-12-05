@@ -1,8 +1,6 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0008-1 (ornamental monogram of interlaced letters above a horizontal rule)
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -16,9 +14,8 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0154: … for the water-|ing of ships. I… (hyphen removed; check) — the book hyphenates other “water-” words: keep_hyphens?
-            - hyphen join at p0334: …e little river-|boat should not… (hyphen removed; check) — the book hyphenates other “river-” words: keep_hyphens?
             - (and 14 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
@@ -33,17 +30,14 @@
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
-[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0013, p0014, p0015, p0016, p0017, p0018…); à (p0120)
-            - faa: faa (p0169); faă (p0192)
+            - faa: faa (p0169); faä (p0192)
             - pea: pea (p0033); péa (p0176)
-            - sagapolu: sagapolu (p0209); sağapolu (p0201, p0202, p0203, p0205, p0206, p0207…)
 [ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0227: “TH” in …is equivalent to a soft TH; D is pro-…
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0108: “boldy” — “boldly” is common (181; a letter dropped or transposed?)
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0161: “cates” — “castes” is common (81; a letter dropped or transposed?)
             - p0232: “ketches” — “sketches” is common (175; a letter dropped or transposed?)
             - p0280: “wali” — “wall” is common (2462)
@@ -51,7 +45,11 @@
             - p0327: “emnity” — “enmity” is common (60; a letter dropped or transposed?)
             - p0338: “aborigine” — “aborigines” is common (118; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …e book, kept as a daily record, describes a long stay on Tongatabu and visits to Haapai and…
+            - book.json summary: …ween Samoan factions; and Fiji, where he stayed at a government fort near Nadi and crossed Viti Levu on…
+            - book.json summary: …ain country of the Colo people, returning by canoe and steamer to Levuka. H…
+            - book.json summary: … dances, houses, and tattooing, and repeats what settlers and islanders told him o…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -64,4 +62,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: camping-among-cannibals-st-johnston v1 — 4 to fix, 0 waived; to look at: hyphen-joins 3, accents 4, misprints 1, rare-forms 7, doubled-words 4 — tools@a25775c57 2026-12-05
+preflight FAIL: camping-among-cannibals-st-johnston v1 — 1 to fix, 0 waived; to look at: hyphen-joins 2, accents 3, misprints 1, rare-forms 6, serial-commas 4, doubled-words 4 — tools@cb82595c9 2026-12-05
