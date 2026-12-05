@@ -25,3 +25,4 @@ Plates (17, blank backs, most sideways; captions with page references): p0008 Wa
 |---|---|---|---|---|
 
 ## Known issues
+p0176: draft typed show-through of the next page; set [[blank]] after the judge
