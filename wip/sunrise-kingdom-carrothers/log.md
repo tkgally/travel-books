@@ -4,8 +4,9 @@ IA: sunrisekingdomor00carr (Library of Congress; 458 leaves, 600 ppi colour). Ot
 Eligibility: JATSI 50; vetted 2026-12-05 (queue row), the same day as starting.
 
 ## Status
-Stage reached: (a) done: scan checked, cached in Drive (32 parts); Opus draft started 2026-12-05 on leaves 8–448; full-size leaves of the plates extracted in the scratchpad (lost with the container: re-extract from IA's jp2 only if needed, or crop from the Drive pages).
-Next step: normalize, 〓 check, Sonnet corrections pass; plate crops (Opus subagent; most plates sideways).
+Stage reached: (b) nearly done: draft, corrections (Sonnet), judge (8 spots, all draft: chapter openings in full capitals, a stop), pages/ made (p0176 set [[blank]]: the draft typed show-through), crops (46 + title page, Opus subagent), divisions and ornaments in book.json, the p0079 caption lines joined; spot-read and outline (subagents) running.
+Next step: apply/read the spot-read; summary; preflight; build and rendered look; audit (`audit_sample.py --pages-dir wip/sunrise-kingdom-carrothers/pages --images $S/sunrise/pages --out wip/sunrise-kingdom-carrothers/audit --rules prompts/transcribe.md --n 6`; page images from Drive if the scratchpad is gone); publish.
+Meter at checkpoint: 47%, 1.9 h.
 
 ## Page map
 Scan check (Opus subagent, 2026-12-05): all 12 sheets; page numbers of every leaf OCR'd; about 20 leaves at full size. Complete; sharp, low contrast, some show-through.
@@ -19,10 +20,12 @@ Plates (17, blank backs, most sideways; captions with page references): p0008 Wa
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-05 | opus | 441 | 29.05 | no refusals; p0176 (blank plate verso) typed from show-through, with 〓 |
+| corrections | 2026-12-05 | sonnet | 441 | 14.51 | 15 changes; 1 `[[cont]]` proposal not applied |
+| judge | 2026-12-05 | opus | 8 spots | 0.34 | draft 8 |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 
 ## Known issues
-p0176: draft typed show-through of the next page; set [[blank]] after the judge
