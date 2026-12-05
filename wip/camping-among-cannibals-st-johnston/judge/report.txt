@@ -1,6 +1,0 @@
-judge opus: 5 spots on 5 pages: {'draft': 4, 'verified': 1}; cost $0.22
-p0059 #1 [draft, sure: high] draft 'hybiscus' | verified 'hibiscus' | judge reads 'hybiscus'
-p0138 #1 [draft, sure: high] draft '[I shall neve' | verified 'I shall neve' | judge reads '[I shall neve'
-p0141 #1 [draft, sure: medium] draft '. . . . . . .' | verified '. . . . . .' | judge reads '. . . . . . .'
-p0201 #1 [draft, sure: medium] draft 'Sağapolu' | verified 'Sāgapolu' | judge reads 'Sağapolu'
-p0328 #1 [verified, sure: medium] draft '<sc>Fiji</sc>' | verified '<sc>fiji</sc>' | judge reads '<sc>fiji</sc>'
