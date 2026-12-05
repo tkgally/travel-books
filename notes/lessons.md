@@ -194,6 +194,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - An opening quotation mark left out in print (a reply set as “guns, They’re dreaming, Sir,”): preflight `quote-balance` lists it; look on the scan and mark `[[corr They’re|“They’re]]` (*Letters from China & Japan*, 2 places).
 
 ## Trigger: accented names and foreign words (many diacritics)
+- A mark over a consonant or vowel is read by its shape on a crop, not by habit: in *Camping among Cannibals* (2026-12-05) the draft and the judge typed “Sağapolu” (breve) where the scan has a flat macron (ḡ, 17 times), and “faă” where it has a diaeresis; the session's own brief to the spot-reader (“the printing uses breves”) had passed the error on. Do not tell a checker what to expect.
 
 - Preflight `accents` lists every word spelled with different accents (or with and without); send the groups to an Opus
   subagent with crops (one leaf of each rarer form): in *Land of the North Wind* 23 groups, 35 pages wrong. A wide circumflex printed over two

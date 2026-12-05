@@ -4,6 +4,7 @@
 
 | Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (Claude, API-equivalent) | OpenRouter $ | Preflight | Audit (recall; real errors / pages) | Errors reported after publication |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Camping among Cannibals v1 | 2026-12-05 | 343 (333 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, spot-read, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 35 parts) | 5 | 4 / 1 / 0 | 1 (Saḡapolu: a macron, not the judge's breve) | 35.6 | 0 | PASS, 0 waived | 29/29; 0 / 6 (spot-read: 2 printed misprints marked, one found only by tess_compare; contents layout) | |
 | Diary of the Rajah of Kolhapoor v1 | 2026-11-19 | 183 | Opus draft → Sonnet corrections → Opus judge | 10 | 7 / 2 / 0 (1 structural) | 1 (p0170 name: judge "sure: high" was wrong) | 19.36 | 0 | PASS, 1 waived | 30/30; 0 / 6 | |
 | Diary of the Rajah of Kolhapoor v2 | 2026-11-19 | 183 | (no new model calls) | – | – | – | 0 | 0 | PASS, 1 waived | as v1 | frontispiece missing from the reading editions (found by me on the live page) |
 | Diary of the Rajah of Kolhapoor v3 | 2026-11-19 | 183 | (no new model calls) | – | – | – | 0 | 0 | PASS, 0 waived | as v1 | |
