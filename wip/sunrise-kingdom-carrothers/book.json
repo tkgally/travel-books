@@ -92,5 +92,22 @@
  "omitted_from_reading": "The printed contents and the book’s title printed above Book I are in the JSON only.",
  "notes_on_text": [],
  "subtitle": "or, Life and Scenes in Japan, and Woman’s Work for Woman There",
- "summary": "Julia D. Carrothers spent about seven years in Japan as a missionary, from 1869 or 1870 until she sailed for home in February 1877, living first in Yokohama and then in Tokio, where she taught in a mission school at Ro-ku-ban. The first three of the book’s four parts describe Japanese homes, dress, schools, holidays, books, games, and children’s stories; the work of her school and church; a fire that destroyed the mission house; a visit to Eno-Shima; and a jinrikisha journey down the Tokaido to Kiyoto in 1875. The chapters on the Tokaido, the Hakone mountains, and the pilgrims on Fuji are told as the journey of a Japanese mother and daughter. The fourth part is about missions: American women’s mission societies, advice to women missionaries, letters from pupils, and a survey of the open ports. Seventeen plates show scenes of Japanese life."
+ "summary": "Julia D. Carrothers spent about seven years in Japan as a missionary, from 1869 or 1870 until she sailed for home in February 1877, living first in Yokohama and then in Tokio, where she taught in a mission school at Ro-ku-ban. The first three of the book’s four parts describe Japanese homes, dress, schools, holidays, books, games, and children’s stories; the work of her school and church; a fire that destroyed the mission house; a visit to Eno-Shima; and a jinrikisha journey down the Tokaido to Kiyoto in 1875. The chapters on the Tokaido, the Hakone mountains, and the pilgrims on Fuji are told as the journey of a Japanese mother and daughter. The fourth part is about missions: American women’s mission societies, advice to women missionaries, letters from pupils, and a survey of the open ports. Seventeen plates show scenes of Japanese life.",
+ "keep_hyphens": [
+  "p0092",
+  "p0129",
+  "p0131",
+  "p0243",
+  "p0262",
+  "p0370",
+  "p0410"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-05",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
 }

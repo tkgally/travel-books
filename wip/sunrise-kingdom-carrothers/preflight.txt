@@ -1,10 +1,7 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 3 words (30–220 expected)
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON captions: insert …pot.8.Breakfasttable[]→[.1and2.BeginningandendofH'yakumonogatari.3.Streetchildren.AJ].1.Table.2.Saucebott…
-            - pages→JSON captions: delete …Waterpail.22.Dipper.[1and2.BeginningandendofH'yakumonogatari.3.Streetchildren.AJi]→[]MotherandChild.Nipho…
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
@@ -17,20 +14,13 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the sampled audit of this version
             - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
-[look (15)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0092: …i>, a thirteen-|stringed harp; … (hyphen removed; check)
-            - hyphen join at p0129: …ning in a good-|humor, and eat … (hyphen removed; check) — the book hyphenates other “good-” words: keep_hyphens?
-            - hyphen join at p0131: …and snow on Fu-|ji.” The idea h… (hyphen removed; check) — the book prints “fu-ji” elsewhere: keep_hyphens?
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0188: …ightest, cheer-|iest old lady i… (hyphen removed; check)
             - hyphen join at p0205: …ich so concise-|ly sets forth t… (hyphen removed; check)
-            - hyphen join at p0243: …he old Shin-ya-|ma O Ba san is … (hyphen removed; check) — the book prints “ya-ma” elsewhere: keep_hyphens?
-            - hyphen join at p0262: …day. The maple-|leaves were red… (hyphen removed; check)
             - hyphen join at p0292: …from the crawl-|ing worm or gav… (hyphen removed; check)
             - hyphen join at p0359: …sent irrespect-|ive of this arr… (hyphen removed; check)
-            - hyphen join at p0370: …rt, their bath-|tubs often at t… (hyphen removed; check) — the book hyphenates other “bath-” words: keep_hyphens?
             - hyphen join at p0389: …iest way of ac-|complishing it;… (hyphen removed; check)
             - hyphen join at p0391: … causes of dis-|sension. We mus… (hyphen removed; check)
-            - hyphen join at p0410: …ery missionary-|land the hearts… (hyphen removed; check) — the book hyphenates other “missionary-” words: keep_hyphens?
             - hyphen join at p0441: …ou have forbid-|den me the only… (hyphen removed; check)
             - (and 25 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
@@ -54,7 +44,9 @@
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …years in Japan as a missionary, from 1869 or 1870 until she saile…
+            - book.json summary: …iled for home in February 1877, living first in Yokohama and then in Tokio, where…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -64,4 +56,4 @@
             - p0235: “is He” in …of Orient are,” and “Who is He in yonder st…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: sunrise-kingdom-carrothers v1 — 4 to fix, 0 waived; to look at: hyphen-joins 15, contents 1, openings 2, missing-stop 1 — tools@018531339 2026-12-05
+preflight FAIL: sunrise-kingdom-carrothers v1 — 1 to fix, 0 waived; to look at: hyphen-joins 8, contents 1, openings 2, serial-commas 2, missing-stop 1 — tools@5e83cef08 2026-12-05
