@@ -1,0 +1,234 @@
+{
+ "p0005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] AND",
+   "replace": "[[center]] <sc>and</sc>",
+   "draft": "[[center]] AND",
+   "verified": "[[center]] <sc>and</sc>",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] THE ANTIPODES ⏎  ⏎ [[center]] AND ⏎  ⏎ [[center]] ROUND THE WORLD. ⏎ "
+  }
+ ],
+ "p0081": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[fn cont]] “zigzag”",
+   "replace": "<blockquote>\n[[cont]] “zigzag”",
+   "draft": "[[fn cont]] “zigz",
+   "verified": "<blockquote>\n[[cont]] “zigz",
+   "context": "vvy’s’ work must have been easy, as the soil is sandstone. ⏎  ⏎ [[fn cont]] “zigzag” is adopted for the purpose of getting up the steep ascent. "
+  }
+ ],
+ "p0089": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "commiseration",
+   "replace": "commisseration",
+   "draft": "commiseration",
+   "verified": "commisseration",
+   "context": "ge was such a contrast to the cabbage-garden, that one felt commiseration for them, and inclined to consider them quite out of place."
+  }
+ ],
+ "p0138": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Christchurch—Dunedin.",
+   "replace": "Christchurch—Dunedin",
+   "draft": "urch—Dunedin.",
+   "verified": "urch—Dunedin",
+   "context": "apter IX. ⏎  ⏎ [[subtitle]] Picton Harbour—Wellington—Lyttelton—Christchurch—Dunedin. ⏎  ⏎ W<sc>e</sc> left Nelson in the afternoon, and passing thro"
+  }
+ ],
+ "p0166": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "on this highway, and",
+   "replace": "on this\n\n[[image: A man standing on the shaft of a two-wheeled bullock cart with a large thatched hood, the yoke resting on the ground]]\n\n[[cont]]highway, and",
+   "draft": "on this highway, and",
+   "verified": "on this\n\n[[image: A man standing on the shaft of a two-wheeled bullock cart with a large thatched hood, the yoke resting on the ground]]\n\n[[cont]]highway, and",
+   "context": " bush, and the constant passing to and fro of men and carts on this highway, and the numerous houses and villages, which here border most of"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "in Colombo as\n\n[[image: A man standing on the shaft of a two-wheeled bullock cart with a large thatched hood, the yoke resting on the ground]]",
+   "replace": "in Colombo as",
+   "draft": "n Colombo as\n\n[[image: A man standing on the shaft of a two-wheeled bullock cart with a large thatched hood, the yoke resting on the ground]]",
+   "verified": "n Colombo as",
+   "context": "d rolled in a knob at the back. There is nothing noteworthy in Colombo as ⏎  ⏎ [[image: A man standing on the shaft of a two-wheeled bullock cart with a large thatched hood, the yoke resting on the ground]] ⏎ "
+  }
+ ],
+ "p0181": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Grand decorations were put up",
+   "replace": "Grand decorations\n\n[[image: A tall triumphal arch of bamboo framework, stepped like a pyramid with a flag on top, over a road with two figures, palm trees and hills behind]]\n\n[[cont]]were put up",
+   "draft": " decorations were put up",
+   "verified": " decorations\n\n[[image: A tall triumphal arch of bamboo framework, stepped like a pyramid with a flag on top, over a road with two figures, palm trees and hills behind]]\n\n[[cont]]were put up",
+   "context": "ween Galle and Colombo, being in fact a continuation of it. Grand decorations were put up at the entrance to every village. The triumphal arches, mad"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "of which the fruit\n\n[[image: A tall triumphal arch of bamboo framework, stepped like a pyramid with a flag on top, over a road with two figures, palm trees and hills behind]]",
+   "replace": "of which the fruit",
+   "draft": "ch the fruit\n\n[[image: A tall triumphal arch of bamboo framework, stepped like a pyramid with a flag on top, over a road with two figures, palm trees and hills behind]]",
+   "verified": "ch the fruit",
+   "context": "ing is almost equal to that of form. The ‘Queen cocoa-nut,’ of which the fruit ⏎  ⏎ [[image: A tall triumphal arch of bamboo framework, stepped like a pyramid with a flag on top, over a road with two figures, palm trees and hills behind]] ⏎ "
+  }
+ ],
+ "p0196": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "so Mr. B. and Mr. C.",
+   "replace": "so Mr. B and Mr. C.",
+   "draft": "so Mr. B. and Mr. C.",
+   "verified": "so Mr. B and Mr. C.",
+   "context": " Cingalese servant, had gone on with the Governor’s things; so Mr. B. and Mr. C., one of our party to Adam’s Peak, walked off in pouring rai"
+  }
+ ],
+ "p0200": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "cocoa-nut palm, and sat among the leaves, had such a manœuvre been requisite to obtain food!",
+   "replace": "cocoa-nut",
+   "draft": "cocoa-nut palm, and sat among the leaves, had such a manœuvre been requisite to obtain food!",
+   "verified": "cocoa-nut",
+   "context": "o’clock), that I think we could have climbed the trunk of a cocoa-nut palm, and sat among the leaves, had such a manœuvre been requisite to obtain food! ⏎  ⏎ [[image: a woman climbing a ladder made from a tree trunk "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "open door]]",
+   "replace": "open door]]\n\n[[cont]]palm, and sat among the leaves, had such a manœuvre been requisite to obtain food!",
+   "draft": "open door]]",
+   "verified": "open door]]\n\n[[cont]]palm, and sat among the leaves, had such a manœuvre been requisite to obtain food!",
+   "context": "ith notched steps, leaning against a stone building with an open door]] ⏎  ⏎ From this point the road was one continuous ascent of rude"
+  }
+ ],
+ "p0215": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Sir R. and Lady MacDonnell.",
+   "replace": "Sir R. and Lady Mac­Donnell.",
+   "draft": "and Lady MacDonnell.",
+   "verified": "and Lady Mac­Donnell.",
+   "context": "longside, and on landing we received a cordial welcome from Sir R. and Lady MacDonnell. ⏎  ⏎ Government House is a handsome granite building, with a go"
+  }
+ ],
+ "p0241": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "cften",
+   "replace": "often",
+   "draft": "cften",
+   "verified": "often",
+   "context": "hina, and ‘landscape-stone,’ a kind of moss agate, which is cften let into the backs of chairs, and which is sometimes curiou"
+  }
+ ],
+ "p0285": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "paddy; whilst others",
+   "replace": "paddy;\n\n[[image: two men working a treadmill waterwheel with their feet, their arms resting on a bar between two posts, beside a field of tall grain]]\n\n[[cont]]whilst others",
+   "draft": "paddy; whilst other",
+   "verified": "paddy;\n\n[[image: two men working a treadmill waterwheel with their feet, their arms resting on a bar between two posts, beside a field of tall grain]]\n\n[[cont]]whilst other",
+   "context": "s had a very picturesque appearance. Some were planting out paddy; whilst others, standing on a sort of harrow, dragged by a bullock through"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "perpetually\n\n[[image: two men working a treadmill waterwheel with their feet, their arms resting on a bar between two posts, beside a field of tall grain]]",
+   "replace": "perpetually",
+   "draft": "perpetually\n\n[[image: two men working a treadmill waterwheel with their feet, their arms resting on a bar between two posts, beside a field of tall grain]]",
+   "verified": "perpetually",
+   "context": "tion of the scene. On the tracking-paths, too, figures were perpetually ⏎  ⏎ [[image: two men working a treadmill waterwheel with their feet, their arms resting on a bar between two posts, beside a field of tall grain]] ⏎ "
+  }
+ ],
+ "p0297": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "passed through, in unpleasant",
+   "replace": "passed\n\n[[image: Men at a capstan on top of a paved causeway between two stretches of water, hauling a boat up the slope; houses and a pagoda in the background]]\n\n[[cont]]through, in unpleasant",
+   "draft": "passed through, in ",
+   "verified": "passed\n\n[[image: Men at a capstan on top of a paved causeway between two stretches of water, hauling a boat up the slope; houses and a pagoda in the background]]\n\n[[cont]]through, in ",
+   "context": "d the noise of wood and stone grating together, as the boat passed through, in unpleasant proximity to one’s head, was not favourable to sleep. By da"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "land. It was being wound, by means of a capstan of the very rudest description, and bamboo ropes, to the top of a paved causeway, from which it gracefully slid down into the lake on the other side.\n\n[[image: Men at a capstan on top of a paved causeway between two stretches of water, hauling a boat up the slope; houses and a pagoda in the background]]",
+   "replace": "land. It was being wound, by means of a capstan of the very rudest description, and bamboo ropes, to the top of a paved causeway, from which it gracefully slid down into the lake on the other side.",
+   "draft": " other side.\n\n[[image: Men at a capstan on top of a paved causeway between two stretches of water, hauling a boat up the slope; houses and a pagoda in the background]]",
+   "verified": " other side.",
+   "context": "g much the appearance of a turtle turned on its back on dry land. It was being wound, by means of a capstan of the very rudest description, and bamboo ropes, to the top of a paved causeway, from which it gracefully slid down into the lake on the other side. ⏎  ⏎ [[image: Men at a capstan on top of a paved causeway between two stretches of water, hauling a boat up the slope; houses and a pagoda in the background]] ⏎  ⏎ It seems strange, that with every natural advantage, ⏎ "
+  }
+ ],
+ "p0320": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "daybreak next",
+   "replace": "daybreak. next",
+   "draft": "daybreak next",
+   "verified": "daybreak. next",
+   "context": "as running with great violence. ⏎  ⏎ We arrived at Kiu Kiang at daybreak next morning, and on landing found that the chief of the Customs"
+  }
+ ],
+ "p0327": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<blockquote>\n[[center]] <i>Answers to supposed Questions.</i>\n",
+   "replace": "### Answers to supposed Questions.\n\n<blockquote>\n",
+   "draft": "<blockquote>\n[[center]] <i>Answers to supposed Questions.</i>\n",
+   "verified": "### Answers to supposed Questions.\n\n<blockquote>\n",
+   "context": "[[page 299]] ⏎  ⏎ <blockquote> ⏎ [[center]] <i>Answers to supposed Questions.</i> ⏎ ‘You have both prospects as Government servant or tradesman."
+  }
+ ],
+ "p0518": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "close to the figure, was",
+   "replace": "close to the figure; was",
+   "draft": "o the figure, was",
+   "verified": "o the figure; was",
+   "context": "d pieces, more or less. ⏎  ⏎ An old priest, living in a cottage close to the figure, was our cicerone, and drove an apparently thriving trade by the"
+  }
+ ],
+ "p0578": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "necessitate its",
+   "replace": "necessitatè its",
+   "draft": "necessitate its",
+   "verified": "necessitatè its",
+   "context": "nto a vessel of quicksilver, it would ruin it entirely, and necessitate its return to the furnace and re-passage through the fifty-seve"
+  }
+ ],
+ "p0580": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>quære</i>",
+   "replace": "<i>quœre</i>",
+   "draft": "<i>quære</i>",
+   "verified": "<i>quœre</i>",
+   "context": "r the waves, and on that occasion had 13 feet of green sea (<i>quære</i>, more or less!) on her deck, while a tumbler of water on th"
+  }
+ ]
+}
