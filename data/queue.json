@@ -3140,11 +3140,12 @@
    "place": "London",
    "publisher": "Macmillan and Co.",
    "images": 343,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
    "eligibility": "Vetted 2026-11-29 (Opus subagent): not in pg_catalog.csv (complete file); Online Books Page: HathiTrust page images only; Wikisource title search: nothing; Faded Page (web search): nothing; Darwin Online: nothing; exact-sentence web search (p. 159): nothing. Reprints: Creative Media Partners 2018, Kessinger, print on demand. NOT checked: WorldCat, Distributed Proofreaders in progress.",
    "note": "Oxford copy, Google scan: bilevel tif zip, 343 leaves (no jp2: check that prep_pages.py reads it). Fallbacks: in.ernet.dli.2015.49070 (1886 Colonial Library issue, 600 ppi jp2, some smudged pages) and campingamongcan02johngoog. No illustrations; vi + 327 pp., 13 chapters. Diary-letters: by trading schooner to Tongatabu, Haapai and Vavau, then Samoa (Apia, a war camp at Faleula), then five chapters on Fiji, cruising the Viti Levu coast by cutter. Check the Google scan for missing pages.",
-   "order": 302
+   "order": 302,
+   "started": "2026-12-05"
   },
   {
    "ia": "fromsaranactomar00stevuoft",
