@@ -4,11 +4,91 @@
  "date": "2026-12-05",
  "title": "The Sunrise Kingdom",
  "short_title": "The Sunrise Kingdom",
- "authors": [{"name": "Julia D. Carrothers", "sort": "Carrothers, Julia D."}],
+ "authors": [
+  {
+   "name": "Julia D. Carrothers",
+   "sort": "Carrothers, Julia D."
+  }
+ ],
  "place": "Philadelphia",
  "publisher": "Presbyterian Board of Publication",
  "year": 1879,
  "collection": "jatsi",
- "source": {"ia_identifier": "sunrisekingdomor00carr", "contributor": "The Library of Congress"},
- "history": [{"version": 1, "date": "2026-12-05", "note": "First publication."}]
+ "source": {
+  "ia_identifier": "sunrisekingdomor00carr",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   457
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-05",
+   "note": "First publication."
+  }
+ ],
+ "edition_statement": "First edition",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1869–77",
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0023-1",
+  "p0032-1",
+  "p0056-1",
+  "p0072-1",
+  "p0096-1",
+  "p0114-1",
+  "p0121-1",
+  "p0133-1",
+  "p0155-1",
+  "p0166-1",
+  "p0203-1",
+  "p0214-1",
+  "p0223-1",
+  "p0243-1",
+  "p0260-1",
+  "p0269-1",
+  "p0281-1",
+  "p0289-1",
+  "p0304-1",
+  "p0315-1",
+  "p0341-1",
+  "p0380-1",
+  "p0404-1",
+  "p0418-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Book I"
+  }
+ ],
+ "omitted_from_reading": "The printed contents and the book’s title printed above Book I are in the JSON only.",
+ "notes_on_text": []
 }

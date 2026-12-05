@@ -1,0 +1,9 @@
+judge opus: 8 spots on 8 pages: {'draft': 8}; cost $0.34
+p0023 #1 [draft, sure: low] draft '[[center]] Book IV.' | verified '# Book IV.' | judge reads '[[center]] Book IV.'
+p0049 #1 [draft, sure: medium] draft 'THE August days' | verified 'T<sc>he</sc> August days' | judge reads 'THE August days'
+p0082 #1 [draft, sure: medium] draft 'shapes. some of' | verified 'shapes, some of' | judge reads 'shapes. some of'
+p0115 #1 [draft, sure: high] draft 'THE new mission' | verified 'T<sc>he</sc> new mission' | judge reads 'THE new mission'
+p0122 #1 [draft, sure: medium] draft 'WHEN we go' | verified 'W<sc>hen</sc> we go' | judge reads 'WHEN we go'
+p0238 #1 [draft, sure: high] draft 'THE little book' | verified 'T<sc>he</sc> little book' | judge reads 'THE little book'
+p0282 #1 [draft, sure: medium] draft 'WE have been' | verified 'W<sc>e</sc> have been' | judge reads 'WE have been'
+p0448 #1 [draft, sure: medium] draft '<sc>the end.</sc>' | verified '<sc>The End.</sc>' | judge reads '<sc>the end.</sc>'
