@@ -1,0 +1,77 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] not at the top of a page, dropped: p0081
+            - missing image file for p0218-1 (a round earthen jar ('stink-pot') with a handle)
+            - missing image file for p0503-1 (Half-length figure of a Japanese official in a broad round hat bearing a crest, tied under the chin, wearing a robe with a sword at his belt and resting his hand on a staff)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 245076: …atesbeingabletoboardthevessel.ThereisnothingremarkableintheD… / …atesbeingabletoboardthevessel.[Illustration:aroundearthenjar…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[ FAIL (2)] links: every link inside the book's web pages and EPUB has a target
+            - web 21.html: missing image 'images/p0503-1.jpg'
+            - web 16.html: missing image 'images/p0218-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[ FAIL (2)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-eya7nzwq/books/antipodes-round-world-frere/antipodes-round-world-frere.epub/OEBPS/text/16.xhtml(31,97): Referenced resource "OEBPS/images/p0218-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-eya7nzwq/books/antipodes-round-world-frere/antipodes-round-world-frere.epub/OEBPS/text/21.xhtml(77,222): Referenced resource "OEBPS/images/p0503-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the sampled audit of this version
+            - book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0181: …heir unwilling-|ness to move; f… (hyphen removed; check)
+            - hyphen join at p0529: …tements of cap-|turing some of … (hyphen removed; check)
+            - (and 37 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0664: page 268 after page 627 (p0663)
+            - p0665: page 629 after page 268 (p0664)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0611: after the notes: 'Are the lower classes in England supposed to have greater pr'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (9)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0011, p0017, p0018, p0019, p0020…); à (p0164, p0277, p0423, p0469, p0486, p0629)
+            - cortege: cortège (p0338); cortége (p0472)
+            - dais: dais (p0608); daïs (p0041)
+            - ideal: ideal (p0022, p0206, p0548, p0605); idéal (p0531)
+            - kou: kou (p0368, p0373, p0374, p0390); kôu (p0378, p0405, p0406); kōu (p0393, p0395)
+            - pie: pie (p0385); pié (p0469)
+            - ta: ta (p0374, p0396, p0399); tä (p0384)
+            - tan: tan (p0392, p0399, p0401); tān (p0393, p0396)
+            - tu: tu (p0387, p0393, p0395); tū (p0382, p0385)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Alice Frere and her father, who had lived in India for thirty-five years and held posts in its go…
+            - book.json summary: …d held posts in its government, left Bombay in April 1865 with an Indo-Portuguese servant and went home to England…
+            - book.json summary: …ealand, Tasmania, and Adelaide, then visited Ceylon and stayed long in China…
+            - book.json summary: …hina: Canton, Shanghai, Ningpo, a journey into Manchuria and Mongolia, and Peking…
+            - book.json summary: …rs describe Nagasaki, Yokohama, and Yedo in the late summer and autumn of 1866. They…
+            - book.json omitted_from_reading: …The half-title, the printed contents and list of plates, and …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0088: “ditto ditto” in …volume of another, and a ditto ditto, of some…
+            - p0221: “chop chop” in …alkee my one piecee man, chop chop, topside…
+            - p0529: “in in” in …in the wind we might get in in nine or ten…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: antipodes-round-world-frere v2 — 9 to fix, 4 waived; to look at: hyphen-joins 3, folios 2, note-tail 1, accents 9, serial-commas 6, doubled-words 3 — tools@cbc93e071 2026-12-05
