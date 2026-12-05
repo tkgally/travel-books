@@ -1,0 +1,5 @@
+judge opus: 5 spots on 5 pages: {'verified': 5}; cost $0.20
+p0009 #1 [verified, sure: medium] draft '[[center]] <sc>to</sc>' | verified '[[center]] TO' | judge reads '[[center]] TO'
+p0087 #1 [verified, sure: medium] draft 'so frequent and so copi' | verified 'so frequent, and so copi' | judge reads 'so frequent, and so copi'
+p0118 #1 [verified, sure: medium] draft 'Senhor Manoel' | verified 'Señhor Manoel' | judge reads 'Señhor Manoel'
+p0150 #1 [verified, sure: low] draft 'attack〓 for' | verified 'attack; for' | judge reads 'attack; for'
