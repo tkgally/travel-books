@@ -3788,11 +3788,13 @@
    "checked": "2026-12-05",
    "from": "jatsi",
    "jatsi": 50,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "JATSI 50. Vetted 2026-12-05 (Opus subagent). Rule 1 met: LoC scan, jp2 600 ppi colour, complete by leaf arithmetic (others: Princeton sunrisekingdomor00carr_0, IA sunrisekingdomor0000carr, Google). Rule 2 met: not in pg_catalog.csv (whole file); Online Books Page: HathiTrust page images only; nothing on Wikisource, Faded Page (web search only) or A Celebration of Women Writers; a sentence from p. 249: nothing. A subscription text in Alexander Street (does not count). Rule 3 met: only print-on-demand facsimiles. Rule 4 met: first-person account of her seven years as a missionary, 1869–77.",
    "note": "About 408 pp. in four Books: I scenes of Tokyo and Yokohama, the Tokaido, Hakone and Fuji; II and III mission life with journeys (by jinrikisha to Kyoto, 1875); IV ch. 1 (pp. 307–340) mostly mission business. No list of illustrations: 17 plates (frontispiece ‘Wayside Tea-house’ plus 16), blank versos, some captioned with page references. Running heads carry the year (‘[1875’). Japanese words printed with syllable hyphens (Ha-ko-ne, jin-ri-ki-sha): keep them apart from line-end hyphens (keep_hyphens). No Japanese script expected.",
    "order": 326,
-   "started": "2026-12-05"
+   "started": "2026-12-05",
+   "version": 1,
+   "published": "2026-12-05"
   },
   {
    "ia": "heartofjapan00brow",
