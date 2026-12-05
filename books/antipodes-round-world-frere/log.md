@@ -1,11 +1,13 @@
 # The Antipodes and Round the World — Alice M. Frere (1870)
 
+**Version 2 (2026-12-05):** IA antipodesroundwo00frerrich (University of California, “Second Edition, Corrected”, 1870; 682 leaves, 400 ppi grey), pp. 234–235 from the first edition (Cornell cu31924023252616 leaves p0249–p0250, here p0257a–p0257b, `source.extra_leaves`). Drive folder `antipodes-round-world-frere-v2`. The page map, decisions and runs of v2 are in the section “Version 2” below; the sections between are v1's (first edition, Cornell leaf numbers).
+
 IA: cu31924023252616 (Cornell University Library, Wason collection; 666 leaves, Kirtas 300 ppi, high contrast). Other scans looked at: antipodesroundwo00frerrich (UC, 400 ppi grey, the "Second Edition, Corrected", 1870, with a preface to the second edition): lacks the leaf of pp. 234–235 (two leaves turned at once), so not used; fetched once, not cached in Drive (not this book's scan). india.history.resource.107164 (Asiatic Society of Bombay): the first edition (OCR text only looked at).
 Eligibility: re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Frere. JATSI 30; rules 1–4 met (queue row).
 
 ## Status
-Stage reached: published v1, 2026-12-04.
-Next step: version 2 (Tom, 2026-12-05, `notes/preferences.md`, `notes/errata.md`): re-do the book from the UC scan of the “Second Edition, Corrected” (`antipodesroundwo00frerrich`), with pp. 234–235 taken from the first edition (this scan, leaves p0249–p0250) as `source.extra_leaves`; add the second edition's preface. UC page map: see “Other scans looked at” and the scan check notes below (hidden leaves 0, 66–67, 250–251, 332–333, 677–681 are re-shots and cards; p0278–p0279 are bad re-shots of pp. 256–257, the good ones p0280–p0281; plates p0008, p0225, p0287, p0299, p0346, p0403, p0417; text p0019 = p. 1 … p0669 = p. 633; preface p0017–p0018).
+Stage reached: published v2, 2026-12-05 (from the second edition, Tom's decision of 2026-12-05).
+Next step: none.
 
 ## Page map
 p0000 front cover · p0001 Wason bookplate · p0002 barcode leaf · p0003 Cornell digitization notice · p0004 half-title · p0005–p0006 blanks · p0007 frontispiece “Japanese Bettoe (Horse-keeper)” · p0008 title (library stamp at the foot) · p0009 verso (printer) · p0010 dedication “To the dear father … A. M. C.” · p0011 blank · p0012 Contents · p0013 List of Plates · p0014 = p. 1 (Chapter I under the book's title) … p0658 = p. 633 · p0659 blank · p0660 printer's colophon · p0661–p0665 endpapers, back cover. No preface, index or advertisements.
@@ -33,10 +35,22 @@ Scan check (Opus subagent), 2026-12-04: all contact sheets; running heads OCR'd 
 | judge | 2026-12-04 | opus | 21 spots | 0.73 | verified 14, draft 6, neither 1 |
 | audit | 2026-12-04 | opus | 6 | 0.36 | 30/30, 0 candidates |
 
+## Version 2 (second edition)
+Page map (UC scan; scan check by an Opus subagent: all sheets, every leaf's top line OCR'd, margins measured): p0005 half-title · p0006 IA card · p0007 blank · p0008 frontispiece · p0009 title · p0010 verso (ink signature left out) · p0011 dedication · p0013 contents · p0015 list of plates · p0017–p0018 Preface to the Second Edition · p0019 = p. 1 … p0669 = p. 633. Hidden: 0, 66–67, 250–251, 332–333, 677–681; left out (waived): p0006, p0007, p0278 (blurred re-shot of p. 256), p0279 (duplicate of p. 257). Offsets: 1–47 +18 · 48–204 +20 · 205–227 +22 · 228–233 +24 · 236–255 +22 · 256–262 +24 · 263–272 +26 · 273–303 +28 · 304–314 +30 · 315–370 +32 · 371–382 +34 · 383–633 +36. Plates p0008, p0225, p0287, p0299, p0346, p0403, p0417. p. 628 printed “268”.
+Decisions:
+- Full pipeline on the UC scan (Opus draft, Sonnet corrections, Opus judge: 22 spots), then a word-by-word comparison with v1's text (389 differences), every one checked on the second-edition scan by two Opus subagents: most are the author's revisions (‑ize → ‑ise, Peking for Pekin, Caltura for Kalkura, verbena for bergamot, sentences recast, pp. 4–13 reset with a new footnote); 33 v2 faults fixed (12 straight apostrophes, a misread full stop, a stray accent, small capitals, italics), and 7 printed misprints marked. The comparison also showed two woodcuts new in this edition (p0218 stink-pot, p0503 “The Chief Yaconin”).
+- v1's printer's-error marks carried over where the second edition prints the same error (besides besides, and and, gold, been been, have have, feartul); “in in”, “night” and “cathredrals” are corrected in the second edition. New: assistance. (p0201), others (p0201), littlo (p0227), cften (p0241), tbe (p0336, p0376, p0535), tc (p0647), god (p0461). Not marked: a comma ending a note (p0508), a semicolon (p0518).
+- Settled by the session on crops: quære (p0580, italic æ; the corrections pass and judge read œ), Lan Kea Chang (p0343, a speck, not an accent). Name dashes spaced one way (“Mr. —— was”).
+- Spot-read (Opus subagent): front matter and the new preface line by line; the markup of 31 pages that differed from v1 (long notes joined into one note, the fortune slips and Answers as blockquotes, the Simonoseki letter, the card as verse, the colophon); 273 tess_compare items (all tesseract's errors); accents as printed.
+- Pictures cropped afresh from the UC scan (Opus subagent, each compared with v1's crop) plus the two new woodcuts by the session. The book's picture is the second edition's title page.
+- Rendered look (Opus subagent): no faults; the frontispiece shows the title page through the paper, as in the scan; the card's dotted line wraps at 390 px.
+Runs: draft opus 657 pages $45.14 (no refusals, no 〓); corrections sonnet 657 $22.33 (37 changes, 1 not applied); judge opus 22 spots $0.75 (draft 8, verified 13, neither 1); audit opus 6 pages $0.35 (30/30, 0 candidates). Comparison and spot-read by subagents.
+
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-04 | preflight PASS: antipodes-round-world-frere v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 9, rare-forms 7, serial-commas 6, doubled-words 3 — tools@278820bd5 2026-12-04 | 6 pages, 30/30, 0 real errors | rendered look (Opus subagent): one plate moved by `leaf_order` |
+| 2 | 2026-12-05 | preflight PASS: antipodes-round-world-frere v2 — 0 to fix, 4 waived; to look at: hyphen-joins 3, folios 2, accents 9, rare-forms 7, serial-commas 7, doubled-words 3 — tools@6bc4c6e50 2026-12-05 | 6 pages, 30/30, 0 real errors | second edition; rendered look: no faults |
 
 ## Known issues
 The brace groups of the Chinese fortune slips (p. 298) are shown as plain lines; notes of several paragraphs are run together.

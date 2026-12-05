@@ -64,6 +64,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Always
 
+- A judge can return an invisible character: “Mac\u00adDonnell” with a soft hyphen (U+00AD) in *The Antipodes and Round the World* v2 (2026-12-05), where the verifier split the name at a line end. `grep -l $'\xc2\xad' pages/*.txt` before building (a candidate for preflight at the next review).
 - A scan fetched from IA is cached in Drive at once, even if the book then goes to `waiting` or is rejected: *Niphon* was fetched twice (2026-11-23 and 2026-11-25).
 - **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
   passages [p2e]. Two differently biased readings, differences judged.

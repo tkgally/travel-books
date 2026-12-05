@@ -1,0 +1,7 @@
+{"find": "heavily-grated", "replace": "heavily-grated"}
+{"find": "strongly-barred", "replace": "strongly-barred"}
+{"find": "’gainst", "replace": "’gainst"}
+
+Wait—those are no-ops; the actual differences are:
+
+{"find": "strongly-barred and heavily-grated", "replace": "strongly-barred and heavily-grated"}
