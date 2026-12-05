@@ -5,7 +5,7 @@ Eligibility: re-checked 2026-12-04: pg_catalog.csv (pglaf mirror): nothing by Fr
 
 ## Status
 Stage reached: published v1, 2026-12-04.
-Next step: none.
+Next step: version 2 (Tom, 2026-12-05, `notes/preferences.md`, `notes/errata.md`): re-do the book from the UC scan of the “Second Edition, Corrected” (`antipodesroundwo00frerrich`), with pp. 234–235 taken from the first edition (this scan, leaves p0249–p0250) as `source.extra_leaves`; add the second edition's preface. UC page map: see “Other scans looked at” and the scan check notes below (hidden leaves 0, 66–67, 250–251, 332–333, 677–681 are re-shots and cards; p0278–p0279 are bad re-shots of pp. 256–257, the good ones p0280–p0281; plates p0008, p0225, p0287, p0299, p0346, p0403, p0417; text p0019 = p. 1 … p0669 = p. 633; preface p0017–p0018).
 
 ## Page map
 p0000 front cover · p0001 Wason bookplate · p0002 barcode leaf · p0003 Cornell digitization notice · p0004 half-title · p0005–p0006 blanks · p0007 frontispiece “Japanese Bettoe (Horse-keeper)” · p0008 title (library stamp at the foot) · p0009 verso (printer) · p0010 dedication “To the dear father … A. M. C.” · p0011 blank · p0012 Contents · p0013 List of Plates · p0014 = p. 1 (Chapter I under the book's title) … p0658 = p. 633 · p0659 blank · p0660 printer's colophon · p0661–p0665 endpapers, back cover. No preface, index or advertisements.
