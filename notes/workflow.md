@@ -272,6 +272,7 @@ Edit `books/<slug>/pages/` (or images, metadata); `version` + 1, new `date`, a `
 changed; preflight; an audit record for the new version (re-audit only if the text was re-transcribed —
 otherwise copy the record with the new version number and `"note": "text unchanged except listed fixes"`);
 `publish.py <slug>`; log, metrics, errata status. No model calls needed for corrections.
+A book redone from another edition or scan (*The Antipodes and Round the World* v2, 2026-12-05): after the judge, compare the new pages with the old version's word by word (map the leaves by printed page; strip markup; `difflib` on tokens) and have Opus subagents check every difference on the new scan: of 389 differences most were the author's revisions, but 33 were faults of the new text the pipeline had passed (straight apostrophes, a misread stop, a stray accent, italics) and 7 printed misprints came to light. Carry the old version's `[[corr]]` marks over where the new edition prints the same error, and compare the markup per page (notes, blockquotes, verse, centred lines) the same way.
 Reasons to redo a whole book (Tom, 2026-11-19): a cleaner scan is found; the workflow has improved enough that
 a new pass would correct a significant number of errors; the style rules have changed enough that the book
 visibly differs from newer ones.
