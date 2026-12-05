@@ -3720,11 +3720,13 @@
    "place": "London",
    "publisher": "Longmans, Green, and Co.",
    "images": 254,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-04",
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no match. Online Books Page: none. Wikisource API: only an encyclopaedia citation. Open Library: 1870 only. Web search: Biodiversity Heritage Library (page images and OCR) and Biblioteca Nacional de Portugal (page images). Exact-sentence web search (p. 156): nothing. Not checked: Faded Page, WorldCat.",
    "note": "American Museum of Natural History copy (BHL), 500 ppi colour, 254 leaves; pp. 1 (leaf 25) to 220 (leaf 244) unbroken. Title-page vignette ‘Portuguese Bullock-Cart’. On the title page the subtitle about the birds of Portugal is a MANUSCRIPT addition, not print; library stamps overlap the title and date. Dedication, preface (vii–xvi), contents. Chs. I–XIV (pp. 1–182) the tour, 1869: Lisbon, Cintra, Evora, Setubal, Alcobaça, Batalha, Coimbra, Oporto, Braga, down the Lima to Vianna, home by Badajoz and Madrid; genial and self-mocking. Ch. XV a numbered list of birds (small capitals, * † ‡ marks); index. Only IA copy.",
-   "started": "2026-12-05"
+   "started": "2026-12-05",
+   "version": 1,
+   "published": "2026-12-05"
   },
   {
    "ia": "cu31924028464471",
