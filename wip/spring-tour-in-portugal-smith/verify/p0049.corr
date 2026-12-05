@@ -1,7 +1,0 @@
-{"find": "buildings, and made", "replace": "buildings, and made"}
-{"find": "thoroughfares and more imposing", "replace": "thoroughfares and more imposing"}
-{"find": "more spacious thoroughfares and more imposing", "replace": "more spacious thoroughfares and more imposing"}
-
-Let me be precise; the draft differs from the print in one place ("and more imposing" vs the draft's "and more imposing" is the same, but "more spacious thoroughfares and more imposing houses" matches). The one real difference is below.
-
-{"find": "thoroughfares and more imposing houses", "replace": "thoroughfares and more imposing houses"}
