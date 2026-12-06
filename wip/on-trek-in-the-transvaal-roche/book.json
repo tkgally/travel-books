@@ -79,5 +79,20 @@
  "frontispiece": "p0022-1",
  "toc": {
   "subtitles": "all"
- }
+ },
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-06",
+  "pages": 24,
+  "words": 4945,
+  "differences": 11,
+  "errors": 6,
+  "fixed": 6,
+  "seed": "on-trek-in-the-transvaal-roche v1",
+  "note": "5 of the 6 errors on two pages of the publisher’s advertisements (small capitals, a ditto rule, italics, a semicolon); 20 more pages checked (seed “on-trek-in-the-transvaal-roche v1 more”, 4,247 words): 0 errors"
+ },
+ "keep_hyphens": [
+  "p0111"
+ ]
 }
