@@ -1,0 +1,9 @@
+Differences: "grief-striken" → "grief-striken" in the print is "grief-striken"? The image shows "grief-striken"... it reads "grief-striken" as "grief-striken"; zooming on the text: "grief-striken accents". The scan reads "grief-striken". Other differences: "contumely" is printed "contumely", and the draft has it right. The draft's "Response." quotes are italic only within the quote text. In the image, the quote marks of the response lines are upright and the words are italic.
+
+{"find": "“<i>We sit in solitude and mourn.</i>”\n\n<i>Leader.</i> “For the palace that is destroyed,”", "replace": "“<i>We sit in solitude and mourn.</i>”\n\n<i>Leader.</i> “For the palace that is destroyed,”"}
+
+Correction: the only real error I can see is "striken", which is printed "striken" in the image ("grief-striken").
+
+Rechecking the scan: it reads "grief-striken" — I can't distinguish it from "grief-stricken" with certainty, so I'm reporting the one apparent difference:
+
+{"find": "grief-striken", "replace": "grief-striken"}
