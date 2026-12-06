@@ -57,6 +57,8 @@
  },
  "ornaments": [
   "p0015-1",
+  "p0015-2",
+  "p0018-1",
   "p0021-1",
   "p0028-1",
   "p0042-1",
@@ -165,5 +167,19 @@
  "summary": [
   "Francis E. Clark, an American Congregational minister and the founder and president of the Society of Christian Endeavor, went round the world in 1892–93 with his wife Harriet and their son, a boy of thirteen, to attend Christian Endeavor conventions and visit mission stations. Their route ran from Boston by San Francisco, Honolulu, and Samoa to New Zealand and Australia, then to China, Japan, Ceylon, and India, and home by Egypt, Palestine, Turkey, Greece, Italy, Spain, France, and the British Isles. In the preface he says the book is “distinctly a book of travel”: it describes towns, homes, customs, missions, and the people they met, and says little of the meetings.",
   "The last part, “Glimpses of Life in Far-off Lands,” is by Harriet E. Clark and tells of life at sea and of women and children in the countries they visited. The book has more than two hundred engravings, most of them from photographs."
- ]
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-06",
+  "pages": 24,
+  "words": 6618,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "our-journey-around-the-world-clark v1"
+ }
 }

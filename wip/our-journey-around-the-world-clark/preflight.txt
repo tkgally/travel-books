@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [look (16)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0017: …rate the world-|wide brotherhoo… (hyphen removed; check) — the book hyphenates other “world-” words: keep_hyphens?
             - hyphen join at p0085: … public men de-|famed by those … (hyphen removed; check)
@@ -59,7 +58,8 @@
 [ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
             - p0652: after the caption: '[[center]] A mile deep, 13 miles wide, 217 miles long'
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0018: opening in small capitals ('F<sc>rom</sc> Boston to New York; thence'); most chapters open in full capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -67,7 +67,7 @@
 [ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0057: “tbe” in …e, the sudden hurricane, tbe treacherous wave, all se…
             - p0175: “tbat” in …d people in the city and tbat it is not often visited…
-[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0057: “tbe” — “the” is common (991899)
             - p0104: “moraliy” — “morality” is common (187; a letter dropped or transposed?)
             - p0146: “monoply” — “monopoly” is common (130; a letter dropped or transposed?)
@@ -76,7 +76,6 @@
             - p0488: “thees” — “these” is common (21397; a letter dropped or transposed?)
             - p0510: “striken” — “stricken” is common (165; a letter dropped or transposed?)
             - p0539: “versin” — “version” is common (74; a letter dropped or transposed?)
-            - p0643: “anwered” — “answered” is common (712; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Francis E. Clark, an American Congregational minister and the founder and pres…
@@ -89,7 +88,9 @@
             - p0079: “in in” in …was a vast unknown land in in these south…
             - p0328: “it it” in …since, though when I saw it it was very dr…
             - p0568: “in in” in …ently babies are brought in in the arms of…
-[ look (3)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[ look (5)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0015: 'ornamental cartouche lettered “Preface”, with palm fronds'
+            - p0018: 'ornamental cartouche lettered “Itinerary of our Journey”, with sprays '
             - p0021: 'ornamental heading of flowers and foliage with lettered title'
             - p0042: 'ornamental lettered title “Glimpses of Life in Far-off Lands” entwined'
             - p0651: 'Tailpiece: a little goblin figure dressed in a large flower holds a ta'
@@ -109,4 +110,4 @@
             - p0511: “future His” in …ce in working out in the future His great design.…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: our-journey-around-the-world-clark v1 — 1 to fix, 0 waived; to look at: hyphen-joins 16, quote-balance 4, contents 12, caption-tail 1, accents 1, misprints 2, rare-forms 9, serial-commas 3, doubled-words 3, image-titles 3, missing-stop 13 — tools@131e9f334 2026-12-06
+preflight PASS: our-journey-around-the-world-clark v1 — 0 to fix, 0 waived; to look at: hyphen-joins 16, quote-balance 4, contents 12, caption-tail 1, openings 1, accents 1, misprints 2, rare-forms 8, serial-commas 3, doubled-words 3, image-titles 5, missing-stop 13 — tools@f226081f2 2026-12-06
