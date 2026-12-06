@@ -1,7 +1,7 @@
 {
  "id": "west-africa-to-palestine-blyden",
- "version": 3,
- "date": "2026-11-21",
+ "version": 4,
+ "date": "2026-12-06",
  "title": "From West Africa to Palestine",
  "short_title": "From West Africa to Palestine",
  "authors": [
@@ -39,6 +39,11 @@
    "version": 3,
    "date": "2026-11-21",
    "note": "A printer’s error corrected: “ont he” for “on the” (p. 128)."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-06",
+   "note": "1 error found by the weekly re-transcription check corrected: the title “Ancient Topography of Jerusalem” in a note is printed roman in quotation marks, not italic (p0183)."
   }
  ],
  "regions": [
@@ -172,7 +177,7 @@
   "p0036"
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-20",
   "pages": 6,
   "recall": "30/30",

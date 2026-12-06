@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0075: … Messrs Patter-|son & Simon’s D… (hyphen removed; check)
             - hyphen join at p0257: …as greatly dis-|figured by a be… (hyphen removed; check)
@@ -27,6 +27,7 @@
             - p0012: 'Shanghai—Government works—Bubbling well and joss-house—Nagasaki, prett'
             - p0012: 'Prepare to cross Mongolia—Shanghai, quaint old place, dirty—Jugglers—G'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
@@ -49,9 +50,8 @@
             - ravee: ravee (p0419); râvee (p0486)
             - via: via (p0333); viâ (p0389)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0243: “detects” — “defects” is common (42)
-            - p0453: “earing” — “caring” is common (51)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0453: “earing” — “caring” is common (76)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …India, Burma, China, and Japan, then overland across Mongolia and Siberia to St. Peter…
@@ -80,4 +80,4 @@
             - p0345: “now He” in …o, they disregarded; and now He had sent the…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: rough-notes-journeys-anonymous v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 2, accents 14, rare-forms 2, serial-commas 5, doubled-words 8, missing-stop 5 — tools@e67fc3d5 2026-11-29
+preflight PASS: rough-notes-journeys-anonymous v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 2, accents 14, rare-forms 1, serial-commas 5, doubled-words 8, missing-stop 5 — tools@60271a8d8 2026-12-06

@@ -69,6 +69,7 @@ p. 291 l. 9 I accuse them → I accused them (p0321).
 |---|---|---|---|---|
 | 1 | 2026-11-20 | PASS — 0 to fix, 6 waived (blank leaves); to look at: hyphen-joins 4 (real word breaks; Tchôr-naya at a line end) — tools@3982785 | 130/130 on 26 pages; 2 real errors (p0192, p0132), fixed | first publication; spot-read of special pages and accent check on crops (Opus subagents); rendered look at 390 and 1280, EPUB nav |
 | 2 | 2026-11-29 | PASS: land-of-the-north-wind-rae v2 — 0 to fix, 6 waived; to look at: hyphen-joins 4, accents 24, rare-forms 8, serial-commas 6, doubled-words 6 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “we we” (p. 39); “among among” (p. 283): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+| 3 | 2026-12-06 | PASS: land-of-the-north-wind-rae v3 — 0 to fix, 6 waived; to look at: hyphen-joins 4, accents 25, rare-forms 1, serial-commas 6, doubled-words 6 — tools@60271a8d8 2026-12-06 | as v2 (text unchanged except listed fixes) | 1 error found by the weekly re-transcription check corrected: “danyégôu” with the circumflex over the o as printed (p0244, the Lapp phrases). |
 
 
 ## Known issues
