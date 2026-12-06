@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0038: …o had been per-|suaded into tak… (hyphen removed; check)
             - hyphen join at p0046: …uring the fore-|noon, and the b… (hyphen removed; check)
@@ -31,6 +31,7 @@
             - p0020: 'Appendix B.'
             - p0020: 'Private Circular sent to the Planters preliminary to an attempted form'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
@@ -46,7 +47,7 @@
             - tembainooke: tembainooke (p0160); tembainookè (p0017)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0121: “hatter” — “chatter” is common (66; a letter dropped or transposed?)
+            - p0121: “hatter” — “chatter” is common (90; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json notes_on_text: …k”) is not in the Toronto copy, and in the other copy it was photographed folded and cannot be read; it i…
@@ -55,7 +56,8 @@
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0352: “Bau Bau” in …Na Ua, Mai Koro, Ko Mai, Bau Bau, Mai Bau,…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: through-atolls-islands-moss v2 — 0 to fix, 7 waived; to look at: hyphen-joins 4, joins 2, folios 1, contents 3, accents 6, rare-forms 1, serial-commas 1, doubled-words 1 — tools@afe8892f 2026-11-29
+preflight PASS: through-atolls-islands-moss v3 — 0 to fix, 7 waived; to look at: hyphen-joins 4, joins 2, folios 1, contents 3, accents 6, rare-forms 1, serial-commas 1, doubled-words 1 — tools@60271a8d8 2026-12-06

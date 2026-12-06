@@ -1,7 +1,7 @@
 {
  "id": "through-atolls-islands-moss",
- "version": 2,
- "date": "2026-11-29",
+ "version": 3,
+ "date": "2026-12-06",
  "title": "Through Atolls and Islands in the Great South Sea",
  "short_title": "Through Atolls and Islands",
  "authors": [
@@ -145,6 +145,11 @@
    "version": 2,
    "date": "2026-11-29",
    "note": "A printer’s error marked: “the the” (p. 155) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-06",
+   "note": "3 errors found by the weekly re-transcription check corrected: in the dateline “Bau, May 27th, 28th, 30th, 1867” only “th” is italic, the figures upright as printed (p0352)."
   }
  ],
  "omitted_from_reading": "The half-title, the publisher’s advertisement, the printed contents, and the list of illustrations are in the JSON only.",
@@ -193,7 +198,7 @@
   }
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",

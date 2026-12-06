@@ -34,6 +34,7 @@ Scan check: all 16 sheets and about 20 leaves at full size (Opus subagent, 2026-
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-29 | PASS: rough-notes-journeys-anonymous v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 2, accents 14, rare-forms 2, serial-commas 5, doubled-words 8, missing-stop 5 — tools@e67fc3d5 2026-11-29 | 30/30; 0 real errors of 6 pages | rendered look: no layout fault; Chapter XV's summary has no dash before “The Aleppo button” in print (kept: `[[corr]]` is not rendered in a summary) |
+| 2 | 2026-12-06 | PASS: rough-notes-journeys-anonymous v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 2, accents 14, serial-commas 5, doubled-words 8, missing-stop 5 — tools@60271a8d8 2026-12-06 | as v1 (text unchanged except listed fixes) | 1 error found by the weekly re-transcription check corrected: the figure of the date “8th.” is printed upright, only “th.” italic (p0504). |
 
 ## Known issues
 - The footnote of pp. 553–554 is printed in several paragraphs and given as one (the markup has no paragraph breaks in notes).

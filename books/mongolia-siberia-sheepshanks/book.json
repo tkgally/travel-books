@@ -1,7 +1,7 @@
 {
  "id": "mongolia-siberia-sheepshanks",
- "version": 3,
- "date": "2026-11-22",
+ "version": 4,
+ "date": "2026-12-06",
  "title": "My Life in Mongolia and Siberia",
  "subtitle": "From the Great Wall of China to the Ural Mountains",
  "short_title": "My Life in Mongolia and Siberia",
@@ -37,6 +37,11 @@
    "version": 3,
    "date": "2026-11-22",
    "note": "Title page typed line by line as printed."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-06",
+   "note": "1 error found by the weekly re-transcription check corrected: a comma for the printed semicolon after “argol” (p0024)."
   }
  ],
  "regions": [
@@ -96,7 +101,7 @@
   }
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-20",
   "pages": 6,
   "recall": "30/30",

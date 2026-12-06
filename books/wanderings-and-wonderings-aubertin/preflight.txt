@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0040: …who very oppor-|tunely cautione… (hyphen removed; check)
             - hyphen join at p0044: …e strongly dis-|suaded me from … (hyphen removed; check)
@@ -74,9 +74,11 @@
             - p0015: 'Mount Hamilton 431'
             - p0015: 'San Francisco—Shoshone Falls—Salt Lake City—Manatou—Chicago—Niagara—Al'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0116: verse continued from p0115: stanzas before [2] | here [6] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -110,16 +112,26 @@
             - p0499: “Th” in …Military Expressions. By Th. Karcher. Fourth Edition…
             - p0533: “Th” in …Psychology. By Professor Th. Ribot. Third Edition. C…
             - p0533: “Th” in …nsequences. By Professor Th. Ribot. Second Edition.…
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0192: “pursed” — “pursued” is common (121; a letter dropped or transposed?)
-            - p0377: “cunnin” — “cunning” is common (98; a letter dropped or transposed?)
-            - p0542: “shoer” — “shore” is common (1523; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0017: “parlo” — “parlor” is common (89; a letter dropped or transposed?)
+            - p0377: “cunnin” — “cunning” is common (244; a letter dropped or transposed?)
+            - p0445: “facies” — “fancies” is common (80; a letter dropped or transposed?)
+            - p0542: “shoer” — “shore” is common (3650; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …n as the translator of Camoens, left London in October 1888 and came home in Septemb…
             - book.json summary: …, the Khyber Pass, and Kashmir, then Madras and Ceylon. He went on t…
             - book.json omitted_from_reading: …the list of the author’s books, the printed contents and list of illustration…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (4)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0162: “in in” in …d. The Heylands had come in in the evening…
+            - p0168: “Lake Lake” in …the “Dal Lake,” i.e. the Lake Lake, whereof…
+            - p0384: “it it” in …pinion. As we approached it it looked real…
+            - p0470: “Walla Walla” in …aving the Columbia, near Walla Walla, we ente…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: wanderings-and-wonderings-aubertin v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, contents 38, verse-joins 1, accents 25, misprints 3, rare-forms 3, serial-commas 3 — tools@9be9ff84 2026-11-23
+preflight PASS: wanderings-and-wonderings-aubertin v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, contents 38, verse-joins 1, accents 25, misprints 3, rare-forms 4, serial-commas 3, doubled-words 4 — tools@60271a8d8 2026-12-06

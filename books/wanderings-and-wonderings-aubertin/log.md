@@ -35,6 +35,7 @@ Scan check: all 15 sheets and 15+ leaves at full size by an Opus subagent 2026-1
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-23 | preflight PASS: wanderings-and-wonderings-aubertin v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, contents 38, verse-joins 1, accents 25, misprints 3, rare-forms 3, serial-commas 3 — tools@9be9ff84 2026-11-23 | 30/30, 0 real | first publication |
+| 2 | 2026-12-06 | PASS: wanderings-and-wonderings-aubertin v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, contents 38, verse-joins 1, accents 25, misprints 3, serial-commas 3, doubled-words 4 — tools@60271a8d8 2026-12-06 | as v1 (text unchanged except listed fixes) | 13 errors found by the weekly re-transcription check corrected: in the publisher’s catalogue the figure of “8vo” is printed upright, only “vo” italic (p0531). |
 
 ## Known issues
 - The plate “A Point of Benares” stands between a sentence and the verse it introduces (ch. VI), where the plate is bound.

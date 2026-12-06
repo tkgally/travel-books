@@ -1,7 +1,7 @@
 {
  "id": "rough-notes-journeys-anonymous",
- "version": 1,
- "date": "2026-11-29",
+ "version": 2,
+ "date": "2026-12-06",
  "title": "Rough Notes of Journeys Made in the Years 1868, ’69, ’70, ’71, ’72, & ’73",
  "subtitle": "In Syria, down the Tigris, India, Kashmir, Ceylon, Japan, Mongolia, Siberia, the United States, the Sandwich Islands, and Australasia",
  "short_title": "Rough Notes of Journeys",
@@ -54,6 +54,11 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-06",
+   "note": "1 error found by the weekly re-transcription check corrected: the figure of the date “8th.” is printed upright, only “th.” italic (p0504)."
   }
  ],
  "divisions": [
@@ -94,11 +99,12 @@
   "p0607"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-29",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }
