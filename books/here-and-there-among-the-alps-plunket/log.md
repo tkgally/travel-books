@@ -34,3 +34,5 @@ Offsets: page + 12 to leaf 151; page + 14 from leaf 154. No footnotes, tables or
 
 ## Known issues
 - Rendered look (Opus subagent, 1280 and 390 px; EPUB): no fault. The italic chapter titles show in roman in the editions, by the rule for long italics (style.md §Editions); the short “Conclusion.” stays italic.
+
+- 2026-12-06: Drive cache completed (Tom's leave): it held only p0000–p0057; the item was fetched from IA again, `prep_pages.py` (1800, q72, grey: p0057 came out byte-identical to the cached one) and p0058–p0215 packed as parts 006–020 (`drive_cache.py pack --append`), uploaded and fetched back with sha256 checked.
