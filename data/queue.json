@@ -3780,12 +3780,11 @@
    "checked": "2026-12-05",
    "from": "jatsi",
    "jatsi": 235,
-   "status": "waiting",
+   "status": "in progress",
    "eligibility": "JATSI 235. Vetted 2026-12-05 (Opus subagent). Rule 1 met provisionally: the only IA scan is Google's of the NYPL copy, tif zip, 8-bit grey at 733x1098 px (low resolution); a sample text page clearly legible; plates to be judged at the scan check. Rule 2 met: not in pg_catalog.csv (whole file); Online Books Page none; Wikisource none; web search of a mid-book sentence ('Myanoshita is the Sorrento of Japan'): nothing. Faded Page not searched. Rule 3 met: only print-on-demand (Read Books 2011, Kessinger, Creative Media Partners 2023). Rule 4 met: first-person dated dispatches from four winter journeys (1903–07?), mostly first printed in the Pittsburgh Dispatch. Re-checked 2026-12-06: Project Gutenberg search: nothing.",
-   "note": "387 pp. No contents and no list of illustrations; about 70 titled sections, each a dated letter (contents entries of the editor's needed). Running heads continuous on 378 pages. Frontispiece portrait plus about 15–20 halftone plates with captions, some with two photographs; unlisted: check each on the scan (Google halftones may be poor; no other scan). Leaf 1 Google's notice. Japan: 4 sections (pp. 59–~95, November 1904). Japanese script not expected.",
+   "note": "387 pp. No contents and no list of illustrations; about 70 titled sections, each a dated letter (contents entries of the editor's needed). Running heads continuous on 378 pages. Frontispiece portrait plus about 15–20 halftone plates with captions, some with two photographs; unlisted: check each on the scan (Google halftones may be poor; no other scan). Leaf 1 Google's notice. Japan: 4 sections (pp. 59–~95, November 1904). Japanese script not expected. Tom (2026-12-06): publish with a note about the missing pictures (every halftone blank in the scan).",
    "order": 325,
-   "started": "2026-12-06",
-   "waiting_for": "Tom: the only IA scan (Google, bilevel) has the text complete (pp. 7–387) but every halftone, the frontispiece portrait included (20 plate leaves), is blank: only the captions are left. Publish without the pictures (captions only, said in notes_on_text), or wait for another scan?"
+   "started": "2026-12-06"
   },
   {
    "ia": "sunrisekingdomor00carr",
