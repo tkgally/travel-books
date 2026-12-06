@@ -474,6 +474,10 @@ those fetches now in this session.” The missing leaves of *Here and There amon
 in Finland* (Waineman) are fetched from IA once more and added to their Drive caches, an exception to “ask IA for a
 book's files once” for these two books.
 
+## 2026-12-06 (answer on *Winter Wanderings*)
+
+- **Publish *Winter Wanderings* (Pease, 1910, JATSI) with a note about the missing pictures.** Every halftone in the only IA scan is blank; the text and the printed captions are given, and the book page says that the photographs are missing from the scan.
+
 ## Questions for Tom
 
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
@@ -481,4 +485,3 @@ book's files once” for these two books.
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
-- **_Winter Wanderings_ (Pease, 1910, JATSI 235) without its pictures?** (2026-12-06.) The only IA scan (Google, `winterwandering00peasgoog`, bilevel) has the whole text, pp. 7–387, legible, but all 20 plate leaves, the frontispiece portrait included, came out blank: only the captions are printed on them (about 30 photographs). No other IA scan is known. Publish the text with the captions only (said in `notes_on_text`), or wait until a scan with the pictures turns up? The book is `waiting`; its scan is cached in Drive and its page map is in `wip/winter-wanderings-pease/log.md`.
