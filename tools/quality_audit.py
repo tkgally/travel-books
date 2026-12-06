@@ -253,8 +253,17 @@ def text_date(cfg):
     return (cfg.get("audit") or {}).get("date") or cfg.get("date") or ""
 
 
-def corpus(books_dir, scans):
-    """Every published text page with MIN_WORDS words: [{book, leaf, words, date, scan}]."""
+def cached_leaves(bookdir):
+    """The leaves whose page image is in the book's Drive cache (source.json parts); None if no parts are recorded."""
+    src = load_json(os.path.join(bookdir, "source.json"), {})
+    if not src.get("parts"):
+        return None
+    return {f.rsplit(".", 1)[0] for p in src["parts"] for f in p["files"]}
+
+
+def corpus(books_dir, scans, skipped=None):
+    """Every published text page with MIN_WORDS words and a cached image: [{book, leaf, words, date, scan}].
+    Pages whose image is not in the Drive cache cannot be checked: they are counted in `skipped` (book -> pages)."""
     out = []
     for slug in sorted(os.listdir(books_dir)):
         bj = os.path.join(books_dir, slug, "book.json")
@@ -262,9 +271,13 @@ def corpus(books_dir, scans):
             continue
         cfg = json.load(open(bj, encoding="utf-8"))
         pd = os.path.join(books_dir, slug, "pages")
+        cached = cached_leaves(os.path.join(books_dir, slug))
         for leaf in page_files(pd):
             w = count_words(open(os.path.join(pd, leaf + ".txt"), encoding="utf-8").read())
-            if w >= MIN_WORDS:
+            if w >= MIN_WORDS and cached is not None and leaf not in cached:
+                if skipped is not None:
+                    skipped[slug] = skipped.get(slug, 0) + 1
+            elif w >= MIN_WORDS:
                 out.append({"book": slug, "leaf": leaf, "words": w, "date": text_date(cfg),
                             "scan": (scans.get(slug) or {}).get("kind", "unknown")})
     return out
@@ -372,7 +385,8 @@ def cmd_sample(a):
              "strata": {"book": {"words": sum(p["words"] for p in pool), "pages": len(pool), "sampled": n}}, "pages": pages}
     else:
         scans = load_json(os.path.join(QDIR, "scans.json"), {})
-        pool = corpus(os.path.join(REPO, "books"), scans)
+        skipped = {}
+        pool = corpus(os.path.join(REPO, "books"), scans, skipped)
         missing = sorted({p["book"] for p in pool if p["scan"] == "unknown"})
         if missing:
             sys.exit(f"no scan kind for {len(missing)} book(s) ({', '.join(missing[:5])}…): run `quality_audit.py scans` first")
@@ -382,7 +396,8 @@ def cmd_sample(a):
         d = draw(pool, n, seed_of(seed))
         readers = a.readers.split(",") if a.readers else (["opus", "sonnet"] if not audits() else cfg.get("readers", ["opus"]))
         s = {"kind": "weekly", "date": date, "seed": seed, "seed_int": seed_of(seed), "readers": readers,
-             "corpus_pages": len(pool), "corpus_words": sum(p["words"] for p in pool), "books": len({p["book"] for p in pool}), **d}
+             "corpus_pages": len(pool), "corpus_words": sum(p["words"] for p in pool), "books": len({p["book"] for p in pool}),
+             "not_cached": skipped, **d}
     save_json(sf, s)
     print(f"{len(s['pages'])} pages from {len({p['book'] for p in s['pages']})} book(s), "
           f"{sum(p['words'] for p in s['pages'])} words; seed {s['seed']!r}; readers {', '.join(s['readers'])} -> {sf}")
@@ -413,7 +428,8 @@ def scan_kind(img):
 
 def text_leaf(bookdir):
     """A text page from the middle of the book, to measure its scan."""
-    leaves = page_files(os.path.join(bookdir, "pages"))
+    cached = cached_leaves(bookdir)
+    leaves = [x for x in page_files(os.path.join(bookdir, "pages")) if cached is None or x in cached]
     mid = leaves[len(leaves) // 2:] + leaves[:len(leaves) // 2]
     for leaf in mid:
         if count_words(open(os.path.join(bookdir, "pages", leaf + ".txt"), encoding="utf-8").read()) >= 200:

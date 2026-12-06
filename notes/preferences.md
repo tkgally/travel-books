@@ -469,6 +469,12 @@ quality measure, with **sampled re-transcription** of published pages:
 
 ## Questions for Tom
 
+- **Incomplete Drive caches** (2026-12-06, found while setting up the weekly quality audit). The cache of *Here and There
+  among the Alps* holds only 58 of its 212 leaves, and that of *A Summer Tour in Finland* lacks the three leaves taken from
+  a second scan. The weekly audit cannot sample those pages. May a session fetch the missing leaves from the Internet
+  Archive once more to complete the caches? Assumed for now: no; the pages are left out of the sample and the count is
+  recorded.
+
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
   the place and date of each new entry within a letter in the margin (“Poona, Friday, 8th Dec.”, about 30 of them). By the standing rule (from
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the

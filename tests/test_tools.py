@@ -2745,8 +2745,8 @@ class SerialCommas(unittest.TestCase):
         build_site.build_index(d, "", 54)
         h = open(os.path.join(d, "index.html"), encoding="utf-8").read()
         self.assertIn("downloaded as EPUB, ODT, or JSON. The site now contains 54 books, with more being added every day.</p>", h)
-        self.assertIn('<p><a href="about.html">More about the project.</a></p>', h)
-        self.assertLess(h.index("than about other countries.</p>"), h.index("More about the project."))
+        self.assertIn('<p><a href="about.html">More about the project</a> and <a href="quality.html">how accurate the texts are</a>.</p>', h)
+        self.assertLess(h.index("than about other countries.</p>"), h.index("More about the project<"))
         self.assertNotIn("<h1>", h)
         shutil.rmtree(d)
 
@@ -2991,6 +2991,23 @@ class QualityAudit(unittest.TestCase):
         self.assertEqual(len(a["pages"]), 120)
         self.assertTrue(all(v["sampled"] >= min(15, v["pages"]) for v in a["strata"].values()))
         self.assertNotEqual([p["leaf"] for p in self.qa.draw(pool, 120, 8)["pages"]], [p["leaf"] for p in a["pages"]])
+
+    def test_only_cached_pages_are_sampled(self):
+        """A page whose image is not in the book's Drive cache cannot be checked (Plunket's cache holds 58 of 212 leaves)."""
+        books = os.path.join(self.tmp, "books")
+        b = os.path.join(books, "sample-journey-doe")
+        shutil.copytree(SAMPLE, b)
+        src = json.load(open(os.path.join(b, "source.json"), encoding="utf-8"))
+        src["parts"] = [{"name": "pages-001.zip", "files": ["p0002.jpg", "p0003.jpg"], "drive_id": "x", "sha256": "0"}]
+        json.dump(src, open(os.path.join(b, "source.json"), "w"))
+        from unittest import mock
+        skipped = {}
+        with mock.patch.object(self.qa, "MIN_WORDS", 5):
+            pool = self.qa.corpus(books, {}, skipped)
+        self.assertTrue(pool)
+        self.assertEqual({p["leaf"] for p in pool} - {"p0002", "p0003"}, set())
+        self.assertGreater(skipped.get("sample-journey-doe", 0), 0)
+        self.assertIn(self.qa.text_leaf(b), ("p0002", "p0003"))
 
     def test_estimate(self):
         lo, hi = self.qa.poisson_ci(0)

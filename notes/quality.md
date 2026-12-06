@@ -80,6 +80,13 @@ on its own (the second reader's `only_second` over all errors found), or if the 
 than a quarter of the errors; otherwise the weekly run stays with Opus alone. The session writes the decision and the
 numbers here.
 
+## Known gaps
+
+- **Pages without a cached image are not sampled** (`sample.json` `not_cached` counts them). Found 2026-12-06: the Drive
+  cache of *Here and There among the Alps* (Plunket) holds 58 of its 212 leaves (p0000–p0057), and that of *A Summer
+  Tour in Finland* lacks its three leaves from a second scan (p0037a, p0037b, p0122a). Completing a cache means asking
+  IA again for those leaves (CLAUDE.md asks for one download): a question for Tom, put in `preferences.md`.
+
 ## Confirmed errors: applying them (later sessions)
 
 `data/quality/errors.json` holds each confirmed error: book, leaf, the text's reading, the printed reading, the words
