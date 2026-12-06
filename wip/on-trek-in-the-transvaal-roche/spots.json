@@ -1,0 +1,130 @@
+{
+ "p0005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] OR,",
+   "replace": "[[center]] <sc>or</sc>,",
+   "draft": "[[center]] OR,",
+   "verified": "[[center]] <sc>or</sc>,",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] ON TREK IN THE TRANSVAAL; ⏎  ⏎ [[center]] OR, ⏎  ⏎ [[center]] OVER BERG AND VELDT IN SOUTH AFRICA. ⏎ "
+  }
+ ],
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Crown Buildings</sc>",
+   "replace": "<sc>crown buildings</sc>",
+   "draft": "<sc>Crown Buildings</sc",
+   "verified": "<sc>crown buildings</sc",
+   "context": "er]] SAMPSON LOW, MARSTON, SEARLE, & RIVINGTON, ⏎  ⏎ [[center]] <sc>Crown Buildings</sc>, 188, <sc>Fleet Street</sc>. ⏎  ⏎ [[center]] 1878. ⏎  ⏎ [[center]] "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>Fleet Street</sc>",
+   "replace": "<sc>fleet street</sc>",
+   "draft": "<sc>Fleet Street</sc>",
+   "verified": "<sc>fleet street</sc>",
+   "context": "LE, & RIVINGTON, ⏎  ⏎ [[center]] <sc>crown buildings</sc>, 188, <sc>Fleet Street</sc>. ⏎  ⏎ [[center]] 1878. ⏎  ⏎ [[center]] [<i>All rights reserved.</i>"
+  }
+ ],
+ "p0023": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "S. AFRICA.\n\n# Chapter I.",
+   "replace": "S. AFRICA.\n\n[[image: ornamental rule]]\n\n# Chapter I.",
+   "draft": "S. AFRICA.\n\n# Chapter ",
+   "verified": "S. AFRICA.\n\n[[image: ornamental rule]]\n\n# Chapter ",
+   "context": "ANSVAAL; ⏎  ⏎ [[center]] OR, ⏎  ⏎ [[center]] OVER BERG AND VELDT IN S. AFRICA. ⏎  ⏎ # Chapter I. ⏎ [[subtitle]] Which is chiefly Introductory. ⏎  ⏎ No one goes an"
+  }
+ ],
+ "p0066": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>boná fide</i>",
+   "replace": "<i>bonâ fide</i>",
+   "draft": "<i>boná fide</i>",
+   "verified": "<i>bonâ fide</i>",
+   "context": "y tendered him a fee of 1<i>s</i>., believing him to be the <i>boná fide</i> driver, so aptly did he fit his assumed character. This mis"
+  }
+ ],
+ "p0104": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "morning. . . . . Mr.",
+   "replace": "morning. . . . Mr.",
+   "draft": "ning. . . . . Mr.",
+   "verified": "ning. . . . Mr.",
+   "context": "window. So, dear old Canada, we think and speak of you this morning. . . . . Mr. Clarke has just come in, bringing with him, to call upon us"
+  }
+ ],
+ "p0389": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <sc>the end.</sc>",
+   "replace": "[[center]] THE END.",
+   "draft": "[[center]] <sc>the end.</sc>",
+   "verified": "[[center]] THE END.",
+   "context": "n our steps, think of starting “On Trek in the Transvaal.” ⏎  ⏎ [[center]] <sc>the end.</sc> ⏎ "
+  }
+ ],
+ "p0402": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "By <sc>Jules Gouffé</sc>; translated",
+   "replace": "By JULES GOUFFÉ; translated",
+   "draft": "By <sc>Jules Gouffé</sc>; translated",
+   "verified": "By JULES GOUFFÉ; translated",
+   "context": "i>s.</i> 6<i>d.</i> ⏎  ⏎ <i>Gouffé. The Royal Cookery Book.</i> By <sc>Jules Gouffé</sc>; translated and adapted for English use by <sc>Alphonse Gouffé</sc>, He"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "By <sc>Jules Gouffé</sc>, Chef",
+   "replace": "By JULES <sc>Gouffé</sc>, Chef",
+   "draft": "By <sc>Jules Gouffé</sc>,",
+   "verified": "By JULES <sc>Gouffé</sc>,",
+   "context": "/i> ⏎  ⏎ <i>Gouffé. Royal Book of Pastry and Confectionery.</i> By <sc>Jules Gouffé</sc>, Chef-de-Cuisine of the Paris Jockey Club. Royal 8vo, Illus- ⏎ "
+  }
+ ],
+ "p0404": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "d'état",
+   "replace": "d’etat",
+   "draft": "d'état",
+   "verified": "d’etat",
+   "context": "21<i>s.</i> ⏎  ⏎ This work, which is a history of the “The coup d'état,” was written at Brussels in December, 1851, January and Fe"
+  }
+ ],
+ "p0418": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "2<i>s.</i> 6<i>d</i>.\n",
+   "replace": "2<i>s.</i> 6<i>d</i>\n",
+   "draft": "i> 6<i>d</i>.\n",
+   "verified": "i> 6<i>d</i>\n",
+   "context": "</i> Paper, 1<i>s.</i> 6<i>d.</i>; cloth, 2<i>s.</i>; roan, 2<i>s.</i> 6<i>d</i>. ⏎  ⏎ ——— <i>New Testament.</i> Cloth, 2<i>s.</i>; gilt, 2<i>s.</"
+  }
+ ],
+ "p0422": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>International</i> Law;",
+   "replace": "<i>Introduction to the Study of International</i> Law;",
+   "draft": "<i>Internationa",
+   "verified": "<i>Introduction to the Study of Internationa",
+   "context": "7<i>s.</i> 6<i>d.</i> ⏎  ⏎ <i>Woolsey</i> (<i>C. D., LL.D.</i>) <i>International</i> Law; designed as an Aid in Teaching and in Historical Studies. R"
+  }
+ ]
+}
