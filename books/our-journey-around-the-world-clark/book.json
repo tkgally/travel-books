@@ -1,0 +1,208 @@
+{
+ "id": "our-journey-around-the-world-clark",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "Our Journey Around the World",
+ "subtitle": "An Illustrated Record of a Year’s Travel of Forty Thousand Miles through India, China, Japan, Australia, New Zealand, Egypt, Palestine, Greece, Turkey, Italy, France, Spain, Etc.",
+ "short_title": "Our Journey Around the World",
+ "authors": [
+  {
+   "name": "Francis E. Clark",
+   "sort": "Clark, Francis E."
+  },
+  {
+   "name": "Harriet E. Clark",
+   "sort": "Clark, Harriet E."
+  }
+ ],
+ "place": "Hartford, Conn.",
+ "publisher": "A. D. Worthington & Co.",
+ "year": 1895,
+ "edition_statement": "Edition of 1895 (copyright 1894)",
+ "collection": "jatsi",
+ "regions": [
+  "United States",
+  "Hawaii",
+  "Samoa",
+  "New Zealand",
+  "Australia",
+  "China",
+  "Japan",
+  "Sri Lanka",
+  "India",
+  "Egypt",
+  "Israel",
+  "Palestine",
+  "Lebanon",
+  "Turkey",
+  "Greece",
+  "Italy",
+  "France",
+  "Spain",
+  "United Kingdom",
+  "Ireland"
+ ],
+ "period": "1892–93",
+ "source": {
+  "ia_identifier": "ourjourneyaroun00clar",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   601,
+   602,
+   659
+  ]
+ },
+ "ornaments": [
+  "p0015-1",
+  "p0015-2",
+  "p0017-1",
+  "p0018-1",
+  "p0021-1",
+  "p0028-1",
+  "p0042-1",
+  "p0042-2",
+  "p0044-1",
+  "p0045-1",
+  "p0045-2",
+  "p0057-1",
+  "p0075-1",
+  "p0076-1",
+  "p0092-1",
+  "p0093-1",
+  "p0107-1",
+  "p0108-1",
+  "p0122-1",
+  "p0123-1",
+  "p0139-1",
+  "p0156-1",
+  "p0171-1",
+  "p0172-1",
+  "p0186-1",
+  "p0198-1",
+  "p0199-1",
+  "p0213-1",
+  "p0214-1",
+  "p0238-1",
+  "p0265-1",
+  "p0287-1",
+  "p0302-1",
+  "p0318-1",
+  "p0319-1",
+  "p0343-1",
+  "p0360-1",
+  "p0378-1",
+  "p0398-1",
+  "p0424-1",
+  "p0425-1",
+  "p0442-1",
+  "p0443-1",
+  "p0455-1",
+  "p0476-1",
+  "p0477-1",
+  "p0496-1",
+  "p0512-1",
+  "p0532-1",
+  "p0533-1",
+  "p0553-1",
+  "p0575-1",
+  "p0576-1",
+  "p0590-1",
+  "p0598-1",
+  "p0603-1",
+  "p0605-1",
+  "p0612-1",
+  "p0613-1",
+  "p0625-1",
+  "p0626-1",
+  "p0635-1",
+  "p0645-1",
+  "p0646-1",
+  "p0651-1"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0029",
+   "kind": "contents"
+  },
+  {
+   "at": "p0652",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The list of illustrations (with its head-piece), the printed contents, and the publisher’s advertisement at the end are in the JSON only.",
+ "summary": [
+  "Francis E. Clark, an American Congregational minister and the founder and president of the Society of Christian Endeavor, went round the world in 1892–93 with his wife Harriet and their son, a boy of thirteen, to attend Christian Endeavor conventions and visit mission stations. Their route ran from Boston by San Francisco, Honolulu, and Samoa to New Zealand and Australia, then to China, Japan, Ceylon, and India, and home by Egypt, Palestine, Turkey, Greece, Italy, Spain, France, and the British Isles. In the preface he says the book is “distinctly a book of travel”: it describes towns, homes, customs, missions, and the people they met, and says little of the meetings.",
+  "The last part, “Glimpses of Life in Far-off Lands,” is by Harriet E. Clark and tells of life at sea and of women and children in the countries they visited. The book has more than two hundred engravings, most of them from photographs."
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-06",
+  "pages": 24,
+  "words": 6618,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "our-journey-around-the-world-clark v1"
+ },
+ "notes_on_text": [
+  "The world map follows the itinerary, as in the book; in the scan it is grey, so the route, printed in red, shows as a grey line.",
+  "The last line of the caption of “The Famous Cedars of Lebanon” lies in the binding’s fold in the scan and was read from the tops of its letters.",
+  "The engraved headings of the Preface and the Itinerary are shown as pictures; the engraved heading of “Glimpses of Life in Far-off Lands” is given as text only.",
+  "The portrait of Harriet E. Clark, bound facing the first page of her part, is placed after her Introductory."
+ ],
+ "leaf_order": [
+  [
+   "p0603",
+   "p0600"
+  ]
+ ],
+ "keep_hyphens": [
+  "p0017",
+  "p0154",
+  "p0264",
+  "p0279",
+  "p0341",
+  "p0342",
+  "p0448",
+  "p0623"
+ ]
+}

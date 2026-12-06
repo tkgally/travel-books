@@ -335,6 +335,7 @@
 | Rough Notes of Journeys v2 | 2026-12-06 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as v1 | 1 error found by the weekly re-transcription audit of 2026-12-06, corrected |
 | Travels in the Sandwich and Society Islands v1 | 2026-12-06 | 456 (442 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, spot-read, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 32 parts) | 8 | 7 / 1 / 0 | 2 (p0177 “travelling”, p0215 “wherever”: a line-end hyphen) | 46.0 | 0 | PASS, 0 waived | re-transcription 0 / 24 / 5,681 (0 differences); spot-read: 8 run-ons after verse, 1 accent, 2 misprints | |
 | On Trek in the Transvaal v1 | 2026-12-06 | 428 (418 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, spot-read, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 30 parts) | 12 | 7 / 5 / 0 | 1 (p0066 bonâ) | 47.9 | 0 | PASS, 0 waived | re-transcription 6 / 24 / 4,945 (5 in the advertisements), fixed; 0 / 20 / 4,247 more | |
+| Our Journey Around the World v1 | 2026-12-06 | 660 (641 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, 4 crop subagents (217 pictures), spot checks, spot-read, tesseract items, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 59 parts) | 117 | 18 / 95 / 2 (most picture placement) | 3 (p0047 José, p0536 three dropped words, p0055 line-end join) | 72.3 | 0 | PASS, 0 waived | re-transcription 0 / 24 / 6,618 (4 differences, picture placement); spot-read: 10 run-ons after verse, 9 misprints | |
 
 ## Calibrations
 

@@ -3760,11 +3760,13 @@
    "checked": "2026-12-05",
    "from": "jatsi",
    "jatsi": 112,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "JATSI 112. Vetted 2026-12-05 (Opus subagent). Rule 1 met: Toronto (Robarts) scan, jp2, 500 ppi, 660 leaves, complete by the scandata offsets. Other IA scans: 1894 LoC ourjourneyaround00clar and UNC ourjourneyaround1894clar (400 ppi jp2); 1896 UNC ourjourneyaround1896clar; two Google scans; CIHM microfiche. Rule 2 met: not in pg_catalog.csv (whole file; Clark has only other books there); Online Books Page none; Wikisource none; web search of a mid-book sentence: nothing. Faded Page not searched. Rule 3 met: only print-on-demand (Arkose 2015, Hansebooks 2017, Legare Street, Creative Media Partners 2023) and CIHM microfiche (1980). Rule 4 met: first-person narrative of the 1892–93 journey; ch. XXXI is Christian Endeavor results. Re-checked 2026-12-06: Project Gutenberg search: nothing.",
    "note": "641 numbered pages. 31 chapters by F. E. Clark, then Harriet Clark's 'Glimpses of Life in Far Off Lands' (5 chapters, p. 592 on). About 200 engravings in the text (ornamental heads, initials and tailpieces among them). Plates: steel frontispiece of F. E. Clark with tissue; Johnston folding map facing p. 10 (Foldout in scandata: check it is opened); portrait of H. E. Clark facing p. 593. Japan around p. 180 and p. 603. Little or no Japanese script expected. Long.",
    "order": 324,
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "ia": "winterwandering00peasgoog",
