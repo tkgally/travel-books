@@ -1,0 +1,1991 @@
+{
+ "kind": "weekly",
+ "date": "2026-12-06",
+ "seed": "weekly 2026-12-06",
+ "seed_int": 77015688383528,
+ "readers": [
+  "opus",
+  "sonnet"
+ ],
+ "corpus_pages": 54078,
+ "corpus_words": 14024232,
+ "books": 184,
+ "not_cached": {
+  "here-and-there-among-the-alps-plunket": 148,
+  "summer-tour-in-finland-waineman": 2
+ },
+ "strata": {
+  "P1 (2026-11-19–) / black-white": {
+   "words": 576639,
+   "pages": 2252,
+   "sampled": 15
+  },
+  "P1 (2026-11-19–) / dark": {
+   "words": 1383995,
+   "pages": 5664,
+   "sampled": 23
+  },
+  "P1 (2026-11-19–) / grey": {
+   "words": 3134668,
+   "pages": 12184,
+   "sampled": 52
+  },
+  "P2 (2026-11-23–) / black-white": {
+   "words": 842824,
+   "pages": 3315,
+   "sampled": 15
+  },
+  "P2 (2026-11-23–) / dark": {
+   "words": 840609,
+   "pages": 3785,
+   "sampled": 15
+  },
+  "P2 (2026-11-23–) / grey": {
+   "words": 2683762,
+   "pages": 10682,
+   "sampled": 44
+  },
+  "P3 (2026-11-29–) / black-white": {
+   "words": 1022813,
+   "pages": 3237,
+   "sampled": 17
+  },
+  "P3 (2026-11-29–) / dark": {
+   "words": 1019295,
+   "pages": 3504,
+   "sampled": 17
+  },
+  "P3 (2026-11-29–) / grey": {
+   "words": 2519627,
+   "pages": 9455,
+   "sampled": 42
+  }
+ },
+ "periods": [
+  "2026-11-19",
+  "2026-11-23",
+  "2026-11-29"
+ ],
+ "pages": [
+  {
+   "book": "eastern-seas-bax",
+   "leaf": "p0189",
+   "words": 234,
+   "date": "2026-11-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "eastern-seas-bax",
+   "leaf": "p0257",
+   "words": 215,
+   "date": "2026-11-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "mongolia-siberia-sheepshanks",
+   "leaf": "p0024",
+   "words": 302,
+   "date": "2026-11-20",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "mongolia-siberia-sheepshanks",
+   "leaf": "p0038",
+   "words": 290,
+   "date": "2026-11-20",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "our-ride-through-asia-minor-scott-stevenson",
+   "leaf": "p0040",
+   "words": 293,
+   "date": "2026-11-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "our-ride-through-asia-minor-scott-stevenson",
+   "leaf": "p0179",
+   "words": 284,
+   "date": "2026-11-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "our-ride-through-asia-minor-scott-stevenson",
+   "leaf": "p0210",
+   "words": 284,
+   "date": "2026-11-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "our-ride-through-asia-minor-scott-stevenson",
+   "leaf": "p0297",
+   "words": 287,
+   "date": "2026-11-21",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "try-cracow-carpathians-hutchinson",
+   "leaf": "p0052",
+   "words": 244,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "try-cracow-carpathians-hutchinson",
+   "leaf": "p0111",
+   "words": 245,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "vacation-days-in-hawaii-and-japan-taylor",
+   "leaf": "p0106",
+   "words": 241,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "vacation-days-in-hawaii-and-japan-taylor",
+   "leaf": "p0230",
+   "words": 201,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "vacation-days-in-hawaii-and-japan-taylor",
+   "leaf": "p0336",
+   "words": 120,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "vacation-days-in-hawaii-and-japan-taylor",
+   "leaf": "p0344",
+   "words": 108,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "vacation-days-in-hawaii-and-japan-taylor",
+   "leaf": "p0366",
+   "words": 170,
+   "date": "2026-11-22",
+   "scan": "black-white",
+   "stratum": "P1 (2026-11-19–) / black-white"
+  },
+  {
+   "book": "argentine-plains-larden",
+   "leaf": "p0043",
+   "words": 239,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "argentine-plains-larden",
+   "leaf": "p0192",
+   "words": 142,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "artist-himalayas-mccormick",
+   "leaf": "p0028",
+   "words": 209,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "between-two-oceans-hardy",
+   "leaf": "p0092",
+   "words": 216,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "between-two-oceans-hardy",
+   "leaf": "p0169",
+   "words": 207,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "china-and-japan-voyage-thither-lawrence",
+   "leaf": "p0024",
+   "words": 290,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "eastern-shores-adriatic-strangford",
+   "leaf": "p0241",
+   "words": 224,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "journal-of-a-residence-nowrojee-merwanjee",
+   "leaf": "p0160",
+   "words": 254,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "journal-of-a-residence-nowrojee-merwanjee",
+   "leaf": "p0213",
+   "words": 260,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "journey-through-the-caucasus-mounsey",
+   "leaf": "p0206",
+   "words": 268,
+   "date": "2026-11-20",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "journey-through-the-caucasus-mounsey",
+   "leaf": "p0215",
+   "words": 274,
+   "date": "2026-11-20",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "journey-through-the-caucasus-mounsey",
+   "leaf": "p0330",
+   "words": 265,
+   "date": "2026-11-20",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "journey-through-the-caucasus-mounsey",
+   "leaf": "p0353",
+   "words": 229,
+   "date": "2026-11-20",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "land-of-the-north-wind-rae",
+   "leaf": "p0244",
+   "words": 113,
+   "date": "2026-11-20",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "path-of-the-conquistadores-bates",
+   "leaf": "p0380",
+   "words": 141,
+   "date": "2026-11-20",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "summer-in-prairie-land-sutherland",
+   "leaf": "p0204",
+   "words": 255,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "three-years-melbourne-aspinall",
+   "leaf": "p0212",
+   "words": 158,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "trip-to-mexico-becher",
+   "leaf": "p0033",
+   "words": 228,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "trip-to-mexico-becher",
+   "leaf": "p0041",
+   "words": 248,
+   "date": "2026-11-21",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "western-wanderings-boddam-whetham",
+   "leaf": "p0394",
+   "words": 240,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "woman-alone-in-the-heart-of-japan-fisher",
+   "leaf": "p0207",
+   "words": 180,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "woman-alone-in-the-heart-of-japan-fisher",
+   "leaf": "p0295",
+   "words": 189,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "woman-alone-in-the-heart-of-japan-fisher",
+   "leaf": "p0356",
+   "words": 209,
+   "date": "2026-11-22",
+   "scan": "dark",
+   "stratum": "P1 (2026-11-19–) / dark"
+  },
+  {
+   "book": "aloha-chaney",
+   "leaf": "p0320",
+   "words": 256,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "around-the-world-through-japan-del-mar",
+   "leaf": "p0258",
+   "words": 382,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "autumn-tour-in-western-persia-durand",
+   "leaf": "p0203",
+   "words": 148,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "autumn-tour-in-western-persia-durand",
+   "leaf": "p0229",
+   "words": 144,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "autumn-tour-in-western-persia-durand",
+   "leaf": "p0278",
+   "words": 214,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "brown-men-women-reeves",
+   "leaf": "p0119",
+   "words": 435,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "brown-men-women-reeves",
+   "leaf": "p0148",
+   "words": 482,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "brown-men-women-reeves",
+   "leaf": "p0241",
+   "words": 491,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "by-fell-and-fjord-oswald",
+   "leaf": "p0022",
+   "words": 256,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "cordillera-pampa-strain",
+   "leaf": "p0106",
+   "words": 347,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "cordillera-pampa-strain",
+   "leaf": "p0217",
+   "words": 368,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "corona-and-coronet-todd",
+   "leaf": "p0227",
+   "words": 212,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "corona-and-coronet-todd",
+   "leaf": "p0364",
+   "words": 207,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "corona-and-coronet-todd",
+   "leaf": "p0457",
+   "words": 233,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "danubian-principalities-obrien",
+   "leaf": "p0048",
+   "words": 119,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "danubian-principalities-obrien",
+   "leaf": "p0157",
+   "words": 135,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "danubian-principalities-obrien",
+   "leaf": "p0167",
+   "words": 161,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "diary-in-europe-rajah-of-kolhapoor",
+   "leaf": "p0118",
+   "words": 258,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "embassy-to-china-staunton",
+   "leaf": "p1168",
+   "words": 235,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "embassy-to-china-staunton",
+   "leaf": "p2372",
+   "words": 242,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "flying-leaves-pfeiffer",
+   "leaf": "p0032",
+   "words": 288,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "flying-leaves-pfeiffer",
+   "leaf": "p0084",
+   "words": 293,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "flying-leaves-pfeiffer",
+   "leaf": "p0141",
+   "words": 284,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "flying-leaves-pfeiffer",
+   "leaf": "p0312",
+   "words": 116,
+   "date": "2026-11-19",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "gentle-jehu-in-japan-mclean",
+   "leaf": "p0162",
+   "words": 229,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "golden-dagon-palmer",
+   "leaf": "p0256",
+   "words": 180,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "impressions-of-a-first-tour-round-the-world-kothari",
+   "leaf": "p0144",
+   "words": 226,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "jottings-of-travel-in-china-and-japan-stern",
+   "leaf": "p0015",
+   "words": 117,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "jottings-of-travel-in-china-and-japan-stern",
+   "leaf": "p0147",
+   "words": 165,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "journeys-among-the-gentle-japs-thomas",
+   "leaf": "p0056",
+   "words": 237,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "journeys-among-the-gentle-japs-thomas",
+   "leaf": "p0092",
+   "words": 224,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "land-of-mosques-greville-nugent",
+   "leaf": "p0134",
+   "words": 227,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "letters-from-the-far-east-floyd-jones",
+   "leaf": "p0165",
+   "words": 179,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "nile-without-dragoman-eden",
+   "leaf": "p0246",
+   "words": 109,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "on-short-leave-to-japan-younghusband",
+   "leaf": "p0143",
+   "words": 141,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "on-short-leave-to-japan-younghusband",
+   "leaf": "p0236",
+   "words": 189,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "on-short-leave-to-japan-younghusband",
+   "leaf": "p0256",
+   "words": 186,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "panama-in-1855-tomes",
+   "leaf": "p0031",
+   "words": 218,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "present-day-japan-davidson",
+   "leaf": "p0017",
+   "words": 101,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "present-day-japan-davidson",
+   "leaf": "p0041",
+   "words": 400,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "present-day-japan-davidson",
+   "leaf": "p0176",
+   "words": 203,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "scouting-for-stanley-stevens",
+   "leaf": "p0035",
+   "words": 254,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "scouting-for-stanley-stevens",
+   "leaf": "p0071",
+   "words": 269,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "snioland-iceland-watts",
+   "leaf": "p0017",
+   "words": 157,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "summer-greetings-from-japan-sheldon",
+   "leaf": "p0034",
+   "words": 315,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "through-atolls-islands-moss",
+   "leaf": "p0091",
+   "words": 200,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "through-atolls-islands-moss",
+   "leaf": "p0352",
+   "words": 184,
+   "date": "2026-11-22",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "trans-caspia-shoemaker",
+   "leaf": "p0139",
+   "words": 179,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "twelve-years-in-canterbury-thomson",
+   "leaf": "p0062",
+   "words": 370,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "twelve-years-in-canterbury-thomson",
+   "leaf": "p0094",
+   "words": 256,
+   "date": "2026-11-21",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "via-rhodesia-mansfield",
+   "leaf": "p0097",
+   "words": 242,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "west-africa-to-palestine-blyden",
+   "leaf": "p0183",
+   "words": 200,
+   "date": "2026-11-20",
+   "scan": "grey",
+   "stratum": "P1 (2026-11-19–) / grey"
+  },
+  {
+   "book": "across-central-america-boddam-whetham",
+   "leaf": "p0125",
+   "words": 278,
+   "date": "2026-11-28",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "across-central-america-boddam-whetham",
+   "leaf": "p0167",
+   "words": 271,
+   "date": "2026-11-28",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "british-officer-balkans-henderson",
+   "leaf": "p0170",
+   "words": 346,
+   "date": "2026-11-23",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "british-officer-balkans-henderson",
+   "leaf": "p0255",
+   "words": 378,
+   "date": "2026-11-23",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "east-by-west-lucy",
+   "leaf": "p1096",
+   "words": 232,
+   "date": "2026-11-28",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "east-by-west-lucy",
+   "leaf": "p1286",
+   "words": 231,
+   "date": "2026-11-28",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "east-by-west-lucy",
+   "leaf": "p2034",
+   "words": 218,
+   "date": "2026-11-28",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "east-by-west-lucy",
+   "leaf": "p2280",
+   "words": 213,
+   "date": "2026-11-28",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "europe-to-paraguay-matto-grosso-mulhall",
+   "leaf": "p0082",
+   "words": 307,
+   "date": "2026-11-23",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "notes-on-the-late-expedition-whittingham",
+   "leaf": "p0190",
+   "words": 194,
+   "date": "2026-11-27",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "sportswoman-in-india-savory",
+   "leaf": "p0048",
+   "words": 283,
+   "date": "2026-11-27",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "sportswoman-in-india-savory",
+   "leaf": "p0167",
+   "words": 276,
+   "date": "2026-11-27",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "sunny-lands-and-seas-wilkinson",
+   "leaf": "p0108",
+   "words": 285,
+   "date": "2026-11-26",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "wanderings-and-wonderings-aubertin",
+   "leaf": "p0449",
+   "words": 233,
+   "date": "2026-11-23",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "wanderings-and-wonderings-aubertin",
+   "leaf": "p0531",
+   "words": 324,
+   "date": "2026-11-23",
+   "scan": "black-white",
+   "stratum": "P2 (2026-11-23–) / black-white"
+  },
+  {
+   "book": "accursed-land-colvile",
+   "leaf": "p0036",
+   "words": 185,
+   "date": "2026-11-26",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "american-missionary-in-japan-gordon",
+   "leaf": "p0074",
+   "words": 197,
+   "date": "2026-11-26",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "american-missionary-in-japan-gordon",
+   "leaf": "p0191",
+   "words": 192,
+   "date": "2026-11-26",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "five-months-labrador-tucker",
+   "leaf": "p0049",
+   "words": 184,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "five-months-labrador-tucker",
+   "leaf": "p0078",
+   "words": 195,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "five-months-labrador-tucker",
+   "leaf": "p0106",
+   "words": 213,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "life-and-adventure-in-japan-clark",
+   "leaf": "p0109",
+   "words": 250,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "mountain-prairie-gordon",
+   "leaf": "p0201",
+   "words": 274,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "summer-tour-in-finland-waineman",
+   "leaf": "p0116",
+   "words": 267,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "unprotected-females-in-sicily-lowe",
+   "leaf": "p0254",
+   "words": 139,
+   "date": "2026-11-26",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "wilds-of-ecuador-simson",
+   "leaf": "p0160",
+   "words": 269,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "wilds-of-ecuador-simson",
+   "leaf": "p0243",
+   "words": 255,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "wilds-of-ecuador-simson",
+   "leaf": "p0313",
+   "words": 327,
+   "date": "2026-11-27",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "year-on-irrawaddy-pb",
+   "leaf": "p0143",
+   "words": 159,
+   "date": "2026-11-28",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "year-on-irrawaddy-pb",
+   "leaf": "p0267",
+   "words": 178,
+   "date": "2026-11-28",
+   "scan": "dark",
+   "stratum": "P2 (2026-11-23–) / dark"
+  },
+  {
+   "book": "across-persia-crawshay-williams",
+   "leaf": "p0060",
+   "words": 329,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "across-persia-crawshay-williams",
+   "leaf": "p0072",
+   "words": 344,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "across-persia-crawshay-williams",
+   "leaf": "p0213",
+   "words": 330,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "across-persia-crawshay-williams",
+   "leaf": "p0312",
+   "words": 320,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "echoes-from-japan-mclean",
+   "leaf": "p0233",
+   "words": 345,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "fair-lusitania-jackson",
+   "leaf": "p0012",
+   "words": 241,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "fair-lusitania-jackson",
+   "leaf": "p0062",
+   "words": 279,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "fair-lusitania-jackson",
+   "leaf": "p0173",
+   "words": 212,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "fair-lusitania-jackson",
+   "leaf": "p0215",
+   "words": 273,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "fair-lusitania-jackson",
+   "leaf": "p0348",
+   "words": 306,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "fair-lusitania-jackson",
+   "leaf": "p0443",
+   "words": 274,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "from-japan-to-jerusalem-ingham",
+   "leaf": "p0170",
+   "words": 418,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "frosty-caucasus-grove",
+   "leaf": "p0363",
+   "words": 261,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "girl-in-the-karpathians-dowie",
+   "leaf": "p0020",
+   "words": 214,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "impressions-journey-round-world-peters",
+   "leaf": "p0380",
+   "words": 149,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "in-savage-africa-glave",
+   "leaf": "p0037",
+   "words": 275,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "in-savage-africa-glave",
+   "leaf": "p0198",
+   "words": 267,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "japan-as-we-saw-it-gardiner",
+   "leaf": "p0133",
+   "words": 354,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "land-of-the-muskeg-somerset",
+   "leaf": "p0206",
+   "words": 191,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "masked-tawareks-harding-king",
+   "leaf": "p0072",
+   "words": 262,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "masked-tawareks-harding-king",
+   "leaf": "p0308",
+   "words": 262,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "my-last-cruise-habersham",
+   "leaf": "p0333",
+   "words": 288,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "my-last-cruise-habersham",
+   "leaf": "p0350",
+   "words": 279,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "norway-nights-davis",
+   "leaf": "p0022",
+   "words": 159,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "norway-nights-davis",
+   "leaf": "p0141",
+   "words": 154,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "our-journey-to-japan-schiff",
+   "leaf": "p0092",
+   "words": 231,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "our-journey-to-japan-schiff",
+   "leaf": "p0152",
+   "words": 220,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "our-journey-to-japan-schiff",
+   "leaf": "p0183",
+   "words": 211,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "our-neighbourhood-purcell",
+   "leaf": "p0134",
+   "words": 133,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "padre-in-partibus-reith",
+   "leaf": "p0144",
+   "words": 355,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "para-scenes-adventures-amazon-warren",
+   "leaf": "p0244",
+   "words": 201,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "picnic-party-wildest-africa-bulpett",
+   "leaf": "p0271",
+   "words": 217,
+   "date": "2026-11-26",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "round-black-mans-garden-colvile",
+   "leaf": "p0049",
+   "words": 242,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "sunny-australia-marshall",
+   "leaf": "p0284",
+   "words": 161,
+   "date": "2026-11-23",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "syria-from-the-saddle-terhune",
+   "leaf": "p0059",
+   "words": 278,
+   "date": "2026-11-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "syria-from-the-saddle-terhune",
+   "leaf": "p0236",
+   "words": 301,
+   "date": "2026-11-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "syria-from-the-saddle-terhune",
+   "leaf": "p0300",
+   "words": 316,
+   "date": "2026-11-25",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "ten-thousand-miles-townshend",
+   "leaf": "p0114",
+   "words": 184,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "ten-thousand-miles-townshend",
+   "leaf": "p0124",
+   "words": 199,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "ten-thousand-miles-townshend",
+   "leaf": "p0226",
+   "words": 152,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "ten-thousand-miles-townshend",
+   "leaf": "p0279",
+   "words": 202,
+   "date": "2026-11-27",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "through-luzon-wilcox",
+   "leaf": "p0184",
+   "words": 221,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "through-luzon-wilcox",
+   "leaf": "p0201",
+   "words": 216,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "tour-through-atlantic-steele",
+   "leaf": "p0064",
+   "words": 149,
+   "date": "2026-11-28",
+   "scan": "grey",
+   "stratum": "P2 (2026-11-23–) / grey"
+  },
+  {
+   "book": "japan-in-yezo-blakiston",
+   "leaf": "p0082",
+   "words": 1173,
+   "date": "2026-12-03",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "japan-to-granada-chapin",
+   "leaf": "p0097",
+   "words": 273,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "journal-ladys-travels-bridges",
+   "leaf": "p0060",
+   "words": 287,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "journal-ladys-travels-bridges",
+   "leaf": "p0152",
+   "words": 275,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "journal-ladys-travels-bridges",
+   "leaf": "p0197",
+   "words": 299,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "journal-ladys-travels-bridges",
+   "leaf": "p0288",
+   "words": 279,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "journal-ladys-travels-bridges",
+   "leaf": "p0347",
+   "words": 289,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "meeting-the-sun-simpson",
+   "leaf": "p0535",
+   "words": 268,
+   "date": "2026-11-30",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "persia-during-famine-brittlebank",
+   "leaf": "p0027",
+   "words": 209,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "persia-during-famine-brittlebank",
+   "leaf": "p0086",
+   "words": 212,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "persia-during-famine-brittlebank",
+   "leaf": "p0200",
+   "words": 230,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "persia-during-famine-brittlebank",
+   "leaf": "p0205",
+   "words": 204,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "round-world-1870-carlisle",
+   "leaf": "p0241",
+   "words": 352,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "ten-weeks-japan-smith",
+   "leaf": "p0242",
+   "words": 255,
+   "date": "2026-12-04",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "to-the-golden-east-holliday",
+   "leaf": "p0300",
+   "words": 265,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "to-the-golden-east-holliday",
+   "leaf": "p0323",
+   "words": 231,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "to-the-golden-east-holliday",
+   "leaf": "p0382",
+   "words": 218,
+   "date": "2026-11-29",
+   "scan": "black-white",
+   "stratum": "P3 (2026-11-29–) / black-white"
+  },
+  {
+   "book": "along-the-andes-petrocokino",
+   "leaf": "p0174",
+   "words": 347,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "burden-of-balkans-durham",
+   "leaf": "p0243",
+   "words": 306,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "footpath-highway-moran",
+   "leaf": "p0397",
+   "words": 238,
+   "date": "2026-11-30",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "life-in-japan-gardner",
+   "leaf": "p0092",
+   "words": 332,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "life-in-japan-gardner",
+   "leaf": "p0095",
+   "words": 360,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "life-in-japan-gardner",
+   "leaf": "p0130",
+   "words": 226,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "lotos-time-japan-finck",
+   "leaf": "p0128",
+   "words": 299,
+   "date": "2026-11-30",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "lotos-time-japan-finck",
+   "leaf": "p0176",
+   "words": 321,
+   "date": "2026-11-30",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "our-home-in-cyprus-scott-stevenson",
+   "leaf": "p0014",
+   "words": 306,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "our-home-in-cyprus-scott-stevenson",
+   "leaf": "p0078",
+   "words": 280,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "our-home-in-cyprus-scott-stevenson",
+   "leaf": "p0093",
+   "words": 266,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "our-home-in-cyprus-scott-stevenson",
+   "leaf": "p0097",
+   "words": 282,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "through-abyssinia-smith",
+   "leaf": "p0139",
+   "words": 214,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "through-abyssinia-smith",
+   "leaf": "p0162",
+   "words": 201,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "through-abyssinia-smith",
+   "leaf": "p0248",
+   "words": 172,
+   "date": "2026-11-29",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "two-years-three-continents-condit",
+   "leaf": "p0273",
+   "words": 359,
+   "date": "2026-12-03",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "two-years-three-continents-condit",
+   "leaf": "p0490",
+   "words": 357,
+   "date": "2026-12-03",
+   "scan": "dark",
+   "stratum": "P3 (2026-11-29–) / dark"
+  },
+  {
+   "book": "antipodes-round-world-frere",
+   "leaf": "p0328",
+   "words": 186,
+   "date": "2026-12-05",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "circuit-of-globe-mclean",
+   "leaf": "p0193",
+   "words": 497,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "collectors-rambles-denton",
+   "leaf": "p0277",
+   "words": 279,
+   "date": "2026-12-02",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "family-tour-round-the-coasts-dunbar",
+   "leaf": "p0131",
+   "words": 213,
+   "date": "2026-12-04",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "family-tour-round-the-coasts-dunbar",
+   "leaf": "p0162",
+   "words": 213,
+   "date": "2026-12-04",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "family-tour-round-the-coasts-dunbar",
+   "leaf": "p0188",
+   "words": 201,
+   "date": "2026-12-04",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "flight-for-life-roberts",
+   "leaf": "p0241",
+   "words": 221,
+   "date": "2026-12-02",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "girls-winter-in-india-carpenter",
+   "leaf": "p0245",
+   "words": 238,
+   "date": "2026-12-03",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "jungle-trails-whitney",
+   "leaf": "p0213",
+   "words": 230,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "letters-from-the-west-indies-lloyd",
+   "leaf": "p0086",
+   "words": 243,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "letters-from-the-west-indies-lloyd",
+   "leaf": "p0115",
+   "words": 270,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "letters-from-the-west-indies-lloyd",
+   "leaf": "p0234",
+   "words": 267,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "notes-on-colombia-bache",
+   "leaf": "p0234",
+   "words": 268,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "polar-gleams-peel",
+   "leaf": "p0112",
+   "words": 168,
+   "date": "2026-12-02",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "polar-gleams-peel",
+   "leaf": "p0177",
+   "words": 187,
+   "date": "2026-12-02",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "polar-gleams-peel",
+   "leaf": "p0192",
+   "words": 163,
+   "date": "2026-12-02",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rambles-in-ceylon-de-butts",
+   "leaf": "p0036",
+   "words": 161,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rambles-in-ceylon-de-butts",
+   "leaf": "p0085",
+   "words": 168,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rambles-in-ceylon-de-butts",
+   "leaf": "p0164",
+   "words": 158,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rambles-in-ceylon-de-butts",
+   "leaf": "p0195",
+   "words": 157,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rambles-in-ceylon-de-butts",
+   "leaf": "p0206",
+   "words": 124,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "ride-through-western-asia-bigham",
+   "leaf": "p0192",
+   "words": 249,
+   "date": "2026-12-04",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "ride-through-western-asia-bigham",
+   "leaf": "p0194",
+   "words": 253,
+   "date": "2026-12-04",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "ride-through-western-asia-bigham",
+   "leaf": "p0377",
+   "words": 292,
+   "date": "2026-12-04",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rough-notes-journeys-anonymous",
+   "leaf": "p0094",
+   "words": 414,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rough-notes-journeys-anonymous",
+   "leaf": "p0258",
+   "words": 429,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rough-notes-journeys-anonymous",
+   "leaf": "p0361",
+   "words": 419,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "rough-notes-journeys-anonymous",
+   "leaf": "p0504",
+   "words": 409,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "saranac-to-marquesas-stevenson",
+   "leaf": "p0103",
+   "words": 183,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "saranac-to-marquesas-stevenson",
+   "leaf": "p0285",
+   "words": 206,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "saranac-to-marquesas-stevenson",
+   "leaf": "p0340",
+   "words": 420,
+   "date": "2026-11-30",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "southern-world-young",
+   "leaf": "p0145",
+   "words": 378,
+   "date": "2026-12-03",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "spring-tour-in-portugal-smith",
+   "leaf": "p0093",
+   "words": 343,
+   "date": "2026-12-05",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "sunrise-kingdom-carrothers",
+   "leaf": "p0113",
+   "words": 225,
+   "date": "2026-12-05",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "sunrise-kingdom-carrothers",
+   "leaf": "p0180",
+   "words": 229,
+   "date": "2026-12-05",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "sunrise-kingdom-carrothers",
+   "leaf": "p0448",
+   "words": 197,
+   "date": "2026-12-05",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "through-fanteeland-boyle",
+   "leaf": "p0268",
+   "words": 266,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "tramps-round-mountains-of-moon-johnson",
+   "leaf": "p0167",
+   "words": 309,
+   "date": "2026-12-03",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "tramps-round-mountains-of-moon-johnson",
+   "leaf": "p0209",
+   "words": 316,
+   "date": "2026-12-03",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "untrodden-paths-roumania-walker",
+   "leaf": "p0063",
+   "words": 176,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "untrodden-paths-roumania-walker",
+   "leaf": "p0137",
+   "words": 118,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  },
+  {
+   "book": "untrodden-paths-roumania-walker",
+   "leaf": "p0152",
+   "words": 149,
+   "date": "2026-11-29",
+   "scan": "grey",
+   "stratum": "P3 (2026-11-29–) / grey"
+  }
+ ]
+}
