@@ -52,7 +52,8 @@ python3 $R/tools/quality_audit.py report $RUN --final
   the readings labelled A/B(/C) in a shuffled order (which is the text's is not told). A spot where it picks the text's
   reading with high or medium certainty is the re-reading's error. **Every other spot is confirmed on the scan.**
 - **Confirming** (`todo.tsv`: the readings, the decision, the image and a crop made by `crop_spot.py`): Opus subagents,
-  about 25 spots each, look at each crop (and the page where the crop missed) and return spot, verdict (`text` = the
+  about 25 spots each (all the spots of one page in the same batch: in the first run two subagents given halves of one
+  page disagreed on whether its figures were italic), look at each crop (and the page where the crop missed) and return spot, verdict (`text` = the
   published text is wrong, `reread`, `ambiguous` = the print cannot settle it), the printed reading for `text`, and the
   kind. The session records each with `quality_audit.py confirm RUN SPOT VERDICT --printed … --kind … --by subagent`,
   and itself looks at every `text` verdict that would change a proper name, a foreign word or an accent, at every
@@ -79,6 +80,12 @@ total. **Sonnet joins the weekly run** (`config.json` `readers`) if it finds a f
 on its own (the second reader's `only_second` over all errors found), or if the estimate says one reader misses more
 than a quarter of the errors; otherwise the weekly run stays with Opus alone. The session writes the decision and the
 numbers here.
+
+**Decision, 2026-12-06 (first run):** Sonnet found 6 of the 20 confirmed errors, all also found by Opus (`only_second` 0);
+the Chapman estimate is 20.0, so one reader (Opus) missed none that two found. `config.json` `readers` stays `["opus"]`.
+Real figures: Opus reading $24.96 (240 pages, 375 s with 6 workers), Sonnet $12.31 (279 s), decisions $3.78; the
+confirming of 112 spots by five Opus subagents took about 2 minutes, and the session's own looks (the doubts, the
+accent, a disagreement between two subagents on one page) about 15 minutes.
 
 ## Known gaps
 
@@ -117,3 +124,4 @@ in every session's final message until Tom answers**; his answer goes in `prefer
 
 | Run | Pages (books) | Words | Readers | Spots | Errors of the text | Rate per 1,000 words (95%) | Kinds | Cost $ | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 | 240 (126) | 59,924 | Opus, Sonnet | 228 (116 settled by the blind decision, 112 on crops by five Opus subagents; 1 ambiguous) | 20 | 0.31 (0.04–0.76) | italics 18 (figures put inside the italics of “8vo”, “27th”), punctuation 1, diacritics 1 | 41.0 (Opus reading 24.96, Sonnet 12.31, decisions 3.78) | 13 of the 20 on one page, a publisher's catalogue at the end of *Wanderings and Wonderings* (Aubertin, p0531: 8 upright in “8vo”); without it 7 errors, about 0.12. Italic figures added to `_rules.md`. Sonnet found no error alone: the weekly run stays with Opus. Readings took 6 minutes; the whole run about 1 hour |
