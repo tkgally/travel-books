@@ -89,10 +89,10 @@ accent, a disagreement between two subagents on one page) about 15 minutes.
 
 ## Known gaps
 
-- **Pages without a cached image are not sampled** (`sample.json` `not_cached` counts them). Found 2026-12-06: the Drive
-  cache of *Here and There among the Alps* (Plunket) holds 58 of its 212 leaves (p0000–p0057), and that of *A Summer
-  Tour in Finland* lacks its three leaves from a second scan (p0037a, p0037b, p0122a). Completing a cache means asking
-  IA again for those leaves (CLAUDE.md asks for one download): a question for Tom, put in `preferences.md`.
+- **Pages without a cached image are not sampled** (`sample.json` `not_cached` counts them). The two caches found incomplete on
+  2026-12-06 (*Here and There among the Alps*: 58 of 216 leaves; *A Summer Tour in Finland*: its three leaves from a second
+  scan) were completed the same day with Tom's leave (`preferences.md`): every published page is now cached. A new gap is a
+  question for Tom.
 
 ## Confirmed errors: applying them (later sessions)
 

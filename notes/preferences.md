@@ -467,13 +467,14 @@ quality measure, with **sampled re-transcription** of published pages:
 - **After three or four weeks**, Claude gives Tom an assessment of the new workflow and a recommendation (keep, modify,
   …), and **repeats that message in every end-of-session report until Tom responds** (he does not see them all).
 
-## Questions for Tom
+## 2026-12-06 (answer on the incomplete Drive caches)
 
-- **Incomplete Drive caches** (2026-12-06, found while setting up the weekly quality audit). The cache of *Here and There
-  among the Alps* holds only 58 of its 212 leaves, and that of *A Summer Tour in Finland* lacks the three leaves taken from
-  a second scan. The weekly audit cannot sample those pages. May a session fetch the missing leaves from the Internet
-  Archive once more to complete the caches? Assumed for now: no; the pages are left out of the sample and the count is
-  recorded.
+Tom: “Yes, a session may fetch the missing leaves for two incomplete Drive caches. Please record that decision and do
+those fetches now in this session.” The missing leaves of *Here and There among the Alps* (Plunket) and *A Summer Tour
+in Finland* (Waineman) are fetched from IA once more and added to their Drive caches, an exception to “ask IA for a
+book's files once” for these two books.
+
+## Questions for Tom
 
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
   the place and date of each new entry within a letter in the margin (“Poona, Friday, 8th Dec.”, about 30 of them). By the standing rule (from
