@@ -1,0 +1,5 @@
+{"find": "were not.”\n", "replace": "were not.”\n"}
+
+Correction: the draft has no closing quotation mark after "were not." The page shows one, so the correction should be:
+
+{"find": "were not.\"", "replace": "were not.”"}
