@@ -27,11 +27,11 @@ places where books actually go wrong. Rules: `CLAUDE.md`. Text decisions: `notes
 Opus draft → `normalize.py` → Sonnet corrections → `normalize.py` → `review.py` → `judge.py` → scan checks.
 Never Fable. Commit after each run. While runs go, do the page map, crops and metadata.
 Draft pages refused by the output filter: `tools/ocr_fallback.py` straight after the draft run; never retry
-them and never type them yourself (it ends the session). Name them in the log and audit them.
+them and never type them yourself (it ends the session). Name them in the log and proofread them against the scan (workflow §2).
 
 ## Where these books go wrong (check each)
 
-- **Proper names and foreign words**: models write the familiar form. Any judge spot or audit candidate on a
+- **Proper names and foreign words**: models write the familiar form. Any judge spot or re-transcription spot on a
   name gets a crop.
 - **Italics**: transcribe them as printed, always. The renderers turn long italic passages roman in the built versions (`notes/style.md` §Editions); never remove italics from page files for that reason.
 - **Old spellings** (`shew`, `chuse`, `to-day`, `connexion`, `Hindoo`): must survive; a change towards the
@@ -59,13 +59,13 @@ is in it, what a reader should know. No praise. Serial commas (“A, B, and C”
 
 ## Verify and publish
 
-`preflight.py` PASS → browser look at the built pages → `audit_sample.py`, every candidate on a crop, record
-in `book.json` → `publish.py` → log, metrics → tests, commit, PR, merge → open the live page.
+`preflight.py` PASS → browser look at the built pages → the re-transcription check (`quality_audit.py`, workflow §7:
+start its `read` early, in the background), every spot confirmed on a crop, every error fixed, record in `book.json` → `publish.py` → log, metrics → tests, commit, PR, merge → open the live page.
 A preflight item that is the check's mistake, not the book's: `notes/workflow.md` §"When a check is wrong"
 (waive one item; for a kind of book, leave the book ready, fix the check with a test, and the next session
 publishes). Three failed attempts at a cause in the book: the book waits.
 
 ## New version of a published book
 
-Edit `books/<slug>/pages/`; bump `version`, `date`, `history`; preflight; audit record; `publish.py`; errata
+Edit `books/<slug>/pages/`; bump `version`, `date`, `history`; preflight; audit record (copied with a `note` unless the text was transcribed again); `publish.py`; errata
 follow-through (`notes/errata.md`).

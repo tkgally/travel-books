@@ -29,6 +29,11 @@ written down. This file says how to pick the work, when to stop and how to leave
 This list is gone through again each time a piece of work is finished (§3): after a book is published, the
 next piece is whatever now comes first here.
 
+0. **The weekly quality audit** (Tom, 2026-12-06): if `ledger.py` says **QUALITY AUDIT DUE** or **QUALITY AUDIT IN
+   PROGRESS**, this session is a **proofreading-only session**: it does the weekly re-transcription audit
+   (`notes/quality.md`) and nothing else from this list — no new book, no stage of a book in progress, no vetting
+   of candidates, no errata. It checkpoints after every step (the run directory is committed and pushed), and closes
+   as §5 says when the audit is finished or the budget (§3) is used; the next session continues an unfinished run.
 1. **A book `in progress`** (`wip/<slug>/`): resume it from the "Status" section of its `log.md`. A book
    that is ready to publish comes first; then the one furthest along.
 2. **Open errata** that can be fixed without Tom (`notes/errata.md`): fix, republish that book as a new
@@ -36,6 +41,9 @@ next piece is whatever now comes first here.
    **Title pages** (from Tom's change of 2026-11-22): all retyped line by line as printed (done 2026-11-22).
    **Title pages typed line by line:** read the other 32 title pages in the build once against their scans when a session has the
    leaf at hand for another reason; they were typed line by line but were never looked at as pages of the editions.
+   **Confirmed errors from the weekly audit** (`data/quality/errors.json`, `ledger.py` counts them): applied book by
+   book as new versions, as `notes/quality.md` §"Confirmed errors" says; like errata, they can share a session with
+   other work.
 3. **A `waiting` book** whose question Tom has answered (`notes/preferences.md`, the queue row, the book log).
    A book Tom set aside to "try again in the future" (`waiting_for` in its queue row) is taken up again once
    at least two other books have been published since (assumed), or sooner if he says so.
@@ -57,7 +65,7 @@ next piece is whatever now comes first here.
    changed a check the book had failed (CLAUDE.md).
 
 The stages of a book: (a) get the scan, check it, map it, cache it in Drive, start the drafts; (b) corrections
-pass, review, judge, structure, illustrations; (c) build, preflight, audit, publish. A book of ordinary length
+pass, review, judge, structure, illustrations; (c) build, preflight, re-transcription check, publish. A book of ordinary length
 is normally begun and published in the same session; a long one, or one begun late in a session, is left at a
 checkpoint for the next.
 
@@ -75,11 +83,11 @@ every finished piece of work and every checkpoint**, and write its line in the b
 | over **65%**, or summarized at any time | finish the step in hand, checkpoint, and close the session (§5) |
 
 - The figures were 40% and 60% until 2026-11-22, when Tom asked for 50% or 60% if accuracy is in no danger. They
-  are safe because the reading that decides accuracy (drafts, corrections, judge, audit, spot-reads) is done by
+  are safe because the reading that decides accuracy (drafts, corrections, judge, re-transcription checks, spot-reads) is done by
   headless calls and subagents that start empty, not in this conversation. What a full conversation risks is the
   session's own judgement late on (structure, contents, the checks of candidates on crops): so above 50% do not
   skip or shorten a step of `workflow.md`, and the reviews compare the books begun above 40% with the earlier ones
-  (`notes/improvement.md`); if their audits or errata are worse, go back to 40%.
+  (`notes/improvement.md`); if their re-transcription checks or errata are worse, go back to 40%.
 - **At least one piece of work is done in every session**, whatever the meter says at the start.
 - **No meter** (it finds no transcript): at most two books published or one long book advanced, then close.
 - **After a summary** the earlier conversation is gone from view: read this file's §4 and §5 and the book's log
@@ -92,7 +100,7 @@ every finished piece of work and every checkpoint**, and write its line in the b
   - output goes to files: run long commands with `> $S/x.log 2>&1` and read the last lines or `grep` it; never
     print whole page files, model logs or `preflight.txt` (it lists what failed in its first lines);
   - page images, crops and screenshots cost the most. Looking at them in batches is work for Opus subagents
-    (judge spots against crops, audit candidates, the rendered look, illustration crops): they return a short
+    (judge spots against crops, spots of the re-transcription checks, the rendered look, illustration crops): they return a short
     table (page, what is printed, verdict), and the session itself looks only at the items they doubt, at any
     reading that would change the text against the judge, and at a sample of the rest (a few per batch);
   - vetting candidates and other searching: subagents, three at a time (`select-book` step 6);
@@ -103,7 +111,7 @@ every finished piece of work and every checkpoint**, and write its line in the b
 
 ## 4. While working
 
-- **Models:** Opus for drafts, judging and the audit; Sonnet for the corrections pass; never Fable, whatever
+- **Models:** Opus for drafts, judging and the re-transcription checks (Sonnet as a second re-reader when `notes/quality.md` says so); Sonnet for the corrections pass; never Fable, whatever
   model this session itself runs on. Subagents may do well-bounded jobs (vetting a candidate, cropping a batch
   of illustrations, checking a list of judge spots against crops); give them the rules they need, and check
   what they return.
@@ -116,7 +124,7 @@ every finished piece of work and every checkpoint**, and write its line in the b
   doubt), set the book to `waiting` with the question and take other work.
 - **A page the output filter refuses** ("Output blocked by content filtering policy"): no retries, rephrasing
   or chunking, and the session never types the page itself (that ends the session: CLAUDE.md). Run
-  `tools/ocr_fallback.py` (workflow §2) and carry on; name the pages in the log and audit them. Only a page
+  `tools/ocr_fallback.py` (workflow §2) and carry on; name the pages in the log and proofread them against the scan (workflow §2: the filter refuses them to a re-reader too). Only a page
   that the fallback cannot do either sends the book to `waiting`.
 - **A check that is wrong** (not the book): CLAUDE.md "Checks are not edited by the work they judge" and
   workflow §"When a check is wrong". Do not stop the whole session for it: leave that book ready, fix the
@@ -151,6 +159,11 @@ every finished piece of work and every checkpoint**, and write its line in the b
   figures, what was done with the context share after each book, the cost); tests; commit, push, pull request,
   merge; the deploy checked if the site changed.
 - **Final message**, short and plain: start and end time (UTC+09:00) and hours; the meter's last line; for each book
-  or task, what stage it reached, what preflight and the audit found, and what is next; any question for Tom;
+  or task, what stage it reached, what preflight and the re-transcription check found, and what is next; any question for Tom;
   the API-equivalent cost of the Claude calls (sum of `cost` in the runs' `log.jsonl`), per book and in total,
   and any OpenRouter spending.
+- **The assessment for Tom** (Tom, 2026-12-06): once `ledger.py` says **ASSESSMENT FOR TOM DUE**, every final message
+  ends with the assessment of the re-transcription audit from `notes/quality.md` §"Assessment for Tom" (brought up to
+  date with the latest run), under the heading "Assessment of the new quality check (repeated until you answer)",
+  until Tom's answer is in `notes/preferences.md`. Tom does not see every final message: never drop it because an
+  earlier message had it.

@@ -16,11 +16,11 @@ The aim is that each book is done a little better than the last and that nothing
 
 No new book. Read `metrics.md`, `errata.md`, `lessons.md` and the last five book logs, then:
 
-1. **Where do errors come from?** Tabulate errata and audit finds by kind (misread letter, modernized
+1. **Where do errors come from?** Tabulate errata, the weekly audits' errors (`data/quality/audits.jsonl`, `errors.json`) and the book checks' finds (`book_checks.jsonl`) by kind (misread letter, modernized
    spelling, punctuation, markup, structure, metadata) and by the stage that should have caught them. The
    largest class gets a change: a prompt line, a check, a different pipeline for that kind of book.
 2. **Is each stage earning its cost?** Spots judged, how often the judge overturned the verifier, how often
-   the scan overturned the judge, audit recall, dollars per page. A stage that changes nothing over five
+   the scan overturned the judge, errors per 1,000 words left by the pipeline (book checks) and in published books (weekly audits), dollars per page. A stage that changes nothing over five
    books is tested without (on a sample, with `score.py`) before it is dropped; a stage that is often wrong
    gets a second look at its prompt.
 3. **Checks:** promote `observe` checks whose alarms were mostly real; fix or drop the noisy ones.
@@ -40,10 +40,10 @@ No new book. Read `metrics.md`, `errata.md`, `lessons.md` and the last five book
    interval; if errata arrive faster than reviews, shorten it. Record what the review changed below.
 
 Benchmarks before changing models or pipeline: 12–16 pages of a published book whose text has been through
-audit and errata (the best ground truth available), `tools/score.py`, results in `metrics.md`.
+the re-transcription check and errata (the best ground truth available), `tools/score.py`, results in `metrics.md`.
 
 - **Since 2026-11-22 a session may start a book up to 50% of the context (before: 40%).** At each review, compare the
-  audits (recall, real errors) and the errata of the books begun above 40% (the context share after each book is in
+  re-transcription checks (errors per 1,000 words) and the errata of the books begun above 40% (the context share after each book is in
   `sessions.md`) with the earlier ones; if they are worse, put `RESUME.md` §3 back to 40% and 60% and tell Tom.
 
 ## Review log
