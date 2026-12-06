@@ -1,0 +1,116 @@
+{
+ "id": "winter-wanderings-pease",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "Winter Wanderings",
+ "subtitle": "Being an Account of Travels in Abyssinia, Samoa, Java, Japan, the Philippines, Australia, South America and Other Interesting Countries",
+ "short_title": "Winter Wanderings",
+ "authors": [
+  {
+   "name": "A. Per Lee Pease",
+   "sort": "Pease, A. Per Lee"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Cochrane Publishing Company",
+ "year": 1910,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Ethiopia",
+  "Hawaii",
+  "Japan",
+  "Philippines",
+  "Singapore",
+  "Indonesia",
+  "Myanmar",
+  "India",
+  "Egypt",
+  "Italy",
+  "United States",
+  "Samoa",
+  "New Zealand",
+  "Australia",
+  "Portugal",
+  "Spain",
+  "Brazil",
+  "Uruguay",
+  "Argentina",
+  "Chile",
+  "Peru",
+  "Ecuador",
+  "Panama",
+  "Jamaica"
+ ],
+ "period": "1903–08",
+ "summary": [
+  "A. Per Lee Pease, a physician of Massillon, Ohio, made four winter journeys and wrote of them, most of the chapters first appearing as letters in the Sunday edition of The Pittsburgh Dispatch. The first was to Abyssinia as doctor to the American mission of Commissioner Skinner to the Emperor Menelik, by caravan from the coast to the capital and back. The second, with his wife and nephew, went round the world by Hawaii, Japan, Manila, Singapore, Java, Burma, India, Egypt, and Italy. The third took him to San Francisco after the earthquake, Honolulu, Samoa, New Zealand, and Australia; the last, alone, to Lisbon, Madeira, the Canary Islands, Brazil, Uruguay, Argentina, across the Andes to Chile, and up the west coast by Peru and Ecuador to Panama and Jamaica.",
+  "The book is made of short dated sketches of what he saw: towns, customs, markets, temples, and the people he met. Its photographs are missing from the only scan."
+ ],
+ "source": {
+  "ia_identifier": "winterwandering00peasgoog",
+  "contributor": "New York Public Library (Google)",
+  "hidden_leaves": []
+ },
+ "notes_on_text": [
+  "Every photograph is missing from the only scan of this book that could be found (Google’s scan of the New York Public Library’s copy): the plates, the frontispiece portrait of the author among them, came out blank, and only their printed captions can be read. The captions are given without the pictures, after the paragraph during which each plate stands (Tom Gally’s decision, 2026-12-06).",
+  "The book was carelessly printed: about thirty obvious printer’s errors are corrected and listed; the author’s own spellings (“currancy”, “mispronounciation”, “collossal”) are kept."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0012",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above the first section"
+  },
+  {
+   "at": "p0016",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "omitted_from_reading": "The frontispiece’s caption (the portrait is blank in the scan) and the book’s title printed above the first section are in the JSON only.",
+ "ornaments": [
+  "p0010-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-06",
+  "pages": 24,
+  "words": 9247,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "winter-wanderings-pease v1"
+ },
+ "keep_hyphens": [
+  "p0067",
+  "p0295",
+  "p0332",
+  "p0372"
+ ]
+}
