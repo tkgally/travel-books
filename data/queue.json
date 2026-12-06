@@ -3647,10 +3647,11 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 428,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-04",
-   "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no Roche title. Online Books Page: page images only (third edition). Wikisource: only a mention in the 1911 Britannica. Open Library: the 1878 edition and a Kessinger print-on-demand copy (2007). Reprint search (incl. Struik's Africana Collectanea): none. Exact-sentence web search: nothing. Not checked: Faded Page, WorldCat.",
-   "note": "University of Toronto scan, 500 ppi, 428 leaves; second edition, 1878. Scandata has pp. 1–368 with none missing. Folding coloured route map at leaf 22, photographed whole. Publisher's advertisements at the end. Pencil marks in some margins. 16 chapters with argument-style contents; plain layout. Her journal of an ox-wagon journey with her husband, 1875–76, from Durban through Natal and the Orange Free State to Pretoria and the Eersteling gold mine, and back; chatty, with housekeeping prices, Boer homesteads, storms; some Dutch and Zulu words."
+   "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no Roche title. Online Books Page: page images only (third edition). Wikisource: only a mention in the 1911 Britannica. Open Library: the 1878 edition and a Kessinger print-on-demand copy (2007). Reprint search (incl. Struik's Africana Collectanea): none. Exact-sentence web search: nothing. Not checked: Faded Page, WorldCat. Re-checked 2026-12-06: Project Gutenberg search and a web search: no text, no reprint.",
+   "note": "University of Toronto scan, 500 ppi, 428 leaves; second edition, 1878. Scandata has pp. 1–368 with none missing. Folding coloured route map at leaf 22, photographed whole. Publisher's advertisements at the end. Pencil marks in some margins. 16 chapters with argument-style contents; plain layout. Her journal of an ox-wagon journey with her husband, 1875–76, from Durban through Natal and the Orange Free State to Pretoria and the Eersteling gold mine, and back; chatty, with housekeeping prices, Boer homesteads, storms; some Dutch and Zulu words.",
+   "started": "2026-12-06"
   },
   {
    "ia": "fromhongkongtohi00clar_0",
