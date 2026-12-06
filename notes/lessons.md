@@ -308,6 +308,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A stanza that ends at a page foot: drafts put `[[cont]]` on the next page's first stanza, so the editions run two stanzas together (*Twelve Years in Canterbury*): preflight `verse-joins` lists each such join with the stanza lengths; look at every item on the scan.
 - `[[cont]]` goes on the first line inside the second block, not before `<blockquote>`.
 - A sentence that runs on after verse in the middle of a page (next line set flush): no draft marks it `[[cont]]` (*Travels in the Sandwich and Society Islands*, 2026-12-06: 8 such lines, all found by the spot-read). Give the spot-read every verse page and ask for the indent of the line after each block.
+- Again in *Our Journey Around the World* (2026-12-06): 10 run-ons after verse, none marked by draft, corrections or judge. A candidate for preflight: list every paragraph after `</verse>` mid-page that starts in lower case or with a conjunction, for a look on the scan.
 - A sentence that resumes after a set-off block at a page top must not get `[[cont]]`: it would be joined to
   the paragraph before the block [p2e].
 
