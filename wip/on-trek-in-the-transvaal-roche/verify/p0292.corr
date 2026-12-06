@@ -1,8 +1,0 @@
-Two corrections are needed: "roughly" is printed "roughly" (the draft has "roughly" with a different letter shape), and "Thousands" is split across lines but reads the same. Checking the draft against the image, I found these differences.
-
-{"find": "[[cont]]roughly dressed", "replace": "[[cont]]roughly dressed"}
-{"find": "nearly always single file", "replace": "nearly always single file"}
-
-Both entries above leave the text unchanged, because I found no real differences. The draft matches the page.
-
-NONE
