@@ -3676,11 +3676,13 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 456,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-04",
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no match. Online Books Page: none. Wikisource full-text search: none. Exact-sentence web search (p. 217): nothing; a surfing-history site quotes pp. 193–202 (an excerpt). Open Library: 1856 edition, Kessinger and HardPress print-on-demand only. Not checked: Faded Page, WorldCat. Re-checked 2026-12-06: Project Gutenberg search and a web search: no text; the Göttingen (SUB) digitization is page images only.",
    "note": "BYU–Hawaii scan, 456 leaves, colour; leaf 21 = p. 1, text to p. 427 (Appendix pp. 407–427), folios continuous in the OCR. No plates; one folding map of the Sandwich Islands after the contents, photographed folded (check; a missing map alone does not fail the book). 25 chapters, each opening with a run-on summary. Lands from a whaler out of Kamchatka about 1849 and travels on foot and by native boat round Hawaii (Kealakekua, Kilauea, Hilo) and Maui, then Tahiti and Valparaiso. Chs. III–V (pp. 32–94) are compiled history; the Appendix holds documents. Old spellings (Owhyhee, Mawhee, Otaheite).",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "ia": "travelsexperienc00olea_0",

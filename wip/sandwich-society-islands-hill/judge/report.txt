@@ -1,9 +1,0 @@
-judge opus: 8 spots on 6 pages: {'verified': 1, 'draft': 7}; cost $0.26
-p0016 #1 [verified, sure: medium] draft '[[page x]]' | verified '[[page X]]' | judge reads '[[page X]]'
-p0018 #1 [draft, sure: high] draft 'r]] Appendix.' | verified 'r]] Appendix' | judge reads 'r]] Appendix.'
-p0055 #1 [draft, sure: medium] draft '<i>Rubiaceæ</i>' | verified '<i>Rubiaceœ</i>' | judge reads '<i>Rubiaceæ</i>'
-p0055 #2 [draft, sure: medium] draft '<i>Contortæ</i>' | verified '<i>Contortœ</i>' | judge reads '<i>Contortæ</i>'
-p0055 #3 [draft, sure: medium] draft '<i>Urticæ</i>' | verified '<i>Urticœ</i>' | judge reads '<i>Urticæ</i>'
-p0177 #1 [draft, sure: medium] draft 'travelliug' | verified 'travelling' | judge reads 'travelliug'
-p0215 #1 [draft, sure: medium] draft 'where-ever' | verified 'wherever' | judge reads 'where-ever'
-p0427 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page 408]]' | judge reads '[[page ?]]'

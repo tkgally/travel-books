@@ -1,7 +1,0 @@
-Compared against the image, the draft differs in one place: the verse line is missing its opening quotation mark.
-
-{"find": "<verse>\n“Though", "replace": "<verse>\n“Though"}
-
-Wait — the draft already has the opening quote “ there. So the draft matches the page and nothing needs changing.
-
-NONE
