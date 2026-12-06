@@ -4,13 +4,7 @@ IA: ourjourneyaroun00clar (University of Toronto, Robarts; 660 leaves, 500 ppi).
 Eligibility: re-checked 2026-12-06: Project Gutenberg search: nothing (vetted 2026-12-05: no text, print on demand only).
 
 ## Status
-Stage reached: (b) in part — draft, Sonnet corrections, review, judge done; `pages/` made from `judge/` and `move_pictures.py` run (55 moved); all 217 pictures cropped by four Opus subagents (`images/`, gray, sideways plates turned).
-Next steps (exact):
-1. Apply `crop-followups.md` (this folder): the `ornaments` list into book.json; description fixes; the two unmarked pictures (p0015 head-piece, p0017 signature: add `[[image:]]` lines and crop from `pages/full`); captions (p0165 two lines → one; p0547, p0617, p0489 explanatory paragraphs into the `[[caption]]` line as on p0515; p0617 parentheses upright; p0245 `[[corr thonght|thought]]`; p0390/p0416 as the spot check says). Then delete `crop-followups.md`.
-2. The judge's word spots were sent to an Opus subagent at the close of the 2026-12-06 session; if its result is not written below, check again on crops: p0047 Josê, p0055 whereever, p0245 thonght, p0643 anwered, p0440 unjointing, p0449 housetop, p0536 “but one of”, p0617 Hi-hi!, p0054 bells’, caption stops p0081 p0258 p0353, p0187; drop-cap capitals p0018 p0455 p0533 p0646 (make all openings alike: `lessons.md` drop capitals).
-3. Structure pass (workflow §4): headings (31 chapters + Part 2 “Glimpses”, 5 chapters and an Introductory), `[[subtitle]]`s, divisions (title p0011, preface p0015, itinerary p0018, map p0019 → `frontispiece`, list of illustrations p0021, contents p0029, part 2 at p0603, advertisement p0652), contents; book.json metadata and summary (preface: the journey of 1892–93 to Christian Endeavor conventions and missions, with his wife and their son, 13).
-4. preflight, tess_compare + spot-read (verse: p0619 romanized Japanese hymn, p0510 litany, pp. 637–641 hymns; boxed notices p0259, p0371, p0513), re-transcription check, rendered look, publish.
-Session meter at this checkpoint: 40%, 2.2 h.
+Stage reached: (c) in progress — pages, structure, crops (219, 65 ornaments), book.json done; preflight PASS; re-transcription check 24 pages, 4 differences (picture placement), 0 errors. Waiting on: the spot-read (front matter, verse, preflight lists), the tesseract items, the rendered look (Opus subagents, started 14:37 UTC). Then: apply their fixes, preflight, publish.
 
 ## Page map
 Scan check 2026-12-06 (Opus subagent; folios read by eye on every leaf 11–652): complete. p0000/p0659 colour cards · p0001 cover · p0002–04 endpapers, blank · p0005 an owner's inscription (1897; not drafted) · p0007 IA card (not drafted) · p0008 frontispiece F. E. Clark (tissue shots p0009–10 hidden) · p0011 title · p0012 verso (copyright 1894; publishers' notice) · p0013 dedication · p0015–17 Preface pp. vii–ix · p0018 itinerary p. x · p0019 map (opened, whole; Keith Johnston) · p0020 its back · p0021–28 List of Illustrations pp. xiii–xx (220) · p0029–44 Contents pp. xxi–xxxvi · p0045 = p. 37 (leaf = page + 8 to p0598 = p. 590) · p0599 p. 591 blank · p0600 portrait of H. E. Clark (p. 592; tissue p0601–02 hidden) · p0603 = p. 593 (leaf = page + 10) … p0651 = p. 641 · p0652 an advertisement · p0653–658 blanks, endpapers, back cover. No index.
@@ -19,6 +13,12 @@ Pictures (~216 leaves, list of illustrations 220): full-page engravings, most si
 To watch: long chapter summaries; romanized Japanese hymn p. 609; litany p0510; hymn verses pp. 637–641; boxed notices p0259, p0371, p0513.
 
 ## Decisions
+- Pictures typed where they are printed inside a paragraph were moved after the paragraph (`move_pictures.py`, 55); text resuming after a mid-page picture in lower case has `[[cont]]` (the Sonnet pass added 50; checked).
+- Plate captions with an explanatory paragraph in small type (p0399, p0457, p0489, p0515, p0547, p0617, p0165 …) are one `[[caption]]` line each.
+- Head-title “Glimpses of Life in Far-off Lands” repeated above Chapter I of Part 2 (p0605) left out; Part 2 is a `part` with Introductory and five chapters. Map left in the itinerary division (reading), after the itinerary as printed; frontispiece p0008 → title page.
+- Letters after the pictorial initials: full capitals, as printed. The itinerary's plain drop F: F<sc>rom</sc> as printed.
+- Misprints marked: thonght (p0245 caption), anwered (p. 635), Asa Minor (p. 525). “where-|ever” at a line end joined “wherever” (printed so 18 times).
+- Contents: `toc.subtitles: all` (titles shown in full; long summaries stay in the chapters).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
