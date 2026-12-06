@@ -94,5 +94,16 @@
  "omitted_from_reading": "The frontispiece’s caption (the portrait is blank in the scan) and the book’s title printed above the first section are in the JSON only.",
  "ornaments": [
   "p0010-1"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-06",
+  "pages": 24,
+  "words": 9247,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "winter-wanderings-pease v1"
+ }
 }
