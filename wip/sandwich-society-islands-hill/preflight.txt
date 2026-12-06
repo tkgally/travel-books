@@ -12,18 +12,15 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (16)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0060: … have to corro-|borate these tr… (hyphen removed; check)
-            - hyphen join at p0082: …bernian fellow-|countrymen. Whe… (hyphen removed; check) — the book prints “fellow-countrymen” elsewhere: keep_hyphens?
             - hyphen join at p0085: …ed, even recol-|lect the day wh… (hyphen removed; check)
             - hyphen join at p0105: …, and by Kalai-|moku, the prime… (hyphen removed; check)
             - hyphen join at p0132: …vincible obsti-|nacy, and tenac… (hyphen removed; check)
             - hyphen join at p0283: …rded the splen-|did scene now b… (hyphen removed; check)
             - hyphen join at p0288: …ck ledge or en-|circling portio… (hyphen removed; check)
             - hyphen join at p0343: …nothing to cor-|roborate what t… (hyphen removed; check)
-            - hyphen join at p0347: …ie, from south-|east to north-w… (hyphen removed; check) — the book prints “south-east” elsewhere: keep_hyphens?
             - hyphen join at p0350: …om utter extir-|pation, by any … (hyphen removed; check)
             - hyphen join at p0354: …r even the ana-|themas of some … (hyphen removed; check)
             - hyphen join at p0362: …t we have some-|where or other … (hyphen removed; check)
@@ -60,14 +57,13 @@
             - declaration: declaration (p0018, p0113, p0427, p0435, p0436); déclaration (p0436)
             - desertion: desertion (p0438); désertion (p0440)
             - general: general (p0053, p0055, p0066, p0067, p0070, p0073…); général (p0439)
-            - privileges: privileges (p0438); privilèges (p0440)
+            - privileges: privileges (p0438); priviléges (p0440)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0080: “loau” — “loan” is common (129)
             - p0254: “rilled” — “drilled” is common (83; a letter dropped or transposed?)
             - p0314: “ananas” — “bananas” is common (377; a letter dropped or transposed?)
             - p0382: “quiting” — “quitting” is common (51; a letter dropped or transposed?)
-            - p0384: “accouut” — “account” is common (2891)
             - p0387: “easting” — “casting” is common (166)
             - p0436: “forme” — “former” is common (2577; a letter dropped or transposed?)
             - p0436: “territoires” — “territories” is common (140; a letter dropped or transposed?)
@@ -76,7 +72,7 @@
             - p0440: “marins” — “marines” is common (128; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-            - book.json summary: …Hawaiian Declaration of Rights, treaties with France and Great Britain, a tab…
+            - book.json summary: …Hawaiian Declaration of Rights, treaties with France and with Great Britain, …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -86,4 +82,4 @@
             - p0428: “is His” in …must be our aid, for it is His province alone to…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: sandwich-society-islands-hill v1 — 1 to fix, 0 waived; to look at: hyphen-joins 16, folios 1, contents 3, accents 11, rare-forms 11, serial-commas 1, missing-stop 1 — tools@dbfd4f42a 2026-12-06
+preflight PASS: sandwich-society-islands-hill v1 — 0 to fix, 0 waived; to look at: hyphen-joins 14, folios 1, contents 3, accents 11, rare-forms 10, serial-commas 1, missing-stop 1 — tools@47e1ef3e1 2026-12-06

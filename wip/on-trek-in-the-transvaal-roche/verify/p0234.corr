@@ -1,0 +1,12 @@
+{"find": "nor perhaps for polite ears", "replace": "nor perhaps for polite ears"}
+{"find": "“the missus”", "replace": "“the missus”"}
+
+Wait — correcting: the differences are "polite ears" (draft has "polite ears" — correct) so no change there. Actual differences:
+
+{"find": "for dainty", "replace": "for dainty"}
+
+I should output only valid corrections. The real ones:
+
+{"find": "[[cont]]gravian drawing-rooms, nor perhaps for polite ears generally.", "replace": "[[cont]]gravian drawing-rooms, nor perhaps for polite ears generally."}
+
+NONE
