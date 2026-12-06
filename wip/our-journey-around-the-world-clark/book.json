@@ -58,6 +58,7 @@
  "ornaments": [
   "p0015-1",
   "p0015-2",
+  "p0017-1",
   "p0018-1",
   "p0021-1",
   "p0028-1",
@@ -185,6 +186,13 @@
  "notes_on_text": [
   "The world map follows the itinerary, as in the book; in the scan it is grey, so the route, printed in red, shows as a grey line.",
   "The last line of the caption of “The Famous Cedars of Lebanon” lies in the binding's fold in the scan and was read from the tops of its letters.",
-  "The engraved headings of the Preface and the Itinerary are shown as pictures; the engraved heading of “Glimpses of Life in Far-off Lands” is given as text only."
+  "The engraved headings of the Preface and the Itinerary are shown as pictures; the engraved heading of “Glimpses of Life in Far-off Lands” is given as text only.",
+  "The portrait of Harriet E. Clark, bound facing the first page of her part, is placed after her Introductory."
+ ],
+ "leaf_order": [
+  [
+   "p0603",
+   "p0600"
+  ]
  ]
 }
