@@ -12,13 +12,13 @@ is cited as "p2e".
 | Corrections pass, every page | Sonnet, headless, `prompts/verify.md` (replies with a corrections list) | a differently biased second reading; cheap; catches dropped lines and duplicated passages |
 | Judge, every spot where the two differ in words or punctuation | Opus, fresh call, readings labelled A/B blind | settles most disputes without the session reading every page |
 | Scan check of what the judge leaves open | the session, on crops (`crop_spot.py`) | judges are wrong 1 time in 6–30 (p2e) |
-| Audit, 6 random pages with planted errors | Opus, fresh call | measures the text and the reader's recall |
+| Re-transcription check, `config.json` `book_check_pages` random pages (now 40) | Opus, fresh calls: a new reading of each page from the image alone, then a blind decision of every difference; the rest confirmed on crops | finds the errors the pipeline left, counted per 1,000 words (`quality.md`; replaced the planted-error audit 2026-12-06) |
 
 Calibration on this project's first scan (1880 London printing, 6 pages, 2026-11-19): proofreading with planted
 errors, Opus found 30/30, Sonnet 27/30 (missed two dropped small words and one punctuation mark); the Sonnet
 corrections pass proposed no change to the Opus draft, and the audit found no real error. So on clean
 Victorian printing the draft is nearly right and the later stages are a net, not a rewrite.
-API-equivalent cost per page: draft ≈ $0.07, corrections ≈ $0.035, audit ≈ $0.06 per audited page.
+API-equivalent cost per page: draft ≈ $0.07, corrections ≈ $0.035; the re-transcription check ≈ $0.11 per checked page (Opus with halves, 2026-12-06) plus the decisions.
 
 Pages printed in two columns of small type (*Japan in Yezo*, 2026-12-03): page images at `--height 3000` and `ocr_claude.py --quarters` (the whole page plus each column's top and bottom halves). On four sample pages it differed from a whole-page draft of the same 3000 px images in three words, and was right each time on the scan (a printed “detatched” and a stray accent that the whole-page draft normalized); cost about $0.21 a page against $0.11.
 
@@ -33,7 +33,7 @@ Before changing who does what for all books: 12–16 pages, both pipelines, `too
 |---|---|---|
 | Tests — seconds, no model calls | the tools; every published book still compiles | `tools/run_tests.sh` |
 | Preflight — one command, every mechanical check | the book: nothing lost between page files, JSON, HTML, EPUB and ODT; markup, spacing, quotes, notes, links, epubcheck, LibreOffice | `tools/preflight.py` |
-| Sampled audit — planted errors | the text against the scan, and the reader's own recall | `tools/audit_sample.py` |
+| Re-transcription check of each book before publishing; weekly audit of 240 published pages | the errors left in the text: a new reading from the scan, compared word by word, every difference decided on the scan | `tools/quality_audit.py`, `notes/quality.md` |
 | Source of truth in git | corrections and rebuilds need no model calls | `books/<slug>/pages/` |
 | Records | the method itself, over time | `errata.md`, `metrics.md`, `lessons.md` |
 
@@ -139,7 +139,7 @@ Tesseract reads each page and Opus corrects that reading against the image (a co
 refused). The page then goes through stage 3 like the others. These drafts start without italics, small
 capitals, `[[cont]]` or note markup except what the corrector added, so: name the pages in the log
 (`draft/fallback.json`), look at the Sonnet pass's changes on them with particular care, check their joins,
-and add them to the audit (`audit_sample.py --pages …` as a second audit run). Say in `notes_on_text` which
+and proofread them against the scan: `audit_sample.py --no-seeds --pages …` (a proofreading call, not refused; every difference it lists is checked on a crop). The re-transcription check cannot read them (the filter refuses a re-reading too) and leaves them out. Say in `notes_on_text` which
 printed pages were first read by OCR (`site/about.md` promises it). Tested 2026-11-19 on the five
 refused pages of *Flying Leaves*: Opus and Sonnet both refused to draft them; both corrected the tesseract
 reading without a refusal. A page refused here too stays without a file (preflight `leaves`) and the book
@@ -241,7 +241,13 @@ needs a four-digit year (the list by date). A JATSI book has `"collection": "jat
 ```bash
 python3 $R/tools/preflight.py $W --report $W/preflight.txt
 python3 $R/tools/build_site.py --out $S/site --bookdir $W        # then look at it in the browser build
-python3 $R/tools/audit_sample.py --pages-dir $W/pages --images $B/pages --out $W/audit --rules $R/prompts/transcribe.md --n 6
+C=$W/check
+python3 $R/tools/quality_audit.py sample $C --book $W                    # pages from data/quality/config.json
+python3 $R/tools/quality_audit.py read $C --images $B/pages > $S/check.log 2>&1   # background
+python3 $R/tools/quality_audit.py compare $C
+python3 $R/tools/quality_audit.py decide $C --images $B/pages
+python3 $R/tools/quality_audit.py todo $C --images $B/pages --crops $B/check-crops
+python3 $R/tools/quality_audit.py report $C --final                   # once every spot is confirmed
 ```
 - **Preflight must end PASS.** Fix causes in the page files; waive only what the scan justifies. Read every
   `look` list once: a real item there is fixed like any other. `leaves` is enforced: a refused draft page is never
@@ -250,11 +256,15 @@ python3 $R/tools/audit_sample.py --pages-dir $W/pages --images $B/pages --out $W
 - **Rendered look** (Playwright screenshots of `$S/site`): the book page, the first chapter, one with
   illustrations and notes, a late one; narrow and wide. Open the EPUB's chapters the same way if anything in
   the web pages looked wrong. Layout only: screenshots prove nothing about the text.
-- **Audit:** look at every candidate it lists on a crop; about half are real (p2e). Fix the real ones. If
-  recall on the planted errors is under 90%, the reader could not see the pages properly: say so in the log and
-  treat "0 found" as unknown. Three or more real errors in the 6 pages → audit 20 more pages before
-  publishing. Then record in `book.json`:
-  `"audit": {"version": 1, "date": "…", "pages": 6, "recall": "29/30", "real_errors": 1, "fixed": 1}`.
+- **Re-transcription check** (`notes/quality.md`): start `read` as soon as the judge's results are in the page
+  files (it needs no build), and do other work meanwhile. Confirm every spot in `todo.tsv` on its crop (Opus
+  subagents; the session records each with `quality_audit.py confirm`, and looks itself at names, accents and any
+  spot a subagent doubts). Fix every error of the text in the page files (small edits). `report --final` prints the
+  record for `book.json`, e.g. `"audit": {"method": "retranscription", "version": 1, "date": "…", "pages": 40,
+  "words": 10100, "differences": 23, "errors": 2, "fixed": 2, "seed": "…"}` (set `fixed` when they are fixed:
+  preflight requires `fixed` = `errors`). Errors that show a pattern (the same kind twice) → `lessons.md` or a
+  prompt line, as for any miss. Five or more errors → check 20 more pages (a second run directory: `sample $W/check2 --book $W --pages 20
+  --seed "<id> v<n> more"`; leave out pages already checked) and look for the cause before publishing.
 - Re-run preflight after any edit.
 
 ## 8. Publish
@@ -269,8 +279,8 @@ python3 $R/tools/audit_sample.py --pages-dir $W/pages --images $B/pages --out $W
 ## New version of a published book
 
 Edit `books/<slug>/pages/` (or images, metadata); `version` + 1, new `date`, a `history` entry saying what
-changed; preflight; an audit record for the new version (re-audit only if the text was re-transcribed —
-otherwise copy the record with the new version number and `"note": "text unchanged except listed fixes"`);
+changed; preflight; an audit record for the new version (a new re-transcription check only if the text was
+transcribed again — otherwise copy the record with the new version number and `"note": "text unchanged except listed fixes"`);
 `publish.py <slug>`; log, metrics, errata status. No model calls needed for corrections.
 A book redone from another edition or scan (*The Antipodes and Round the World* v2, 2026-12-05): after the judge, compare the new pages with the old version's word by word (map the leaves by printed page; strip markup; `difflib` on tokens) and have Opus subagents check every difference on the new scan: of 389 differences most were the author's revisions, but 33 were faults of the new text the pipeline had passed (straight apostrophes, a misread stop, a stray accent, italics) and 7 printed misprints came to light. Carry the old version's `[[corr]]` marks over where the new edition prints the same error, and compare the markup per page (notes, blockquotes, verse, centred lines) the same way.
 Reasons to redo a whole book (Tom, 2026-11-19): a cleaner scan is found; the workflow has improved enough that

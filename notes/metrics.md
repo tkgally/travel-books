@@ -2,7 +2,7 @@
 
 ## Published versions
 
-| Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (Claude, API-equivalent) | OpenRouter $ | Preflight | Audit (recall; real errors / pages) | Errors reported after publication |
+| Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (Claude, API-equivalent) | OpenRouter $ | Preflight | Audit (until 2026-12-06: recall; real errors / pages. From then: re-transcription check, errors / pages / words) | Errors reported after publication |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | The Sunrise Kingdom v1 | 2026-12-05 | 458 (441 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, crops (46), spot-read, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 32 parts) | 8 | 8 / 0 / 0 | 1 (p0082: a comma, not the draft's stop) | 44.2 | 0 | PASS, 0 waived | 30/30; 0 / 6 (spot-read: caption page references, contents layout; a blank verso typed from show-through caught by the 〓 grep) | |
 | A Spring Tour in Portugal v1 | 2026-12-05 | 254 (240 drafted) | Opus draft → Sonnet corrections → Opus judge; scan check, spot-read, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 18 parts) | 5 | 0 / 5 / 0 | 0 | 25.4 | 0 | PASS, 0 waived | 30/30; 0 / 6 (spot-read: 1 printed misprint, 2 failed letters supplied, tildes, bird-list markup made consistent) | |

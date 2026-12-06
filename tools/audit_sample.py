@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Sampled audit of a finished text against the scans — measures the checker as well as the book.
+"""RETIRED as the audit of a book on 2026-12-06 (Tom): tools/quality_audit.py (re-transcription) replaced it, because
+planted errors measured the proofreader's catch rate, not the errors left in the text (notes/quality.md).
+Still used: `--no-seeds --pages …` to proofread pages the output filter refuses to a transcriber (fallback pages,
+workflow §2); and plant() as a fixture in the tests of quality_audit.py.
+
+Sampled audit of a finished text against the scans — measures the checker as well as the book.
 
   audit_sample.py --pages-dir DIR --images DIR --out DIR --rules PROMPT.md
                   [--n 6 | --pages p0012,p0040] [--seed NAME] [--model opus] [--conditions whole,strips]

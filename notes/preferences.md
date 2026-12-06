@@ -447,7 +447,33 @@ Tom: “Yes, please type the Japanese.” The pages of *Life in Japan* printed i
   first edition.** A task for a future session: a new version of the book (`notes/errata.md` row, the book's log). The mixing of
   editions for that leaf is Tom's decision; `notes_on_text` says which pages come from the first edition.
 
+## 2026-12-06 (the measure of transcription quality)
+
+Tom: the planted-error audit measures the proofreader's catch rate, not the errors left in published books (the
+*Antipodes* redo turned up 33 faults the pipeline had passed while audits reported 0). Replace it, as the main
+quality measure, with **sampled re-transcription** of published pages:
+- **Weekly, 240 pages**, stratified across books (older and newer, scan kinds), seed and page list recorded; each
+  page re-transcribed from the image without seeing the published text; every difference decided on the scan
+  (published error / re-transcription error / ambiguous); errors per 1,000 words, overall and per book, with a
+  confidence interval, and by kind. **Started by the regular routine prompt; that session does proofreading only**
+  (no new books, no screening of candidates).
+- **Confirmed errors go on a list** (`data/quality/errors.json`) for later sessions to apply; recurring patterns go
+  into the transcription or proofreading instructions.
+- A running log of each audit in the repo; the latest rate, its trend and a plain explanation of the method on the site.
+- **The per-book planted-error audit is replaced by a re-transcription check of the same kind**; its number of pages
+  is set by how many are needed to catch a reasonable number of errors.
+- **Sonnet as a second independent re-reader on the first run**, to measure what both readers miss; if it proves
+  useful in reducing errors, it joins the weekly run.
+- **After three or four weeks**, Claude gives Tom an assessment of the new workflow and a recommendation (keep, modify,
+  …), and **repeats that message in every end-of-session report until Tom responds** (he does not see them all).
+
 ## Questions for Tom
+
+- **Incomplete Drive caches** (2026-12-06, found while setting up the weekly quality audit). The cache of *Here and There
+  among the Alps* holds only 58 of its 212 leaves, and that of *A Summer Tour in Finland* lacks the three leaves taken from
+  a second scan. The weekly audit cannot sample those pages. May a session fetch the missing leaves from the Internet
+  Archive once more to complete the caches? Assumed for now: no; the pages are left out of the sample and the count is
+  recorded.
 
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
   the place and date of each new entry within a letter in the margin (“Poona, Friday, 8th Dec.”, about 30 of them). By the standing rule (from

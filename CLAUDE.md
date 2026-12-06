@@ -40,8 +40,8 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
   later sessions fetch them from there (`tools/drive_cache.py`). Uploads from a session are limited to about
   3 MB per file, which is why the cache is in parts. Never delete or change another book's files in Drive.
 - **Models.** Claude models only, through Tom's subscription: this session, subagents, and headless calls
-  (`tools/ocr_claude.py`, `judge.py`, `audit_sample.py`). Opus for drafts, judging and audits; Sonnet for the
-  corrections pass; Haiku only for work that involves no reading of scans. **Never Claude Fable** (no
+  (`tools/ocr_claude.py`, `judge.py`, `quality_audit.py`). Opus for drafts, judging and the re-transcription checks;
+  Sonnet for the corrections pass (and a second re-reader where `notes/quality.md` says); Haiku only for work that involves no reading of scans. **Never Claude Fable** (no
   `--model fable`, no Fable subagents) unless Tom explicitly says so for that occasion. Never the same model
   as both writer and only checker of a text.
 - **OpenRouter** (other companies' models) only for a second opinion on scans Claude models cannot settle, and
@@ -53,9 +53,14 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
   corrected, each marked `[[corr printed|corrected]]` so the printed reading stays in the JSON and the
   correction is listed on the book's page.
 - **Never publish without** `tools/preflight.py` ending `PASS`, a rendered look at several chapters in the
-  browser build, the sampled audit (`tools/audit_sample.py`) with every candidate checked on the scan, and
-  the stamp and audit result written in the book's `log.md` and a row added to `notes/metrics.md`.
+  browser build, the re-transcription check (`tools/quality_audit.py`, `notes/quality.md`) with every spot
+  confirmed on the scan and every error found fixed, and the stamp and check result written in the book's `log.md` and a row added to `notes/metrics.md`.
   `tools/publish.py` refuses without the PASS.
+- **The weekly quality audit** (Tom, 2026-12-06): 240 published pages, chosen at random by strata, transcribed again
+  from the scans and compared word by word; errors per 1,000 words on the site (`quality.html`). When `ledger.py`
+  says it is due or in progress, **that session does proofreading only** (`notes/quality.md`, RESUME.md §2). The
+  errors it confirms go in `data/quality/errors.json` and later sessions apply them. After three runs (or on
+  2027-01-03) an assessment for Tom is repeated in every final message until he answers.
 - **Checks are not edited by the work they judge.** A session never publishes a book after changing a check
   or a test that the book failed. When a check fails, in this order: (1) the book is wrong → fix the page
   files; (2) the check is wrong about one item → waive that item in `book.json` with a reason; (3) the check
@@ -97,14 +102,15 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
 | Path | What |
 |---|---|
 | `books/<slug>/` | a published book: `book.json` (metadata and build settings), `pages/pNNNN.txt` (page markup, one file per IA leaf — the source of the text), `images/`, `source.json` (IA item and Drive cache), `log.md`, `preflight.txt` |
-| `wip/<slug>/` | a book in progress: the same, plus model runs (`draft/`, `verify/`, `judge/`, `audit/`); moved to `books/` by `tools/publish.py` |
+| `wip/<slug>/` | a book in progress: the same, plus model runs (`draft/`, `verify/`, `judge/`, `check/`); moved to `books/` by `tools/publish.py` |
 | `data/queue.json` | the ledger: queued, in progress, published, waiting, rejected; `jatsi_policy` (the pace). Report and check: `tools/ledger.py` |
+| `data/quality/` | the re-transcription audits: `runs/<date>/` (sample, re-readings, decisions, report), `audits.jsonl` (the log the site shows), `errors.json` (confirmed errors to apply), `book_checks.jsonl`, `scans.json`, `config.json` |
 | `data/jatsi.json`, `data/places.json` | the JATSI list as taken from Tom's page; place names → part of the world, for the site's list by place |
-| `tools/` | Get: `ia.py`, `prep_pages.py`, `drive_cache.py`, `contact_sheets.py`. Transcribe: `ocr_claude.py`, `ocr_fallback.py`, `normalize.py`, `running_quotes.py`, `review.py`, `judge.py`, `crop_spot.py`, `crop_image.py`, `corrections.py`, `ocr_openrouter.py`, `score.py`. Session: `session_meter.py` (context used, hours run). Build: `compile_book.py` (pages → book JSON), `render_html.py`, `render_epub.py`, `render_odt.py`, `build_site.py`. **Verify: `run_tests.sh`, `preflight.py`, `audit_sample.py`.** Publish: `publish.py`. Ledger: `ledger.py`. Home page: `carousel.py`. Setup: `setup_env.sh`, `make_prompts.sh` |
+| `tools/` | Get: `ia.py`, `prep_pages.py`, `drive_cache.py`, `contact_sheets.py`. Transcribe: `ocr_claude.py`, `ocr_fallback.py`, `normalize.py`, `running_quotes.py`, `review.py`, `judge.py`, `crop_spot.py`, `crop_image.py`, `corrections.py`, `ocr_openrouter.py`, `score.py`. Session: `session_meter.py` (context used, hours run). Build: `compile_book.py` (pages → book JSON), `render_html.py`, `render_epub.py`, `render_odt.py`, `build_site.py`. **Verify: `run_tests.sh`, `preflight.py`, `quality_audit.py`** (`audit_sample.py`: proofreading of pages the filter refuses). Publish: `publish.py`. Ledger: `ledger.py`. Home page: `carousel.py`. Setup: `setup_env.sh`, `make_prompts.sh` |
 | `prompts/` | `transcribe.md`, `verify.md`, generated from `_rules.md`, `_format.md`, `_verify-task.md` by `tools/make_prompts.sh` |
-| `site/` | `assets/` (the one stylesheet pair and the small script shared by all books), `about.md`, `json-format.md`, `carousel/` (thumbnails of covers for the home page; record `data/carousel.json`, tool `tools/carousel.py`, brought up to date in review sessions) |
+| `site/` | `assets/` (the one stylesheet pair and the small script shared by all books), `about.md`, `quality.md`, `json-format.md`, `carousel/` (thumbnails of covers for the home page; record `data/carousel.json`, tool `tools/carousel.py`, brought up to date in review sessions) |
 | `tests/` | regression tests for the tools and an invented sample book |
-| `notes/` | Claude's memory: workflow, selection, style, page markup, book.json keys, lessons, metrics, sessions, errata, preferences, improvement, jatsi, site |
+| `notes/` | Claude's memory: workflow, selection, style, page markup, book.json keys, lessons, metrics, sessions, errata, preferences, improvement, jatsi, site, quality |
 | `.claude/skills/` | `digitize-book`, `select-book` |
 | `.github/workflows/pages.yml` | tests, then build `_site/` and deploy to GitHub Pages on every push to `main` |
 

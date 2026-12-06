@@ -14,7 +14,7 @@ For every book in books/<slug>/ (or the one given with --bookdir, e.g. a book st
 Plus index.html, books.html, places.html, dates.html (authors.html when there are many books), japan-as-they-saw-it.html,
 about.html, json-format.html, assets/. Standard library only; output is deterministic.
 """
-import argparse, html, json, os, re, shutil, sys
+import argparse, collections, html, json, math, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -200,7 +200,7 @@ Internet Archive. Each can be read on this site or downloaded as EPUB, ODT, or J
 <p>Most of the books were chosen because they are first-person accounts that have no other digital reading edition and were not
 reprinted after 1914. Books are also being added from the project <a href="{JATSI_PAGE}">{JATSI}</a>, so the site
 has more books about Japan than about other countries.</p>
-<p><a href="about.html">More about the project.</a></p>
+<p><a href="about.html">More about the project</a> and <a href="{QUALITY_PAGE}">how accurate the texts are</a>.</p>
 """
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(page(SITE, body, "", before_main=carousel))
 
@@ -333,7 +333,11 @@ Internet Archive.</p>
 
 def md_page(out, name, title, src):
     """A very small Markdown subset (headings, paragraphs, lists, code blocks, tables, `code`, [links](url), *em*)."""
-    lines = open(src, encoding="utf-8").read().splitlines()
+    open(os.path.join(out, name), "w", encoding="utf-8").write(page(title, md_html(open(src, encoding="utf-8").read()), ""))
+
+
+def md_html(text):
+    lines = text.splitlines()
     outl, i = [], 0
 
     def inl(s):
@@ -385,7 +389,85 @@ def md_page(out, name, title, src):
                 para.append(lines[i].strip())
                 i += 1
             outl.append("<p>" + inl(" ".join(para)) + "</p>")
-    open(os.path.join(out, name), "w", encoding="utf-8").write(page(title, "\n".join(outl), ""))
+    return "\n".join(outl)
+
+
+QUALITY_PAGE = "quality.html"
+
+
+def load_audits(path=None):
+    p = path or os.path.join(REPO, "data", "quality", "audits.jsonl")
+    return [json.loads(ln) for ln in open(p, encoding="utf-8") if ln.strip()] if os.path.exists(p) else []
+
+
+def num(x, d=2):
+    return f"{x:.{d}f}"
+
+
+def trend_svg(entries):
+    """The rate of each weekly check with its 95% interval, as a plain SVG chart (no script; the table has the data)."""
+    W, H, L, R, T, B = 640, 240, 56, 16, 16, 44
+    top = max([e["high"] for e in entries] + [0.1])
+    step = next(s for s in (0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50) if top / s <= 6)
+    top = step * math.ceil(top / step)
+    n = len(entries)
+    x = lambda i: L + (W - L - R) * ((i + 0.5) / n)            # noqa: E731
+    y = lambda v: T + (H - T - B) * (1 - v / top)               # noqa: E731
+    g = []
+    v = 0.0
+    while v <= top + 1e-9:
+        g.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="grid"/>'
+                 f'<text x="{L - 6}" y="{y(v) + 4:.1f}" text-anchor="end">{v:g}</text>')
+        v += step
+    for i, e in enumerate(entries):
+        g.append(f'<line x1="{x(i):.1f}" x2="{x(i):.1f}" y1="{y(e["low"]):.1f}" y2="{y(e["high"]):.1f}" class="ci"/>'
+                 f'<circle cx="{x(i):.1f}" cy="{y(e["rate"]):.1f}" r="4"/>'
+                 f'<text x="{x(i):.1f}" y="{H - B + 18}" text-anchor="middle">{esc(e["date"][5:])}</text>')
+    if n > 1:
+        pts = " ".join(f'{x(i):.1f},{y(e["rate"]):.1f}' for i, e in enumerate(entries))
+        g.insert(0, f'<polyline points="{pts}" class="line"/>')
+    label = ("Errors per 1,000 words found in each weekly check, with 95% intervals: "
+             + "; ".join(f'{e["date"]}: {num(e["rate"])} ({num(e["low"])}–{num(e["high"])})' for e in entries))
+    return (f'<svg class="trend" viewBox="0 0 {W} {H}" role="img" aria-label="{attr(label)}" xmlns="http://www.w3.org/2000/svg">'
+            f'<style>.trend text{{font-size:12px;fill:currentColor}}.trend .grid{{stroke:currentColor;opacity:.15}}'
+            f'.trend .ci,.trend .line{{stroke:currentColor;fill:none;stroke-width:1.5}}.trend .line{{opacity:.4}}'
+            f'.trend circle{{fill:currentColor}}</style>'
+            + "".join(g)
+            + f'<text x="{L}" y="{H - 6}">week of the check (month-day)</text></svg>')
+
+
+def build_quality(out, entries=None, method_md=None):
+    """How accurate the texts are: the latest weekly re-transcription check, the trend, and how it is done
+    (Tom, 2026-12-06; notes/quality.md). Figures from data/quality/audits.jsonl, the method from site/quality.md."""
+    entries = load_audits() if entries is None else entries
+    method_md = method_md if method_md is not None else open(os.path.join(REPO, "site", "quality.md"), encoding="utf-8").read()
+    parts = ["<h1>How accurate the texts are</h1>"]
+    if not entries:
+        parts.append("<p>The first weekly check of the published texts has not yet been finished. Its results will be shown here.</p>")
+    else:
+        e = entries[-1]
+        parts.append(f'<p>In the latest check ({esc(e["date"])}), {e["pages"]} pages from {e["books"]} books ({e["words"]:,} words) '
+                     f'were transcribed again from the scans and compared with the published text. '
+                     f'<strong>{e["errors"]} error{"s" if e["errors"] != 1 else ""} {"were" if e["errors"] != 1 else "was"} found in the published text: '
+                     f'{num(e["rate"])} per 1,000 words</strong> (95% interval {num(e["low"])} to {num(e["high"])}).</p>')
+        last = entries[-4:]
+        if len(last) > 1:
+            w, k = sum(x["words"] for x in last), sum(x["errors"] for x in last)
+            parts.append(f'<p>The last {len(last)} checks together: {k} errors in {w:,} words, {num(1000 * k / w)} per 1,000 words.</p>')
+        parts.append(trend_svg(entries))
+        kinds = collections.Counter()
+        for x in last:
+            kinds.update(x.get("kinds") or {})
+        if kinds:
+            parts.append("<h2>Kinds of error found</h2><p>In the last " + (f"{len(last)} checks" if len(last) > 1 else "check") + ": "
+                         + "; ".join(f"{esc(k)} {n}" for k, n in sorted(kinds.items(), key=lambda kv: (-kv[1], kv[0]))) + ".</p>")
+        rows = "".join(f'<tr><td>{esc(x["date"])}</td><td>{x["pages"]}</td><td>{x["books"]}</td><td>{x["words"]:,}</td>'
+                       f'<td>{x["errors"]}</td><td>{num(x["rate"])}</td><td>{num(x["low"])}–{num(x["high"])}</td></tr>' for x in reversed(entries))
+        parts.append('<h2>All checks</h2><div class="tablewrap"><table class="doc"><thead><tr><th scope="col">Date</th>'
+                     '<th scope="col">Pages</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Errors</th>'
+                     '<th scope="col">Per 1,000 words</th><th scope="col">95% interval</th></tr></thead><tbody>' + rows + "</tbody></table></div>")
+    parts.append(md_html(method_md))
+    open(os.path.join(out, QUALITY_PAGE), "w", encoding="utf-8").write(page("How accurate the texts are", "\n".join(parts), ""))
 
 
 def with_h1(body, d, added):
@@ -594,6 +676,7 @@ def main():
     build_jatsi(out, books, queue)
     md_page(out, "about.html", "About", os.path.join(REPO, "site", "about.md"))
     md_page(out, "json-format.html", "The JSON format", os.path.join(REPO, "site", "json-format.md"))
+    build_quality(out)
     print(f"site written to {out}: {len(books)} books")
 
 

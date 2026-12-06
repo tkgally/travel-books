@@ -2745,8 +2745,8 @@ class SerialCommas(unittest.TestCase):
         build_site.build_index(d, "", 54)
         h = open(os.path.join(d, "index.html"), encoding="utf-8").read()
         self.assertIn("downloaded as EPUB, ODT, or JSON. The site now contains 54 books, with more being added every day.</p>", h)
-        self.assertIn('<p><a href="about.html">More about the project.</a></p>', h)
-        self.assertLess(h.index("than about other countries.</p>"), h.index("More about the project."))
+        self.assertIn('<p><a href="about.html">More about the project</a> and <a href="quality.html">how accurate the texts are</a>.</p>', h)
+        self.assertLess(h.index("than about other countries.</p>"), h.index("More about the project<"))
         self.assertNotIn("<h1>", h)
         shutil.rmtree(d)
 
@@ -2930,3 +2930,211 @@ class StrayCaptionThenCont(unittest.TestCase):
         book, warnings = comp(["[[page 1]]\n# Chapter I\n\nThe road ran on\n\n[[caption]] From a photograph by A",
                                "[[page 2]]\n[[cont]]to the river."])
         self.assertTrue(any("not after an image" in w for w in warnings), warnings)
+
+
+class QualityAudit(unittest.TestCase):
+    """tools/quality_audit.py: sampled re-transcription (Tom, 2026-12-06). No model calls: the replies are faked."""
+
+    def setUp(self):
+        import quality_audit as qa
+        self.qa = qa
+        self.tmp = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_tokens_printed_form_styles_quotes(self):
+        t = self.qa.tokens("[[page 3]]\nA [[corr teh|the]] <i>Nile</i> boat, 'tis said.[[fnref *]]\n\n[[fn *]] A note.")
+        self.assertIn(("teh", ""), t)                      # the printed reading, as the re-reader types it
+        self.assertIn(("Nile", "i"), t)
+        self.assertIn(("’", ""), t)                        # straight quote curled as the compiler does
+        self.assertEqual([x for x, _ in t].count("¶"), 1)
+        self.assertIn(("[ref]", ""), t)
+        self.assertIn(("[note]", ""), t)
+        self.assertNotIn("3", [x for x, _ in t])           # the page line is not compared
+
+    def test_one_error_found_by_two_readers_is_one_spot(self):
+        text = "[[page 1]]\nHe went on the road and saw the man."
+        sp = self.qa.page_spots(text, {"opus": "[[page 1]]\nHe went on the road and saw tho man.",
+                                       "sonnet": "[[page 1]]\nHe went on the road and saw tho man."})
+        self.assertEqual(len(sp), 1)
+        self.assertEqual(sp[0]["by"], ["opus", "sonnet"])
+        self.assertEqual(sp[0]["kind"], "misread letters")
+
+    def test_kinds(self):
+        text = "[[page 1]]\nThe <i>quick</i> fox, it is said, jump-ed over the the dog to-day."
+        reread = "[[page 1]]\nThe quick fox; it is said, jumped over the dog to day."
+        kinds = sorted(s["kind"] for s in self.qa.page_spots(text, {"opus": reread}))
+        self.assertEqual(kinds, ["doubled word", "hyphenation", "hyphenation", "italics or small capitals", "punctuation"])
+        self.assertEqual(self.qa.classify([("Café", "")], [("Cafe", "")]), "diacritics")
+        self.assertEqual(self.qa.classify([("’", "")], [("‘", "")]), "apostrophe or quotation mark")
+
+    def test_every_planted_error_is_a_spot(self):
+        """The old audit's planted errors, kept as a fixture: each one planted into a page must come out as a difference."""
+        import random as _r, audit_sample
+        plain = ("We left the harbour to-day at noon, and the wind, which had been against us since Monday, "
+                 "came round to the west. The captain shewed us the chart of the coast, and these islands "
+                 "lay in a long line before us; it was a sight of great beauty. Some of the passengers went "
+                 "below, but the rest of us stayed on deck to watch the shore, where the people of the villages "
+                 "were gathering in the evening light. Everyone said the voyage would be short, and in the end "
+                 "it was, for we reached the island before the moon rose over the hills behind the town.")
+        planted, seeds = audit_sample.plant(plain, _r.Random(4))
+        self.assertGreaterEqual(len(seeds), 3)
+        spots = self.qa.page_spots(plain, {"opus": planted})
+        self.assertEqual(len(spots), len(seeds), [s["text"] + " / " + s["readings"]["opus"] for s in spots])
+
+    def test_sample_is_stratified_and_repeatable(self):
+        pool = [{"book": f"b{i % 9}", "leaf": f"p{i:04d}", "words": 250, "date": f"2026-11-{10 + i % 9:02d}",
+                 "scan": ("grey", "black-white", "dark")[i % 3 if i % 9 else 2]} for i in range(900)]
+        a, b = self.qa.draw(pool, 120, 7), self.qa.draw(pool, 120, 7)
+        self.assertEqual(a, b)
+        self.assertEqual(len(a["pages"]), 120)
+        self.assertTrue(all(v["sampled"] >= min(15, v["pages"]) for v in a["strata"].values()))
+        self.assertNotEqual([p["leaf"] for p in self.qa.draw(pool, 120, 8)["pages"]], [p["leaf"] for p in a["pages"]])
+
+    def test_only_cached_pages_are_sampled(self):
+        """A page whose image is not in the book's Drive cache cannot be checked (Plunket's cache holds 58 of 212 leaves)."""
+        books = os.path.join(self.tmp, "books")
+        b = os.path.join(books, "sample-journey-doe")
+        shutil.copytree(SAMPLE, b)
+        src = json.load(open(os.path.join(b, "source.json"), encoding="utf-8"))
+        src["parts"] = [{"name": "pages-001.zip", "files": ["p0002.jpg", "p0003.jpg"], "drive_id": "x", "sha256": "0"}]
+        json.dump(src, open(os.path.join(b, "source.json"), "w"))
+        from unittest import mock
+        skipped = {}
+        with mock.patch.object(self.qa, "MIN_WORDS", 5):
+            pool = self.qa.corpus(books, {}, skipped)
+        self.assertTrue(pool)
+        self.assertEqual({p["leaf"] for p in pool} - {"p0002", "p0003"}, set())
+        self.assertGreater(skipped.get("sample-journey-doe", 0), 0)
+        self.assertIn(self.qa.text_leaf(b), ("p0002", "p0003"))
+
+    def test_estimate(self):
+        lo, hi = self.qa.poisson_ci(0)
+        self.assertAlmostEqual(hi, 3.689, places=2)
+        lo, hi = self.qa.poisson_ci(10)
+        self.assertAlmostEqual(lo, 4.795, places=2)
+        self.assertAlmostEqual(hi, 18.39, places=1)
+        e = self.qa.estimate([{"stratum": "a", "words": 1000, "errors": 1}] * 10)
+        self.assertAlmostEqual(e["rate"], 1.0)
+        self.assertLess(e["low"], 1.0)
+        self.assertGreater(e["high"], 1.0)
+        e0 = self.qa.estimate([{"stratum": "a", "words": 1000, "errors": 0}] * 10)
+        self.assertEqual(e0["rate"], 0)
+        self.assertAlmostEqual(e0["high"], 0.369, places=2)       # an upper bound even when nothing is found
+        self.assertAlmostEqual(self.qa.chapman(10, 8, 6), 99 / 7 - 1)
+        self.assertEqual(self.qa.book_pages_needed(0.2, 250), 40)
+        self.assertEqual(self.qa.book_pages_needed(1.0, 250), 10)
+        self.assertEqual(self.qa.book_pages_needed(0.5, 250), 16)
+
+    def test_book_check_end_to_end(self):
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()):
+            self._book_check_end_to_end()
+
+    def _book_check_end_to_end(self):
+        from unittest import mock
+        from types import SimpleNamespace as NS
+        qa = self.qa
+        book = os.path.join(self.tmp, "sample-journey-doe")
+        shutil.copytree(SAMPLE, book)
+        run = os.path.join(self.tmp, "check")
+        with mock.patch.object(qa, "QDIR", os.path.join(self.tmp, "q")), mock.patch.object(qa, "MIN_WORDS", 20):
+            qa.cmd_sample(NS(run=run, book=book, pages=3, seed=None, date=None, readers=None))
+            s = json.load(open(os.path.join(run, "sample.json"), encoding="utf-8"))
+            self.assertEqual(len(s["pages"]), 3)
+            with self.assertRaises(SystemExit):           # drawn once
+                qa.cmd_sample(NS(run=run, book=book, pages=3, seed=None, date=None, readers=None))
+            # fake re-readings: the first page with one word changed, the others the same as the text
+            for k, p in enumerate(s["pages"]):
+                t = open(os.path.join(book, "pages", p["leaf"] + ".txt"), encoding="utf-8").read()
+                if k == 0:
+                    w = re.findall(r"\b[a-z]{5,}\b", t.split("\n", 1)[1])[2]
+                    t = t.replace(w, w[:-1] + ("x" if w[-1] != "x" else "y"), 1)
+                d = os.path.join(run, "read", "opus", p["book"])
+                os.makedirs(d, exist_ok=True)
+                open(os.path.join(d, p["leaf"] + ".txt"), "w", encoding="utf-8").write(t)
+            qa.cmd_compare(NS(run=run))
+            spots = qa.load_spots(run)
+            self.assertEqual(len(spots), 1)
+            sp = spots[0]
+            # the blind decision picks the re-reading: still to be confirmed on the scan
+            lab = [l for l, t, who in qa.labelled(sp, s["seed"]) if "opus" in who][0]
+            os.makedirs(os.path.join(run, "decide"))
+            open(os.path.join(run, "decide", f"{sp['book']}__{sp['leaf']}.txt"), "w").write(json.dumps({"spot": 1, "printed": lab, "sure": "high"}))
+            self.assertEqual(qa.statuses(run)[sp["id"]]["state"], "to confirm")
+            with self.assertRaises(SystemExit):
+                qa.cmd_report(NS(run=run, final=True))
+            with self.assertRaises(SystemExit):           # an error of the text needs the printed reading
+                qa.cmd_confirm(NS(run=run, spot=sp["id"], verdict="text", printed=None, kind=None, by="t", note=None))
+            qa.cmd_confirm(NS(run=run, spot=sp["id"], verdict="text", printed=sp["readings"]["opus"], kind=None, by="t", note=None))
+            r = qa.summarize(run)
+            self.assertEqual(r["overall"]["errors"], 1)
+            self.assertEqual(r["pending"], 0)
+            qa.cmd_report(NS(run=run, final=True))
+            self.assertFalse(os.path.exists(os.path.join(self.tmp, "q", "audits.jsonl")))   # a book check is not a weekly audit
+            self.assertEqual(len(qa.audits(os.path.join(self.tmp, "q", "book_checks.jsonl"))), 1)
+            qa.cmd_report(NS(run=run, final=True))
+            self.assertEqual(len(qa.audits(os.path.join(self.tmp, "q", "book_checks.jsonl"))), 1)      # once per version
+
+    def test_decision_for_the_text_settles_a_spot(self):
+        from types import SimpleNamespace as NS
+        qa = self.qa
+        run = os.path.join(self.tmp, "r")
+        os.makedirs(os.path.join(run, "decide"))
+        sp = {"id": "b:p0001:1", "book": "b", "leaf": "p0001", "text": "the", "readings": {"opus": "tho"}, "by": ["opus"],
+              "kind": "misread letters", "before": "", "after": "", "i1": 0, "i2": 1}
+        open(os.path.join(run, "spots.jsonl"), "w").write(json.dumps(sp) + "\n")
+        json.dump({"seed": "x"}, open(os.path.join(run, "sample.json"), "w"))
+        lab = [l for l, t, who in qa.labelled(sp, "x") if "text" in who][0]
+        for sure, state in (("low", "to confirm"), ("medium", "reread")):
+            open(os.path.join(run, "decide", "b__p0001.txt"), "w").write(json.dumps({"spot": 1, "printed": lab, "sure": sure}))
+            self.assertEqual(qa.statuses(run)[sp["id"]]["state"], state)
+
+    def test_preflight_audit_record(self):
+        old = {"version": 2, "date": "2026-12-05", "pages": 6, "recall": "30/30", "real_errors": 0, "fixed": 0}
+        self.assertEqual(preflight.audit_problems({"version": 2, "audit": old}), [])
+        self.assertTrue(preflight.audit_problems({"version": 2, "audit": dict(old, date="2026-12-10")}))
+        self.assertEqual(preflight.audit_problems({"version": 2, "audit": dict(old, date="2026-12-10", note="text unchanged except listed fixes")}), [])
+        new = {"method": "retranscription", "version": 1, "date": "2026-12-10", "pages": 20, "words": 5000, "differences": 9, "errors": 2, "fixed": 2}
+        self.assertEqual(preflight.audit_problems({"version": 1, "audit": new}), [])
+        self.assertTrue(preflight.audit_problems({"version": 1, "audit": dict(new, fixed=1)}))
+        self.assertTrue(preflight.audit_problems({"version": 2, "audit": new}))
+        self.assertTrue(preflight.audit_problems({"version": 1, "audit": {k: v for k, v in new.items() if k != "words"}}))
+
+    def test_ledger_quality_lines(self):
+        repo = self.tmp
+        q = os.path.join(repo, "data", "quality")
+        os.makedirs(os.path.join(repo, "notes"))
+        open(os.path.join(repo, "notes", "preferences.md"), "w").write("# Preferences\n")
+        self.assertIn("QUALITY AUDIT DUE", ledger.quality_lines(repo, "2026-12-07")[0])
+        os.makedirs(os.path.join(q, "runs", "2026-12-07"))
+        self.assertIn("IN PROGRESS", ledger.quality_lines(repo, "2026-12-08")[0])
+        with open(os.path.join(q, "audits.jsonl"), "w") as f:
+            f.write(json.dumps({"run": "2026-12-07", "date": "2026-12-07"}) + "\n")
+        json.dump([{"book": "b", "status": "to apply"}, {"book": "b", "status": "applied"}], open(os.path.join(q, "errors.json"), "w"))
+        lines = ledger.quality_lines(repo, "2026-12-10")
+        self.assertIn("next due 2026-12-14", lines[0])
+        self.assertTrue(any(l.startswith("1 confirmed errors") for l in lines))
+        self.assertFalse(any("ASSESSMENT" in l for l in lines))
+        self.assertIn("QUALITY AUDIT DUE", ledger.quality_lines(repo, "2026-12-14")[0])
+        self.assertTrue(any("ASSESSMENT" in l for l in ledger.quality_lines(repo, "2027-01-03")))
+        open(os.path.join(repo, "notes", "preferences.md"), "a").write("## 2027-01-04 (answer on the quality assessment)\n")
+        self.assertFalse(any("ASSESSMENT" in l for l in ledger.quality_lines(repo, "2027-01-05")))
+
+    def test_quality_page(self):
+        out = self.tmp
+        build_site.build_quality(out, [], "## How\n\nPlain text.")
+        page = open(os.path.join(out, "quality.html"), encoding="utf-8").read()
+        self.assertIn("has not yet been finished", page)
+        es = [{"date": "2026-12-07", "pages": 240, "books": 120, "words": 61000, "errors": 12, "rate": 0.2, "low": 0.1, "high": 0.34,
+               "kinds": {"punctuation": 5, "italics or small capitals": 7}},
+              {"date": "2026-12-14", "pages": 240, "books": 118, "words": 60500, "errors": 9, "rate": 0.15, "low": 0.07, "high": 0.28, "kinds": {}}]
+        build_site.build_quality(out, es, "## How\n\nPlain text.")
+        page = open(os.path.join(out, "quality.html"), encoding="utf-8").read()
+        self.assertIn("0.15 per 1,000 words", page)
+        self.assertIn("<svg", page)
+        self.assertIn('role="img"', page)
+        self.assertIn("21 errors in 121,500 words", page)
+        self.assertNotRegex(page, r'(src|href)="https?://(?!github\.com|creativecommons\.org)')
+        self.assertNotIn("<script>", page)

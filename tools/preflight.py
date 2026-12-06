@@ -43,7 +43,7 @@ CHECKS = collections.OrderedDict([
     ("nav",             ("enforce", "contents: at least one reading division; each has a title and text")),
     ("epubcheck",       ("enforce", "epubcheck: 0 fatals / 0 errors / 0 warnings")),
     ("odt",             ("enforce", "LibreOffice opens the ODT and converts it to PDF")),
-    ("audit",           ("enforce", "book.json records the sampled audit of this version")),
+    ("audit",           ("enforce", "book.json records the re-transcription check of this version, every error found fixed")),
     ("hyphen-joins",    ("observe", "page-break hyphen joins (hyphen removed) that the book does not settle: read the list once")),
     ("joins",           ("observe", "page joins: missing [[cont]]")),
     ("folios",          ("observe", "printed page numbers that break the sequence")),
@@ -1138,6 +1138,30 @@ def run_soffice(odt_path, tmp):
 
 # ---------------------------------------------------------------- main
 
+RETRANSCRIPTION_FROM = "2026-12-07"   # the planted-error audit was replaced on 2026-12-06 (Tom; notes/quality.md)
+
+
+def audit_problems(cfg):
+    """book.json "audit": the re-transcription check (tools/quality_audit.py sample --book …) of this version, with
+    every error it found fixed. A planted-error record (with "recall") is accepted only from before the change, or
+    copied with a "note" for a version whose text was not transcribed again (workflow.md "New version")."""
+    a = cfg.get("audit") or {}
+    if a.get("version") != cfg.get("version") or not a.get("pages"):
+        return ['book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", '
+                '"words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)']
+    if a.get("method") == "retranscription":
+        miss = [k for k in ("words", "differences", "errors", "fixed") if k not in a]
+        if miss:
+            return ['book.json "audit" lacks ' + ", ".join(miss)]
+        if a["fixed"] != a["errors"]:
+            return [f'book.json "audit": {a["errors"]} errors found by the re-transcription check, {a["fixed"]} fixed']
+        return []
+    if "recall" in a and "real_errors" in a and (str(a.get("date", "")) < RETRANSCRIPTION_FROM or a.get("note")):
+        return []
+    return ['book.json "audit": the planted-error audit was replaced on 2026-12-06: run the re-transcription check '
+            '(tools/quality_audit.py, workflow.md §7)']
+
+
 def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=False):
     bookdir = os.path.normpath(bookdir)
     cfg, pages = compile_book.load(bookdir)
@@ -1238,9 +1262,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
             used = {os.path.basename(b["src"]) for d in book["divisions"] for b in d["blocks"] if b["type"] == "image"} | {"cover.jpg", "cover.png"}
             used |= {os.path.basename(e["src"]) for e in book.get("editor_images", [])}      # render_html.editor_figures
             res["images"] = [f"images/{f} is not used" for f in sorted(os.listdir(idir)) if f not in used]
-        a = cfg.get("audit") or {}
-        if a.get("version") != cfg.get("version") or not a.get("pages") or "real_errors" not in a or "recall" not in a:
-            res["audit"].append('book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}')
+        res["audit"] += audit_problems(cfg)
         sj = os.path.join(bookdir, "source.json")
         if not os.path.exists(sj):
             res["source"].append("no source.json")

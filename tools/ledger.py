@@ -9,9 +9,12 @@ one in every three books. queue.json `jatsi_policy` holds the numbers: of the bo
 began (`others_before` books were already published then), a JATSI book is due whenever the others started
 number at least `others_per_jatsi` times the JATSI books started. "Started" = status `in progress` or
 `published`. So with others_per_jatsi = 2: JATSI, other, other, JATSI, other, other, …
+The weekly quality audit (Tom, 2026-12-06; notes/quality.md): `quality_lines` says when it is due (7 days after the
+last run began, or a run is unfinished: then the session does that only), how many confirmed errors wait in
+data/quality/errors.json, and when the assessment for Tom is due (three weekly runs, or 2027-01-03).
 Standard library only.
 """
-import json, os, sys
+import datetime, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -130,6 +133,40 @@ def report(q, j, repo=REPO):
     return "\n".join(lines)
 
 
+ASSESSMENT_BY = "2027-01-03"     # Tom, 2026-12-06: an assessment after three or four weeks
+ANSWER_MARK = "answer on the quality assessment"   # the heading of Tom's answer in notes/preferences.md
+
+
+def quality_lines(repo=REPO, today=None):
+    """What the weekly re-transcription audit asks of this session."""
+    today = today or datetime.date.today().isoformat()
+    q = os.path.join(repo, "data", "quality")
+    log = os.path.join(q, "audits.jsonl")
+    done = [json.loads(ln) for ln in open(log, encoding="utf-8") if ln.strip()] if os.path.exists(log) else []
+    runs = os.path.join(q, "runs")
+    finished = {d["run"] for d in done}
+    open_runs = sorted(r for r in os.listdir(runs) if os.path.isdir(os.path.join(runs, r)) and r not in finished) if os.path.isdir(runs) else []
+    out = []
+    if open_runs:
+        out.append(f"QUALITY AUDIT IN PROGRESS: data/quality/runs/{open_runs[-1]} — this session does proofreading only: finish it (notes/quality.md)")
+    else:
+        last = max((d["date"] for d in done), default=None)
+        if last is None or (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(last)).days >= 7:
+            out.append("QUALITY AUDIT DUE (weekly; last " + (last or "never") + ") — this session does proofreading only (notes/quality.md)")
+        else:
+            out.append(f"Quality audit: last {last}; next due {datetime.date.fromisoformat(last) + datetime.timedelta(days=7)}")
+    ef = os.path.join(q, "errors.json")
+    todo = [e for e in json.load(open(ef, encoding="utf-8")) if e.get("status") == "to apply"] if os.path.exists(ef) else []
+    if todo:
+        out.append(f"{len(todo)} confirmed errors in {len({e['book'] for e in todo})} published book(s) to apply (data/quality/errors.json; RESUME.md §2)")
+    prefs = os.path.join(repo, "notes", "preferences.md")
+    answered = os.path.exists(prefs) and ANSWER_MARK in open(prefs, encoding="utf-8").read()
+    if not answered and (len(done) >= 3 or today >= ASSESSMENT_BY):
+        out.append("ASSESSMENT FOR TOM DUE: write or update notes/quality.md §Assessment and repeat it in every final message "
+                   "until Tom answers (notes/preferences.md 2026-12-06)")
+    return out
+
+
 def main():
     q, j = load()
     problems = check(q, j)
@@ -137,6 +174,7 @@ def main():
         print("\n".join(problems) or "ledger: no problems")
         sys.exit(1 if problems else 0)
     print(report(q, j))
+    print("\n".join([""] + quality_lines()))
     if problems:
         print("\nPROBLEMS\n" + "\n".join("  " + p for p in problems))
 

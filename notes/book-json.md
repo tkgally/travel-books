@@ -31,7 +31,9 @@
  "omitted_from_reading": "The half-title, printed contents, index and advertisements are in the JSON only.",
  "notes_on_text": ["…"],                anything a reader of the text should know (errata slip applied, a damaged page …)
  "history": [{"version": 1, "date": "2026-11-25", "note": "First publication."}],
- "audit": {"version": 1, "date": "…", "pages": 6, "recall": "30/30", "real_errors": 0, "fixed": 0},
+ "audit": {"method": "retranscription", "version": 1, "date": "…", "pages": 40, "words": 10100, "differences": 23, "errors": 2, "fixed": 2, "seed": "…"},
+                                        the re-transcription check (quality_audit.py report --final; preflight: fixed = errors).
+                                        Books audited before 2026-12-07 keep the planted-error record ("recall", "real_errors")
  "divisions": [ … ],                    exceptions to "each # heading is a chapter in the reading editions"
  "toc": {"subtitles": "all"},           contents entries with every chapter summary in full (default: only those of 80 characters or fewer)
  "toc_entries": [{"at": "p0043", "starts": "15th.—", "title": "15–30 June: London; Oxford and Windsor"}],
