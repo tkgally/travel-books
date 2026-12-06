@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0044: …sinian celebra-|tion of that an… (hyphen removed; check)
             - hyphen join at p0067: … from the plum-|like fruit of w… (hyphen removed; check)
@@ -24,9 +23,8 @@
             - hyphen join at p0295: …row low, cheek-|bones high, the… (hyphen removed; check)
             - hyphen join at p0332: …sts. About two-|thirds of the w… (hyphen removed; check) — the book prints “two-thirds” elsewhere: keep_hyphens?
             - hyphen join at p0372: …all as a three-|story one of ou… (hyphen removed; check) — the book hyphenates other “three-” words: keep_hyphens?
-            - (and 33 joins giving a word the book prints whole elsewhere: not listed)
-[ look (1)] joins: page joins: missing [[cont]]
-            - p0210: no [[cont]] but the page before ends …'t with regret to the sun-' and this one starts 'Theatre of Marcella in Ro'
+            - (and 34 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
@@ -101,4 +99,4 @@
             - p0215: “animal The” in …ooth of some carnivorous animal The last cyst of t…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: winter-wanderings-pease v1 — 1 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, quote-balance 1, misprints 1, rare-forms 35, serial-commas 4, doubled-words 5, missing-stop 2 — tools@466e259ab 2026-12-06
+preflight PASS: winter-wanderings-pease v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 1, misprints 1, rare-forms 35, serial-commas 4, doubled-words 5, missing-stop 2 — tools@abaf1a2bd 2026-12-06
