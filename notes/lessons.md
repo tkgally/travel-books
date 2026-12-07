@@ -19,6 +19,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 | Small capitals typed as capitals; old spacing left in | `normalize.py`; preflight `sc-caps`, `spacing` |
 | A builder change breaking an earlier book | test `Books` |
 | An invisible character in a page file (a judge’s soft hyphen in “Mac\u00adDonnell”, *The Antipodes* v2) | preflight `invisible` (observe, review of 2026-12-07) |
+| A compound split at a line end typed closed up (“sightseeing” where the book prints “sight-seeing”; *From Hong-Kong to the Himalayas*, three) | preflight `closed-compounds` (observe, 2026-12-07): settle each on the scan in the spot-read |
 | A sentence running on after a verse or quotation left without `[[cont]]` (spot-reads found 8–25 a book) | preflight `after-block` (observe, review of 2026-12-07): paragraphs after a block that start in lower case |
 | Lines above the `#` heading of a left-out division (a catalogue's address, a date) ending the last reading page; catalogue `#` parts without a divisions entry becoming reading chapters (*Picnic Party*, *Finland*, *Canaries*, *Jamaica*) | preflight `omitted-edges` (observe; review after 125 books) |
 | Headings, chapter titles or captions left in capitals | preflight `heading-caps` |
