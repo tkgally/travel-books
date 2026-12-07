@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -13,13 +12,11 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0041: … being tempora-|rily and uncere… (hyphen removed; check)
             - hyphen join at p0081: …e, we were ush-|ered into a rec… (hyphen removed; check)
             - hyphen join at p0092: …t paid an offi-|cial visit to t… (hyphen removed; check)
-            - hyphen join at p0137: …, at the blood-|smeared shrine … (hyphen removed; check) — the book prints “blood-smeared” elsewhere: keep_hyphens?
             - hyphen join at p0218: … mien, and bob-|bing their grea… (hyphen removed; check)
             - hyphen join at p0246: …ar, and inaugu-|rated a most cr… (hyphen removed; check)
             - hyphen join at p0276: … went in to ex-|postulate with … (hyphen removed; check)
@@ -41,28 +38,24 @@
 [ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0329: verse continued from p0328: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
-            - depot: dépôt (p0343, p0344, p0345); dépöt (p0199)
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - seemed: seemed (p0014, p0021, p0034, p0040, p0060, p0071…); seeméd (p0095)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0192: “thc” in …, and the temple appears thc most popular in the city…
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0192: “thc” — “the” is common (1016374)
-            - p0294: “charaeteristics” — “characteristics” is common (266)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ren Clark, an American teacher, leaves Japan after four years there and travels home by way …
+            - book.json summary: …In India, between the spring and the beginning of the…
+            - book.json summary: …ts Calcutta, Benares, Cawnpore, Agra and the Taj-Mahal, and D…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0180: “in In” in …uries: Benares and Delhi in In-…
-            - p0202: “the the” in …ears in India, came into the the car; he ga…
-            - p0305: “on on” in …y borne to and fro, also on on the shoulde…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0295: “vain The” in …ould not have labored in vain The heathen may just…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: from-hong-kong-to-the-himalayas-clark v1 — 2 to fix, 0 waived; to look at: hyphen-joins 10, verse-joins 1, accents 2, misprints 1, rare-forms 2, doubled-words 3, missing-stop 1 — tools@04f3a5338 2026-12-07
+preflight PASS: from-hong-kong-to-the-himalayas-clark v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, verse-joins 1, accents 1, serial-commas 3, doubled-words 1 — tools@68ff3a3bf 2026-12-07

@@ -4,8 +4,8 @@ IA: fromhongkongtohi00clar_0 (Princeton Theological Seminary; 378 leaves, 0 and 
 Eligibility: re-checked 2026-12-07: pg_catalog.csv nothing; web search for the title: catalogue records (PTSEM, South Asia Commons page images), a cover picture at universalcompendium.com, print-on-demand reprints; no text.
 
 ## Status
-Stage reached: scan check good; Opus draft running (leaves 4–370); Drive cache uploading (subagent, 25 parts).
-Next step: draft done → normalize → Sonnet corrections.
+Stage reached: (c) preflight PASS; check done (1 error, fixed); sweep of closed-up compounds and rendered look running.
+Next step: their fixes → preflight → publish.py.
 
 ## Page map
 p0000 colour card · p0001 cover · p0002 endpaper (library stamp) · p0003 blank · p0004 frontispiece “Taj-Mahal from the River” (sideways; p. 2) · p0005 title (p. 3) · p0006 copyright 1880 · p0007 contents · p0008 list of illustrations · p0009 map (p. 7) · p0010 blank · p0011 Chapter I (p. 9) … p0370 last page (p. 368) · p0371–p0375 blank · p0376 back cover · p0377 colour card. Leaf = page + 2 throughout. No index or advertisements.
@@ -14,10 +14,20 @@ Plates (recto, blank verso, both paginated), 30 besides frontispiece and map: 15
 Scan check (Opus subagent, 2026-12-07): all 10 sheets; every folio; full size: lists, map, frontispiece, several text pages, gutter line ends of the tightest rectos: complete. Signature marks at some page feet (not text). Verdict good.
 
 ## Decisions
+- Contents as printed (chapter titles as `[[subtitle]]`, entries “Chapter I. The Island of Hong-Kong”); the running title above Chapter I (p0011) left out (`front`, n 1).
+- The map (p0009, bound after the list of illustrations) given to `frontispiece` with the frontispiece: it opens Chapter I; said in `notes_on_text`.
+- `keep_hyphens` p0137 (“blood-smeared”, printed so in mid-line on p0188).
+- Cover: the front cover (title readable).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-07 | Opus | 367 | 23.66 | no errors, no refusals, no 〓 |
+| corrections | 2026-12-07 | Sonnet | 367 | 11.93 | 13 changes; 1 not applied (p0347 “unacquaintted”: a printer's misdivision, marked) |
+| judge | 2026-12-07 | Opus | 5 spots | 0.21 | 4 draft, 1 verified; “Pressent” (misdivided Pres-|sent) marked on the crop |
+| crops | 2026-12-07 | Opus subagent | 32 + cover | – | 2 descriptions corrected |
+| spot-read | 2026-12-07 | Opus subagent | front matter, captions, chapter heads, verse, lists, tess (23) | – | 10 edits: 7 printed errors marked (thc, charaeteristics, dépöt, two doubled words, a missing stop), 2 run-ons after verse, a chapter opening's small capitals, a caption's title case |
+| check | 2026-12-07 | Opus | 24 pages, 5,022 words | ~2.5 | 1 difference: p0169 “sightseeing” where the print has sight-|seeing at a line end and the book prints “sight-seeing” elsewhere → fixed; a sweep of words printed both ways sent to a subagent |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
