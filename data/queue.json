@@ -3840,11 +3840,13 @@
    "checked": "2026-12-05",
    "from": "jatsi",
    "jatsi": 31,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "JATSI 31. Vetted 2026-12-05 (Opus subagent). Rules 1, 2, 4 met; rule 3 NOT met (lower priority). Rule 1: NLB Singapore / BHL scan, jp2 450 ppi colour, folios 1–334 continuous (leaves 15–348); india.history.resource.90380 a lesser scan. Rule 2: not in pg_catalog.csv (whole file); Online Books Page none; Wikisource none; sentence search none; BHL page images with OCR only (does not count); Faded Page not searched. Rule 3: Ganesha Publishing 2005, 'Japan in English' vol. 29 (ISBN 1862100780); Hansebooks 2016 is print-on-demand. Rule 4: first-person narrative of a surgeon-naturalist's voyages in HMS Actaeon. Re-checked 2026-12-07: pg_catalog.csv nothing by Arthur Adams of this title; exact-sentence web search (p. 263 heron passage): nothing.",
    "note": "Title leaf 7, contents v–x, no preface; frontispiece 'Manchu woman' (leaf 6) and a title-page vignette; no list of illustrations, no map. 22 chapters, each headed by a summary. Japan, Saghalien and the Ainu in ch. XVI–XXII (about pp. 222–334); before that Rio, the Cape, Java, China, Korea, Manchuria. Many Latin species names (italics). No Japanese script expected.",
    "order": 328,
-   "started": "2026-12-07"
+   "started": "2026-12-07",
+   "version": 1,
+   "published": "2026-12-07"
   },
   {
    "ia": "ramblesinjapanla00tris_0",

@@ -822,7 +822,7 @@ def check_image_before_heading(pages, ornaments=()):
 
 def _opening_style(par):
     """'sc' for `T<sc>he</sc>` or `I <sc>had</sc>`, 'caps' for `THE` or `A VISIT`, None otherwise."""
-    if re.match(r"^[“‘\"']?[A-Z]{0,2}\s?<sc>", par):
+    if re.match(r"^[“‘\"']?[A-Z]{0,2}\s?<sc>", par) or "<sc>" in par[:16]:
         return "sc"
     words = re.sub(r"<[^>]+>", "", par).lstrip("“‘\"'").split()
     w = [re.sub(r"[^A-Za-z]", "", x) for x in words[:2]]
@@ -830,13 +830,16 @@ def _opening_style(par):
         return "caps"
     if len(w) == 2 and len(w[0]) == 1 and w[0].isupper() and len(w[1]) >= 2 and w[1].isupper():
         return "caps"
+    if w and w[0][:1].isupper():
+        return "plain"
     return None
 
 
 def check_openings(pages):
     """The first paragraph after each `#` heading begins in full capitals ("THE road") or in small capitals
     ("T<sc>he</sc> road"); a book prints them all one way, and drafts type some the other way (*Mexican Trails*: 2 of
-    25; *Japan As We Saw It*: 5 of 18, 2026-11-26). Lists the openings in the minority style, to look at on the scan."""
+    25; *Japan As We Saw It*: 5 of 18, 2026-11-26), or plainly (“To one who”, *Travels of a Naturalist*, 2 of 22,
+    2026-12-07: found by the rendered look). Lists the openings in the minority style, to look at on the scan."""
     found = []
     for leaf, text in pages:
         lines = text.splitlines()
@@ -849,6 +852,8 @@ def check_openings(pages):
                 if x.startswith("#") or x.startswith("[[") or x.startswith("<"):
                     break
                 st = _opening_style(x)
+                if st == "plain" and not re.match(r"#\s+(chapter\b|[IVXLC]+\.?\s*$)", ln, flags=re.I):
+                    st = None          # a plain opening counts only after a chapter heading (not an index, a list)
                 if st:
                     found.append((leaf, st, x[:40]))
                 break
@@ -856,8 +861,11 @@ def check_openings(pages):
     if len(styles) < 2:
         return []
     major = styles.most_common(1)[0][0]
-    return [f"{leaf}: opening in {'small capitals' if s == 'sc' else 'full capitals'} ({x!r}); most chapters open in "
-            f"{'small capitals' if major == 'sc' else 'full capitals'}" for leaf, s, x in found if s != major]
+    if major == "plain":
+        return []          # a book that opens its chapters plainly: the odd styled opening is usually as printed
+    name = {"sc": "small capitals", "caps": "full capitals", "plain": "plain type (no small or full capitals)"}
+    return [f"{leaf}: opening in {name[s]} ({x!r}); most chapters open in {name[major]}"
+            for leaf, s, x in found if s != major]
 
 
 def _verse_stanzas(text, first):
