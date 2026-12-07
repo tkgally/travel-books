@@ -2841,6 +2841,17 @@ class Openings(unittest.TestCase):
         self.assertEqual([i.split(":")[0] for i in preflight.check_openings(sc)], ["p0030"])
         self.assertEqual(preflight.check_openings(sc[:2]), [])
 
+    def test_plain_opening_among_small_capitals(self):
+        """*Travels of a Naturalist* (2026-12-07): “To one who” where the print has T<sc>o</sc>, 2 of 22."""
+        pages = [("p0010", "[[page 1]]\n# Chapter I.\n\nE<sc>arly</sc> in the year.\n"),
+                 ("p0020", "[[page 9]]\n# Chapter II.\n\nTo one who delights.\n"),
+                 ("p0030", "[[page 19]]\n# Chapter III.\n\nW<sc>e</sc> sailed.\n")]
+        self.assertEqual([i.split(":")[0] for i in preflight.check_openings(pages)], ["p0020"])
+        plain = [("p0010", "[[page 1]]\n# Chapter I.\n\nEarly in the year.\n"),
+                 ("p0020", "[[page 9]]\n# Chapter II.\n\nTo one who.\n"),
+                 ("p0030", "[[page 19]]\n# Chapter III.\n\nW<sc>e</sc> sailed.\n")]
+        self.assertEqual(preflight.check_openings(plain), [])
+
     def test_observe(self):
         self.assertEqual(preflight.CHECKS["openings"][0], "observe")
 

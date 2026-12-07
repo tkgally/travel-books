@@ -1,0 +1,205 @@
+{
+ "id": "naturalist-japan-manchuria-adams",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "Travels of a Naturalist in Japan and Manchuria",
+ "short_title": "Travels of a Naturalist in Japan and Manchuria",
+ "authors": [
+  {
+   "name": "Arthur Adams",
+   "sort": "Adams, Arthur",
+   "born": 1820,
+   "died": 1878
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1870,
+ "edition_statement": "First edition",
+ "regions": [
+  "Brazil",
+  "South Africa",
+  "Indonesia",
+  "China",
+  "Korea",
+  "Russia",
+  "Japan"
+ ],
+ "period": "1850s",
+ "collection": "jatsi",
+ "summary": [
+  "Arthur Adams, a surgeon in the Royal Navy and a naturalist, describes the animals, plants, people, and places he met while serving in the surveying ship Actæon in the late 1850s. The ship sails by Rio Janeiro, the Cape of Good Hope, and Java to the China coast, where he collects near Canton, on the Yang-tsze-Kiang, and at the Great Wall.",
+  "The later chapters follow the survey to the Korea, the coast of Manchuria, Aniwa Bay in Saghalien, and the islands north of Yesso, where he meets the Ainos. In Japan he visits Hakodadi, Tsu-Sima, Sado, Nagasaki, the Inland Sea, and Yokohama. Most pages are about insects, shells, fishes, birds, and other creatures he caught and watched, with notes on the towns, temples, and people on shore. The book ends with Japanese books and the voyage home."
+ ],
+ "source": {
+  "ia_identifier": "Travelsnaturali00Adam",
+  "contributor": "National Library Board, Singapore",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The printed contents and the running title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The printed contents gives each chapter only as a list of its topics; the short titles of the chapters in the contents of this edition are the editor’s."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter",
+   "toc_title": "Chapter I. From Land’s End to Rio Janeiro",
+   "n": 2
+  },
+  {
+   "at": "p0032",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Rio Janeiro"
+  },
+  {
+   "at": "p0044",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Cape of Good Hope"
+  },
+  {
+   "at": "p0056",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Java and Mew Island"
+  },
+  {
+   "at": "p0070",
+   "kind": "chapter",
+   "toc_title": "Chapter V. The Pratas Shoal and the Canton River"
+  },
+  {
+   "at": "p0083",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Canton and Danes Island"
+  },
+  {
+   "at": "p0098",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. The Yang-tsze-Kiang"
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Miatau Islands and the Gulf of Pecheli"
+  },
+  {
+   "at": "p0124",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. The Great Wall"
+  },
+  {
+   "at": "p0139",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Korea and Its People"
+  },
+  {
+   "at": "p0152",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Korean Customs"
+  },
+  {
+   "at": "p0167",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Port of Mah-lu-san"
+  },
+  {
+   "at": "p0181",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. Russian Manchuria and Liao-tung"
+  },
+  {
+   "at": "p0199",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. Olga Bay and St. Vladimir Bay"
+  },
+  {
+   "at": "p0218",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. A Lake in Manchuria"
+  },
+  {
+   "at": "p0236",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. Risiri, Rifunsiri, and Aniwa Bay"
+  },
+  {
+   "at": "p0255",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. Hakodadi"
+  },
+  {
+   "at": "p0267",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. Tsu-Sima and Sado"
+  },
+  {
+   "at": "p0281",
+   "kind": "chapter",
+   "toc_title": "Chapter XIX. Nagasaki"
+  },
+  {
+   "at": "p0298",
+   "kind": "chapter",
+   "toc_title": "Chapter XX. The Inland Sea and Yokohama"
+  },
+  {
+   "at": "p0316",
+   "kind": "chapter",
+   "toc_title": "Chapter XXI. Simidsu"
+  },
+  {
+   "at": "p0337",
+   "kind": "chapter",
+   "toc_title": "Chapter XXII. The Literature of Japan and the Voyage Home"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "subjects": [
+  "natural history",
+  "naval surveying",
+  "Ainu"
+ ],
+ "keep_hyphens": [
+  "p0035",
+  "p0081",
+  "p0122",
+  "p0125",
+  "p0210",
+  "p0295",
+  "p0343",
+  "p0344"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-07",
+  "pages": 24,
+  "words": 4229,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "naturalist-japan-manchuria-adams v1"
+ }
+}

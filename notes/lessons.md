@@ -210,6 +210,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A printer may set an unusual accented letter throughout (o with a ring, o̊, for ö in Swedish names: *A Summer Tour in Finland*, about 60 places): drafts and judges type ö, ô or õ by turns. Crop every member of the `accents` groups enlarged; type the letter as printed (combining U+030A) and say so in `notes_on_text`.
 
 ## Trigger: drop capitals at chapter openings
+- A chapter opening whose first word has two letters (“As”, “To”, “No”) is typed plain by every stage where the print sets a capital and a small capital (A<sc>s</sc>): *Travels of a Naturalist*, 2 of 22 (2026-12-07); preflight `openings` lists such openings since then.
 - The drafts and the corrections pass type the capitals after a drop initial half as full capitals and half as small capitals, page by page (*A New Ride to Khiva*, 2026-11-29: 16 of 31 openings in small capitals, the print full capitals throughout): look at one opening on the scan and make them all alike by script after the judge.
 
 - Pictorial initials: the draft marked 6 of 11 as `[[image:]]` and typed the rest as plain capitals (*A Girl in the Karpathians*, 2026-11-27); the crop subagent found the others by looking at every chapter opening. Ask it to every time.
