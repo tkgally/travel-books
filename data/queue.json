@@ -3633,10 +3633,11 @@
    "place": "New York",
    "publisher": "The Century Co.",
    "images": 402,
-   "eligibility": "Vetted 2026-12-03 (Opus subagent). Gutenberg catalogue: nothing by Gillpatrick. Online Books Page: HathiTrust page images only. Open Library: Century 1911/1912 and Creative Media Partners 2022 (print on demand); also issued in London as 'Wanderings in Mexico' (Nash, 1912; IA wanderingsinmexi00gill). Exact-sentence web search: nothing. Not checked: Wikisource, Faded Page.",
+   "eligibility": "Vetted 2026-12-03 (Opus subagent). Gutenberg catalogue: nothing by Gillpatrick. Online Books Page: HathiTrust page images only. Open Library: Century 1911/1912 and Creative Media Partners 2022 (print on demand); also issued in London as 'Wanderings in Mexico' (Nash, 1912; IA wanderingsinmexi00gill). Exact-sentence web search: nothing. Not checked: Wikisource, Faded Page. Re-checked 2026-12-07: pg_catalog.csv (whole file) nothing by Gillpatrick; Wikisource search: none; exact-sentence web search (p. 252 “Felipa crouched motionless at the foot of the bed”): nothing; web search for the title: only the 1911/1912 Century edition, the London issue ‘Wanderings in Mexico’ (1912) and print-on-demand reprints.",
    "note": "Getty copy, 500 ppi. 14 chapters with summaries; 373 pp. About 52 photographs on about 31 plates counted in the page numbers; three pairs of leaves marked Delete in the scan data: check. A Mexican Herald correspondent, c. 1905–07: a muleback ride to a Durango mine, Mexico City, Morelia and Uruapan, Querétaro, Guadalajara, Chapala, Puebla, Jalapa, Tlaxcala; light, humorous; a meeting with Díaz.",
-   "status": "queued",
-   "checked": "2026-12-03"
+   "status": "in progress",
+   "checked": "2026-12-03",
+   "started": "2026-12-07"
   },
   {
    "ia": "ontrekintransvaa00roch",
