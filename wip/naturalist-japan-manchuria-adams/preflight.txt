@@ -1,0 +1,80 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0006-1 (Engraved portrait of a woman with long braided hair, large ring earrings and a nose ring, smoking a long pipe, in an oval frame with ornamental corners)
+            - missing image file for p0007-1 (vignette of a small furry animal standing upright, wearing a tortoise shell on its head and back, holding a pot and a leaf)
+[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: insert …INJAPANANDMANCHURIA.[]→[[Illustration:vignetteofasmallfurryanimalstandingupright,wea]TheMusina.(NativeofJ…
+            - JSON→ODT text: insert …anslationisreserved.[]→[[Illustration:Engravedportraitofawomanwithlongbraidedhair,la]…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[ FAIL (2)] links: every link inside the book's web pages and EPUB has a target
+            - web 01.html: missing image 'images/p0007-1.jpg'
+            - web 01.html: missing image 'images/p0006-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[ FAIL (2)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-bsxz137x/books/naturalist-japan-manchuria-adams/naturalist-japan-manchuria-adams.epub/OEBPS/text/01.xhtml(11,172): Referenced resource "OEBPS/images/p0007-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-bsxz137x/books/naturalist-japan-manchuria-adams/naturalist-japan-manchuria-adams.epub/OEBPS/text/01.xhtml(20,201): Referenced resource "OEBPS/images/p0006-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0035: …s with trumpet-|shaped, starlik… (hyphen removed; check) — the book hyphenates other “trumpet-” words: keep_hyphens?
+            - hyphen join at p0081: …low with heavy-|eared rice. The… (hyphen removed; check) — the book hyphenates other “heavy-” words: keep_hyphens?
+            - hyphen join at p0092: …rascible pachy-|derm, with a le… (hyphen removed; check)
+            - hyphen join at p0122: …rants and loud-|screaming gulls… (hyphen removed; check)
+            - hyphen join at p0125: …e saw a quaint-|looking watch-h… (hyphen removed; check) — the book prints “quaint-looking” elsewhere: keep_hyphens?
+            - hyphen join at p0136: …pers and green-|shanks ran pipi… (hyphen removed; check) — the book hyphenates other “green-” words: keep_hyphens?
+            - hyphen join at p0210: …orm of a great-|headed adder, a… (hyphen removed; check) — the book hyphenates other “great-” words: keep_hyphens?
+            - hyphen join at p0241: …snortings, dis-|sonant brayings… (hyphen removed; check)
+            - hyphen join at p0295: …flags and many-|coloured stream… (hyphen removed; check) — the book prints “many-coloured” elsewhere: keep_hyphens?
+            - hyphen join at p0343: … floating gulf-|weed, with its … (hyphen removed; check) — the book prints “gulf-weed” elsewhere: keep_hyphens?
+            - hyphen join at p0344: …cause the mast-|headman to sing… (hyphen removed; check)
+            - (and 11 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0012: 'Expedition to an Inland Lake—Search for New Specimens—Change of Scene—'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0007: after the caption: '[[center]] BY'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0311)
+            - cap: cap (p0154, p0301); câp (p0095)
+            - debris: débris (p0273, p0333, p0334); dêbris (p0066)
+            - perouse: perouse (p0188, p0190); pérouse (p0236, p0238, p0239, p0246, p0249, p0252)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0065: “perforate” — “perforated” is common (68; a letter dropped or transposed?)
+            - p0096: “teats” — “feats” is common (124)
+            - p0159: “camber” — “chamber” is common (415; a letter dropped or transposed?)
+            - p0310: “counte” — “counted” is common (315; a letter dropped or transposed?)
+            - p0338: “tits” — “fits” is common (88)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: naturalist-japan-manchuria-adams v1 — 11 to fix, 0 waived; to look at: hyphen-joins 12, contents 1, caption-tail 1, accents 4, rare-forms 5 — tools@603c4e942 2026-12-07

@@ -1,0 +1,7 @@
+The only difference I found is the semicolon: the page prints "fire ;" before "gipsy-fashion", and the draft has none.
+
+{"find": "around the fire; gipsy-fashion", "replace": "around the fire; gipsy-fashion"}
+
+Correction: the draft has "fire; gipsy-fashion" with no comma issue, so my entry above is a no-op. The draft already matches the page, which prints a semicolon there. Nothing needs to change.
+
+NONE
