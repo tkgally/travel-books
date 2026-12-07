@@ -15,10 +15,20 @@ Woodcuts in the text: Torghatten p0105, The Hestmann p0111, Lapp Hut p0135.
 Scan check (Opus subagent, 2026-12-07): all sheets; every folio; plates and edges: the faults above, otherwise complete.
 
 ## Decisions
+- Contents: printed as runs of topics only; contents entries are short titles of the editor's (`toc_title`), said in `notes_on_text`. Assumed. Running title above Chapter I (p0022) left out (`front`, n 1).
+- Advertisements p0370–p0393: their running heads (“—continued”) removed and their `#` headings made `##`, so the advertisements are one division (left out of the reading editions; in the JSON).
+- `keep_hyphens` p0122 (man-of-war), p0254 (blue-white); “over-hanging” joined (the book prints “overhanging” eight times).
+- Cover: the front cover has no title; cover.jpg is the title page.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-07 | Opus | 388 | 27.76 | no errors or refusals; 〓 on p0383 showed its outer column lost → the page taken from the Google scan and drafted again |
+| corrections | 2026-12-07 | Sonnet | 388 | 13.12 | 2 `[[cont]]` removals proposed, both right on the scan (p0148, p0191: indented) |
+| judge | 2026-12-07 | Opus | 2 spots | 0.08 | both draft |
+| crops | 2026-12-07 | Opus subagent | 10 + cover | – | 1 description corrected |
+| spot-read A | 2026-12-07 | Opus subagent | front matter, 37 special pages, chapter heads, preflight items, advertisements | – | 8 fixes: a page of footnote made `[[fn cont]]`, contents small capitals, a note's italics, 2 printed errors marked (“ot”, “Uni’ed”), a run-on after verse |
+| spot-read B | 2026-12-07 | Opus subagent | tess list (336), accent groups, closed compounds | – | Romsdál (a speck) → Romsdal; common-place; found p0198's line starts hidden in the gutter → page from the Google scan; three guessed words corrected |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
