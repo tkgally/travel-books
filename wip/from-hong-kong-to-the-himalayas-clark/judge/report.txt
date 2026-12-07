@@ -1,0 +1,6 @@
+judge opus: 5 spots on 5 pages: {'draft': 4, 'verified': 1}; cost $0.21
+p0005 #1 [draft, sure: medium] draft '150 NASSAU STREET, NEW YORK.' | verified '150 <sc>Nassau Street, New York.</sc>' | judge reads '150 NASSAU STREET, NEW YORK.'
+p0038 #1 [draft, sure: medium] draft 'Pressent' | verified 'Present' | judge reads 'Pressent'
+p0199 #1 [verified, sure: low] draft 'dépôt' | verified 'dépöt' | judge reads 'dépöt'
+p0221 #1 [draft, sure: high] draft 'splendor might' | verified 'splendour might' | judge reads 'splendor might'
+p0347 #1 [draft, sure: high] draft 'unacquaintted' | verified 'unacquainted' | judge reads 'unacquaintted'

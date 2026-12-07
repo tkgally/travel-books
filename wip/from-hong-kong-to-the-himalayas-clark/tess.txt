@@ -1,0 +1,28 @@
+# tess_compare: 336 pages; 23 word items; 1 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0008: pitch 35 against the book's 53 (0.66): small type typed as body text?
+## Words
+p0025: print?   file “the”, tesseract “AHL”
+p0027: print?   file “Jumping”, tesseract “Jumprne”
+p0040: print?   file “that”, tesseract “¢haz”
+p0048: print?   file “establishments”, tesseract “tablishments,”
+p0059: print?   file “only”, tesseract “ovly”
+p0086: print?   file “means”, tesseract “méans”
+p0098: print?   file “money”, tesseract “#oney”
+p0123: print?   file “Calcutta”, tesseract “Catcutta”
+p0133: print?   file “sin”, tesseract “szz”
+p0146: print?   file “meaning”, tesseract “(meariing”
+p0163: print?   file “Having”, tesseract “MHaving”
+p0172: print?   file “umbrella”, tesseract “brella”
+p0192: print?   file “gorgeous”, tesseract “gorgegus”
+p0195: print?   file “fakir”, tesseract “fakzr,”
+p0208: print?   file “laid”, tesseract “Jaid”
+p0254: print?   file “umbrella”, tesseract “umbrel-”
+p0266: print?   file “débris”, tesseract “dééris”
+p0298: print?   file “gentlemen”, tesseract “gendlemen”
+p0327: print?   file “example”, tesseract “exarnple.”
+p0327: print?   file “passes”, tesseract “fasses”
+p0359: print?   file “see”, tesseract “seé”
+p0361: print?   file “scoriæ”, tesseract “scoriz”
+p0369: print?   file “lost”, tesseract “Jost”
