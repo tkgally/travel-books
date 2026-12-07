@@ -30,6 +30,7 @@ Scan check (Opus subagent, 2026-12-07): all sheets; every folio; plates and edge
 | spot-read A | 2026-12-07 | Opus subagent | front matter, 37 special pages, chapter heads, preflight items, advertisements | – | 8 fixes: a page of footnote made `[[fn cont]]`, contents small capitals, a note's italics, 2 printed errors marked (“ot”, “Uni’ed”), a run-on after verse |
 | check | 2026-12-07 | Opus | 24 pages, 8,186 words | ~2.7 | 36 differences; 14 errors of the text, all on two advertisement pages (p0374: figures in prices typed inside italics, a printed “he” for “the”; p0384: small-capital heights, initials) → fixed |
 | check, 20 more | 2026-12-07 | Opus | 20 pages, 6,448 words | ~2.2 | 3 errors, all on one advertisement page (p0391: a quotation mark, a small capital, a comma) → fixed; 1 ambiguous (masque/masqne). The body text: 0 errors in 44 pages. Cause: the advertisements' small type, two columns and mixed italics; an Opus subagent then proofread all 24 advertisement pages for these kinds |
+| rendered look | 2026-12-07 | Opus subagent | 21 pages, EPUB | – | no layout faults; the summary's count of woodcuts corrected |
 | spot-read B | 2026-12-07 | Opus subagent | tess list (336), accent groups, closed compounds | – | Romsdál (a speck) → Romsdal; common-place; found p0198's line starts hidden in the gutter → page from the Google scan; three guessed words corrected |
 
 ## Versions
@@ -37,3 +38,5 @@ Scan check (Opus subagent, 2026-12-07): all sheets; every folio; plates and edge
 |---|---|---|---|---|
 
 ## Known issues
+- The book page lists the printer's errors corrected with p. 209 (a chapter summary) before pp. 2, 5, 14: the renderer takes the corrections in chapter headings first. A renderer change for a later session.
+- One word in the advertisements could not be settled on the scan (p0391 “masque” or “masqne”).
