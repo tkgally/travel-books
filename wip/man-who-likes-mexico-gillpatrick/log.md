@@ -4,8 +4,8 @@ IA: manwholikesmexic00gill_0 (Getty Research Institute; 412 leaves, 10 hidden "D
 Eligibility: re-checked 2026-12-07: pg_catalog.csv nothing by Gillpatrick; Wikisource none; exact-sentence web search (p. 252) nothing; title search: only the Century edition, the London issue (1912) and print-on-demand reprints.
 
 ## Status
-Stage reached: scan check good; Opus draft running (leaves 3–406 less the Delete leaves); Drive cache uploading (subagent).
-Next step: draft done → normalize → Sonnet corrections.
+Stage reached: (c) preflight PASS, re-transcription check done (1 error, fixed); rendered look running.
+Next step: rendered look → fixes → preflight → publish.py.
 
 ## Page map
 p0000 colour card (hidden) · p0001 cover · p0002 endpaper · p0003 half-title · p0004–p0005 blank · p0006 frontispiece “A Mexican charro” · p0007 title · p0008 copyright · p0009 dedication · p0011–p0013 Foreword (p0014 blank) · p0015–p0018 Contents · p0019–p0021 List of Illustrations (p0022 blank) · p0023 second half-title (p. 1) · p0024 epigraph (p. 2) · p0025 Chapter I (p. 3).
@@ -16,10 +16,21 @@ Plates: 47 plate leaves (frontispiece + 46), 72 pictures (25 plates with two), e
 Scan check (Opus subagent, 2026-12-07): all 11 sheets; every folio by tesseract; a dozen pages full size, every Delete leaf: complete, sharp, nothing cut off; verdict good.
 
 ## Decisions
+- Contents: the printed contents gives each chapter only as its run of topics (13–25 a chapter). The chapters keep them as `[[subtitle]]`; the contents entries are short titles of the editor's (`toc_title`, “Chapter I. From California to Durango”), said in `notes_on_text`. Assumed (easily changed).
+- Half-title p0023 and the verse on p0024 (“Land of the Sun”) made a short reading page (`front`, reading true, “Half-title and Verse”) so the verse is not lost; the running title above Chapter I (p0025) left out (`front`, n 1).
+- p0132 (Díaz portrait): the date and the facsimile signature printed under the photograph are the caption (“Mexico, May 20, 1898. Porfirio Diaz”); the crop is the photograph alone.
+- p0393: the two pictures put in page order (foreman above, storekeeper below); descriptions of p0393, p0333, p0239, p0305, p0347 corrected from the crops.
+- Pictures: 70 crops (72 photographs: p0192, p0305, p0333 have two under one caption, cropped together) plus the publisher's device on the title page; cover = front cover (title readable).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-07 | Opus | 394 | 27.14 | no errors, no refusals, no 〓 |
+| corrections | 2026-12-07 | Sonnet | 394 | 13.40 | 23 changes (14 markup) |
+| judge | 2026-12-07 | Opus | 9 spots | 0.41 | 6 draft, 1 verified, 1 neither (running heads); 2 printed misprints (Urnapan, festtivities) marked on crops; p0236 italic “colonche.” from the not-applied list |
+| crops | 2026-12-07 | Opus subagents ×2 | 48 leaves | – | 5 descriptions wrong, fixed |
+| spot-read | 2026-12-07 | Opus subagent | front matter, verse, lists, tess (72 items) | – | 6 changes: contents misprints Fiest, Floor marked; amost marked; a missing stop marked; p0284 inscription out of blockquote (full measure); the session undid an accent read from a speck (p0328 “Que”) |
+| check | 2026-12-07 | Opus | 24 pages, 7,341 words | 2.73 | 2 differences; 1 error of the text: p0284 upright figures “1520” inside an italic inscription typed italic → fixed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

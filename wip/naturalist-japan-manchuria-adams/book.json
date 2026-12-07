@@ -25,16 +25,21 @@
   "Russia",
   "Japan"
  ],
- "period": "",
+ "period": "1850s",
  "collection": "jatsi",
- "summary": "",
+ "summary": [
+  "Arthur Adams, a surgeon in the Royal Navy and a naturalist, describes the animals, plants, people, and places he met while serving in the surveying ship Actæon in the late 1850s. The ship sails by Rio Janeiro, the Cape of Good Hope, and Java to the China coast, where he collects near Canton, on the Yang-tsze-Kiang, and at the Great Wall.",
+  "The later chapters follow the survey to the Korea and its islands, the coast of Manchuria, the islands north of Yesso and Aniwa Bay in Saghalien, where he meets the Ainos, and Japan: Hakodadi, Tsu-Sima, Sado, Nagasaki, the Inland Sea, and Yokohama. Most pages are about insects, shells, fishes, birds, and other creatures he caught and watched, with notes on the towns, temples, and people on shore. The book ends with Japanese books and the voyage home."
+ ],
  "source": {
   "ia_identifier": "Travelsnaturali00Adam",
   "contributor": "National Library Board, Singapore",
   "hidden_leaves": []
  },
- "omitted_from_reading": "",
- "notes_on_text": [],
+ "omitted_from_reading": "The printed contents and the running title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The printed contents gives each chapter only as a list of its topics; the short titles of the chapters in the contents of this edition are the editor’s."
+ ],
  "history": [
   {
    "version": 1,
@@ -170,5 +175,10 @@
    "toc_title": "Chapter XXII. The Literature of Japan and the Voyage Home"
   }
  ],
- "frontispiece": "p0006-1"
+ "frontispiece": "p0006-1",
+ "subjects": [
+  "natural history",
+  "naval surveying",
+  "Ainu"
+ ]
 }
