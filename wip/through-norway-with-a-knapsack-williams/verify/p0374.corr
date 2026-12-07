@@ -1,0 +1,5 @@
+{"find": "price</i> 14<i>s., cloth.</i>", "replace": "price 14s., cloth.</i>"}
+{"find": "price</i> 10<i>s.</i> 6<i>d. cloth.</i>", "replace": "price 10s. 6d. cloth.</i>"}
+{"find": "price</i> 6<i>s. cloth.</i>", "replace": "price 6s. cloth.</i>"}
+{"find": "price</i> 4<i>s.</i>", "replace": "price 4s.</i>"}
+{"find": "8<i>vo,</i> 3<i>s.</i> 6<i>d., cloth, boards.</i>", "replace": "8<i>vo, 3s. 6d., cloth, boards.</i>"}

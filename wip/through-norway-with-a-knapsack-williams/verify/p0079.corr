@@ -1,0 +1,9 @@
+Differences: "barrière" is not italic in the image, so no change there. "whose rich brown" appears in the image where the draft has "whose rich brown", which matches. The draft has "polpette, that Pietro" and the image reads "polpette, that Pietro", which also matches. The draft has "caf<i>é</i>" with the accent inside the italic, so that matches too.
+
+Checking the remaining text, the draft reads "and its blazing fire" and the image agrees.
+
+{"find": "a kind of polpette, that", "replace": "a kind of polpette, that"}
+
+Actually, nothing differs, so:
+
+NONE

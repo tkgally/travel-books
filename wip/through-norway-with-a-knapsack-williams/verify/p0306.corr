@@ -1,0 +1,6 @@
+{"find": "catch a sight of Bruin", "replace": "catch a sight of Bruin"}
+{"find": "did not catch a sight", "replace": "did not catch sight"}
+
+Wait, the image reads "catch a sight of Bruin"? The scan shows "did not catch a sight of Bruin", so the draft is correct there. Only the following correction applies:
+
+{"find": "NONE_PLACEHOLDER", "replace": ""}

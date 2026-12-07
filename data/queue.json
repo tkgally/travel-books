@@ -3938,6 +3938,48 @@
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: nothing. Online Books Page: none. Wikisource: rate-limited, not checked — look before starting. Exact-sentence web search (“There isn't a single solitary thing in the Baedeker about Zelenika”): nothing. Reprints: Kessinger, Forgotten Books and other print-on-demand only. Also issued London, Hodder & Stoughton, 1910 (motoringinbalkan00hutcuoft, Toronto). Not checked: Faded Page, WorldCat.",
    "note": "University of California scan of the 1909 first edition, 400 ppi, 442 images. About 119 tinted photographs (list pp. vii–xi) on both sides of about 45 plate leaves, many sideways, often two to a side: count and match all at the scan check (IA's page map misses some); folding map not checked. Itinerary and distance table, index. A motor tour of spring 1908 from Trieste down the Dalmatian coast to Cetinje, then Mostar, Sarajevo, Jajce, Plitvice, Agram; much dialogue and incident."
+  },
+  {
+   "ia": "adventuresbeyond00matuuoft",
+   "slug": "adventures-beyond-the-zambesi-maturin",
+   "title": "Adventures beyond the Zambesi of the O'Flaherty, the Insular Miss, the Soldier Man, and the Rebel-Woman",
+   "author": "Mrs. Fred Maturin [Edith Cecil-Porch]",
+   "year": 1913,
+   "place": "London",
+   "publisher": "G. Bell and Sons",
+   "images": 446,
+   "status": "queued",
+   "checked": "2026-12-07",
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv (whole file): nothing by her. Online Books Page: HathiTrust and archive.org scans only. Wikisource: nothing. Faded Page book list: nothing. Exact-sentence web search (“this is the photograph of my fiancee, lying on a sofa, not of an elephant”): nothing. Reprints: Open Library has only the 1913 issues (Nash, Bell, Brentano's); no reprint found, not even print-on-demand. Not checked: WorldCat.",
+   "note": "Toronto scan, 400 ppi (Bell's Indian and Colonial Library issue, the same sheets as Eveleigh Nash's). A trek and hunting trip in Northern Rhodesia (Livingstone, Victoria Falls, the Kafue river and lakes), first person, the party under nicknames; about 391 pp., 47 chapters. 23 photographs on the frontispiece and 15 plate leaves (scandata: one pair at each place the list gives). Do NOT use adventuresbeyond00maturich (it is another book)."
+  },
+  {
+   "ia": "nilejournal00appluoft",
+   "slug": "nile-journal-appleton",
+   "title": "A Nile Journal",
+   "author": "T. G. Appleton [Thomas Gold Appleton]",
+   "year": 1876,
+   "place": "London",
+   "publisher": "Macmillan and Co.",
+   "images": 388,
+   "status": "queued",
+   "checked": "2026-12-07",
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: nothing by him. Online Books Page: none. Wikisource: only reference entries and catalogue pages. Faded Page: none. Exact-sentence web search (“the omnipotent fly pillages and tortures us at his will”): nothing. Reprints: Kessinger 2009 and Forgotten Books (print-on-demand); Open Library only the 1876 London and Boston editions. Not checked: WorldCat.",
+   "note": "Toronto scan, 400 ppi: all 13 wood-engraved plates (Eugene Benson) present; 'A Ghawazee', listed as facing p. 86, is bound as the frontispiece with a tissue guard (so also in the Illinois copy). Do not use nilejournalbytga00appl (lacks 'Ballas' facing p. 53). A dated journal of a dahabeah voyage from Cairo into Nubia (Abu Simbel), November 1874 to early 1875; witty, with the crew, the dragoman and villagers. About 307 pp. and advertisements."
+  },
+  {
+   "ia": "goingdownfromjer0000dunc",
+   "slug": "going-down-from-jerusalem-duncan",
+   "title": "Going Down from Jerusalem: The Narrative of a Sentimental Traveller",
+   "author": "Norman Duncan",
+   "year": 1909,
+   "place": "New York and London",
+   "publisher": "Harper & Brothers",
+   "images": 268,
+   "status": "queued",
+   "checked": "2026-12-07",
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: ten Duncan titles, not this one. Online Books Page: none. Wikisource: none. Faded Page: two other Duncan titles only. Exact-sentence web search (“called the Tribe of Them That Had Heard”): nothing. Reprints: print-on-demand only (Kessinger, BiblioBazaar, Forgotten Books, Wentworth, Palala). Open Library has a record 'Harper, 1919, 211 p.' (Library and Archives Canada): probably a later printing from the 1909 plates or a wrong date — confirm before starting. Not checked: WorldCat. Rule 4: a first-person caravan journey with many tales told by his companions inside it — judge at the start whether it is travel enough.",
+   "note": "Claremont copy, 360 ppi, 211 pp.; 17 plates by Lawren S. Harris (frontispiece and 16; scandata has one pair at each place the list gives). Other scans: goingdownfromjer00duncuoft, goingdownfromjer00duncrich. Damascus to Jerusalem, then by Beersheba and El Arish to Kantara. Literary style."
   }
  ],
  "rejected": [
@@ -5222,6 +5264,36 @@
   {
    "title": "Doughty, Afoot through the Kashmir Valleys (1901)",
    "why": "reprinted, Sagar, New Delhi, 1971; Gulshan Books, 2017",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Copping, A Journalist in the Holy Land (1911)",
+   "why": "Elibron Classics facsimile (a real reprint); scan lacks the plate facing p. 88",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Stent, Egypt and the Holy Land in 1842",
+   "why": "the IA item is a scan of a print-on-demand copy, volume 1 of 2 only",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Rankin, The White Man's Grave (1836)",
+   "why": "IA has volume 2 only",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "J. Johnston, Reality versus Romance in South Central Africa (1893)",
+   "why": "Frank Cass reprint, 1969",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Moubray, In South Central Africa (1912)",
+   "why": "a reprint listed (UC Berkeley record), not identified",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Moore, The Passing of Morocco; Tyndale, An Artist in Egypt; Gaunt, Alone in West Africa",
+   "why": "on Project Gutenberg",
    "checked": "2026-12-07"
   }
  ]
