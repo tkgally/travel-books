@@ -29,7 +29,7 @@
  "collection": "jatsi",
  "summary": [
   "Arthur Adams, a surgeon in the Royal Navy and a naturalist, describes the animals, plants, people, and places he met while serving in the surveying ship Actæon in the late 1850s. The ship sails by Rio Janeiro, the Cape of Good Hope, and Java to the China coast, where he collects near Canton, on the Yang-tsze-Kiang, and at the Great Wall.",
-  "The later chapters follow the survey to the Korea and its islands, the coast of Manchuria, the islands north of Yesso and Aniwa Bay in Saghalien, where he meets the Ainos, and Japan: Hakodadi, Tsu-Sima, Sado, Nagasaki, the Inland Sea, and Yokohama. Most pages are about insects, shells, fishes, birds, and other creatures he caught and watched, with notes on the towns, temples, and people on shore. The book ends with Japanese books and the voyage home."
+  "The later chapters follow the survey to the Korea, the coast of Manchuria, Aniwa Bay in Saghalien, and the islands north of Yesso, where he meets the Ainos. In Japan he visits Hakodadi, Tsu-Sima, Sado, Nagasaki, the Inland Sea, and Yokohama. Most pages are about insects, shells, fishes, birds, and other creatures he caught and watched, with notes on the towns, temples, and people on shore. The book ends with Japanese books and the voyage home."
  ],
  "source": {
   "ia_identifier": "Travelsnaturali00Adam",
@@ -180,5 +180,26 @@
   "natural history",
   "naval surveying",
   "Ainu"
- ]
+ ],
+ "keep_hyphens": [
+  "p0035",
+  "p0081",
+  "p0122",
+  "p0125",
+  "p0210",
+  "p0295",
+  "p0343",
+  "p0344"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-07",
+  "pages": 24,
+  "words": 4229,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "naturalist-japan-manchuria-adams v1"
+ }
 }
