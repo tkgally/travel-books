@@ -19,8 +19,11 @@
  "regions": [
   "Norway"
  ],
- "period": "",
- "summary": "",
+ "period": "1850s",
+ "summary": [
+  "W. Mattieu Williams walked and climbed through Norway alone with a knapsack in the 1850s and kept a diary, from which this book is made. He lands at Christiansand and Christiania, goes north by the Miosen Lake and the Guldbrandsdal to Trondhjem, and takes the coastal steamer past the Loffoden Islands to Tromsö, Alten, and Hammerfest, where he visits the Lapps.",
+  "Coming south again on foot, he crosses the fjelds, is lost and spends nights in the open, and goes by the Romsdal, the glaciers of the Justedal, the Naero Fiord, the Tyssedal and Skieggedal, and the Tellemark. He describes the farmhouse stations and the people he lodges with, the prices of food and beds, and the land itself, with much on glaciers, valleys, and waterfalls. The book has six tinted plates and three woodcuts."
+ ],
  "source": {
   "ia_identifier": "cu31924028464471",
   "contributor": "Cornell University Library",
@@ -58,9 +61,10 @@
    }
   }
  },
- "omitted_from_reading": "",
+ "omitted_from_reading": "The printed contents, the list of illustrations, the running title above Chapter I, and the publisher’s advertisements are in the JSON only.",
  "notes_on_text": [
-  "The book is transcribed from the Cornell University copy. The frontispiece, p. 1, p. 6, and two plates are taken from the Google scan of another copy of the same edition, because the Cornell copy lacks them or shows them damaged. The map that faced p. 1 is in neither scan."
+  "The book is transcribed from the Cornell University copy. The frontispiece, pp. 1 and 6, two plates, and a page of the advertisements are taken from the Google scan of another copy of the same edition, because the Cornell copy lacks them or shows them damaged. The map that faced p. 1 is in neither scan.",
+  "The printed contents gives each chapter only as a list of its topics; the short titles of the chapters in the contents of this edition are the editor’s."
  ],
  "history": [
   {
@@ -69,5 +73,133 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0022",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0022",
+   "kind": "chapter",
+   "toc_title": "Chapter I. The Coast and Christiania",
+   "n": 2
+  },
+  {
+   "at": "p0048",
+   "kind": "chapter",
+   "toc_title": "Chapter II. By Railway to the Miosen Lake"
+  },
+  {
+   "at": "p0069",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Guldbrandsdal"
+  },
+  {
+   "at": "p0087",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Farmhouse Stations and the Valley of the Gula"
+  },
+  {
+   "at": "p0099",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Trondhjem and the Coast to the North"
+  },
+  {
+   "at": "p0125",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. The Loffoden Islands and Tromsö"
+  },
+  {
+   "at": "p0146",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Alten, Hammerfest, and the Lapps"
+  },
+  {
+   "at": "p0163",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Lapp Encampment Again"
+  },
+  {
+   "at": "p0180",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. On Foot Again: The Orkedal"
+  },
+  {
+   "at": "p0199",
+   "kind": "chapter",
+   "toc_title": "Chapter X. Boating on the Fiords"
+  },
+  {
+   "at": "p0220",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Lost on the Fjeld"
+  },
+  {
+   "at": "p0242",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Saeter Life and the Nord Fjord"
+  },
+  {
+   "at": "p0259",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. The Glaciers of the Justedal"
+  },
+  {
+   "at": "p0280",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. The Naero Fiord and the Voring Foss"
+  },
+  {
+   "at": "p0302",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. The Tyssedal and Skieggedal"
+  },
+  {
+   "at": "p0319",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. The Tellemark"
+  },
+  {
+   "at": "p0333",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. A Tellemark Interior"
+  },
+  {
+   "at": "p0351",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. The Tin Sjoen"
+  },
+  {
+   "at": "p0366",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0370",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "subjects": [
+  "walking",
+  "glaciers"
+ ]
 }
