@@ -2241,6 +2241,24 @@ class AfterBlock(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["after-block"][0], "observe")
 
 
+class ClosedCompounds(unittest.TestCase):
+    """*From Hong-Kong to the Himalayas* (2026-12-07): three compounds split at a line end were typed closed up
+    (“sightseeing”) where the book prints them hyphenated in mid-line. Invented text."""
+
+    def test_listed(self):
+        pages = [("p0001", "[[page 1]]\nWe went sight-seeing at noon.\n\nNo sightseeing in the heat."),
+                 ("p0002", "[[page 2]]\nA sightseeing party; a by-gone age; Sightseeing in capitals; more sight-seeing.")]
+        items = preflight.check_closed_compounds(pages)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0001", "p0002"])
+
+    def test_not_listed(self):
+        pages = [("p0001", "[[page 1]]\nWe went sight-seeing.\n\n[[image: a sightseeing party]]\n\nA [[corr sight-seing|sight-seeing]] day; bygone days.")]
+        self.assertEqual(preflight.check_closed_compounds(pages), [])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["closed-compounds"][0], "observe")
+
+
 class DoubledWords(unittest.TestCase):
     """*A Journey to Marocco* (2026-11-28): seven words repeated across a line end (“of | of”), copied by every stage
     and listed by no check; a spot-read's regex sweep found them. Preflight lists a word repeated with nothing

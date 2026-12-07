@@ -70,6 +70,7 @@ CHECKS = collections.OrderedDict([
     ("doubled-words",   ("observe", "a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading")),
     ("image-titles",    ("observe", "a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?")),
     ("invisible",       ("observe", "invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?")),
+    ("closed-compounds", ("observe", "a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan")),
     ("after-block",     ("observe", "a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("images",          ("enforce", "image files not used by any page")),
@@ -277,6 +278,33 @@ def check_invisible(pages):
             if unicodedata.category(ch) in ("Cf", "Cc", "Co", "Zs"):
                 name = unicodedata.name(ch, "U+%04X" % ord(ch))
                 items.append(f"{leaf}: {name} (U+{ord(ch):04X}) in …{text[max(0, i - 20):i + 20]!r}…")
+    return items
+
+
+def check_closed_compounds(pages):
+    """*From Hong-Kong to the Himalayas* (2026-12-07): the re-transcription check found “sightseeing” where the print
+    has “sight-|seeing” at a line end and the book prints “sight-seeing” in mid-line; a sweep found two more
+    (by-gone, sun-stroke) in 15 such words. Lists each closed occurrence (lower case) of a word that the book
+    hyphenates at least as often as it closes up."""
+    def plain(t):
+        t = re.sub(r"\[\[(?:image|caption)[^\]]*\]\]", " ", t)
+        t = re.sub(r"\[\[corr ([^|\]]*)\|[^\]]*\]\]", r"\1", t)
+        return re.sub(r"<[^>]+>", "", t)
+    hyph, closed = collections.Counter(), collections.Counter()
+    texts = [(leaf, plain(text)) for leaf, text in pages]
+    for _, t in texts:
+        for m in re.finditer(r"(?<![-\w])([a-z]{2,})-([a-z]{2,})(?![-\w])", t):
+            hyph[m.group(1) + m.group(2)] += 1
+    for _, t in texts:
+        for m in re.finditer(r"(?<![-\w])([a-z]{5,})(?![-\w])", t):
+            if m.group(1) in hyph:
+                closed[m.group(1)] += 1
+    items = []
+    for leaf, t in texts:
+        for m in re.finditer(r"(?<![-\w])([a-z]{5,})(?![-\w])", t):
+            w = m.group(1)
+            if w in hyph and hyph[w] >= closed[w]:
+                items.append(f"{leaf}: “{w}” (the book also has it hyphenated, {hyph[w]}×)")
     return items
 
 
@@ -1222,6 +1250,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["missing-stop"] = check_missing_stop(pages)
         res["invisible"] = check_invisible(pages)
         res["after-block"] = check_after_block(pages)
+        res["closed-compounds"] = check_closed_compounds(pages)
         res["doubled-words"] = check_doubled_words(pages)
         pub = os.path.join(os.path.dirname(HERE), "books")
         corpus = corpus_counts(pub)
