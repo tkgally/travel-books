@@ -210,5 +210,16 @@
  "keep_hyphens": [
   "p0122",
   "p0254"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-07",
+  "pages": 24,
+  "words": 8186,
+  "differences": 36,
+  "errors": 14,
+  "fixed": 14,
+  "seed": "through-norway-with-a-knapsack-williams v1"
+ }
 }
