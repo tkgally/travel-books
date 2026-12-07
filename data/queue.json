@@ -3867,6 +3867,48 @@
    "eligibility": "JATSI 115. Vetted 2026-12-05 (Opus subagent). Rules 1, 2, 4 met; rule 3 NOT met (lower priority). Rule 1: Library of Congress scan, jp2 500 ppi colour, folios continuous to 306, the only scan found with the folding map (UC ramblesinjapanla00trisrich, which JATSI links, lacks it; Toronto ramblesinjapanla00tris has a foldout; UCLA ramblesinjapanla00trisiala the London RTS issue). Rule 2: not in pg_catalog.csv; Online Books Page: HathiTrust only; Wikisource: no index; sentence search none; Faded Page not searched. Rule 3: Cambridge Library Collection 2012 (ISBN 9781108045858); Ganesha / Edition Synapse 2004–05 ('Japan in English' vol. 39). Rule 4: the author's daily journal of his own visit.",
    "note": "Revell issue of the RTS sheets (title page: New York, Chicago and Toronto, an RTS London line, no date). 45 Whymper wood-engravings in the page numbering (some full-page), frontispiece, folding map (leaf 317 in scandata): compare the list of illustrations with the pages. 10 chapters, pp. 13–306, index. Japanese script unlikely.",
    "order": 329
+  },
+  {
+   "ia": "narrativeofjour00mont",
+   "slug": "journey-guatemala-montgomery",
+   "title": "Narrative of a Journey to Guatemala, in Central America, in 1838",
+   "author": "G. W. Montgomery [George Washington Montgomery]",
+   "year": 1839,
+   "place": "New York",
+   "publisher": "Wiley & Putnam",
+   "images": 210,
+   "status": "queued",
+   "checked": "2026-12-07",
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Smithsonian/BHL scan, jp2 500 ppi; folios run to 193 with no gaps (the only jumps are OCR misreads). The first ~20 leaves are marbled endpapers. Library of Congress scans narrativeofjourn00mont and narrativeofjourn01mont (400 ppi) are fallbacks. Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust page images only. Wikisource search: only Maudslay and Appletons'. Darwin Online: nothing found by web search. Exact-sentence search ('to appeal always to a woman rather than to any of my own sex'): nothing. A Wooster 'COW Latin America' page is a short essay, not the text. Faded Page not checked (script-driven search). Rule 3: Open Library has 1839; a 1981 Lost Cause Press microfiche (not an edition); print-on-demand only (Creative Media Partners, Franklin Classics, British Library Historical Print Editions). Rule 4: the author's own journey as a US government agent, Havana – Belize – Izabal – Guatemala City – San Salvador and back, 1838.",
+   "note": "24 chapters, pp. 9–193 after contents and dedication; no illustrations found. Some Spanish phrases and a Spanish couplet. Muleteers, an ex-friar host, hacienda life, Carrera's civil war in the background."
+  },
+  {
+   "ia": "hoosierinhondura00morl",
+   "slug": "hoosier-honduras-morlan",
+   "title": "A Hoosier in Honduras",
+   "author": "Albert Morlan",
+   "year": 1897,
+   "place": "Indianapolis",
+   "publisher": "El Dorado Publishing Company",
+   "images": 234,
+   "status": "queued",
+   "checked": "2026-12-07",
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Library of Congress scan, jp2 400 ppi (not the Google copy ahoosierinhondu00morlgoog). Running heads drop out of the old OCR in places; the folios picked up rise steadily to 215 and the OCR runs straight through. Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust page images only. Wikisource: nothing. Exact-sentence search ('ducks, geese and babies meet on terms of perfect equality'): nothing. Faded Page not checked. Rule 3: Open Library 1897 plus print-on-demand only (Creative Media Partners, Franklin Classics). Rule 4: the author's own three months' ride through Belize, Guatemala, Honduras and Nicaragua in the 1890s, partly as diary entries.",
+   "note": "Title page says 'Illustrated' (half-tones in the text, some captioned); no printed list: count them at the scan check. 12 chapters and a joking preface; text ends p. 215, then an engraver's advertisement leaf. Copyright 1897. Many printer's errors ('immagine', 'shaddows'): mark carefully. A village wedding, coffee trains, gold-seekers."
+  },
+  {
+   "ia": "worldsroughhandt00whit",
+   "slug": "worlds-rough-hand-whitmarsh",
+   "title": "The World’s Rough Hand: Toil and Adventure at the Antipodes",
+   "author": "H. Phelps Whitmarsh [Hubert Phelps Whitmarsh]",
+   "year": 1898,
+   "place": "New York",
+   "publisher": "The Century Co.",
+   "images": 256,
+   "status": "queued",
+   "checked": "2026-12-07",
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Boston University scan, jp2 500 ppi; folios and running heads run without a gap to 233 (not the Google scans). Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust only. Wikisource: only an encyclopedia entry on the author. Web search for gutenberg.net.au, Wikisource or Faded Page: nothing. Exact-sentence search ('it was the fashion in Cossack to have one's hair cut'): nothing. Faded Page direct search not checked. Rule 3: Open Library 1898 plus Kessinger 2007 (print-on-demand); nothing else found. Rule 4: the author's own years in Australia after leaving the sea: sundowning, silver-fields, Port Adelaide, coasting, beach-combing at Cossack and Roebourne, pearl-diving, a cyclone.",
+   "note": "12 chapters, pp. 1–233; no illustrations. A few footnotes on sailors' and bush slang. Strongest in the pearling chapters (IX–XI); Western Australia."
   }
  ],
  "rejected": [
@@ -5117,6 +5159,26 @@
    "title": "R. H. R., Rambles in Istria, Dalmatia and Montenegro (1875)",
    "why": "on Project Gutenberg (#57400)",
    "checked": "2026-12-04"
+  },
+  {
+   "title": "Haydon, Five Years' Experience in Australia Felix (1846)",
+   "why": "facsimile, Queensberry Hill Press, Melbourne, 1983",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Barlow, Kaipara (1888)",
+   "why": "on Project Gutenberg (#64112)",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "F. A. Roberts, By Forest Ways in New Zealand (1910)",
+   "why": "on Project Gutenberg (#46161)",
+   "checked": "2026-12-07"
+  },
+  {
+   "title": "Mary E. Anderson, Scenes in the Hawaiian Islands and California (1865)",
+   "why": "on Project Gutenberg (#28034)",
+   "checked": "2026-12-07"
   }
  ]
 }
