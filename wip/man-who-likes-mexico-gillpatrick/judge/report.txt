@@ -1,0 +1,10 @@
+judge opus: 9 spots on 9 pages: {'draft': 6, 'neither': 1, 'verified': 1, 'draft (could not undo: edit by hand)': 1}; cost $0.41
+p0016 #1 [draft, sure: medium] draft '[[page ?]]\n\n[[cont]]Ma' | verified '[[page ?]]\n\n# Contents.\n\n[[cont]]Ma' | judge reads '[[page ?]]\n\n[[cont]]Ma'
+p0017 #1 [neither, sure: medium] draft '[[page ?]]\n\n[[center]]' | verified '[[page ?]]\n\n# Contents.\n\n[[center]]' | judge reads '[[page ?]]\n\nCONTENTS\n\n[[center]]'
+p0020 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page ?]]\n\n# List of Illustrations.' | judge reads '[[page ?]] (only the running head "LIST OF ILLUSTRATIONS", with no period, is printed above the list)'
+p0021 #1 [verified, sure: medium] draft '[[page ?]]' | verified '[[page ?]]\n\n# List of Illustrations' | judge reads '[[page ?]]\n\n# LIST OF ILLUSTRATIONS'
+p0023 #1 [draft, sure: high] draft '[[center]] THE MAN WHO LIKES MEXICO' | verified '[[center]] T<sc>he</sc> M<sc>an</sc> W<sc>ho</sc> L<sc>ikes</sc> M<sc>exico</sc>' | judge reads '[[center]] THE MAN WHO LIKES MEXICO'
+p0025 #1 [draft, sure: medium] draft 'FROM boyhood' | verified 'F<sc>rom</sc> boyhood' | judge reads 'FROM boyhood'
+p0050 #1 [draft, sure: medium] draft 'I AWOKE to' | verified 'I<sc>awoke</sc> to' | judge reads 'I AWOKE to'
+p0167 #1 [draft (could not undo: edit by hand), sure: medium] draft 'Urnapan' | verified 'Uruapan' | judge reads 'Urnapan'
+p0354 #1 [draft, sure: high] draft 'festtivities' | verified 'festivities' | judge reads 'festtivities'
