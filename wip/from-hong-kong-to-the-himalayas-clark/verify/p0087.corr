@@ -1,6 +1,0 @@
-{"find": "extending from", "replace": "extending from"}
-{"find": "bevy of", "replace": "bevy of"}
-
-Wait — I need to correct that. The image shows "bevy" and the draft has "bevy", and "extending" matches too. Those two lines are no-ops. Here is the corrected list:
-
-{"find": "near the bevy of boats", "replace": "near the bevy of boats"}

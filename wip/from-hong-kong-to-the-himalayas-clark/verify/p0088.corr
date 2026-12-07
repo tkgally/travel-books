@@ -1,3 +1,0 @@
-The italic comma after "Sha-min" looks italic in the image, so it belongs inside the tag.
-
-{"find": "<i>Sha-min</i>,", "replace": "<i>Sha-min,</i>"}

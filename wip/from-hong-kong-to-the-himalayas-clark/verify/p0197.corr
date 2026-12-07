@@ -1,3 +1,0 @@
-The first paragraph has a paragraph indent in the image, so the `[[cont]]` marker is wrong. Here is the correction:
-
-{"find": "[[cont]]He became", "replace": "He became"}
