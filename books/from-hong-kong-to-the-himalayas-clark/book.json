@@ -1,0 +1,100 @@
+{
+ "id": "from-hong-kong-to-the-himalayas-clark",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "From Hong-Kong to the Himalayas",
+ "subtitle": "Or, Three Thousand Miles through India",
+ "short_title": "From Hong-Kong to the Himalayas",
+ "authors": [
+  {
+   "name": "E. Warren Clark",
+   "sort": "Clark, E. Warren",
+   "born": 1849,
+   "died": 1907
+  }
+ ],
+ "place": "New York",
+ "publisher": "American Tract Society",
+ "year": 1880,
+ "edition_statement": "First edition",
+ "regions": [
+  "Hong Kong",
+  "China",
+  "Vietnam",
+  "Singapore",
+  "Malaysia",
+  "India",
+  "Yemen"
+ ],
+ "period": "1870s",
+ "summary": [
+  "E. Warren Clark, an American teacher, leaves Japan after four years there and travels home by way of China and India. He begins in Hong-Kong and Canton, where he describes the streets, temples, prisons, and an execution ground, and makes excursions into the country around. He then sails by Saigon, Singapore, and Penang to Calcutta.",
+  "In India, between the spring and the beginning of the rains, he visits Calcutta, Benares, Cawnpore, Agra and the Taj-Mahal, and Delhi, goes on to Dehra-Doon, and spends three weeks among the Himalayas near Mussoorie. He returns by train to Bombay and sails home by Aden and the Red Sea. He describes the American and British missions he visited as well as the sights. The book has a map and thirty-one engravings."
+ ],
+ "source": {
+  "ia_identifier": "fromhongkongtohi00clar_0",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   377
+  ]
+ },
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the running title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The map bound after the list of illustrations is shown at the start of Chapter I."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  },
+  {
+   "at": "p0008",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0011",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0011",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "frontispiece": [
+  "p0004-1",
+  "p0009-1"
+ ],
+ "subjects": [
+  "missions"
+ ],
+ "keep_hyphens": [
+  "p0137"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-07",
+  "pages": 24,
+  "words": 5022,
+  "differences": 1,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "from-hong-kong-to-the-himalayas-clark v1"
+ }
+}
