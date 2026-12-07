@@ -3749,11 +3749,13 @@
    "place": "London",
    "publisher": "Smith, Elder and Co.",
    "images": 398,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-04",
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no match. Runeberg: raw unproofread OCR behind page images (does not count). Reprints: print on demand only (Kessinger, HardPress, Franklin Classics, Forgotten Books, Legare, Hansebooks). Not checked: Faded Page, WorldCat. Re-checked 2026-12-07: pg_catalog.csv has two other books by Williams (The Chemistry of Cookery, Science in Short Chapters), not this one.",
    "note": "Cornell scan: text complete, pp. 1–332 continuous; four tinted plates present; the frontispiece ‘The Midnight Sun’ photographed cropped, the plate ‘The Skieggedals Foss’ (facing p. 266) absent, the map absent. The Google scan of the same 1859 setting (throughnorwaywi04willgoog) has the full frontispiece and the Skieggedals plate: take those two leaves from it (workflow §1.4, extra_leaves); the map is in neither (a missing map alone is allowed; said in notes_on_text). A solitary walking tour: fjords, glaciers, Lapps; very readable.",
-   "started": "2026-12-07"
+   "started": "2026-12-07",
+   "version": 1,
+   "published": "2026-12-07"
   },
   {
    "ia": "ourjourneyaroun00clar",
