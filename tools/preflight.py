@@ -69,6 +69,8 @@ CHECKS = collections.OrderedDict([
     ("running-heads",   ("observe", "a heading at a page top that repeats a heading of the page before: a running head typed as a heading?")),
     ("doubled-words",   ("observe", "a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading")),
     ("image-titles",    ("observe", "a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?")),
+    ("invisible",       ("observe", "invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?")),
+    ("after-block",     ("observe", "a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
@@ -261,6 +263,35 @@ def check_markup(pages):
                 items.append(f"{leaf}: '#' inside a line (heading not on its own line?): {ln.strip()[:70]!r}")
         if re.search(r"\[\[(cont|right|center|subtitle|caption)\]\]\s*$", text, flags=re.M):
             items.append(f"{leaf}: a marker with no text after it")
+    return items
+
+
+def check_invisible(pages):
+    """Format (Cf), control (Cc), private-use (Co) and odd space (Zs) characters: none belongs in a page file.
+    *The Antipodes and Round the World* v2 (2026-12-05): a judge returned “Mac\u00adDonnell” with a soft hyphen."""
+    items = []
+    for leaf, text in pages:
+        for i, ch in enumerate(text):
+            if ch in " \n\t":
+                continue
+            if unicodedata.category(ch) in ("Cf", "Cc", "Co", "Zs"):
+                name = unicodedata.name(ch, "U+%04X" % ord(ch))
+                items.append(f"{leaf}: {name} (U+{ord(ch):04X}) in …{text[max(0, i - 20):i + 20]!r}…")
+    return items
+
+
+def check_after_block(pages):
+    """A sentence that runs on after a verse or quotation is a paragraph marked `[[cont]]` (page-markup.md); the
+    spot-reads of the books 181–188 found 8, 10 and 25 such paragraphs unmarked (review of 2026-12-07)."""
+    items, after = [], False
+    for leaf, text in pages:
+        for ln in text.splitlines():
+            s = ln.strip()
+            if not s or re.fullmatch(r"\[\[page [^\]]*\]\]", s):
+                continue
+            if after and re.match(r"[a-z]", s):
+                items.append(f"{leaf}: {s[:60]!r}")
+            after = s in ("</verse>", "</blockquote>")
     return items
 
 
@@ -1181,6 +1212,8 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["accents"] = check_accents(pages)
         res["misprints"] = check_misprints(pages)
         res["missing-stop"] = check_missing_stop(pages)
+        res["invisible"] = check_invisible(pages)
+        res["after-block"] = check_after_block(pages)
         res["doubled-words"] = check_doubled_words(pages)
         pub = os.path.join(os.path.dirname(HERE), "books")
         corpus = corpus_counts(pub)

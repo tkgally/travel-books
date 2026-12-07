@@ -2204,6 +2204,43 @@ class MissingStop(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["missing-stop"][0], "observe")
 
 
+class InvisibleCharacters(unittest.TestCase):
+    """*The Antipodes and Round the World* v2 (2026-12-05): a judge returned “Mac\u00adDonnell” with a soft hyphen,
+    invisible in the editions; preflight lists such characters (review after 188 books, 2026-12-07). Invented text."""
+
+    def test_listed(self):
+        pages = [("p0001", "[[page 1]]\nMr. Mac\u00adDonnell came.\n\nA\u200bB and \ufeffC; x\u00a0y")]
+        items = preflight.check_invisible(pages)
+        self.assertEqual(len(items), 4)
+        self.assertIn("SOFT HYPHEN", items[0])
+
+    def test_not_listed(self):
+        pages = [("p0001", "[[page 1]]\nPlain text, with\ttab and “quotes” — and é, ā, ſ.\n")]
+        self.assertEqual(preflight.check_invisible(pages), [])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["invisible"][0], "observe")
+
+
+class AfterBlock(unittest.TestCase):
+    """Spot-reads of *Travels in the Sandwich and Society Islands*, *Our Journey Around the World* and *The Footpath
+    and Highway* found 8, 10 and 25 paragraphs running on after a verse without `[[cont]]`; preflight lists a paragraph
+    after a block that starts in lower case (review after 188 books, 2026-12-07). Invented text."""
+
+    def test_listed(self):
+        pages = [("p0001", "[[page 1]]\nHe sang:\n\n<verse>\nCome away\n</verse>\n\nand we went.\n\n<blockquote>\nA note.\n</blockquote>"),
+                 ("p0002", "[[page 2]]\n\nwhich he wrote.")]
+        items = preflight.check_after_block(pages)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0001", "p0002"])
+
+    def test_not_listed(self):
+        pages = [("p0001", "[[page 1]]\n<verse>\nCome away\n</verse>\n\n[[cont]]and we went.\n\n<verse>\nGo\n</verse>\n\nThen we rode.\n\nand a plain line.")]
+        self.assertEqual(preflight.check_after_block(pages), [])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["after-block"][0], "observe")
+
+
 class DoubledWords(unittest.TestCase):
     """*A Journey to Marocco* (2026-11-28): seven words repeated across a line end (“of | of”), copied by every stage
     and listed by no check; a spot-read's regex sweep found them. Preflight lists a word repeated with nothing

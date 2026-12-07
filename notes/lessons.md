@@ -18,6 +18,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 | Headings that differ from the printed contents | preflight `contents` (observe) |
 | Small capitals typed as capitals; old spacing left in | `normalize.py`; preflight `sc-caps`, `spacing` |
 | A builder change breaking an earlier book | test `Books` |
+| An invisible character in a page file (a judge’s soft hyphen in “Mac\u00adDonnell”, *The Antipodes* v2) | preflight `invisible` (observe, review of 2026-12-07) |
+| A sentence running on after a verse or quotation left without `[[cont]]` (spot-reads found 8–25 a book) | preflight `after-block` (observe, review of 2026-12-07): paragraphs after a block that start in lower case |
 | Lines above the `#` heading of a left-out division (a catalogue's address, a date) ending the last reading page; catalogue `#` parts without a divisions entry becoming reading chapters (*Picnic Party*, *Finland*, *Canaries*, *Jamaica*) | preflight `omitted-edges` (observe; review after 125 books) |
 | Headings, chapter titles or captions left in capitals | preflight `heading-caps` |
 | A missing illustration file crashing the EPUB build [found by the tests, 2026-11-19] | compiler warning; test |
@@ -64,7 +66,6 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Always
 
-- A judge can return an invisible character: “Mac\u00adDonnell” with a soft hyphen (U+00AD) in *The Antipodes and Round the World* v2 (2026-12-05), where the verifier split the name at a line end. `grep -l $'\xc2\xad' pages/*.txt` before building (a candidate for preflight at the next review).
 - A scan fetched from IA is cached in Drive at once, even if the book then goes to `waiting` or is rejected: *Niphon* was fetched twice (2026-11-23 and 2026-11-25).
 - **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
   passages [p2e]. Two differently biased readings, differences judged.
