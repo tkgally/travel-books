@@ -1,0 +1,4 @@
+judge opus: 3 spots on 3 pages: {'verified': 1, 'draft': 2}; cost $0.12
+p0010 #1 [verified, sure: medium] draft 'Hornbills <pref>42' | verified 'Hornbills: <pref>42' | judge reads 'Hornbills: <pref>42'
+p0212 #1 [draft, sure: high] draft 'the frontal bone to the occip' | verified 'the frontal to the occip' | judge reads 'the frontal bone to the occip'
+p0348 #1 [draft, sure: medium] draft '<sc>bradbury, evans, and co., printers, whitefriars, london.</sc>' | verified '<sc>Bradbury, Evans, and Co., Printers, Whitefriars, London.</sc>' | judge reads '<sc>bradbury, evans, and co., printers, whitefriars, london.</sc>'

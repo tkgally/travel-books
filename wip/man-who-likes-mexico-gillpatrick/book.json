@@ -5,17 +5,173 @@
  "title": "The Man Who Likes Mexico",
  "subtitle": "The Spirited Chronicle of Adventurous Wanderings in Mexican Highways and Byways",
  "short_title": "The Man Who Likes Mexico",
- "authors": [{"name": "Wallace Gillpatrick", "sort": "Gillpatrick, Wallace", "born": 1862, "died": 1925}],
+ "authors": [
+  {
+   "name": "Wallace Gillpatrick",
+   "sort": "Gillpatrick, Wallace",
+   "born": 1862,
+   "died": 1925
+  }
+ ],
  "place": "New York",
  "publisher": "The Century Co.",
  "year": 1911,
  "edition_statement": "First edition",
- "regions": ["Mexico"],
- "period": "",
- "summary": "",
- "source": {"ia_identifier": "manwholikesmexic00gill_0", "contributor": "Getty Research Institute", "hidden_leaves": [0, 146, 147, 180, 181, 194, 195, 222, 223, 276, 277, 411]},
- "omitted_from_reading": "",
- "notes_on_text": [],
- "history": [{"version": 1, "date": "2026-12-07", "note": "First publication."}],
- "divisions": []
+ "regions": [
+  "Mexico"
+ ],
+ "period": "1900s",
+ "summary": [
+  "Wallace Gillpatrick, an American who wrote for the English-language Mexican Herald of Mexico City under the name “The Man Who Likes Mexico,” describes journeys made in his first two years of a residence of nearly six in Mexico, under President Porfirio Diaz. He rides by mule over the mountains of Durango to a mine and spends a Christmas there, then travels from Mexico City to Morelia, Lake Patzcuaro, Uruapan, Queretaro, Guadalajara, Lake Chapala, Guanajuato, Aguascalientes, Puebla, Jalapa, and Tlaxcala.",
+  "The book is light in tone and friendly to Mexico and its people. It tells stories of lost mines, describes a meeting with Diaz, festivals, a bull-fight, folk songs (some given in Spanish), and the lives of peons, mule drivers, and servants. There are 72 photographs."
+ ],
+ "source": {
+  "ia_identifier": "manwholikesmexic00gill_0",
+  "contributor": "Getty Research Institute",
+  "hidden_leaves": [
+   0,
+   146,
+   147,
+   180,
+   181,
+   194,
+   195,
+   222,
+   223,
+   276,
+   277,
+   411
+  ]
+ },
+ "omitted_from_reading": "The half-title before the title page, the printed contents, the list of illustrations, and the running title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The printed contents gives each chapter only as a list of its topics; the short titles of the chapters in the contents of this edition are the editor’s.",
+  "The scan has ten extra leaves that photograph the open book again where the scanning restarted; they are not part of the text, and every page they show is transcribed from its own leaf."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "reading": true,
+   "toc_title": "Half-title and Verse"
+  },
+  {
+   "at": "p0025",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "Chapter I. From California to Durango",
+   "n": 2
+  },
+  {
+   "at": "p0050",
+   "kind": "chapter",
+   "toc_title": "Chapter II. The Ride to Huahuapan"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter",
+   "toc_title": "Chapter III. Stories of Lost Mines"
+  },
+  {
+   "at": "p0104",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Zacatecas and Mexico City"
+  },
+  {
+   "at": "p0150",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Morelia, Patzcuaro, and Uruapan"
+  },
+  {
+   "at": "p0184",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Queretaro and Guadalajara"
+  },
+  {
+   "at": "p0212",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Lake Chapala, Silao, and Guanajuato"
+  },
+  {
+   "at": "p0233",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Leon, Lagos, Aguascalientes, and Puebla"
+  },
+  {
+   "at": "p0261",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Jalapa and Tlaxcala"
+  },
+  {
+   "at": "p0290",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Fiesta of Covadonga and the Eve of Independence"
+  },
+  {
+   "at": "p0320",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Back to Durango and over the Mountains"
+  },
+  {
+   "at": "p0340",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. The Last Descent and Christmas at the Mines"
+  },
+  {
+   "at": "p0362",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. The Mine and the Peon"
+  },
+  {
+   "at": "p0390",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. A Mountain Flood and the End of the Ride"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "subjects": [
+  "Mexico",
+  "mining",
+  "travel by mule"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-07",
+  "pages": 24,
+  "words": 7341,
+  "differences": 2,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "man-who-likes-mexico-gillpatrick v1"
+ }
 }
