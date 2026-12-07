@@ -1,6 +1,0 @@
-{"find": "thick, long black", "replace": "thick, long black"}
-{"find": "[[cont]]blood", "replace": "[[cont]]blood"}
-
-Checking for actual differences: "mozo" should be italic.
-
-{"find": "ugly mozo into", "replace": "ugly <i>mozo</i> into"}

@@ -302,6 +302,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Trigger: quotations in another language
 
+- Upright figures inside an italic quotation (a year in a Spanish inscription, *The Man Who Likes Mexico* p. 252, 2026-12-07) were typed inside the italics by every stage, the kind of error the first weekly audit found 18 times: the re-transcription check caught it. Look at the figures of every italic passage on the spot-read.
+
 - Drafts close up the printed space after an elided Italian article ("l’ affare" → "l’affare") in some places and keep it
   in others (*Journey through the Caucasus*, 3 of about 20): a spot-read on the scan finds them; make them all as printed.
 
