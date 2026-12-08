@@ -45,5 +45,32 @@
    "date": "2026-12-08",
    "note": "First publication."
   }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title, the verse on its back (“Lay of the Imprisoned Huntsman”), and the list of illustrations are in the JSON only.",
+ "keep_hyphens": [
+  "p0089",
+  "p0162",
+  "p0273"
  ]
 }
