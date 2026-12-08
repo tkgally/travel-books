@@ -72,5 +72,16 @@
   "p0089",
   "p0162",
   "p0273"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-08",
+  "pages": 24,
+  "words": 7360,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "adventures-beyond-the-zambesi-maturin v1"
+ }
 }
