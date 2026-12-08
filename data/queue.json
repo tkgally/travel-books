@@ -3880,11 +3880,13 @@
    "place": "New York",
    "publisher": "Wiley & Putnam",
    "images": 210,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Smithsonian/BHL scan, jp2 500 ppi; folios run to 193 with no gaps (the only jumps are OCR misreads). The first ~20 leaves are marbled endpapers. Library of Congress scans narrativeofjourn00mont and narrativeofjourn01mont (400 ppi) are fallbacks. Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust page images only. Wikisource search: only Maudslay and Appletons'. Darwin Online: nothing found by web search. Exact-sentence search ('to appeal always to a woman rather than to any of my own sex'): nothing. A Wooster 'COW Latin America' page is a short essay, not the text. Faded Page not checked (script-driven search). Rule 3: Open Library has 1839; a 1981 Lost Cause Press microfiche (not an edition); print-on-demand only (Creative Media Partners, Franklin Classics, British Library Historical Print Editions). Rule 4: the author's own journey as a US government agent, Havana – Belize – Izabal – Guatemala City – San Salvador and back, 1838. Re-checked 2026-12-08 by the session: IA metadata (Smithsonian, 210 leaves, 500 ppi); one web search for the title: only BHL's record, a Spectator review of 1840, a Wooster essay page and print-on-demand listings.",
    "note": "24 chapters, pp. 9–193 after contents and dedication; no illustrations found. Some Spanish phrases and a Spanish couplet. Muleteers, an ex-friar host, hacienda life, Carrera's civil war in the background.",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "ia": "hoosierinhondura00morl",
@@ -3909,10 +3911,11 @@
    "place": "New York",
    "publisher": "The Century Co.",
    "images": 256,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-07",
-   "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Boston University scan, jp2 500 ppi; folios and running heads run without a gap to 233 (not the Google scans). Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust only. Wikisource: only an encyclopedia entry on the author. Web search for gutenberg.net.au, Wikisource or Faded Page: nothing. Exact-sentence search ('it was the fashion in Cossack to have one's hair cut'): nothing. Faded Page direct search not checked. Rule 3: Open Library 1898 plus Kessinger 2007 (print-on-demand); nothing else found. Rule 4: the author's own years in Australia after leaving the sea: sundowning, silver-fields, Port Adelaide, coasting, beach-combing at Cossack and Roebourne, pearl-diving, a cyclone.",
-   "note": "12 chapters, pp. 1–233; no illustrations. A few footnotes on sailors' and bush slang. Strongest in the pearling chapters (IX–XI); Western Australia."
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Boston University scan, jp2 500 ppi; folios and running heads run without a gap to 233 (not the Google scans). Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust only. Wikisource: only an encyclopedia entry on the author. Web search for gutenberg.net.au, Wikisource or Faded Page: nothing. Exact-sentence search ('it was the fashion in Cossack to have one's hair cut'): nothing. Faded Page direct search not checked. Rule 3: Open Library 1898 plus Kessinger 2007 (print-on-demand); nothing else found. Rule 4: the author's own years in Australia after leaving the sea: sundowning, silver-fields, Port Adelaide, coasting, beach-combing at Cossack and Roebourne, pearl-diving, a cyclone. Re-checked 2026-12-08 by the session: IA metadata (Boston University, 258 images, 500 ppi); one web search for the title: nothing.",
+   "note": "12 chapters, pp. 1–233; no illustrations. A few footnotes on sailors' and bush slang. Strongest in the pearling chapters (IX–XI); Western Australia.",
+   "started": "2026-12-08"
   },
   {
    "ia": "storyofscandinav00tyle",
