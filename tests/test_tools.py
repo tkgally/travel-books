@@ -949,6 +949,21 @@ class Releases(unittest.TestCase):
         self.assertIn("refusing", r.stderr)
 
 
+class CropSpotTimeout(unittest.TestCase):
+    """crop_spot.py gives up on a tesseract run that hangs (2026-12-08: full-size leaves of a cream-coloured scan)."""
+    def test_timeout_returns_no_words(self):
+        import crop_spot
+        real = crop_spot.subprocess.run
+        def hang(*a, **k):
+            self.assertIn("timeout", k)
+            raise subprocess.TimeoutExpired(a[0], k["timeout"])
+        crop_spot.subprocess.run = hang
+        try:
+            self.assertEqual(crop_spot.words("x.jpg", timeout=1), [])
+        finally:
+            crop_spot.subprocess.run = real
+
+
 class ImageLimits(unittest.TestCase):
     """Every picture in books/ and wip/ is within crop_image's limits (Tom, 2026-11-23: the site and repository stay small)."""
     def test_pictures_in_the_repository(self):
