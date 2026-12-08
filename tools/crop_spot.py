@@ -12,8 +12,16 @@ import argparse, difflib, re, subprocess, sys
 from PIL import Image
 
 
-def words(image):
-    tsv = subprocess.run(["tesseract", image, "-", "-l", "eng", "--psm", "6", "tsv"], capture_output=True, text=True).stdout
+TIMEOUT = 90   # seconds: tesseract has hung on full-size colour leaves (2026-12-08); then use --box
+
+
+def words(image, timeout=TIMEOUT):
+    try:
+        tsv = subprocess.run(["tesseract", image, "-", "-l", "eng", "--psm", "6", "tsv"], capture_output=True, text=True,
+                             timeout=timeout).stdout
+    except subprocess.TimeoutExpired:
+        print(f"tesseract took over {timeout}s on {image}: give --box (fractions of the page) instead", file=sys.stderr)
+        return []
     out = []
     for r in tsv.splitlines()[1:]:
         r = r.split("\t")
