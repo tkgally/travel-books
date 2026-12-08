@@ -39,5 +39,31 @@
    "date": "2026-12-08",
    "note": "First publication."
   }
- ]
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The printed contents and the running title above Chapter I are in the JSON only."
 }
