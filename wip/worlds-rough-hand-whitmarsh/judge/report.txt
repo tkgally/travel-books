@@ -1,5 +1,0 @@
-judge opus: 5 spots on 4 pages: {'verified': 3, 'draft': 2}; cost $0.17
-p0009 #1 [verified, sure: medium] draft 'ROUGH HAND\n\n[[center]]' | verified 'ROUGH HAND\n\n[[image: small ornament of grapes]]\n\n[[center]]' | judge reads 'ROUGH HAND\n\n[[image: small ornament of grapes]]\n\n[[center]]'
-p0092 #1 [draft, sure: medium] draft 'AT sun-up' | verified 'A<sc>t</sc> sun-up' | judge reads 'AT sun-up'
-p0153 #1 [verified, sure: medium] draft 'i>Barracouta</i>' | verified 'i>Barracouta.</i>' | judge reads 'i>Barracouta.</i>'
-p0193 #1 [draft, sure: high] draft 'marvelous' | verified 'marvellous' | judge reads 'marvelous'

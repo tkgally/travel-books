@@ -1,0 +1,82 @@
+{
+ "id": "worlds-rough-hand-whitmarsh",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The World’s Rough Hand: Toil and Adventure at the Antipodes",
+ "short_title": "The World’s Rough Hand",
+ "authors": [
+  {
+   "name": "H. Phelps Whitmarsh [Hubert Phelps Whitmarsh]",
+   "sort": "Whitmarsh, Hubert Phelps",
+   "born": 1863
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Century Co.",
+ "year": 1898,
+ "edition_statement": "First edition",
+ "regions": [
+  "Australia"
+ ],
+ "period": "1880s",
+ "source": {
+  "ia_identifier": "worldsroughhandt00whit",
+  "contributor": "Boston University, Mugar Memorial Library",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  }
+ ],
+ "summary": [
+  "H. Phelps Whitmarsh, a young Englishman, ships before the mast to Port Adelaide in the 1880s and spends three years in Australia trying to make a living ashore. He tramps as a sundowner to the silver-fields at Silverton, digs a claim with a partner, and is left with nothing when it fails; back in Port Adelaide he signs on to take sheep up the west coast in the Day Dawn and is put ashore at Geraldton.",
+  "Heading for the Kimberley gold-fields, he gets no farther than Cossack and Roebourne in the north-west, where he lives as a beach-comber, cuts hair, and then works in the pearling fleet, first as a tender and then as a diver in a dress and helmet. He describes the boats, the Malay, Manila, Japanese, and Aboriginal crews, the shell and the pearls, and a cyclone that wrecks the schooner he is on, before a letter from home takes him back to England. Footnotes explain the slang of the bush and the sea."
+ ],
+ "ornaments": [
+  "p0009-1"
+ ],
+ "keep_hyphens": [
+  "p0182",
+  "p0205"
+ ],
+ "notes_on_text": [
+  "The book is transcribed from the Boston University copy. It has no illustrations; the title page has a small ornament and the publisher’s device."
+ ],
+ "omitted_from_reading": "The printed contents and the running title above Chapter I are in the JSON only.",
+ "subjects": [
+  "pearling",
+  "gold-fields",
+  "sailors"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-08",
+  "pages": 24,
+  "words": 5671,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "worlds-rough-hand-whitmarsh v1"
+ }
+}
