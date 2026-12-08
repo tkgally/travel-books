@@ -81,5 +81,19 @@
   }
  ],
  "frontispiece": "p0008-1",
- "omitted_from_reading": "The half-titles, the printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only."
+ "omitted_from_reading": "The half-titles, the printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only.",
+ "keep_hyphens": [
+  "p0094"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-08",
+  "pages": 24,
+  "words": 6297,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "heart-of-japan-brownell v1"
+ }
 }

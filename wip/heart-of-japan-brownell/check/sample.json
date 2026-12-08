@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "heart-of-japan-brownell",
+ "bookdir": "wip/heart-of-japan-brownell",
+ "version": 1,
+ "seed": "heart-of-japan-brownell v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 79466,
+ "strata": {
+  "book": {
+   "words": 79466,
+   "pages": 305,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0028",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0052",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0065",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0069",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0088",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0091",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0099",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0103",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0115",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0116",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0118",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0148",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0156",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0160",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0162",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0165",
+   "words": 228,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0175",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0178",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0182",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0221",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0264",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0298",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0305",
+   "words": 231,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "heart-of-japan-brownell",
+   "leaf": "p0369",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
