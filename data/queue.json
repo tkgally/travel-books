@@ -3956,10 +3956,11 @@
    "place": "London",
    "publisher": "G. Bell and Sons",
    "images": 446,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-07",
-   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv (whole file): nothing by her. Online Books Page: HathiTrust and archive.org scans only. Wikisource: nothing. Faded Page book list: nothing. Exact-sentence web search (“this is the photograph of my fiancee, lying on a sofa, not of an elephant”): nothing. Reprints: Open Library has only the 1913 issues (Nash, Bell, Brentano's); no reprint found, not even print-on-demand. Not checked: WorldCat.",
-   "note": "Toronto scan, 400 ppi (Bell's Indian and Colonial Library issue, the same sheets as Eveleigh Nash's). A trek and hunting trip in Northern Rhodesia (Livingstone, Victoria Falls, the Kafue river and lakes), first person, the party under nicknames; about 391 pp., 47 chapters. 23 photographs on the frontispiece and 15 plate leaves (scandata: one pair at each place the list gives). Do NOT use adventuresbeyond00maturich (it is another book)."
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv (whole file): nothing by her. Online Books Page: HathiTrust and archive.org scans only. Wikisource: nothing. Faded Page book list: nothing. Exact-sentence web search (“this is the photograph of my fiancee, lying on a sofa, not of an elephant”): nothing. Reprints: Open Library has only the 1913 issues (Nash, Bell, Brentano's); no reprint found, not even print-on-demand. Not checked: WorldCat. Re-checked 2026-12-08 by the session: IA metadata (Toronto, 446 images, 400 ppi); one web search for the title: only the IA and HathiTrust scans.",
+   "note": "Toronto scan, 400 ppi (Bell's Indian and Colonial Library issue, the same sheets as Eveleigh Nash's). A trek and hunting trip in Northern Rhodesia (Livingstone, Victoria Falls, the Kafue river and lakes), first person, the party under nicknames; about 391 pp., 47 chapters. 23 photographs on the frontispiece and 15 plate leaves (scandata: one pair at each place the list gives). Do NOT use adventuresbeyond00maturich (it is another book).",
+   "started": "2026-12-08"
   },
   {
    "ia": "nilejournal00appluoft",
