@@ -3829,11 +3829,13 @@
    "checked": "2026-12-05",
    "from": "jatsi",
    "jatsi": 163,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "JATSI 163. Vetted 2026-12-05 (Opus subagent). Rule 1 met: UIUC scan, jp2 650 ppi colour, complete by leaf arithmetic (the McClure, Phillips edition, September 1903, which JATSI links; IA's 1904 date is wrong; the Methuen first edition of 1902 is heartofjapanglim00browrich, UC 600 ppi). Rule 2 met: not in pg_catalog.csv; Online Books Page: HathiTrust only; Wikisource author page, no text; Faded Page: nothing (web search); a sentence from p. 175: nothing. Rule 3 NOT met: Routledge Revivals facsimile (2014, 2015) — lower priority. Rule 4 met: first-person sketches of his years on the west coast and in Tokyo (no single journey). Re-checked 2026-12-08 by the session: IA metadata (UIUC, 380 images); one web search: the IA scan, HathiTrust, Routledge Revivals (already known).",
    "note": "37 short chapters, pp. 3–306, then publisher's advertisements. Frontispiece with tissue plus 23 plates, blank versos (list of illustrations: 24). Footnotes. Folios bracketed [171]. Romanized Japanese in quotation marks; no Japanese script expected.",
    "order": 327,
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "ia": "Travelsnaturali00Adam",
