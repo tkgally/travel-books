@@ -15,6 +15,8 @@ Plates (24 photographs, backs blank): p0008 frontispiece; p0049 (2); p0065 (2); 
 Scan check: all 12 sheets and 13 leaves at full size by an Opus subagent 2026-12-08; folios run 1–391 without a gap; problems: none.
 
 ## Decisions
+- Pictures: 24 photographs cropped by an Opus subagent from full-size leaves (--gray; p0139, p0251, p0343, p0411 rotated 270); cover.jpg = the title page (the binding is a plain library rebinding). Looked at a sample of six. p0343: a thin strip of sky lost in the gutter (say so in notes_on_text).
+- Captions printed on the plates are longer than the list's and some carry "See page N" lines: the captions follow the plates; "See page N" kept in the caption line.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
