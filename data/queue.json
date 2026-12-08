@@ -3911,11 +3911,13 @@
    "place": "New York",
    "publisher": "The Century Co.",
    "images": 256,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Boston University scan, jp2 500 ppi; folios and running heads run without a gap to 233 (not the Google scans). Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust only. Wikisource: only an encyclopedia entry on the author. Web search for gutenberg.net.au, Wikisource or Faded Page: nothing. Exact-sentence search ('it was the fashion in Cossack to have one's hair cut'): nothing. Faded Page direct search not checked. Rule 3: Open Library 1898 plus Kessinger 2007 (print-on-demand); nothing else found. Rule 4: the author's own years in Australia after leaving the sea: sundowning, silver-fields, Port Adelaide, coasting, beach-combing at Cossack and Roebourne, pearl-diving, a cyclone. Re-checked 2026-12-08 by the session: IA metadata (Boston University, 258 images, 500 ppi); one web search for the title: nothing.",
    "note": "12 chapters, pp. 1–233; no illustrations. A few footnotes on sailors' and bush slang. Strongest in the pearling chapters (IX–XI); Western Australia.",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "ia": "storyofscandinav00tyle",
