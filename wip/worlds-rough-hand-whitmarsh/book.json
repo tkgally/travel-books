@@ -30,5 +30,22 @@
    "date": "2026-12-08",
    "note": "First publication."
   }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  }
  ]
 }

@@ -1,7 +1,0 @@
-judge opus: 6 spots on 6 pages: {'verified': 2, 'draft': 4}; cost $0.25
-p0073 #1 [verified, sure: medium] draft '<i>maestro dé capilla.</i' | verified '<i>maestro de capilla.</i' | judge reads '<i>maestro de capilla.</i'
-p0091 #1 [draft, sure: medium] draft 'Thomas â Kempis' | verified 'Thomas à Kempis' | judge reads 'Thomas â Kempis'
-p0125 #1 [draft, sure: medium] draft 'rêveille' | verified 'réveille' | judge reads 'rêveille'
-p0156 #1 [verified, sure: medium] draft ' Realejo, | on the Pacific coast, |' | verified ' Realejo, | |' | judge reads ' Realejo, | |'
-p0163 #1 [draft, sure: medium] draft 'Bogotâ' | verified 'Bogotà' | judge reads 'Bogotâ'
-p0165 #1 [draft, sure: medium] draft 'ad of <i>ustèd</i>' | verified 'ad of <i>usted</i>' | judge reads 'ad of <i>ustèd</i>'
