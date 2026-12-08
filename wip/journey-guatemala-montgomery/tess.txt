@@ -1,0 +1,80 @@
+# tess_compare: 194 pages; 72 word items; 4 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0011: pitch 30 against the book's 36 (0.83): small type typed as body text?
+p0012: pitch 29 against the book's 36 (0.81): small type typed as body text?
+p0013: pitch 29 against the book's 36 (0.81): small type typed as body text?
+p0014: pitch 29 against the book's 36 (0.81): small type typed as body text?
+## Words
+p0008: print?   file “Act”, tesseract “Aet”
+p0011: print?   file “III”, tesseract “IIL.”
+p0011: print?   file “VII”, tesseract “VIL.”
+p0013: print?   file “Approach”, tesseract “pproach”
+p0015: print?   file “Having”, tesseract “Havine”
+p0015: print?   file “cannot”, tesseract “eannot”
+p0029: print?   file “had”, tesseract “wap”
+p0031: print?   file “sincerity”, tesseract “siticerity”
+p0032: print?   file “from”, tesseract “fron:”
+p0034: print?   file “rambled”, tesseract “rambied”
+p0035: print?   file “small”, tesseract “smail”
+p0047: print?   file “public”, tesseract “publie”
+p0049: print?   file “manœuvre”, tesseract “manceuvre”
+p0050: print?   file “Señora”, tesseract “Senora”
+p0054: print?   file “branch”, tesseract “braneh.”
+p0055: print?   file “resemblance”, tesseract “resemblanee”
+p0062: print?   file “across”, tesseract “aeross”
+p0062: print?   file “rocky”, tesseract “roeky”
+p0062: print?   file “accident”, tesseract “aceident”
+p0063: print?   file “careful”, tesseract “eareful”
+p0063: print?   file “enough”, tesseract “enotigh”
+p0064: print?   file “which”, tesseract “whieh”
+p0064: print?   file “last”, tesseract “Iast.”
+p0070: print?   file “rich”, tesseract “tich”
+p0070: print?   file “breakfast”, tesseract “brealfast.”
+p0075: print?   file “fête”, tesseract “féte”
+p0077: print?   file “fête”, tesseract “féte”
+p0077: print?   file “manner”, tesseract “mamner”
+p0077: print?   file “fête”, tesseract “féte,)”
+p0078: print?   file “performance”, tesseract “performanee,”
+p0079: print?   file “read”, tesseract “Tead”
+p0084: print?   file “volcano”, tesseract “voleano.”
+p0087: print?   file “difficulty”, tesseract “difliculty”
+p0088: print?   file “Señor”, tesseract “Sertor”
+p0089: print?   file “Señora”, tesseract “Sefora.”
+p0092: print?   file “corresponding”, tesseract “eorresponding”
+p0093: print?   file “Señor”, tesseract “Sevior,”
+p0093: print?   file “who”, tesseract “whe”
+p0093: print?   file “Señor”, tesseract “Seftor”
+p0094: print?   file “insignificant”, tesseract “insigniticant”
+p0098: print?   file “scruples”, tesseract “seruples”
+p0112: print?   file “fantastic”, tesseract “fantastie”
+p0114: print?   file “volcano”, tesseract “voleano”
+p0114: print?   file “volcano”, tesseract “voleane.”
+p0116: print?   file “mule”, tesseract “muie,”
+p0116: print?   file “volcano”, tesseract “voleano,”
+p0119: print?   file “accord”, tesseract “aceord,”
+p0129: print?   file “volcano”, tesseract “voleano”
+p0130: print?   file “one”, tesseract “ene”
+p0134: print?   file “and”, tesseract “atrd”
+p0134: print?   file “specific”, tesseract “specifie”
+p0135: print?   file “difficulties”, tesseract “difliculties”
+p0141: print?   file “circumstance”, tesseract “circumstanee”
+p0142: print?   file “Mica”, tesseract “Miea”
+p0151: print?   file “turning”, tesseract “tarning”
+p0159: print?   file “volcano”, tesseract “voleano.”
+p0160: print?   file “remarkable”, tesseract “aremarkable”
+p0160: print?   file “volcano”, tesseract “voleano”
+p0160: print?   file “volcano”, tesseract “voleano”
+p0161: print?   file “appearance”, tesseract “pearance,”
+p0166: print?   file “ceremonies”, tesseract “eeremonies”
+p0174: print?   file “Early”, tesseract “Earty”
+p0175: print?   file “food”, tesseract “foog”
+p0181: print?   file “After”, tesseract “Arrer”
+p0181: print?   file “had”, tesseract “Thad”
+p0192: print?   file “rural”, tesseract “tural,”
+p0192: print?   file “caravansary”, tesseract “earavansary,”
+p0193: print?   file “circumstances”, tesseract “cireumstances”
+p0193: print?   file “excursion”, tesseract “exeursion”
+p0194: print?   file “river”, tesseract “tiver”
+p0196: print?   file “thirty”, tesseract “thir-”
+p0197: print?   file “canoe”, tesseract “cance”
