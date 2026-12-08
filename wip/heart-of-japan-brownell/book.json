@@ -1,0 +1,85 @@
+{
+ "id": "heart-of-japan-brownell",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The Heart of Japan: Glimpses of Life and Nature Far from the Travellers’ Track in the Land of the Rising Sun",
+ "short_title": "The Heart of Japan",
+ "authors": [
+  {
+   "name": "Clarence Ludlow Brownell",
+   "sort": "Brownell, Clarence Ludlow",
+   "born": 1864,
+   "died": 1927
+  }
+ ],
+ "place": "New York",
+ "publisher": "McClure, Phillips & Co.",
+ "year": 1903,
+ "edition_statement": "First American edition (the London edition, Methuen, 1902)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1890s",
+ "collection": "jatsi",
+ "summary": [
+  "Clarence Ludlow Brownell, an American, lived for some years in Japan near the end of the nineteenth century, first in the towns of the west coast and then in Tokyo, and wrote these thirty-seven short chapters about the people he knew there rather than a record of a journey. He tells of a thrifty farmer and his prayer-pump, his landlord, the bath, a kindergarten, servants and children, New Year, the theatre and music, shop signs in English, an election, diving girls, missionaries, and a village headman.",
+  "Other chapters are on learning to think in Japanese, with a passage set word for word with its English, the censorship of newspapers, foreigners in trade, sport, earthquakes, and the writing of Chinese characters. The book has 24 photographs."
+ ],
+ "source": {
+  "ia_identifier": "heartofjapan00brow",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   379
+  ]
+ },
+ "notes_on_text": [
+  "The book is transcribed from the University of Illinois copy of the American edition of September 1903."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "ornaments": [
+  "p0371-1",
+  "p0372-1",
+  "p0373-1",
+  "p0374-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0371",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-titles, the printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only."
+}
