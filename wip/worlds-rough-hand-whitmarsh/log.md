@@ -4,8 +4,8 @@ IA: worldsroughhandt00whit (Boston University, Mugar Memorial Library; 258 image
 Eligibility: vetted 2026-12-07 (queue row); re-checked 2026-12-08: IA metadata, one web search for the title (nothing).
 
 ## Status
-Stage reached: (a) scan fetched and checked, Drive cache uploaded.
-Next step: Opus draft of leaves 9–247 (workflow §2).
+Stage reached: (a) done; Opus draft done (leaves 7–247, $16.38), normalized; Sonnet pass running.
+Next step: normalize verify, review.py, judge.py (workflow §3).
 
 ## Page map
 p0000 spine · p0001 front cover (title readable: cover.jpg) · p0002 bookplate · p0003–p0006 blank · p0007 half-title · p0008 blank · p0009 title · p0010 copyright (verso; "The De Vinne Press") · p0011 contents · p0012 blank · p0013 half-title · p0014 blank · p0015 = printed 1 (offset 14), Chapter I with the running title above · text to p0247 = p. 233 · p0248–p0250 blank · p0251 library pocket · p0252 back cover · p0253–p0255 cards · p0256–p0257 edges.
