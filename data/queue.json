@@ -3903,11 +3903,13 @@
    "place": "Indianapolis",
    "publisher": "El Dorado Publishing Company",
    "images": 234,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Library of Congress scan, jp2 400 ppi (not the Google copy ahoosierinhondu00morlgoog). Running heads drop out of the old OCR in places; the folios picked up rise steadily to 215 and the OCR runs straight through. Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust page images only. Wikisource: nothing. Exact-sentence search ('ducks, geese and babies meet on terms of perfect equality'): nothing. Faded Page not checked. Rule 3: Open Library 1897 plus print-on-demand only (Creative Media Partners, Franklin Classics). Rule 4: the author's own three months' ride through Belize, Guatemala, Honduras and Nicaragua in the 1890s, partly as diary entries. Re-checked 2026-12-09: pg_catalog.csv (whole file) nothing by Morlan; exact-title web search nothing.",
    "note": "Title page says 'Illustrated' (half-tones in the text, some captioned); no printed list: count them at the scan check. 12 chapters and a joking preface; text ends p. 215, then an engraver's advertisement leaf. Copyright 1897. Many printer's errors ('immagine', 'shaddows'): mark carefully. A village wedding, coffee trains, gold-seekers.",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "ia": "worldsroughhandt00whit",
@@ -3935,10 +3937,11 @@
    "place": "New York",
    "publisher": "G. P. Putnam's Sons",
    "images": 414,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-07",
-   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv (whole file): nothing. Online Books Page: none. Wikisource: only an unrelated article. Exact-sentence web search (“we giggled and spoiled the first negative”): nothing. Open Library: the 1881 Putnam edition and a 2009 Read Books print-on-demand facsimile (does not count). Not checked: Faded Page, WorldCat.",
-   "note": "Library of Congress scan, 500 ppi, 414 images; pp. 2–394 on leaves 12–404, no gaps by IA's page map. No plates found. An American woman's 1875 journey: Copenhagen, Christiania, Gudbrandsdal, Romsdal, Dovrefjeld, Trondhjem, the coastal steamer to Tromsø and the midnight sun, Bergen, Hardanger, Sogne, Upsala. Long quotations (Brace, Schefferus, Rae) and footnotes. Not straight after another Norway book."
+   "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv (whole file): nothing. Online Books Page: none. Wikisource: only an unrelated article. Exact-sentence web search (“we giggled and spoiled the first negative”): nothing. Open Library: the 1881 Putnam edition and a 2009 Read Books print-on-demand facsimile (does not count). Not checked: Faded Page, WorldCat. Re-checked 2026-12-09: pg_catalog.csv (whole file) nothing; exact-title web search: only the Spectator review (1882) and an OCR text at the University of Utah digital library (page images with OCR, not a reading edition).",
+   "note": "Library of Congress scan, 500 ppi, 414 images; pp. 2–394 on leaves 12–404, no gaps by IA's page map. No plates found. An American woman's 1875 journey: Copenhagen, Christiania, Gudbrandsdal, Romsdal, Dovrefjeld, Trondhjem, the coastal steamer to Tromsø and the midnight sun, Bergen, Hardanger, Sogne, Upsala. Long quotations (Brace, Schefferus, Rae) and footnotes. Not straight after another Norway book.",
+   "started": "2026-12-09"
   },
   {
    "ia": "motoringinbalkan00hutc",
@@ -4001,6 +4004,38 @@
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: ten Duncan titles, not this one. Online Books Page: none. Wikisource: none. Faded Page: two other Duncan titles only. Exact-sentence web search (“called the Tribe of Them That Had Heard”): nothing. Reprints: print-on-demand only (Kessinger, BiblioBazaar, Forgotten Books, Wentworth, Palala). Open Library has a record 'Harper, 1919, 211 p.' (Library and Archives Canada): probably a later printing from the 1909 plates or a wrong date — confirm before starting. Not checked: WorldCat. Rule 4: a first-person caravan journey with many tales told by his companions inside it — judge at the start whether it is travel enough. 2026-12-09: Open Library has a Harper, New York, 1919 record (211 p., Library and Archives Canada MARC, OCLC 1007197675): probably a later printing from the 1909 plates; whether that counts as a post-1914 edition is put to Tom (notes/preferences.md); not started meanwhile.",
    "note": "Claremont copy, 360 ppi, 211 pp.; 17 plates by Lawren S. Harris (frontispiece and 16; scandata has one pair at each place the list gives). Other scans: goingdownfromjer00duncuoft, goingdownfromjer00duncrich. Damascus to Jerusalem, then by Beersheba and El Arish to Kantara. Literary style."
+  },
+  {
+   "from": "jatsi",
+   "jatsi": 20,
+   "ia": "cu31924023517398",
+   "slug": "ladys-visit-manilla-japan-dalmeida",
+   "title": "A Lady’s Visit to Manilla and Japan",
+   "author": "Anna D’Almeida",
+   "year": 1863,
+   "place": "London",
+   "publisher": "Hurst and Blackett",
+   "images": 324,
+   "status": "queued",
+   "checked": "2026-12-09",
+   "eligibility": "JATSI 20. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). D'Almeida, A Lady's Visit to Manilla and Japan: Cornell scan cu31924023517398 (Kirtas, 300 ppi), clean; folding frontispiece and title vignette present; the half-title leaf appears twice. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' (2003; CiNii BA65155797). No text at PG, OBP, Wikisource. First-person 1862 cruise: Hong Kong, Manila and Luzon, Macao, Shanghai, Nagasaki, Yokohama; light, chatty. Anna D'Almeida's dates unknown. 324 images. Lower priority (reprinted); readable. Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting.",
+   "note": "Cornell (Kirtas) scan; folding frontispiece and title vignette; the half-title leaf twice. A first-person 1862 cruise: Hong Kong, Manila and Luzon, Macao, Shanghai, Nagasaki, Yokohama. 2026-12-09: scan fetched once and cached in Drive (wip/ladys-visit-manilla-japan-dalmeida/source.json); not yet looked at for completeness."
+  },
+  {
+   "from": "jatsi",
+   "jatsi": 76,
+   "ia": "budgetoflettersf00macl",
+   "slug": "budget-of-letters-japan-maclay",
+   "title": "A Budget of Letters from Japan: Reminiscences of Work and Travel in Japan",
+   "author": "Arthur Collins Maclay",
+   "year": 1889,
+   "place": "New York",
+   "publisher": "A. C. Armstrong and Son",
+   "images": 472,
+   "status": "queued",
+   "checked": "2026-12-09",
+   "eligibility": "JATSI 76. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). Maclay, A Budget of Letters from Japan: LoC scan budgetoflettersf00macl (1889 'second edition', colour, 500 ppi), clean; 1886 scans budgetoflettersf00maclrich, budgetoflettersf00macl_0. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' v. 21 (2003, from the 1886 edition). No text elsewhere. Letters signed 'Theophilus Pratt' telling the author's teaching at Hirosaki and Tokyo (1873–78) and travels; two long letters argue for Christianity. Arthur Collins Maclay 1853–1930. Lower priority (reprinted). Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting; decide the edition (JATSI lists 1886; the LoC scan is the 1889 “second edition”).",
+   "note": "Letters signed ‘Theophilus Pratt’: the author’s teaching at Hirosaki and Tokyo, 1873–78, and travels. 472 images."
   }
  ],
  "rejected": [
