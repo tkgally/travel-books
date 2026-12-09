@@ -15,10 +15,19 @@ Scan check (Opus subagent, 2026-12-09): all 10 sheets, 18 leaves and every plate
 Features: dated entries as right-aligned lines above paragraphs; parts in blackletter; asterisk footnotes (one over pp. 56–57); titled poems in small type (pp. 108, 109–110, 168–169, 213, 228, 263, 283, 284); a list of shop names one per line (pp. 278–279); inscription in small type (p. 104); æ, ô, é.
 
 ## Decisions
+- Structure: the book has no chapters and no printed contents: two parts (“Part First”, “Part Second”, `#`), each a long dated journal; 26 entries of the editor's (spans of dates and the places named), so each part is split into pages (16 and 10). The book's title printed above Part First is a `front` division left out of the reading editions.
+- The poems' titles are `##` subheadings inside the parts.
+- The Macmillan device on the half-title verso (p0006) is cropped as an ornament (before the title page, so in the JSON only).
+- Advertisements (leaves 349–380, two columns of small type) drafted and corrected at 3000 px with `--quarters`; proofread in full by an Opus subagent.
+- A paragraph after a verse that begins a new sentence is left without `[[cont]]` (the editions set it flush anyway); `[[cont]]` only where a sentence runs on (p0081, p0117).
+- “Esné, Wednesday 18th.” (p. 82) before “Thursday, December 17th.” is as printed: not corrected (a date, not an unmistakable misprint).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-09 | opus | 342 + 32 (ads, --quarters, 3000 px) | 27.35 | 0 errors; no 〓 |
+| corrections | 2026-12-09 | sonnet | 342 + 32 | 14.25 | 12 changes in all |
+| judge | 2026-12-09 | opus | 4 spots | 0.19 | all to the draft |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
