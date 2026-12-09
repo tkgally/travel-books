@@ -4046,11 +4046,13 @@
    "place": "New York",
    "publisher": "A. C. Armstrong and Son",
    "images": 472,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-09",
    "eligibility": "JATSI 76. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). Maclay, A Budget of Letters from Japan: LoC scan budgetoflettersf00macl (1889 'second edition', colour, 500 ppi), clean; 1886 scans budgetoflettersf00maclrich, budgetoflettersf00macl_0. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' v. 21 (2003, from the 1886 edition). No text elsewhere. Letters signed 'Theophilus Pratt' telling the author's teaching at Hirosaki and Tokyo (1873–78) and travels; two long letters argue for Christianity. Arthur Collins Maclay 1853–1930. Lower priority (reprinted). Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting; decide the edition (JATSI lists 1886; the LoC scan is the 1889 “second edition”).",
    "note": "Letters signed ‘Theophilus Pratt’: the author’s teaching at Hirosaki and Tokyo, 1873–78, and travels. 472 images.",
-   "started": "2026-12-10"
+   "started": "2026-12-10",
+   "version": 1,
+   "published": "2026-12-10"
   },
   {
    "ia": "incidentsoftrave00ross",
