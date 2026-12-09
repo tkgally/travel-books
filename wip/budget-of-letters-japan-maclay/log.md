@@ -1,0 +1,27 @@
+# A Budget of Letters from Japan — Arthur Collins Maclay (1889)
+
+IA: budgetoflettersf00macl (Library of Congress; 472 images, 500 ppi, colour). The 1889 “Second Edition” (New York: A. C. Armstrong & Son), the edition JATSI lists.
+Eligibility: re-checked 2026-12-10: PG catalogue and the Online Books Page: nothing. JATSI 76; rule 3 not met (vetting 2026-11-22): lower priority but to be done.
+
+## Status
+Stage reached: (a) scan checked; Opus draft started 2026-12-10 (leaves 8, 11–464); Drive upload and plate crops by subagents.
+Next step: normalize; Sonnet pass; review; judge.
+
+## Page map
+p0000 colour card · p0001 front cover (no title) · p0002–0007 endpapers, flyleaves · p0008 frontispiece “The Yomei Gateway, Nikko Temples” (sideways) · p0009–0010 tissue guard (not drafted: waive in `leaves`) · p0011 title page · p0012 copyright 1886 · p0013 dedication · p0015 preface (1886) · p0016–0018 preface to the second edition · p0019 “Explanatory Remarks” (signed Julius Marcellus Van Tag) · p0021–0022 contents · p0023 illustrations · p0025 = p. 1 (offset 24, +2 after each of 24 plates) … p0460 = p. 388 · p0461–0463 index (pp. 389–391) · p0464 “Verdict of the Press” (advertisement) · p0465–0470 blanks, endpapers, back cover · p0471 colour card.
+21 letters: I p0025, II 30, III 47, IV 63, V 91, VI 119, VII 139, VIII 153, IX 172, X 208, XI 223, XII 248, XIII 275, XIV 301, XV 316, XVI 332, XVII 351, XVIII 369, XIX 401, XX 437, XXI 457.
+Plates (blank versos): p0046, 62 (sideways), 72, 82 (sideways), 90, 103, 118, 138, 152, 173, 190, 209, 222, 237, 249 (sideways), 274, 300, 317, 333 (sideways), 350, 368, 400 (sideways), 416, 436.
+Footnotes on p0070, 96, 164, 176, 316, 384, 405 and others; tables p0323–0324; verse p0216–0219, p0460; a dialogue in Letter II.
+Scan check (Opus subagent, 2026-12-10): PASS.
+
+## Decisions
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
