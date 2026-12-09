@@ -43,6 +43,59 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
- "frontispiece": "p0008-1"
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0313",
+   "kind": "index"
+  },
+  {
+   "at": "p0317",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0020-1"
+ ],
+ "omitted_from_reading": "The printed contents, the list of illustrations, the book’s title above Chapter I, and the index are in the JSON only.",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0315",
+   "why": "a second shot of the folding map, sideways and creased; the flat shot p0317 is used"
+  },
+  {
+   "check": "leaves",
+   "match": "p0316",
+   "why": "blank verso of the map's second shot"
+  }
+ ],
+ "keep_hyphens": [
+  "p0167"
+ ]
 }
