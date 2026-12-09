@@ -3977,11 +3977,13 @@
    "place": "London",
    "publisher": "Macmillan and Co.",
    "images": 388,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: nothing by him. Online Books Page: none. Wikisource: only reference entries and catalogue pages. Faded Page: none. Exact-sentence web search (“the omnipotent fly pillages and tortures us at his will”): nothing. Reprints: Kessinger 2009 and Forgotten Books (print-on-demand); Open Library only the 1876 London and Boston editions. Not checked: WorldCat. Re-checked 2026-12-09: pg_catalog.csv (whole file) nothing by Appleton; web search: print-on-demand reprints only (Kessinger, Forgotten Books).",
    "note": "Toronto scan, 400 ppi: all 13 wood-engraved plates (Eugene Benson) present; 'A Ghawazee', listed as facing p. 86, is bound as the frontispiece with a tissue guard (so also in the Illinois copy). Do not use nilejournalbytga00appl (lacks 'Ballas' facing p. 53). A dated journal of a dahabeah voyage from Cairo into Nubia (Abu Simbel), November 1874 to early 1875; witty, with the crew, the dragoman and villagers. About 307 pp. and advertisements.",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "ia": "goingdownfromjer0000dunc",
