@@ -1,0 +1,116 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] with nothing to continue, treated as a new block: p0278
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0025: … in his twenty-|seventh year (h… (hyphen removed; check) — the book hyphenates other “twenty-” words: keep_hyphens?
+            - hyphen join at p0081: … of wafer thin-|ness, which are… (hyphen removed; check)
+            - hyphen join at p0127: …n, with a long-|tailed coat and… (hyphen removed; check) — the book hyphenates other “long-” words: keep_hyphens?
+            - hyphen join at p0155: … through track-|less forests, t… (hyphen removed; check)
+            - hyphen join at p0211: …transubstantia-|tion that it re… (hyphen removed; check)
+            - hyphen join at p0251: …d sailors, wid-|ows, and the in… (hyphen removed; check)
+            - hyphen join at p0300: …aes (the “Fram-|naes” of the Sa… (hyphen removed; check)
+            - hyphen join at p0306: …retchedly home-|sick, and must … (hyphen removed; check) — the book hyphenates other “home-” words: keep_hyphens?
+            - hyphen join at p0368: …regents or pro-|tectors. Torkel… (hyphen removed; check)
+            - hyphen join at p0375: …k part, as Mar-|shal Bernadotte… (hyphen removed; check)
+            - (and 42 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (2)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0008: no page file
+            - p0010: no page file
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0104: closing ” with no opening “: 'One of the longest conflicts was the debate between the king'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0078: after the notes: '“It is the lament of Norwegian writers that a similar fate h'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0278: verse continued from p0277: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (17)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0007, p0009, p0011, p0012, p0013…); à (p0038, p0375)
+            - bjorn: bjorn (p0047, p0049); björn (p0238, p0392)
+            - brod: brod (p0080); bröd (p0148)
+            - compote: compote (p0076); compôte (p0093)
+            - foss: foss (p0083, p0290, p0294, p0295); föss (p0290)
+            - gottenburg: gottenburg (p0197); göttenburg (p0018, p0094)
+            - laughed: laughed (p0176); laughéd (p0277)
+            - malar: malar (p0378, p0391); mälar (p0353, p0364)
+            - mjosen: mjosen (p0075, p0077, p0079, p0083, p0103, p0109…); mjösen (p0254, p0255)
+            - ore: ore (p0178, p0224, p0358, p0370); öre (p0397)
+            - roraas: roraas (p0207); röraas (p0245, p0354, p0355)
+            - sondre: sondre (p0139); söndre (p0116)
+            - sor: sor (p0283, p0336); sör (p0343, p0344)
+            - specie: specie (p0090, p0094, p0154, p0222, p0312, p0358…); specië (p0216)
+            - store: store (p0192, p0407); störe (p0057, p0185, p0332, p0334)
+            - tromsoe: tromsoe (p0009, p0187); tromsöe (p0182, p0186, p0190, p0191, p0192, p0193…)
+            - voring: voring (p0290); vöring (p0299, p0334, p0336)
+[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0310: “Th” in …modern Norwegian writer, Th. Kjerulf: “When the trav…
+            - p0343: “aud” in …tain of his whereabouts, aud tried several places bef…
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0071: “churchs” — “churches” is common (1383; a letter dropped or transposed?)
+            - p0093: “wonderully” — “wonderfully” is common (424; a letter dropped or transposed?)
+            - p0107: “roder” — “order” is common (4221; a letter dropped or transposed?)
+            - p0126: “litte” — “little” is common (23773; a letter dropped or transposed?)
+            - p0192: “hemlet” — “helmet” is common (142; a letter dropped or transposed?)
+            - p0202: “fonnd” — “found” is common (14506)
+            - p0278: “ankers” — “bankers” is common (51; a letter dropped or transposed?)
+            - p0282: “stift” — “stiff” is common (418)
+            - p0343: “aud” — “and” is common (547768)
+            - p0403: “stabe” — “stable” is common (271; a letter dropped or transposed?)
+            - p0408: “ninty” — “ninety” is common (453; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (7)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …by posting up the Gudbrandsdal, go down the Romsdal and back, cross the Dovr…
+            - book.json summary: …s the Dovrefjeld to Throndhjem, and take the coastal steamer north to Tromsoe and the midnight sun. Re…
+            - book.json summary: … the Lofoten islands to Bergen, they go by the Hardanger and Sogne fjords, over t…
+            - book.json summary: …the Hardanger and Sogne fjords, over the Fille Fjeld and through the Ringerig…
+            - book.json summary: …acier. The book ends in Sweden, at Stockholm and Upsala.…
+            - book.json summary: …epers, the peasants, the farms, churches and festivals, and the s…
+            - book.json summary: …and festivals, and the scenery, and quotes at length from earlier travellers and from writers on Nors…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0227: “to to” in …hen he understood it was to to be occupied…
+            - p0258: “the the” in …up and faces down, under the the row-seats.…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0167: “sawmills” (the book also has it hyphenated, 1×)
+            - p0192: “wellnigh” (the book also has it hyphenated, 1×)
+            - p0378: “domelike” (the book also has it hyphenated, 1×)
+            - p0394: “bridemaids” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[ look (8)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0021: “up His” in …as to Bethany, He lifted up His hands to bless…
+            - p0021: “while He” in …ands to bless them, and “while He blessed them He w…
+            - p0021: “them He” in …m, and “while He blessed them He was parted fr…
+            - p0021: “does He” in …” And yet, none the less does He still stand ble…
+            - p0191: “ornamentation They” in …e material, with similar ornamentation They wore boots of…
+            - p0274: “fully After” in …on” also to establish it fully After several years of…
+            - p0315: “may He” in …ound in any place. Which may He vouchsafe to do, wh…
+            - p0335: “spare It” in …supposed we had time to spare It must be confes…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: scandinavian-summer-tyler v1 — 4 to fix, 0 waived; to look at: hyphen-joins 11, quote-balance 1, note-tail 1, verse-joins 1, accents 17, misprints 2, rare-forms 11, serial-commas 7, doubled-words 2, closed-compounds 4, missing-stop 8 — tools@c7e8f132c 2026-12-09

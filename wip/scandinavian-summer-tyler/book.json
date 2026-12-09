@@ -1,0 +1,84 @@
+{
+ "id": "scandinavian-summer-tyler",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "The Story of a Scandinavian Summer",
+ "short_title": "A Scandinavian Summer",
+ "authors": [
+  {
+   "name": "Katharine E. Tyler",
+   "sort": "Tyler, Katharine E."
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. P. Putnam’s Sons",
+ "year": 1881,
+ "edition_statement": "First edition",
+ "regions": [
+  "Denmark",
+  "Norway",
+  "Sweden"
+ ],
+ "period": "1875",
+ "summary": [
+  "Katharine E. Tyler, an American, spent the summer of 1875 travelling in Denmark, Norway, and Sweden, one of three women in a party with a man she calls “Brother Will.” After a day at the Thorwaldsen museum in Copenhagen they sail to Christiania, travel by posting up the Gudbrandsdal, go down the Romsdal and back, cross the Dovrefjeld to Throndhjem, and take the coastal steamer north to Tromsoe and the midnight sun. Returning by the Lofoten islands to Bergen, they go by the Hardanger and Sogne fjords, over the Fille Fjeld and through the Ringeriget; one chapter is a journal of a visit to the Folge Fond glacier. The book ends in Sweden, at Stockholm and Upsala.",
+  "She describes the stations and their keepers, the peasants, the farms, churches and festivals, and the scenery, and quotes at length from earlier travellers and from writers on Norse history and legend."
+ ],
+ "source": {
+  "ia_identifier": "storyofscandinav00tyle",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   413
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0405",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  },
+  {
+   "at": "p0406",
+   "kind": "advertisements"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The printed contents, the book’s title above Chapter I, and the publisher’s advertisements are in the JSON only.",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "blank verso of the epigraph"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "blank verso of the contents"
+  }
+ ]
+}
