@@ -1,0 +1,247 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the indefatigable traveler, the well informed sight-seer, the enthusiastic motorist even at the age of eighty, this record is affectionately inscribed</sc>",
+   "replace": "<sc>The Indefatigable Traveler, the Well Informed Sight-seer, the Enthusiastic Motorist even at the Age of Eighty, this Record is Affectionately Inscribed</sc>",
+   "draft": "<sc>the indefatigable traveler, the well informed sight-seer, the enthusiastic motorist even at the age of eighty, this record is affectionately inscribed</sc",
+   "verified": "<sc>The Indefatigable Traveler, the Well Informed Sight-seer, the Enthusiastic Motorist even at the Age of Eighty, this Record is Affectionately Inscribed</sc",
+   "context": "] ⏎  ⏎ [[center]] To My Mother ⏎  ⏎ [[center]] A. M. K. ⏎  ⏎ [[center]] <sc>the indefatigable traveler, the well informed sight-seer, the enthusiastic motorist even at the age of eighty, this record is affectionately inscribed</sc> ⏎ "
+  }
+ ],
+ "p0019": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“HOW would",
+   "replace": "“H<sc>ow</sc> would",
+   "draft": "“HOW would",
+   "verified": "“H<sc>ow</sc> would",
+   "context": "Balkans ⏎  ⏎ # Chapter I ⏎  ⏎ [[subtitle]] Plans and Preliminaries ⏎  ⏎ “HOW would you like to go to Dalmatia this year?” quietly asked the Le"
+  }
+ ],
+ "p0064": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Gospič",
+   "replace": "Gospić",
+   "draft": "Gospič",
+   "verified": "Gospić",
+   "context": "ver Lika, a wide, straight road brings us to the village of Gospič at the foot of the snow-crowned Velebit Mountains. ⏎  ⏎ Evident"
+  }
+ ],
+ "p0066": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“HOW far",
+   "replace": "“H<sc>ow</sc> far",
+   "draft": "“HOW far",
+   "verified": "“H<sc>ow</sc> far",
+   "context": "# Chapter V ⏎  ⏎ [[subtitle]] Entering Dalmatia—Gospić to Zara ⏎  ⏎ “HOW far is Dalmatia from here?” queries the Enthusiast, as we leave"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "leave Gospič",
+   "replace": "leave Gospić",
+   "draft": "leave Gospič",
+   "verified": "leave Gospić",
+   "context": "> far is Dalmatia from here?” queries the Enthusiast, as we leave Gospič and speed down the fairly good road over a level plain besi"
+  }
+ ],
+ "p0115": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "hills behind]]\n[[caption]] The Stony Road to Traü\n[[image: photograph of a group",
+   "replace": "hills behind]]\n[[image: photograph of a group",
+   "draft": "lls behind]]\n[[caption]] The Stony Road to Traü\n[[image: ph",
+   "verified": "lls behind]]\n[[image: ph",
+   "context": "stopped on a rough stony road beside a dry-stone wall, with hills behind]] ⏎ [[caption]] The Stony Road to Traü ⏎ [[image: photograph of a group of peasant men in short jackets and small caps standing bes"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[caption]] Such Tiny Caps!",
+   "replace": "[[caption]] The Stony Road to Traü\n[[caption]] Such Tiny Caps!",
+   "draft": "[[caption]] ",
+   "verified": "[[caption]] The Stony Road to Traü\n[[caption]] ",
+   "context": "s and small caps standing beside the front of a motor car]] ⏎ [[caption]] Such Tiny Caps! ⏎ "
+  }
+ ],
+ "p0143": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THIS last morning",
+   "replace": "T<sc>his</sc> last morning",
+   "draft": "THIS last mornin",
+   "verified": "T<sc>his</sc> last mornin",
+   "context": "page 123]] ⏎  ⏎ # Chapter XI ⏎  ⏎ [[subtitle]] Spalato to Metkovic ⏎  ⏎ THIS last morning in Spalato, roused by the monastery bell at five o’clock, I"
+  }
+ ],
+ "p0167": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "RAGUSA was the crowning",
+   "replace": "R<sc>agusa</sc> was the crowning",
+   "draft": "RAGUSA was the cro",
+   "verified": "R<sc>agusa</sc> was the cro",
+   "context": "[[page 145]] ⏎  ⏎ # Chapter XIII ⏎  ⏎ [[subtitle]] Ragusa ⏎  ⏎ RAGUSA was the crowning point of our Dalmatian experiences. Never did I appreciate "
+  }
+ ],
+ "p0179": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "HAVING been",
+   "replace": "H<sc>aving</sc> been",
+   "draft": "HAVING been",
+   "verified": "H<sc>aving</sc> been",
+   "context": "ge 155]] ⏎  ⏎ # Chapter XIV ⏎  ⏎ [[subtitle]] Ragusa—Lacroma—Lapad ⏎  ⏎ HAVING been told that Tuesday is market-day at Ragusa, I start out earl"
+  }
+ ],
+ "p0192": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "splendor of",
+   "replace": "splendour of",
+   "draft": "splendor of",
+   "verified": "splendour of",
+   "context": "s butterflies, but the men vie with them in the variety and splendor of their attire. Here is a Turk in full Oriental costume smoki"
+  }
+ ],
+ "p0193": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Ragusa</sc>",
+   "replace": "<sc>ragusa</sc>",
+   "draft": "<sc>Ragusa</sc>",
+   "verified": "<sc>ragusa</sc>",
+   "context": "r basket and buildings behind]] ⏎ [[caption]] Piero the Gull (<sc>Ragusa</sc>) ⏎ "
+  }
+ ],
+ "p0203": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "PIERO was right",
+   "replace": "P<sc>iero</sc> was right",
+   "draft": "PIERO was right",
+   "verified": "P<sc>iero</sc> was right",
+   "context": "page 175]] ⏎  ⏎ # Chapter XVI ⏎  ⏎ [[subtitle]] Ragusa to Zelenika ⏎  ⏎ PIERO was right—it did not rain,—and the sun was shining gloriously when I "
+  }
+ ],
+ "p0223": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "my request.",
+   "replace": "my request",
+   "draft": "my request.",
+   "verified": "my request",
+   "context": "rge was so courteous and pleasant that I determined to risk my request. ⏎ "
+  }
+ ],
+ "p0259": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "\n[[caption]] The Government Barge",
+   "replace": "",
+   "draft": "\n[[caption]] The Government Barge",
+   "verified": "",
+   "context": " with figures on deck on open water, with mountains behind]] ⏎ [[caption]] The Government Barge ⏎ "
+  }
+ ],
+ "p0276": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "A COLD rain",
+   "replace": "A<sc>cold</sc> rain",
+   "draft": "A COLD rain",
+   "verified": "A<sc>cold</sc> rain",
+   "context": "pter XXII ⏎  ⏎ [[subtitle]] Gacko to Mostar—Source of the Buna ⏎  ⏎ A COLD rain is falling, the snow on the neighboring mountains comes dow"
+  }
+ ],
+ "p0288": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "AT Mostar we are",
+   "replace": "A<sc>t</sc> Mostar we are",
+   "draft": "AT Mostar we a",
+   "verified": "A<sc>t</sc> Mostar we a",
+   "context": "[[page 242]] ⏎  ⏎ # Chapter XXIII ⏎ [[subtitle]] Mostar ⏎  ⏎ AT Mostar we are surprised to find a comfortable modern hotel on the banks o"
+  }
+ ],
+ "p0299": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "WHEN we finally",
+   "replace": "W<sc>hen</sc> we finally",
+   "draft": "WHEN we finally",
+   "verified": "W<sc>hen</sc> we finally",
+   "context": "[page 251]] ⏎ # Chapter XXIV ⏎ [[subtitle]] Mostar to Sarajevo ⏎  ⏎ WHEN we finally induce Madame Content “to take to the road again,” it is st"
+  }
+ ],
+ "p0311": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Pazarić",
+   "replace": "Pazarič",
+   "draft": "Pazarić",
+   "verified": "Pazarič",
+   "context": " over the Vilovac Saddle, for the road is rough, we come to Pazarić, where a gypsy camp, with its tents, bonfires, and swarm of"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Hadžiči",
+   "replace": "Hadźići",
+   "draft": "Hadžiči",
+   "verified": "Hadźići",
+   "context": "of its tributaries, the Zujevina. Past the big saw mills of Hadžiči, past the inn of Križanje, where the road leads off to Jajc"
+  }
+ ],
+ "p0318": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE sun sets",
+   "replace": "T<sc>he</sc> sun sets",
+   "draft": "THE sun sets",
+   "verified": "T<sc>he</sc> sun sets",
+   "context": "] ⏎  ⏎ # Chapter XXV ⏎  ⏎ [[subtitle]] Ilidze to Jajce via Travnik ⏎  ⏎ THE sun sets this evening with the colors of the Red Sea, changing from "
+  }
+ ],
+ "p0356": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "checked trousers",
+   "replace": "checked skirt",
+   "draft": "checked trousers",
+   "verified": "checked skirt",
+   "context": "nd in hand before a wooden wall, one wearing a necklace and checked trousers, the other with a scarf over her hair]] ⏎ [[caption]] Turkish"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "(Jajce)",
+   "replace": "(<sc>jajce</sc>)",
+   "draft": "(Jajce)",
+   "verified": "(<sc>jajce</sc>)",
+   "context": "r with a scarf over her hair]] ⏎ [[caption]] Turkish Children (Jajce) ⏎ "
+  }
+ ]
+}

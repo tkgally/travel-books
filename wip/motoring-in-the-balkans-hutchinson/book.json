@@ -1,0 +1,116 @@
+{
+ "id": "motoring-in-the-balkans-hutchinson",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "Motoring in the Balkans: Along the Highways of Dalmatia, Montenegro, the Herzegovina and Bosnia",
+ "short_title": "Motoring in the Balkans",
+ "authors": [
+  {
+   "name": "Frances Kinsley Hutchinson",
+   "sort": "Hutchinson, Frances Kinsley"
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "A. C. McClurg & Co.",
+ "year": 1909,
+ "edition_statement": "First edition",
+ "regions": [
+  "Croatia",
+  "Montenegro",
+  "Bosnia and Herzegovina",
+  "Austria"
+ ],
+ "period": "1908",
+ "summary": [
+  "Frances Kinsley Hutchinson, an American, made a motor tour in the spring of 1908 with her husband, a chauffeur, and a car shipped to Trieste. They drove from Trieste by Abbazia and Zengg into Dalmatia, down the coast by Zara, Sebenico, Spalato, and Ragusa, and up into Montenegro to Cetinje, then back through the Herzegovina by Gacko to Mostar, on to Sarajevo and Jajce in Bosnia, and north by Agram, Marburg, and Gratz to the Semmering.",
+  "She writes of the roads and the car, inns and hotels, Roman and Venetian remains, markets and costumes, officials and guides, and the people they met, with much dialogue. An itinerary with distances and hotels is printed at the front, and the book has over a hundred of her photographs."
+ ],
+ "source": {
+  "ia_identifier": "motoringinbalkan00hutc",
+  "contributor": "University of California Libraries",
+  "extra_leaves": {
+   "p0008a": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 12,
+    "what": "frontispiece (from the item's PDF: its page images show the photographs blank)"
+   },
+   "p0242a": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 251,
+    "what": "plate facing p. 204, recto (from the item's PDF: its page images show the photographs blank)"
+   },
+   "p0242b": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 252,
+    "what": "plate facing p. 204, verso (from the item's PDF: its page images show the photographs blank)"
+   },
+   "p0252a": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 263,
+    "what": "plate facing p. 212, recto (from the item's PDF: its page images show the photographs blank)"
+   },
+   "p0252b": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 264,
+    "what": "plate facing p. 212, verso (from the item's PDF: its page images show the photographs blank)"
+   },
+   "p0272a": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 285,
+    "what": "plate facing p. 228, recto (from the item's PDF: its page images show the photographs blank)"
+   },
+   "p0272b": {
+    "ia_identifier": "motoringinbalka00unkngoog",
+    "n": 286,
+    "what": "plate facing p. 228, verso (from the item's PDF: its page images show the photographs blank)"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "reading": true,
+   "title": "Itinerary and Table of Distances"
+  },
+  {
+   "at": "p0019",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0417",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0008a-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "notes_on_text": [
+  "The frontispiece and the six photographs facing pp. 204, 212, and 228 are missing from the scan used (University of California); they are taken from the University of Michigan copy of the same edition.",
+  "The folding map named on the title page is in neither scan in a usable state and is left out.",
+  "Many photographs are printed sideways; they are shown upright."
+ ]
+}
