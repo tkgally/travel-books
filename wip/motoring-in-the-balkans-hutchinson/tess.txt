@@ -1,0 +1,47 @@
+# tess_compare: 402 pages; 43 word items; 0 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+## Words
+p0019: print?   file “How”, tesseract ““TTOW”
+p0028: print?   file “façade”, tesseract “fagade,”
+p0042: print?   file “mediæval”, tesseract “medizval”
+p0046: print?   file “mediæval”, tesseract “medizval”
+p0055: print?   file “VERY”, tesseract “ERY”
+p0072: print?   file “mediæval”, tesseract “medizval”
+p0072: print?   file “walls”, tesseract “«»lls,”
+p0080: print?   file “façade”, tesseract “fagade.”
+p0081: print?   file “façade”, tesseract “fagade”
+p0081: print?   file “Yes”, tesseract ““Ves,”
+p0121: print?   file “SPALATO”, tesseract “PALATO,”
+p0124: print?   file “façade”, tesseract “fagade”
+p0132: print?   file “Yes”, tesseract ““Ves,””
+p0146: print?   file “ragusa”, tesseract “(RacusA)”
+p0167: print?   file “Ragusa”, tesseract “AGUSA”
+p0170: print?   file “the”, tesseract “TWE”
+p0171: print?   file “fête”, tesseract “féte”
+p0174: print?   file “façade”, tesseract “fagade”
+p0185: print?   file “terra”, tesseract “éerra”
+p0185: print?   file “mediæval”, tesseract “medizval”
+p0200: print?   file “Let”, tesseract ““Tet”
+p0206: print?   file “the”, tesseract “AHL”
+p0218: print?   file “see”, tesseract “SEG.)”
+p0225: print?   file “the”, tesseract “AHL”
+p0228: print?   file “façades”, tesseract “fagades”
+p0242: print?   file “ruler”, tesseract “tuler,”
+p0249: print?   file “Yes”, tesseract ““Ves,”
+p0253: misread? file “dêbris”, tesseract “débris,”
+p0278: print?   file “You”, tesseract ““Vou”
+p0289: print?   file “Yes”, tesseract ““Ves,”
+p0305: print?   file “Cañon”, tesseract “Cafion”
+p0323: print?   file “The”, tesseract “VHE”
+p0328: print?   file “Tombs”, tesseract “PFOMBS”
+p0337: print?   file “Fall”, tesseract “FALI”
+p0340: print?   file “stove”, tesseract “stoye,”
+p0350: print?   file “Jajce”, tesseract “(JaycE)”
+p0397: print?   file “château”, tesseract “chdteau”
+p0402: print?   file “mediæval”, tesseract “medizval”
+p0403: print?   file “Harness”, tesseract “HARNE”
+p0405: print?   file “château”, tesseract “chdteau,”
+p0407: print?   file “façade”, tesseract “fagade.”
+p0407: print?   file “III”, tesseract “ITI.”
+p0408: print?   file “You”, tesseract ““Vou”
