@@ -16,10 +16,21 @@ Footnotes p0068, p0269; verse p0089; inscription p0405; itinerary table p0015.
 Scan check (Opus subagent, 2026-12-10): folios read on every leaf p0014–p0431; text complete; FAIL only for the missing plates and map, which are supplied or left out as above.
 
 ## Decisions
+- Divisions: title page p0005 (with the copyright, dedication and the supplied frontispiece); contents; list of illustrations; the itinerary and table of distances (p0015) kept in the reading editions (kind front, reading); the book's title above Chapter I (p0019) left out; index. “By Mrs. Hutchinson” (p0004, before the title page) left out. Contents as printed: number and title (`toc.subtitles: all`).
+- The map is left out (Tom, 2026-11-22); notes_on_text says so and names the supplied pictures.
+- Chapter openings: a drop capital and the rest of the word in full capitals in every chapter (spot-read); seven typed in small capitals changed.
+- Diacritics as printed, inconsistent ones included (Hadźići with ź, Kriźanje, Krivośije in the index but Krivošije in the text).
+- Printer's errors marked: “crew This” (stop missing), “mediævai” (index). Not marked: “chauffer” (p0112, once, split at a line end; “chauffeur” elsewhere: assumed the author's or not unmistakable).
+- p0015: ditto marks “ in the table: waiver for `spacing`.
+- Two-picture plate pages: each `[[caption]]` put after its own picture (p0115, p0328, p0338); p0349 has one caption for both pictures.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-10 | opus | 434 | 30.04 | no errors |
+| corrections | 2026-12-10 | sonnet | 434 | 14.78 | 44 changes |
+| judge | 2026-12-10 | opus | 23 spots | 0.85 | draft 12, verified 10, 1 could not undo (a caption, restored from the draft) |
+| re-transcription check | 2026-12-10 | opus | 24 pages | 2.58 | 4 differences, 0 errors |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
