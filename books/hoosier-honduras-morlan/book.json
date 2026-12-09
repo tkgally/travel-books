@@ -1,7 +1,7 @@
 {
  "id": "hoosier-honduras-morlan",
- "version": 1,
- "date": "2026-12-09",
+ "version": 2,
+ "date": "2026-12-10",
  "title": "A Hoosier in Honduras",
  "short_title": "A Hoosier in Honduras",
  "authors": [
@@ -46,6 +46,11 @@
    "version": 1,
    "date": "2026-12-09",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-10",
+   "note": "About 200 more misspellings marked as printer’s errors and corrected, among them about twenty turned or wrong letters missed in version 1; misspellings the book uses consistently are kept (Tom’s decision of 2026-12-09)."
   }
  ],
  "divisions": [
@@ -115,17 +120,18 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-09",
   "pages": 24,
   "words": 9544,
   "differences": 5,
   "errors": 2,
   "fixed": 2,
-  "seed": "hoosier-honduras-morlan v1"
+  "seed": "hoosier-honduras-morlan v1",
+  "note": "text unchanged except listed fixes"
  },
  "notes_on_text": [
-  "The book is carelessly printed. Turned and wrong letters, dropped letters, and words printed twice are corrected and listed below; spellings that could be the author’s own (“marraige”, “govenor”, “burrying”, “occured”) and the Spanish as printed are left as they are.",
+  "The book is carelessly printed. Turned and wrong letters, dropped letters, and words printed twice are corrected and listed below. So are misspellings that the book does not use consistently (“marraige”, “govenor”, “burrying”), taken as printer’s errors; a misspelling the book uses throughout (“occured”, nineteen times, “occurred” twice) is left as printed, as is the Spanish.",
   "Some pictures have no printed caption, only words lettered in the drawing; the description of each picture gives those words.",
   "The frontispiece, a view on the Rio Dulce, is bound after the preface and is shown there."
  ]
