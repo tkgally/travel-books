@@ -187,6 +187,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A book set with many turned n (“geueral”, “minntes”, “uot”: *Japan in Yezo*, about 20): a turned n shows the u's spur at the top right; a worn n does not. Look at doubtful ones on the full-resolution leaf (`prep_pages.py --full`).
 
+- Misspellings in such a book (Tom, 2026-12-09, *A Hoosier in Honduras* v2): list the book's words found in no other published book (the collection as a dictionary, plus a grep for common misspellings), pair each with its usual form, count both in the book; a misspelling the book uses consistently (twice or more, the usual form never or rarely: “occured” 19×) is the author's and stays, every other one is `[[corr]]` once its print is confirmed on a crop. 214 occurrences, all as printed; about 20 were plain turned or wrong letters (“tnree”, “ccffins”) that v1's spot-read had missed.
+
 ## Trigger: broken type
 - Letters that failed to print are a printer's error (`An [[corr ly|early]] start`); a letter hidden by a reader's ink blot is `[[supplied]]`, settled where possible by another copy's OCR text (no image download needed: `<id>_djvu.txt`) (*A Family Tour*, 2026-12-04).
 - A ligature dropped out of the type (“twenty-|ve” for “twenty-five”, *Whittingham* p0143): every stage typed the fragment; only the rendered look saw it. grep `-ve\b`, ` ve `, `-nd\b` for fragments of fi, fl, ff.
@@ -386,8 +388,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Set shell variables (`slug=…`) in their own command, not in an `a && b && cmd &` chain: the trailing `&` runs the whole chain in a subshell, the variables are lost, and `wip/$slug` became `wip/` (2026-11-22).
 - Several tesseract processes at once (subagents' `crop_spot.py`, `ocr_fallback.py`, a bulk run) each take four threads
-  and slowed one page to 15 minutes (2026-11-20): `OMP_THREAD_LIMIT=1` and at most four at a time. Put `OMP_THREAD_LIMIT=1` in every
-  subagent brief that may crop: without it two spot-reads and the session's own crops stalled while three model runs went (2026-11-27).
+  and slowed one page to 15 minutes (2026-11-20): `OMP_THREAD_LIMIT=1` and at most four at a time. `crop_spot.py` and `tess_compare.py` set it themselves (2026-12-10, test `CropSpotThreads`); put it in every
+  subagent brief that runs tesseract any other way: without it two spot-reads and the session's own crops stalled while three model runs went (2026-11-27).
 - A subagent's reading of a single accent is a claim, not a check: the scan check said “chargè” was printed with a grave, and
   the session wrote it down as printed; a later spot-read found an acute (*Sheepshanks* p0141). Crop every `accents` group yourself or send it with crops.
 - A subagent's page map can be one leaf off (*The Eastern Seas*: frontispiece, title and Chapter I each given one leaf late, so the frontispiece was not drafted): open the images of the frontispiece, title page and Chapter I yourself before setting the draft's `--pages`.
