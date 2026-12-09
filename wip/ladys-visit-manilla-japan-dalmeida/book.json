@@ -58,7 +58,7 @@
   {
    "at": "p0050",
    "kind": "chapter",
-   "toc_title": "Chapter II. Manilla and the Laguna de Bay"
+   "toc_title": "Chapter II. Manilla and the Laguna de Bayo"
   },
   {
    "at": "p0096",
@@ -116,5 +116,19 @@
   "Each chapter opens with a page bearing its number and a summary, followed by the first page of the text, headed with the number again; both are kept. The printed contents gives only the summaries: the contents here add a short title of the editor’s for each chapter, naming the places it covers.",
   "The author’s name on the title page is printed “Anna D’A”; the rest of the name is written in by hand in this copy.",
   "The Spanish of the inscriptions in Chapters I and II is given as printed."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-09",
+  "pages": 24,
+  "words": 4851,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "ladys-visit-manilla-japan-dalmeida v1"
+ },
+ "keep_hyphens": [
+  "p0138"
  ]
 }
