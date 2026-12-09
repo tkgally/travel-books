@@ -15,10 +15,18 @@ In-text figures: p0037, 38–39, 131, 332, 334, 343, 345, 351, 355, 358. Tables 
 Scan check (Opus subagent, 2026-12-10): PASS.
 
 ## Decisions
+- Divisions: title page p0011 (with the limitation notice), preface (Figs. A–C), contents, list of illustrations, eight chapters, seven appendices (titles from the printed contents). The printed contents gives only chapter summaries: each chapter's entry has a short title of the editor's (`toc_title`), said in `notes_on_text`.
+- Plates: each a stereo pair printed sideways, cropped whole and upright. The plate numbers (typed four ways by the drafts as `[[right]]`, `[[center]]` or `[[caption]]` lines, which broke the paragraph joins across plates) put into the caption: “Plate N. caption” (Plate VII's full stop assumed if the scan lacks it: see the spot-read).
+- Tissue guards (45 pairs of frames) are IA's hidden leaves (`source.hidden_leaves`); p0007, an IA banner leaf, waived in `leaves`. The author's inscription (p0003) left out.
+- 18 head-pieces, tail-pieces and the publisher's device in `ornaments`; decorated initials not cropped (the letter is in the text).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-10 | opus | 267 | 17.85 | no errors |
+| corrections | 2026-12-10 | sonnet | 267 | 8.84 | 11 changes |
+| judge | 2026-12-10 | opus | 9 spots | 0.35 | draft 9 |
+| re-transcription check | 2026-12-10 | opus | 24 pages | 2.50 | |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
