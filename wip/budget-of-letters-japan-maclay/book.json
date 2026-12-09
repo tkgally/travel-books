@@ -105,5 +105,20 @@
    "why": "two ditto marks (“ “) for “Amount of” in the bell's measurements; looked at on the scan"
   }
  ],
- "omitted_from_reading": "The publisher’s “Verdict of the Press” (press notices) at the end is in the JSON only."
+ "omitted_from_reading": "The publisher’s “Verdict of the Press” (press notices) at the end is in the JSON only.",
+ "keep_hyphens": [
+  "p0070",
+  "p0426"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-09",
+  "pages": 24,
+  "words": 5826,
+  "differences": 5,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "budget-of-letters-japan-maclay v1"
+ }
 }
