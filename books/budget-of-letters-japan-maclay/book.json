@@ -1,0 +1,124 @@
+{
+ "id": "budget-of-letters-japan-maclay",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "A Budget of Letters from Japan: Reminiscences of Work and Travel in Japan",
+ "short_title": "A Budget of Letters from Japan",
+ "authors": [
+  {
+   "name": "Arthur Collins Maclay",
+   "sort": "Maclay, Arthur Collins"
+  }
+ ],
+ "place": "New York",
+ "publisher": "A. C. Armstrong & Son",
+ "year": 1889,
+ "edition_statement": "Second edition (first published 1886)",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1873–78",
+ "summary": [
+  "Twenty-one letters from Japan, signed “Theophilus Pratt,” in which Arthur Collins Maclay, a young American, describes his years as a school-teacher there from 1873 to 1878. He crosses the Pacific to Yokohama, teaches at Hirosaki in the north, and later in Tokio, and travels to Nikko, Kioto, Nara, and Fujiyama.",
+  "The letters tell of daily life in the interior, housekeeping and servants, his students and their compositions, missionary work, the Satsuma Rebellion of 1877, and the changes of the time, often in a joking tone. A short introduction signed “Julius Marcellus Van Tag” presents the letters as a friend’s, and the book has twenty-five plates, several from Japanese photographs."
+ ],
+ "source": {
+  "ia_identifier": "budgetoflettersf00macl",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   471
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0461",
+   "kind": "index"
+  },
+  {
+   "at": "p0464",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece (shows the plate and title through)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "back of the tissue guard"
+  },
+  {
+   "check": "spacing",
+   "match": "p0323",
+   "why": "ditto marks printed as “ in the table of metals; looked at on the scan"
+  },
+  {
+   "check": "spacing",
+   "match": "p0326",
+   "why": "two ditto marks (“ “) for “Amount of” in the bell's measurements; looked at on the scan"
+  }
+ ],
+ "omitted_from_reading": "The publisher’s “Verdict of the Press” (press notices) at the end is in the JSON only.",
+ "keep_hyphens": [
+  "p0070",
+  "p0426"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-09",
+  "pages": 24,
+  "words": 5826,
+  "differences": 5,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "budget-of-letters-japan-maclay v1"
+ }
+}

@@ -981,6 +981,15 @@ class CropSpotThreads(unittest.TestCase):
         self.assertEqual(seen.get("OMP_THREAD_LIMIT"), "1")
 
 
+class NormalizeNoteMarkSpace(unittest.TestCase):
+    """A space before a note mark is closed up, also after a closing tag (2026-12-10: four books in a day kept “</i> [[fnref *]]”)."""
+    def test_space_before_fnref(self):
+        import normalize
+        out = normalize.norm_page("[[page 1]]\nThe shojees</i> [[fnref *]] (sliding doors) and wreaths [[fnref 1]] slowly.\n")
+        self.assertIn("shojees</i>[[fnref *]] (sliding", out)
+        self.assertIn("wreaths[[fnref 1]] slowly", out)
+
+
 class ImageLimits(unittest.TestCase):
     """Every picture in books/ and wip/ is within crop_image's limits (Tom, 2026-11-23: the site and repository stay small)."""
     def test_pictures_in_the_repository(self):
