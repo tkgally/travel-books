@@ -48,5 +48,66 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Cover-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0230",
+   "kind": "advertisements",
+   "title": "Advertisement"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0012-1",
+ "ornaments": [
+  "p0076-1",
+  "p0227-1"
+ ],
+ "omitted_from_reading": "The pictorial cover-title, the printed contents, the book’s title above Chapter I, and the engraver’s advertisement at the end are in the JSON only.",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "verso of the cover-title: Library of Congress stamps only"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "blank verso of the contents"
+  },
+  {
+   "check": "leaves",
+   "match": "p0228",
+   "why": "blank leaf after the text"
+  },
+  {
+   "check": "leaves",
+   "match": "p0229",
+   "why": "blank leaf after the text"
+  }
+ ]
 }

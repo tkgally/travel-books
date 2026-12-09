@@ -1,0 +1,161 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0031: …esday or Thurs-|day. Don’t spea… (hyphen removed; check)
+            - hyphen join at p0040: … the character-|istics of this … (hyphen removed; check)
+            - hyphen join at p0057: …ater proof awn-|ing that comple… (hyphen removed; check)
+            - hyphen join at p0196: … sort of grave-|yard, all new, … (hyphen removed; check) — the book prints “grave-yard” elsewhere: keep_hyphens?
+            - (and 16 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (25)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0013: closing ” with no opening “: '“Together we will sail the ‘sunny summer seas’ that we used '
+            - p0021: closing ” with no opening “: 'In 1671 Sir Thomas Lynch, Govenor of Jamaica, reported to th'
+            - p0023: closing ” with no opening “: 'Thus it was that the settlement became English by right of c'
+            - p0049: closing ” with no opening “: 'I cannot bring this article to a close without recording a m'
+            - p0052: closing ” with no opening “: 'This was a novel experience—always thought oysters lived in '
+            - p0066: closing ” with no opening “: 'My dear Mary Jane—I have found a perfect paradise, where sic'
+            - p0074: closing ” with no opening “: 'The joy was universal, and no wonder—for years the time betw'
+            - p0083: closing ” with no opening “: 'The accompanying illustration, from a sketch made on the spo'
+            - p0083: 2 quotations left open: '“The politeness of the Spaniards is proverbial. Sometimes it'
+            - p0086: closing ” with no opening “: 'And here we are to-day trading with the decendants of these '
+            - p0091: closing ” with no opening “: '“I am a Roman Catholic. The war which I made in accordance w'
+            - p0105: closing ” with no opening “: 'It is wonderful how quickly men of widely different circumst'
+            - p0108: 2 quotations left open: '“The climate must be moist with a damp soil; as it does not '
+            - p0120: closing ” with no opening “: 'While the universal “Manana” of the Spaniard is represented '
+            - p0121: closing ” with no opening “: 'That these three examples of youthful enterprise occured at '
+            - p0134: closing ” with no opening “: 'Delightful as the hammock is for an afternoon siesta, or a h'
+            - p0143: closing ” with no opening “: 'August 16—To night finds us in a hut of different type—the i'
+            - p0165: closing ” with no opening “: 'SPECIAL OFFER: In order to secure desirable subjects during '
+            - p0166: closing ” with no opening “: 'The childlike simplicity of these people is such that they a'
+            - p0179: closing ” with no opening “: 'The day of our visit the President had been waited upon by a'
+            - p0189: closing ” with no opening “: 'September 20—Met a genuine Carib in the park today, recogniz'
+            - p0190: closing ” with no opening “: 'Chinandega, 25—Town of about 10,000 built on a level plain, '
+            - p0199: 2 quotations left open: '“The village of La Paz, Nicaragua, situated on the shore of '
+            - p0203: closing ” with no opening “: 'The sun had set, and the mantle of night was drawn over the '
+            - p0221: closing ” with no opening “: 'Of course, no great damage resulted from the bombardment of '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (3)] contents: entries of the printed contents with no matching heading
+            - p0009: 'Visit lhe Bay Islands, Bonacca, Ruatan, Utilla—night of storm back at '
+            - p0009: 'GrEAT trans-continental railroad—flying trip ozer the same—town of San'
+            - p0009: 'Tegucigalpa—interview with the president—off for the coast—arrive at A'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0023: verse continued from p0022: stanzas before [4, 1, 2] | here [3] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - belize: belize (p0009, p0013, p0015, p0020, p0021, p0022…); belizè (p0189)
+[ look (4)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0100: “conld” in …, and he thought no harm conld come of tarrying a few h…
+            - p0158: “aud” in …titude by many low bows, aud muttered “gracias, senor…
+            - p0160: “aud” in …beside oranges, bananas aud mangos, while corn, whea…
+            - p0160: “iu” in …tred but half concealed, iu fact all the evils of an…
+[look (87)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0015: “invaribly” — “invariably” is common (615; a letter dropped or transposed?)
+            - p0017: “seventeeth” — “seventeenth” is common (141; a letter dropped or transposed?)
+            - p0017: “depised” — “despised” is common (139; a letter dropped or transposed?)
+            - p0019: “cocanut” — “cocoanut” is common (302; a letter dropped or transposed?)
+            - p0020: “seward” — “steward” is common (284; a letter dropped or transposed?)
+            - p0022: “stiring” — “stirring” is common (260; a letter dropped or transposed?)
+            - p0025: “govenor” — “governor” is common (949; a letter dropped or transposed?)
+            - p0026: “lunging” — “lounging” is common (131; a letter dropped or transposed?)
+            - p0027: “delighful” — “delightful” is common (1242; a letter dropped or transposed?)
+            - p0033: “stipes” — “stripes” is common (160; a letter dropped or transposed?)
+            - p0035: “amatuer” — “amateur” is common (82; a letter dropped or transposed?)
+            - p0035: “exibition” — “exhibition” is common (336; a letter dropped or transposed?)
+            - p0035: “foilage” — “foliage” is common (779; a letter dropped or transposed?)
+            - p0041: “snggested” — “suggested” is common (675)
+            - p0051: “awkard” — “awkward” is common (226; a letter dropped or transposed?)
+            - p0056: “droping” — “dropping” is common (218; a letter dropped or transposed?)
+            - p0056: “reluctanly” — “reluctantly” is common (146; a letter dropped or transposed?)
+            - p0057: “stroling” — “strolling” is common (110; a letter dropped or transposed?)
+            - p0058: “colums” — “columns” is common (645; a letter dropped or transposed?)
+            - p0068: “severly” — “severely” is common (321; a letter dropped or transposed?)
+            - p0074: “volcanoe” — “volcanoes” is common (211; a letter dropped or transposed?)
+            - p0077: “commision” — “commission” is common (223; a letter dropped or transposed?)
+            - p0077: “transfered” — “transferred” is common (323; a letter dropped or transposed?)
+            - p0086: “decendants” — “descendants” is common (329; a letter dropped or transposed?)
+            - p0090: “immediatly” — “immediately” is common (2143; a letter dropped or transposed?)
+            - p0096: “goverment” — “government” is common (3192; a letter dropped or transposed?)
+            - p0097: “beautitul” — “beautiful” is common (7263)
+            - p0098: “metalic” — “metallic” is common (82; a letter dropped or transposed?)
+            - p0099: “fiud” — “find” is common (6517)
+            - p0100: “iadies” — “ladies” is common (2557)
+            - p0100: “conld” — “could” is common (19167)
+            - p0100: “firey” — “fiery” is common (253; a letter dropped or transposed?)
+            - p0104: “deemd” — “deemed” is common (208; a letter dropped or transposed?)
+            - p0112: “vengence” — “vengeance” is common (165; a letter dropped or transposed?)
+            - p0114: “tbose” — “those” is common (12013)
+            - p0114: “squated” — “squatted” is common (169; a letter dropped or transposed?)
+            - p0119: “topical” — “tropical” is common (1081; a letter dropped or transposed?)
+            - p0123: “leauges” — “leagues” is common (378; a letter dropped or transposed?)
+            - p0124: “ancho” — “anchor” is common (1376; a letter dropped or transposed?)
+            - p0144: “smeling” — “smelling” is common (143; a letter dropped or transposed?)
+            … 47 more (-v)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …les, fevers, a village wedding, mines and gold-seekers, the ra…
+            - book.json summary: …ilway, and the people he meets, with diary entries and newspaper extracts. …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[look (16)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0061: “the the” in …; but while the stalk of the the plantain i…
+            - p0086: “will will” in …the one before you. This will will give some…
+            - p0095: “be be” in …irate of the deep, would be be seen in pur…
+            - p0125: “in in” in …and Aaron, not that they in in the least r…
+            - p0140: “we we” in …tle when we learned that we we enjoying th…
+            - p0154: “the the” in …hts, free as the air, or the the unfettered…
+            - p0155: “the the” in …quaintances, for such is the the custom of…
+            - p0161: “through through” in …, she sails majestically through through the sk…
+            - p0168: “be be” in …ve and below appeared to be be composed of…
+            - p0168: “the the” in …found us at the foot of the the cliff, it…
+            - p0168: “the the” in …under it and some places the the rock wall…
+            - p0169: “the the” in …that had fallen against the the wall and w…
+            - p0172: “than than” in …than the valley, higher than than the mount…
+            - p0184: “he he” in …Fiallos Ponciano Lozano, he he probably ow…
+            - p0190: “we we” in …ehind these living walls we we sometimes c…
+            - p0204: “of of” in …lay around on the bales of of goods in gr…
+[ look (5)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0005: 'Pictorial title page with the hand-lettered title “A Hoosier in Hondur'
+            - p0137: 'sketch of a dome-shaped mud stove with a small arched opening, hand-le'
+            - p0143: 'pen drawing of a monkey sitting on a tree branch, holding a fruit, let'
+            - p0173: 'Pen drawing of a thatched-roof house with a picket fence on a village '
+            - p0205: 'pen sketch of a covered cart with a solid wooden wheel and a long pole'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0112: “transcontinental” (the book also has it hyphenated, 1×)
+            - p0120: “tomorrow” (the book also has it hyphenated, 2×)
+            - p0120: “tomorrow” (the book also has it hyphenated, 2×)
+            - p0134: “socalled” (the book also has it hyphenated, 1×)
+            - p0147: “midday” (the book also has it hyphenated, 1×)
+            - p0148: “reappear” (the book also has it hyphenated, 1×)
+            - p0166: “washouts” (the book also has it hyphenated, 1×)
+            - p0173: “fireproof” (the book also has it hyphenated, 1×)
+            - p0175: “brighteyed” (the book also has it hyphenated, 1×)
+            - p0189: “today” (the book also has it hyphenated, 13×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: hoosier-honduras-morlan v1 — 1 to fix, 4 waived; to look at: hyphen-joins 5, quote-balance 25, contents 3, verse-joins 1, accents 1, misprints 4, rare-forms 87, serial-commas 2, doubled-words 16, image-titles 5, closed-compounds 10 — tools@91ae121c9 2026-12-09
