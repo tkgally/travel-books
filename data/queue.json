@@ -3937,11 +3937,13 @@
    "place": "New York",
    "publisher": "G. P. Putnam's Sons",
    "images": 414,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv (whole file): nothing. Online Books Page: none. Wikisource: only an unrelated article. Exact-sentence web search (“we giggled and spoiled the first negative”): nothing. Open Library: the 1881 Putnam edition and a 2009 Read Books print-on-demand facsimile (does not count). Not checked: Faded Page, WorldCat. Re-checked 2026-12-09: pg_catalog.csv (whole file) nothing; exact-title web search: only the Spectator review (1882) and an OCR text at the University of Utah digital library (page images with OCR, not a reading edition).",
    "note": "Library of Congress scan, 500 ppi, 414 images; pp. 2–394 on leaves 12–404, no gaps by IA's page map. No plates found. An American woman's 1875 journey: Copenhagen, Christiania, Gudbrandsdal, Romsdal, Dovrefjeld, Trondhjem, the coastal steamer to Tromsø and the midnight sun, Bergen, Hardanger, Sogne, Upsala. Long quotations (Brace, Schefferus, Rae) and footnotes. Not straight after another Norway book.",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "ia": "motoringinbalkan00hutc",
