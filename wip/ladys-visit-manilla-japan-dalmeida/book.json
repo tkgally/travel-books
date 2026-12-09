@@ -1,0 +1,120 @@
+{
+ "id": "ladys-visit-manilla-japan-dalmeida",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "A Lady’s Visit to Manilla and Japan",
+ "short_title": "A Lady’s Visit to Manilla and Japan",
+ "authors": [
+  {
+   "name": "Anna D’Almeida",
+   "sort": "D’Almeida, Anna"
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1863,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Philippines",
+  "China",
+  "Japan"
+ ],
+ "period": "1862",
+ "summary": [
+  "Anna D’Almeida, whose husband sketched the frontispiece, sailed from Singapore to Hong Kong and on to Manilla, where she describes the town, the cathedral, the cigar factory and its Tagalo women workers, and an excursion into the interior by the Laguna de Bay to the lake and volcano of Taal, travelling by boat and buffalo cart. She then visits Macao and Shanghae, with chapters on the Chinese and on the Tae-ping rebels near the city.",
+  "In Japan she stays at Nagasaki, visiting temples, a tea-firing works, shops, and Japanese households, and describes women’s dress and domestic life; she goes on by the Inland Sea to Yokohama, rides to Kama-kura and the great Buddha, and returns by Shanghae, Amoy, Hong Kong, Macao, and Canton through typhoons. The book is light and anecdotal and avoids politics, as her preface says."
+ ],
+ "source": {
+  "ia_identifier": "cu31924023517398",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "contents"
+  },
+  {
+   "at": "p0022",
+   "kind": "chapter",
+   "toc_title": "Chapter I. Singapore to Hong Kong and Manilla"
+  },
+  {
+   "at": "p0050",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Manilla and the Laguna de Bay"
+  },
+  {
+   "at": "p0096",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Lake of Taal, and Back to Manilla"
+  },
+  {
+   "at": "p0124",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Hong Kong and Macao"
+  },
+  {
+   "at": "p0140",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Macao, and the Voyage to Shanghae"
+  },
+  {
+   "at": "p0152",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Shanghae"
+  },
+  {
+   "at": "p0178",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. The Chinese"
+  },
+  {
+   "at": "p0196",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. The Voyage to Japan; Nagasaki"
+  },
+  {
+   "at": "p0218",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Nagasaki"
+  },
+  {
+   "at": "p0242",
+   "kind": "chapter",
+   "toc_title": "Chapter X. Yokohama and Kama-kura"
+  },
+  {
+   "at": "p0270",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Yokohama, and the Voyage Back"
+  },
+  {
+   "at": "p0300",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Amoy, Hong Kong, Macao, and Canton"
+  }
+ ],
+ "frontispiece": "p0009-1",
+ "notes_on_text": [
+  "Each chapter opens with a page bearing its number and a summary, followed by the first page of the text, headed with the number again; both are kept. The printed contents gives only the summaries: the contents here add a short title of the editor’s for each chapter, naming the places it covers.",
+  "The author’s name on the title page is printed “Anna D’A”; the rest of the name is written in by hand in this copy.",
+  "The Spanish of the inscriptions in Chapters I and II is given as printed."
+ ]
+}
