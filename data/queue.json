@@ -3869,10 +3869,11 @@
    "checked": "2026-12-05",
    "from": "jatsi",
    "jatsi": 115,
-   "status": "queued",
+   "status": "in progress",
    "eligibility": "JATSI 115. Vetted 2026-12-05 (Opus subagent). Rules 1, 2, 4 met; rule 3 NOT met (lower priority). Rule 1: Library of Congress scan, jp2 500 ppi colour, folios continuous to 306, the only scan found with the folding map (UC ramblesinjapanla00trisrich, which JATSI links, lacks it; Toronto ramblesinjapanla00tris has a foldout; UCLA ramblesinjapanla00trisiala the London RTS issue). Rule 2: not in pg_catalog.csv; Online Books Page: HathiTrust only; Wikisource: no index; sentence search none; Faded Page not searched. Rule 3: Cambridge Library Collection 2012 (ISBN 9781108045858); Ganesha / Edition Synapse 2004–05 ('Japan in English' vol. 39). Rule 4: the author's daily journal of his own visit.",
    "note": "Revell issue of the RTS sheets (title page: New York, Chicago and Toronto, an RTS London line, no date). 45 Whymper wood-engravings in the page numbering (some full-page), frontispiece, folding map (leaf 317 in scandata): compare the list of illustrations with the pages. 10 chapters, pp. 13–306, index. Japanese script unlikely.",
-   "order": 329
+   "order": 329,
+   "started": "2026-12-09"
   },
   {
    "ia": "narrativeofjour00mont",
@@ -3976,11 +3977,13 @@
    "place": "London",
    "publisher": "Macmillan and Co.",
    "images": 388,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: nothing by him. Online Books Page: none. Wikisource: only reference entries and catalogue pages. Faded Page: none. Exact-sentence web search (“the omnipotent fly pillages and tortures us at his will”): nothing. Reprints: Kessinger 2009 and Forgotten Books (print-on-demand); Open Library only the 1876 London and Boston editions. Not checked: WorldCat. Re-checked 2026-12-09: pg_catalog.csv (whole file) nothing by Appleton; web search: print-on-demand reprints only (Kessinger, Forgotten Books).",
    "note": "Toronto scan, 400 ppi: all 13 wood-engraved plates (Eugene Benson) present; 'A Ghawazee', listed as facing p. 86, is bound as the frontispiece with a tissue guard (so also in the Illinois copy). Do not use nilejournalbytga00appl (lacks 'Ballas' facing p. 53). A dated journal of a dahabeah voyage from Cairo into Nubia (Abu Simbel), November 1874 to early 1875; witty, with the crew, the dragoman and villagers. About 307 pp. and advertisements.",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "ia": "goingdownfromjer0000dunc",
