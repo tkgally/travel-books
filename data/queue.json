@@ -4001,6 +4001,38 @@
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: ten Duncan titles, not this one. Online Books Page: none. Wikisource: none. Faded Page: two other Duncan titles only. Exact-sentence web search (“called the Tribe of Them That Had Heard”): nothing. Reprints: print-on-demand only (Kessinger, BiblioBazaar, Forgotten Books, Wentworth, Palala). Open Library has a record 'Harper, 1919, 211 p.' (Library and Archives Canada): probably a later printing from the 1909 plates or a wrong date — confirm before starting. Not checked: WorldCat. Rule 4: a first-person caravan journey with many tales told by his companions inside it — judge at the start whether it is travel enough. 2026-12-09: Open Library has a Harper, New York, 1919 record (211 p., Library and Archives Canada MARC, OCLC 1007197675): probably a later printing from the 1909 plates; whether that counts as a post-1914 edition is put to Tom (notes/preferences.md); not started meanwhile.",
    "note": "Claremont copy, 360 ppi, 211 pp.; 17 plates by Lawren S. Harris (frontispiece and 16; scandata has one pair at each place the list gives). Other scans: goingdownfromjer00duncuoft, goingdownfromjer00duncrich. Damascus to Jerusalem, then by Beersheba and El Arish to Kantara. Literary style."
+  },
+  {
+   "from": "jatsi",
+   "jatsi": 20,
+   "ia": "cu31924023517398",
+   "slug": "ladys-visit-manilla-japan-dalmeida",
+   "title": "A Lady’s Visit to Manilla and Japan",
+   "author": "Anna D’Almeida",
+   "year": 1863,
+   "place": "London",
+   "publisher": "Hurst and Blackett",
+   "images": 324,
+   "status": "queued",
+   "checked": "2026-12-09",
+   "eligibility": "JATSI 20. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). D'Almeida, A Lady's Visit to Manilla and Japan: Cornell scan cu31924023517398 (Kirtas, 300 ppi), clean; folding frontispiece and title vignette present; the half-title leaf appears twice. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' (2003; CiNii BA65155797). No text at PG, OBP, Wikisource. First-person 1862 cruise: Hong Kong, Manila and Luzon, Macao, Shanghai, Nagasaki, Yokohama; light, chatty. Anna D'Almeida's dates unknown. 324 images. Lower priority (reprinted); readable. Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting.",
+   "note": "Cornell (Kirtas) scan; folding frontispiece and title vignette; the half-title leaf twice. A first-person 1862 cruise: Hong Kong, Manila and Luzon, Macao, Shanghai, Nagasaki, Yokohama."
+  },
+  {
+   "from": "jatsi",
+   "jatsi": 76,
+   "ia": "budgetoflettersf00macl",
+   "slug": "budget-of-letters-japan-maclay",
+   "title": "A Budget of Letters from Japan: Reminiscences of Work and Travel in Japan",
+   "author": "Arthur Collins Maclay",
+   "year": 1889,
+   "place": "New York",
+   "publisher": "A. C. Armstrong and Son",
+   "images": 472,
+   "status": "queued",
+   "checked": "2026-12-09",
+   "eligibility": "JATSI 76. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). Maclay, A Budget of Letters from Japan: LoC scan budgetoflettersf00macl (1889 'second edition', colour, 500 ppi), clean; 1886 scans budgetoflettersf00maclrich, budgetoflettersf00macl_0. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' v. 21 (2003, from the 1886 edition). No text elsewhere. Letters signed 'Theophilus Pratt' telling the author's teaching at Hirosaki and Tokyo (1873–78) and travels; two long letters argue for Christianity. Arthur Collins Maclay 1853–1930. Lower priority (reprinted). Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting; decide the edition (JATSI lists 1886; the LoC scan is the 1889 “second edition”).",
+   "note": "Letters signed ‘Theophilus Pratt’: the author’s teaching at Hirosaki and Tokyo, 1873–78, and travels. 472 images."
   }
  ],
  "rejected": [
