@@ -485,3 +485,7 @@ book's files once” for these two books.
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
+- **A later printing by the same publisher after 1914** (*Going Down from Jerusalem*, Duncan, Harper 1909; 2026-12-09). Open Library
+  has a Harper, New York, 1919 record with the same 211 pages: most likely a reprint from the 1909 plates, not a new edition. Does such
+  a printing count as a “real print edition after 1914” (which would rule the book out), or only a new setting or a new publisher's
+  edition? Assumed for now: the book is not started until you answer; other books go first.
