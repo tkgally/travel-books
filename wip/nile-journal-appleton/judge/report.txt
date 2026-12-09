@@ -1,0 +1,5 @@
+judge opus: 4 spots on 4 pages: {'draft': 4}; cost $0.19
+p0135 #1 [draft, sure: high] draft 'ork in Egypt.' | verified 'ork in Egypt' | judge reads 'ork in Egypt.'
+p0321 #1 [draft, sure: high] draft '## Antinous.' | verified '## Antinous' | judge reads '## Antinous.'
+p0359 #1 [draft, sure: high] draft '<sc>Edward</sc> A. <sc>Freeman</sc>' | verified '<sc>Edward a. Freeman</sc>' | judge reads '<sc>Edward</sc> A. <sc>Freeman</sc>'
+p0376 #1 [draft, sure: medium] draft '<sc>r. clay,' | verified '<sc>R. clay,' | judge reads '<sc>r. clay,'

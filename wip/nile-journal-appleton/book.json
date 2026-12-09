@@ -46,6 +46,194 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
- "frontispiece": "p0008-1"
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0349",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  },
+  {
+   "at": "p0377",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0378",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0379",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0380",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "toc_entries": [
+  {
+   "at": "p0017",
+   "starts": "Monday, Nov. 30th",
+   "title": "30 November–1 December 1874: Setting out up the river"
+  },
+  {
+   "at": "p0040",
+   "starts": "Asyoot, December 2d",
+   "title": "2–3 December: Asyoot"
+  },
+  {
+   "at": "p0051",
+   "starts": "December 4th",
+   "title": "4 December: On the river"
+  },
+  {
+   "at": "p0062",
+   "starts": "Girgeh, Saturday",
+   "title": "5–7 December: Girgeh"
+  },
+  {
+   "at": "p0073",
+   "starts": "Tuesday, 8th",
+   "title": "8–9 December: Approaching Luxor"
+  },
+  {
+   "at": "p0087",
+   "starts": "December 10, Luxor",
+   "title": "10–14 December: Luxor, Karnak, and Thebes"
+  },
+  {
+   "at": "p0108",
+   "starts": "Esné, Wednesday",
+   "title": "16–17 December: Esné"
+  },
+  {
+   "at": "p0118",
+   "starts": "Friday, December 18th",
+   "title": "18 December: Edfoo"
+  },
+  {
+   "at": "p0126",
+   "starts": "Saturday, 19",
+   "title": "19–20 December: Assouan and Elephantine"
+  },
+  {
+   "at": "p0136",
+   "starts": "Monday, 21st",
+   "title": "21–23 December: At the First Cataract"
+  },
+  {
+   "at": "p0150",
+   "starts": "Thursday, Dec. 24th",
+   "title": "24–25 December: Up the Cataract; Christmas"
+  },
+  {
+   "at": "p0164",
+   "starts": "Dec. 26th, Saturday",
+   "title": "26–27 December: Philæ"
+  },
+  {
+   "at": "p0173",
+   "starts": "Monday, Dec. 28th",
+   "title": "28–30 December: From Philæ into Nubia"
+  },
+  {
+   "at": "p0184",
+   "starts": "Thursday, December 31st",
+   "title": "31 December 1874–1 January 1875: The New Year"
+  },
+  {
+   "at": "p0199",
+   "starts": "Saturday, Jan. 2d",
+   "title": "2–5 January: Derr and Ibreem"
+  },
+  {
+   "at": "p0210",
+   "starts": "Wednesday, 6th",
+   "title": "6–7 January: Towards Wady Halfa"
+  },
+  {
+   "at": "p0223",
+   "starts": "Friday, 8th",
+   "title": "8 January: Wady Halfa"
+  },
+  {
+   "at": "p0230",
+   "starts": "Saturday, 9th",
+   "title": "9–14 January: Turning homeward"
+  },
+  {
+   "at": "p0245",
+   "starts": "Sunday, 17th",
+   "title": "17 January: Aboo Simbel"
+  },
+  {
+   "at": "p0252",
+   "starts": "Tuesday, 19th",
+   "title": "19–21 January: Dakkeh, Philæ, and the Cataract again"
+  },
+  {
+   "at": "p0264",
+   "starts": "Saturday, 23d",
+   "title": "23–28 January: Ombos and Esné"
+  },
+  {
+   "at": "p0277",
+   "starts": "February 3d",
+   "title": "3 February: Thebes again"
+  },
+  {
+   "at": "p0298",
+   "starts": "Feb. 5th",
+   "title": "5–7 February: Held by the wind"
+  },
+  {
+   "at": "p0309",
+   "starts": "8th.",
+   "title": "8 February: Down the river"
+  },
+  {
+   "at": "p0318",
+   "starts": "Friday, Feb. 12th",
+   "title": "12–14 February: From Asyoot"
+  },
+  {
+   "at": "p0332",
+   "starts": "Tuesday, 16th",
+   "title": "16 February: Back to Cairo"
+  }
+ ],
+ "omitted_from_reading": "The half-title, the list of illustrations, the book’s title above Part First, and the publisher’s advertisements are in the JSON only.",
+ "ornaments": [
+  "p0006-1"
+ ],
+ "keep_hyphens": [
+  "p0031",
+  "p0116",
+  "p0249"
+ ]
 }

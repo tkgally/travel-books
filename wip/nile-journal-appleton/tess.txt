@@ -1,0 +1,26 @@
+# tess_compare: 319 pages; 16 word items; 6 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0134: pitch 51 against the book's 59 (0.86): small type typed as body text?
+p0135: pitch 50 against the book's 59 (0.85): small type typed as body text?
+p0196: pitch 51 against the book's 59 (0.86): small type typed as body text?
+p0245: pitch 51 against the book's 59 (0.86): small type typed as body text?
+p0262: pitch 48 against the book's 59 (0.81): small type typed as body text?
+p0301: pitch 48 against the book's 59 (0.81): small type typed as body text?
+## Words
+p0050: print?   file “end”, tesseract “endi'”
+p0084: print?   file “Clara”, tesseract “Clava”
+p0100: print?   file “his”, tesseract “zs”
+p0104: print?   file “terrace”, tesseract “temace,”
+p0108: print?   file “This”, tesseract ““Whis:”
+p0110: print?   file “Few”, tesseract “[ew”
+p0123: print?   file “Ruskallah”, tesseract “MRuskallah”
+p0132: print?   file “did”, tesseract “dd”
+p0195: misread? file “sant”, tesseract “saw¢”
+p0195: print?   file “fête”, tesseract “féte,”
+p0219: print?   file “and”, tesseract “(NV”
+p0228: print?   file “route”, tesseract “rouce”
+p0235: print?   file “Clara”, tesseract “Clava”
+p0263: print?   file “Clara”, tesseract “Clava”
+p0283: print?   file “Fête”, tesseract “Féte”
+p0322: print?   file “friend”, tesseract “triend,”

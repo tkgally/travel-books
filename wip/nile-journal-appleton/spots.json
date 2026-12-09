@@ -1,0 +1,46 @@
+{
+ "p0135": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "## The Stork in Egypt.",
+   "replace": "## The Stork in Egypt",
+   "draft": "ork in Egypt.",
+   "verified": "ork in Egypt",
+   "context": "al for a time takes farewell of this bird in these lines:— ⏎  ⏎ ## The Stork in Egypt. ⏎  ⏎ <verse> ⏎ Dark against light, as sculptured by the hand, ⏎ Rev"
+  }
+ ],
+ "p0321": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "## Antinous.",
+   "replace": "## Antinous",
+   "draft": "## Antinous.",
+   "verified": "## Antinous",
+   "context": " unselfishness which caresses and fortune could not spoil. ⏎  ⏎ ## Antinous. ⏎  ⏎ <verse> ⏎ Even nigh the golden furnace of a throne, ⏎ Flower-l"
+  }
+ ],
+ "p0359": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Edward</sc> A. <sc>Freeman</sc>",
+   "replace": "<sc>Edward a. Freeman</sc>",
+   "draft": "<sc>Edward</sc> A. <sc>Freeman</sc>",
+   "verified": "<sc>Edward a. Freeman</sc>",
+   "context": "hird Volume of the Historical Course for Schools, Edited by <sc>Edward</sc> A. <sc>Freeman</sc>, D.C.L. 18mo. 2<i>s.</i> ⏎  ⏎ “<i>It is an excellent summary, u"
+  }
+ ],
+ "p0376": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>r. clay,",
+   "replace": "<sc>R. clay,",
+   "draft": "<sc>r. clay,",
+   "verified": "<sc>R. clay,",
+   "context": "fe.” Two Vols. Crown 8vo. 1<i>l.</i> 1<i>s.</i> ⏎  ⏎ [[center]] <sc>r. clay, sons, and taylor, printers, london.</sc> ⏎ "
+  }
+ ]
+}
