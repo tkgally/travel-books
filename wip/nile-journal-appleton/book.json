@@ -1,0 +1,48 @@
+{
+ "id": "nile-journal-appleton",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "A Nile Journal",
+ "short_title": "A Nile Journal",
+ "authors": [
+  {
+   "name": "T. G. Appleton [Thomas Gold Appleton]",
+   "sort": "Appleton, Thomas Gold",
+   "born": 1812,
+   "died": 1884
+  }
+ ],
+ "place": "London",
+ "publisher": "Macmillan and Co.",
+ "year": 1876,
+ "edition_statement": "First edition (London issue)",
+ "regions": [
+  "Egypt",
+  "Sudan"
+ ],
+ "period": "1874–75",
+ "summary": "",
+ "source": {
+  "ia_identifier": "nilejournal00appluoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   385,
+   386,
+   387,
+   388,
+   389
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [],
+ "frontispiece": "p0008-1"
+}
