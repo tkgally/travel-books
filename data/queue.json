@@ -3570,9 +3570,11 @@
    "images": 368,
    "eligibility": "Vetted 2026-12-03 (Opus subagent). PG catalogue: nothing. Online Books Page: none. Wikisource: none. Exact-sentence web search: none. Reprints: only the 1899 edition found (dealers, Open Library). Not checked: WorldCat, Faded Page.",
    "note": "Getty scan, 600 ppi, jp2. Folios 2–241 continuous. Frontispiece and stereoscopic Plates I–XLII (stereo pairs), Plates A–C in the preface, a diagram plate: count on the scan. 8 chapters and 7 short scientific appendices. An Oxford physicist in 1890s America: Niagara, Yellowstone geysers and bears, Yosemite, Salt Lake, Pike's Peak. Lively and personal. One of 150 numbered copies.",
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-03",
-   "started": "2026-12-10"
+   "started": "2026-12-10",
+   "version": 1,
+   "published": "2026-12-10"
   },
   {
    "ia": "ridethroughweste00mers",
@@ -4104,6 +4106,34 @@
    "checked": "2026-12-10",
    "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing. Online Books Page: nothing by Ridley Herschell. Wikisource: author page lists the title, not transcribed. Sentence search: no text. Page images only at HathiTrust, ATLA, QNL. Reprints: print on demand only (2023). First published 1844; this is the 1845 London ‘fourth thousand’. Not checked: WorldCat; the first edition on IA.",
    "note": "UC Riverside scan, 400 ppi; no plates. Narrative pp. 1–228 (Lyons, Malta, Smyrna, Beyrout, Damascus, Lebanon, Tiberias, Nazareth, Jerusalem, the Dead Sea, Jaffa), then Concluding Reflections and an appendix essay signed ‘C.’ (to about p. 273): decide at the start what is part of the book. A Polish-born Jewish convert, later a London minister; meets Jews in Tiberias, Safed and Jerusalem; pious, much Scripture."
+  },
+  {
+   "ia": "cu31924023035912",
+   "slug": "real-siberia-fraser",
+   "title": "The Real Siberia: Together with an Account of a Dash through Manchuria",
+   "author": "John Foster Fraser",
+   "year": 1902,
+   "place": "London, Paris, New York and Melbourne",
+   "publisher": "Cassell and Company",
+   "images": 420,
+   "status": "queued",
+   "checked": "2026-12-10",
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: only Fraser's The Amazing Argentine. Online Books Page: none. Wikisource: none. Open Library: Cassell printings 1902–1912 and print on demand (Creative Media Partners 2021, Forgotten Books) only. Sentence search (p. 163): nothing. A short excerpt at Global Voices does not count. Not checked: WorldCat. Other scans: realsiberiatoget00frasuoft (1904, Toronto) and three Google copies.",
+   "note": "Cornell scan, 300 ppi, 420 leaves; the title page says MCMIV (a 1904 impression of the 1902 first edition): record the impression. Cassell advertisements front and back. Folios 1–279 without a gap (djvu XML). About 86 photographs listed, mostly two to a plate leaf: count them at the scan check. A journalist crosses Siberia by the new railway in autumn 1901 (Omsk, Tomsk, Irkutsk, Baikal, the Shilka and Amur, Vladivostok), then Manchuria to Hailar; visits Irkutsk and Alexandrovsk prisons."
+  },
+  {
+   "ia": "mytripinthejohnw00thomuoft",
+   "slug": "trip-in-the-john-williams-thompson",
+   "title": "My Trip in the “John Williams”",
+   "author": "R. Wardlaw Thompson",
+   "year": 1900,
+   "place": "London",
+   "publisher": "London Missionary Society",
+   "images": 236,
+   "status": "queued",
+   "checked": "2026-12-10",
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: none. Online Books Page: none. Wikisource: none. Open Library: the 1900 LMS edition and Read Books 2008 (print on demand). missiology.org.uk has a PDF of page images with an OCR layer (does not count). Not checked: WorldCat.",
+   "note": "Toronto scan, 500 ppi, 236 leaves; second scan mytripinjohnwill00thomiala. Pages 3–207 without a gap; large format, 62 illustrations in the text. The LMS Foreign Secretary sails on the mission steamer from Brisbane along the Papuan coast (Kwato, Port Moresby, the Fly River), then Lifu, Erromanga, Fiji, Niue, the Cook Islands and Samoa, about 1897. Strongly Protestant."
   }
  ],
  "rejected": [
@@ -5453,6 +5483,11 @@
   {
    "title": "d'Hermalle, Peeps into Persia (peepsintopersia00hermrich)",
    "why": "mostly description of Teheran life, not a journey",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "Curtin, A Journey in Southern Siberia; Bush, Reindeer, Dogs and Snow-shoes; Hawes, In the Uttermost East; Kennedy, colonial travel; Harrison, In Search of a Polar Continent; Gray, Fourteen Months in Canton; Gordon-Cumming, Wanderings in China; Vassal, On and Off Duty in Annam",
+   "why": "real reprints after 1914 (Arno, Cambridge UP, Adamant, Blacksmith, others)",
    "checked": "2026-12-10"
   }
  ]
