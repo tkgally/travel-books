@@ -70,5 +70,16 @@
  ],
  "keep_hyphens": [
   "p0032"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-09",
+  "pages": 24,
+  "words": 5206,
+  "differences": 2,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "going-down-from-jerusalem-duncan v1"
+ }
 }

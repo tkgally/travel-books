@@ -15,9 +15,20 @@ Plates (each with a blank verso): p0006 (frontispiece), p0035, p0049, p0059, p00
 Scan check: all sheets and a dozen leaves at full size, folios followed through (Opus subagent, 2026-12-09); problems: none. Library stamps on p0008, p0129, p0155, p0259 clear of the text.
 
 ## Decisions
+- Divisions: title page p0007 (with the “Books by” verso and the dedication); contents; list of illustrations; the book's title above Chapter I on p0017 (kind front, not in the reading editions). Contents as printed: number and title (`toc.subtitles: all`).
+- Frontispiece (p0006, before the title page) shown after the title page; the sideways plate p0089 turned upright.
+- p0197: the plate's title and the small-type line under it are one caption (the compiler joins caption lines with a space; two caption lines made preflight `conservation` compare them out of order).
+- “tide-rip” (p0031/32, the only use) keeps its hyphen (assumed: the usual form of the time).
+- Printer's errors marked: p0072 swcrved; p0147 “oud, He” (comma for a full stop); p0212 ‘ for “; p0199 a closing ’ missing before ” (found by the re-transcription check; the drafts had supplied it silently).
+- Not marked: “causally exposed” (p0034, a real word), “hostly”, “muffed”; Darwish in the contents but Darwîsh in the chapter; Sük and Sûk, as printed.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+| draft | 2026-12-09 | opus | 254 | 16.97 | no errors, no 〓 |
+| corrections | 2026-12-09 | sonnet | 254 | 8.52 | 23 changes (12 words, 11 markup) |
+| judge | 2026-12-09 | opus | 12 spots | 0.52 | draft 11, neither 1 (a running head) |
+| re-transcription check | 2026-12-09 | opus | 24 pages | 2.47 | 2 differences, 1 error (a ’ supplied silently), fixed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
