@@ -112,5 +112,16 @@
   "The frontispiece and the six photographs facing pp. 204, 212, and 228 are missing from the scan used (University of California); they are taken from the University of Michigan copy of the same edition.",
   "The folding map named on the title page is in neither scan in a usable state and is left out.",
   "Many photographs are printed sideways; they are shown upright."
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-09",
+  "pages": 24,
+  "words": 6597,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "motoring-in-the-balkans-hutchinson v1"
+ }
 }
