@@ -1,0 +1,101 @@
+{
+ "id": "impressions-of-america-porter",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "Impressions of America",
+ "short_title": "Impressions of America",
+ "authors": [
+  {
+   "name": "T. C. Porter [Thomas Cunningham Porter]",
+   "sort": "Porter, T. C."
+  }
+ ],
+ "place": "London",
+ "publisher": "C. Arthur Pearson",
+ "year": 1899,
+ "edition_statement": "First edition, limited to 150 copies (this copy No. 7)",
+ "regions": [
+  "United States",
+  "Canada"
+ ],
+ "period": "1890s",
+ "summary": [
+  "T. C. Porter, an Oxford graduate and a Fellow of the Chemical and Physical Societies, crossed the Atlantic from Liverpool to New York with companions and travelled by Niagara and Chicago to the Yellowstone Park, where he spent many days watching the geysers and the bears, and on to California, the Yosemite valley and the Mariposa big trees, and San Francisco’s China Town. Returning east he stopped at Salt Lake City and in Colorado, climbing Pike’s Peak and spending a night on the summit.",
+  "He records what he saw closely, as a scientist: clouds, mirage, the colours of pools, the timing of eruptions. The book is illustrated with his stereoscopic photographs, printed as pairs that can be viewed without an instrument, as his preface explains, and ends with seven short scientific appendices, among them a theory of geysers and observations on Pike’s Peak."
+ ],
+ "source": {
+  "ia_identifier": "impressionsofame00port_0",
+  "contributor": "Getty Research Institute"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0029",
+   "kind": "contents"
+  },
+  {
+   "at": "p0033",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0035",
+   "kind": "chapter",
+   "toc_title": "Chapter I. Liverpool to New York, and Niagara"
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "toc_title": "Chapter II. To the Yellowstone: the Geysers"
+  },
+  {
+   "at": "p0143",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Yellowstone Cañon, and on to California"
+  },
+  {
+   "at": "p0194",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. San Francisco and the Yosemite"
+  },
+  {
+   "at": "p0245",
+   "kind": "chapter",
+   "toc_title": "Chapter V. China Town, San Francisco"
+  },
+  {
+   "at": "p0253",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Salt Lake City, Colorado, and Pike’s Peak"
+  },
+  {
+   "at": "p0279",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Monument Park and the Cheyenne Cañons"
+  },
+  {
+   "at": "p0313",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Williams’ Cañon, and Home"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "notes_on_text": [
+  "The printed contents gives only a summary of each chapter; the contents here add a short title of the editor’s for each, naming the places it covers.",
+  "The plates are stereoscopic pairs printed sideways; they are shown upright, both halves together, so that they can still be viewed as the preface describes."
+ ]
+}
