@@ -1,0 +1,91 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] not at the top of a page, dropped: p0048
+            - missing image file for p0048-1 (the small printed mark referred to in the text)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: insert …toaMussulmanofIndia.[]→[[Illustration:thesmallprintedmarkreferredtointhetext]]…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (1)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0038: space at the start or end of a block: '“It seems to us that the beauty of the R'
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[ FAIL (1)] links: every link inside the book's web pages and EPUB has a target
+            - web 03.html: missing image 'images/p0048-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-6n4alam8/books/ladys-visit-manilla-japan-dalmeida/ladys-visit-manilla-japan-dalmeida.epub/OEBPS/text/03.xhtml(53,179): Referenced resource "OEBPS/images/p0048-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0113: …ostril. The un-|tractable ones … (hyphen removed; check)
+            - hyphen join at p0138: …bsence of well-|nigh sixteen ye… (hyphen removed; check) — the book hyphenates other “well-” words: keep_hyphens?
+            - hyphen join at p0144: …ses, and, rais-|ing some stones… (hyphen removed; check)
+            - hyphen join at p0184: …e being so per-|verted that we … (hyphen removed; check)
+            - hyphen join at p0195: …s death is pre-|ferable to prot… (hyphen removed; check)
+            - hyphen join at p0205: …the scenes hal-|lowed by the bl… (hyphen removed; check)
+            - hyphen join at p0215: …rds was facili-|tated by planks… (hyphen removed; check)
+            - (and 29 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0010: after the caption: '[[center]] BY'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0054: verse continued from p0053: stanzas before [6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0055: verse continued from p0054: stanzas before [6, 6, 3] | here [4, 6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (6)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0010, p0014, p0015, p0016, p0017, p0018…); à (p0082, p0246); á (p0209)
+            - banos: banos (p0016, p0050); baños (p0086)
+            - binan: binan (p0016, p0017, p0050, p0096); biñan (p0080, p0084, p0087, p0099, p0115)
+            - camoen: camoen (p0124); camoën (p0017)
+            - casco: casco (p0016, p0050); cásco (p0078)
+            - cure: cure (p0232); curè (p0084)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0083: “solra” — “solar” is common (41; a letter dropped or transposed?)
+            - p0155: “weatber” — “weather” is common (3147)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …band sketched the frontispiece, sailed from Singapore to Hong Kong and on to Manilla, where…
+            - book.json summary: …cribes the town, the cathedral, the cigar factory and its Tagalo women wor…
+            - book.json summary: …o the lake and volcano of Taal, travelling by boat and buffalo cart. She th…
+            - book.json summary: …then visits Macao and Shanghae, with chapters on the Chinese and on the Tae-ping rebe…
+            - book.json summary: …shops, and Japanese households, and describes women’s dress and domestic life; she g…
+            - book.json summary: … by the Inland Sea to Yokohama, rides to Kama-kura and the great Buddha, an…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0079: “Boso Boso” in …opposite the mountain of Boso Boso, to our r…
+            - p0214: “a a” in …anner. We observed first a a small grass…
+            - p0227: “the the” in …ere, as is almost always the the case when…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (8)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0032: “steamship” (the book also has it hyphenated, 1×)
+            - p0040: “hardworking” (the book also has it hyphenated, 1×)
+            - p0058: “shortsightedness” (the book also has it hyphenated, 1×)
+            - p0236: “flagstaff” (the book also has it hyphenated, 2×)
+            - p0247: “daybreak” (the book also has it hyphenated, 1×)
+            - p0267: “hairdresser” (the book also has it hyphenated, 1×)
+            - p0281: “seaport” (the book also has it hyphenated, 1×)
+            - p0294: “sionara” (the book also has it hyphenated, 1×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0205: 'and then ruthlessly thrown down, to dash against the rocks a'
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: ladys-visit-manilla-japan-dalmeida v1 — 7 to fix, 0 waived; to look at: hyphen-joins 8, caption-tail 1, verse-joins 2, accents 6, rare-forms 2, serial-commas 6, doubled-words 3, closed-compounds 8, after-block 1 — tools@a2a00cc7f 2026-12-09
