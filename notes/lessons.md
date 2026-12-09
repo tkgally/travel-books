@@ -108,6 +108,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   whether that reader can see (first calibration: Sonnet 27/30, Opus 30/30).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
 - A picture's id is its leaf (`pNNNN-k`): it cannot be moved to the next page file to stand after a verse there; leave it at the page end (*Journal of a Lady’s Travels*, 2026-11-29: preflight caught the missing image).
 - A map bound after the list of illustrations falls into that division and is left out of the reading editions: give it to `frontispiece` (it then opens the first chapter) (*Clark*, 2026-11-27: caught by the rendered look). Since 2026-11-29 preflight `omitted-edges` lists such a plate (*Wanderings in a Wild Country*: a reading division “Map” of its own).
@@ -205,6 +206,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - An opening quotation mark left out in print (a reply set as “guns, They’re dreaming, Sir,”): preflight `quote-balance` lists it; look on the scan and mark `[[corr They’re|“They’re]]` (*Letters from China & Japan*, 2 places).
 
 ## Trigger: accented names and foreign words (many diacritics)
+- The judge sided with the verifier's small capitals at seven chapter openings printed as a drop capital and full capitals (*Motoring in the Balkans*, 2026-12-10); preflight `openings` listed them and the spot-read settled them. It also took ž for a printed ź and č for ć (Croatian names): every diacritic group on crops.
 - Grave and acute read as circumflex: in *A Journey to Guatemala* (2026-12-08) the Opus draft typed “â Kempis”, “rêveille”, “Bogotâ” where the 1839 print has à, é, à; the Sonnet pass had them right and the judge sided with the draft all three times; the same day “Khayyâm” for Khayyám in *Adventures beyond the Zambesi*. Every judge spot on an accent is read on a full-size crop (`prep_pages.py --full`), not the 1800 px page.
 - A mark over a consonant or vowel is read by its shape on a crop, not by habit: in *Camping among Cannibals* (2026-12-05) the draft and the judge typed “Sağapolu” (breve) where the scan has a flat macron (ḡ, 17 times), and “faă” where it has a diaeresis; the session's own brief to the spot-reader (“the printing uses breves”) had passed the error on. Do not tell a checker what to expect.
 
