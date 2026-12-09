@@ -123,5 +123,12 @@
   "errors": 0,
   "fixed": 0,
   "seed": "motoring-in-the-balkans-hutchinson v1"
- }
+ },
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0015",
+   "why": "ditto marks printed as “ in the hotel column of the itinerary table; looked at on the scan"
+  }
+ ]
 }

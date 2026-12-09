@@ -4,13 +4,7 @@
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[ FAIL (6)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0015:  Mehopija'…
-            - p0015:  Narenta'…
-            - p0015:  Jablanica'…
-            - p0015:  Hungaria'…
-            - p0015:  Europe'…
-            - p0015:  Travnik'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -18,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0122: …ght stone trim-|mings, and not … (hyphen removed; check)
             - hyphen join at p0275: …en are harvest-|ing, and in sti… (hyphen removed; check)
@@ -36,40 +29,29 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (7)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0019: opening in small capitals ('“H<sc>ow</sc> would you like to go to Da'); most chapters open in full capitals
-            - p0066: opening in small capitals ('“H<sc>ow</sc> far is Dalmatia from here?'); most chapters open in full capitals
-            - p0134: opening in small capitals ('“W<sc>hy</sc> wouldn’t this be a good ti'); most chapters open in full capitals
-            - p0167: opening in small capitals ('R<sc>agusa</sc> was the crowning point o'); most chapters open in full capitals
-            - p0179: opening in small capitals ('H<sc>aving</sc> been told that Tuesday i'); most chapters open in full capitals
-            - p0203: opening in small capitals ('P<sc>iero</sc> was right—it did not rain'); most chapters open in full capitals
-            - p0353: opening in small capitals ('“B<sc>anjaluka</sc>,” repeats the Leader'); most chapters open in full capitals
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[look (14)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[look (11)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0004, p0005, p0006, p0007, p0011, p0012…); à (p0022, p0053, p0292)
             - bihac: bihac (p0417); bihač (p0015, p0371, p0372, p0375, p0376)
             - chateau: chateau (p0029, p0092, p0423); château (p0183, p0375, p0397, p0401, p0405, p0411…)
             - e: e (p0131, p0191, p0420); è (p0255)
-            - gospic: gospić (p0009, p0015, p0055, p0063, p0065, p0066…); gospič (p0064, p0066)
-            - hadzici: hadźići (p0311); hadžići (p0421)
-            - icici: ičići (p0421); ičiči (p0038)
+            - krivosije: krivośije (p0422); krivošije (p0234)
             - metkovic: metkovic (p0009, p0011, p0015, p0143, p0144, p0145…); metković (p0022)
-            - spincici: spinčici (p0037); spinčići (p0427)
             - trau: trau (p0109); traü (p0009, p0011, p0015, p0093, p0109, p0114…)
             - trescanica: trescanica (p0428); trešcanica (p0306, p0307)
             - vidovic: vidović (p0139); vidovič (p0428)
             - vlasic: vlašić (p0325, p0326, p0334); vlašič (p0428)
             - zdrjelo: zdrjelo (p0422); ždrjelo (p0237, p0251)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0068: “memoria” — “memorial” is common (161; a letter dropped or transposed?)
             - p0068: “gendarm” — “gendarme” is common (41; a letter dropped or transposed?)
             - p0068: “contro” — “control” is common (483; a letter dropped or transposed?)
             - p0112: “chauffer” — “chauffeur” is common (47; a letter dropped or transposed?)
             - p0239: “tans” — “fans” is common (231)
             - p0411: “teaming” — “steaming” is common (359; a letter dropped or transposed?)
-            - p0429: “mediævai” — “mediæval” is common (176)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Herzegovina by Gacko to Mostar, on to Sarajevo and Jajce in Bosnia, and…
@@ -100,8 +82,7 @@
             - p0398: “foothills” (the book also has it hyphenated, 2×)
             - p0413: “notebook” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0257: “crew This” in …aptain and his efficient crew This time they have…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: motoring-in-the-balkans-hutchinson v1 — 7 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, openings 7, accents 14, rare-forms 7, serial-commas 5, closed-compounds 15, missing-stop 1 — tools@5a8c50c34 2026-12-09
+preflight PASS: motoring-in-the-balkans-hutchinson v1 — 0 to fix, 6 waived; to look at: hyphen-joins 3, contents 1, accents 11, rare-forms 6, serial-commas 5, closed-compounds 15 — tools@ccbbb3437 2026-12-09
