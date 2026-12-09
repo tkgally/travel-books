@@ -1,7 +1,0 @@
-{"find": "in Manilla,", "replace": "in Manilla,"}
-
-Wait—the image reads "Manilla" in both, so that entry is a no-op. The only real difference is in the Cascada line:
-
-{"find": "Cascada de Botocan, situated", "replace": "Cascada de Botocan, situated"}
-
-NONE
