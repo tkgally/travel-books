@@ -50,6 +50,7 @@ def norm_page(t):
             out.append(ln.strip()); continue
         parts = MARK.split(ln)
         ln = "".join(p if MARK.fullmatch(p) else norm_text(p) for p in parts)
+        ln = re.sub(r"(?<=\S) +(\[\[fnref [^\]]*\]\])", r"\1", ln)   # a note mark after a space: the parts above split it off (2026-12-10)
         ln = re.sub(r"^(\[\[(?:cont|right|center|subtitle|caption)\]\]) +", r"\1 ", ln.strip())
         ln = ln.replace("[[cont]] ", "[[cont]]") if ln.startswith("[[cont]] ") else ln
         out.append(ln)

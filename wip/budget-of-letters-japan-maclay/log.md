@@ -15,10 +15,16 @@ Footnotes on p0070, 96, 164, 176, 316, 384, 405 and others; tables p0323–0324;
 Scan check (Opus subagent, 2026-12-10): PASS.
 
 ## Decisions
+- Divisions: title page p0011 (with copyright and dedication); preface; preface to the second edition; “Explanatory Remarks” (introduction); contents; illustrations; the book's title above Letter I (p0025) left out; 21 letters (`# Letter N.` + title, `toc.subtitles: all`); index; the “Verdict of the Press” (advertisements, JSON only).
+- Tissue guard p0009–p0010 not drafted: waived in `leaves`. Ditto marks in the tables p0323 and p0326: waivers for `spacing`.
+- The cover has no title: `cover.jpg` is the title page (a library stamp below the date cropped off).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-10 | opus | 455 | 30.98 | no errors; one 〓 (p0464) |
+| corrections | 2026-12-10 | sonnet | 455 | 15.39 | 19 changes |
+| judge | 2026-12-10 | opus | 3 spots | 0.13 | draft 3 |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
