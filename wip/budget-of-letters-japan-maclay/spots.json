@@ -1,0 +1,35 @@
+{
+ "p0085": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "or at midday, or",
+   "replace": "or at mid-day, or",
+   "draft": "or at midday, or",
+   "verified": "or at mid-day, or",
+   "context": "the lovely cone of Iwakisan. Whether seen in the rosy dawn, or at midday, or in the twilight, or when swathed in clouds, it is always lo"
+  }
+ ],
+ "p0218": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "## No. 1.—Composition",
+   "replace": "## No. I.—Composition",
+   "draft": "## No. 1.—Compositio",
+   "verified": "## No. I.—Compositio",
+   "context": " a terrible warning to lazy boys through all time to come. ⏎  ⏎ ## No. 1.—Composition on the Benefits of Police. ⏎  ⏎ “Police is a warlike and brave "
+  }
+ ],
+ "p0369": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Hidĕyoshi",
+   "replace": "Hidèyoshi",
+   "draft": "Hidĕyoshi",
+   "verified": "Hidèyoshi",
+   "context": "y were totally vanquished by Nobunaga, the Shogun preceding Hidĕyoshi. Since that time, repeated humiliations have crushed their "
+  }
+ ]
+}

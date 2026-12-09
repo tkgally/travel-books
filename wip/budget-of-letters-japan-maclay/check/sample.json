@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "budget-of-letters-japan-maclay",
+ "bookdir": "wip/budget-of-letters-japan-maclay",
+ "version": 1,
+ "seed": "budget-of-letters-japan-maclay v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 97102,
+ "strata": {
+  "book": {
+   "words": 97102,
+   "pages": 391,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0051",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0125",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0130",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0198",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0220",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0224",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0228",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0239",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0272",
+   "words": 138,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0303",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0311",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0323",
+   "words": 160,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0346",
+   "words": 245,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0355",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0363",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0371",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0376",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0381",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0389",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0396",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0405",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0447",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0450",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "budget-of-letters-japan-maclay",
+   "leaf": "p0454",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
