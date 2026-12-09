@@ -3570,8 +3570,9 @@
    "images": 368,
    "eligibility": "Vetted 2026-12-03 (Opus subagent). PG catalogue: nothing. Online Books Page: none. Wikisource: none. Exact-sentence web search: none. Reprints: only the 1899 edition found (dealers, Open Library). Not checked: WorldCat, Faded Page.",
    "note": "Getty scan, 600 ppi, jp2. Folios 2–241 continuous. Frontispiece and stereoscopic Plates I–XLII (stereo pairs), Plates A–C in the preface, a diagram plate: count on the scan. 8 chapters and 7 short scientific appendices. An Oxford physicist in 1890s America: Niagara, Yellowstone geysers and bears, Yosemite, Salt Lake, Pike's Peak. Lively and personal. One of 150 numbered copies.",
-   "status": "queued",
-   "checked": "2026-12-03"
+   "status": "in progress",
+   "checked": "2026-12-03",
+   "started": "2026-12-10"
   },
   {
    "ia": "ridethroughweste00mers",
@@ -4047,6 +4048,62 @@
    "checked": "2026-12-09",
    "eligibility": "JATSI 76. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). Maclay, A Budget of Letters from Japan: LoC scan budgetoflettersf00macl (1889 'second edition', colour, 500 ppi), clean; 1886 scans budgetoflettersf00maclrich, budgetoflettersf00macl_0. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' v. 21 (2003, from the 1886 edition). No text elsewhere. Letters signed 'Theophilus Pratt' telling the author's teaching at Hirosaki and Tokyo (1873–78) and travels; two long letters argue for Christianity. Arthur Collins Maclay 1853–1930. Lower priority (reprinted). Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting; decide the edition (JATSI lists 1886; the LoC scan is the 1889 “second edition”).",
    "note": "Letters signed ‘Theophilus Pratt’: the author’s teaching at Hirosaki and Tokyo, 1873–78, and travels. 472 images."
+  },
+  {
+   "ia": "incidentsoftrave00ross",
+   "slug": "incidents-of-travel-southern-states-cuba-rogers",
+   "title": "Incidents of Travel in the Southern States and Cuba. With a Description of the Mammoth Cave",
+   "author": "Carlton Holmes Rogers (preface signed “C. H. R.”, Palmyra, 1860; IA and LoC catalogue him as “Ross, Charles H”)",
+   "year": 1862,
+   "place": "New York",
+   "publisher": "R. Craighead, Printer",
+   "images": 338,
+   "status": "queued",
+   "checked": "2026-12-10",
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing under Ross, Rogers or the title. Online Books Page: nothing. Wikisource: no results. Open Library: the 1862 edition; a 1983 Lost Cause Press microfiche (Sabin series, not an edition); CreateSpace 2013 and Creative Media Partners 2022 (print on demand). Web search of the title and of a sentence from p. 176: no text. The Rogers attribution is from Open Library and booksellers (Sabin 67374): confirm from the title page. Not checked: Faded Page, WorldCat.",
+   "note": "LoC scan at 400 ppi, clean; pp. 10–320 with no gaps, “The End” p. 320; no plates. Eighteen letters to his family, Feb.–May 1856: Washington, Richmond, Charleston, six in Havana and the Cuban countryside (Güines, Matanzas, a sugar ingenio, a bull-fight), Key West, Savannah, Montgomery, Nashville and Mammoth Cave; plain remarks on slavery. Privately printed."
+  },
+  {
+   "ia": "toandesbeingsket00macfrich",
+   "slug": "to-the-andes-macfarlane",
+   "title": "To the Andes; Being a Sketch of a Trip to South America; with Observations by the Way on the Family, the Church and the State",
+   "author": "Thomas Macfarlane",
+   "year": 1877,
+   "place": "Toronto",
+   "publisher": "Belford Brothers",
+   "images": 202,
+   "status": "queued",
+   "checked": "2026-12-10",
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing. Online Books Page: nothing. Wikisource: no results. Open Library: the 1877 edition; Creative Media Partners 2022 (print on demand); an abridged Spanish translation, Quito 1994 (does not count). Web search of a sentence from p. 83: no English text. Faded Page: nothing. Not checked: WorldCat.",
+   "note": "UC Berkeley scan, 500 ppi, xiv + 174 pp., no gaps. A Scots-born Canadian mining engineer in 1876: Montreal by rail to San Francisco, steamer down the Pacific coast, by mule from Guayaquil over the Chimborazo pass to Riobamba and Ambato, home by Panama and New York. Chapters III–IV vivid; I, II and V mix travel with reflections on church, state and education."
+  },
+  {
+   "ia": "persiaawakeninge00cresrich",
+   "slug": "persia-awakening-east-cresson",
+   "title": "Persia: The Awakening East",
+   "author": "W. P. Cresson [William Penn Cresson]",
+   "year": 1908,
+   "place": "Philadelphia and London",
+   "publisher": "J. B. Lippincott Company",
+   "images": 356,
+   "status": "queued",
+   "checked": "2026-12-10",
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing. Online Books Page: nothing. Wikisource: no results. Sentence search: no text. Open Library: print on demand only (Kessinger 2007, Read Books 2009, Creative Media Partners 2023). Not checked: WorldCat; the second scan persiaawakeninge00cres.",
+   "note": "UC Berkeley scan, 500 ppi; folios unbroken to p. 271; 45 listed photographs (frontispiece and 44, several two to a leaf). American brothers: Tiflis, Baku, the Caspian, Resht, Teheran, by caravan by Kum, Sultanabad and Kermanshah to Baghdad, Kerbela by post-cart, down the Tigris and the Gulf to Muscat. Chapters IV–VI on the Shah, the new parliament and religion are more political."
+  },
+  {
+   "ia": "visittomyfatherl00hersiala",
+   "slug": "visit-to-my-father-land-herschell",
+   "title": "A Visit to My Father-Land: Being Notes of a Journey to Syria and Palestine in 1843",
+   "author": "Ridley H. Herschell",
+   "year": 1845,
+   "place": "London",
+   "publisher": "J. Unwin",
+   "images": 296,
+   "status": "queued",
+   "checked": "2026-12-10",
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing. Online Books Page: nothing by Ridley Herschell. Wikisource: author page lists the title, not transcribed. Sentence search: no text. Page images only at HathiTrust, ATLA, QNL. Reprints: print on demand only (2023). First published 1844; this is the 1845 London ‘fourth thousand’. Not checked: WorldCat; the first edition on IA.",
+   "note": "UC Riverside scan, 400 ppi; no plates. Narrative pp. 1–228 (Lyons, Malta, Smyrna, Beyrout, Damascus, Lebanon, Tiberias, Nazareth, Jerusalem, the Dead Sea, Jaffa), then Concluding Reflections and an appendix essay signed ‘C.’ (to about p. 273): decide at the start what is part of the book. A Polish-born Jewish convert, later a London minister; meets Jews in Tiberias, Safed and Jerusalem; pious, much Scripture."
   }
  ],
  "rejected": [
@@ -5362,6 +5419,41 @@
    "title": "Moore, The Passing of Morocco; Tyndale, An Artist in Egypt; Gaunt, Alone in West Africa",
    "why": "on Project Gutenberg",
    "checked": "2026-12-07"
+  },
+  {
+   "title": "Merwin, Three Years in Chili (threeyearsinchil00merw_0)",
+   "why": "reprinted by Southern Illinois University Press, 1966",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "Kirchner, A Flag for Cuba (flagforcubapensk00kirc)",
+   "why": "only about 60 pages of travel letters; the rest history and politics",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "Goodman, The Pearl of the Antilles; Coan, Adventures in Patagonia; Beerbohm, Wanderings in Patagonia",
+   "why": "on Project Gutenberg",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "Deane, A Tour through the Upper Provinces of Hindostan (tourthroughupper00dean)",
+   "why": "reprinted in Women's Travel Writings in India 1777–1854, vol. III (Routledge, 2017)",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "Loyson, To Jerusalem through the Lands of Islam (tojerusalemthrou00loysrich)",
+   "why": "reprinted by Gorgias Press, 2002",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "Parbury, The Emerald Set with Pearls (31383027098766)",
+   "why": "a Kashmir memoir bound with Lalla Rookh and music: a compilation",
+   "checked": "2026-12-10"
+  },
+  {
+   "title": "d'Hermalle, Peeps into Persia (peepsintopersia00hermrich)",
+   "why": "mostly description of Teheran life, not a journey",
+   "checked": "2026-12-10"
   }
  ]
 }

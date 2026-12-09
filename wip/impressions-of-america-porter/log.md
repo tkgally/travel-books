@@ -1,0 +1,27 @@
+# Impressions of America — T. C. Porter (1899)
+
+IA: impressionsofame00port_0 (Getty Research Institute; 368 images, 600 ppi). Copy No. 7 of 150, inscribed by the author.
+Eligibility: re-checked 2026-12-10: PG catalogue, Online Books Page and Wikisource: nothing. Only the 1899 edition known (vetting 2026-12-03).
+
+## Status
+Stage reached: (a) scan checked; Opus draft started 2026-12-10 (leaves 5–362 without the hidden tissue frames and the IA banner leaf 7).
+Next step: normalize; Sonnet pass; review; judge.
+
+## Page map
+p0000 colour card (hidden) · p0001 front cover (title readable) · p0002 endpaper · p0003 flyleaf, author's inscription (not printed: leave out) · p0004 blank · p0005 half-title · p0006 blank · p0007 IA “Digitized by the Internet Archive” banner (not the book: waiver for `leaves`) · p0008 frontispiece “Grizzly Giant” (stereo pair) · p0011 title page · p0013 limitation notice (No. 7, signed) · p0015–0028 preface (pp. vii–xviii; Fig. A p0019, Fig. B p0021 in the text; Fig. C stereo plate p0025) · p0029–0031 contents · p0033–0034 list of illustrations · p0035 = p. 1 (offset 34, +2 at each hidden tissue pair) … p0361 = p. 241 · p0362 printer's imprint · p0363–0366 blank, endpapers, back cover · p0367 colour card.
+Tissue guards: 45 pairs of frames, all in IA's hidden leaves. Plates I–XLII (one leaf each, printed sideways, blank verso; all stereo pairs except XXVIII): I p0043, II 49, III 55, IV 61, V 71, VI 81, VII 87, VIII 93, IX 97, X 103, XI 107, XII 113, XIII 119, XIV 123, XV 129, XVI 135, XVII 139, XVIII 149, XIX 155, XX 159, XXI 165, XXII 169, XXIII 175, XXIV 179, XXV 185, XXVI 189, XXVII 197, XXVIII 203, XXIX 213, XXX 219, XXXI 225, XXXII 231, XXXIII 237, XXXIV 241, XXXV 257, XXXVI 267, XXXVII 275, XXXVIII 283, XXXIX 287, XL 293, XLI 299, XLII 309; Niagara plate (App. II) p0341.
+Chapters (synopses, no titles): I p0035, II 66, III 143, IV 194, V 245, VI 253, VII 279, VIII 313. Appendices I–VII: p0329, 338, 344, 346, 347, 348, 361.
+In-text figures: p0037, 38–39, 131, 332, 334, 343, 345, 351, 355, 358. Tables p0337, p0361. Footnotes throughout.
+Scan check (Opus subagent, 2026-12-10): PASS.
+
+## Decisions
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
