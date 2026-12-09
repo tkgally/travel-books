@@ -25,7 +25,101 @@
  ],
  "source": {
   "ia_identifier": "impressionsofame00port_0",
-  "contributor": "Getty Research Institute"
+  "contributor": "Getty Research Institute",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   23,
+   24,
+   41,
+   42,
+   47,
+   48,
+   53,
+   54,
+   59,
+   60,
+   69,
+   70,
+   79,
+   80,
+   85,
+   86,
+   91,
+   92,
+   95,
+   96,
+   101,
+   102,
+   105,
+   106,
+   111,
+   112,
+   117,
+   118,
+   121,
+   122,
+   127,
+   128,
+   133,
+   134,
+   137,
+   138,
+   147,
+   148,
+   153,
+   154,
+   157,
+   158,
+   163,
+   164,
+   167,
+   168,
+   173,
+   174,
+   177,
+   178,
+   183,
+   184,
+   187,
+   188,
+   195,
+   196,
+   201,
+   202,
+   211,
+   212,
+   217,
+   218,
+   223,
+   224,
+   229,
+   230,
+   235,
+   236,
+   239,
+   240,
+   255,
+   256,
+   265,
+   266,
+   273,
+   274,
+   281,
+   282,
+   285,
+   286,
+   291,
+   292,
+   297,
+   298,
+   307,
+   308,
+   339,
+   340,
+   367
+  ]
  },
  "history": [
   {
@@ -91,11 +185,73 @@
    "at": "p0313",
    "kind": "chapter",
    "toc_title": "Chapter VIII. Williams’ Cañon, and Home"
+  },
+  {
+   "at": "p0329",
+   "kind": "appendix",
+   "toc_title": "Appendix I. The Gulf Stream: Is it Periodic?"
+  },
+  {
+   "at": "p0338",
+   "kind": "appendix",
+   "toc_title": "Appendix II. On the Increase in the Apparent Breadth of the American Fall, due to the lines of falling foam"
+  },
+  {
+   "at": "p0344",
+   "kind": "appendix",
+   "toc_title": "Appendix III. Mirage"
+  },
+  {
+   "at": "p0346",
+   "kind": "appendix",
+   "toc_title": "Appendix IV. Some Observations on Temperature, made at the Base of the Canadian Fall"
+  },
+  {
+   "at": "p0347",
+   "kind": "appendix",
+   "toc_title": "Appendix V. Photographic Methods"
+  },
+  {
+   "at": "p0348",
+   "kind": "appendix",
+   "toc_title": "Appendix VI. Geysers: A New Theory"
+  },
+  {
+   "at": "p0361",
+   "kind": "appendix",
+   "toc_title": "Appendix VII. Physiological Observations on the Summit of Pike’s Peak"
   }
  ],
  "frontispiece": "p0008-1",
  "notes_on_text": [
   "The printed contents gives only a summary of each chapter; the contents here add a short title of the editor’s for each, naming the places it covers.",
   "The plates are stereoscopic pairs printed sideways; they are shown upright, both halves together, so that they can still be viewed as the preface describes."
+ ],
+ "ornaments": [
+  "p0011-1",
+  "p0015-1",
+  "p0028-1",
+  "p0029-1",
+  "p0031-1",
+  "p0033-1",
+  "p0035-1",
+  "p0065-1",
+  "p0066-1",
+  "p0143-1",
+  "p0193-1",
+  "p0194-1",
+  "p0245-1",
+  "p0252-1",
+  "p0253-1",
+  "p0279-1",
+  "p0313-1",
+  "p0329-1"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "an Internet Archive “Digitized by” banner leaf, not part of the book"
+  }
  ]
 }

@@ -1,0 +1,10 @@
+judge opus: 9 spots on 8 pages: {'draft': 9}; cost $0.35
+p0011 #1 [draft, sure: medium] draft '[[center]] <sc>by</sc>' | verified '[[center]] BY' | judge reads '<sc>by</sc>'
+p0011 #2 [draft, sure: medium] draft '<sc>henrietta street w.c.</sc>' | verified 'HENRIETTA STREET W.C.' | judge reads '<sc>henrietta street w.c.</sc>'
+p0035 #1 [draft, sure: high] draft '[[page 1]]' | verified '[[page 2]]' | judge reads '[[page 1]]'
+p0087 #1 [draft, sure: medium] draft '<sc>Plate</sc> VII' | verified '<sc>Plate vii</sc>' | judge reads '<sc>Plate</sc> VII'
+p0107 #1 [draft, sure: medium] draft '<sc>Plate XI.</sc>' | verified '<sc>Plate xi.</sc>' | judge reads '<sc>Plate XI.</sc>'
+p0129 #1 [draft, sure: medium] draft '<sc>Plate XV.</sc>' | verified '<sc>Plate xv.</sc>' | judge reads '<sc>Plate XV.</sc>'
+p0225 #1 [draft, sure: high] draft '<sc>Plate XXXI.</sc>' | verified '<sc>Plate xxxi.</sc>' | judge reads '<sc>Plate XXXI.</sc>'
+p0244 #1 [draft, sure: medium] draft 'baggage, After' | verified 'baggage. After' | judge reads 'baggage, After'
+p0299 #1 [draft, sure: medium] draft '<sc>Plate XLI.</sc>' | verified '<sc>Plate xli.</sc>' | judge reads '<sc>Plate XLI.</sc>'

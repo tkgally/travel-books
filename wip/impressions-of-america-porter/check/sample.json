@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "impressions-of-america-porter",
+ "bookdir": "wip/impressions-of-america-porter",
+ "version": 1,
+ "seed": "impressions-of-america-porter v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 47801,
+ "strata": {
+  "book": {
+   "words": 47801,
+   "pages": 164,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0020",
+   "words": 295,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0022",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0046",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0066",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0073",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0116",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0141",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0182",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0191",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0222",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0227",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0248",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0263",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0270",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0277",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0280",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0295",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0305",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0306",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0316",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0326",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0330",
+   "words": 466,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0345",
+   "words": 240,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "impressions-of-america-porter",
+   "leaf": "p0353",
+   "words": 520,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
