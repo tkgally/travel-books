@@ -964,6 +964,23 @@ class CropSpotTimeout(unittest.TestCase):
             crop_spot.subprocess.run = real
 
 
+class CropSpotThreads(unittest.TestCase):
+    """crop_spot.py runs tesseract on one thread (2026-12-10: subagents' crops stalled at a load of 26 while model runs went)."""
+    def test_one_thread(self):
+        import crop_spot
+        real = crop_spot.subprocess.run
+        seen = {}
+        def fake(*a, **k):
+            seen.update(k.get("env") or {})
+            return subprocess.CompletedProcess(a[0], 0, stdout="", stderr="")
+        crop_spot.subprocess.run = fake
+        try:
+            crop_spot.words("x.jpg", timeout=1)
+        finally:
+            crop_spot.subprocess.run = real
+        self.assertEqual(seen.get("OMP_THREAD_LIMIT"), "1")
+
+
 class ImageLimits(unittest.TestCase):
     """Every picture in books/ and wip/ is within crop_image's limits (Tom, 2026-11-23: the site and repository stay small)."""
     def test_pictures_in_the_repository(self):

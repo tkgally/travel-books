@@ -4,7 +4,7 @@ IA: hoosierinhondura00morl (Library of Congress; 234 images, 400 ppi). Not the G
 Eligibility: re-checked 2026-12-09: pg_catalog.csv (whole file) nothing by Morlan; exact-title web search nothing.
 
 ## Status
-Published v1 2026-12-09. **Open (Tom, 2026-12-09):** proofread again and mark as printer's errors the misspellings not used consistently in the book (“marraige”, “govenor” and the others unmarked in v1, listed under Decisions); new version 2 (`notes/errata.md`).
+Published v1 2026-12-09. **Done in v2 (2026-12-10):** proofread again and mark as printer's errors the misspellings not used consistently in the book (“marraige”, “govenor” and the others unmarked in v1, listed under Decisions); new version 2 (`notes/errata.md`).
 
 ## Page map
 p0000 hidden · p0001 cover · p0002 LC bookplate · p0003–p0004 blank · p0005 pictorial cover-title · p0006 LC stamps (not drafted) · p0007 title · p0008 copyright 1897 · p0009 contents (with chapter summaries) · p0010 blank · p0011 preface · p0012 frontispiece (sideways half-tone, “On the Rio Dulce—Gautemala.”) · p0013 = printed 5, Chapter I (offset 8) · p0028–p0029 hidden reshoots of pp. 20–21 · p0030 = 20 (offset 10) · p0106–p0107 hidden reshoots of pp. 94–95 · p0108 = 96 (offset 12) · chapters II p0037 · III p0059 · IV p0077 · V p0095 · VI p0111 · VII p0123 · VIII p0139 · IX p0155 · X p0177 · XI p0193 · XII p0209 · last text p0227 (215) · p0228–p0229 blank · p0230 engraver's advertisement · p0231–p0233 blank · p0234 back cover · p0235–p0239 hidden.
@@ -30,6 +30,7 @@ Features: chapter headings in capitals with summaries in small capitals (some fu
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-10 | preflight PASS: hoosier-honduras-morlan v2 — 0 to fix, 4 waived — tools@5d4c232fe | text unchanged except listed fixes | 212 misspellings marked as printer's errors (Tom, 2026-12-09): spelling sweep, counts against the book's usage, every occurrence checked on a crop by Opus subagents; kept: spellings used consistently (list in notes/errata.md) |
 | 1 | 2026-12-09 | preflight PASS: hoosier-honduras-morlan v1 — 0 to fix, 4 waived — tools@9dc182382 | re-transcription 2 errors / 24 pages / 9,544 words (5 differences), fixed | judge spots and two spot-reads (preflight lists; front matter, captions, 106 tesseract items) by Opus subagents |
 
 ## Known issues

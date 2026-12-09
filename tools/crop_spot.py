@@ -8,7 +8,7 @@ Tesseract is used only to find the words (it need not read them correctly: the b
 word sequence is taken). Several matches -> all are stacked in OUT.png. No match -> exit status 1; then
 use --box with a guess (e.g. 0,0.4,1,0.6 for the middle fifth of the page).
 """
-import argparse, difflib, re, subprocess, sys
+import argparse, difflib, os, re, subprocess, sys
 from PIL import Image
 
 
@@ -18,7 +18,7 @@ TIMEOUT = 90   # seconds: tesseract has hung on full-size colour leaves (2026-12
 def words(image, timeout=TIMEOUT):
     try:
         tsv = subprocess.run(["tesseract", image, "-", "-l", "eng", "--psm", "6", "tsv"], capture_output=True, text=True,
-                             timeout=timeout).stdout
+                             timeout=timeout, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout   # one thread: several at once stall
     except subprocess.TimeoutExpired:
         print(f"tesseract took over {timeout}s on {image}: give --box (fractions of the page) instead", file=sys.stderr)
         return []

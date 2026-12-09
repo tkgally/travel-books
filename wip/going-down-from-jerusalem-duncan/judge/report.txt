@@ -1,0 +1,13 @@
+judge opus: 12 spots on 12 pages: {'neither': 1, 'draft': 11}; cost $0.52
+p0012 #1 [neither, sure: medium] draft '[[page ?]]' | verified '[[page ?]]\n\n# Contents.' | judge reads '[[page ?]]\n\nCONTENTS'
+p0017 #1 [draft, sure: medium] draft 'WE entered' | verified 'W<sc>e</sc> entered' | judge reads 'WE entered'
+p0026 #1 [draft, sure: medium] draft 'LATE of that' | verified 'L<sc>ate</sc> of that' | judge reads 'LATE of that'
+p0031 #1 [draft, sure: medium] draft 'THE bookseller ' | verified 'T<sc>he</sc> bookseller ' | judge reads 'THE bookseller '
+p0053 #1 [draft, sure: medium] draft 'WE encamped' | verified 'W<sc>e</sc> encamped' | judge reads 'WE encamped'
+p0065 #1 [draft, sure: medium] draft 'UNTIL this time' | verified 'U<sc>ntil</sc> this time' | judge reads 'UNTIL this time'
+p0083 #1 [draft, sure: medium] draft 'IT was a fortu' | verified 'I<sc>t</sc> was a fortu' | judge reads 'IT was a fortu'
+p0113 #1 [draft, sure: medium] draft 'MEANTIME they' | verified 'M<sc>eantime</sc> they' | judge reads 'MEANTIME they'
+p0162 #1 [draft, sure: medium] draft 'WHEN the cook' | verified 'W<sc>hen</sc> the cook' | judge reads 'WHEN the cook'
+p0172 #1 [draft, sure: medium] draft 'CAME talk' | verified 'C<sc>ame</sc> talk' | judge reads 'CAME talk'
+p0214 #1 [draft, sure: medium] draft 'Whe-e-e-e-w!' | verified 'Whe-e-e-w!' | judge reads 'Whe-e-e-e-w!'
+p0243 #1 [draft, sure: medium] draft 'THE tents were' | verified 'T<sc>he</sc> tents were' | judge reads 'THE tents were'
