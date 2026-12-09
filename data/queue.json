@@ -4002,10 +4002,11 @@
    "place": "New York and London",
    "publisher": "Harper & Brothers",
    "images": 268,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-07",
    "eligibility": "Vetted 2026-12-07 (Opus subagent). pg_catalog.csv: ten Duncan titles, not this one. Online Books Page: none. Wikisource: none. Faded Page: two other Duncan titles only. Exact-sentence web search (“called the Tribe of Them That Had Heard”): nothing. Reprints: print-on-demand only (Kessinger, BiblioBazaar, Forgotten Books, Wentworth, Palala). Open Library has a record 'Harper, 1919, 211 p.' (Library and Archives Canada): probably a later printing from the 1909 plates or a wrong date — confirm before starting. Not checked: WorldCat. Rule 4: a first-person caravan journey with many tales told by his companions inside it — judge at the start whether it is travel enough. 2026-12-09: Open Library has a Harper, New York, 1919 record (211 p., Library and Archives Canada MARC, OCLC 1007197675): probably a later printing from the 1909 plates; whether that counts as a post-1914 edition is put to Tom (notes/preferences.md); not started meanwhile. Tom (2026-12-09): keep it in the queue and process it in a future session; the exclusion rules are to be loosened (notes/preferences.md).",
-   "note": "Claremont copy, 360 ppi, 211 pp.; 17 plates by Lawren S. Harris (frontispiece and 16; scandata has one pair at each place the list gives). Other scans: goingdownfromjer00duncuoft, goingdownfromjer00duncrich. Damascus to Jerusalem, then by Beersheba and El Arish to Kantara. Literary style."
+   "note": "Claremont copy, 360 ppi, 211 pp.; 17 plates by Lawren S. Harris (frontispiece and 16; scandata has one pair at each place the list gives). Other scans: goingdownfromjer00duncuoft, goingdownfromjer00duncrich. Damascus to Jerusalem, then by Beersheba and El Arish to Kantara. Literary style.",
+   "started": "2026-12-09"
   },
   {
    "from": "jatsi",
