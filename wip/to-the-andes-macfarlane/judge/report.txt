@@ -1,8 +1,0 @@
-judge opus: 8 spots on 8 pages: {'verified': 3, 'draft': 5}; cost $0.35
-p0009 #1 [verified, sure: high] draft '[[center]] T' | verified '[[image: decorative rule ornament]]\n\n[[center]] T' | judge reads '[[image: decorative rule ornament]]\n\n[[center]] T'
-p0014 #1 [draft, sure: high] draft '[[page x.]]' | verified '[[page x]]' | judge reads '[[page x.]]'
-p0016 #1 [draft, sure: high] draft '[[page xii.]]' | verified '[[page xii]]' | judge reads '[[page xii.]]'
-p0132 #1 [verified, sure: medium] draft 'hed out road and leaving' | verified 'hed out road. and leaving' | judge reads 'hed out road. and leaving'
-p0144 #1 [draft, sure: medium] draft '>Inoceramus flicatus</i>' | verified '>Inoceramus plicatus</i>' | judge reads '>Inoceramus flicatus</i>'
-p0151 #1 [draft, sure: high] draft 'meward Bound.' | verified 'meward Bound' | judge reads 'meward Bound.'
-p0158 #1 [draft, sure: high] draft 'pious ‘and strong,’' | verified 'pious and strong,’' | judge reads 'pious ‘and strong,’'
