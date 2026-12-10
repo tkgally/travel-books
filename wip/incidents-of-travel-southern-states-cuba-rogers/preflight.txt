@@ -1,0 +1,117 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0063: … trees of ceme-|teries. Its som… (hyphen removed; check)
+            - hyphen join at p0078: …ho are extrava-|gantly fond of … (hyphen removed; check)
+            - hyphen join at p0089: …o Cuban “upper-|ten-dom” than w… (hyphen removed; check) — the book hyphenates other “upper-” words: keep_hyphens?
+            - hyphen join at p0137: …streamed, illu-|minating the “g… (hyphen removed; check)
+            - hyphen join at p0240: …d many a sculp-|tured shrine wh… (hyphen removed; check)
+            - (and 39 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (36)] contents: entries of the printed contents with no matching heading
+            - p0013: 'Letter I.—Washington.'
+            - p0013: 'A City of Magnificent Discrepancies.—Government Buildings.—The Court E'
+            - p0013: 'Letter II.—Washington.'
+            - p0013: 'Our National Menagerie.—Fish, Flesh, and Foul.—Noble and Ignoble Beast'
+            - p0013: 'Letter III.—Richmond.'
+            - p0013: 'A Picturesque Location.—The Poetry of Nature.—Public Buildings.—Slave '
+            - p0013: 'Letter IV.—Charleston.'
+            - p0013: 'Tropical Anticipations.—Capricious Weather.—Wilmington.—Staples of Nor'
+            - p0014: 'Letter V.—Charleston.'
+            - p0014: 'Topography of the City.—A Sea-Cybele.—Its Public Parks.—The Athens of '
+            - p0014: 'Letter VI.—Havana.'
+            - p0014: 'First Impressions.—Peculiar Dialect.—National Odor.—The Town of Regla.'
+            - p0014: 'Letter VII.—Havana.'
+            - p0014: 'Intra Muros.—Anti-Peripatetic Habits of the Ladies.—Volantes and their'
+            - p0014: 'Letter VIII.—Havana.'
+            - p0014: 'Peculiarities of the Tradesmen.—Mode of Shopping.—Monteros.—Customs of'
+            - p0014: 'Letter IX.—Havana.'
+            - p0014: 'Visit to the Country.—Guines.—An Unappetizing Discovery.—A John Gilpin'
+            - p0015: 'Letter X.—Havana.'
+            - p0015: 'Return to Guines.—A Ludicrous Spectacle.—The Polite Foot-pad.—Spanish '
+            - p0015: 'Letter XI.—Havana.'
+            - p0015: 'Domestic Habits of the Cubans—Gambling.—Cock and Bull Fighting.—A Prie'
+            - p0015: 'Letter XII.—Havana.'
+            - p0015: 'Religious Intolerance.—Protestant Worship Interdicted.—Services on boa'
+            - p0015: 'Letter XIII.—Key West.'
+            - p0015: 'An Attack of Illness.—Description of the Key of the Gulf.—Coral Insect'
+            - p0015: 'Letter XIV.—Savannah.'
+            - p0015: 'Sea Voyage.—Old Ocean in Good Humor.—Meet with Friends.—A Starry Night'
+            - p0016: 'Letter XV.—Montgomery.'
+            - p0016: 'Description of Savannah.—The City of Shade and Silence.—Its Monuments.'
+            - p0016: 'Letter XVI.—Montgomery.'
+            - p0016: 'Location of the City.—Its Picturesque Suburbs.—Every Paradise has its '
+            - p0016: 'Letter XVII.—Nashville.'
+            - p0016: 'Re-enter Georgia.—Natural Productions of the State.—A Georgia Cracker.'
+            - p0016: 'Letter XVIII.—Mammoth Cave, Ky.'
+            - p0016: 'The Cave Hotel.—Magnitude of the Cave.—Its Population.—Equipments for '
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (8)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0011, p0012, p0013, p0014…); à (p0174)
+            - cabana: cabana (p0081, p0082); cabaña (p0233)
+            - cardenas: cardenas (p0066, p0156, p0157); cardénas (p0080)
+            - depots: depots (p0243); depôts (p0114)
+            - ingenio: ingenio (p0014); ingénio (p0118, p0120, p0122, p0124, p0128, p0144)
+            - monte: monte (p0165); monté (p0120)
+            - paseo: paseo (p0014, p0171); paséo (p0099, p0102, p0103, p0105)
+            - posada: posada (p0015, p0148); posáda (p0076)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (12)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0153: “pater” — “patter” is common (43; a letter dropped or transposed?)
+            - p0262: “anity” — “vanity” is common (136; a letter dropped or transposed?)
+            - p0262: “spects” — “aspects” is common (96; a letter dropped or transposed?)
+            - p0271: “tew” — “few” is common (14722)
+            - p0272: “keepin” — “keeping” is common (1131; a letter dropped or transposed?)
+            - p0272: “sellin” — “selling” is common (295; a letter dropped or transposed?)
+            - p0272: “farmin” — “farming” is common (266; a letter dropped or transposed?)
+            - p0272: “tendin” — “tending” is common (107; a letter dropped or transposed?)
+            - p0272: “boatin” — “boating” is common (42; a letter dropped or transposed?)
+            - p0272: “orter” — “porter” is common (278; a letter dropped or transposed?)
+            - p0273: “clare” — “claret” is common (82; a letter dropped or transposed?)
+            - p0325: “iate” — “late” is common (2751)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0066: “stateroom” (the book also has it hyphenated, 3×)
+            - p0115: “declare” (the book also has it hyphenated, 1×)
+            - p0157: “stateroom” (the book also has it hyphenated, 3×)
+            - p0235: “stateroom” (the book also has it hyphenated, 3×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0017: 'and if my rambling, desultory letters prove interesting to m'
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: incidents-of-travel-southern-states-cuba-rogers v1 — 3 to fix, 0 waived; to look at: hyphen-joins 6, contents 36, accents 8, rare-forms 12, closed-compounds 4, after-block 1 — tools@f28834cfa 2026-12-10
