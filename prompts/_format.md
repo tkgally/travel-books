@@ -12,7 +12,7 @@ Output ONLY the transcription of this one page, in the plain-text markup below. 
 - A short line set flush right (a signature, a place and date closing a letter) starts with `[[right]]`; a short centred line that is not a heading (an inscription, `THE END`) starts with `[[center]]`.
 - A space or ornament printed between paragraphs to mark a break in the narrative: a line with only `[[break]]`.
 - Illustrations, maps, plates, diagrams: `[[image: a few words describing it]]` on its own line where it occurs; do not transcribe lettering that is inside the picture. A printed caption goes on the next line as `[[caption]] caption text` (upper and lower case if printed in capitals).
-- Footnotes printed at the foot of the page: one per line at the end, `[[fn *]] note text`, with the mark as printed (`*`, `†`, `1`). Mark the reference in the text as `[[fnref *]]`. A note continued from the previous page: `[[fn cont]] text`.
+- Footnotes printed at the foot of the page: one per line at the end, `[[fn *]] note text`, with the mark as printed (`*`, `†`, `1`). Mark the reference in the text as `[[fnref *]]`. A note continued from the previous page: `[[fn cont]] text`. A note printed in more than one paragraph: each further paragraph on a line of its own, `[[fn para]] text`.
 - Prose set off from the text (a quoted letter, an extract in smaller type): a line `<blockquote>`, its paragraphs one per line, a line `</blockquote>`.
 - Verse: a line `<verse>`, each printed line of verse on its own line, an empty line between stanzas, a line `</verse>`.
 - If a quotation or verse continues from the previous page, put `[[cont]]` at the start of its first line.

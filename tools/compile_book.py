@@ -278,12 +278,19 @@ def _compile_pages(cfg, pages, images=None):
         for b in raw:
             b["leaf"] = leaf
             if b["t"] == "fn":
-                if b["mark"] == "cont":
+                if b["mark"] in ("cont", "para"):
                     prevfn = next((x for x in reversed(flat) if x["t"] == "fn"), None)
                     if prevfn is None:
-                        warn(f"[[fn cont]] with no earlier note: {leaf}")
+                        warn(f"[[fn {b['mark']}]] with no earlier note: {leaf}")
+                    elif b["mark"] == "para":
+                        # a note printed in more than one paragraph: the paragraphs are separated by "\n" in the
+                        # note's text (json-format.md); the renderers set each as a paragraph of the note
+                        tok = pbtok(leaf, number) if prevfn.get("_end", prevfn["leaf"]) != leaf else ""
+                        prevfn["text"] = prevfn["text"].rstrip() + "\n" + tok + b["text"].strip()
                     else:
                         prevfn["text"] = join_text(prevfn["text"], b["text"], leaf, number, keep, warn, " in a note")
+                    if prevfn is not None:
+                        prevfn["_end"] = leaf
                     continue
                 flat.append(b)
                 continue

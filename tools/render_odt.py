@@ -145,6 +145,10 @@ class Odt:
         s = re.sub(r" {2,}", lambda m: f' <text:s text:c="{len(m.group(0)) - 1}"/>', s)
         return s
 
+    def note_body(self, s):
+        # a note of several paragraphs has them separated by "\n" (compile_book: [[fn para]])
+        return "".join('<text:p text:style-name="Footnote">' + self.inline(t, True) + "</text:p>" for t in s.split("\n"))
+
     def inline(self, s, in_note=False):
         out, closers = [], []
         for t in inline.tokens(inline.drop_sides(s)):
@@ -171,7 +175,7 @@ class Odt:
                         mark = n["mark"]
                         label = "" if mark.isdigit() else f' text:label={quoteattr(mark)}'
                         out.append(f'<text:note text:id="{n["id"]}" text:note-class="footnote"><text:note-citation{label}>{escape(mark)}</text:note-citation>'
-                                   f'<text:note-body><text:p text:style-name="Footnote">{self.inline(n["text"], True)}</text:p></text:note-body></text:note>'
+                                   f'<text:note-body>{self.note_body(n["text"])}</text:note-body></text:note>'
                                    '<text:span text:style-name="Hidden">')
                         close = "</text:span>"
                 elif name == "pageref":

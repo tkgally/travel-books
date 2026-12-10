@@ -333,7 +333,9 @@ class Ctx:
             for n in div["notes"]:
                 et = ' epub:type="footnote"' if self.flavor == "epub" else ""
                 back = f'<a class="noteback" href="#r-{n["id"]}" aria-label="Back to the text">{esc(n["mark"])}</a>'
-                items.append(f'<aside class="note"{et} role="doc-footnote" id="{n["id"]}"><p>{back} {self.inline(n["text"])}</p></aside>')
+                # a note of several paragraphs has them separated by "\n" (compile_book: [[fn para]])
+                paras = "".join(f'<p>{back + " " if i == 0 else ""}{self.inline(t)}</p>' for i, t in enumerate(n["text"].split("\n")))
+                items.append(f'<aside class="note"{et} role="doc-footnote" id="{n["id"]}">{paras}</aside>')
             body.append('<section class="notes" aria-label="Notes"><hr/>' + "\n".join(items) + "</section>")
         s = "\n".join(body)
         if tp:
