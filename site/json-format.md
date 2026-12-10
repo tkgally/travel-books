@@ -35,7 +35,7 @@ A division is a chapter or another main part of the book.
 | `split` | optional, `true`: the web pages, EPUB, and ODT divide this division at its `sections`, each section a page of its own under its `title` (a long text that the book does not divide, such as a diary); the JSON keeps the division whole |
 | `first_leaf` | the scan image on which it starts |
 | `blocks` | its contents, in order |
-| `notes` | its footnotes: `id`, `mark` (as printed), `leaf`, `text` |
+| `notes` | its footnotes: `id`, `mark` (as printed), `leaf`, `text` (a note printed in more than one paragraph has them separated by a line break, `\n`) |
 
 ## Blocks
 

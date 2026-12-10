@@ -19,6 +19,7 @@ models (`prompts/_format.md` is the wording they get), edited by the session, re
 | `[[fnref *]]` / `[[fn *]] text` | note reference / note (at the end of the page file, or just before a `#` heading lower on the page when the note belongs to the division that ends there); the k-th reference with a mark pairs with the k-th note with that mark in the division |
 | `[[fnref * again]]` | a second printed reference to the note last referenced with that mark (one note, two marks in the text) |
 | `[[fn cont]] text` | continuation of the previous page's last note |
+| `[[fn para]] text` | a new paragraph of the last note (a note printed in more than one paragraph), on the same page or at the top of the next; the JSON separates the paragraphs by a line break (review after 205 books, test `NoteParagraphs`) |
 | `<blockquote>` … `</blockquote>` (own lines) | set-off prose, one paragraph per line; `[[right]]`/`[[center]]` allowed at line start |
 | `<verse>` … `</verse>` (own lines) | verse, one printed line per line, an empty line between stanzas |
 | `[[cont]]` at the start of the first line inside a blockquote or verse at the top of a page | it continues the previous page's quotation (prose is joined mid-paragraph unless the previous line ended a sentence; verse continues as a new line of the same stanza) |

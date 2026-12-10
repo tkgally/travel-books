@@ -2500,6 +2500,37 @@ class ShortSubtitle(unittest.TestCase):
         self.assertIn('text:style-name="Chapter_20_Summary">Topic', odt)
 
 
+class NoteParagraphs(unittest.TestCase):
+    """A footnote printed in more than one paragraph (*Journey through the Caucasus*, *A Journey from Merut*, *Ten Weeks in
+    Japan*, *A Scandinavian Summer*; markup added at the review after 205 books): `[[fn para]]` starts a new paragraph of
+    the last note, on the same page or the next; the JSON separates the paragraphs by "\n"; HTML and ODT set each apart."""
+
+    def setUp(self):
+        self.book, self.w = comp(["[[page 1]]\n# ONE\n\nA[[fnref *]] b.\n\n[[fn *]] First paragraph.\n\n[[fn para]] <i>Second</i> one",
+                                  "[[page 2]]\nC.\n\n[[fn cont]] runs over.\n\n[[fn para]] Third."])
+
+    def test_json(self):
+        self.assertEqual(self.w, [])
+        n = self.book["divisions"][0]["notes"]
+        self.assertEqual(len(n), 1)
+        self.assertEqual([inline.plain(t) for t in n[0]["text"].split("\n")], ["First paragraph.", "Second one runs over.", "Third."])
+
+    def test_html_and_odt(self):
+        d = self.book["divisions"][0]
+        html = "".join(rh.Ctx(self.book, "web", {x["id"]: "d.html" for x in self.book["divisions"]}).blocks(d))
+        aside = re.search(r'<aside class="note".*?</aside>', html, re.S).group(0)
+        self.assertEqual(aside.count("<p>"), 3)
+        self.assertEqual(aside.count('class="noteback"'), 1)
+        self.assertNotIn("\n", aside)
+        odt = zipfile.ZipFile(__import__("io").BytesIO(render_odt.render(self.book, None))).read("content.xml").decode()
+        body = re.search(r"<text:note-body>(.*?)</text:note-body>", odt, re.S).group(1)
+        self.assertEqual(body.count('<text:p text:style-name="Footnote">'), 3)
+
+    def test_para_without_note_warns(self):
+        _, w = comp(["[[page 1]]\n# ONE\n\nText.\n\n[[fn para]] Stray."])
+        self.assertTrue(any("[[fn para]] with no earlier note" in x for x in w))
+
+
 class Carousel(unittest.TestCase):
     """The carousel of covers on the home page (Tom, 2026-11-21): the record and thumbnails (tools/carousel.py), the
     row of links in the page, and the styles and script that make a swipe or a click move one group of books."""
