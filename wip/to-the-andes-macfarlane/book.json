@@ -13,9 +13,19 @@
  "place": "Toronto",
  "publisher": "Belford Brothers",
  "year": 1877,
- "regions": [],
+ "regions": [
+  "Ecuador",
+  "United States",
+  "Mexico",
+  "Panama",
+  "Peru",
+  "Colombia"
+ ],
  "period": "1876",
- "summary": [],
+ "summary": [
+  "Thomas Macfarlane, a Scottish-born mining engineer living in Quebec, went to Ecuador in the spring of 1876 on professional work. He travelled by rail from Montreal by New York and Omaha, over the plains and the Rocky Mountains and through Utah and Nevada, to San Francisco, then by steamer down the Pacific coast, calling at Mexican and Central American ports and Panama, and on past Guayaquil to Payta and Callao in Peru before turning north again.",
+  "From Guayaquil he rode by mule over the Western Cordillera by the Chimborazo pass to Riobamba and Ambato and back, describing the forests, the mountain roads and inns, the muleteers, and the volcanoes as a geologist sees them. He returned by Panama and New York and visited the Centennial Exhibition at Philadelphia. Along the way, as the title says, he sets down his views on the family, the church, education, and the state, prompted by fellow passengers and by what he saw, and he includes some verses of his own and a scene of Lessing’s play Nathan the Wise in English verse."
+ ],
  "source": {
   "ia_identifier": "toandesbeingsket00macfrich",
   "contributor": "University of California Libraries"
@@ -28,10 +38,25 @@
   }
  ],
  "divisions": [
-  {"at": "p0009", "kind": "titlepage", "title": "Title Page"},
-  {"at": "p0011", "kind": "dedication"},
-  {"at": "p0013", "kind": "preface"},
-  {"at": "p0015", "kind": "contents"}
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  }
  ],
- "notes_on_text": []
+ "notes_on_text": [
+  "The contents give each chapter by number and title; the printed contents also list the topics of each chapter, and those are in the transcribed contents page in the JSON."
+ ]
 }
