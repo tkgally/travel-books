@@ -1,0 +1,37 @@
+{
+ "id": "to-the-andes-macfarlane",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "To the Andes; Being a Sketch of a Trip to South America; with Observations by the Way on the Family, the Church and the State",
+ "short_title": "To the Andes",
+ "authors": [
+  {
+   "name": "Thomas Macfarlane",
+   "sort": "Macfarlane, Thomas"
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "Belford Brothers",
+ "year": 1877,
+ "regions": [],
+ "period": "1876",
+ "summary": [],
+ "source": {
+  "ia_identifier": "toandesbeingsket00macfrich",
+  "contributor": "University of California Libraries"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0009", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0011", "kind": "dedication"},
+  {"at": "p0013", "kind": "preface"},
+  {"at": "p0015", "kind": "contents"}
+ ],
+ "notes_on_text": []
+}
