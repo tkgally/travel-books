@@ -1,4 +1,0 @@
-Two things differ from the page image: "clientèle" is printed "clientèle" with a grave accent on the last syllable, and the draft has "clientèle". Looking again, the page prints "clientèle" as "clientèle" with the comma outside the italics.
-
-{"find": "<i>clientèle,</i>", "replace": "<i>clientèle</i>,"}
-{"find": "<i>Nakadachi</i>", "replace": "<i>Nakadachi</i>"}
