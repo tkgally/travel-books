@@ -4,8 +4,8 @@ IA: persiaawakeninge00cresrich (University of California Libraries; 356 leaves, 
 Eligibility: vetted 2026-12-10 (Opus subagent; queue row), taken up the same day: PG catalogue, Online Books Page, Wikisource, a sentence search: no text; print-on-demand reprints only.
 
 ## Status
-Stage reached: scan checked and patched; Drive cache complete (31 parts); full-size plate leaves extracted (session scratch); draft running.
-Next step: corrections pass, judge, plate crops.
+Stage reached: all checks done, preflight PASS; rendered look running.
+Next step: publish (`tools/publish.py persia-awakening-east-cresson`), log, metrics.
 
 ## Page map
 Local leaves p0001–p0357 (no p0353 in IA's zip: among the back leaves). p0001 front cover (title readable) · p0002–p0004 endpapers, bookplate, IA card · p0005 half-title · p0008 frontispiece “Georgian Costume, Tiflis” · p0009 title page · p0010 verso · p0011 dedication · p0013 contents · p0015–p0016 list of illustrations (47 entries) · p0017–p0019 introduction (pp. 11–13) · p0021 = p. 15, Chapter I (under a repeated half-title).
@@ -16,10 +16,20 @@ Footnotes p0268, p0278. Scan check: all sheets, ten leaves at full size, folios 
 Drafted: p0008–p0347 with p0091a, p0091b, p0206a.
 
 ## Decisions
+- Divisions: title page p0009 (frontispiece p0008 shown after it), dedication, contents, list of illustrations, introduction (p0019, its last page, has only a running head, taken out); the book's title above Chapter I on p0021 is kind front, not in the reading editions. Contents: chapter number and title (`toc.subtitles: all`).
+- Sideways plates (16) turned upright; their descriptions no longer say “printed sideways”. The publisher's device on the title page is cropped and listed in `ornaments`.
+- Small labels printed under a photograph (p0145 “The Atabek Azam”, p0219 “Meshedi Abbas”) typed in front of the caption on one line (two caption lines run together anyway: workflow §"Not yet solved").
+- p0137–p0138: a document in body type set off by space: plain paragraphs (the draft had a blockquote).
+- Line-end compounds the book hyphenates elsewhere given their hyphen: hill-side p0031, court-yard p0079, shop-keepers p0294; four-footed p0347 keeps it over the page; ante-|room (p0112, p0116, both at line ends): anteroom in both (assumed).
+- No printer's error marked; “delighte of chivallrie” (p0218) is the author's mock-archaic spelling.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-10 | opus | 343 | 22.06 | no errors, no 〓 |
+| corrections | 2026-12-10 | sonnet | 343 | 11.15 | 6 changes |
+| judge | 2026-12-10 | opus | 5 spots | 0.21 | draft 4, verifier 1; Moët/attaché checked on crops (draft right) |
+| re-transcription check | 2026-12-10 | opus | 24 pages | 2.41 | 1 difference (ante-room at a line end, ambiguous), 0 errors |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

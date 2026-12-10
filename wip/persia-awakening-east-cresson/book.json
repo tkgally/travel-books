@@ -84,7 +84,8 @@
   }
  ],
  "notes_on_text": [
-  "Printed pages 72–73 and the plate “Among the Kurds—Dancing Girls” are missing from the scanned copy (University of California) and are taken from another copy of the same edition (Princeton Theological Seminary, Internet Archive persiaawakeninge00cres)."
+  "Printed pages 72–73 and the plate “Among the Kurds—Dancing Girls” are missing from the scanned copy (University of California) and are taken from another copy of the same edition (Princeton Theological Seminary, Internet Archive persiaawakeninge00cres).",
+  "The contents give each chapter by number and title, as printed. Several plates printed sideways on the page are shown upright."
  ],
  "toc": {
   "subtitles": "all"
@@ -94,5 +95,16 @@
  ],
  "keep_hyphens": [
   "p0347"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-10",
+  "pages": 24,
+  "words": 4643,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "persia-awakening-east-cresson v1"
+ }
 }
