@@ -1,0 +1,46 @@
+{
+ "p0016": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ix]]\n\n[[center]] Chapter V\n",
+   "replace": "[[page ix]]\n\n# Contents.\n\n[[center]] Chapter V\n",
+   "draft": "[[page ix]]\n\n[[center]]",
+   "verified": "[[page ix]]\n\n# Contents.\n\n[[center]]",
+   "context": "[[page ix]] ⏎  ⏎ [[center]] Chapter V ⏎  ⏎ [[center]] The Professional Matchmaker and the Family Circl"
+  }
+ ],
+ "p0075": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IT would be quite",
+   "replace": "I<sc>t</sc> would be quite",
+   "draft": "IT would be qu",
+   "verified": "I<sc>t</sc> would be qu",
+   "context": "r IV ⏎  ⏎ [[subtitle]] A Little Knowledge Is a Dangerous Thing ⏎  ⏎ IT would be quite wrong to give the impression that Our Little Brown Allies a"
+  }
+ ],
+ "p0111": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "your bedroom or",
+   "replace": "your bed-room or",
+   "draft": "your bedroom or",
+   "verified": "your bed-room or",
+   "context": "es with young men. ⏎  ⏎ <i>Article VI.</i> Don’t receive men in your bedroom or sick-room. ⏎  ⏎ <i>Article VII.</i> Don’t go out if possible af"
+  }
+ ],
+ "p0280": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE longer one",
+   "replace": "T<sc>he</sc> longer one",
+   "draft": "THE longer one",
+   "verified": "T<sc>he</sc> longer one",
+   "context": "[[page 259]] ⏎  ⏎ # Chapter XIV ⏎  ⏎ [[subtitle]] Some Reflections ⏎  ⏎ THE longer one looks behind the <i>Shoji</i> the more difficult it becomes"
+  }
+ ]
+}

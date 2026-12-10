@@ -1,0 +1,76 @@
+{
+ "id": "behind-the-screens-adam",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "Behind the Screens: An English Woman’s Impressions of Japan",
+ "short_title": "Behind the Screens",
+ "authors": [
+  {
+   "name": "Evelyn Adam",
+   "sort": "Adam, Evelyn"
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "G. P. Putnam’s Sons (The Knickerbocker Press)",
+ "year": 1910,
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "about 1904–1910",
+ "summary": [
+  "Fourteen chapters of observation and anecdote from six years’ residence in Japan by an Englishwoman who set out, as her note says, to look “behind the shoji,” at the Japanese at home rather than at the sights. She writes of the capital and its visitors, amusements, inns and servants, matchmaking and family life, shops and public offices, the police and the law, bribery and gifts, the “iiwake” or excuse, and the customs and virtues of the older generation.",
+  "The tone is wry and often critical. A chapter on the English learned in Japan quotes shop signs, students’ letters, and a police phrase book in their own spelling, and the last chapter quotes a prefectural order on the treatment of foreigners. The London edition of the same year was called Behind the Shoji."
+ ],
+ "source": {
+  "ia_identifier": "cu31924023490661",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents"
+  },
+  {
+   "at": "p0022",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0300",
+   "kind": "advertisements"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "notes_on_text": [],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-10",
+  "pages": 24,
+  "words": 4778,
+  "differences": 3,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "behind-the-screens-adam v1"
+ }
+}

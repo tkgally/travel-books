@@ -1,0 +1,5 @@
+judge opus: 4 spots on 4 pages: {'draft': 4}; cost $0.18
+p0016 #1 [draft, sure: medium] draft '[[page ix]]\n\n[[center]]' | verified '[[page ix]]\n\n# Contents.\n\n[[center]]' | judge reads '[[page ix]]\n\n[[center]]'
+p0075 #1 [draft, sure: medium] draft 'IT would be qu' | verified 'I<sc>t</sc> would be qu' | judge reads 'IT would be qu'
+p0111 #1 [draft, sure: low] draft 'your bedroom or' | verified 'your bed-room or' | judge reads 'your bedroom or'
+p0280 #1 [draft, sure: medium] draft 'THE longer one' | verified 'T<sc>he</sc> longer one' | judge reads 'THE longer one'
