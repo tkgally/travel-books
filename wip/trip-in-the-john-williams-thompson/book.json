@@ -1,0 +1,85 @@
+{
+ "id": "trip-in-the-john-williams-thompson",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "My Trip in the “John Williams”",
+ "short_title": "My Trip in the “John Williams”",
+ "authors": [
+  {
+   "name": "R. Wardlaw Thompson [Ralph Wardlaw Thompson]",
+   "sort": "Thompson, Ralph Wardlaw"
+  }
+ ],
+ "place": "London",
+ "publisher": "London Missionary Society",
+ "year": 1900,
+ "regions": [
+  "Papua New Guinea",
+  "Vanuatu",
+  "Fiji",
+  "Niue",
+  "Cook Islands",
+  "Samoa",
+  "Australia"
+ ],
+ "period": "1897",
+ "summary": [
+  "R. Wardlaw Thompson, Foreign Secretary of the London Missionary Society, sailed in 1897 in the Society’s mission steamer John Williams to visit its stations in the South Seas. From Brisbane the ship went to Kwato and along the south coast of New Guinea, by Milne Bay, Kalo, Hula, Vatorata, Delena, and Port Moresby, and up the Fly River; then to Lifu in the Loyalty Islands, Erromanga, Fiji, Niue, the Cook Islands, and Samoa.",
+  "He describes the mission stations, the native teachers and their congregations, the villages, and the welcomes given to the ship, with many photographs. The book was written for the supporters of the Society who had paid for the ship."
+ ],
+ "source": {
+  "ia_identifier": "mytripinthejohnw00thomuoft",
+  "contributor": "University of Toronto"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0225",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0227",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0228",
+   "kind": "advertisements"
+  }
+ ],
+ "notes_on_text": [],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-10",
+  "pages": 24,
+  "words": 6906,
+  "differences": 5,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "trip-in-the-john-williams-thompson v1"
+ }
+}

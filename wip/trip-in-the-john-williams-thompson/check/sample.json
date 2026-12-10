@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "trip-in-the-john-williams-thompson",
+ "bookdir": "wip/trip-in-the-john-williams-thompson",
+ "version": 1,
+ "seed": "trip-in-the-john-williams-thompson v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 50512,
+ "strata": {
+  "book": {
+   "words": 50512,
+   "pages": 183,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0024",
+   "words": 361,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0025",
+   "words": 182,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0038",
+   "words": 331,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0050",
+   "words": 357,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0054",
+   "words": 330,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0059",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0062",
+   "words": 342,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0079",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0081",
+   "words": 101,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0082",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0096",
+   "words": 323,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0097",
+   "words": 128,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0103",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0105",
+   "words": 112,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0113",
+   "words": 339,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0118",
+   "words": 317,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0127",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0156",
+   "words": 337,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0164",
+   "words": 341,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0170",
+   "words": 323,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0190",
+   "words": 148,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0204",
+   "words": 351,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0224",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "trip-in-the-john-williams-thompson",
+   "leaf": "p0225",
+   "words": 384,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
