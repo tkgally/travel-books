@@ -72,5 +72,11 @@
   "errors": 1,
   "fixed": 1,
   "seed": "behind-the-screens-adam v1"
- }
+ },
+ "keep_hyphens": [
+  "p0027",
+  "p0049",
+  "p0130",
+  "p0230"
+ ]
 }
