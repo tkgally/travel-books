@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "to-the-andes-macfarlane",
+ "bookdir": "wip/to-the-andes-macfarlane",
+ "version": 1,
+ "seed": "to-the-andes-macfarlane v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 52314,
+ "strata": {
+  "book": {
+   "words": 52314,
+   "pages": 176,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0017",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0020",
+   "words": 313,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0025",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0033",
+   "words": 310,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0040",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0052",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0053",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0055",
+   "words": 335,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0061",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0070",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0079",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0095",
+   "words": 331,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0101",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0114",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0120",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0138",
+   "words": 317,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0141",
+   "words": 323,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0157",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0179",
+   "words": 340,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0180",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0183",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0187",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0188",
+   "words": 340,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "to-the-andes-macfarlane",
+   "leaf": "p0192",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

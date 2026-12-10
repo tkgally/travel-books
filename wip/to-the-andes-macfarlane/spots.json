@@ -1,0 +1,90 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] Toronto:",
+   "replace": "[[image: decorative rule ornament]]\n\n[[center]] Toronto:",
+   "draft": "[[center]] T",
+   "verified": "[[image: decorative rule ornament]]\n\n[[center]] T",
+   "context": "D THE STATE, ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] THOMAS MACFARLANE. ⏎  ⏎ [[center]] Toronto: ⏎  ⏎ [[center]] BELFORD BROTHERS. ⏎  ⏎ [[center]] 1877. ⏎ "
+  }
+ ],
+ "p0014": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[page x.]]",
+   "replace": "[[page x]]",
+   "draft": "[[page x.]]",
+   "verified": "[[page x]]",
+   "context": "[[page x.]] ⏎ [[cont]]the book; in order to the easier detection of which"
+  }
+ ],
+ "p0016": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[page xii.]]",
+   "replace": "[[page xii]]",
+   "draft": "[[page xii.]]",
+   "verified": "[[page xii]]",
+   "context": "[[page xii.]] ⏎  ⏎ [[cont]]—The Andes—Tumaco—Pizarro and his followers—Esmera"
+  }
+ ],
+ "p0039": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to earn a living.”",
+   "replace": "to earn a “living.”",
+   "draft": "to earn a living.”",
+   "verified": "to earn a “living.”",
+   "context": "s my prompt answer. ⏎  ⏎ “Then your training means fitting them to earn a living.” ⏎  ⏎ “Pretty much,” I replied, and I proceeded to explain my un"
+  }
+ ],
+ "p0132": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "notched out road and leaving",
+   "replace": "notched out road. and leaving",
+   "draft": "hed out road and leaving",
+   "verified": "hed out road. and leaving",
+   "context": "d my safety in keeping within sight of the wall side of the notched out road and leaving the precipices on the other as far off as possible. When we"
+  }
+ ],
+ "p0144": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Inoceramus flicatus</i>",
+   "replace": "<i>Inoceramus plicatus</i>",
+   "draft": ">Inoceramus flicatus</i>",
+   "verified": ">Inoceramus plicatus</i>",
+   "context": "ach other in their layers. The fossils are very scarce; but <i>Inoceramus flicatus</i> d’Orbigny, and <i>I. Roemeri</i> Karsten, have been discove"
+  }
+ ],
+ "p0151": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# V.—Homeward Bound.",
+   "replace": "# V.—Homeward Bound",
+   "draft": "meward Bound.",
+   "verified": "meward Bound",
+   "context": "[[page ?]] ⏎  ⏎ # V.—Homeward Bound. ⏎  ⏎ <blockquote> ⏎ “Happy are the people that are in such a case"
+  }
+ ],
+ "p0158": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "pious ‘and strong,’",
+   "replace": "pious and strong,’",
+   "draft": "pious ‘and strong,’",
+   "verified": "pious and strong,’",
+   "context": ", are, in the ‘<i>Wacht am Rhein,</i>’ said to be ‘upright, pious ‘and strong,’[[fnref *]] which is a description of a thoroughly religious"
+  }
+ ]
+}
