@@ -4063,11 +4063,13 @@
    "place": "New York",
    "publisher": "R. Craighead, Printer",
    "images": 338,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing under Ross, Rogers or the title. Online Books Page: nothing. Wikisource: no results. Open Library: the 1862 edition; a 1983 Lost Cause Press microfiche (Sabin series, not an edition); CreateSpace 2013 and Creative Media Partners 2022 (print on demand). Web search of the title and of a sentence from p. 176: no text. The Rogers attribution is from Open Library and booksellers (Sabin 67374): confirm from the title page. Not checked: Faded Page, WorldCat.",
    "note": "LoC scan at 400 ppi, clean; pp. 10–320 with no gaps, “The End” p. 320; no plates. Eighteen letters to his family, Feb.–May 1856: Washington, Richmond, Charleston, six in Havana and the Cuban countryside (Güines, Matanzas, a sugar ingenio, a bull-fight), Key West, Savannah, Montgomery, Nashville and Mammoth Cave; plain remarks on slavery. Privately printed.",
-   "started": "2026-12-10"
+   "started": "2026-12-10",
+   "version": 1,
+   "published": "2026-12-11"
   },
   {
    "ia": "toandesbeingsket00macfrich",
@@ -4140,10 +4142,11 @@
    "place": "London",
    "publisher": "London Missionary Society",
    "images": 236,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-10",
    "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: none. Online Books Page: none. Wikisource: none. Open Library: the 1900 LMS edition and Read Books 2008 (print on demand). missiology.org.uk has a PDF of page images with an OCR layer (does not count). Not checked: WorldCat.",
-   "note": "Toronto scan, 500 ppi, 236 leaves; second scan mytripinjohnwill00thomiala. Pages 3–207 without a gap; large format, 62 illustrations in the text. The LMS Foreign Secretary sails on the mission steamer from Brisbane along the Papuan coast (Kwato, Port Moresby, the Fly River), then Lifu, Erromanga, Fiji, Niue, the Cook Islands and Samoa, about 1897. Strongly Protestant."
+   "note": "Toronto scan, 500 ppi, 236 leaves; second scan mytripinjohnwill00thomiala. Pages 3–207 without a gap; large format, 62 illustrations in the text. The LMS Foreign Secretary sails on the mission steamer from Brisbane along the Papuan coast (Kwato, Port Moresby, the Fly River), then Lifu, Erromanga, Fiji, Niue, the Cook Islands and Samoa, about 1897. Strongly Protestant.",
+   "started": "2026-12-10"
   },
   {
    "order": 330,

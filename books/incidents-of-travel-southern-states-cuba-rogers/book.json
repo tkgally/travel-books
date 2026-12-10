@@ -1,0 +1,78 @@
+{
+ "id": "incidents-of-travel-southern-states-cuba-rogers",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "Incidents of Travel in the Southern States and Cuba. With a Description of the Mammoth Cave",
+ "short_title": "Incidents of Travel in the Southern States and Cuba",
+ "authors": [
+  {
+   "name": "[Carlton Holmes Rogers] (“C. H. R.”)",
+   "sort": "Rogers, Carlton Holmes"
+  }
+ ],
+ "place": "New York",
+ "publisher": "R. Craighead, Printer",
+ "year": 1862,
+ "regions": [
+  "United States",
+  "Cuba"
+ ],
+ "period": "February–May 1856",
+ "summary": [
+  "Eighteen letters to his family by a traveller who signs his introduction from Palmyra, written on a journey south in the spring of 1856: Washington, Richmond, and Charleston, then seven letters from Havana and the Cuban countryside, including Güines, Matanzas, a sugar estate, and a bull-fight. He returned by Key West, where he tells the story of the massacre at Indian Key, and went north by Savannah, Montgomery, and Nashville to the Mammoth Cave of Kentucky.",
+  "He describes hotels, public buildings, the Congress in session, travel by rail and steamer, Cuban streets and customs, and the people he met, and he writes of slavery in Cuba and the South as he saw it. The book was printed in 1862 without the author’s name."
+ ],
+ "source": {
+  "ia_identifier": "incidentsoftrave00ross",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   335,
+   336,
+   337,
+   338,
+   339
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  }
+ ],
+ "notes_on_text": [
+  "The book was printed without the author’s name; the introduction is signed “C. H. R.”, Palmyra, 1860. The Library of Congress copy has “By Carlton H. Rogers” written on the title page, and bibliographies give the author as Carlton Holmes Rogers.",
+  "The contents give each letter by number and place; the printed contents also list the topics of each letter, and those are in the transcribed contents page in the JSON."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-10",
+  "pages": 24,
+  "words": 4732,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "incidents-of-travel-southern-states-cuba-rogers v1"
+ }
+}
