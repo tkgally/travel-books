@@ -1,0 +1,98 @@
+{
+ "id": "persia-awakening-east-cresson",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "Persia: The Awakening East",
+ "short_title": "Persia: The Awakening East",
+ "authors": [
+  {
+   "name": "W. P. Cresson [William Penn Cresson]",
+   "sort": "Cresson, William Penn"
+  }
+ ],
+ "place": "Philadelphia and London",
+ "publisher": "J. B. Lippincott Company",
+ "year": 1908,
+ "regions": [
+  "Iran",
+  "Georgia",
+  "Azerbaijan",
+  "Iraq",
+  "Oman"
+ ],
+ "period": "about 1906–1907",
+ "summary": [
+  "William Penn Cresson, an American, travelled with his brother Emlen, who took most of the photographs, from Tiflis to Baku, across the Caspian to Enzeli, and by Resht to Teheran. He describes the city and its bazaars, the court of the Shah, the new parliament, and the religions of the country, and then the journey by caravan through Kum and western Persia to Kermanshah, where he went hawking.",
+  "From Kermanshah the brothers went on to Bagdad, made the pilgrims’ journey to the shrine of Kerbela, and went down the Tigris and the Persian Gulf to Muscat. The book has 47 photographs. Several chapters had first appeared in the Illustration and the National Geographic Magazine."
+ ],
+ "source": {
+  "ia_identifier": "persiaawakeninge00cresrich",
+  "contributor": "University of California Libraries",
+  "extra_leaves": {
+   "p0091a": {
+    "ia_identifier": "persiaawakeninge00cres",
+    "n": 91,
+    "what": "printed p. 72, missing from the UC copy"
+   },
+   "p0091b": {
+    "ia_identifier": "persiaawakeninge00cres",
+    "n": 92,
+    "what": "printed p. 73, missing from the UC copy"
+   },
+   "p0206a": {
+    "ia_identifier": "persiaawakeninge00cres",
+    "n": 208,
+    "what": "the plate “Among the Kurds—Dancing Girls”, missing from the UC copy"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0021",
+   "n": 1,
+   "kind": "front",
+   "reading": false
+  }
+ ],
+ "notes_on_text": [
+  "Printed pages 72–73 and the plate “Among the Kurds—Dancing Girls” are missing from the scanned copy (University of California) and are taken from another copy of the same edition (Princeton Theological Seminary, Internet Archive persiaawakeninge00cres)."
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [
+  "p0009-1"
+ ],
+ "keep_hyphens": [
+  "p0347"
+ ]
+}

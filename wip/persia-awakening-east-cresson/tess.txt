@@ -1,0 +1,43 @@
+# tess_compare: 306 pages; 33 word items; 6 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 35 against the book's 52 (0.67): small type typed as body text?
+p0016: pitch 35 against the book's 52 (0.67): small type typed as body text?
+p0091a: 5 lines set closer from y 301 (gap under 0.96 of the book's 52): small type typed as body text?
+p0143: 5 lines set closer from y 1213 (gap under 0.96 of the book's 52): small type typed as body text?
+p0211: 5 lines set closer from y 1397 (gap under 0.96 of the book's 52): small type typed as body text?
+p0262: 6 lines set closer from y 1343 (gap under 0.96 of the book's 52): small type typed as body text?
+## Words
+p0009: print?   file “etc”, tesseract “ete.”
+p0015: print?   file “Road”, tesseract “Roap”
+p0015: print?   file “Audience”, tesseract “AvDIEeNcE”
+p0016: print?   file “and”, tesseract “anp”
+p0016: print?   file “Favorite”, tesseract “Favorire”
+p0016: print?   file “Craft”, tesseract “Crarr”
+p0016: print?   file “Street”, tesseract “Srreer”
+p0016: print?   file “Bagdad”, tesseract “Bagpap.”
+p0016: print?   file “Kerbela”, tesseract “KurBepa...........”
+p0016: print?   file “Arab”, tesseract “Aras”
+p0016: print?   file “Tigris”, tesseract “TicRIs”
+p0033: print?   file “were”, tesseract “wére”
+p0046: print?   file “European”, tesseract “Kuropean”
+p0053: print?   file “department”, tesseract “partment”
+p0063: print?   file “knack”, tesseract “kmack”
+p0077: print?   file “rulers”, tesseract “tulers”
+p0091a: print?   file “Even”, tesseract “Eiven”
+p0115: print?   file “rôle”, tesseract “réle,”
+p0127: print?   file “rôle”, tesseract “rdle”
+p0133: print?   file “Even”, tesseract “Eiven”
+p0173: print?   file “revolutionists”, tesseract “reyolutionists.”
+p0176: print?   file “life”, tesseract “tite”
+p0186: print?   file “European”, tesseract “Kuropean”
+p0203: print?   file “archæologist”, tesseract “archeologist”
+p0212: print?   file “East”, tesseract “Kast.”
+p0221: print?   file “occasion”, tesseract “oecasion”
+p0232: print?   file “cavalcade”, tesseract “cavaleade.”
+p0257: print?   file “European”, tesseract “Kuropean”
+p0307: print?   file “succeeding”, tesseract “succéeding”
+p0308: print?   file “archæological”, tesseract “archeological”
+p0341: print?   file “above”, tesseract “aboye”
+p0343: print?   file “scabbard”, tesseract “seabbard,”
+p0343: print?   file “castle”, tesseract “eastle”
