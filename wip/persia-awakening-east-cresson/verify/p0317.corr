@@ -1,0 +1,7 @@
+The only difference I found is the hyphen in "custom-house". It breaks across a line end in the printed text but belongs to the word, so it should stay.
+
+{"find": "a Turkish custom-house", "replace": "a Turkish custom-house"}
+
+Checking that again, the draft already reads "custom-house", so no change is needed there.
+
+NONE

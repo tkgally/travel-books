@@ -200,3 +200,5 @@
 {"page": "p0201", "model": "sonnet", "error": "no draft to correct (skipped)"}
 {"page": "p0202", "model": "sonnet", "error": "no draft to correct (skipped)"}
 {"page": "p0203", "model": "sonnet", "error": "no draft to correct (skipped)"}
+{"page": "p0013a", "model": "sonnet", "corrections": 0, "seconds": 3.7, "cost": 0.0350714, "completion_tokens": 272, "turns": 2, "attempts": 1}
+{"page": "p0013b", "model": "sonnet", "corrections": 0, "seconds": 4.6, "cost": 0.0488746, "completion_tokens": 415, "turns": 3, "attempts": 1}

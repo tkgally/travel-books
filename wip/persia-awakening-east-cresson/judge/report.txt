@@ -1,0 +1,5 @@
+judge opus: 5 spots on 5 pages: {'draft': 4, 'verified': 1}; cost $0.21
+p0029 #1 [draft, sure: high] draft 'is hewn from the sol' | verified 'from the sol' | judge reads 'is hewn from the sol'
+p0033 #1 [draft, sure: high] draft 'Moet and' | verified 'Moët and' | judge reads 'Moet and'
+p0084 #1 [draft, sure: high] draft 'attaché from' | verified 'attache from' | judge reads 'attaché from'
+p0347 #1 [draft, sure: high] draft 'THE END.' | verified 'THE END' | judge reads 'THE END.'

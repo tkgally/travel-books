@@ -1,6 +1,4 @@
-[ FAIL (2)] meta: book.json: required fields present and sane
-            - book.json: missing 'regions'
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -14,15 +12,14 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0079: …f tropical mis-|sionary station… (hyphen removed; check)
-            - hyphen join at p0101: …ly the longest-|nosed swine I e… (hyphen removed; check)
             - hyphen join at p0149: … both as to an-|nexation and co… (hyphen removed; check)
             - hyphen join at p0181: …made an engage-|ment to meet ea… (hyphen removed; check)
-            - (and 4 joins giving a word the book prints whole elsewhere: not listed)
-[       ok] joins: page joins: missing [[cont]]
+            - (and 5 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0180: no [[cont]] but the page before ends …'This wiser one—' and this one starts 'saladin:'
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
@@ -39,59 +36,47 @@
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-[ look (8)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-            - p0061: verse continued from p0060: stanzas before [8, 8] | here [8, 8] (a stanza ending at the page foot needs no [[cont]])
-            - p0069: verse continued from p0068: stanzas before [10] | here [10] (a stanza ending at the page foot needs no [[cont]])
-            - p0175: verse continued from p0174: stanzas before [6, 5, 15] | here [7, 27, 4] (a stanza ending at the page foot needs no [[cont]])
-            - p0176: verse continued from p0175: stanzas before [4, 3, 5] | here [46] (a stanza ending at the page foot needs no [[cont]])
-            - p0177: verse continued from p0176: stanzas before [46] | here [46] (a stanza ending at the page foot needs no [[cont]])
-            - p0178: verse continued from p0177: stanzas before [46] | here [46] (a stanza ending at the page foot needs no [[cont]])
-            - p0179: verse continued from p0178: stanzas before [46] | here [16, 2, 29] (a stanza ending at the page foot needs no [[cont]])
-            - p0180: verse continued from p0179: stanzas before [16, 2, 29] | here [9] (a stanza ending at the page foot needs no [[cont]])
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
-[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[ look (4)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0175: verse continued from p0174: stanzas before [5, 2, 13] | here [7, 27, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0177: verse continued from p0176: stanzas before [19, 2, 6] | here [23, 3, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p0178: verse continued from p0177: stanzas before [2, 5, 3] | here [2, 18, 3] (a stanza ending at the page foot needs no [[cont]])
+            - p0179: verse continued from p0178: stanzas before [17, 3, 3] | here [16, 2, 29] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - banos: banos (p0016); baños (p0109, p0111)
             - canons: canons (p0015); cañons (p0033, p0034)
             - cure: cure (p0060, p0184, p0186); curé (p0135)
-            - gottingen: gôttingen (p0162); göttingen (p0167)
-[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0015: “aud” in …Land—The Pilgrim Fathers aud the Israelites—Ogden—Bod…
-            - p0151: “aud” in …is pronounced as spelt, aud belongs to an inland loc…
-            - p0175: “thc” in …not truth!
-As money from thc counter to the bag,
-So w…
-[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0015: “aud” — “and” is common (559706)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0021: “esconced” — “ensconced” is common (40; a letter dropped or transposed?)
-            - p0033: “decend” — “descend” is common (487; a letter dropped or transposed?)
-            - p0067: “soidiers” — “soldiers” is common (1889)
             - p0105: “arenal” — “arsenal” is common (104; a letter dropped or transposed?)
-            - p0131: “footseps” — “footsteps” is common (156; a letter dropped or transposed?)
             - p0139: “rutless” — “ruthless” is common (43; a letter dropped or transposed?)
             - p0146: “theorise” — “theories” is common (95; a letter dropped or transposed?)
-            - p0175: “thc” — “the” is common (1092417)
-            - p0181: “trversed” — “traversed” is common (464; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Montreal by New York and Omaha, over the plains and the Rocky Mountains …
+            - book.json summary: …steamer down the Pacific coast, calling at Mexican and Central American por…
+            - book.json summary: …tral American ports and Panama, and on past Guayaquil to Payta and Callao in Peru befor…
+            - book.json summary: …d back, describing the forests, the mountain roads and inns, the muleteers,…
+            - book.json summary: …urch, education, and the state, prompted by fellow passengers and by what he saw, and …
+            - book.json summary: … passengers and by what he saw, and he includes some verses of his own and a scene of Lessing’s…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0188: “not not” in …Furthermore these ought not not to be allo…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (5)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[ look (6)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0013b: “schoolmaster” (the book also has it hyphenated, 1×)
             - p0033: “snowsheds” (the book also has it hyphenated, 1×)
             - p0039: “flattopped” (the book also has it hyphenated, 2×)
             - p0090: “waterproof” (the book also has it hyphenated, 1×)
             - p0103: “waterworn” (the book also has it hyphenated, 1×)
             - p0124: “bygone” (the book also has it hyphenated, 1×)
-[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0087: 'reminding me very forcibly of a certain small village church'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0051: “is He” in …the Lord thy God: for it is He that giveth th…
             - p0066: “is His” in …nd the fruit of the womb is His reward.’”…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: to-the-andes-macfarlane v1 — 4 to fix, 0 waived; to look at: hyphen-joins 5, contents 5, verse-joins 8, accents 4, misprints 3, rare-forms 10, doubled-words 1, closed-compounds 5, after-block 1, missing-stop 2 — tools@3d97cd84b 2026-12-10
+preflight PASS: to-the-andes-macfarlane v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, contents 5, verse-joins 4, accents 3, rare-forms 4, serial-commas 6, closed-compounds 6, missing-stop 2 — tools@532fa946a 2026-12-10
