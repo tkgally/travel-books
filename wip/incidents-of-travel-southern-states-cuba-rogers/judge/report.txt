@@ -1,0 +1,6 @@
+judge opus: 6 spots on 4 pages: {'draft': 4, 'verified': 2}; cost $0.18
+p0083 #1 [draft, sure: medium] draft '<i>serĕnos.</i>' | verified '<i>serénos.</i>' | judge reads '<i>serĕnos.</i>'
+p0083 #2 [draft, sure: medium] draft '<i>serĕno-o-o</i>' | verified '<i>seréno-o-o</i>' | judge reads '<i>serĕno-o-o</i>'
+p0083 #3 [draft, sure: medium] draft '<i>Serĕno</i>' | verified '<i>Seréno</i>' | judge reads '<i>Serĕno</i>'
+p0134 #1 [draft, sure: medium] draft 'squares ot about' | verified 'squares of about' | judge reads 'squares ot about'
+p0273 #1 [verified, sure: medium] draft '<i>on</i>commonly' | verified '<i>on</i>-commonly' | judge reads '<i>on</i>-commonly'
