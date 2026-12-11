@@ -4208,11 +4208,13 @@
    "place": "London",
    "publisher": "T. Fisher Unwin",
    "images": 568,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "JATSI 225. Rules 1–4 met. Rule 1: Cornell Kirtas scan, 460 images, folios continuous to p. 352 plus index (plates not looked at); another IA scan is highwayshomesofj00lawsuoft (Toronto, London: T. Fisher Unwin 1910, 568 images, 400 ppi): compare photo quality before choosing. Rule 2: pg_catalog.csv (full), Online Books Page, Wikisource, quoted-sentence web search: no text (HathiTrust page images only). Rule 3: web searches (reprint, Ganesha, Kegan Paul, Japan in English, ISBN): none found. Rule 4: first-person account of two visits, with topical chapters. Searched 2026-12-10 (Opus subagent). Not checked: WorldCat; Faded Page. Re-checked 2026-12-11 (Opus subagent): PG catalogue (whole), Online Books Page, Wikisource (a red link), two sentence searches: no text; no reprint found (one ISBN at a bookshop is probably Legare Street print on demand). Scans compared: the Cornell (New York, Stokes) copy lacks p. 64, the plate “A Fair Burden” and pp. 250–251; the Toronto (London, Unwin, the first edition, 400 ppi, colour) copy is complete but for the frontispiece “Old Ceremonial Court Dress”, taken from the Cornell scan (leaf n7) as an extra leaf. Same typesetting in both.",
    "note": "352 pp. + index, about 26 chapters with long synopses in the contents. A frontispiece and 59 illustrations from the author's photographs on about 40 plates, with long captions in the list of illustrations. Two small cuts in the text (pp. 6, 20). The title page reads 'By Lady Lawson'; the preface is signed Kate Lawson. Japanese words in italics, with macrons (Tōkyō).",
-   "started": "2026-12-11"
+   "started": "2026-12-11",
+   "version": 1,
+   "published": "2026-12-11"
   },
   {
    "order": 333,

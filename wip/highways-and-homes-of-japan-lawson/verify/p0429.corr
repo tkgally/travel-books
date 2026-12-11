@@ -1,5 +1,0 @@
-{"find": "<i>Taisho</i>", "replace": "<i>Taisho</i>"}
-
-Wait, that is a no-op; the one real difference I see is below.
-
-{"find": "Taisho", "replace": "Taisho"}
