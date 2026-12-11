@@ -13,6 +13,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     permissions:
       contents: write        # to make the releases that hold the EPUB and ODT files
     steps:
@@ -37,6 +39,15 @@ jobs:
           kb=$(du -sk _site | cut -f1)
           echo "site: $((kb / 1024)) MB"
           if [ "$kb" -gt 850000 ]; then echo "::warning::the site is $((kb / 1024)) MB; GitHub Pages allows 1 GB (Ideas_for_enhancements.md §0)"; fi
+      - name: Copy to Cloudflare (alongside GitHub Pages)
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        continue-on-error: true
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          command: deploy
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
