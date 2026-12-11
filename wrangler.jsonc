@@ -1,0 +1,11 @@
+// Cloudflare Workers copy of the built site (alongside GitHub Pages).
+// .github/workflows/pages.yml builds _site/ and, when the CLOUDFLARE_API_TOKEN secret is set,
+// uploads it with `wrangler deploy`; only new or changed files are uploaded.
+{
+  "name": "travel-books",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash"
+  }
+}

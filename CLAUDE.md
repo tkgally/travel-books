@@ -112,7 +112,7 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
 | `tests/` | regression tests for the tools and an invented sample book |
 | `notes/` | Claude's memory: workflow, selection, style, page markup, book.json keys, lessons, metrics, sessions, errata, preferences, improvement, jatsi, site, quality |
 | `.claude/skills/` | `digitize-book`, `select-book` |
-| `.github/workflows/pages.yml` | tests, then build `_site/` and deploy to GitHub Pages on every push to `main` |
+| `.github/workflows/pages.yml` | tests, then build `_site/` and deploy to GitHub Pages on every push to `main`; also copies `_site/` to Cloudflare (`wrangler.jsonc`) when the `CLOUDFLARE_API_TOKEN` secret is set |
 
 The built site (HTML, EPUB, ODT, JSON) is never committed: it is rebuilt from `books/` on every deploy, and the
 build is deterministic.
