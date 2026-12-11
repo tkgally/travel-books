@@ -1,0 +1,82 @@
+{
+ "id": "travels-experiences-canada-oleary",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "Travels and Experiences in Canada, the Red River Territory, and the United States",
+ "short_title": "Travels and Experiences in Canada",
+ "authors": [
+  {
+   "name": "Peter O’Leary",
+   "sort": "O’Leary, Peter"
+  }
+ ],
+ "place": "London",
+ "publisher": "John B. Day",
+ "year": 1877,
+ "regions": [
+  "Canada",
+  "United States"
+ ],
+ "period": "about 1874–1875",
+ "summary": [
+  "Peter O’Leary, an Irish-born mason and paviour living in London, went to Canada and the United States in the mid-1870s to see for himself what they offered working men who thought of emigrating. He sailed from Derry to Quebec in an emigrant ship and went on to Montreal, Ottawa, Niagara, and Toronto, then by the Dawson Route of lakes, rivers, and portages to Winnipeg, and south by St. Paul and Chicago, returning by Montreal and New York and visiting Philadelphia in winter.",
+  "He writes plainly for intending emigrants, with wages, prices, and the treatment of emigrants on the ships and at the ports, and with views on land, labour, Ireland, and the Church. The title page carries no date; library catalogues give 1877."
+ ],
+ "source": {
+  "ia_identifier": "travelsexperienc00olea_0",
+  "contributor": "University of Toronto (Thomas Fisher Rare Book Library)"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0239",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "notes_on_text": [
+  "The book prints many short catchwords in small capitals, each centred on a line of its own in the middle of a paragraph, as words of the running sentence. In this edition they are set as words of their sentence, in small capitals, without the line breaks.",
+  "The title page carries no date; the year given here is that of library catalogues (one copy is catalogued as 1876). The latest date in the text is 26 May 1875."
+ ],
+ "keep_hyphens": [
+  "p0235"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-11",
+  "pages": 24,
+  "words": 8703,
+  "differences": 103,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "travels-experiences-canada-oleary v1",
+  "note": "95 of the differences are the catchwords, which the re-reading set as lines of their own and this edition types inline (`notes_on_text`)"
+ }
+}
