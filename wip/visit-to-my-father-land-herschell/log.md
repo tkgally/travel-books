@@ -4,7 +4,7 @@ IA: visittomyfatherl00hersiala (University of California Libraries, 400 ppi, 296
 Eligibility: vetted 2026-12-10 (Opus subagent; queue row); re-checked 2026-12-11 (Opus subagent): rules 1–4 met.
 
 ## Status
-Stage (a) done: scan checked, Drive cache complete (14 parts). Draft running (Opus, leaves 5–285), 2026-12-11.
+Stage (c): preflight PASS, re-transcription check 0 differences; rendered look running; then publish (2026-12-11).
 
 ## Page map
 Printed page = leaf − 12 in the text (p0013 = p. 1 … p0285 = p. 273); front matter leaf − 4 in roman. No p0293 in IA's zip (after the back cover). The title page says “Fifth Thousand” (the queue row said fourth); the preface is headed “Preface to the Fourth Thousand”, dated October 1st, 1845.
@@ -15,11 +15,18 @@ Cover picture: the title page (p0005).
 Scan check: all sheets, every folio p0013–p0285 read from strips, fourteen leaves at full size (Opus subagent, 2026-12-11): PASS.
 
 ## Decisions
+- Divisions: title page p0005 (split into its printed lines), dedication p0007, preface p0009, contents p0011 (an alphabetical subject list: left out of the editions, in the JSON), the narrative p0013 (`# A Visit to My Father-Land.`, editor's sections as below), “The Jews” p0247 (a chapter with its three numbered parts as `##`), the appendix p0275 (kind appendix: printed in the book, by “C.”, set in smaller type throughout; typed as plain paragraphs since it fills the division). The printer's imprint at the foot of p0273 kept as a centred line.
+- p0060 “sayi[ng]”: a smudge hides two letters → `[[supplied ng]]`. Folio “606” for 206 (p0218) typed `[[page 206]]`.
+- Spot-read (three Opus subagents: footnote pages in two halves; front matter, letters, headings and the preflight and tesseract lists): 31 edits — printer's errors marked (gnorant, Christisn, aud, the the, gound, omited, oportunity, stongest, agreeble, aroundt he, s spot, be organized, rees, oldiers, Sup-|ing → posing, a stray closing quote p0091, a double quote closing a single p0112), italics removed from two notes printed in roman, ‖ for the fifth note mark throughout, small capitals in four headings as printed. Left as printed: quotations not opened in print (p0083, p0096, p0225); “Gallilee”, “Tiberius”, “recal”, “prophecied”, “oftimes”, “tranquility”, “Athen’s”; reference slips in notes (vcc., Jer. i., Luke 1.); the 39 `missing-stop` items are all a capital He/His for God.
 - Contents (plan, from the running heads read by tesseract; to be fitted to paragraph starts at the structure stage): the narrative pp. 1–228 has no chapters, so editor's entries (`toc_entries`), each a page of the editions: Introductory Remarks; Paris, Lyons and the Sardinian States (pp. 1–10, p0013) · Rome and Loretto (11–27, p0023) · Corfu, Athens and Smyrna (28–37, p0040) · Mar Yohannan and Tractarianism (38–51, p0050) · Constantinople, Patmos and Rhodes (52–64, p0064) · Beyrout, Baalbec and Damascus (65–79, p0077) · From Damascus to Tiberias (80–95, p0092) · Mount Tabor and Nazareth (96–110, p0108) · Samaria (111–121, p0123) · Jacob’s Well and the Road to Jerusalem (122–138, p0134) · Jerusalem: Mount Zion and Mount Moriah (139–149, p0151) · Prophecy and the Wall of the Temple (150–160, p0162) · Siloam, Gethsemane, the Mount of Olives and Bethany (161–172, p0173) · The Churches and the Holy Sepulchre (173–187, p0185) · The Mission at Jerusalem and Bethlehem (188–198, p0200) · The Wilderness of Judah, the Dead Sea and Jericho (199–208, p0211) · Jaffa and Mount Carmel (209–217, p0221) · Lebanon and Egypt (218–228, p0230); then Concluding Reflections (from mid p. 228), The Jews (its three numbered parts), and the appendix “Doctrines of the Greek Church” (by “C.”, kept in the editions as an appendix: it is printed in the book).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-11 | opus | 281 | 18.34 | no errors, no refusals; one 〓 (p0060, a smudge) |
+| corrections | 2026-12-11 | sonnet | 281 | 9.19 | 10 changes |
+| judge | 2026-12-11 | opus | 2 spots | 0.08 | draft 1 (apostacy), verifier 1 |
+| re-transcription check | 2026-12-11 | opus | 24 pages | 2.38 | 0 differences, 0 errors (4,655 words) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

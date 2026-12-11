@@ -12,25 +12,20 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0094: … vegetation oc-|casionally to r… (hyphen removed; check)
-            - hyphen join at p0184: …[fnref *]] Sup-|ing this to be … (hyphen removed; check)
+            - hyphen join at p0184: …[fnref *]] Sup-|[[corr ing|posi… (hyphen removed; check)
             - hyphen join at p0212: …arther we pene-|trated into thi… (hyphen removed; check)
             - hyphen join at p0227: …th him was con-|sequently of a … (hyphen removed; check)
             - hyphen join at p0228: …knives and lan-|cets till the b… (hyphen removed; check)
             - (and 24 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (2)] folios: printed page numbers that break the sequence
-            - p0218: page 606 after page 205 (p0217)
-            - p0219: page 207 after page 606 (p0218)
+[       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (5)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0083: closing ” with no opening “: 'Such is regeneration, needful not only to the open opposer o'
-            - p0089: closing ” with no opening “: 'This is by no means a solitary instance of the persecuting s'
             - p0096: closing ” with no opening “: 'After riding about four hours, we came in sight of the Lake '
-            - p0111: closing ” with no opening “: '“The town of Nazareth lies upon the western side of a narrow'
             - p0224: closing ” with no opening “: 'Here was the true Epiphany—the manifestation to the Gentiles'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [look (81)] contents: entries of the printed contents with no matching heading
@@ -84,17 +79,10 @@
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0103: “aud” in …dressed in a white robe, aud having a white beard, an…
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0033: “feras” — “fears” is common (267; a letter dropped or transposed?)
             - p0033: “pius” — “pins” is common (149)
-            - p0095: “agreeble” — “agreeable” is common (877; a letter dropped or transposed?)
-            - p0103: “aud” — “and” is common (568613)
-            - p0171: “gound” — “ground” is common (6989; a letter dropped or transposed?)
-            - p0183: “omited” — “omitted” is common (183; a letter dropped or transposed?)
-            - p0233: “oportunity” — “opportunity” is common (1758; a letter dropped or transposed?)
-            - p0248: “stongest” — “strongest” is common (222; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …ns, Smyrna, and Constantinople, and then by Rhodes and Cyprus to Beyrout, B…
@@ -102,8 +90,7 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0108: “the the” in …iberias to conduct us to the the top of it.…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
 [       ok] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
@@ -150,4 +137,4 @@
             - p0262: “but He” in …by an ignorant peasant; but He chose to do it…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: visit-to-my-father-land-herschell v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, folios 2, quote-balance 5, contents 81, misprints 1, rare-forms 8, serial-commas 2, doubled-words 1, missing-stop 39 — tools@5e6cf82d6 2026-12-11
+preflight PASS: visit-to-my-father-land-herschell v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 3, contents 81, rare-forms 2, serial-commas 2, missing-stop 39 — tools@bc6192cca 2026-12-11
