@@ -16,6 +16,7 @@ Scan check: all sheets, every folio followed by OCR and strips, 14 leaves at ful
 
 ## Decisions
 - Divisions: the advertisement leaf p0006 and the half-title stand before the title page (left out); frontispiece p0006a (`frontispiece`), title page p0007, preface p0009, contents p0011 (with synopses), list of illustrations p0025, the book's title above Chapter I (p0029, kind front), chapters I–XXX (title and synopsis as two `[[subtitle]]` lines; the contents show the titles), index p0447, advertisements p0457 (Unwin's catalogue: its own headings demoted to `##`/`###` under one `#` heading made from its title lines, so it is one left-out division). Folio of p0501 (advertisements) set to 30.
+- Spot-read (two Opus subagents: special pages and headings; preflight and tesseract lists): about 30 edits — the synopses of Ch. V (half its text lost by the draft, restored from the scan) and Ch. VIII given `[[subtitle]]`; the list of illustrations' entries in small capitals as printed; accents as printed (nésan, samisén, versâ, Yūsén, À la); printer's errors marked (Nava, Pleasan, ”tis, threshhold, apellation, natually, unobstrusive, a missing stop and an opening quote, a doubled dash in the contents, Willamson and “halt tone” in the advertisements, a missing comma in the index); `[[cont]]` after verse (p0400); `keep_hyphens` for five compounds over page joins. Left as printed: the contents' second “Chapter XII” (for XIII), spellings that differ between contents and text (Yokasuka/Yokosuka, Okuma/Ōkuma).
 - Crops (Opus subagent): 63 pictures (nine plate leaves with two photographs) and the cover (colour); sideways plates turned upright; pictures that run to the gutter edge of the scan (p0041, p0077, p0091, p0111, p0115, p0121, p0137, p0169, p0209, p0359) shown as scanned.
 
 ## Runs
@@ -24,7 +25,7 @@ Scan check: all sheets, every folio followed by OCR and strips, 14 leaves at ful
 | draft | 2026-12-11 | opus | 557 | 42.73 | no errors, no refusals |
 | corrections | 2026-12-11 | sonnet | 557 | 19.93 | 63 changes |
 | judge | 2026-12-11 | opus | 17 spots | 0.70 | draft 11, verifier 6 (accents mostly: to the spot-read) |
-| re-transcription check (read) | 2026-12-11 | opus | 24 pages | 2.94 | |
+| re-transcription check | 2026-12-11 | opus | 24 pages | 2.94 | 6 differences, 3 errors (2 in the advertisements: a line break, a stop; 1 a word outside the small capitals), fixed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

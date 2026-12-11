@@ -77,5 +77,24 @@
  "frontispiece": "p0006a-1",
  "notes_on_text": [
   "The frontispiece is missing from the scanned copy (University of Toronto, London edition) and is taken from another copy of the same printing issued in New York (Cornell University, Internet Archive cu31924023222205)."
- ]
+ ],
+ "keep_hyphens": [
+  "p0019",
+  "p0054",
+  "p0188",
+  "p0280",
+  "p0425"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-11",
+  "pages": 24,
+  "words": 9284,
+  "differences": 6,
+  "errors": 3,
+  "fixed": 3,
+  "seed": "highways-and-homes-of-japan-lawson v1",
+  "note": "two of the three errors in the publisher’s advertisements (a line break, a stop), one a word left out of the small capitals"
+ }
 }
