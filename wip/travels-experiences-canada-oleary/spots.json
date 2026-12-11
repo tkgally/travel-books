@@ -1,0 +1,397 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <sc>in respectful recognition of his high qualities,</sc>",
+   "replace": "[[center]] IN RESPECTFUL RECOGNITION OF HIS HIGH QUALITIES,",
+   "draft": "[[center]] <sc>in respectful recognition of his high qualities,</sc>",
+   "verified": "[[center]] IN RESPECTFUL RECOGNITION OF HIS HIGH QUALITIES,",
+   "context": "neral</sc> ⏎  ⏎ [[center]] <sc>of the Dominion of Canada.</sc> ⏎  ⏎ [[center]] <sc>in respectful recognition of his high qualities,</sc> ⏎  ⏎ [[center]] <sc>as a</sc> ⏎  ⏎ [[center]] <sc>prudent, courteou"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[center]] <sc>as a</sc>",
+   "replace": "[[center]] AS A",
+   "draft": "[[center]] <sc>as a</sc>",
+   "verified": "[[center]] AS A",
+   "context": "[center]] IN RESPECTFUL RECOGNITION OF HIS HIGH QUALITIES, ⏎  ⏎ [[center]] <sc>as a</sc> ⏎  ⏎ [[center]] <sc>prudent, courteous, and enlightened</sc> ⏎  ⏎ ["
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "[[center]] <sc>prudent, courteous, and enlightened</sc>",
+   "replace": "[[center]] PRUDENT, COURTEOUS, AND ENLIGHTENED",
+   "draft": "[[center]] <sc>prudent, courteous, and enlightened</sc>",
+   "verified": "[[center]] PRUDENT, COURTEOUS, AND ENLIGHTENED",
+   "context": "ECTFUL RECOGNITION OF HIS HIGH QUALITIES, ⏎  ⏎ [[center]] AS A ⏎  ⏎ [[center]] <sc>prudent, courteous, and enlightened</sc> ⏎  ⏎ [[center]] <sc>statesman.</sc> ⏎ "
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "[[center]] <sc>statesman.</sc>",
+   "replace": "[[center]] STATESMAN.",
+   "draft": "[[center]] <sc>statesman.</sc>",
+   "verified": "[[center]] STATESMAN.",
+   "context": "ter]] AS A ⏎  ⏎ [[center]] PRUDENT, COURTEOUS, AND ENLIGHTENED ⏎  ⏎ [[center]] <sc>statesman.</sc> ⏎ "
+  }
+ ],
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "England. and",
+   "replace": "England, and",
+   "draft": "England. and",
+   "verified": "England, and",
+   "context": "rs of age, he brought my mother and myself, from Ireland to England. and settled with us a few miles from London, where he followed "
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>A Workingman’s Standpoint</sc>",
+   "replace": "<sc>a workingman’s standpoint</sc>",
+   "draft": "<sc>A Workingman’s Standpoint</s",
+   "verified": "<sc>a workingman’s standpoint</s",
+   "context": "Canada and the United States, giving an honest opinion from <sc>A Workingman’s Standpoint</sc> on these countries as fields of emigration for those of the"
+  }
+ ],
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>delegates to ireland,</sc>",
+   "replace": "DELEGATES TO IRELAND,",
+   "draft": "<sc>delegates to ireland,</sc>",
+   "verified": "DELEGATES TO IRELAND,",
+   "context": "go the council at Leamington determined to send a couple of <sc>delegates to ireland,</sc> to endeavour to form a union in that country, as well as to"
+  }
+ ],
+ "p0026": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Three o’clock</sc>",
+   "replace": "<sc>Three O’clock</sc>",
+   "draft": "<sc>Three o’clock</sc>",
+   "verified": "<sc>Three O’clock</sc>",
+   "context": ". ⏎  ⏎ [[subtitle]] From Derry to Quebec in an Emigrant Ship. ⏎  ⏎ “<sc>Three o’clock</sc>, get ready for the tender,” cried a man in front of the hot"
+  }
+ ],
+ "p0034": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the materialist</sc>",
+   "replace": "<sc>The Materialist</sc>",
+   "draft": "<sc>the materialist</",
+   "verified": "<sc>The Materialist</",
+   "context": "of God’s wonderful works, except from personal observation. <sc>the materialist</sc> may say that there is no God, and that matter, directs, org"
+  }
+ ],
+ "p0042": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>reverend father stafford</sc>",
+   "replace": "<sc>Reverend Father Stafford</sc>",
+   "draft": "<sc>reverend father stafford</sc>",
+   "verified": "<sc>Reverend Father Stafford</sc>",
+   "context": "g to friends and others have letters of introduction to the <sc>reverend father stafford</sc> of Lindsay, Ontario, who had written to the agent in Irelan"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>a cosmopolitan crowd</sc>",
+   "replace": "<sc>A Cosmopolitan Crowd</sc>",
+   "draft": "<sc>a cosmopolitan crowd</sc>",
+   "verified": "<sc>A Cosmopolitan Crowd</sc>",
+   "context": "ness is not a trait of their character. This is undoubtedly <sc>a cosmopolitan crowd</sc>, brought together through the same cause and for the same p"
+  }
+ ],
+ "p0049": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a military salute</sc>",
+   "replace": "<sc>A military salute</sc>",
+   "draft": "<sc>a military sa",
+   "verified": "<sc>A military sa",
+   "context": "out pomp or affectation; when leaving him the guard gave me <sc>a military salute</sc> no doubt thinking I was some great man, but it is only a co"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>the citadel of quebec</sc>",
+   "replace": "<sc>The Citadel of Quebec</sc>",
+   "draft": "<sc>the citadel of quebec</sc>",
+   "verified": "<sc>The Citadel of Quebec</sc>",
+   "context": "t his duty to offer me this mark of honour on that account. <sc>the citadel of quebec</sc> is one of the strongest fortifications in the world; its gu"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>plains of abraham,</sc>",
+   "replace": "<sc>Plains of Abraham,</sc>",
+   "draft": "<sc>plains of abraham,</sc>",
+   "verified": "<sc>Plains of Abraham,</sc>",
+   "context": "hich the fatal shot was fired. Close to the citadel are the <sc>plains of abraham,</sc> where the decisive battle between Wolf and Montcalm was fou"
+  }
+ ],
+ "p0058": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a dealer in “notions”</sc>",
+   "replace": "<sc>A dealer in “notions”</sc>",
+   "draft": "<sc>a dealer in “",
+   "verified": "<sc>A dealer in “",
+   "context": "ng day. There is a seller of nick nacks, or as he is called <sc>a dealer in “notions”</sc> on board of each train. He will put a catalogue on the seat"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>george stephenson,</sc>",
+   "replace": "<sc>George Stephenson,</sc>",
+   "draft": "<sc>george stephenson,</",
+   "verified": "<sc>George Stephenson,</",
+   "context": " from the minds and pens of some of these gentlemen; but as <sc>george stephenson,</sc> the inventor of railways said when asked by a committee of "
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>a merchant.</sc>",
+   "replace": "<sc>A merchant.</sc>",
+   "draft": "<sc>a merchant.</",
+   "verified": "<sc>A merchant.</",
+   "context": "ts, for everybody who has anything to sell in the States is <sc>a merchant.</sc> I had a few Canadian papers that I purchased on the previou"
+  }
+ ],
+ "p0081": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the parliament buildings</sc>",
+   "replace": "<sc>The Parliament Buildings</sc>",
+   "draft": "<sc>the parliament buildings</sc",
+   "verified": "<sc>The Parliament Buildings</sc",
+   "context": "an, next to the Governor General, in British North America. <sc>the parliament buildings</sc> are a noble pile in the Gothic order of architecture, but w"
+  }
+ ],
+ "p0094": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "caubougg</sc>",
+   "replace": "caubоug</sc>",
+   "draft": "caubougg</sc>",
+   "verified": "caubоug</sc>",
+   "context": "reland, the poor labouring man was called <sc>a spalpeen or caubougg</sc>—terms in the Irish language, signifying low grade—and as su"
+  }
+ ],
+ "p0103": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the feudal system.</sc>",
+   "replace": "<sc>The Feudal System.</sc>",
+   "draft": "<sc>the feudal system.</sc>",
+   "verified": "<sc>The Feudal System.</sc>",
+   "context": "rning to those who would preserve the noble institutions of <sc>the feudal system.</sc> That system which sets English and Irish workmen at each ot"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>the protestant cathedral in toronto</sc>",
+   "replace": "<sc>The Protestant Cathedral in Toronto</sc>",
+   "draft": "<sc>the protestant cathedral in toronto</sc>",
+   "verified": "<sc>The Protestant Cathedral in Toronto</sc>",
+   "context": "jured multitude being the only true check on human avarice. <sc>the protestant cathedral in toronto</sc> is another fine edifice, also in the Gothic order, and like"
+  }
+ ],
+ "p0137": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a scow,</sc>",
+   "replace": "<sc>A Scow,</sc>",
+   "draft": "<sc>a scow,</sc>",
+   "verified": "<sc>A Scow,</sc>",
+   "context": " early breakfast we embarked in a kind of deck barge called <sc>a scow,</sc> towed by a little tug to cross the lake a distance of 22 mi"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>lac de mille lac,</sc>",
+   "replace": "<sc>Lac de Mille Lac,</sc>",
+   "draft": "<sc>lac de mille lac,</sc>",
+   "verified": "<sc>Lac de Mille Lac,</sc>",
+   "context": "mile and a half. Our luggage was sent over to the shores of <sc>lac de mille lac,</sc> or the lake of a thousand lakes, 28 miles long; and it well"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>a most unearthly noise,</sc>",
+   "replace": "<sc>A Most Unearthly Noise,</sc>",
+   "draft": "<sc>a most unearthly noise,</sc>",
+   "verified": "<sc>A Most Unearthly Noise,</sc>",
+   "context": " I was only there a few seconds when something near me made <sc>a most unearthly noise,</sc> this for an instant almost paralysed me, visions of hippopo"
+  }
+ ],
+ "p0144": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the social habits of the aborigines,</sc>",
+   "replace": "<sc>The Social Habits of the Aborigines,</sc>",
+   "draft": "<sc>the social habits of the aborigines,</",
+   "verified": "<sc>The Social Habits of the Aborigines,</",
+   "context": " the voyage, and as I desired to see as much as possible of <sc>the social habits of the aborigines,</sc> I went through the camp accompanied by the captain who was "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>my fixed impression</sc>",
+   "replace": "<sc>My Fixed Impression</sc>",
+   "draft": "<sc>my fixed impression</s",
+   "verified": "<sc>My Fixed Impression</s",
+   "context": "r as the personal influence of that clergyman is concerned; <sc>my fixed impression</sc> is that the enormous sums of money spent in uselessly tryin"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>rainy lake,</sc>",
+   "replace": "<sc>Rainy Lake,</sc>",
+   "draft": "<sc>rainy lake,</sc>",
+   "verified": "<sc>Rainy Lake,</sc>",
+   "context": "a visionary object. In the morning we began our voyage over <sc>rainy lake,</sc> a distance of 43 miles, the navigation was difficult there "
+  }
+ ],
+ "p0173": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "230 miles from Moorhead,",
+   "replace": "230 miles from Moorehead,",
+   "draft": "es from Moorhead,",
+   "verified": "es from Moorehead,",
+   "context": "iles from Duluth, on the west end of Lake Superior, distant 230 miles from Moorhead, the carriages and appointments being like those on the Gran"
+  }
+ ],
+ "p0176": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>land grants to railway companies</sc>",
+   "replace": "<sc>Land Grants to Railway Companies</sc>",
+   "draft": "<sc>land grants to railway companies</sc",
+   "verified": "<sc>Land Grants to Railway Companies</sc",
+   "context": "ifty millions. In the United Kingdom, the motive for giving <sc>land grants to railway companies</sc> is not thoroughly understood, because, in Europe the compan"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>the public domain,</sc>",
+   "replace": "<sc>The Public Domain,</sc>",
+   "draft": "<sc>the public domain,</sc>",
+   "verified": "<sc>The Public Domain,</sc>",
+   "context": "re than a dollar and a half an acre, these lands are called <sc>the public domain,</sc> and the principle conditions for obtaining them are, that t"
+  }
+ ],
+ "p0180": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a nation of</sc>",
+   "replace": "<sc>A nation of</sc>",
+   "draft": "<sc>a nation of</",
+   "verified": "<sc>A nation of</",
+   "context": "e made America what she is, in the short space of 100 years—<sc>a nation of</sc> 40,000,000 <sc>people.</sc> The same influences, combined w"
+  }
+ ],
+ "p0206": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>dr. walsh, the catholic bishop,</sc>",
+   "replace": "<sc>Dr. Walsh, the Catholic Bishop,</sc>",
+   "draft": "<sc>dr. walsh, the catholic bishop,</sc>",
+   "verified": "<sc>Dr. Walsh, the Catholic Bishop,</sc>",
+   "context": "ent to London, where we had the honour of an interview with <sc>dr. walsh, the catholic bishop,</sc> who is a native of Kilkenny, Ireland; his Lordship received"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>london</sc>",
+   "replace": "<sc>London</sc>",
+   "draft": "<sc>london</sc>",
+   "verified": "<sc>London</sc>",
+   "context": "n situations, as female servants were always wanted. Around <sc>london</sc> the country is excellently cultivated and the farms well la"
+  }
+ ],
+ "p0219": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the governor</sc>",
+   "replace": "<sc>The Governor</sc>",
+   "draft": "<sc>the governor</sc>",
+   "verified": "<sc>The Governor</sc>",
+   "context": "—namely, the House of Representatives, and the Senate, with <sc>the governor</sc> as principal executive officer or head magistrate within th"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>the united states of america</sc>",
+   "replace": "<sc>The United States of America</sc>",
+   "draft": "<sc>the united states of america</sc>",
+   "verified": "<sc>The United States of America</sc>",
+   "context": "sident of the Republic, after the death of Abraham Lincoln. <sc>the united states of america</sc> consists of thirty-seven States and twelve Territories, hav"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>the president</sc>",
+   "replace": "<sc>The President</sc>",
+   "draft": "<sc>the president</sc",
+   "verified": "<sc>The President</sc",
+   "context": " Senate together, is the highest power in the Republic, and <sc>the president</sc> is the Executive Officer and Commander in Chief of the Unit"
+  }
+ ],
+ "p0229": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Delawar River",
+   "replace": "Delaware River",
+   "draft": "Delawar River",
+   "verified": "Delaware River",
+   "context": " of an extensive railway system, with a fine harbour on the Delawar River, and is in a more direct line to the south and west, than a"
+  }
+ ],
+ "p0241": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] JOHN B. DAY, Publisher, 3, Savoy Street, Strand.\n\n",
+   "replace": "",
+   "draft": "[[center]] JOHN B. DAY, Publisher, 3, Savoy Street, Strand.\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] JOHN B. DAY, Publisher, 3, Savoy Street, Strand. ⏎  ⏎ HANDBOOK OF CHRISTIAN SYMBOLISM. <sc>By</sc> W. & G. <sc>Aud"
+  }
+ ],
+ "p0242": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Photo-Lithography,",
+   "replace": "Photo-Lithography,,",
+   "draft": "Lithography,",
+   "verified": "Lithography,,",
+   "context": "] ILLUSTRATED IN THE HIGHEST STYLE OF ⏎  ⏎ [[center]] Chromo or Photo-Lithography, ⏎  ⏎ [[center]] LITHOGRAPHY, ⏎  ⏎ [[center]] STEEL, COPPER-PLATE, &"
+  }
+ ]
+}
