@@ -1,6 +1,6 @@
 {
  "id": "persia-awakening-east-cresson",
- "version": 1,
+ "version": 2,
  "date": "2026-12-11",
  "title": "Persia: The Awakening East",
  "short_title": "Persia: The Awakening East",
@@ -51,6 +51,11 @@
    "version": 1,
    "date": "2026-12-11",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "Two captions printed in two lines (the plates facing pp. 114 and 170) are set in two lines (the lines had run together); text unchanged."
   }
  ],
  "frontispiece": "p0008-1",
@@ -98,13 +103,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-10",
   "pages": 24,
   "words": 4643,
   "differences": 1,
   "errors": 0,
   "fixed": 0,
-  "seed": "persia-awakening-east-cresson v1"
+  "seed": "persia-awakening-east-cresson v1",
+  "note": "text unchanged except listed fixes"
  }
 }

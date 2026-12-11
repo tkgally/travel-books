@@ -96,16 +96,18 @@ def page_streams(pages, captions=None, sides=None, streams=None):
     runs over the page goes after the paragraph; the frontispiece goes to the start of the reading text)."""
     main, notes = [], []
     after_image = False          # as the compiler: a caption belongs to an image only directly after it
+    prev_caption = False
     for leaf, text in pages:
         for ln in text.splitlines():
             s = ln.strip()
             if re.match(r"\[\[image:", s):
-                after_image = True
+                after_image, prev_caption = True, False
                 continue
             if not s or re.fullmatch(r"\[\[(page [^\]]*|blank)\]\]", s):
                 continue
             is_caption = s.startswith("[[caption]]") and after_image
-            after_image = is_caption
+            more_lines = is_caption and prev_caption       # a second line of the same caption (compile_book)
+            after_image = prev_caption = is_caption
             if s == "[[break]]" or re.fullmatch(r"</?(blockquote|verse)>", s):
                 continue
             tgt = captions if is_caption and captions is not None else main
@@ -128,6 +130,9 @@ def page_streams(pages, captions=None, sides=None, streams=None):
                     continue
                 s = s.replace("|", " ")
             s = re.sub(r"^#{1,3} ", "", s)
+            if more_lines and tgt is captions and captions:
+                captions[-1] += " " + s
+                continue
             tgt.append(s)
     return " ".join(main), " ".join(notes)
 

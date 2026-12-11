@@ -310,7 +310,9 @@ class Ctx:
                     st.append(f'<p>{lines}</p>')
                 body.append('<div class="verse">' + "".join(st) + "</div>")
             elif t == "image":
-                cap = f'<figcaption>{self.inline(b["caption"])}</figcaption>' if b.get("caption") else ""
+                # a caption of several printed lines has them separated by "\n" (compile_book)
+                cap = (f'<figcaption>{"<br/>".join(self.inline(x) for x in b["caption"].split(chr(10)))}</figcaption>'
+                       if b.get("caption") else "")
                 fc = ' class="ornament"' if b.get("ornament") else ""
                 body.append(f'<figure{fc}>{pbs}<img src="{attr(b["src"])}" alt="{attr(b["alt"])}"/>{cap}</figure>')
             elif t == "table":

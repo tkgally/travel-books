@@ -262,7 +262,7 @@ class Odt:
             elif t == "image":
                 out.append(self.p("Figure", pbs + self.frame(b)))
                 if b.get("caption"):
-                    out.append(self.p("Caption", self.inline(b["caption"])))
+                    out.append(self.p("Caption", "<text:line-break/>".join(self.inline(x) for x in b["caption"].split("\n"))))
             elif t == "table":
                 cols = max(len(r) for r in b["rows"])
                 self.ntab = getattr(self, "ntab", 0) + 1

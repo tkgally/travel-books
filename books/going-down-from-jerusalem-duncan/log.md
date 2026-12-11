@@ -16,7 +16,7 @@ Scan check: all sheets and a dozen leaves at full size, folios followed through 
 ## Decisions
 - Divisions: title page p0007 (with the “Books by” verso and the dedication); contents; list of illustrations; the book's title above Chapter I on p0017 (kind front, not in the reading editions). Contents as printed: number and title (`toc.subtitles: all`).
 - Frontispiece (p0006, before the title page) shown after the title page; the sideways plate p0089 turned upright.
-- p0197: the plate's title and the small-type line under it are one caption (the compiler joins caption lines with a space; two caption lines made preflight `conservation` compare them out of order).
+- p0197: the plate title and the small-type line under it were run together in v1; set in two lines in v2.
 - “tide-rip” (p0031/32, the only use) keeps its hyphen (assumed: the usual form of the time).
 - Printer's errors marked: p0072 swcrved; p0147 “oud, He” (comma for a full stop); p0212 ‘ for “; p0199 a closing ’ missing before ” (found by the re-transcription check; the drafts had supplied it silently).
 - Not marked: “causally exposed” (p0034, a real word), “hostly”, “muffed”; Darwish in the contents but Darwîsh in the chapter; Sük and Sûk, as printed.
@@ -33,6 +33,7 @@ Scan check: all sheets and a dozen leaves at full size, folios followed through 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-10 | preflight PASS: going-down-from-jerusalem-duncan v1 — 0 to fix, 0 waived — tools@f66dd0eb7 | re-transcription 1 error / 24 pages / 5,206 words (2 differences), fixed | scan check, crops, spot-read, rendered look by Opus subagents; Drive uploads (Haiku subagent, 18 parts) |
+| 2 | 2026-12-11 | preflight PASS — 0 to fix, 0 waived — tools@9e4449b3f 2026-12-11 | copied from v1 (text unchanged except listed fixes) | p0197 caption set in two `[[caption]]` lines (review after 210 books); rare-forms: a printed “causally” (p0034, p. 18) seen on the crop and marked for “casually”; “hostly” (a host’s) and “muffed” kept |
 
 ## Known issues
 - p0197: the plate's title and the line of small type under it run together in the editions (“…Persian School The inscription…”): captions have no line break. A candidate for the markup.

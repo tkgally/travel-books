@@ -100,6 +100,12 @@
    "sha256": "c445fae3be643479aef6a54306af0d8cbc589cf29b926586f5ea493bfa4bf5ce",
    "note": "the cover has only Persian lettering; on the title page library tape covers the first letter of the title"
   },
+  "behind-the-screens-adam": {
+   "image": "cover",
+   "width": 284,
+   "height": 450,
+   "sha256": "606fe69f8e8dd1ecc07415be571ee127db507bc87ecfa1866f0e9f6ee60abad1"
+  },
   "between-two-oceans-hardy": {
    "image": "title page",
    "width": 288,
@@ -402,6 +408,13 @@
    "width": 283,
    "height": 450,
    "sha256": "950039a612743894b9d8562ddf8425d12a46261b93afc69ddf4231697e7e581f"
+  },
+  "incidents-of-travel-southern-states-cuba-rogers": {
+   "image": "title page",
+   "width": 276,
+   "height": 450,
+   "sha256": "ef2474e8adf2e3cf146bc7d0e8bb89be44386c287b8b8981fc7e0171bf5cc4ab",
+   "note": "the cover is plain cloth"
   },
   "islam-lands-shoemaker": {
    "image": "title page",
@@ -773,6 +786,12 @@
    "height": 450,
    "sha256": "10956557ba039d4070b8ea675c5ee914e2535e64bf1025fc4960c8c38182f73f"
   },
+  "persia-awakening-east-cresson": {
+   "image": "cover",
+   "width": 288,
+   "height": 450,
+   "sha256": "89cbe5ff83b1c1cd86d9a6f2bf2c2e4b941de6c48df7c147e0f2c8b5a754b13f"
+  },
   "persia-during-famine-brittlebank": {
    "image": "title page",
    "width": 300,
@@ -1045,6 +1064,13 @@
    "height": 450,
    "sha256": "a6e20e707f57926796186f7a1de4c7f0deca5e2e051305b0e04c1136479d6371"
   },
+  "to-the-andes-macfarlane": {
+   "image": "title page",
+   "width": 300,
+   "height": 439,
+   "sha256": "54a82df0659aed2989ef74c81f87baaacef69f28b916b08b22e2b86cc0713259",
+   "note": "no title on the cover"
+  },
   "to-the-golden-east-holliday": {
    "image": "cover",
    "width": 300,
@@ -1068,6 +1094,12 @@
    "width": 280,
    "height": 450,
    "sha256": "57091e3a3367d5f8bec5ecd5468699b55c377726f0e6caa3904483ae30cfba58"
+  },
+  "trip-in-the-john-williams-thompson": {
+   "image": "cover",
+   "width": 300,
+   "height": 378,
+   "sha256": "46390cdaf6d4e6cece51a7bf1506f6153318914f08e419d5900a74acb8152116"
   },
   "trip-to-mexico-becher": {
    "image": "cover",

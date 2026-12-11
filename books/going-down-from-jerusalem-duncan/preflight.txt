@@ -37,10 +37,9 @@
             - darwish: darwish (p0012); darwîsh (p0189, p0190, p0193, p0194, p0200, p0201…)
             - suk: sûk (p0086); sük (p0083)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0034: “causally” — “casually” is common (55; a letter dropped or transposed?)
-            - p0115: “hostly” — “ghostly” is common (89; a letter dropped or transposed?)
-            - p0157: “muffed” — “muffled” is common (81; a letter dropped or transposed?)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0115: “hostly” — “ghostly” is common (95; a letter dropped or transposed?)
+            - p0157: “muffed” — “muffled” is common (91; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …er living in the United States, rode down from Damascus to Jerusalem with a small caravan and a companion he calls…
@@ -60,4 +59,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: going-down-from-jerusalem-duncan v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 1, accents 2, rare-forms 3, serial-commas 2, doubled-words 1, closed-compounds 3 — tools@c2d2f8f8c 2026-12-09
+preflight PASS: going-down-from-jerusalem-duncan v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 1, accents 2, rare-forms 2, serial-commas 2, doubled-words 1, closed-compounds 3 — tools@9e4449b3f 2026-12-11

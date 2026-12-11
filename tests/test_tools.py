@@ -2531,6 +2531,46 @@ class NoteParagraphs(unittest.TestCase):
         self.assertTrue(any("[[fn para]] with no earlier note" in x for x in w))
 
 
+class CaptionLines(unittest.TestCase):
+    """A caption printed in more than one line (a title and a line of small type under it, *Going Down from Jerusalem*
+    p. 156; a name printed under a photograph above the plate title, *Persia: The Awakening East*, review after 210
+    books): consecutive `[[caption]]` lines after a picture; the JSON separates the lines by "\n"; HTML and EPUB break
+    the line, ODT too; preflight's conservation of captions takes the lines as one caption. Invented captions."""
+
+    PAGES = ["[[page 1]]\n# ONE\n\nText before.\n\n[[image: a man]]\n[[caption]] The Atabek\n[[caption]] <i>An Old</i> Statesman\n\nMore text.\n\n"
+             "[[image: a mule]]\n[[caption]] A Mule"]
+
+    def setUp(self):
+        self.book, self.w = comp(self.PAGES)
+
+    def test_json(self):
+        self.assertEqual(self.w, [])
+        imgs = [b for d in self.book["divisions"] for b in d["blocks"] if b["type"] == "image"]
+        self.assertEqual([inline.plain(x) for x in imgs[0]["caption"].split("\n")], ["The Atabek", "An Old Statesman"])
+        self.assertNotIn("\n", imgs[1]["caption"])
+
+    def test_html_and_odt(self):
+        d = self.book["divisions"][0]
+        html = "".join(rh.Ctx(self.book, "web", {x["id"]: "d.html" for x in self.book["divisions"]}).blocks(d))
+        cap = re.search(r"<figcaption>(.*?)</figcaption>", html, re.S).group(1)
+        self.assertEqual(cap, "The Atabek<br/><i>An Old</i> Statesman")
+        odt = zipfile.ZipFile(__import__("io").BytesIO(render_odt.render(self.book, None))).read("content.xml").decode()
+        self.assertIn("The Atabek<text:line-break/>", odt)
+
+    def test_conservation(self):
+        pc, jc = [], []
+        preflight.page_streams([("p0001", self.PAGES[0])], captions=pc)
+        preflight.json_streams(self.book, captions=jc)
+        k = preflight.caption_key
+        self.assertEqual(len(pc), 2)
+        self.assertEqual(preflight.compare(" ".join(sorted(pc, key=k)), " ".join(sorted(jc, key=k)), "c"), [])
+        # two plates on one leaf: the second picture's caption is a caption of its own
+        two = "[[page 1]]\n[[image: a]]\n[[caption]] Zebra Hill\n[[image: b]]\n[[caption]] Apple Tree"
+        pc = []
+        preflight.page_streams([("p0001", two)], captions=pc)
+        self.assertEqual([x.strip() for x in pc], ["Zebra Hill", "Apple Tree"])
+
+
 class Carousel(unittest.TestCase):
     """The carousel of covers on the home page (Tom, 2026-11-21): the record and thumbnails (tools/carousel.py), the
     row of links in the page, and the styles and script that make a swipe or a click move one group of books."""
