@@ -232,6 +232,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   on others; in both books so far the print had full capitals. Look at two openings on the scan and make all agree.
 
 ## Trigger: a printed contents with chapter summaries
+- A contents set in columns (numeral, title, leaders, page) was drafted with each numeral as a centred line of its own (*The Japs at Home*: 22 of the re-transcription check’s 23 errors). Look at the contents page file against the scan in the spot-read: one paragraph per printed entry.
 - A chapter with two `[[subtitle]]` lines (a short place title and the summary): the contents entry takes the first; set the division's `toc_title` to the summary the printed contents gives (*Wanderings in a Wild Country*, ch. IV, 2026-11-29: caught by the rendered look).
 
 - A chapter summary printed after an epigraph (heading, verse, then summary) is not taken as the chapter's `[[subtitle]]` by the compiler: give that chapter a `toc_title` from the printed contents (*Peters*, Chapter I, 2026-11-28).

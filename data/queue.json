@@ -4165,11 +4165,13 @@
    "place": "London",
    "publisher": "Ward, Lock & Bowden, Limited",
    "images": 374,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "JATSI 114. Rules 1–4 met. Rule 1: Cornell scan (Kirtas, greyscale, 300 ppi), complete. Folios in the OCR run without a gap; pages 136, 140 and 354 were looked at: sharp text, clean wood-engravings. Fifth edition (1895), which adds seven chapters of 'Bits of China' to the Japan chapters of the editions of 1892–94 (Hutchinson); JATSI lists 1895. Rule 2: no text elsewhere. Searched the Project Gutenberg catalogue (Sladen's other books are there, not this one), the Online Books Page, Wikisource, and a web search of two sentences (preface and chapter I). Apple Books and Kessinger copies are paid print-on-demand replicas. Rule 3: only print-on-demand reprints (Kessinger 2010, BiblioLife). CiNii also lists period reissues by Newnes ([190-]) and by Collins' Clear-Type Press (Illustrated Pocket Classics 146A, undated); not checked whether the Collins one was printed after 1914. Rule 4: first-person dated diary of some seven months in Japan in 1889–90 (Yokohama, Tokyo, Nikko, Kyoto with the Duke of Connaught, Nagasaki), then Shanghai, Hong Kong, Canton and Macao. Searched 2026-12-10 (Opus subagent). Not checked: WorldCat, Faded Page; the date of the Collins reissue (check before starting). Re-checked 2026-12-11 (Opus subagent): the Collins Clear-Type Press reissue (Illustrated Pocket Classics 146A) is undated; the series began in 1903 and had 100 titles by 1908, so 146A probably first appeared about 1908–10, but undated reprints of the series continued into the 1920s, so a printing after 1914 cannot be ruled out (no dated copy found; WorldCat, Jisc and the BL unreachable). No Ganesha/Synapse, Kegan Paul or Elibron reprint found; no PG or Wikisource text. As a JATSI book only a good scan is required (CLAUDE.md). Scan changed to japsathome00sladrich (University of California, IA Richmond, 500 ppi, 382 images, same 5th edition).",
    "note": "xvi + 354 pp. Collotype portrait frontispiece and about 100 illustrations in the text, many of them Japanese drawings, with captions. Chapter XV is mostly quotation from Chamberlain's translation of the Greater Learning for Women. The book ends on p. 354 with 'into the French slums' and no full stop, as printed (seen on the scan). Kirtas scan: look for a UC scan of the 1895 edition before fetching.",
-   "started": "2026-12-11"
+   "started": "2026-12-11",
+   "version": 1,
+   "published": "2026-12-11"
   },
   {
    "order": 331,
