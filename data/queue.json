@@ -4307,6 +4307,48 @@
    "checked": "2026-12-10",
    "eligibility": "JATSI 28. Rules 1, 2, 4 met; rule 3 NOT met — lower priority (Ganesha/Edition Synapse 'Japan in English', 1870–79 first series v. 15, 2003, CiNii; an Elibron Classics facsimile of the London 1870 edition per a search listing, not confirmed). Rule 1: Cornell scan of the 'Second edition, revised', 1870, 300 ppi; folios continuous to p. 453, every listed plate and map has a leaf (other IA copies are Google scans); folding maps not looked at. Rule 2: not in pg_catalog.csv; Online Books Page HathiTrust images only; no Wikisource text; sentence search found nothing. Rule 4: first-person narrative (Arizona 1860–61, Japan as government mining engineer in Yesso, China, home by Mongolia and Siberia); one chapter on Japanese art by John La Farge. Searched 2026-12-10 (Opus subagent). Not checked: Open Library; the folding maps.",
    "note": "xvi + 453 pp. with appendices (geology, tables). Frontispiece, Mercator chart, 4 maps (Arizona, Southern Yesso, Tang Ho; folding), 25 illustrations, about 11 full-page plates."
+  },
+  {
+   "ia": "lettersfromegypt00brom",
+   "slug": "letters-egypt-syria-bromfield",
+   "title": "Letters from Egypt and Syria",
+   "author": "William Arnold Bromfield",
+   "year": 1856,
+   "place": "London",
+   "publisher": "printed for private circulation (W. Pamphlin)",
+   "images": 308,
+   "status": "queued",
+   "checked": "2026-12-11",
+   "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue (whole pg_catalog.csv): nothing. Online Books Page: HathiTrust page images only. Wikisource: a web search found nothing (its API refused). Sentence search (“killed at least three of these monsters on the sand-banks”): nothing. Reprints: print on demand only (Legare Street 2023; a Forgotten Books PDF). Rule 4: 26 first-person letters to his sister, 1850–51. Not checked: WorldCat, Faded Page.",
+   "note": "Library of Congress scan, 500 ppi, 308 images, jp2. About 280 pp., running heads continuous pp. 1–256; no plates or maps seen. Gibraltar, Malta, Alexandria, Cairo, up the Nile through Nubia to Berber, Khartoum and the White Nile, the Delta, Jaffa, Jerusalem, Bethlehem, Beirut; his notes on Jericho, the Dead Sea, Mar Saba and Hebron. An English physician and botanist (Flora Vectensis) who died of fever at Damascus; a prefatory note by the family and a closing memorial with his epitaph by others (decide at the start what the editions include). Latin plant names; a detailed contents list."
+  },
+  {
+   "ia": "nilejournal00hornuoft",
+   "slug": "nile-journal-hornby",
+   "title": "A Nile Journal",
+   "author": "E. H. [Emily Hornby]",
+   "year": 1908,
+   "place": "Liverpool",
+   "publisher": "J. A. Thompson & Co.",
+   "images": 238,
+   "status": "queued",
+   "checked": "2026-12-11",
+   "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue: nothing. Online Books Page: archive.org only. Wikisource: nothing by web search. Sentence search (“Mrs. Noble and Elizabeth with me to see me off”): nothing. Reprints: Forgotten Books print on demand only; a possible brief excerpt in the AUC Press anthology Women Travelers on the Nile (does not count). Rule 4: first-person diary, Nov. 1905 – early 1906. Not checked: WorldCat, Faded Page, A Celebration of Women Writers. Not the same book as Appleton’s A Nile Journal (published).",
+   "note": "University of Toronto scan, 400 ppi, 238 images, jp2. About 180 pp. and an index of places; folios continuous. Second issue (1908, illustrated; first 1906), printed by her sister M. L. H. after her death with a short prefatory note. About 17–21 plates from F. M. Hornby's drawings captioned “See Page N”, no list: count them on the scan and check each against its page. With her sisters by P&O, a dahabieh up the Nile, Abu Simbel, the train to Khartoum and Omdurman, a trip up the White Nile."
+  },
+  {
+   "ia": "lepchalandorsixw00dona",
+   "slug": "lepcha-land-donaldson",
+   "title": "Lepcha Land, or Six Weeks in the Sikhim Himalayas",
+   "author": "Florence Donaldson",
+   "year": 1900,
+   "place": "London",
+   "publisher": "Sampson Low, Marston and Company",
+   "images": 288,
+   "status": "queued",
+   "checked": "2026-12-11",
+   "eligibility": "Rejected 2026-11-20 only under the old rule 5 (author's dates not found) and for its many cuts; vetted again 2026-12-11 (Opus subagent). PG catalogue (whole file): nothing. Online Books Page and A Celebration of Women Writers: Google page images only. Wikisource: only encyclopaedia articles citing it. Sentence search (“Tibetans never travel without a small watch dog”): nothing. Reprints: Forgotten Books print on demand only; none by Asian Educational Services, Pilgrims, Low Price, Gyan or Mittal found. Scans in South Asia Commons and Sikkim University DSpace (page images). Not checked: Faded Page, WorldCat.",
+   "note": "University of Toronto scan, colour, 288 images, jp2. 213 pp.; 24 full-page plates (listed) and text cuts (106 illustrations in all), and a route map (not confirmed in the scan; a missing map does not fail the book): heavy crop and layout work. Fifty unnumbered leaves inside the numbered run fit plates with blank versos; check at the scan check. A six-week trek with her husband (“D.”) from Siliguri by Kalimpong and Gnatong to the Jelep La, then Gangtok, Pemayangtse and Darjeeling."
   }
  ],
  "rejected": [
@@ -4508,11 +4550,6 @@
   {
    "title": "Litton Forbes, Two Years in Fiji",
    "why": "author's dates not found; rather expository (vetting by subagents, 2026-11-20)",
-   "checked": "2026-11-20"
-  },
-  {
-   "title": "Florence Donaldson, Lepcha Land",
-   "why": "author's dates not found; 106 illustrations set in the text (vetting by subagents, 2026-11-20)",
    "checked": "2026-11-20"
   },
   {
@@ -5662,6 +5699,26 @@
    "title": "Curtin, A Journey in Southern Siberia; Bush, Reindeer, Dogs and Snow-shoes; Hawes, In the Uttermost East; Kennedy, colonial travel; Harrison, In Search of a Polar Continent; Gray, Fourteen Months in Canton; Gordon-Cumming, Wanderings in China; Vassal, On and Off Duty in Annam",
    "why": "real reprints after 1914 (Arno, Cambridge UP, Adamant, Blacksmith, others)",
    "checked": "2026-12-10"
+  },
+  {
+   "title": "Cole, Life in the Niger (1862)",
+   "why": "Cambridge Library Collection reprint 2011",
+   "checked": "2026-12-11"
+  },
+  {
+   "title": "Scott, Journal of a Residence in the Esmailla of Abd-el-Kader (1842)",
+   "why": "Toronto scan lacks introduction pp. x–xi; the only other IA copy is a Google scan without jp2",
+   "checked": "2026-12-11"
+  },
+  {
+   "title": "Maitland, Letters from Madras",
+   "why": "reprinted 2003",
+   "checked": "2026-12-11"
+  },
+  {
+   "title": "Tichborne, Rambles in Polynesia (1897)",
+   "why": "sketches and tales, not a journey",
+   "checked": "2026-12-11"
   }
  ]
 }
