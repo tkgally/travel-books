@@ -17,8 +17,11 @@
  "regions": [
   "Japan"
  ],
- "period": "",
- "summary": [],
+ "period": "two visits before 1910",
+ "summary": [
+  "Lady Lawson, a British traveller, made two long visits to Japan, the first arriving from India, and was received in Japanese homes and at private functions. She writes from her own experience and illustrates the book with fifty-nine of her own photographs.",
+  "After chapters on first impressions, Tōkyō, Japanese hospitality, an inn, country rambles, and gardens, most chapters take a subject: art, jūjutsu, sports and games, language and education, women and family life, marriages and funerals, festivals, music, the drama, animals, pearl-fishing, superstitions, the blind, earthquakes, the army and navy, the Red Cross, journalism, commerce, and Japan’s debts to China and to Britain."
+ ],
  "source": {
   "ia_identifier": "highwayshomesofj00lawsuoft",
   "contributor": "University of Toronto",
@@ -37,6 +40,42 @@
    "note": "First publication."
   }
  ],
- "divisions": [],
- "frontispiece": "p0006a-1"
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0029",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0447",
+   "kind": "index"
+  },
+  {
+   "at": "p0457",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "frontispiece": "p0006a-1",
+ "notes_on_text": [
+  "The frontispiece is missing from the scanned copy (University of Toronto, London edition) and is taken from another copy of the same printing issued in New York (Cornell University, Internet Archive cu31924023222205)."
+ ]
 }

@@ -1,0 +1,156 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0019: …bonito—Fishing-|tackle in Japan… (hyphen removed; check) — the book prints “fishing-tackle” elsewhere: keep_hyphens?
+            - hyphen join at p0054: … are the story-|tellers’ halls,… (hyphen removed; check) — the book prints “story-tellers” elsewhere: keep_hyphens?
+            - hyphen join at p0114: …surface accumu-|lation of water… (hyphen removed; check)
+            - hyphen join at p0188: …ss. All school-|girls wear the … (hyphen removed; check) — the book hyphenates other “school-” words: keep_hyphens?
+            - hyphen join at p0280: …d little black-|robed supers ca… (hyphen removed; check) — the book hyphenates other “black-” words: keep_hyphens?
+            - hyphen join at p0425: …o in the Ōkuma-|Itagaki-Coaliti… (hyphen removed; check) — the book hyphenates other “ōkuma-” words: keep_hyphens?
+            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+[look (38)] joins: page joins: missing [[cont]]
+            - p0028: no [[cont]] but the page before ends …'MA, THE SACRED ISLAND 217' and this one starts 'a wayside shrine in the i'
+            - p0480: no [[cont]] but the page before ends …'skew. Cr. 8vo, cloth. 6/-' and this one starts 'AUTONYM LIBRARY, THE. Uni'
+            - p0481: no [[cont]] but the page before ends …'ary.) Cr. 8vo, cloth. 6/-' and this one starts 'BARR (A. E.) Thyra Varric'
+            - p0483: no [[cont]] but the page before ends …'yrde. Cr. 8vo, cloth. 6/-' and this one starts 'CAMPBELL. The Problem of '
+            - p0485: no [[cont]] but the page before ends …'vo, cloth, gilt tops. 6/-' and this one starts 'CROCKETT. The Stickit Min'
+            - p0486: no [[cont]] but the page before ends …'er covers, 1/-; cloth 2/-' and this one starts 'FIRST NOVEL LIBRARY, THE.'
+            - p0487: no [[cont]] but the page before ends …'. Cr. 8vo, cloth. net 1/-' and this one starts 'Grandmother’s Advice to E'
+            - p0489: no [[cont]] but the page before ends …'ary.) Cr. 8vo, cloth. 6/-' and this one starts 'HORNIMAN. That Fast Miss '
+            - p0490: no [[cont]] but the page before ends …'er covers, 1/-; cloth 2/-' and this one starts 'KETTLE (Rosa Mackenzie), '
+            - p0492: no [[cont]] but the page before ends …'Bart. Cr. 8vo, cloth. 6/-' and this one starts 'MANN. Among the Syringas.'
+            - p0494: no [[cont]] but the page before ends …'layne. Cr. 8vo, cloth 6/-' and this one starts 'de POLEN. Clairice: The S'
+            - p0498: no [[cont]] but the page before ends …'ary.) Cr. 8vo, cloth. 6/-' and this one starts 'SMITH (John). Old Brown’s'
+            - p0499: no [[cont]] but the page before ends …'ary.) Cr. 8vo, cloth. 6/-' and this one starts 'TAYLER. The Long Vigil. B'
+            - p0505: no [[cont]] but the page before ends …' Two vols., leather. 14/-' and this one starts 'LOMBROSO. The Female Offe'
+            - p0508: no [[cont]] but the page before ends …'on Japan paper. net 315/-' and this one starts 'PENNELL The Work of Charl'
+            - p0511: no [[cont]] but the page before ends …'er covers, 1/-; cloth 2/-' and this one starts 'DAVITT. Michael Davitt: R'
+            - p0513: no [[cont]] but the page before ends …'Demy 8vo, cloth. net 15/-' and this one starts 'LINCOLN. Abraham Lincoln.'
+            - p0521: no [[cont]] but the page before ends …'ce. Demy 8vo, cloth. 16/-' and this one starts 'FITZGERALD. Lady Jean: Th'
+            - p0523: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 5/-' and this one starts 'JUSSERAND. English Wayfar'
+            - p0524: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 5/-' and this one starts 'MACKINTOSH. Scotland: Fro'
+            - p0525: no [[cont]] but the page before ends …'ated. Cr. 8vo, cloth. 1/-' and this one starts 'MORFILL. Poland. By W. R.'
+            - p0526: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 5/-' and this one starts 'RAGOZIN. Media, Babylon, '
+            - p0527: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 5/-' and this one starts 'STORY OF THE NATIONS, THE'
+            - p0529: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 5/-' and this one starts 'THOMAS. Roman Life under '
+            - p0530: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 5/-' and this one starts 'WHITTY. St. Stephen’s in '
+            - p0532: no [[cont]] but the page before ends …'Also 2 vols., cloth. 7/-' and this one starts 'COX. Mr. Balfour’s Pamphl'
+            - p0539: no [[cont]] but the page before ends …'port. Cr. 8vo, cloth. 6/-' and this one starts 'DAVIDSON. Present-Day Jap'
+            - p0540: no [[cont]] but the page before ends …'ravel Series), cloth. 5/-' and this one starts 'HARVIE-BROWN. Travels of '
+            - p0541: no [[cont]] but the page before ends …'Travel Series) cloth. 5/-' and this one starts 'LE BLOND. Mountaineering '
+            - p0543: no [[cont]] but the page before ends …'oyal 8vo, cloth. net 21/-' and this one starts 'RODWAY (James). In Guiana'
+            - p0544: no [[cont]] but the page before ends …'e cr. 8vo, cloth. net 5/-' and this one starts 'TURNBULL. Tales from Nata'
+            - p0546: no [[cont]] but the page before ends …'ooks. Vol. 7.) Cloth. 2/-' and this one starts 'BRIGHTWEN. Wild Nature Wo'
+            - p0550: no [[cont]] but the page before ends …'Crown 8vo, cloth. net 5/-' and this one starts 'LEIGH. Our School Out-of-'
+            - p0551: no [[cont]] but the page before ends …'. Cr. 8vo, cloth. net 5/-' and this one starts 'PHILPOTT. London at Schoo'
+            - p0553: no [[cont]] but the page before ends …'oth, decorated cover. 1/-' and this one starts 'PINK. Gardening for the M'
+            - p0555: no [[cont]] but the page before ends …'rey covers, cr. 12mo. 2/-' and this one starts 'FARROW. The Adventures of'
+            - p0556: no [[cont]] but the page before ends …'Large cr. 8vo, cloth. 6/-' and this one starts "UNWIN'S POPULAR SERIES FO"
+            - p0558: no [[cont]] but the page before ends …'r covers, 6d.; cloth, 1/-' and this one starts 'THE NEW IRISH LIBRARY. Ed'
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0473: page 2 after page 352 (p0456)
+            - p0501: page 39 after page 29 (p0500)
+            - p0502: page 31 after page 39 (p0501)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0182: closing ” with no opening “: 'There is also no Yes or No in the language, so that “Can do,'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (3)] contents: entries of the printed contents with no matching heading
+            - p0012: 'From Kyōto to Nara by way of the tea-plantations of Uji—Practical noti'
+            - p0014: 'Professor Kanō, the leading exponent of the art or principle of judō o'
+            - p0024: 'Method of Holding Chopsticks.\n[The lower stick is immovable, the upper'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0096: opening in plain type (no small or full capitals) ('From Kyōto to Nara by way of the tea-pla'); most chapters open in full capitals
+            - p0156: opening in plain type (no small or full capitals) ('Professor Kanō, the leading exponent of '); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (42)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0006, p0007, p0009, p0010, p0011, p0012…); à (p0025, p0036, p0053, p0072, p0101, p0181…); â (p0041)
+            - asakusa: asakusa (p0019, p0066, p0105, p0228, p0238, p0299…); asakūsa (p0027, p0239)
+            - cho: cho (p0199, p0406); chō (p0106)
+            - do: do (p0011, p0018, p0025, p0029, p0036, p0038…); dō (p0040, p0157, p0167, p0455)
+            - enoshima: enoshima (p0293); énoshima (p0013, p0027, p0096, p0107, p0292, p0297…)
+            - eugene: eugene (p0461, p0463, p0474, p0476, p0490); eugène (p0543)
+            - firdawsi: firdawsi (p0472, p0473); fírdawsi (p0472)
+            - frederic: frederic (p0460, p0461, p0474, p0477, p0486, p0503…); frédéric (p0462, p0534)
+            - ga: ga (p0106, p0283, p0400); gă (p0049)
+            - genevieve: genevieve (p0553); géneviève (p0463)
+            - giosue: giosuè (p0475); giosué (p0459)
+            - hoshi: hoshi (p0315); hōshi (p0268, p0269)
+            - ito: ito (p0133, p0543); itō (p0023, p0355, p0375, p0407, p0408, p0412…)
+            - jujutsu: jūjutsu (p0014, p0026, p0156, p0157, p0158, p0159…); jūjutşu (p0158); jūjūtsu (p0165)
+            - ko: ko (p0117, p0283, p0302, p0461, p0549); kō (p0327)
+            - kobe: kobé (p0011, p0029, p0031, p0032, p0035, p0036…); kōbé (p0062)
+            - koto: koto (p0017, p0027, p0072, p0260, p0261, p0262…); kōtō (p0262, p0313, p0314)
+            - masamune: masamune (p0147, p0148, p0452); masamuné (p0014, p0136)
+            - nesan: nèsan (p0026); nésan (p0036, p0069, p0070, p0086, p0130, p0453); nĕsan (p0283)
+            - niccolo: niccolo (p0468, p0513, p0536); niccolò (p0516)
+            - no: no (p0009, p0014, p0015, p0018, p0019, p0020…); nō (p0017, p0018, p0260, p0262, p0271, p0272…)
+            - noel: noel (p0462, p0477, p0535, p0542); noël (p0462); nöel (p0545)
+            - o: o (p0010, p0015, p0025, p0069, p0073, p0081…); ō (p0165)
+            - ohayo: ohayō (p0090); ōhayo (p0183)
+            - okuma: okuma (p0412); ōkuma (p0023, p0124, p0351, p0374, p0421, p0422…)
+            - oyama: oyama (p0064); ōyama (p0012, p0023, p0025, p0028, p0069, p0076…)
+            - ozaki: ozaki (p0259, p0453); ōzaki (p0452)
+            - pen: pen (p0024, p0295, p0378, p0466, p0468, p0469…); pên (p0139)
+            - piece: piece (p0014, p0025, p0026, p0027, p0053, p0054…); pièce (p0012, p0069, p0070)
+            - reserve: reserve (p0025, p0034, p0358, p0361, p0438); réserve (p0075)
+            - resistance: resistance (p0410); résistance (p0012, p0069, p0070)
+            - saigo: saigo (p0454); saigō (p0420, p0422, p0425, p0432)
+            - sake: sake (p0018, p0282); saké (p0012, p0069, p0071, p0081, p0149, p0217…)
+            - samisen: samisén (p0017, p0260, p0262, p0263, p0264, p0269…); samisên (p0072)
+            - shimpo: shimpo (p0377); shimpō (p0082, p0425, p0451)
+            - sho: sho (p0400); shō (p0017, p0128, p0260, p0270, p0280)
+            - tenno: tenno (p0214); tennō (p0312, p0313, p0393, p0451)
+            - to: to (p0009, p0010, p0011, p0012, p0013, p0014…); tō (p0230, p0231)
+            - tokyo: tōkyo (p0367); tōkyō (p0010, p0011, p0012, p0013, p0014, p0015…)
+            - uguisu: uguisu (p0330); úguisu (p0114)
+            … 2 more (-v)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0109: “iu” in …o minai uchi wa kekko to iu-na” (Until you have seen…
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0200: “apellation” — “appellation” is common (98; a letter dropped or transposed?)
+            - p0375: “natually” — “naturally” is common (972; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (7)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0011: “reincarnation” (the book also has it hyphenated, 2×)
+            - p0016: “hairdressing” (the book also has it hyphenated, 1×)
+            - p0029: “reincarnation” (the book also has it hyphenated, 2×)
+            - p0132: “itogiku” (the book also has it hyphenated, 1×)
+            - p0136: “maulstick” (the book also has it hyphenated, 3×)
+            - p0349: “classroom” (the book also has it hyphenated, 4×)
+            - p0367: “newsboys” (the book also has it hyphenated, 2×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0400: 'which, being translated and versified, runs as follows:—'
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0177: “stone The” in …in its turn can wrap the stone The tiger  ;  is mo…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: highways-and-homes-of-japan-lawson v1 — 2 to fix, 0 waived; to look at: hyphen-joins 7, joins 38, folios 3, quote-balance 1, contents 3, openings 2, accents 42, misprints 1, rare-forms 2, closed-compounds 7, after-block 1, missing-stop 1 — tools@3f919cae6 2026-12-11

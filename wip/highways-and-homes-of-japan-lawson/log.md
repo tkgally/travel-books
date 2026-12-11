@@ -4,7 +4,7 @@ IA: highwayshomesofj00lawsuoft (University of Toronto; London, T. Fisher Unwin, 
 Eligibility: vetted 2026-12-10 (Opus subagent; queue row); re-checked 2026-12-11 (Opus subagent): rules 1–4 met; scans compared (the Cornell copy lacks pp. 64, 250–251 and a plate).
 
 ## Status
-Stage (a) done: scan checked, Drive cache complete (47 parts, the last holding p0006a). Draft running (Opus, leaves 5–560 with p0006a), 2026-12-11.
+Stage (c): pages, structure, crops, metadata done; spot-read (two Opus subagents) running; re-transcription check read (compare after the spot-read); then rendered look, preflight, publish (2026-12-11).
 
 ## Page map
 Printed page = leaf − N, N rising by 2 at each plate and its blank verso (N = 4 at p. 25, 104 from p. 341). No p0565 in IA's zip (back-cover area). p0001 front cover (title readable: “Highways and Homes of Japan / By Lady Lawson”, a girl with a parasol) · p0002–p0004 endpapers · p0005 half-title · p0006 advertisement “Some Books on Japan” · p0006a frontispiece “Old Ceremonial Court Dress” (from cu31924023222205 n7) · p0007 title page · p0008 verso · p0009–p0010 preface (pp. 5–6; a cut of the Red Cross medal on p. 6) · p0011–p0024 contents (pp. 7–20, long synopses; a cut, a hand with chopsticks, p. 20) · p0025–p0028 list of illustrations (pp. 21–24).
@@ -15,10 +15,16 @@ Cover picture: the front cover (p0001).
 Scan check: all sheets, every folio followed by OCR and strips, 14 leaves at full size (Opus subagent, 2026-12-11): PASS (the frontispiece supplied).
 
 ## Decisions
+- Divisions: the advertisement leaf p0006 and the half-title stand before the title page (left out); frontispiece p0006a (`frontispiece`), title page p0007, preface p0009, contents p0011 (with synopses), list of illustrations p0025, the book's title above Chapter I (p0029, kind front), chapters I–XXX (title and synopsis as two `[[subtitle]]` lines; the contents show the titles), index p0447, advertisements p0457 (Unwin's catalogue: its own headings demoted to `##`/`###` under one `#` heading made from its title lines, so it is one left-out division). Folio of p0501 (advertisements) set to 30.
+- Crops (Opus subagent): 63 pictures (nine plate leaves with two photographs) and the cover (colour); sideways plates turned upright; pictures that run to the gutter edge of the scan (p0041, p0077, p0091, p0111, p0115, p0121, p0137, p0169, p0209, p0359) shown as scanned.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-11 | opus | 557 | 42.73 | no errors, no refusals |
+| corrections | 2026-12-11 | sonnet | 557 | 19.93 | 63 changes |
+| judge | 2026-12-11 | opus | 17 spots | 0.70 | draft 11, verifier 6 (accents mostly: to the spot-read) |
+| re-transcription check (read) | 2026-12-11 | opus | 24 pages | 2.94 | |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
