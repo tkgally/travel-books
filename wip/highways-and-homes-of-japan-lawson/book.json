@@ -21,7 +21,14 @@
  "summary": [],
  "source": {
   "ia_identifier": "highwayshomesofj00lawsuoft",
-  "contributor": "University of Toronto"
+  "contributor": "University of Toronto",
+  "extra_leaves": {
+   "p0006a": {
+    "ia_identifier": "cu31924023222205",
+    "n": 7,
+    "what": "the frontispiece “Old Ceremonial Court Dress”, missing from the Toronto copy, from the Cornell copy of the New York issue (the same typesetting)"
+   }
+  }
  },
  "history": [
   {
@@ -30,5 +37,6 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [],
+ "frontispiece": "p0006a-1"
 }
