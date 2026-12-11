@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "japs-at-home-sladen",
+ "bookdir": "wip/japs-at-home-sladen",
+ "version": 1,
+ "seed": "japs-at-home-sladen v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 123675,
+ "strata": {
+  "book": {
+   "words": 123675,
+   "pages": 346,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0017",
+   "words": 155,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0018",
+   "words": 113,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0026",
+   "words": 422,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0031",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0083",
+   "words": 420,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0111",
+   "words": 459,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0115",
+   "words": 408,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0129",
+   "words": 240,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0133",
+   "words": 426,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0154",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0176",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0194",
+   "words": 455,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0208",
+   "words": 443,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0216",
+   "words": 456,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0247",
+   "words": 421,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0268",
+   "words": 428,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0302",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0322",
+   "words": 444,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0323",
+   "words": 447,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0333",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0334",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0340",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0350",
+   "words": 418,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japs-at-home-sladen",
+   "leaf": "p0368",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

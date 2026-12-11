@@ -37,4 +37,6 @@ Criteria, sources to search and how to choose: `notes/selection.md`. Read it fir
    report files (the harness refuses): ask for the report as their reply. Five agents at once got the
    Wikisource API rate-limited for all of them; three at a time, and tell each to fetch `pg_catalog.csv`
    whole (about 21 MB) before trusting a "no match".
+   Check every returned candidate against `data/queue.json` (books and `rejected`) yourself before queuing: on 2026-12-11 three of
+   six returned were already published or rejected though each agent had the list.
 7. `python3 tools/ledger.py check` (also in the tests) before committing.

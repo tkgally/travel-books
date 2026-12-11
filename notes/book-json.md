@@ -38,7 +38,7 @@
  "toc": {"subtitles": "all"},           contents entries with every chapter summary in full (default: only those of 80 characters or fewer)
  "toc_entries": [{"at": "p0043", "starts": "15th.—", "title": "15–30 June: London; Oxford and Windsor"}],
                                         entries inside a division: the block starting on page `at` whose plain text
-                                        starts with `starts`; "editor": false for a title taken from the printed contents
+                                        starts with `starts`; "editor": false for a title taken from the printed contents that is also printed as a heading in the text (the page shows no title of its own then: a title printed only in the contents keeps the default, *A Visit to My Father-Land*, 2026-12-11)
  "frontispiece": "p0010-1",               image moved from the front matter (before the title page) to the title page,
                                         after the text of its first leaf (or to the first reading division after it); a list for a work in several volumes, one per volume
  "stream_kind": "appendix",            the kind of the first division made from `[[stream]]` lines (page-markup.md)

@@ -16,10 +16,15 @@
  "collection": "jatsi",
  "regions": [
   "Japan",
-  "China"
+  "China",
+  "Hong Kong",
+  "Macau"
  ],
  "period": "1889–1890",
- "summary": [],
+ "summary": [
+  "Douglas Sladen, an English writer who had lived for some years in Australia, spent about seven months in Japan in 1889–90, and these chapters, most of them dated, describe what he saw: street life in Yokohama, the temples of Shiba, dancing girls at the Maple Club, the New Year festival, firemen and wrestlers, curio shops, a funeral, the theatre of Danjuro, the opening of the exhibition at Tokyo, the naval review at Kobe, and Kyoto and the rapids with the Duke of Connaught. Other chapters are on Japanese women, Japanese novels, the English of signs and notices, and publishing a book in Japan.",
+  "This fifth edition adds seven chapters, “Bits of China,” on Shanghai, Hong Kong, Canton, and Macao, illustrated by a Japanese artist. Most of the hundred illustrations in the Japanese chapters are Japanese drawings."
+ ],
  "source": {
   "ia_identifier": "japsathome00sladrich",
   "contributor": "University of California Libraries"
@@ -31,5 +36,38 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface",
+   "title": "Note on the Cover"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "part"
+  },
+  {
+   "at": "p0295",
+   "kind": "part"
+  }
+ ],
+ "frontispiece": "p0010-1"
 }
