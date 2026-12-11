@@ -1,0 +1,153 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0094: … vegetation oc-|casionally to r… (hyphen removed; check)
+            - hyphen join at p0184: …[fnref *]] Sup-|ing this to be … (hyphen removed; check)
+            - hyphen join at p0212: …arther we pene-|trated into thi… (hyphen removed; check)
+            - hyphen join at p0227: …th him was con-|sequently of a … (hyphen removed; check)
+            - hyphen join at p0228: …knives and lan-|cets till the b… (hyphen removed; check)
+            - (and 24 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0218: page 606 after page 205 (p0217)
+            - p0219: page 207 after page 606 (p0218)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (5)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0083: closing ” with no opening “: 'Such is regeneration, needful not only to the open opposer o'
+            - p0089: closing ” with no opening “: 'This is by no means a solitary instance of the persecuting s'
+            - p0096: closing ” with no opening “: 'After riding about four hours, we came in sight of the Lake '
+            - p0111: closing ” with no opening “: '“The town of Nazareth lies upon the western side of a narrow'
+            - p0224: closing ” with no opening “: 'Here was the true Epiphany—the manifestation to the Gentiles'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (81)] contents: entries of the printed contents with no matching heading
+            - p0011: 'American Missionaries 219'
+            - p0011: 'Anna, Saint 14'
+            - p0011: 'Athens 31'
+            - p0011: 'Avignon—Pope’s Palace 7'
+            - p0011: 'Baalbec 67'
+            - p0011: 'Bethany 169'
+            - p0011: 'Bethlehem 194'
+            - p0011: 'Bethsaida 86'
+            - p0011: 'Beyrout 65'
+            - p0011: 'Brook Kedron 198'
+            - p0011: 'Capernaum 86'
+            - p0011: 'Concluding Reflections 229'
+            - p0011: 'Consecration of a Church 57'
+            - p0011: 'Constantinople 52'
+            - p0011: 'Conversation with a Jew 25'
+            - p0011: 'Cornelius 211'
+            - p0011: 'Damascus 69'
+            - p0011: 'Dead Sea 203'
+            - p0011: 'Druze Prince 224'
+            - p0011: 'Education in Syria 218, 225'
+            - p0011: 'Empress Helena 170'
+            - p0011: 'Fig Orchard 108'
+            - p0011: 'Fountain of Elisha 208'
+            - p0011: 'Garden of Gethsemane 163'
+            - p0011: 'Greek and Romish Churches 173'
+            - p0011: 'Greek Church Schools 220'
+            - p0011: 'Isle of Patmos 60'
+            - p0011: 'Introductory Remarks 1'
+            - p0011: 'Jacob’s Well 122'
+            - p0011: 'Jericho 207'
+            - p0011: 'Jerusalem 139'
+            - p0011: 'Jew’s Place of Wailing 159'
+            - p0011: 'Jews, The 235'
+            - p0011: '—— at Rome 11'
+            - p0011: 'Jewish Ladies 75'
+            - p0011: 'John the Baptist 201'
+            - p0011: 'Joseph’s Tomb 131'
+            - p0011: 'Lake of Tiberias 84'
+            - p0011: 'Lubban 132'
+            - p0012: 'Lebanon 65'
+            … 41 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0103: “aud” in …dressed in a white robe, aud having a white beard, an…
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0033: “feras” — “fears” is common (267; a letter dropped or transposed?)
+            - p0033: “pius” — “pins” is common (149)
+            - p0095: “agreeble” — “agreeable” is common (877; a letter dropped or transposed?)
+            - p0103: “aud” — “and” is common (568613)
+            - p0171: “gound” — “ground” is common (6989; a letter dropped or transposed?)
+            - p0183: “omited” — “omitted” is common (183; a letter dropped or transposed?)
+            - p0233: “oportunity” — “opportunity” is common (1758; a letter dropped or transposed?)
+            - p0248: “stongest” — “strongest” is common (222; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ns, Smyrna, and Constantinople, and then by Rhodes and Cyprus to Beyrout, B…
+            - book.json summary: …s, and the Protestant missions, with much reflection on Scripture and prophecy. A section …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0108: “the the” in …iberias to conduct us to the the top of it.…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[       ok] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[look (39)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0009: “believe He” in …ify against that which I believe He sees to be evi…
+            - p0024: “though He” in …eated declaration, that, though He punishes the Jews…
+            - p0029: “enjoy His” in …nd and body, in order to enjoy His presence, promised…
+            - p0037: “before His” in …n taught to believe that before His coming, the Jews…
+            - p0037: “believe He” in …old him, that to me, who believe He has already c…
+            - p0080: “when He” in …th said that in the days when He will “Rejoice…
+            - p0083: “becomes His” in …secutor of Jesus at once becomes His docile follower—…
+            - p0100: “whence He” in …light of truth, and from whence He sent forth His…
+            - p0100: “forth His” in …and from whence He sent forth His disciples into all…
+            - p0105: “whereof He” in …He walked, and the waves whereof He rebuked and still…
+            - p0113: “years He” in …Jesus during the thirty years He lived previous…
+            - p0113: “time He” in …His life given from the time He was twelve ye…
+            - p0114: “but He” in …ement in the wilderness; but He whom it behove…
+            - p0114: “did His” in …ainly told. “For neither did His brethren believe i…
+            - p0115: “during His” in …the sufferings of Jesus during His years of privac…
+            - p0115: “spent His” in …lished circle that Jesus spent His life on earth;…
+            - p0116: “still His” in …e meanest among them was still His brother, possesse…
+            - p0116: “them His” in …nity; He poured forth on them His social sympathy,…
+            - p0116: “loved His” in …his unkind treatment; He loved His neighbours too well…
+            - p0116: “uttered His” in …with silent contempt. He uttered His complaints to the on…
+            - p0119: “when He” in …d out of His mouth.” But when He came to rebuke…
+            - p0120: “both He” in …46—50, and xiii. 1, that both He and His famil…
+            - p0120: “perhaps He” in …jects I now beheld, that perhaps He had walked in…
+            - p0127: “forth His” in …iles. When our Lord sent forth His twelve apostles,…
+            - p0138: “unless He” in …tween Judea and Galilee, unless He had taken a v…
+            - p0139: “perceived He” in …that ever she did,” she perceived He was a prophet…
+            - p0140: “all His” in …ws. But how important to all His true disciples…
+            - p0150: “abhorred His” in …se prophet. The Lord has abhorred His sanctuary; He has g…
+            - p0168: “tell His” in …g are there also? Did He tell His disciples to believ…
+            - p0174: “after He” in …ed the blind man to wash after He had anointed…
+            - p0178: “lay His” in …of man had not where to lay His head.…
+            - p0179: “out His” in …same spot, pouring out His soul in agony…
+            - p0179: “though He” in …utterances of Him who, “though He knew no sin,”…
+            - p0179: “when He” in …sat with his disciples, when He delivered to them t…
+            - p0199: “put His” in …eth, and hath chosen, to put His name there, le…
+            - p0206: “world He” in …d of glory came into the world He had made, a h…
+            - p0262: “if He” in …convert the whole world, if He pleased, without…
+            - p0262: “had He” in …can deny that He might, had He so pleased,…
+            - p0262: “but He” in …by an ignorant peasant; but He chose to do it…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: visit-to-my-father-land-herschell v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, folios 2, quote-balance 5, contents 81, misprints 1, rare-forms 8, serial-commas 2, doubled-words 1, missing-stop 39 — tools@5e6cf82d6 2026-12-11

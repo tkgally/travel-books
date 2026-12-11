@@ -16,10 +16,18 @@
  "regions": [
   "Palestine",
   "Syria",
-  "Lebanon"
+  "Lebanon",
+  "Turkey",
+  "Greece",
+  "Italy",
+  "France",
+  "Egypt"
  ],
  "period": "1843",
- "summary": [],
+ "summary": [
+  "Ridley H. Herschell, a Jew from Poland who had become a Christian minister in London, travelled to Palestine in the spring of 1843 with a friend he calls “M.” They went through France and Italy to Corfu, Athens, Smyrna, and Constantinople, and then by Rhodes and Cyprus to Beyrout, Baalbec, Damascus, Tiberias, Nazareth, Samaria, and Jerusalem, returning by Bethlehem, Mar Saba, the Dead Sea, Jericho, Jaffa, Lebanon, and Egypt.",
+  "He describes the Jewish communities he met, the holy places, the churches, and the Protestant missions, with much reflection on Scripture and prophecy. A section headed “The Jews” gives his conversations with an unlearned Jew, a Talmudic rabbi, and a freethinker. The book ends with an appendix on the doctrines of the Greek Church by another writer, signed “C.”"
+ ],
  "source": {
   "ia_identifier": "visittomyfatherl00hersiala",
   "contributor": "University of California Libraries"
@@ -31,5 +39,130 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0275",
+   "kind": "appendix"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0013",
+   "starts": "There are already",
+   "title": "Introductory Remarks; Paris, Lyons, Nice, and Genoa"
+  },
+  {
+   "at": "p0022",
+   "starts": "On the 18th of March I arrived in Rome",
+   "title": "Rome and Loretto"
+  },
+  {
+   "at": "p0040",
+   "starts": "On April 4th we cast anchor",
+   "title": "Corfu, Athens, and Smyrna"
+  },
+  {
+   "at": "p0048",
+   "starts": "Finding that the steamer",
+   "title": "To Constantinople with Mar Yohannan"
+  },
+  {
+   "at": "p0064",
+   "starts": "We arrived at Constantinople",
+   "title": "Constantinople, Patmos, and Rhodes"
+  },
+  {
+   "at": "p0076",
+   "starts": "On the morning of the 28th we landed at Beyrout",
+   "title": "Beyrout, Baalbec, and Damascus"
+  },
+  {
+   "at": "p0092",
+   "starts": "We left Damascus on the morning",
+   "title": "From Damascus to Tiberias"
+  },
+  {
+   "at": "p0108",
+   "starts": "On the morning of Saturday, May 13",
+   "title": "Mount Tabor and Nazareth"
+  },
+  {
+   "at": "p0121",
+   "starts": "We left Nazareth on the morning",
+   "title": "Samaria and Shechem"
+  },
+  {
+   "at": "p0134",
+   "starts": "We only remained a few hours at Nabloos",
+   "title": "Jacob’s Well and the Road to Jerusalem"
+  },
+  {
+   "at": "p0150",
+   "starts": "At length the long-expected moment",
+   "title": "Arrival at Jerusalem: Mount Zion and Mount Moriah"
+  },
+  {
+   "at": "p0160",
+   "starts": "The temple of Solomon, with its courts",
+   "title": "The Temple Mount and the Jews’ Place of Wailing"
+  },
+  {
+   "at": "p0172",
+   "starts": "We went from this spot",
+   "title": "Siloam, Gethsemane, the Mount of Olives, and Bethany"
+  },
+  {
+   "at": "p0185",
+   "starts": "It is painful to the child of God",
+   "title": "The Churches and the Holy Sepulchre"
+  },
+  {
+   "at": "p0197",
+   "starts": "I cannot suppose that the Archbishop",
+   "title": "The Mission at Jerusalem"
+  },
+  {
+   "at": "p0204",
+   "starts": "On Monday, May 21st",
+   "title": "Bethlehem, Mar Saba, the Dead Sea, and Jericho"
+  },
+  {
+   "at": "p0221",
+   "starts": "On Tuesday, the 30th of May",
+   "title": "Jaffa and Mount Carmel"
+  },
+  {
+   "at": "p0229",
+   "starts": "After leaving Carmel",
+   "title": "Beyrout, Lebanon, and Egypt"
+  },
+  {
+   "at": "p0240",
+   "starts": "And now, having been permitted",
+   "title": "Concluding Reflections",
+   "editor": false
+  }
+ ],
+ "notes_on_text": [
+  "The book has no chapters. The contents of this edition divide the narrative into sections by the places visited; the titles are the editor’s, except “Concluding Reflections,” which is the book’s own. The printed contents, an alphabetical list of subjects with page numbers, is in the JSON.",
+  "Two letters on page 48 are hidden by a smudge in the scanned copy (“sayi[ng]”) and are supplied from the context."
+ ]
 }

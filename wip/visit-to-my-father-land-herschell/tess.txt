@@ -1,0 +1,63 @@
+# tess_compare: 280 pages; 46 word items; 13 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0005: pitch 48 against the book's 57 (0.84): small type typed as body text?
+p0011: pitch 27 against the book's 57 (0.47): small type typed as body text?
+p0012: pitch 27 against the book's 57 (0.47): small type typed as body text?
+p0276: pitch 45 against the book's 57 (0.79): small type typed as body text?
+p0277: pitch 46 against the book's 57 (0.81): small type typed as body text?
+p0278: pitch 45 against the book's 57 (0.79): small type typed as body text?
+p0279: pitch 45 against the book's 57 (0.79): small type typed as body text?
+p0280: pitch 45 against the book's 57 (0.79): small type typed as body text?
+p0281: pitch 46 against the book's 57 (0.81): small type typed as body text?
+p0282: pitch 45 against the book's 57 (0.79): small type typed as body text?
+p0283: pitch 46 against the book's 57 (0.81): small type typed as body text?
+p0284: pitch 46 against the book's 57 (0.81): small type typed as body text?
+p0285: pitch 46 against the book's 57 (0.81): small type typed as body text?
+## Words
+p0005: print?   file “Fifth”, tesseract “Fitth”
+p0007: print?   file “Beloved”, tesseract “Bevovep”
+p0007: print?   file “Friend”, tesseract “Frienp,”
+p0016: print?   file “circumstances”, tesseract “cireumstances”
+p0025: print?   file “ignorant”, tesseract “gnorant?”
+p0035: print?   file “building”, tesseract “buiiding”
+p0044: print?   file “interest”, tesseract “imterest”
+p0045: print?   file “veil”, tesseract “¥eil,”
+p0046: print?   file “called”, tesseract “ealled”
+p0051: print?   file “account”, tesseract “aecount,”
+p0052: print?   file “for”, tesseract “ror”
+p0058: print?   file “church”, tesseract “chureh”
+p0058: print?   file “himself”, tesseract “jhimself”
+p0067: print?   file “much”, tesseract “muclr”
+p0074: print?   file “believing”, tesseract “belicving”
+p0075: print?   file “courteously”, tesseract “courtecusly”
+p0082: print?   file “sees”, tesseract “secs,”
+p0082: print?   file “being”, tesseract “beimg”
+p0084: print?   file “heaven”, tesseract “heayen,”’”
+p0091: print?   file “churches”, tesseract “churehes,”
+p0093: print?   file “very”, tesseract “yery”
+p0093: print?   file “that”, tesseract “tliat”
+p0102: print?   file “except”, tesseract “exeept”
+p0118: print?   file “East”, tesseract “Kast.”
+p0121: print?   file “water”, tesseract “wate:”
+p0123: print?   file “sees”, tesseract “sces”
+p0123: print?   file “villager”, tesseract “villageT”
+p0125: print?   file “hours”, tesseract “hourst”
+p0136: print?   file “household”, tesseract “houschold”
+p0144: print?   file “soon”, tesseract “scon”
+p0144: print?   file “feeble”, tesseract “fecble”
+p0144: print?   file “Nazareth”, tesseract “Nazzrcth,”
+p0146: print?   file “rarely”, tesseract “rarcly”
+p0165: print?   file “thereof”, tesseract “thereo¢”
+p0167: print?   file “recorded”, tesseract “recofded”
+p0169: print?   file “services”, tesseract “serviees”
+p0177: print?   file “little”, tesseract “litle”
+p0180: print?   file “linger”, tesseract “Enger”
+p0189: print?   file “feet”, tesseract “fect”
+p0193: print?   file “make”, tesseract “miake”
+p0197: print?   file “seek”, tesseract “seck”
+p0204: print?   file “morality”, tesseract “rality”
+p0276: print?   file “imbued”, tesseract “jmbued”
+p0282: print?   file “life”, tesseract “lite”
+p0283: print?   file “from”, tesseract “trom”
+p0284: print?   file “people”, tesseract “pedple”

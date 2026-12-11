@@ -1,0 +1,8 @@
+Two differences: "shipmate's" and "Secretary's".
+
+{"find": "My old shipmate’s (Sir", "replace": "My old shipmate’s (Sir"}
+{"find": "“The Private Secretary’s” immortal", "replace": "“The Private Secretary’s” immortal"}
+
+Both finds equal their replaces, so they are no-ops. The page matches the draft, so the correct reply is:
+
+NONE
