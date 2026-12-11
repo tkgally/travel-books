@@ -4,7 +4,7 @@ IA: japsathome00sladrich (University of California Libraries, IA Richmond, 500 p
 Eligibility: vetted 2026-12-10 (Opus subagent; queue row); re-checked 2026-12-11 (Opus subagent): the Collins Clear-Type Press reissue is undated (probably about 1908–10; a later printing not ruled out). JATSI: only a good scan required. Sladen died 1947.
 
 ## Status
-Stage (a) done: scan checked, Drive cache complete (39 parts). Draft running (Opus, `--halves`, leaves 7–372), 2026-12-11.
+Stage (c): preflight (all but the audit record) settled, re-transcription check done; rendered look running; then publish (2026-12-11).
 
 ## Page map
 Printed page = leaf − 18 throughout (p0019 = p. 1 … p0372 = p. 354). No p0379 in IA's zip (colour target area). p0001 front board (plain library binding, no title) · p0002 bookplate · p0003–p0004 endpapers · p0005 IA card · p0006 blank · p0007 half-title · p0008 “By the same author” · p0009 blank · p0010 frontispiece (portrait with signature) · p0011 title page (i) · p0012 verso · p0013 dedication to the Duke of Connaught (iii) · p0014 note on the cover design (iv) · p0015–p0016 preface (v–vi) · p0017–p0018 contents (vii–viii).
@@ -15,10 +15,20 @@ Cover picture: the title page (p0011): the board is a plain library binding.
 Scan check: all sheets, every folio p0019–p0372 read from strips, ten leaves at full size (Opus subagent, 2026-12-11): PASS. The session looked at sheet 2 and p0075.
 
 ## Decisions
+- Draft and corrections with `--halves` (dense small type, about 50 lines a page).
+- Divisions: title page p0011 (frontispiece p0010 moved to it), dedication p0013, the note on the cover p0014 (kind preface, “Note on the Cover”), preface p0015, contents p0017 (one line per chapter as printed); part “The Japs at Home” p0019 (its `#` head title above Chapter I), chapters I–XXXII; part “Bits of China” from its half-title p0295 (`#`), its Note p0296 as the part's text (“N<sc>ote</sc>” centred), the head title repeated above Chapter I (p0297) as a centred line; chapters I–VII. Half-title and “By the same author” (p0007–p0008) stand before the title page and are left out.
+- The judge took the verifier's picture placements (mid-paragraph, where printed); `move_pictures.py` moved 54 after their paragraphs; two pictures came out doubled (p0189, p0357: removed, the caption checked on the scan). p0297/p0298: a picture at the page foot inside a paragraph, `[[cont]]` added at p0298; folio “230” for 280 (p0298) and the folios of p0194 (176) and p0196 (178) set to the true numbers.
+- Spot-read (two Opus subagents: special pages; preflight and tesseract lists): about 38 edits — printer's errors marked (Jafanese in the subtitle of Ch. XIV, Japanése, withcut, forty-twc, wocden, tco, whcm, bambo, iu, carried if off, to to, the the, and and, THR in a caption), small capitals as printed, `[[cont]]` after verse, a sign and a caption, a shop sign set as centred lines, letters in body type made plain paragraphs, stray accents taken out (Yokosukà, Mïyanoshita). Worn letters (o printed like c on p0219) typed as the letter set (`lessons.md` broken type). The quoted English of signs and notices (Proffession, Japanase, receeved …) kept letter for letter. `keep_hyphens` for six compounds over page joins. “Her Glee.” (a poem's title inside a quotation, p0260) a centred line, not a heading.
+- Crops (Opus subagent): 80 pictures and the cover (title page; the board is a plain library binding); p0321 turned upright; captions checked word for word. A few drawings run off the scanned leaf (p0010 signature, p0176, p0233, p0319, p0062, p0262).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-11 | opus (--halves) | 366 | 37.80 | no errors, no refusals |
+| corrections | 2026-12-11 | sonnet (--halves) | 366 | 17.14 | 83 changes |
+| judge | 2026-12-11 | opus | 67 spots | 1.78 | draft 13, verifier 51, neither 1, 2 pictures kept |
+| re-transcription check | 2026-12-11 | opus | 24 pages | 2.65 | 30 differences: 23 errors (22 the contents' line layout, 1 a dash), fixed |
+| check, 20 more pages | 2026-12-11 | opus | 20 pages, 7,205 words | 2.21 | 9 differences, 0 errors |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
