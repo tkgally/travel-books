@@ -2531,6 +2531,16 @@ class NoteParagraphs(unittest.TestCase):
         self.assertTrue(any("[[fn para]] with no earlier note" in x for x in w))
 
 
+class CorrectionOrder(unittest.TestCase):
+    """The book page lists printer's errors in page order: a correction in a footnote on an early page comes before
+    one in the text of a later page of the same division (*A Visit to My Father-Land*, 2026-12-11). Invented text."""
+
+    def test_page_order(self):
+        book, w = comp(["[[page 1]]\n# ONE\n\nA[[fnref *]] b.\n\n[[fn *]] Has lately [[corr be|been]] made.",
+                        "[[page 2]]\nThe [[corr gound|ground]] was dry."])
+        self.assertEqual([c["corrected"] for c in book["corrections"]], ["been", "ground"])
+
+
 class CaptionLines(unittest.TestCase):
     """A caption printed in more than one line (a title and a line of small type under it, *Going Down from Jerusalem*
     p. 156; a name printed under a photograph above the plate title, *Persia: The Awakening East*, review after 210

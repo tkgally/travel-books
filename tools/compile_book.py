@@ -634,6 +634,10 @@ def _compile_pages(cfg, pages, images=None):
     for d in divs:
         for b in d["blocks"] + d["notes"]:
             collect(b, b["leaf"], d["id"])
+    # in page order: a division's notes are collected after its text, so a correction in a note came after the
+    # corrections of the division's later pages (*A Visit to My Father-Land*, 2026-12-11; test CorrectionOrder)
+    order = {p["leaf"]: i for i, p in enumerate(page_list)}
+    corrections.sort(key=lambda c: order.get(c["leaf"], len(order)))
     meta_keys = ("title", "subtitle", "short_title", "authors", "author_note", "publisher", "place", "year", "edition_statement",
                  "volumes", "language", "regions", "period", "subjects", "collection", "summary", "source", "notes_on_text",
                  "omitted_from_reading", "history", "body_start")
