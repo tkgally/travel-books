@@ -17,6 +17,7 @@ Scan check: all sheets, every folio p0013–p0239 read from strips, thirteen lea
 - Divisions: title page p0005 (split into its printed lines), dedication p0007, preface p0009, the book's title above Chapter I (p0013, kind front, left out), chapters I–XII, advertisements p0239 (`# “Allan” Royal Mail Line.`; the ship engraving cropped). No printed contents: the editions' contents are the chapter titles.
 - Folios misread at chapter openings (p0090, p0150) and p0044 set to the true numbers (leaf − 12).
 - Small capitals typed in lower case where the whole catchword is in small capitals (as in earlier books: “crown buildings, 188, fleet street.”), so names in catchwords are in lower case inside `<sc>`; the judge kept the draft's lower case in 35 spots.
+- Spot-read (Opus subagent): 29 edits — printer's errors marked (Witb, aud, continous, indiscrimate, evenng, mostl yyoung, infict, interpersed, seale, disgracful, Delawar, JURUSALEM, three doubled words), a misread “tbe”, a comma read as a stop (p0009), small capitals as printed in several catchwords and openings, “via” in italic lower case in Ch. XI's title, a Cyrillic о in “cauboug” replaced, the publisher's line at the head of p0240. Left as printed: dialect (purty, croning), two quotations not closed in print (p0102, p0108–p0109); `keep_hyphens` p0235 (spread-eagleism).
 - Catchwords (assumed; easily changed in a later version): typed inline as words of their sentence, in small capitals (`<sc>irish emigration</sc>`), no line break; the draft and corrections prompts were given a note saying so (the standard prompts plus a paragraph, in the scratch directory). The editions therefore do not show them centred; `notes_on_text` says so. A centred line that a sentence runs on after is not yet supported (`workflow.md` §"Not yet solved").
 
 ## Runs
@@ -25,7 +26,7 @@ Scan check: all sheets, every folio p0013–p0239 read from strips, thirteen lea
 | draft | 2026-12-11 | opus | 238 | 18.03 | no errors, no refusals; catchwords inline as asked |
 | corrections | 2026-12-11 | sonnet | 238 | 8.66 | 46 changes, most capitals inside the catchwords |
 | judge | 2026-12-11 | opus | 39 spots | 1.01 | draft 36, verifier 1, neither 1; one line dropped by the verifier on p0241 restored by hand |
-| re-transcription check (read) | 2026-12-11 | opus | 24 pages | 2.70 | |
+| re-transcription check | 2026-12-11 | opus | 24 pages | 2.70 | 103 differences (95 the catchwords set as separate lines by the re-reading), 1 error (sea-board at a line end; the book prints seaboard), fixed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

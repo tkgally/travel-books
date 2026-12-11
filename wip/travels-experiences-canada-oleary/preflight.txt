@@ -12,21 +12,15 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0010: … I make no pre-|tensions to gra… (hyphen removed; check)
             - hyphen join at p0045: …cience and geo-|graphy to Jesui… (hyphen removed; check)
             - hyphen join at p0122: …place was Nota-|wa-saga, but th… (hyphen removed; check)
             - hyphen join at p0216: …ot hear of epi-|demics or preva… (hyphen removed; check)
-            - hyphen join at p0235: …s, and “spread-|eagleism” befor… (hyphen removed; check)
             - (and 7 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (4)] folios: printed page numbers that break the sequence
-            - p0044: page 22 after page 31 (p0043)
-            - p0045: page 33 after page 22 (p0044)
-            - p0090: page 73 after page 77 (p0089)
-            - p0150: page 133 after page 137 (p0149)
+[       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0090: 2 quotations left open: 'Having spent a week in the capital, and in that time seen so'
@@ -37,30 +31,18 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0013: opening in plain type (no small or full capitals) ('To get information upon any matters requ'); most chapters open in small capitals
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - melee: melee (p0123); melée (p0160)
-[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0016: “Witb” in …es him above the brute.” Witb a state of things like t…
-            - p0016: “tbe” in …; the newspapers took up tbe subject and discussed it…
-            - p0235: “aud” in …em avoid the drink shop, aud the dancing saloon, as t…
-[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0016: “tbe” — “the” is common (1126782)
-            - p0021: “continous” — “continuous” is common (406; a letter dropped or transposed?)
-            - p0024: “evenng” — “evening” is common (5308; a letter dropped or transposed?)
-            - p0024: “mostl” — “mostly” is common (1054; a letter dropped or transposed?)
-            - p0102: “infict” — “inflict” is common (69; a letter dropped or transposed?)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0123: “hosemen” — “horsemen” is common (207; a letter dropped or transposed?)
             - p0132: “maine” — “marine” is common (196; a letter dropped or transposed?)
             - p0159: “croning” — “crowning” is common (129; a letter dropped or transposed?)
             - p0188: “purty” — “purity” is common (220; a letter dropped or transposed?)
-            - p0192: “interpersed” — “interspersed” is common (186; a letter dropped or transposed?)
-            - p0202: “seale” — “scale” is common (696)
             - p0232: “bumming” — “humming” is common (164)
-            - p0235: “aud” — “and” is common (575689)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Peter O’Leary, an Irish-born mason and paviour living in Lo…
@@ -70,12 +52,9 @@
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0076: “Baden Baden” in …at the gaming tables of Baden Baden, and wou…
-            - p0128: “to to” in …by his savage etiquette to to make his wi…
-            - p0167: “in in” in …tay of one hundred years in in Russia. Mod…
             - p0221: “Sing Sing” in …. After passing by Troy, Sing Sing, and Poug…
-            - p0223: “and and” in …sands arrive at New York and and are unable…
             - p0234: “Sing Sing” in …s, in Chatham, Dartmoor, Sing Sing, or any o…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
@@ -93,4 +72,4 @@
             - p0177: “raising His” in …superior intelligence in raising His poor weaker ch…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: travels-experiences-canada-oleary v1 — 1 to fix, 0 waived; to look at: hyphen-joins 6, folios 4, quote-balance 1, openings 1, accents 1, misprints 3, rare-forms 13, serial-commas 4, doubled-words 6, closed-compounds 7, missing-stop 2 — tools@1a562828d 2026-12-11
+preflight PASS: travels-experiences-canada-oleary v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 1, accents 1, rare-forms 5, serial-commas 4, doubled-words 3, closed-compounds 7, missing-stop 2 — tools@b74125242 2026-12-11
