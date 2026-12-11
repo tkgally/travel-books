@@ -34,6 +34,7 @@ Drafted: p0008–p0347 with p0091a, p0091b, p0206a.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-11 | preflight PASS — 0 to fix, 0 waived — tools@13cedf8ca 2026-12-10 | re-transcription 0 errors / 24 pages / 4,643 words (1 difference, ambiguous) | spot-read and closed-compounds (Opus subagents): 13 edits; plate crops (Opus subagent, 47 pictures); rendered look: the two run-together captions only |
+| 2 | 2026-12-11 | preflight PASS — 0 to fix, 0 waived — tools@9e4449b3f 2026-12-11 | copied from v1 (text unchanged except listed fixes) | the two-line captions of p0145 and p0219 set as two `[[caption]]` lines (markup added at the review after 210 books); rendered look of the caption; rare-forms “delighte” (p0218) is a quoted archaism, kept |
 
 ## Known issues
-- p0145, p0219: a small label under the photograph and the plate title run together in one caption (“The Atabek Azam An Oriental Statesman…”, “Meshedi Abbas Our Retainers”): captions have no line break (workflow §"Not yet solved"; also *Going Down from Jerusalem* p0197).
+- p0145, p0219: the label under the photograph and the plate title were run together in v1; set in two lines in v2.

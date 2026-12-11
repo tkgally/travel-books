@@ -300,7 +300,9 @@ def _compile_pages(cfg, pages, images=None):
                     warn(f"[[caption]] not after an image, kept as a centred line: {leaf} {b['text'][:40]!r}")
                     flat.append({"t": "p", "text": b["text"], "align": "center", "leaf": leaf, "leaf_end": leaf, "pb": []})
                 else:
-                    img["caption"] = (img.get("caption", "") + " " + b["text"]).strip()
+                    # a caption printed in more than one line (a second [[caption]] straight after the first): the
+                    # lines are separated by "\n" (json-format.md); the renderers break the line (review after 210 books)
+                    img["caption"] = (img["caption"] + "\n" + b["text"].strip()) if img.get("caption") else b["text"].strip()
                 continue
             if first:
                 first = False

@@ -1,7 +1,7 @@
 {
  "id": "going-down-from-jerusalem-duncan",
- "version": 1,
- "date": "2026-12-10",
+ "version": 2,
+ "date": "2026-12-11",
  "title": "Going Down from Jerusalem: The Narrative of a Sentimental Traveller",
  "short_title": "Going Down from Jerusalem",
  "authors": [
@@ -37,6 +37,11 @@
    "version": 1,
    "date": "2026-12-10",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "A caption printed in two lines (p. 156) is set in two lines (the lines had run together); a printed “causally” (p. 18) marked as a printer’s error for “casually”."
   }
  ],
  "divisions": [
@@ -73,13 +78,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-09",
   "pages": 24,
   "words": 5206,
   "differences": 2,
   "errors": 1,
   "fixed": 1,
-  "seed": "going-down-from-jerusalem-duncan v1"
+  "seed": "going-down-from-jerusalem-duncan v1",
+  "note": "text unchanged except listed fixes"
  }
 }
