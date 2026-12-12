@@ -15,6 +15,9 @@ Verse quotations in smaller type are frequent; no footnotes seen. p0425 a centre
 Scan check: 2026-12-12, all 13 contact sheets, front matter, every plate and a dozen pages at full size (Opus subagent); folios by tesseract on every leaf (offset model confirmed, 313 agree). Problems: none.
 
 ## Decisions
+- JATSI 133 (collection jatsi). John Henry Barrows died 1902; the editor's (his daughter's) death date was not found by one web search, so nothing is said on the page (CLAUDE.md: only an author known to have died after 1955).
+- “A World-Pilgrimage.” printed above Chapter I: a `#` heading in a `front` division (n 1), JSON only, as in *The Real Siberia*. The publisher's device on the title page cropped as an ornament. The tissue-guard leaves p0007–p0008 have no page files (waived).
+- `keep_hyphens`: p0028 time-killer, p0048 Weender-strasse, p0150 picture-gallery.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |

@@ -91,5 +91,22 @@
  "omitted_from_reading": "The cover, the printed contents and list of illustrations, the book’s title printed above Chapter I, and the index are in the JSON only.",
  "ornaments": [
   "p0009-1"
+ ],
+ "keep_hyphens": [
+  "p0028",
+  "p0048",
+  "p0150"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "tissue guard before the title page: nothing printed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "tissue guard (reverse): nothing printed"
+  }
  ]
 }
