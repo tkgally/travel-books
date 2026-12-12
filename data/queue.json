@@ -4396,10 +4396,11 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 372,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (full csv): no Barrow Iceland title (only Sir John Barrow's Bounty and China). Online Books Page: HathiTrust page images only (record 001235814). Wikisource: no page or index. UW–Madison Digital Collections: the Ferðalok site reproduces one of Barrow's pictures; a full text there not confirmed (UWDC search returned 503): look again before starting. Sentence search (“we at once asked and obtained permission to occupy the church”): no hits. Reprints: Open Library lists only 1835 Murray copies; a print-on-demand scan replica; nothing real. Rule 4: first-person yacht voyage of 1834, London–Trondheim (a visit to the Lapps at Røros)–Reykjavík–Thingvellir–Geysir–Snæfellsnes. Not checked: WorldCat.",
-   "note": "Scan: Wellcome Library, 360 ppi colour, 372 images, jp2 zip and scandata (plates not tagged). xvi + 320 pp. Running heads continuous through p. 320; printer's imprint W. Clowes. 10 plates by the 'Directions for placing the plates' plus a frontispiece ('Cave at Stappen') and woodcuts in the text; plates not counted against the images. Chs. I–III are Norway (about 70 pp.); ch. IX 'Statistics' is a question-and-answer section (pp. 278–305). Latin inscriptions and Icelandic and Norwegian names to watch."
+   "note": "Scan: Wellcome Library, 360 ppi colour, 372 images, jp2 zip and scandata (plates not tagged). xvi + 320 pp. Running heads continuous through p. 320; printer's imprint W. Clowes. 10 plates by the 'Directions for placing the plates' plus a frontispiece ('Cave at Stappen') and woodcuts in the text; plates not counted against the images. Chs. I–III are Norway (about 70 pp.); ch. IX 'Statistics' is a question-and-answer section (pp. 278–305). Latin inscriptions and Icelandic and Norwegian names to watch.",
+   "started": "2026-12-12"
   },
   {
    "ia": "transportvoyaget00londiala",
