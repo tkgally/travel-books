@@ -4282,11 +4282,13 @@
    "place": "Chicago",
    "publisher": "A. C. McClurg and Company",
    "images": 514,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "JATSI 133. Rules 1–4 met. Rule 1: Library of Congress scan, 400 ppi, folios continuous to p. 479, all 12 listed plates present (IA's page_numbers.json misnumbers pp. 169–209; the running heads are continuous). Rule 2: not in pg_catalog.csv; Online Books Page HathiTrust page images only; no Wikisource page; sentence search found nothing. Rule 3: only print-on-demand replicas (Wentworth 2016, Palala 2016, Hansebooks 2017). Rule 4: first-person letters written on the journey to the Chicago Record and The Interior, edited by his daughter: Germany, Paris, England, Italy, Athens, Constantinople, Palestine, Egypt, India, Ceylon, the China coasts, Japan (ch. XXXVII), home. Searched 2026-12-10 (Opus subagent). Not checked: Open Library (unreachable), Faded Page directly. Re-checked 2026-12-12: pg_catalog.csv (whole file) nothing by J. H. Barrows; web search: HathiTrust page images, print-on-demand reprints, a binding-design catalogue record (digitalcellulose.com, no text).",
    "note": "xii + 479 pp., 38 chapters and index. 12 halftone plates (frontispiece: Dr. Barrows and party at the Pyramids; Daibutsu facing p. 450). The daughter's preface is signed M. E. B. A clergyman's lecture tour of 1896–97.",
-   "started": "2026-12-12"
+   "started": "2026-12-12",
+   "version": 1,
+   "published": "2026-12-12"
   },
   {
    "order": 337,
