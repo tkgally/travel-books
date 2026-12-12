@@ -4134,10 +4134,11 @@
    "place": "London, Paris, New York and Melbourne",
    "publisher": "Cassell and Company",
    "images": 420,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-10",
-   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: only Fraser's The Amazing Argentine. Online Books Page: none. Wikisource: none. Open Library: Cassell printings 1902–1912 and print on demand (Creative Media Partners 2021, Forgotten Books) only. Sentence search (p. 163): nothing. A short excerpt at Global Voices does not count. Not checked: WorldCat. Other scans: realsiberiatoget00frasuoft (1904, Toronto) and three Google copies.",
-   "note": "Cornell scan, 300 ppi, 420 leaves; the title page says MCMIV (a 1904 impression of the 1902 first edition): record the impression. Cassell advertisements front and back. Folios 1–279 without a gap (djvu XML). About 86 photographs listed, mostly two to a plate leaf: count them at the scan check. A journalist crosses Siberia by the new railway in autumn 1901 (Omsk, Tomsk, Irkutsk, Baikal, the Shilka and Amur, Vladivostok), then Manchuria to Hailar; visits Irkutsk and Alexandrovsk prisons."
+   "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: only Fraser's The Amazing Argentine. Online Books Page: none. Wikisource: none. Open Library: Cassell printings 1902–1912 and print on demand (Creative Media Partners 2021, Forgotten Books) only. Sentence search (p. 163): nothing. A short excerpt at Global Voices does not count. Not checked: WorldCat. Other scans: realsiberiatoget00frasuoft (1904, Toronto) and three Google copies. Re-checked 2026-12-12: PG catalogue (whole file) nothing new; one web search found no free text or post-1914 edition.",
+   "note": "Cornell scan, 300 ppi, 420 leaves; the title page says MCMIV (a 1904 impression of the 1902 first edition): record the impression. Cassell advertisements front and back. Folios 1–279 without a gap (djvu XML). About 86 photographs listed, mostly two to a plate leaf: count them at the scan check. A journalist crosses Siberia by the new railway in autumn 1901 (Omsk, Tomsk, Irkutsk, Baikal, the Shilka and Amur, Vladivostok), then Manchuria to Hailar; visits Irkutsk and Alexandrovsk prisons.",
+   "started": "2026-12-12"
   },
   {
    "ia": "mytripinthejohnw00thomuoft",
@@ -4327,10 +4328,11 @@
    "place": "London",
    "publisher": "printed for private circulation (W. Pamphlin)",
    "images": 308,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-11",
-   "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue (whole pg_catalog.csv): nothing. Online Books Page: HathiTrust page images only. Wikisource: a web search found nothing (its API refused). Sentence search (“killed at least three of these monsters on the sand-banks”): nothing. Reprints: print on demand only (Legare Street 2023; a Forgotten Books PDF). Rule 4: 26 first-person letters to his sister, 1850–51. Not checked: WorldCat, Faded Page.",
-   "note": "Library of Congress scan, 500 ppi, 308 images, jp2. About 280 pp., running heads continuous pp. 1–256; no plates or maps seen. Gibraltar, Malta, Alexandria, Cairo, up the Nile through Nubia to Berber, Khartoum and the White Nile, the Delta, Jaffa, Jerusalem, Bethlehem, Beirut; his notes on Jericho, the Dead Sea, Mar Saba and Hebron. An English physician and botanist (Flora Vectensis) who died of fever at Damascus; a prefatory note by the family and a closing memorial with his epitaph by others (decide at the start what the editions include). Latin plant names; a detailed contents list."
+   "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue (whole pg_catalog.csv): nothing. Online Books Page: HathiTrust page images only. Wikisource: a web search found nothing (its API refused). Sentence search (“killed at least three of these monsters on the sand-banks”): nothing. Reprints: print on demand only (Legare Street 2023; a Forgotten Books PDF). Rule 4: 26 first-person letters to his sister, 1850–51. Not checked: WorldCat, Faded Page. Re-checked 2026-12-12: PG catalogue (whole file) nothing new; one web search found no free text or post-1914 edition.",
+   "note": "Library of Congress scan, 500 ppi, 308 images, jp2. About 280 pp., running heads continuous pp. 1–256; no plates or maps seen. Gibraltar, Malta, Alexandria, Cairo, up the Nile through Nubia to Berber, Khartoum and the White Nile, the Delta, Jaffa, Jerusalem, Bethlehem, Beirut; his notes on Jericho, the Dead Sea, Mar Saba and Hebron. An English physician and botanist (Flora Vectensis) who died of fever at Damascus; a prefatory note by the family and a closing memorial with his epitaph by others (decide at the start what the editions include). Latin plant names; a detailed contents list.",
+   "started": "2026-12-12"
   },
   {
    "ia": "nilejournal00hornuoft",
