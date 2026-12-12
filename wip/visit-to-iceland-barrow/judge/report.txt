@@ -1,0 +1,13 @@
+judge opus: 12 spots on 12 pages: {'verified': 8, 'draft': 4}; cost $0.53
+p0011 #1 [verified, sure: medium] draft 'Frey fiord' | verified 'Froy fiord' | judge reads 'Froy fiord'
+p0052 #1 [verified, sure: low] draft '<i>Soknæs</i>' | verified '<i>Soknœs</i>' | judge reads '<i>Soknœs</i>'
+p0086 #1 [verified, sure: low] draft '<i>Tamnæs</i>' | verified '<i>Tamnœs</i>' | judge reads '<i>Tamnœs</i>'
+p0088 #1 [verified, sure: medium] draft 'my costume for' | verified 'my costumé for' | judge reads 'my costumé for'
+p0167 #1 [verified, sure: medium] draft '“frost” and fire”' | verified '“frost’ and fire”' | judge reads '“frost’ and fire”'
+p0176 #1 [verified, sure: high] draft 'h, narrowing a little towards the bottom, by the declination of lower wall, might be about sixty feet.\n\n[[image: section of a rocky chasm, a low sloping wall of stacked rock on the left and a tall columnar wall on the right]]\n[[caption]] <i>Transverse Section of the Almannagaiaa.</i>' | verified 'h, narrowing\n\n[[image: section of a rocky chasm, a low sloping wall of stacked rock on the left and a tall columnar wall on the right]]\n[[caption]] <i>Transverse Section of the Almannagaiaa.</i>\n\n[[cont]] a little towards the bottom, by the declination of lower wall, might be about sixty feet.' | judge reads 'h, narrowing\n\n[[image: section of a rocky chasm, a low sloping wall of stacked rock on the left and a tall columnar wall on the right]]\n[[caption]] <i>Transverse Section of the Almannagaiaa.</i>\n\n[[cont]] a little towards the bottom, by the declination of lower wall, might be about sixty feet.'
+p0207 #1 [draft, sure: high] draft 'no disagreeable taste' | verified 'no disagreeeable taste' | judge reads 'no disagreeable taste'
+p0297 #1 [verified, sure: low] draft '<i>Snæfell Yokul</' | verified '<i>Snœfell Yokul</' | judge reads '<i>Snœfell Yokul</'
+p0315 #1 [draft, sure: high] draft '[[page 269]]' | verified '[[page 263]]' | judge reads '[[page 269]]'
+p0316 #1 [verified, sure: medium] draft 'Summit of Snæfell' | verified 'Summit of Snœfell' | judge reads 'Summit of Snœfell'
+p0331 #1 [draft, sure: medium] draft '66° 33°;' | verified '66° 33′;' | judge reads '66° 33°;'
+p0345 #1 [draft, sure: medium] draft 'xvii, <i>Thymus' | verified 'xvii. <i>Thymus' | judge reads 'xvii, <i>Thymus'
