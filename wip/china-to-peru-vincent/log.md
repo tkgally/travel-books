@@ -21,12 +21,20 @@ Footnotes mostly in the appendices; tables of duties and trade figures in the ap
 Scan check: 2026-12-12, all 11 contact sheets, front matter, every plate, the map, the index start and the advertisements at full size; running heads by OCR on every leaf (Opus subagent), and folios by tesseract (session): continuous. Problems: none in the book (the catalogue at the end is incomplete).
 
 ## Decisions
+- Appendices: each `# N.` with its printed title as `[[subtitle]]`; Appendix I has no printed numeral (its title is a side-head under “Appendix / By Colonel Howard Vincent”), so its division has `toc_title` “Appendix I. To the Land of Revolutions”; every appendix `toc_title` “Appendix N. Title”. “British Commercial Interests in South America” (p0331) a part before XII–XVI (the compiler does not nest them: kind set explicitly; the contents list it flat). Side-heads `##` in plain title case (printed in small capitals). The footnote of the part heading moved before “# XII.”.
+- The map (p0022, after the list of illustrations) placed at the head of Chapter I by `frontispiece` (list form); the frontispiece p0008. p0007 (IA placeholder) waived. Two authors: Mrs. Howard Vincent and Col. Howard Vincent (the appendices).
+- The Sampson Low catalogue (p0389–p0416) is incomplete in the scan and was not drafted; the Vincents' own advertisement pages (p0386–p0388) are in the JSON.
+- `keep_hyphens`: p0045 mountain-side (the book has “mountain side” as two words, never closed), p0112 Spanish-American.
+- A sentence running on after the customs table (p0353 “or nearly 6l.”) cannot be marked (`[[cont]]` only after verse and quotations): a paragraph of its own (known issue).
+- Spot-reads (two Opus subagents): 9 edits in the narrative (title-page lineation, two printer's errors marked: Corcorado, Esplanale; two accents removed that were specks), about 30 in the appendices, index and advertisements (four printer's errors marked: missing stop, I→If, monoply, receded→Preceded; signatures in capitals and small capitals; a verse couplet; a run-on after the parliamentary question). The book mixes full stops and raised dots as decimal points: typed as printed.
+- Re-transcription check (24 pages): 1 error, “gun-boats” where the line-end split should be joined (the book prints gunboat(s) closed 9 times); fixed. Five side-head differences are the style rule (plain title case).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
 | draft | 2026-12-12 | opus | 381 | 27.57 | no refusals, no 〓 |
 | corrections | 2026-12-12 | sonnet | 381 | 13.54 | 2 word, 8 punctuation, 14 markup changes; 1 not applied |
+| check read | 2026-12-12 | opus | 24 | 2.64 | 1 error (gun-boats), fixed |
 | judge | 2026-12-12 | opus | 10 spots | 0.45 | draft 10 (6 are appendix heading levels, for the structure pass) |
 
 ## Versions
@@ -34,3 +42,4 @@ Scan check: 2026-12-12, all 11 contact sheets, front matter, every plate, the ma
 |---|---|---|---|---|
 
 ## Known issues
+- p0353: the sentence after the customs table is a paragraph of its own (a run-on after a table has no markup).
