@@ -4,17 +4,7 @@
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[FAIL (10)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0023: he Post in Manchuria ,, ,, 246'…
-            - p0023: ome Mongols ,, ,, 251'…
-            - p0023: Corner of the Gobi Desert ,, ,, 251'…
-            - p0023: vski and the Chief Warder ,, ,, 260'…
-            - p0023:  in the Prisoners’ Dinner ,, ,, 260'…
-            - p0023: hree Prisoners ,, ,, 269'…
-            - p0023: icals Starting Up-Country ,, ,, 269'…
-            - p0023:  Sleeping Room ,, ,, 275'…
-            - p0023: risoners at Work ,, ,, 275'…
-            - p0023:  Siberian Road in Winter ,, ,, 278'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -22,14 +12,9 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0041: …th huge funnel-|shaped chimneys… (hyphen removed; check) — the book hyphenates other “funnel-” words: keep_hyphens?
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0145: … was not satis-|factory, he pul… (hyphen removed; check)
-            - hyphen join at p0152: …y the Governor-|General of the … (hyphen removed; check) — the book prints “governor-general” elsewhere: keep_hyphens?
-            - hyphen join at p0319: …oups of gentle-|featured, white… (hyphen removed; check) — the book hyphenates other “gentle-” words: keep_hyphens?
-            - hyphen join at p0347: …e driver, slit-|eyed, with high… (hyphen removed; check) — the book prints “slit-eyed” elsewhere: keep_hyphens?
             - hyphen join at p0374: … loose with in-|structions to s… (hyphen removed; check)
             - (and 5 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
@@ -62,11 +47,7 @@
             - p0019: 'Mindenken—The Making of the Railway—Three Miles of Line a Day—A Day am'
             - p0019: 'Alexandrovski—A Moonlight Sledge Ride—The Governor of the Prison—A Sco'
             - p0019: 'The Bi-Weekly Express—A Train de luxe—A Marvel of Cheapness—The Compan'
-[ FAIL (4)] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
-            - book.json omitted_from_reading: …The cover, the library's bookplate and noti…
-            - book.json omitted_from_reading: …s, the half-title, a publisher's advertisement befo…
-            - book.json omitted_from_reading: …ist of illustrations, the book's title above Chapte…
-            - book.json omitted_from_reading: …e Chapter I, and the publisher's catalogue at the e…
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
@@ -84,26 +65,23 @@
             - p0092: “tills” — “fills” is common (203)
             - p0119: “shouing” — “shouting” is common (468; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-            - book.json summary: … Moscow over the Urals to Omsk, Tomsk and Irkutsk, crossed Lak…
+[ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …aikal by the ice-breaker ferry, and went on by rail to Streitinsk and by river steamer dow…
             - book.json summary: …killing of the Chinese in 1900, and to Khabarovsk and Vladivostok. He then…
             - book.json summary: …ian railway, still being built, by Harbin and Hilar into Mongolia,…
-            - book.json omitted_from_reading: …The cover, the library's bookplate and notices, the half-ti…
+            - book.json omitted_from_reading: …The cover, the library’s bookplate and notices, the half-ti…
             - book.json omitted_from_reading: …tisement before the title page, the printed contents and list of illustration…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-[ look (1)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0025: picture p0025-1 on a leaf bound inside the left-out division that starts on p0020: in no edition; give it a reading division or list it in `frontispiece`
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (14)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0039: “frockcoat” (the book also has it hyphenated, 2×)
             - p0039: “mealtime” (the book also has it hyphenated, 1×)
             - p0070: “stationmaster” (the book also has it hyphenated, 8×)
             - p0118: “countryside” (the book also has it hyphenated, 1×)
-            - p0157: “ironwork” (the book also has it hyphenated, 1×)
             - p0194: “cowhide” (the book also has it hyphenated, 1×)
             - p0211: “cheekbones” (the book also has it hyphenated, 2×)
             - p0224: “trainload” (the book also has it hyphenated, 1×)
@@ -115,9 +93,8 @@
             - p0358: “breakneck” (the book also has it hyphenated, 1×)
 [ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
             - p0005: 'from the Booking Clerks at the above South Eastern and Chath'
-[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0388: “traveller He” in …is an easy and agreeable traveller He puts up no bar…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0401: “and When” in …ts, British: How, Where, and When to Find and…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: real-siberia-fraser v1 — 15 to fix, 0 waived; to look at: hyphen-joins 7, folios 1, contents 23, openings 2, accents 2, rare-forms 2, serial-commas 6, omitted-edges 1, closed-compounds 14, after-block 1, missing-stop 2 — tools@9a67c2b59 2026-12-12
+preflight PASS: real-siberia-fraser v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, contents 23, openings 2, accents 2, rare-forms 2, serial-commas 5, closed-compounds 13, after-block 1, missing-stop 1 — tools@dd4144b76 2026-12-12
