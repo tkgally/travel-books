@@ -13,6 +13,7 @@ Folio misprinted: p0262 prints “336” for 236. Footnotes throughout (small ty
 Scan check: 2026-12-12, all 10 contact sheets and folios of every leaf by tesseract (Opus subagent), a dozen pages full size, the plates and the map: complete, no damage.
 
 ## Decisions
+- Crops (Opus subagent, 2026-12-12): p0010-1, p0072-1, p0074-1 (all sideways, turned; engraver “E. Evans” inside the pictures), p0332-1 the map within its border (the publisher's and lithographer's lines below it left out); cover.jpg from the title page (the cloth cover has no title). The credit line on p0074 (Illustrated London News) is cut at the leaf edge.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
