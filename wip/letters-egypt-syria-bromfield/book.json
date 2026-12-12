@@ -1,0 +1,59 @@
+{
+ "id": "letters-egypt-syria-bromfield",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "Letters from Egypt and Syria",
+ "short_title": "Letters from Egypt and Syria",
+ "authors": [
+  {
+   "name": "William Arnold Bromfield",
+   "sort": "Bromfield, William Arnold"
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for private circulation (William Pamplin)",
+ "year": 1856,
+ "edition_statement": "First edition, printed for private circulation",
+ "regions": [
+  "Egypt",
+  "Sudan",
+  "Israel",
+  "Palestine",
+  "Lebanon"
+ ],
+ "period": "1850–51",
+ "summary": "",
+ "source": {
+  "ia_identifier": "lettersfromegypt00brom",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   307
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  }
+ ],
+ "notes_on_text": []
+}

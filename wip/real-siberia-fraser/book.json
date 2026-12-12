@@ -1,0 +1,64 @@
+{
+ "id": "real-siberia-fraser",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "The Real Siberia",
+ "subtitle": "Together with an Account of a Dash through Manchuria",
+ "short_title": "The Real Siberia",
+ "authors": [
+  {
+   "name": "John Foster Fraser",
+   "sort": "Fraser, John Foster"
+  }
+ ],
+ "place": "London, Paris, New York and Melbourne",
+ "publisher": "Cassell and Company",
+ "year": 1902,
+ "edition_statement": "An impression of 1904 (title page MCMIV) of the first edition of April 1902",
+ "regions": [
+  "Russia",
+  "China"
+ ],
+ "period": "1901",
+ "summary": "",
+ "source": {
+  "ia_identifier": "cu31924023035912",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "contents"
+  },
+  {
+   "at": "p0020",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0399",
+   "kind": "advertisements"
+  }
+ ],
+ "notes_on_text": []
+}
