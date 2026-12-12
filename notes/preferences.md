@@ -489,12 +489,15 @@ book's files once” for these two books.
   overall spelling, is reasonably likely to be a printer's error; a new version. (This widens `style.md`'s “anything
   that could be the author's spelling” for such books: the test is the book's own usage.)
 
+## 2026-12-12 (the site moved to Cloudflare)
+
+- **The site moved to Cloudflare** (Tom, 2026-12-12): it is served at https://www.gally.net/travel-books/ and no longer by GitHub Pages, so the 1 GB question above is settled without shrinking the pictures. Cloudflare allows 100,000 files of at most 25 MiB each; the total size is not limited. The routine may publish again.
+  This answers the question of 2026-12-10 about GitHub Pages' 1 GB limit (the site had reached it; options were smaller pictures, pictures elsewhere, or the JSON only in the Release files): none of them is needed.
+
 ## Questions for Tom
 
-- **The site has reached GitHub Pages' 1 GB limit** (2026-12-10). The CI build reported 984 MB (pictures about 740 MB, HTML 124 MB, JSON 119 MB; the uploaded artifact 844 MB). The last three Pages deploys failed with "Timeout reached" in `deploy-pages` (two re-runs failed the same way); the build and the Release uploads succeed. The deploy of 21:58 UTC then succeeded, and every book is live; but deploys now fail or pass by chance near the limit. Each new book adds about 4–5 MB. Options: (a) web pictures at most 800 px, quality 70 (roughly halves 740 MB; a later session can do it with a test, as on 2026-11-23); (b) the pictures served from GitHub Release files or a second Pages repository; (c) leave the per-book JSON only in the Release files. **Until Tom answers, sessions may keep publishing (the books are in `main` and the next deploy that succeeds carries them), but should try a re-run of a failed deploy once and report it.** Assumed: (a) is the least change; not done without his word, since it changes every published picture.
 - **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
   the place and date of each new entry within a letter in the margin (“Poona, Friday, 8th Dec.”, about 30 of them). By the standing rule (from
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
-- **The site moved to Cloudflare** (Tom, 2026-12-12): it is served at https://www.gally.net/travel-books/ and no longer by GitHub Pages, so the 1 GB question above is settled without shrinking the pictures. Cloudflare allows 100,000 files of at most 25 MiB each; the total size is not limited. The routine may publish again.
