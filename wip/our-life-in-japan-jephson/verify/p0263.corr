@@ -1,9 +1,0 @@
-Differences: "soft, deep bed" in the image reads "into a soft, deep bed" — same. "Pooh, pooh!" italic ends before "he"; the draft has no closing tag.
-
-{"find": "<i>Pooh, pooh!</i> he", "replace": "<i>Pooh, pooh!</i> he"}
-
-Wait, that's identical; the draft already matches. Remaining check: "a soft, deep bed" vs image "a soft, deep bed" — matches. The image text "into a soft, deep bed" matches the draft's "into a soft, deep bed".
-
-Differences found: the draft has "plunged into a soft, deep bed" with no differences.
-
-NONE
