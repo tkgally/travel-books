@@ -1,0 +1,124 @@
+{
+ "id": "recollections-venezuela-dance",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "Recollections of Four Years in Venezuela",
+ "short_title": "Four Years in Venezuela",
+ "authors": [
+  {
+   "name": "Charles Daniel Dance",
+   "sort": "Dance, Charles Daniel"
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry S. King & Co.",
+ "year": 1876,
+ "edition_statement": "First edition",
+ "regions": [
+  "Trinidad and Tobago",
+  "Venezuela"
+ ],
+ "period": "about 1850–54",
+ "source": {
+  "ia_identifier": "recollectionsoff00dancrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   389,
+   390,
+   391,
+   392,
+   393
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0022",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0333",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0335",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "ornaments": [
+  "p0355-1"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0331",
+   "why": "the folding map shot half opened; the whole map is p0332"
+  },
+  {
+   "check": "contents",
+   "match": "p0021",
+   "why": "the printed contents has “Eleventh and Twelfth Day”, the heading on p0290 “Days”: both as printed"
+  }
+ ],
+ "keep_hyphens": [
+  "p0097",
+  "p0120"
+ ],
+ "summary": [
+  "Charles Daniel Dance was later a mission priest in the Diocese of Guiana. Living in Trinidad when news came of the gold discoveries at Upata, he crossed the Gulf of Paria to Venezuela, where he cleared land and farmed on the Guarapiche river near La Ceiba, and then lived with his wife and children in Maturín. During a civil war the town was besieged by General Sotillo’s government army. The family afterwards crossed the llanos on donkeys to Soledad on the Orinoco, a journey of twelve days, and lived for some months in Ciudad Bolívar.",
+  "The book describes cattle shipping, smuggling, Indian labourers, a child’s wake, slavery, festivals, and a bull-fight. The author argues at length against republican government and writes about Catholic practice as a Protestant. Much of the dialogue is in Spanish. The book prints no years: the dates of the stay are worked out from the events it describes, such as the rising of 1853 and the Cumaná earthquake of that year."
+ ],
+ "omitted_from_reading": "The publisher’s advertisement before the title page, the printed contents and list of illustrations, the book’s title printed above Chapter I, and the publisher’s catalogue at the end are in the JSON only.",
+ "notes_on_text": [
+  "The two plates facing p. 49 are pictures the author chose, not scenes he saw; the second is credited to the Illustrated London News in a line cut off at the edge of the scanned leaf.",
+  "The folding map is shown at the end of the last chapter, where the list of illustrations places it (p. 304); at the width of a page its smaller names cannot be read: the scan has it at full size.",
+  "Footnote tables of population figures (p. 87) are given as lines of the note, the entries separated by semicolons."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-12",
+  "pages": 24,
+  "words": 4854,
+  "differences": 32,
+  "errors": 3,
+  "fixed": 3,
+  "seed": "recollections-venezuela-dance v1"
+ }
+}

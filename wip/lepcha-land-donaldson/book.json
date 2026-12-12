@@ -1,0 +1,81 @@
+{
+ "id": "lepcha-land-donaldson",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "Lepcha Land",
+ "subtitle": "Or Six Weeks in the Sikhim Himalayas",
+ "short_title": "Lepcha Land",
+ "authors": [
+  {
+   "name": "Florence Donaldson",
+   "sort": "Donaldson, Florence"
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston & Company",
+ "year": 1900,
+ "edition_statement": "First edition",
+ "regions": [
+  "India",
+  "Sikkim"
+ ],
+ "period": "1891",
+ "source": {
+  "ia_identifier": "lepchalandorsixw00dona",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   14,
+   15,
+   44,
+   45,
+   68,
+   69,
+   293,
+   294,
+   295
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0018",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "frontispiece": [
+  "p0006-1",
+  "p0021-1"
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
+}
