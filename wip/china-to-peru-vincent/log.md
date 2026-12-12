@@ -4,7 +4,14 @@ IA: chinatoperuovera00vinc_0 (Getty Research Institute; 500 ppi). Other scan: ch
 Eligibility: vetted 2026-12-12 (Opus subagent); re-checked 2026-12-12: one web search found a catalogue record only; pg_catalog.csv has her two other books, not this one.
 
 ## Status
-Stage reached: (a) scan checked, page map, Drive cache (45 parts); Opus draft running (2026-12-12, --pages 5-6,8,11-388).      Next step: normalize; Sonnet corrections pass (same --pages); crops by subagent; book.json (waive p0007).
+Stage reached: (b) draft, corrections, judge done (2026-12-12); `pages/` made from `judge/` (no length or picture differences against the draft); all 16 plates, the map and the cover cropped (Opus subagent, looked at; `images/`). No book.json yet.
+Next steps:
+1. Judge spots to settle on crops (spot-read): p0039 “Custódio” (accent printed?), p0302 “forthcoming A” (is “A” printed?), p0353 “$59.54” (point or a raised dot ·?); review's not-applied p0052 “inside the” vs “inside a pod.”
+2. **Structure of the appendices** (pp. 219–326, p0267–p0377): the models typed the headings unevenly (`#`, `##`, `###`; some appendix numbers as headings, some not). Make it: p0267 “# Appendix” with its `[[subtitle]] By Colonel Howard Vincent, C.B., M.P.` and the note on where the letters appeared; each appendix I–XVI a `#` heading “I.” … “XVI.” with its title as `[[subtitle]]` where printed (titles in the printed contents p0018: I To the Land of Revolutions, II British South America Won and Lost, III The Paris of the West, IV Argentine Politics, V Argentine Travelling in 1827, VI Over the Cordillera, VII The English of the Pacific, VIII The Nitrate Fields of Chili, IX Peru and the Peruvians, X Venezuela and England, XI The West Indies, XII British Interests in Brazil, XIII British Commercial Interests in Argentina, XIV British Trade in Chili, XV British Interests in Peru, XVI The Panama Canal) — check each opening on the scan (is “I.” printed for the first? are the titles printed at the heads or only in the contents? if only in the contents, give `toc_title`); p0331 “British Commercial Interests in South America.” is a part heading before XII (a `#` part with XII–XVI under it, or a centred line: decide on the scan); side-heads inside appendices stay `##` (make the `###` on p0350, p0366 `##`); `divisions`: appendices kind `appendix`.
+3. p0023 “# China to Peru.” above Chapter I: `front` division n 1 (as *The Real Siberia*). Advertisements p0386–p0388 (`# Works` on p0387): kind `advertisements`; the incomplete Sampson Low catalogue (p0389–p0416) was not drafted: say so in `omitted_from_reading`/`notes_on_text`. p0007 (IA placeholder for the frontispiece verso): waiver for `leaves`. Frontispiece p0008-1 (`frontispiece`). Map p0022-1: bound after the contents; `frontispiece` list form puts it at the head of Chapter I (say so in notes_on_text).
+4. book.json (keys: notes/book-json.md): title “China to Peru over the Andes”, subtitle “A Journey through South America”, author Mrs. Howard Vincent [Ethel Gwendoline Vincent] with Col. Howard Vincent's reports and letters (an author entry with role? — he wrote the appendices: list him as a second author), London, Sampson Low, Marston & Company, 1894; regions Brazil, Argentina, Chile, Peru, Panama, Cape Verde (frontispiece; St. Vincent), Jamaica/West Indies as the text shows; period 1893.
+5. Spot-read (Opus subagent; front matter, footnotes, tables in the appendices, the Spanish epitaph p0071, every preflight look item, tess_compare items; the advertisements p0386–p0388), `quality_audit.py` sample/read/compare/decide/todo, preflight, build, rendered look, publish (workflow §7–8).
+Meter at this checkpoint: about 50% of the window (session of 2026-12-12).
 
 ## Page map
 p0000 colour card (hidden) · p0001 front cover (pictorial) · p0002–p0004 endpapers · p0005 half-title · p0006 blank · p0007 IA placeholder (verso of the frontispiece) · p0008 frontispiece “St. Vincent, Cape de Verd Islands” (sideways) · p0009–p0010 hidden shots of the open book · p0011 title page · p0012 blank · p0013 dedication (to the people of Central Sheffield) · p0014 blank · p0015 preface (signed, 31 May 1894; Johnson epigraph) · p0016 blank · p0017–p0018 contents · p0019 list of illustrations · p0020–p0021 blank · p0022 map (“Map to Mrs. Howard Vincent's ‘China to Peru’ 1894”, opened on one leaf) · p0023 = printed 1, Chapter I (offset 22; +2 after each plate leaf; 52 from p. 323).
@@ -18,6 +25,9 @@ Scan check: 2026-12-12, all 11 contact sheets, front matter, every plate, the ma
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-12 | opus | 381 | 27.57 | no refusals, no 〓 |
+| corrections | 2026-12-12 | sonnet | 381 | 13.54 | 2 word, 8 punctuation, 14 markup changes; 1 not applied |
+| judge | 2026-12-12 | opus | 10 spots | 0.45 | draft 10 (6 are appendix heading levels, for the structure pass) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

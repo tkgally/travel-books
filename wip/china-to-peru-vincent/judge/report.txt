@@ -1,0 +1,11 @@
+judge opus: 10 spots on 10 pages: {'draft': 10}; cost $0.45
+p0018 #1 [draft, sure: medium] draft '[[center]] Appendix.' | verified '# Appendix.' | judge reads '[[center]] Appendix.'
+p0039 #1 [draft, sure: medium] draft 'Custódio' | verified 'Custodio' | judge reads 'Custódio'
+p0288 #1 [draft, sure: low] draft '## III.' | verified '# III.' | judge reads '## III.'
+p0292 #1 [draft, sure: low] draft '## IV.' | verified '# IV.' | judge reads '## IV.'
+p0302 #1 [draft, sure: medium] draft ' forthcoming A' | verified ' forthcoming' | judge reads ' forthcoming A'
+p0304 #1 [draft, sure: low] draft '## VII.' | verified '# VII.' | judge reads '## VII.'
+p0320 #1 [draft, sure: low] draft '## X.' | verified '# X.' | judge reads '## X.'
+p0350 #1 [draft, sure: medium] draft '## XIV.' | verified '# XIV.' | judge reads '## XIV.'
+p0353 #1 [draft, sure: medium] draft 'cents | $59.54' | verified 'cents | $59·54' | judge reads 'cents | $59.54'
+p0366 #1 [draft, sure: low] draft '## XVI.' | verified '# XVI.' | judge reads 'XVI.'
