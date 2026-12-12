@@ -4,14 +4,69 @@
  "date": "2026-12-12",
  "title": "Our Life in Japan",
  "short_title": "Our Life in Japan",
- "authors": [{"name": "R. Mounteney Jephson", "sort": "Jephson, R. Mounteney"}, {"name": "Edward Pennell Elmhirst", "sort": "Elmhirst, Edward Pennell"}],
+ "authors": [
+  {
+   "name": "R. Mounteney Jephson",
+   "sort": "Jephson, R. Mounteney"
+  },
+  {
+   "name": "Edward Pennell Elmhirst",
+   "sort": "Elmhirst, Edward Pennell"
+  }
+ ],
  "place": "London",
  "publisher": "Chapman and Hall",
  "year": 1869,
  "edition_statement": "First edition",
- "regions": ["Japan"],
+ "regions": [
+  "Japan"
+ ],
  "period": "1866–67",
  "collection": "jatsi",
- "source": {"ia_identifier": "ourlifeinjapan00jephrich", "contributor": "University of California Libraries", "hidden_leaves": []},
- "history": [{"version": 1, "date": "2026-12-12", "note": "First publication."}]
+ "source": {
+  "ia_identifier": "ourlifeinjapan00jephrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "reading": true
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "frontispiece": "p0008-1"
 }

@@ -1,0 +1,9 @@
+judge opus: 10 spots on 9 pages: {'verified': 5, 'draft': 5}; cost $0.39
+p0009 #1 [verified, sure: medium] draft '[[center]] BY\n' | verified '[[center]] <sc>by</sc>\n' | judge reads '[[center]] <sc>by</sc>\n'
+p0009 #2 [verified, sure: medium] draft '[[center]] AND\n' | verified '[[center]] <sc>and</sc>\n' | judge reads '[[center]] <sc>and</sc>\n'
+p0023 #1 [draft, sure: medium] draft '<i>dèbut</i>' | verified '<i>début</i>' | judge reads '<i>dèbut</i>'
+p0032 #1 [draft, sure: low] draft 'these antics with' | verified 'these anties with' | judge reads 'these antics with'
+p0048 #1 [draft, sure: medium] draft '[[page ?]]' | verified '[[page 42]]' | judge reads '[[page ?]]'
+p0226 #1 [draft, sure: high] draft 'edious one!” facts' | verified 'edious one!”' | judge reads 'edious one!” facts'
+p0474 #1 [draft, sure: medium] draft 'ored). . . . .' | verified 'ored). . . .' | judge reads 'ored). . . . .'
+p0494 #1 [verified, sure: medium] draft 'LONDON: VIRTUE' | verified 'LONDON; VIRTUE' | judge reads 'LONDON; VIRTUE'
