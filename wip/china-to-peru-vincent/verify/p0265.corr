@@ -1,9 +1,0 @@
-{"find": "long ere this faded into", "replace": "long ere this faded into"}
-
-Wait, the draft says "this faded"; image says "this faded". Check: the draft has "ere this faded" — matches. The real differences are below.
-
-{"find": "stowed away", "replace": "stowed away"}
-
-I made two no-op entries above by mistake. The correct list is:
-
-{"find": "Summer skies had long ere this faded into a memory", "replace": "Summer skies had long ere this faded into a memory"}
