@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The EPUB and ODT downloads as GitHub Release files of this repository (Tom, 2026-11-23: the site must stay
-under GitHub Pages' 1 GB limit; download links to github.com are allowed; one release per book).
+under GitHub Pages' 1 GB limit, before the move to Cloudflare; download links to github.com are allowed; one release per book).
 
   releases.py SITE_DIR [--upload] [--remove] [--tag-prefix book-] [--only SLUG]
   releases.py --delete-prefix PREFIX         delete every release (and its tag) whose tag starts with PREFIX
@@ -17,7 +17,7 @@ import argparse, glob, hashlib, json, os, re, sys, time, urllib.error, urllib.pa
 
 TAG_PREFIX = "book-"
 TYPES = {".epub": "application/epub+zip", ".odt": "application/vnd.oasis.opendocument.text"}
-SITE_URL = "https://tkgally.github.io/travel-books"
+SITE_URL = "https://www.gally.net/travel-books"
 MARK = re.compile(r"<!-- files: (\{.*?\}) -->", re.S)
 PAUSE = 1.0          # seconds between requests that create content (GitHub: at most 80 a minute)
 

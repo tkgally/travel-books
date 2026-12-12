@@ -3,7 +3,7 @@
 First-person travel books written in English and published before 1914, transcribed from scans at the
 Internet Archive and published as web pages, EPUB, ODT and JSON.
 
-Site: https://tkgally.github.io/travel-books/
+Site: https://www.gally.net/travel-books/
 
 The books are chosen, transcribed and checked by Claude models; the method is in `notes/workflow.md` and is
 described for readers on the site's About page. Errors can be reported in the issues.

@@ -497,3 +497,4 @@ book's files once” for these two books.
   *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
   entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
   the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
+- **The site moved to Cloudflare** (Tom, 2026-12-12): it is served at https://www.gally.net/travel-books/ and no longer by GitHub Pages, so the 1 GB question above is settled without shrinking the pictures. Cloudflare allows 100,000 files of at most 25 MiB each; the total size is not limited. The routine may publish again.

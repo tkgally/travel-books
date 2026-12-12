@@ -64,6 +64,9 @@
 
   var where = location.pathname.match(/\/books\/([^\/]+)\/([^\/]*)$/);
   var bookId = where && where[1], file = where && (where[2] || 'index.html');
+  // Cloudflare serves a page at its address without ".html" (it redirects "ch.html" to "ch"): the file is still "ch.html",
+  // as the links and the places kept in this browser name it (Tom, 2026-12-12: the bar's arrows lost the chapter's title).
+  if (file && file.indexOf('.') < 0) file += '.html';
   var bar = null;     // the bar at the top of a chapter, once it exists
   // Set when the reader came here by an arrow of that bar: the chapter then opens with the bar still in view.
   var BARNAV = 'tb-bar-nav', fromBar = false;
