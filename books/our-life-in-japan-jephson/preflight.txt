@@ -1,0 +1,114 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0149: …uperior Æscula-|pian, he splutt… (hyphen removed; check)
+            - hyphen join at p0239: …to turn the re-|doubtable Ten-j… (hyphen removed; check)
+            - hyphen join at p0466: …al for the dis-|gusting engine … (hyphen removed; check)
+            - (and 21 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0296: closing ” with no opening “: '“There now, try that!” he says encouragingly. But, by way of'
+            - p0344: closing ” with no opening “: '“Beg parding, mum! Beg parding, but you’re lying!” then, tur'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (24)] contents: entries of the printed contents with no matching heading
+            - p0013: 'Arrival in Japan—Harbour of Yokohama—Lovely Scenery—The Mountain of Fu'
+            - p0013: 'The Luxurious Dwellings of the East as experienced by our Heroes—Ex un'
+            - p0013: 'Reflections at Sea—Invitation to witness an Execution—The Procession—P'
+            - p0013: 'Different Views of the Early Rising Movement—Introduction of many Prin'
+            - p0014: 'Release of the Pack—Blanche’s Misdemeanours and consequent Fate—A firs'
+            - p0014: 'A Weekly Holiday—An Early Breakfast—A Picture of Youthful Depravity al'
+            - p0014: 'The Hot Weather—Variety of Landscape—The “School”—A Specimen Performan'
+            - p0014: 'Drawing up the Sweep—The Conditions—The Entries—The Preliminary Spin—D'
+            - p0014: 'A Leap in the Dark—The Mikado and the Tycoon—A short Description of a '
+            - p0015: 'Aaron’s Sanctum—Announcement of the Drag—The Lydias of Japan—Ladies, H'
+            - p0015: 'The Meet, and who is there—Bobby has some Difficulty in Mounting—Layin'
+            - p0015: 'The Banquet—Colonel Summers—The Yokohama Market—Mr. Micawber becomes t'
+            - p0015: 'A Visit to Curio Street—Games and Amusements—Kite-flying—Battledore an'
+            - p0015: 'Doubts and Difficulties—Who is not at the Meet, and who is—Late Introd'
+            - p0016: 'A Cocktail—The Arena—Japanese Wrestlers—The Struggle—Ovation to the Vi'
+            - p0016: 'The Reader becomes acquainted with Captain Puffles; his numerous Sobri'
+            - p0016: 'The Winner declared—The Liver Cutter allows himself to be carried away'
+            - p0016: 'A Day’s Sport in Prince Satsuma’s Covers—Prince Tchikysan’s Deer Islan'
+            - p0017: 'Publishing of the Programme—Jolly and Aaron at Home—You visit the Trai'
+            - p0017: 'Japan makes a Start as a Naval Power—One of the Old Sort—Force of Habi'
+            - p0017: 'How will you go to the Races?—Fashions and the Fair Sex—The Night befo'
+            - p0017: 'A late Reform—Who is in Fault?—Something at last about the Japanese—Dr'
+            - p0018: 'Is simply descriptive of some of the Difficulties connected with the P'
+            - p0018: 'Old Times—Unpleasant Comparisons—24th May, 1867—Tunics and Red Tape—Th'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0066: opening in plain type (no small or full capitals) ('How much has been said, read, and writte'); most chapters open in small capitals
+            - p0360: opening in plain type (no small or full capitals) ('How much more difficult is it to begin a'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0011, p0013, p0014, p0015, p0016, p0017…); à (p0110, p0239, p0252, p0297, p0442)
+            - doko: doko (p0324, p0489); dókò (p0102)
+            - gosht: gosht (p0045, p0083, p0102, p0103, p0104, p0137…); gŏsht (p0103)
+            - ome: ome (p0269, p0312, p0319, p0405); omè (p0209)
+            - saki: saki (p0107, p0284, p0445, p0446); săki (p0443)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0046: “harriers” — “barriers” is common (129)
+            - p0073: “coper” — “copper” is common (769; a letter dropped or transposed?)
+            - p0169: “dic” — “die” is common (999)
+            - p0202: “crede” — “creed” is common (224; a letter dropped or transposed?)
+            - p0217: “orrible” — “horrible” is common (472; a letter dropped or transposed?)
+            - p0260: “wists” — “waists” is common (102; a letter dropped or transposed?)
+            - p0265: “unting” — “hunting” is common (875; a letter dropped or transposed?)
+            - p0326: “ocked” — “locked” is common (343; a letter dropped or transposed?)
+            - p0344: “baste” — “haste” is common (313)
+            - p0401: “vilain” — “villain” is common (50; a letter dropped or transposed?)
+            - p0494: “throughly” — “thoroughly” is common (1201; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …scribe a beheading at Kanagawa, Kamakura and the Daibutsu, wrestl…
+            - book.json summary: … wrestlers, a fire in Yokohama, a visit to Hakodate and the Ainu, and a dinn…
+            - book.json summary: …ded. The plates are engravings, mostly from photographs by Felice Beato and Lord Walter Kerr; tw…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (4)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0144: “in in” in …ery last, the field came in in the most sc…
+            - p0144: “Haw Haw” in …e Pig, Muffin Worry, and Haw Haw making a g…
+            - p0191: “to to” in …he drag they are treated to to-day, there…
+            - p0324: “maro maro” in …e, the invariable “Doko’ maro maro?”—where a…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0043: “foxhounds” (the book also has it hyphenated, 2×)
+            - p0084: “foxhounds” (the book also has it hyphenated, 2×)
+            - p0237: “wildfire” (the book also has it hyphenated, 1×)
+            - p0244: “cocktail” (the book also has it hyphenated, 2×)
+            - p0246: “straightgoing” (the book also has it hyphenated, 1×)
+            - p0269: “cocktail” (the book also has it hyphenated, 2×)
+            - p0317: “horseflesh” (the book also has it hyphenated, 3×)
+            - p0469: “postprandial” (the book also has it hyphenated, 1×)
+            - p0483: “anteroom” (the book also has it hyphenated, 10×)
+            - p0483: “anteroom” (the book also has it hyphenated, 10×)
+            - p0489: “anteroom” (the book also has it hyphenated, 10×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: our-life-in-japan-jephson v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 2, contents 24, openings 2, accents 5, rare-forms 11, serial-commas 3, doubled-words 4, closed-compounds 11 — tools@e8e63f1ec 2026-12-12

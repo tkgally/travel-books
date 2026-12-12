@@ -4,15 +4,75 @@
  "date": "2026-12-12",
  "title": "A Visit to Iceland, by Way of Tronyem, in the “Flower of Yarrow” Yacht, in the Summer of 1834",
  "short_title": "A Visit to Iceland",
- "authors": [{"name": "John Barrow, Jun.", "sort": "Barrow, John"}],
+ "authors": [
+  {
+   "name": "John Barrow, Jun.",
+   "sort": "Barrow, John"
+  }
+ ],
  "place": "London",
  "publisher": "John Murray",
  "year": 1835,
  "edition_statement": "First edition",
- "regions": ["Norway", "Iceland"],
+ "regions": [
+  "Norway",
+  "Iceland"
+ ],
  "period": "1834",
- "source": {"ia_identifier": "b33280022", "contributor": "Wellcome Library", "hidden_leaves": [0, 371],
-   "extra_leaves": {"p0027a": {"ia_identifier": "avisittoiceland00barrgoog", "n": 28, "what": "Introduction p. xx, missing from the Wellcome copy"},
-                    "p0027b": {"ia_identifier": "avisittoiceland00barrgoog", "n": 29, "what": "Introduction p. xxi, missing from the Wellcome copy"}}},
- "history": [{"version": 1, "date": "2026-12-12", "note": "First publication."}]
+ "source": {
+  "ia_identifier": "b33280022",
+  "contributor": "Wellcome Library",
+  "hidden_leaves": [
+   0,
+   371
+  ],
+  "extra_leaves": {
+   "p0027a": {
+    "ia_identifier": "avisittoiceland00barrgoog",
+    "n": 28,
+    "what": "Introduction p. xx, missing from the Wellcome copy"
+   },
+   "p0027b": {
+    "ia_identifier": "avisittoiceland00barrgoog",
+    "n": 29,
+    "what": "Introduction p. xxi, missing from the Wellcome copy"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "front"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0031",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "frontispiece": "p0006-1"
 }
