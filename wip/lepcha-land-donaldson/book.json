@@ -16,8 +16,8 @@
  "year": 1900,
  "edition_statement": "First edition",
  "regions": [
-  "India",
-  "Sikkim"
+  "Sikkim",
+  "India"
  ],
  "period": "1891",
  "source": {
@@ -77,5 +77,25 @@
  ],
  "toc": {
   "subtitles": "all"
+ },
+ "summary": [
+  "In the autumn of 1891 Florence Donaldson and her husband, called only “D.” in the book, spent six weeks of his leave from Calcutta travelling in Sikkim. They went by train to Siliguri and then on ponies, with a party of coolies, up the Teesta valley to Kalimpong, and on by Pedong, Rhenok, and Gnatong to the Jelep La on the Tibetan frontier, where they stepped a few yards across the border. They returned by Gangtok, Rumtek, Pemayangtse, and Sangachoeling, and along the Singalila ridge to Darjeeling, staying in rest-houses or camping, sometimes in snow.",
+  "The book describes the planters, missionaries, and soldiers they met, Lepcha, Bhotia, and Nepali people, lamas, and monasteries. It has a route map and over a hundred illustrations, most of them the travellers’ own photographs, with some sketches."
+ ],
+ "omitted_from_reading": "The cover, the printed contents and list of illustrations, and the book’s title printed above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The folding route map is shown at the head of Chapter I; at the width of a page its smaller names cannot be read: the scan has it at full size.",
+  "Place names are spelt as printed (Sikhim, Guntok, Jeylap, Pemiongchi); the summary uses the modern forms."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-12",
+  "pages": 24,
+  "words": 6173,
+  "differences": 8,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "lepcha-land-donaldson v1"
  }
 }
