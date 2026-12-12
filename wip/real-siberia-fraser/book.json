@@ -20,7 +20,7 @@
   "China"
  ],
  "period": "1901",
- "summary": "",
+ "summary": "John Foster Fraser, a British journalist, crossed Siberia in the autumn of 1901, travelling as an ordinary passenger rather than by the express. He went from Moscow over the Urals to Omsk, Tomsk and Irkutsk, crossed Lake Baikal by the ice-breaker ferry, and went on by rail to Streitinsk and by river steamer down the Shilka and the Amur to Blagovestchensk, where he heard of the killing of the Chinese in 1900, and to Khabarovsk and Vladivostok. He then went by the Manchurian railway, still being built, by Harbin and Hilar into Mongolia, was arrested on the way, and came back to Siberia, where he visited the prison of Alexandrovski near Irkutsk before taking the express home. The book has 86 photographs; one plate shows a beheading in Manchuria.",
  "source": {
   "ia_identifier": "cu31924023035912",
   "contributor": "Cornell University Library"
@@ -65,5 +65,10 @@
    "kind": "advertisements"
   }
  ],
- "notes_on_text": []
+ "notes_on_text": [
+  "The chapters have titles in the text; the printed contents add a list of topics for each chapter, which is in the JSON only.",
+  "The book’s title printed above Chapter I is in the JSON only.",
+  "The four photographs printed overlapping on one plate (facing p. 224) are shown as one picture, with their four numbered captions."
+ ],
+ "omitted_from_reading": "The cover, the library's bookplate and notices, the half-title, a publisher's advertisement before the title page, the printed contents and list of illustrations, the book's title above Chapter I, and the publisher's catalogue at the end are in the JSON only."
 }
