@@ -30,6 +30,12 @@ class Quotes(unittest.TestCase):
         self.assertEqual(inline.smart_quotes("called 'a little damp.'"), "called ‘a little damp.’")
         self.assertEqual(inline.smart_quotes("<i>Paul</i>'s"), "<i>Paul</i>’s")
 
+    def test_more_elisions(self):
+        # a straight apostrophe before 'fraid, 'stead, 'cello is an elision, not an opening quote (Dance, 2026-12-12)
+        self.assertEqual(inline.smart_quotes("but I 'fraid you; 'Stead of that; viola, and 'cello."),
+                         "but I ’fraid you; ’Stead of that; viola, and ’cello.")
+        self.assertEqual(inline.smart_quotes("he said 'frail things' and 'steady.'"), "he said ‘frail things’ and ‘steady.’")
+
     def test_markup_untouched(self):
         self.assertEqual(inline.smart_quotes('[[fnref *]] "a"'), "[[fnref *]] “a”")
 

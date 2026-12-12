@@ -20,8 +20,9 @@ INLINE = ("i", "b", "sc", "sup", "sub")
 TAG_RE = re.compile(r"(</?(?:%s)>)" % "|".join(INLINE))
 
 # A ' at the start of a word is an apostrophe when the word is a known elision, otherwise an opening quote.
+# fraid, stead, cello: a straight ’fraid compiled as ‘fraid (Recollections of Four Years in Venezuela, 2026-12-12).
 ELISIONS = re.compile(r"(?i)(tis|twas|twere|twill|twould|tho|twixt|tween|till|em|gainst|mongst|midst|bout|bove|cause|"
-                      r"neath|pon|ere|d|ll|s|t|n|re|ve|o|un|ud|ome|im|is|er|ave|ad|ow|and|an|ee|appen|as|ope|alf|ead|ouse|ome|ell|orse|ard|art|eart|eaven)(?![a-z])|\d")
+                      r"neath|pon|ere|fraid|stead|cello|d|ll|s|t|n|re|ve|o|un|ud|ome|im|is|er|ave|ad|ow|and|an|ee|appen|as|ope|alf|ead|ouse|ome|ell|orse|ard|art|eart|eaven)(?![a-z])|\d")
 OPENERS = set(" \t\n([{—–-/“‘⟦⟧")
 
 

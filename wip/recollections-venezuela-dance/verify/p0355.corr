@@ -1,5 +1,0 @@
-{"find": "<sc>International Scientific Series</sc> (The).", "replace": "<sc>International Scientific Series</sc> (The)."}
-
-Wait — that replacement is identical to the find text, so it changes nothing. The correct fix is:
-
-{"find": "<sc>International Scientific Series</sc>", "replace": "I<sc>nternational</sc> S<sc>cientific</sc> S<sc>eries</sc>"}
