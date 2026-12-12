@@ -14,6 +14,11 @@ No plates or maps. Pictures: p0006 engraved title; p0176 (p. 154) a small cut of
 Scan check: 2026-12-12, all 8 contact sheets and the front matter, every contents join and a dozen pages at full size (Opus subagent); folios read by tesseract on every leaf (offset 22, no gap). Problems: none (mild show-through; p0214–p0216 slightly tilted).
 
 ## Decisions
+- Contents: the letters have no titles; each gets a `toc_title` of the editor's, the place and date at its head shortened, in the book's spellings (“Letter XIII. Khartoun, March 1851”); the Journal one listing its three sections; the extracts and inscription an appendix. Said in `notes_on_text`.
+- The engraved title (p0006) is before the title page: in the JSON only, with the covers. Cover picture: the title page (the cloth cover has no title).
+- Notes at the end of a letter that ends mid-page (p0082, p0150) put before the next letter's heading, so each stays with its letter.
+- Spot-read (Opus subagent): title-page lineation, contents layout and folios, sign-offs set right, five unmistakable printer's errors marked (coniderably, aud, thirten, Extroardinarily, and missing stops after “desert” and “recover”), “Matareëh” on p0251 as printed, three compounds hyphenated where the print splits them and prints them hyphenated elsewhere; `keep_hyphens` p0245 (sun-set).
+- Re-transcription check (24 pages): 3 errors, all one kind: ordinals typed wholly italic where the print has roman figures and an italic “th”; fixed in all seven places (p0260's date is inside an italic parenthesis and stays).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
