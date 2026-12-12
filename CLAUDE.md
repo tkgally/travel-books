@@ -86,7 +86,9 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
   book's own structure (Tom, 2026-11-22; `notes/style.md` §Editions).
 - **The site has no external dependencies**: no web fonts, scripts, trackers or CDNs. The only outside content
   is links to IA, the optional IA page viewer (an iframe that loads when the reader opens it), and the EPUB and ODT
-  downloads, which are GitHub Release files of this repository (Tom, 2026-11-23: the site must stay under 1 GB).
+  downloads, which are GitHub Release files of this repository (Tom, 2026-11-23). The site is served by Cloudflare at
+  https://www.gally.net/travel-books/ since 2026-12-12 (no longer GitHub Pages, whose 1 GB limit it had reached): at most
+  100,000 files and none over 25 MiB, with no limit on the total size.
 - **Unfinished work is committed and pushed** as it goes: model runs and page text under `wip/<slug>/`, state
   and exact next step in `wip/<slug>/log.md`, queue row `in progress`. A session can end without warning.
 - **After every published book, and at the end of every session:** update notes/skills with what was learned,
@@ -112,7 +114,7 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
 | `tests/` | regression tests for the tools and an invented sample book |
 | `notes/` | Claude's memory: workflow, selection, style, page markup, book.json keys, lessons, metrics, sessions, errata, preferences, improvement, jatsi, site, quality |
 | `.claude/skills/` | `digitize-book`, `select-book` |
-| `.github/workflows/pages.yml` | tests, then build `_site/` and deploy to GitHub Pages on every push to `main`; also copies `_site/` to Cloudflare (`wrangler.jsonc`) when the `CLOUDFLARE_API_TOKEN` secret is set |
+| `.github/workflows/pages.yml` | tests, then build `_site/` and deploy it to Cloudflare (`wrangler.jsonc`, Worker `travel-books`) on every push to `main`; served at https://www.gally.net/travel-books/ by the gally.net Worker |
 
 The built site (HTML, EPUB, ODT, JSON) is never committed: it is rebuilt from `books/` on every deploy, and the
 build is deterministic.

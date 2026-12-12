@@ -1,4 +1,4 @@
-// Cloudflare Workers copy of the built site (alongside GitHub Pages).
+// The site, served by Cloudflare at https://www.gally.net/travel-books/ (the gally.net Worker passes those requests here).
 // .github/workflows/pages.yml builds _site/ and, when the CLOUDFLARE_API_TOKEN secret is set,
 // uploads it with `wrangler deploy`; only new or changed files are uploaded.
 {

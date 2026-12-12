@@ -5,8 +5,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: true
@@ -29,35 +27,26 @@ jobs:
       - name: Build
         run: python3 tools/build_site.py --out _site
       # The EPUB and ODT files go to GitHub Releases (one per book; only changed files are uploaded) and are removed
-      # from the site, which must stay under GitHub Pages' 1 GB limit (Tom, 2026-11-23; tools/releases.py).
+      # from the site (Tom, 2026-11-23; tools/releases.py).
       - name: EPUB and ODT to GitHub Releases
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 tools/releases.py _site --upload --remove
+      # Since 2026-12-12 the site is served by Cloudflare at https://www.gally.net/travel-books/ (no GitHub Pages).
+      # Cloudflare's limits: at most 100,000 files, and no file over 25 MiB; there is no limit on the total size.
       - name: Size of the site
         run: |
           kb=$(du -sk _site | cut -f1)
-          echo "site: $((kb / 1024)) MB"
-          if [ "$kb" -gt 850000 ]; then echo "::warning::the site is $((kb / 1024)) MB; GitHub Pages allows 1 GB (Ideas_for_enhancements.md §0)"; fi
-      - name: Copy to Cloudflare (alongside GitHub Pages)
+          files=$(find _site -type f | wc -l)
+          echo "site: $((kb / 1024)) MB in $files files"
+          if [ "$files" -gt 90000 ]; then echo "::warning::the site has $files files; Cloudflare allows 100,000"; fi
+          big=$(find _site -type f -size +25M)
+          if [ -n "$big" ]; then echo "::error::files over 25 MiB, which Cloudflare will not serve:"; echo "$big"; exit 1; fi
+      - name: Deploy to Cloudflare
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
-        continue-on-error: true
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: "4"
           command: deploy
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
