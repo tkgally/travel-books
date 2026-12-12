@@ -72,6 +72,7 @@ CHECKS = collections.OrderedDict([
     ("invisible",       ("observe", "invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?")),
     ("closed-compounds", ("observe", "a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan")),
     ("after-block",     ("observe", "a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?")),
+    ("italic-figures",  ("observe", "an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
@@ -625,6 +626,20 @@ def _doubled_plain(t):
     t = re.sub(r"<i>.*?</i>", " ; ", t, flags=re.S)
     t = re.sub(r"\[\[[^\]]*\]\]", "", t)
     return re.sub(r"<[^>]+>", "", t)
+
+
+ITALIC_FIGURES = re.compile(r"<i>(\d+(?:st|nd|rd|th|d|vo|to|mo))</i>")
+
+
+def check_italic_figures(pages):
+    """An ordinal or a book size typed wholly in italics (“<i>26th</i>”, “<i>8vo</i>”), where the print sets the figures
+    upright and only the letters in italics: the transcription rules say so, yet *Letters from Egypt and Syria* had 8 of
+    41 typed wholly italic, 3 of them found by its re-transcription check (review after 215 books, 2026-12-12)."""
+    out = []
+    for leaf, t in pages:
+        for m in ITALIC_FIGURES.finditer(t):
+            out.append(f"{leaf}: “{m.group(1)}” in …{' '.join(t[max(0, m.start() - 30):m.end() + 15].split())}…")
+    return out
 
 
 def check_doubled_words(pages):
@@ -1257,6 +1272,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["after-block"] = check_after_block(pages)
         res["closed-compounds"] = check_closed_compounds(pages)
         res["doubled-words"] = check_doubled_words(pages)
+        res["italic-figures"] = check_italic_figures(pages)
         pub = os.path.join(os.path.dirname(HERE), "books")
         corpus = corpus_counts(pub)
         if os.path.normpath(os.path.dirname(bookdir)) == os.path.normpath(pub):

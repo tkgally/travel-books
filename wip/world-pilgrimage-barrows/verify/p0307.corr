@@ -1,0 +1,6 @@
+{"find": "Cæsar", "replace": "Cæsar"}
+{"find": "the Nile flood has reached", "replace": "the Nile flood has reached"}
+
+Wait—those corrections are no-ops. Correct output:
+
+NONE

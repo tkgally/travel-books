@@ -2323,6 +2323,20 @@ class DoubledWords(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["doubled-words"][0], "observe")
 
 
+class ItalicFigures(unittest.TestCase):
+    """Review after 215 books: ordinals typed wholly in italics where the print has upright figures (“<i>26th</i>” for
+    26<i>th</i>; *Letters from Egypt and Syria*, 3 errors of its re-transcription check). Preflight lists them."""
+
+    def test_listed(self):
+        pages = [("p0001", "on the <i>26th</i>, and the <i>8vo</i> edition"), ("p0002", "the 27<i>th</i> and <i>27th of May</i>")]
+        items = preflight.check_italic_figures(pages)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0001", "p0001"])
+        self.assertIn("“26th”", items[0])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["italic-figures"][0], "observe")
+
+
 class RareForms(unittest.TestCase):
     """Review after forty books: 15 printed misprints in 11 books (“hnndred”, “numher”, “entranee”), none marked;
     the collection itself serves as the dictionary."""

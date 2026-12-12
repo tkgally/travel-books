@@ -1,0 +1,112 @@
+{
+ "id": "world-pilgrimage-barrows",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "A World-Pilgrimage",
+ "short_title": "A World-Pilgrimage",
+ "authors": [
+  {
+   "name": "John Henry Barrows",
+   "sort": "Barrows, John Henry"
+  },
+  {
+   "name": "Mary Eleanor Barrows",
+   "sort": "Barrows, Mary Eleanor",
+   "role": "editor"
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "A. C. McClurg and Company",
+ "year": 1897,
+ "edition_statement": "First edition",
+ "regions": [
+  "Germany",
+  "France",
+  "United Kingdom",
+  "Italy",
+  "Greece",
+  "Turkey",
+  "Israel",
+  "Palestine",
+  "Egypt",
+  "India",
+  "Pakistan",
+  "Sri Lanka",
+  "Vietnam",
+  "China",
+  "Japan"
+ ],
+ "period": "1896–97",
+ "collection": "jatsi",
+ "summary": "John Henry Barrows, a Presbyterian minister of Chicago who had presided over the World’s Parliament of Religions of 1893, sailed with his family for Germany and spent some months at Göttingen, with visits to Paris and the French provinces, the Hartz, Weimar, Leipsic, Dresden, Berlin, and England. He then travelled by Italy, Athens, Constantinople, Smyrna, and Ephesus to Jerusalem and Egypt, and went on to India to give the first lectures of a University of Chicago lectureship on Christianity, travelling from Bombay to Benares, Calcutta, Darjeeling, Delhi, Lahore, Agra, Madras, and Madura, and then to Ceylon. He came home by the China coasts and Japan to San Francisco. The book is made of letters he wrote on the way to the Chicago Record and The Interior, edited by his daughter.",
+ "source": {
+  "ia_identifier": "worldpilgrimage01barr",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   513,
+   514,
+   515
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0495",
+   "kind": "index"
+  }
+ ],
+ "notes_on_text": [
+  "The half-title leaf (pp. i–ii) is not in the scanned copy."
+ ],
+ "omitted_from_reading": "The cover, the printed contents and list of illustrations, the book’s title printed above Chapter I, and the index are in the JSON only.",
+ "ornaments": [
+  "p0009-1"
+ ],
+ "keep_hyphens": [
+  "p0028",
+  "p0048",
+  "p0150"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "tissue guard before the title page: nothing printed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "tissue guard (reverse): nothing printed"
+  }
+ ]
+}
