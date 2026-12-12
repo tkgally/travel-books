@@ -1,0 +1,191 @@
+{
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] BY",
+   "replace": "[[center]] <sc>by</sc>",
+   "draft": "[[center]] BY",
+   "verified": "[[center]] <sc>by</sc>",
+   "context": "e ?]] ⏎  ⏎ [[center]] RECOLLECTIONS OF FOUR YEARS IN VENEZUELA ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] CHARLES DANIEL DANCE, ⏎  ⏎ [[center]] A MISSION PRI"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "A MISSION PRIEST IN THE DIOCESE OF GUIANA.",
+   "replace": "<sc>a mission priest in the diocese of Guiana.</sc>",
+   "draft": "A MISSION PRIEST IN THE DIOCESE OF GUIANA.",
+   "verified": "<sc>a mission priest in the diocese of Guiana.</sc>",
+   "context": "] <sc>by</sc> ⏎  ⏎ [[center]] CHARLES DANIEL DANCE, ⏎  ⏎ [[center]] A MISSION PRIEST IN THE DIOCESE OF GUIANA. ⏎  ⏎ [[center]] <i>WITH A MAP AND THREE ILLUSTRATIONS.</i> ⏎  ⏎ [[c"
+  }
+ ],
+ "p0020": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a wake</sc>",
+   "replace": "<sc>A wake</sc>",
+   "draft": "<sc>a wake</sc>",
+   "verified": "<sc>A wake</sc>",
+   "context": "[[page x]] ⏎  ⏎ [[center]] Chapter VIII. ⏎  ⏎ [[center]] <sc>a wake</sc>, <pref>70</pref> ⏎  ⏎ [[center]] Chapter IX. ⏎  ⏎ [[center]] <sc>pu"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>pun ceres</sc>",
+   "replace": "<sc>Pun Ceres</sc>",
+   "draft": "<sc>pun ceres</sc>",
+   "verified": "<sc>Pun Ceres</sc>",
+   "context": "e</sc>, <pref>70</pref> ⏎  ⏎ [[center]] Chapter IX. ⏎  ⏎ [[center]] <sc>pun ceres</sc>, <pref>78</pref> ⏎  ⏎ [[center]] Chapter X. ⏎  ⏎ [[center]] <sc>my "
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>my cornuca</sc>",
+   "replace": "<sc>My Cornuca</sc>",
+   "draft": "<sc>my cornuca</sc>",
+   "verified": "<sc>My Cornuca</sc>",
+   "context": "es</sc>, <pref>78</pref> ⏎  ⏎ [[center]] Chapter X. ⏎  ⏎ [[center]] <sc>my cornuca</sc>, <pref>92</pref> ⏎  ⏎ [[center]] Chapter XI. ⏎  ⏎ [[center]] <sc>to"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "<sc>to maturin</sc>",
+   "replace": "<sc>To Maturin</sc>",
+   "draft": "<sc>to maturin</sc>",
+   "verified": "<sc>To Maturin</sc>",
+   "context": "a</sc>, <pref>92</pref> ⏎  ⏎ [[center]] Chapter XI. ⏎  ⏎ [[center]] <sc>to maturin</sc>, <pref>101</pref> ⏎  ⏎ [[center]] Chapter XII. ⏎  ⏎ [[center]] <sc>"
+  },
+  {
+   "n": 5,
+   "kind": "words",
+   "find": "<sc>maturin</sc>",
+   "replace": "<sc>Maturin</sc>",
+   "draft": "<sc>maturin</sc>",
+   "verified": "<sc>Maturin</sc>",
+   "context": "/sc>, <pref>101</pref> ⏎  ⏎ [[center]] Chapter XII. ⏎  ⏎ [[center]] <sc>maturin</sc>, <pref>107</pref> ⏎  ⏎ [[center]] Chapter XIII. ⏎  ⏎ [[center]] <sc"
+  },
+  {
+   "n": 6,
+   "kind": "words",
+   "find": "<sc>influences</sc>",
+   "replace": "<sc>Influences</sc>",
+   "draft": "<sc>influences</s",
+   "verified": "<sc>Influences</s",
+   "context": "sc>, <pref>107</pref> ⏎  ⏎ [[center]] Chapter XIII. ⏎  ⏎ [[center]] <sc>influences</sc>, <pref>117</pref> ⏎  ⏎ [[center]] Chapter XIV. ⏎  ⏎ [[center]] <sc>"
+  },
+  {
+   "n": 7,
+   "kind": "words",
+   "find": "<sc>rebellion</sc>",
+   "replace": "<sc>Rebellion</sc>",
+   "draft": "<sc>rebellion</sc",
+   "verified": "<sc>Rebellion</sc",
+   "context": "/sc>, <pref>117</pref> ⏎  ⏎ [[center]] Chapter XIV. ⏎  ⏎ [[center]] <sc>rebellion</sc>, <pref>127</pref> ⏎  ⏎ [[center]] Chapter XV. ⏎  ⏎ [[center]] <sc>e"
+  },
+  {
+   "n": 8,
+   "kind": "words",
+   "find": "<sc>earthquake</sc>",
+   "replace": "<sc>Earthquake</sc>",
+   "draft": "<sc>earthquake</s",
+   "verified": "<sc>Earthquake</s",
+   "context": "</sc>, <pref>127</pref> ⏎  ⏎ [[center]] Chapter XV. ⏎  ⏎ [[center]] <sc>earthquake</sc>, <pref>139</pref> ⏎  ⏎ [[center]] Chapter XVI. ⏎  ⏎ [[center]] <sc>"
+  },
+  {
+   "n": 9,
+   "kind": "words",
+   "find": "<sc>entry of sotillo’s army</sc>",
+   "replace": "<sc>Entry of Sotillo’s Army</sc>",
+   "draft": "<sc>entry of sotillo’s army</sc>",
+   "verified": "<sc>Entry of Sotillo’s Army</sc>",
+   "context": "/sc>, <pref>139</pref> ⏎  ⏎ [[center]] Chapter XVI. ⏎  ⏎ [[center]] <sc>entry of sotillo’s army</sc>, <pref>148</pref> ⏎  ⏎ [[center]] Chapter XVII. ⏎  ⏎ [[center]] <sc"
+  },
+  {
+   "n": 10,
+   "kind": "words",
+   "find": "<sc>anselmo the slave</sc>",
+   "replace": "<sc>Anselmo the Slave</sc>",
+   "draft": "<sc>anselmo the slave</sc>",
+   "verified": "<sc>Anselmo the Slave</sc>",
+   "context": "sc>, <pref>148</pref> ⏎  ⏎ [[center]] Chapter XVII. ⏎  ⏎ [[center]] <sc>anselmo the slave</sc>, <pref>160</pref> ⏎ "
+  }
+ ],
+ "p0072": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "\n[[caption]] <i>See p.</i> <pref>49</pref>.",
+   "replace": "",
+   "draft": "\n[[caption]] <i>See p.</i> <pref>49</pref>.",
+   "verified": "",
+   "context": "snarling beside them]] ⏎ [[caption]] “Lions at Mating Season.” ⏎ [[caption]] <i>See p.</i> <pref>49</pref>. ⏎ "
+  }
+ ],
+ "p0166": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "commisariat",
+   "replace": "commissariat",
+   "draft": "commisariat",
+   "verified": "commissariat",
+   "context": "te sent on to say that aid would be sent to them in men and commisariat requirements within a certain time. It was observed that no"
+  }
+ ],
+ "p0240": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "cigarrettes",
+   "replace": "cigarettes",
+   "draft": "cigarrettes",
+   "verified": "cigarettes",
+   "context": " the phases of Protestantism; the ladies gallantly lighting cigarrettes and presenting them to gentlemen—I sat watching the setting"
+  }
+ ],
+ "p0291": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[fn cont]] by intoxicating",
+   "replace": "<blockquote>\n[[cont]] by intoxicating",
+   "draft": "[[fn cont]] by in",
+   "verified": "<blockquote>\n[[cont]] by in",
+   "context": "the vicinity of the source of the rio La Peña. The sun had ⏎  ⏎ [[fn cont]] by intoxicating or benumbing them with the roots of certain plants, which, "
+  }
+ ],
+ "p0333": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] OF",
+   "replace": "[[center]] <sc>of</sc>",
+   "draft": "[[center]] OF",
+   "verified": "[[center]] <sc>of</sc>",
+   "context": "]] <i>February</i>, 1876. ⏎  ⏎ [[center]] AN ALPHABETICAL LIST ⏎  ⏎ [[center]] OF ⏎  ⏎ [[center]] HENRY S. KING & CO.’S ⏎  ⏎ [[center]] PUBLICATIONS."
+  }
+ ],
+ "p0337": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "1870–71",
+   "replace": "1870-71",
+   "draft": "1870–71",
+   "verified": "1870-71",
+   "context": "OTES OF A VISIT TO BELGIUM, SEDAN, AND PARIS, in September, 1870–71. Crown 8vo. 3<i>s</i>. 6<i>d</i>. ⏎  ⏎ <sc>Aunt Mary’s Bran Pie"
+  }
+ ],
+ "p0339": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Empson",
+   "replace": "Empsom",
+   "draft": "Empson",
+   "verified": "Empsom",
+   "context": "l A.) ⏎  ⏎ HASTY INTRENCHMENTS. Translated by Lieut. Charles A. Empson, R.A. With nine Plates. Demy 8vo. 6<i>s.</i> ⏎  ⏎ B<sc>riefs an"
+  }
+ ]
+}

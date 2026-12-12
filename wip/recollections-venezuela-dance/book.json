@@ -4,13 +4,90 @@
  "date": "2026-12-12",
  "title": "Recollections of Four Years in Venezuela",
  "short_title": "Four Years in Venezuela",
- "authors": [{"name": "Charles Daniel Dance", "sort": "Dance, Charles Daniel"}],
+ "authors": [
+  {
+   "name": "Charles Daniel Dance",
+   "sort": "Dance, Charles Daniel"
+  }
+ ],
  "place": "London",
  "publisher": "Henry S. King & Co.",
  "year": 1876,
  "edition_statement": "First edition",
- "regions": ["Venezuela"],
+ "regions": [
+  "Venezuela"
+ ],
  "period": "",
- "source": {"ia_identifier": "recollectionsoff00dancrich", "contributor": "University of California Libraries", "hidden_leaves": [0, 11, 12, 389, 390, 391, 392, 393]},
- "history": [{"version": 1, "date": "2026-12-12", "note": "First publication."}]
+ "source": {
+  "ia_identifier": "recollectionsoff00dancrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   389,
+   390,
+   391,
+   392,
+   393
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0022",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0333",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0335",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "ornaments": [
+  "p0355-1"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0331",
+   "why": "the folding map shot half opened; the whole map is p0332"
+  }
+ ]
 }
