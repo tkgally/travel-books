@@ -80,5 +80,16 @@
   "p0152",
   "p0319",
   "p0347"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-12",
+  "pages": 24,
+  "words": 6488,
+  "differences": 2,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "real-siberia-fraser v1"
+ }
 }

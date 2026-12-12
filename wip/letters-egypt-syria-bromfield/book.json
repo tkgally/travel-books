@@ -202,5 +202,16 @@
  "omitted_from_reading": "The cover, the endpaper, the engraved title before the title page, and the printed contents are in the JSON only.",
  "keep_hyphens": [
   "p0245"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-12",
+  "pages": 24,
+  "words": 6915,
+  "differences": 9,
+  "errors": 3,
+  "fixed": 3,
+  "seed": "letters-egypt-syria-bromfield v1"
+ }
 }
