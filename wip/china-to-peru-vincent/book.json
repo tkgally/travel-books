@@ -1,0 +1,196 @@
+{
+ "id": "china-to-peru-vincent",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "China to Peru over the Andes",
+ "subtitle": "A Journey through South America",
+ "short_title": "China to Peru over the Andes",
+ "authors": [
+  {
+   "name": "Mrs. Howard Vincent [Ethel Gwendoline Vincent]",
+   "sort": "Vincent, Ethel Gwendoline"
+  },
+  {
+   "name": "Col. Howard Vincent [Charles Edward Howard Vincent]",
+   "sort": "Vincent, Charles Edward Howard"
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston & Company",
+ "year": 1894,
+ "edition_statement": "First edition",
+ "regions": [
+  "Portugal",
+  "Cape Verde",
+  "Brazil",
+  "Uruguay",
+  "Argentina",
+  "Chile",
+  "Peru",
+  "Panama",
+  "Jamaica",
+  "Barbados"
+ ],
+ "period": "1893",
+ "summary": "",
+ "source": {
+  "ia_identifier": "chinatoperuovera00vinc_0",
+  "contributor": "Getty Research Institute",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   421
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0022-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0267",
+   "kind": "appendix",
+   "toc_title": "Appendix I. To the Land of Revolutions"
+  },
+  {
+   "at": "p0281",
+   "kind": "appendix",
+   "toc_title": "Appendix II. British South America Won and Lost"
+  },
+  {
+   "at": "p0288",
+   "kind": "appendix",
+   "toc_title": "Appendix III. The Paris of the West"
+  },
+  {
+   "at": "p0292",
+   "kind": "appendix",
+   "toc_title": "Appendix IV. Argentine Politics"
+  },
+  {
+   "at": "p0298",
+   "kind": "appendix",
+   "toc_title": "Appendix V. Argentine Travelling in 1827"
+  },
+  {
+   "at": "p0300",
+   "kind": "appendix",
+   "toc_title": "Appendix VI. Over the Cordillera"
+  },
+  {
+   "at": "p0304",
+   "kind": "appendix",
+   "toc_title": "Appendix VII. The English of the Pacific"
+  },
+  {
+   "at": "p0309",
+   "kind": "appendix",
+   "toc_title": "Appendix VIII. The Nitrate Fields of Chili"
+  },
+  {
+   "at": "p0315",
+   "kind": "appendix",
+   "toc_title": "Appendix IX. Peru and the Peruvians"
+  },
+  {
+   "at": "p0320",
+   "kind": "appendix",
+   "toc_title": "Appendix X. Venezuela and England"
+  },
+  {
+   "at": "p0325",
+   "kind": "appendix",
+   "toc_title": "Appendix XI. The West Indies"
+  },
+  {
+   "at": "p0331",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0331",
+   "kind": "appendix",
+   "n": 2,
+   "toc_title": "Appendix XII. British Interests in Brazil"
+  },
+  {
+   "at": "p0339",
+   "kind": "appendix",
+   "toc_title": "Appendix XIII. British Commercial Interests in Argentina"
+  },
+  {
+   "at": "p0350",
+   "kind": "appendix",
+   "toc_title": "Appendix XIV. British Trade in Chili"
+  },
+  {
+   "at": "p0357",
+   "kind": "appendix",
+   "toc_title": "Appendix XV. British Interests in Peru"
+  },
+  {
+   "at": "p0366",
+   "kind": "appendix",
+   "toc_title": "Appendix XVI. The Panama Canal"
+  },
+  {
+   "at": "p0379",
+   "kind": "index"
+  },
+  {
+   "at": "p0386",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0387",
+   "kind": "advertisements"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "IA's placeholder for the blank verso of the frontispiece: nothing printed"
+  }
+ ],
+ "notes_on_text": [
+  "The map, bound after the list of illustrations, stands at the head of Chapter I.",
+  "The appendices are Colonel Howard Vincent's letters to newspapers and his reports to the Sheffield Chamber of Commerce, printed in the book after his wife's narrative.",
+  "The publisher's catalogue bound at the end of the scanned copy is incomplete (pages missing and others photographed twice) and is not included; the two pages advertising the Vincents' own books are."
+ ],
+ "omitted_from_reading": "The cover, the half-title, the printed contents and list of illustrations, the book’s title printed above Chapter I, the index, and the advertisements are in the JSON only."
+}
