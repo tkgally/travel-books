@@ -4,7 +4,7 @@ IA: cu31924023035912 (Cornell University Library, Kirtas; 420 leaves, 300 ppi). 
 Eligibility: re-checked 2026-12-12: pg_catalog.csv (whole file) only *The Amazing Argentine* by Fraser; web search: HathiTrust page images, print-on-demand and bookseller copies, a short excerpt (Global Voices), nothing else.
 
 ## Status
-Stage reached: (a) scan checked, page map; Drive upload by subagent; Opus draft running (2026-12-12, --pages 4-418).      Next step: normalize, Sonnet corrections pass (workflow §3); full-size leaves for plates (prep_pages --full).
+Stage reached: (b) draft, corrections, judge done; pages/ made; structure and metadata in book.json; spot-read by Opus subagent in progress; re-transcription check read done (check/).      Next step: apply spot-read results; `quality_audit.py compare/decide/todo` on check/; preflight; build and look; publish.
 
 ## Page map
 p0000 front cover · p0001 Cornell Wason bookplate · p0002 library slip, barcode · p0003 Cornell digitization notice · p0004 half-title (owner's inscription “Chas W Wason 3/19/15”) · p0005 publisher's advertisement (Queenboro' and Flushing route) · p0006 blank · p0007 frontispiece, portrait with facsimile signature · p0008–p0009 blank · p0010 title page (Cassell, MCMIV) · p0011 verso: printing history (first edition April 1902, reprints to April and June 1904) · p0012 dedication to Henry John Palmer · p0013 blank · p0014–p0015 Foreword (vii–viii, April 1902) · p0016–p0019 Contents (ix–xii, 23 chapters with summaries) · p0020–p0023 List of Illustrations (xiii–xvi, 88 entries) · p0024 blank · p0025 map (facing p. 1) · p0026 = printed 1, Chapter I (offset 25; +2 after each plate leaf; p0398 = 279 “The End”) · p0399 printer's imprint · p0400–p0415 Cassell catalogue (16 pp.) · p0416–p0418 blank · p0419 back cover. No index.
@@ -17,6 +17,10 @@ Footnote p0269 (p. 180). Scan check: 2026-12-12, all 11 contact sheets, front ma
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-12 | opus | 415 | 28.3 | no refusals, no 〓 |
+| corrections | 2026-12-12 | sonnet | 415 | 14.01 | 1 word, 9 markup changes; 1 not applied |
+| judge | 2026-12-12 | opus |  | 0.04 | 1 spot: verifier (three/four funnels) |
+| check read | 2026-12-12 | opus | 24 | 2.51 | re-transcription check, 24 pages |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

@@ -4,7 +4,7 @@ IA: lettersfromegypt00brom (Library of Congress; 308 images, 500 ppi).
 Eligibility: re-checked 2026-12-12: pg_catalog.csv (whole file) nothing by Bromfield (W. A.); web search: print on demand (Legare Street 2023, Forgotten Books PDF) only.
 
 ## Status
-Stage reached: (a) scan checked, page map; Drive upload by subagent; Opus draft running (2026-12-12, --pages 2-6,9-306).      Next step: normalize, Sonnet corrections pass (workflow §3).
+Stage reached: (b) draft, corrections, judge done; pages/ made; structure and metadata in book.json; spot-read by Opus subagent in progress; re-transcription check read done (check/).      Next step: apply spot-read results; `quality_audit.py compare/decide/todo` on check/; preflight; build and look; publish.
 
 ## Page map
 p0000 colour card (hidden) · p0001 front cover · p0002 endpaper, bookplate · p0003–p0005 blank · p0006 engraved title “Letters from the East” (pyramids vignette, the author's name) · p0007–p0008 hidden re-shots · p0009 title page (MDCCCLVI) · p0010 verso (printer: William Pamplin) · p0011 Prefatory Note (unsigned, one page) · p0012 blank · p0013–p0021 contents (“Principal Contents of the Letters”, pp. vii–xv; ends “Postscript 280”) · p0022 blank · p0023 = printed 1, Letter I (offset 22 throughout, to p0302 = 280).
@@ -18,6 +18,10 @@ Scan check: 2026-12-12, all 8 contact sheets and the front matter, every content
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-12 | opus | 303 | 21.49 | no refusals, no 〓 |
+| corrections | 2026-12-12 | sonnet | 303 | 10.42 | 8 word, 3 punctuation, 28 markup changes; 2 not applied, 2 [[cont]] proposals |
+| judge | 2026-12-12 | opus |  | 0.33 | 11 spots: draft 10, 1 could not undo (Matareëh) |
+| check read | 2026-12-12 | opus | 24 | 2.53 | re-transcription check, 24 pages |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
