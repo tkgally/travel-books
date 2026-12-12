@@ -1,0 +1,103 @@
+{
+ "id": "visit-to-iceland-barrow",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "A Visit to Iceland, by Way of Tronyem, in the “Flower of Yarrow” Yacht, in the Summer of 1834",
+ "short_title": "A Visit to Iceland",
+ "authors": [
+  {
+   "name": "John Barrow, Jun.",
+   "sort": "Barrow, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1835,
+ "edition_statement": "First edition",
+ "regions": [
+  "Norway",
+  "Iceland"
+ ],
+ "period": "1834",
+ "source": {
+  "ia_identifier": "b33280022",
+  "contributor": "Wellcome Library",
+  "hidden_leaves": [
+   0,
+   371
+  ],
+  "extra_leaves": {
+   "p0027a": {
+    "ia_identifier": "avisittoiceland00barrgoog",
+    "n": 28,
+    "what": "Introduction p. xx, missing from the Wellcome copy"
+   },
+   "p0027b": {
+    "ia_identifier": "avisittoiceland00barrgoog",
+    "n": 29,
+    "what": "Introduction p. xxi, missing from the Wellcome copy"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "front"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0031",
+   "kind": "front",
+   "n": 1
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "keep_hyphens": [
+  "p0208",
+  "p0364"
+ ],
+ "summary": [
+  "John Barrow the younger sailed from Liverpool on 15 June 1834 in the “Flower of Yarrow,” a schooner yacht owned by Charles R. Smith, with the Honourable Richard Hely Hutchinson. While the yacht lay at Trondheim (“Tronyem”), Barrow rode to the copper mines of Røros and to a family of Lapps in the mountains nearby. The yacht reached Reykjavík late in July. From there he rode by Thingvellir to the Geysers, saw Hekla from a distance, and visited Hafnarfjörður and the school at Bessastaðir. Storms prevented a landing at Stapi on Snæfellsnes, so that chapter draws on the journals and drawings of Sir John Stanley’s party of 1789. He was back in London on 30 August.",
+  "The Introduction surveys earlier writers on Iceland. A chapter of statistics is set out as questions and answers, and two Norwegian songs are printed with their music."
+ ],
+ "omitted_from_reading": "The cover, the printed contents, and the directions for placing the plates are in the JSON only.",
+ "notes_on_text": [
+  "Pages xx–xxi of the Introduction are missing from the scanned copy (Wellcome Library) and are taken from another copy of the same edition (Oxford, avisittoiceland00barrgoog).",
+  "The printed music of two Norwegian songs (pp. 27–31) is shown as pictures; their descriptions give the words printed under the notes.",
+  "Sub-notes marked (a) inside three footnotes are given as paragraphs of those notes."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-12",
+  "pages": 24,
+  "words": 5859,
+  "differences": 9,
+  "errors": 2,
+  "fixed": 2,
+  "seed": "visit-to-iceland-barrow v1"
+ }
+}
