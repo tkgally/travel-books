@@ -4134,11 +4134,13 @@
    "place": "London, Paris, New York and Melbourne",
    "publisher": "Cassell and Company",
    "images": 420,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: only Fraser's The Amazing Argentine. Online Books Page: none. Wikisource: none. Open Library: Cassell printings 1902–1912 and print on demand (Creative Media Partners 2021, Forgotten Books) only. Sentence search (p. 163): nothing. A short excerpt at Global Voices does not count. Not checked: WorldCat. Other scans: realsiberiatoget00frasuoft (1904, Toronto) and three Google copies. Re-checked 2026-12-12: PG catalogue (whole file) nothing new; one web search found no free text or post-1914 edition.",
    "note": "Cornell scan, 300 ppi, 420 leaves; the title page says MCMIV (a 1904 impression of the 1902 first edition): record the impression. Cassell advertisements front and back. Folios 1–279 without a gap (djvu XML). About 86 photographs listed, mostly two to a plate leaf: count them at the scan check. A journalist crosses Siberia by the new railway in autumn 1901 (Omsk, Tomsk, Irkutsk, Baikal, the Shilka and Amur, Vladivostok), then Manchuria to Hailar; visits Irkutsk and Alexandrovsk prisons.",
-   "started": "2026-12-12"
+   "started": "2026-12-12",
+   "version": 1,
+   "published": "2026-12-12"
   },
   {
    "ia": "mytripinthejohnw00thomuoft",
@@ -4329,11 +4331,13 @@
    "place": "London",
    "publisher": "printed for private circulation (W. Pamphlin)",
    "images": 308,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-11",
    "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue (whole pg_catalog.csv): nothing. Online Books Page: HathiTrust page images only. Wikisource: a web search found nothing (its API refused). Sentence search (“killed at least three of these monsters on the sand-banks”): nothing. Reprints: print on demand only (Legare Street 2023; a Forgotten Books PDF). Rule 4: 26 first-person letters to his sister, 1850–51. Not checked: WorldCat, Faded Page. Re-checked 2026-12-12: PG catalogue (whole file) nothing new; one web search found no free text or post-1914 edition.",
    "note": "Library of Congress scan, 500 ppi, 308 images, jp2. About 280 pp., running heads continuous pp. 1–256; no plates or maps seen. Gibraltar, Malta, Alexandria, Cairo, up the Nile through Nubia to Berber, Khartoum and the White Nile, the Delta, Jaffa, Jerusalem, Bethlehem, Beirut; his notes on Jericho, the Dead Sea, Mar Saba and Hebron. An English physician and botanist (Flora Vectensis) who died of fever at Damascus; a prefatory note by the family and a closing memorial with his epitaph by others (decide at the start what the editions include). Latin plant names; a detailed contents list.",
-   "started": "2026-12-12"
+   "started": "2026-12-12",
+   "version": 1,
+   "published": "2026-12-12"
   },
   {
    "ia": "nilejournal00hornuoft",
@@ -4362,6 +4366,132 @@
    "checked": "2026-12-11",
    "eligibility": "Rejected 2026-11-20 only under the old rule 5 (author's dates not found) and for its many cuts; vetted again 2026-12-11 (Opus subagent). PG catalogue (whole file): nothing. Online Books Page and A Celebration of Women Writers: Google page images only. Wikisource: only encyclopaedia articles citing it. Sentence search (“Tibetans never travel without a small watch dog”): nothing. Reprints: Forgotten Books print on demand only; none by Asian Educational Services, Pilgrims, Low Price, Gyan or Mittal found. Scans in South Asia Commons and Sikkim University DSpace (page images). Not checked: Faded Page, WorldCat.",
    "note": "University of Toronto scan, colour, 288 images, jp2. 213 pp.; 24 full-page plates (listed) and text cuts (106 illustrations in all), and a route map (not confirmed in the scan; a missing map does not fail the book): heavy crop and layout work. Fifty unnumbered leaves inside the numbered run fit plates with blank versos; check at the scan check. A six-week trek with her husband (“D.”) from Siliguri by Kalimpong and Gnatong to the Jelep La, then Gangtok, Pemayangtse and Darjeeling."
+  },
+  {
+   "ia": "casualsincaucasu00herb",
+   "slug": "casuals-in-the-caucasus-herbert",
+   "title": "Casuals in the Caucasus: The Diary of a Sporting Holiday",
+   "author": "Agnes Herbert",
+   "year": 1912,
+   "place": "London",
+   "publisher": "John Lane, The Bodley Head",
+   "images": 426,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (full csv): only her Two Dianas in Somaliland (#54501); no Casuals. Online Books Page: HathiTrust page images only. Wikisource: no page or index (search). Faded Page: none listed via OBP; direct search not scriptable. A digitized text exists in Adam Matthew's subscription database (TAMU catalogue), which does not count. Sentence search (“A grey bear allured us”): no hits. Reprints: Open Library shows only Read Books 2009, CreateSpace and Creative Media Partners 2022 (print-on-demand scan reprints); none real. Rule 4: first-person diary of a 1911 hunting and travel trip by the author and her cousin Cecily (Gibraltar, voyage, Tiflis, Daghestan, Vladikavkaz, Kabarda, over the main chain, stay with a prince); English original. Not checked: WorldCat; DP Canada work in progress.",
+   "note": "Scan: University of California Libraries, 400 ppi, 426 images, jp2 zip and scandata (417 Normal, no foldouts). xii + 331 pp., ending 'THE END' on p. 331, followed by John Lane advertisements. Running heads continuous; the only gaps fall at chapter openings and plate leaves. 22 plates listed (frontispiece 'On the Road in Daghestan' + 21), not counted on the images. 18 chapters. A humorous voice; about a third is tur, bear and ollen hunting (chs. VII–X, XIV–XVI), the rest travel, Tiflis, Caucasian peoples and the prince's household. Ends with four lines quoted from R. W. Service's 'Songs of a Sourdough' ('By permission')."
+  },
+  {
+   "ia": "b33280022",
+   "slug": "visit-to-iceland-barrow",
+   "title": "A Visit to Iceland, by Way of Tronyem, in the “Flower of Yarrow” Yacht, in the Summer of 1834",
+   "author": "John Barrow, Jun.",
+   "year": 1835,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 372,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (full csv): no Barrow Iceland title (only Sir John Barrow's Bounty and China). Online Books Page: HathiTrust page images only (record 001235814). Wikisource: no page or index. UW–Madison Digital Collections: the Ferðalok site reproduces one of Barrow's pictures; a full text there not confirmed (UWDC search returned 503): look again before starting. Sentence search (“we at once asked and obtained permission to occupy the church”): no hits. Reprints: Open Library lists only 1835 Murray copies; a print-on-demand scan replica; nothing real. Rule 4: first-person yacht voyage of 1834, London–Trondheim (a visit to the Lapps at Røros)–Reykjavík–Thingvellir–Geysir–Snæfellsnes. Not checked: WorldCat.",
+   "note": "Scan: Wellcome Library, 360 ppi colour, 372 images, jp2 zip and scandata (plates not tagged). xvi + 320 pp. Running heads continuous through p. 320; printer's imprint W. Clowes. 10 plates by the 'Directions for placing the plates' plus a frontispiece ('Cave at Stappen') and woodcuts in the text; plates not counted against the images. Chs. I–III are Norway (about 70 pp.); ch. IX 'Statistics' is a question-and-answer section (pp. 278–305). Latin inscriptions and Icelandic and Norwegian names to watch."
+  },
+  {
+   "ia": "transportvoyaget00londiala",
+   "slug": "transport-voyage-mauritius-blenkinsop",
+   "title": "A Transport Voyage to the Mauritius and Back; Touching at the Cape of Good Hope and St. Helena",
+   "author": "By the author of “Paddiana” [attributed to Adam Blenkinsop]",
+   "year": 1851,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 324,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (full csv): nothing under Blenkinsop, Paddiana or the title. Online Books Page: no listing. Wikisource: no page or index. Sentence search (“Monsieur Philippon was one of the most prosperous habitans”): no hits. Reprints: Open Library lists only 1851 Murray copies; none found. Rule 4: first-person journal of a junior army officer's troopship voyage from Cork to Mauritius with his regiment, his stay on the island, and the return by Algoa Bay, the Cape, St Helena and Ascension; Madeira on the way out. Attribution to Adam Blenkinsop from the Royal Museums Greenwich catalogue and Open Library (cataloguers' brackets): the title page names no author. Not checked: WorldCat.",
+   "note": "Scan: University of California Libraries, 500 ppi, 324 images, jp2 zip; no scandata. viii + 303 pp., no plates or maps. Running heads continuous pp. 1–303. 8 chapters with long synopsis heads. The preface calls it 'a book of gossip', with names and dates 'suppressed or altered'. Humorous, anecdotal: shipboard life, Port Louis, Pamplemousses, Creole planters, slaves (before the abolition of 1835), Mahébourg, Algoa Bay, Constantia. Some French phrases."
+  },
+  {
+   "ia": "tourinegyptarabi00meas",
+   "slug": "tour-egypt-arabia-petraea-measor",
+   "title": "A Tour in Egypt, Arabia Petræa, and the Holy Land, in the Years 1841–2",
+   "author": "H. P. Measor [Henry Paul Measor]",
+   "year": 1844,
+   "place": "London",
+   "publisher": "Francis and John Rivington; and P. A. Hannaford, Exeter",
+   "images": 304,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no Measor. Online Books Page: HathiTrust page images only. Wikisource: API search found nothing by him (then rate-limited; title search not completed). Sentence search (“a miserable Bedouin woman appeared before us, and begged a morsel”): nothing. Africa Commons (Coherent Digital) has a listing (403; probably harvested scans): look again before starting. Reprints: print on demand only. Rule 4: first-person narrative (Malta, Alexandria, up the Nile to Abu Simbel, Cairo, Suez, Sinai, Aqaba, Petra, Hebron, Jerusalem, Dead Sea, Galilee, Damascus, Baalbek, Beirut). Not checked: WorldCat; Faded Page.",
+   "note": "Scan: Library of Congress, 600 ppi, 304 images, jp2; clean. Folios 1–274 with no gaps (IA page_numbers.json). A frontispiece wood-engraving (caption sideways), a vignette of Philæ on the contents leaf (leaf 14), a list of subscribers (about 4 pp.). Nine chapters and an appendix. A few footnotes (scripture references). A clergyman's tour; camel disputes, a storm in camp, Jebel Musa. Some anti-Catholic and anti-Orthodox asides. No long s."
+  },
+  {
+   "ia": "journaloffivewee00stut",
+   "slug": "five-weeks-tour-hanover-stutzer",
+   "title": "Journal of a Five Weeks Tour, through Hanover, Westphalia, and the Netherlands. In July and August, 1818",
+   "author": "Henry Lewis Stutzer",
+   "year": 1819,
+   "place": "London",
+   "publisher": "Marchant, printer",
+   "images": 238,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue: no Stutzer. Online Books Page: no Henry Lewis Stutzer. Wikisource: API search found only German dictionary entries. Sentence search (“I preferred this mode of travelling, though aware of its inconveniences”): nothing. Open Library: the 1819 edition only. Reprints: none found. Rule 4: first-person journal: London to Cuxhaven, Hanover, the Deister hills, home by Westphalia, the Rhine, Brussels and Waterloo. Not checked: WorldCat.",
+   "note": "Scan: Library of Congress (Dobell Collection), 600 ppi, 238 images, jp2; clean, small pages. Folios 1–213 with no gaps (IA page_numbers.json). Six chapters, dedication and contents; no plates. About 25,000 words: a short book. No long s."
+  },
+  {
+   "ia": "tourthroughparto00hege",
+   "slug": "tour-netherlands-france-switzerland-heger",
+   "title": "A Tour through a Part of the Netherlands, France, and Switzerland, in the Year 1817",
+   "author": "Thomas Heger",
+   "year": 1820,
+   "place": "London",
+   "publisher": "Printed by A. J. Valpy; sold by Longman, Hurst, Rees, Orme, and Browne",
+   "images": 276,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue: no Thomas Heger. Online Books Page: no such title. Wikisource: web-form search found nothing. Sentence search (“the rising generation of Montmorency had no other occupation”): nothing. Open Library: the 1820 edition only. Reprints: none found. Rule 4: first-person letters on his tour of 1817 (Brussels and Waterloo, Paris with Père Lachaise and Montmorency, Geneva and Lausanne, home by Calais). Not checked: WorldCat.",
+   "note": "Scan: Library of Congress, 300 ppi, 276 images, jp2. Some offset and foxing on the plate and title leaves; text clear. Engraved frontispiece. Ten letters with a preface, about 250 pp. IA has no page_numbers.json and OCR folios are spotty: gaps flagged at 32–35, 44–47, 69–73, 109–113, 119–122 must be checked on the scan (69–73 found continuous). An errata list at the end (pp. 18, 29, 54, 106, 192) to apply. Florid and sentimental, with lively scenes. Full title continues: “Containing a Variety of Incidents, with the Author’s Reflections, Serious and Lively”."
+  },
+  {
+   "ia": "recollectionsoff00dancrich",
+   "slug": "recollections-venezuela-dance",
+   "title": "Recollections of Four Years in Venezuela",
+   "author": "Charles Daniel Dance",
+   "year": 1876,
+   "place": "London",
+   "publisher": "Henry S. King & Co.",
+   "images": 392,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no Dance, no title match. Online Books Page: none. Wikisource: no text. Sentence search (“Next, my wife, on her favourite donkey, with his two paniers”): nothing. Reprints: Creative Media Partners print on demand only. Rule 4: first-person account by a mission priest of the Diocese of Guiana of his four years in eastern Venezuela. Not checked: Faded Page, WorldCat.",
+   "note": "University of California (Berkeley) scan, 300 ppi, jp2. viii + 303 pp., pages continuous 3–303; a King & Co. catalogue (Feb. 1876, about 50 leaves) follows. Frontispiece 'River scene—Venezuela', two plates facing p. 49, a folding map of Venezuela at the end (all seen). Upata gold-rush parties, the Caño Caruto and Guarapiche, Maturín in the civil war, a twelve-day crossing of the llanos with his wife and children on donkeys to Ciudad Bolívar. A few footnotes. OCR rough in places (300 ppi)."
+  },
+  {
+   "ia": "chinatoperuovera00vinc_0",
+   "slug": "china-to-peru-vincent",
+   "title": "China to Peru over the Andes: A Journey through South America",
+   "author": "Mrs. Howard Vincent [Ethel Gwendoline Vincent]",
+   "year": 1894,
+   "place": "London",
+   "publisher": "Sampson Low, Marston & Company",
+   "images": 422,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): her two earlier books only (Newfoundland to Cochin China; Forty Thousand Miles), which are the 'Mrs. Howard Vincent, both books' rejected 2026-11-19; not this one. Online Books Page: archive.org scans only. Wikisource: nothing. Sentence search (“the beds, which we strip with a shudder over their filthy coloured blankets”): nothing. Reprints: print on demand only (Kessinger 2009, BiblioLife, Forgotten Books). Rule 4: first-person narrative of the couple's 1893 journey; appendices are her husband's reports and letters. Not checked: Faded Page, WorldCat.",
+   "note": "Getty Research Institute scan, 500 ppi, jp2 (alternative: Toronto chinatoperuovera00vincuoft, 300 ppi). x + 333 pp.: narrative chs. I–IX pp. 1–218; appendices I–XVI pp. 219–326 (Col. Vincent's reports and letters); index pp. 327–333; advertisements. Page map continuous; all 16 listed plates found; a folding map before ch. I. Brazil in the 1893 naval revolt, Buenos Aires, the pampa, Mendoza and across the Andes by mule, Chile, Lima and the Oroya railway, Panama and the West Indies. Decide at the start how to present the appendices (part of the book)."
+  },
+  {
+   "ia": "toriverplateback00holluoft",
+   "slug": "river-plate-and-back-holland",
+   "title": "To the River Plate and Back: The Narrative of a Scientific Mission to South America, with Observations upon Things Seen and Suggested",
+   "author": "W. J. Holland",
+   "year": 1913,
+   "place": "New York and London",
+   "publisher": "G. P. Putnam's Sons (The Knickerbocker Press)",
+   "images": 496,
+   "status": "queued",
+   "checked": "2026-12-12",
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no match. Online Books Page: none. Wikisource: nothing. Sentence search (“I have always heard that your people are horrid”): nothing. Biodiversity Heritage Library has page images with OCR (does not count). Reprints: print on demand only. Rule 4: first-person narrative of the author's 1912 journey. Not checked: Faded Page, WorldCat.",
+   "note": "University of Toronto scan, 500 ppi, jp2 (alternatives: toriverplateback00holl, toriverplateback00hollrich, cu31924021078161). About xviii + 387 pp.; page map continuous to p. 387. 8 colour plates from the author's sketches, about 32 halftone plates (many with two photographs) and 32 figures in the text: heavy image work. Holland, director of the Carnegie Museum, takes a replica of Diplodocus to La Plata in 1912: Bahia, Rio, Santos, Montevideo, Buenos Aires, La Plata, the Paraná delta, Tucumán, São Paulo, home by Trinidad. Chapter I a short popular account of the geological ages."
   }
  ],
  "rejected": [
@@ -5732,6 +5862,11 @@
    "title": "Tichborne, Rambles in Polynesia (1897)",
    "why": "sketches and tales, not a journey",
    "checked": "2026-12-11"
+  },
+  {
+   "title": "Vetted 2026-12-12 (Opus subagents) and not queued: Kneeland, An American in Iceland (half not travel); Dobson, Russia's Railway Advance into Central Asia (half political essay); C. E. Yate, Northern Afghanistan (al-Biruni reprint 1976); A. C. Yate, England and Russia Face to Face in Asia (too long); Graham, A Vagabond in the Caucasus (Gutenberg); Ditson, Circassia (side-notes); Deasy, In Tibet and Chinese Turkestan (Martino facsimile); Abercromby, Eastern Caucasus (Google and DLI scans only); T. Young, Mosquito Shore (Kraus reprint 1971); Dunn, Guatimala (1981 edition; part history); Vicary, Residence at Rome (polemic); A Winter in the West Indies and Florida by an Invalid (no jp2 scan); C. R. Williams, Tour through Jamaica (pseudonymous, factuality doubted); Wickham, Rough Notes (Cambridge Library Collection 2014); E. R. Smith, The Araucanians (Kraus reprint 1971); Hield, Glimpses of South America (compilation for children); Price, The Two Americas (half North America, shooting); Crawford, Across the Pampas (Google scan only); Glass, A Thousand Miles in a Dug-out (too short); de Bonelli, Travels in Bolivia (two volumes); Post, Across the Andes and Bingham, Across South America (Gutenberg). Reserves: Wilberforce, Brazil Viewed through a Naval Glass; Foster, What a Woman Saw in South America; Hiestand, Travels in Germany (1837), Geale, Two Years' Residence in Italy (1849), Willan, Journeyings in the Land of Israel (1849), F. C. Trench, A Walk round Mont Blanc (1847) (not vetted).",
+   "why": "reasons given with each title",
+   "checked": "2026-12-12"
   }
  ]
 }
