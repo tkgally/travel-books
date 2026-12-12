@@ -1,11 +1,8 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
-[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0017: illegible mark 〓: 'Camp food—Travelling southwards—An old crater—Panorama of snow mountai'
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-[ FAIL (1)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …' Everest—Broad roads again—Sam〓akhu rest-house—Silver firs—Ta'…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -15,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0183: …th or road dis-|coverable, and … (hyphen removed; check)
             - hyphen join at p0270: … this came Nor-|mandy pippins s… (hyphen removed; check)
@@ -37,30 +33,25 @@
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[ look (6)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0007, p0011, p0012, p0013, p0016, p0017…); à (p0055, p0130)
             - dhal: dhal (p0171); dhâl (p0270)
             - gautama: gautama (p0199); gautâma (p0078)
-            - phullut: phullut (p0017, p0020, p0269, p0277, p0278, p0279); phūllut (p0018, p0275)
+            - phullut: phullut (p0017, p0020, p0269, p0274, p0277, p0278…); phūllut (p0018, p0275)
             - piece: piece (p0055, p0101, p0130, p0157, p0182, p0219); pièce (p0055)
-            - syce: syce (p0035, p0052, p0053, p0054, p0055, p0067…); sŷce (p0082)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0042: “crysanthemums” — “chrysanthemums” is common (85; a letter dropped or transposed?)
-            - p0072: “teet” — “feet” is common (15058)
-            - p0094: “mongst” — “amongst” is common (2223; a letter dropped or transposed?)
+            - p0094: “mongst” — “amongst” is common (2224; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … Singalila ridge to Darjeeling, staying in rest-houses or camping, sometimes i…
+            - book.json omitted_from_reading: …The cover, the printed contents and list of illustration…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-[ look (5)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
-            - p0089: 'Two men poling a dug-out canoe across a river below a wooded bank, let'
-            - p0128: 'Drawing of the Rongli Chu waterfall pouring between rocks and foliage,'
-            - p0133: 'Engraving of coolies seated around a fire beside a tree stump and a gr'
-            - p0150: 'A mountain road winding between tall pines and bare, broken trees, wit'
-            - p0182: 'oval sketch of a snowy camp with a tent, ponies and coolies, hills beh'
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
 [look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0040: “watercourses” (the book also has it hyphenated, 1×)
@@ -81,4 +72,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: lepcha-land-donaldson v1 — 4 to fix, 0 waived; to look at: hyphen-joins 3, folios 2, accents 6, rare-forms 3, image-titles 5, closed-compounds 13 — tools@6bb7218df 2026-12-12
+preflight PASS: lepcha-land-donaldson v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 2, accents 5, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@7fed26030 2026-12-12
