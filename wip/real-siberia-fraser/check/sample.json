@@ -1,0 +1,212 @@
+{
+ "kind": "book",
+ "book": "real-siberia-fraser",
+ "bookdir": "wip/real-siberia-fraser",
+ "version": 1,
+ "seed": "real-siberia-fraser v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 82113,
+ "strata": {
+  "book": {
+   "words": 82113,
+   "pages": 293,
+   "sampled": 24
+  }
+ },
+ "pages": [
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0014",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0019",
+   "words": 161,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0031",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0157",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0163",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0165",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0169",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0174",
+   "words": 282,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0195",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0198",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0216",
+   "words": 174,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0235",
+   "words": 212,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0250",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0261",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0269",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0274",
+   "words": 248,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0290",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0298",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0347",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0349",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0371",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0380",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0398",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "real-siberia-fraser",
+   "leaf": "p0412",
+   "words": 579,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
