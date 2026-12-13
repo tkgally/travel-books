@@ -3175,6 +3175,9 @@ class QualityAudit(unittest.TestCase):
         kinds = sorted(s["kind"] for s in self.qa.page_spots(text, {"opus": reread}))
         self.assertEqual(kinds, ["doubled word", "hyphenation", "hyphenation", "italics or small capitals", "punctuation"])
         self.assertEqual(self.qa.classify([("Café", "")], [("Cafe", "")]), "diacritics")
+        # a table's separator row is markup: a re-reading without it has no difference there
+        table = "[[page 1]]\n| Name | Height |\n|---|:---:|\n| Oak | 30 feet |"
+        self.assertEqual(self.qa.page_spots(table, {"opus": "[[page 1]]\n| Name | Height |\n| Oak | 30 feet |"}), [])
         self.assertEqual(self.qa.classify([("’", "")], [("‘", "")]), "apostrophe or quotation mark")
 
     def test_every_planted_error_is_a_spot(self):
@@ -3275,6 +3278,8 @@ class QualityAudit(unittest.TestCase):
                 qa.cmd_report(NS(run=run, final=True))
             with self.assertRaises(SystemExit):           # an error of the text needs the printed reading
                 qa.cmd_confirm(NS(run=run, spot=sp["id"], verdict="text", printed=None, kind=None, by="t", note=None))
+            qa.cmd_confirm(NS(run=run, spot=sp["id"], verdict="text", printed="", kind=None, by="t", note=None))   # nothing printed: allowed
+            self.assertEqual(json.loads(open(os.path.join(run, "confirm.jsonl")).read().splitlines()[-1])["printed"], "")
             qa.cmd_confirm(NS(run=run, spot=sp["id"], verdict="text", printed=sp["readings"]["opus"], kind=None, by="t", note=None))
             r = qa.summarize(run)
             self.assertEqual(r["overall"]["errors"], 1)
