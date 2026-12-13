@@ -78,6 +78,8 @@ def plain_lines(page_text):
         s = re.sub(r"</?pref[^>]*>", "", s)
         s = re.sub(r"</?(sup|sub)>", "", s)
         if s.startswith("|"):
+            if re.fullmatch(r"[|:\- ]+", s):                  # a table's separator row is markup, not print
+                continue
             s = s.replace("|", " ")
         out.append(inline.smart_quotes(s))
     return out
@@ -766,8 +768,8 @@ def cmd_confirm(a):
     ids = {sp["id"] for sp in load_spots(a.run)}
     if a.spot not in ids:
         sys.exit(f"no spot {a.spot} in {a.run}/spots.jsonl")
-    if a.verdict == "text" and not a.printed:
-        sys.exit("an error of the text needs --printed: the reading as printed")
+    if a.verdict == "text" and a.printed is None:
+        sys.exit("an error of the text needs --printed: the reading as printed ('' when nothing is printed there)")
     if a.kind and a.kind not in KINDS:
         sys.exit("--kind must be one of: " + ", ".join(KINDS))
     rec = {"spot": a.spot, "verdict": a.verdict, "printed": a.printed or "", "kind": a.kind or "", "by": a.by, "note": a.note or "",
