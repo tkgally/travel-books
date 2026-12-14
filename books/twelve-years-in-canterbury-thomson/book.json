@@ -1,7 +1,7 @@
 {
  "id": "twelve-years-in-canterbury-thomson",
- "version": 3,
- "date": "2026-11-22",
+ "version": 4,
+ "date": "2026-12-14",
  "title": "Twelve Years in Canterbury, New Zealand",
  "subtitle": "With Visits to the Other Provinces, and Reminiscences of the Route Home through Australia, etc. (From a Lady’s Journal.)",
  "short_title": "Twelve Years in Canterbury",
@@ -37,6 +37,11 @@
    "version": 3,
    "date": "2026-11-22",
    "note": "A printer’s error of a dropped or transposed letter marked and corrected: “ecessary” for “necessary”."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-14",
+   "note": "1 error found by the weekly re-transcription check of 2026-12-13 corrected: the figure of “3rd” printed upright, only “rd” italic (p0172)."
   }
  ],
  "divisions": [
@@ -145,7 +150,7 @@
   "p0218"
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-21",
   "pages": 6,
   "recall": "27/29",

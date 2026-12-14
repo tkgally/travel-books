@@ -23,5 +23,33 @@
    "date": "2026-12-14",
    "note": "First publication."
   }
- ]
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "Head title"
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
 }

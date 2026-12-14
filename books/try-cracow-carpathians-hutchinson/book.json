@@ -1,7 +1,7 @@
 {
  "id": "try-cracow-carpathians-hutchinson",
- "version": 1,
- "date": "2026-11-22",
+ "version": 2,
+ "date": "2026-12-14",
  "title": "Try Cracow and the Carpathians",
  "short_title": "Try Cracow and the Carpathians",
  "authors": [
@@ -29,6 +29,11 @@
    "version": 1,
    "date": "2026-11-22",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-14",
+   "note": "Printer’s error marked: “beavy” (p0229; found by the weekly re-transcription check of 2026-12-13)."
   }
  ],
  "period": "1871",
@@ -151,11 +156,12 @@
   "The Polish words of Appendix IV are printed with a prime mark after a letter for its accent (dzis′, myc′); it is kept as printed."
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

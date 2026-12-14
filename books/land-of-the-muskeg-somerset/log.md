@@ -53,6 +53,7 @@ full-page plates p0025, p0046, p0145, p0213, p0253 (sideways). Footnotes; journa
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-26 | PASS tools@ecfc483b | 26/27, 0 real | first publication; waivers: leaves p0007 (IA sheet), p0040 (map half folded) |
+| 2 | 2026-12-14 | PASS: land-of-the-muskeg-somerset v2 — 0 to fix, 2 waived; to look at: hyphen-joins 2, joins 3, folios 1, contents 1, openings 1, accents 5, serial-commas 2, doubled-words 1, closed-compounds 4 — tools@b263fb947 2026-12-14 | as v1 (text unchanged except listed fixes) | 1 error found by the weekly re-transcription audit of 2026-12-13, corrected (p0194: 6<i>th</i>) |
 
 ## Known issues
 - The title page's left- and right-set lines are centred; the last line of the verse on p. 187 is indented in print.

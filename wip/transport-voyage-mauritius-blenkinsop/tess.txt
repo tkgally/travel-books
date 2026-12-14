@@ -1,0 +1,76 @@
+# tess_compare: 309 pages; 64 word items; 8 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0009: pitch 39 against the book's 59 (0.66): small type typed as body text?
+p0010: pitch 39 against the book's 59 (0.66): small type typed as body text?
+p0011: pitch 39 against the book's 59 (0.66): small type typed as body text?
+p0013: 9 lines set closer from y 835 (gap under 0.96 of the book's 59): small type typed as body text?
+p0055: 7 lines set closer from y 606 (gap under 0.96 of the book's 59): small type typed as body text?
+p0141: 8 lines set closer from y 631 (gap under 0.96 of the book's 59): small type typed as body text?
+p0180: 9 lines set closer from y 661 (gap under 0.96 of the book's 59): small type typed as body text?
+p0213: 6 lines set closer from y 695 (gap under 0.96 of the book's 59): small type typed as body text?
+## Words
+p0007: print?   file “This”, tesseract “Tus”
+p0018: print?   file “ludicrous”, tesseract “Judicrous,”
+p0023: print?   file “lately”, tesseract “latély”
+p0024: print?   file “called”, tesseract “-ealled,”
+p0030: print?   file “time”, tesseract “tinie”
+p0032: print?   file “more”, tesseract “nore”
+p0043: print?   file “collapse”, tesseract “collapee”
+p0046: print?   file “vessel”, tesseract “yessel.”
+p0048: print?   file “freely”, tesseract “fréely”
+p0062: print?   file “his”, tesseract “hisg”
+p0068: misread? file “dæmons”, tesseract “demons,”
+p0071: print?   file “vast”, tesseract “yast”
+p0071: print?   file “heavy”, tesseract “heayy”
+p0072: print?   file “the”, tesseract “tlie”
+p0082: print?   file “the”, tesseract “tlie”
+p0082: print?   file “running”, tesseract “ruyning”
+p0084: print?   file “volley”, tesseract “yolley”
+p0086: print?   file “himself”, tesseract “himeslf,”
+p0095: print?   file “canvas”, tesseract “canyas,”
+p0095: print?   file “and”, tesseract “amd”
+p0095: print?   file “living”, tesseract “liying”
+p0106: print?   file “everything”, tesseract “eyerything”
+p0110: print?   file “land”, tesseract “Jand.”
+p0112: print?   file “were”, tesseract “avere”
+p0116: print?   file “fêtes”, tesseract “fétes”
+p0128: print?   file “adultery”, tesseract “jadultery,”
+p0138: print?   file “open”, tesseract “opeu”
+p0142: print?   file “resentment”, tesseract “reseritment”
+p0142: print?   file “against”, tesseract “againgt”
+p0142: print?   file “much”, tesseract “miuch”
+p0142: print?   file “feeling”, tesseract “feelifig”
+p0142: print?   file “defiance”, tesseract “defiarice”
+p0144: print?   file “collar”, tesseract “eollar”
+p0146: print?   file “Generally”, tesseract “Gerierally”
+p0146: print?   file “But”, tesseract “Butit”
+p0146: print?   file “than”, tesseract “thari”
+p0152: print?   file “thus”, tesseract “thas”
+p0157: print?   file “climate”, tesseract “elimate,”
+p0166: print?   file “weapon”, tesseract “weap”
+p0167: print?   file “never”, tesseract “kever”
+p0184: print?   file “chance”, tesseract “chanee”
+p0186: print?   file “seeing”, tesseract “seéing”
+p0189: print?   file “believe”, tesseract “believé”
+p0199: misread? file “pièce”, tesseract “piece”
+p0206: print?   file “effectually”, tesseract “effectially,”
+p0209: print?   file “everything”, tesseract “everythfng”
+p0209: print?   file “discarded”, tesseract “disearded”
+p0217: print?   file “pair”, tesseract “pir”
+p0219: print?   file “scrub”, tesseract “{serub,”
+p0220: print?   file “had”, tesseract “Ihad”
+p0222: print?   file “Then”, tesseract “‘(Phen”
+p0225: print?   file “voluble”, tesseract “yoluble”
+p0227: print?   file “fowls”, tesseract “fowlg,”
+p0228: print?   file “detachment”, tesseract “detackment”
+p0239: print?   file “and”, tesseract “atid”
+p0240: print?   file “acquired”, tesseract “aequired”
+p0248: print?   file “shirt”, tesseract “sbirt”
+p0251: print?   file “occasion”, tesseract “oceasion”
+p0266: print?   file “occurred”, tesseract “oceurred”
+p0276: print?   file “somewhere”, tesseract “soméwhere”
+p0281: print?   file “flesh”, tesseract “flésh”
+p0296: print?   file “Astronomical”, tesseract “Asrronomicat”
+p0313: print?   file “tropics”, tesseract “tropies—”
+p0315: print?   file “PRINTED”, tesseract “FRINTED”

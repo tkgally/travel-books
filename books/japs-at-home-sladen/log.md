@@ -36,6 +36,7 @@ Total Claude cost (API-equivalent): $61.57.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-11 | preflight PASS — 0 to fix, 0 waived — tools@cb6550be0 2026-12-11 | re-transcription 23 errors / 24 pages / 8,138 words, fixed (22 the contents’ line layout, 1 a dash); 20 more pages 0 errors / 7,205 words | spot-read (two Opus subagents): about 38 edits; crops (Opus subagent, 80 pictures and cover); rendered look (Opus subagent): a picture splitting a sentence (p0201, moved), the repeated “Bits of China” head title (made a left-out `front` division), “Tay Bridgc” marked |
+| 2 | 2026-12-14 | PASS: japs-at-home-sladen v2 — 0 to fix, 0 waived; to look at: hyphen-joins 1, quote-balance 1, caption-tail 1, openings 1, accents 13, misprints 1, rare-forms 10, serial-commas 3, doubled-words 4, closed-compounds 13, missing-stop 2 — tools@b263fb947 2026-12-14 | as v1 (text unchanged except listed fixes) | printer’s error marked: “anotber” (p0085; errata 2026-12-13); the audit’s entry on p0085 (opening quotation mark) not applied: style.md supplies the mark at an inner paragraph of a quotation |
 
 ## Known issues
 - The accounts table of Chapter VII (p0074) follows the print, whose turns span the middle columns under braces; it reads awkwardly in the editions.

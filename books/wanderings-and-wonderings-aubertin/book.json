@@ -1,7 +1,7 @@
 {
  "id": "wanderings-and-wonderings-aubertin",
- "version": 2,
- "date": "2026-12-06",
+ "version": 3,
+ "date": "2026-12-14",
  "title": "Wanderings & Wonderings",
  "subtitle": "India, Burma, Kashmir, Ceylon, Singapore, Java, Siam, Japan, Manila, Formosa, Korea, China, Cambodia, Australia, New Zealand, Alaska, the States",
  "short_title": "Wanderings & Wonderings",
@@ -67,6 +67,11 @@
    "version": 2,
    "date": "2026-12-06",
    "note": "13 errors found by the weekly re-transcription check corrected: in the publisher’s catalogue the figure of “8vo” is printed upright, only “vo” italic (p0531)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-14",
+   "note": "16 errors found by the weekly re-transcription check of 2026-12-13 corrected: in the publisher’s catalogue the figures of “8vo”, “12mo”, “24mo” and “32mo” are printed upright, only “vo” and “mo” italic (p0499)."
   }
  ],
  "divisions": [
@@ -298,7 +303,7 @@
   "p0173"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-23",
   "pages": 6,
   "recall": "30/30",

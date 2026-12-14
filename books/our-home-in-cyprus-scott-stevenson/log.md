@@ -39,6 +39,7 @@ Scan check: all 11 sheets and 12 leaves at full size (Opus subagent, 2026-11-29)
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-14 | PASS: our-home-in-cyprus-scott-stevenson v2 — 0 to fix, 4 waived; to look at: hyphen-joins 4, folios 2, contents 1, openings 1, verse-joins 1, accents 3, serial-commas 1, doubled-words 1, closed-compounds 11, missing-stop 1 — tools@b263fb947 2026-12-14 | as v1 (text unchanged except listed fixes) | 15 errors found by the weekly re-transcription audit of 2026-12-13, corrected (p0389: run-over title lines in small capitals); printer’s error marked: comma after “10s. 6d” (errata 2026-12-13) |
 
 ## Known issues
 - The map named on the title page is not in the scanned copy (said in `notes_on_text`).

@@ -36,6 +36,7 @@ Scan check: all 8 sheets and a dozen leaves at full size, folios followed (Opus 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS, 0 to fix, 0 waived; look: hyphen-joins 2 (real), caption-tail 1 (engraved title), accents 5 (as printed, checked), rare-forms 5 (Irish, French, Polish), serial-commas 2 (no lists), missing-stop 2 (His in quotations) — tools@484243d2 | 30/30; 0 real | Claude $27.90 |
+| 2 | 2026-12-14 | PASS: try-cracow-carpathians-hutchinson v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, caption-tail 1, accents 5, rare-forms 4, serial-commas 2, closed-compounds 13, missing-stop 2 — tools@b263fb947 2026-12-14 | as v1 (text unchanged except listed fixes) | printer’s error marked: “beavy” (p0229; errata 2026-12-13) |
 
 ## Known issues
 - The folding map is missing from the scan.

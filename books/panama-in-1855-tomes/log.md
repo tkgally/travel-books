@@ -31,6 +31,7 @@ Scan check: all sheets and a dozen leaves at full size by an Opus subagent 2026-
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | preflight PASS: panama-in-1855-tomes v1 — 0 to fix, 0 waived — tools@9a6dc13f 2026-11-22 | 30/30, 0 real | first publication |
+| 2 | 2026-12-14 | PASS: panama-in-1855-tomes v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, contents 2, openings 2, accents 3, rare-forms 2, serial-commas 1, closed-compounds 10 — tools@c3493e2a1 2026-12-14 | as v1 (text unchanged except listed fixes) | printer’s error marked: full stop before “eating” (p0040; errata 2026-12-13) |
 
 ## Known issues
 - At phone width the amount “$4 80” in the washing bill (p. 66) wraps inside its cell.

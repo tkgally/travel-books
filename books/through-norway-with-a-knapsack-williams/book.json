@@ -1,7 +1,7 @@
 {
  "id": "through-norway-with-a-knapsack-williams",
- "version": 1,
- "date": "2026-12-07",
+ "version": 2,
+ "date": "2026-12-14",
  "title": "Through Norway with a Knapsack",
  "short_title": "Through Norway with a Knapsack",
  "authors": [
@@ -76,6 +76,11 @@
    "version": 1,
    "date": "2026-12-07",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-14",
+   "note": "Printer’s error marked: a full stop after “fever” in mid-sentence (p0237; found by the weekly re-transcription check of 2026-12-13)."
   }
  ],
  "divisions": [
@@ -213,13 +218,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-07",
   "pages": 24,
   "words": 8186,
   "differences": 36,
   "errors": 14,
   "fixed": 14,
-  "seed": "through-norway-with-a-knapsack-williams v1"
+  "seed": "through-norway-with-a-knapsack-williams v1",
+  "note": "text unchanged except listed fixes"
  }
 }
