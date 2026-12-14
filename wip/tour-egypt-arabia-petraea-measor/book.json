@@ -23,5 +23,70 @@
    "date": "2026-12-14",
    "note": "First publication."
   }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "title": "List of Subscribers"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "A Tour in Egypt, Arabia Petræa, and the Holy Land"
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0271",
+   "kind": "front",
+   "title": "Appendix (half-title)"
+  },
+  {
+   "at": "p0273",
+   "kind": "appendix"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "edition_statement": "First edition (1844)",
+ "regions": [
+  "Malta",
+  "Egypt",
+  "Jordan",
+  "Israel",
+  "Palestine",
+  "Lebanon",
+  "Syria"
+ ],
+ "period": "1841–42",
+ "subjects": [
+  "Nile voyage",
+  "Sinai and Petra",
+  "the Holy Land",
+  "Damascus and Lebanon"
+ ],
+ "summary": "The Rev. H. P. Measor, a Fellow of King’s College, Cambridge, sailed from Malta in December 1841 and landed at Alexandria a few days before Christmas. With two companions, a dragoman, and servants he went by canal and river to Cairo and up the Nile as far as Abu Simbel, then crossed Sinai by camel to Akabah, and went on through Petra and Hebron to Jerusalem, the Dead Sea, Samaria, Nazareth, Galilee, and Damascus. The last chapter takes him by Baalbec and the Cedars of Lebanon to Tripoli and Beyrout in May 1842. The narrative, made from notes kept on the way, records the journey day by day and quotes the Bible often; it comments on Mehemet Ali’s rule in Egypt. An appendix of notes discusses the Pyramids, hieroglyphs, Petra, and other subjects.",
+ "omitted_from_reading": "The list of subscribers, the printed contents (with a vignette of Philæ), the head-title above Chapter I, and the half-title of the appendix are in the JSON only.",
+ "notes_on_text": [
+  "The frontispiece, “Pillar of Absalom near Jerusalem,” stands before the title page in the book; here it follows it."
  ]
 }

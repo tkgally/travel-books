@@ -1,0 +1,9 @@
+{"find": "Suez; there", "replace": "Suez; there"}
+
+Wait—I must output only corrections. The draft differs from the image in these places:
+
+{"find": "[[cont]]mind", "replace": "[[cont]]mind"}
+
+On rechecking, I found no actual differences besides the `<sc>` tags, which are consistent with the print.
+
+NONE

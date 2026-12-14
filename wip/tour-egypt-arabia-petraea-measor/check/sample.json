@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "tour-egypt-arabia-petraea-measor",
+ "bookdir": "wip/tour-egypt-arabia-petraea-measor",
+ "version": 1,
+ "seed": "tour-egypt-arabia-petraea-measor v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 77104,
+ "strata": {
+  "book": {
+   "words": 77104,
+   "pages": 279,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0011",
+   "words": 136,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0026",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0069",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0078",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0103",
+   "words": 282,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0131",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0136",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0170",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0181",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0194",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0202",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0221",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0225",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0253",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0258",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0273",
+   "words": 237,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-egypt-arabia-petraea-measor",
+   "leaf": "p0286",
+   "words": 243,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
