@@ -4447,10 +4447,11 @@
    "place": "London",
    "publisher": "Francis and John Rivington; and P. A. Hannaford, Exeter",
    "images": 304,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-12",
-   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no Measor. Online Books Page: HathiTrust page images only. Wikisource: API search found nothing by him (then rate-limited; title search not completed). Sentence search (“a miserable Bedouin woman appeared before us, and begged a morsel”): nothing. Africa Commons (Coherent Digital) has a listing (403; probably harvested scans): look again before starting. Reprints: print on demand only. Rule 4: first-person narrative (Malta, Alexandria, up the Nile to Abu Simbel, Cairo, Suez, Sinai, Aqaba, Petra, Hebron, Jerusalem, Dead Sea, Galilee, Damascus, Baalbek, Beirut). Not checked: WorldCat; Faded Page.",
-   "note": "Scan: Library of Congress, 600 ppi, 304 images, jp2; clean. Folios 1–274 with no gaps (IA page_numbers.json). A frontispiece wood-engraving (caption sideways), a vignette of Philæ on the contents leaf (leaf 14), a list of subscribers (about 4 pp.). Nine chapters and an appendix. A few footnotes (scripture references). A clergyman's tour; camel disputes, a storm in camp, Jebel Musa. Some anti-Catholic and anti-Orthodox asides. No long s."
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no Measor. Online Books Page: HathiTrust page images only. Wikisource: API search found nothing by him (then rate-limited; title search not completed). Sentence search (“a miserable Bedouin woman appeared before us, and begged a morsel”): nothing. Africa Commons (Coherent Digital) has a listing (403; probably harvested scans): look again before starting. Reprints: print on demand only. Rule 4: first-person narrative (Malta, Alexandria, up the Nile to Abu Simbel, Cairo, Suez, Sinai, Aqaba, Petra, Hebron, Jerusalem, Dead Sea, Galilee, Damascus, Baalbek, Beirut). Not checked: WorldCat; Faded Page. Re-checked 2026-12-14 (session): web search; the Africa Commons listing mirrors the HathiTrust scan record (not a reading edition); a Blackwell's listing is a print-on-demand facsimile.",
+   "note": "Scan: Library of Congress, 600 ppi, 304 images, jp2; clean. Folios 1–274 with no gaps (IA page_numbers.json). A frontispiece wood-engraving (caption sideways), a vignette of Philæ on the contents leaf (leaf 14), a list of subscribers (about 4 pp.). Nine chapters and an appendix. A few footnotes (scripture references). A clergyman's tour; camel disputes, a storm in camp, Jebel Musa. Some anti-Catholic and anti-Orthodox asides. No long s.",
+   "started": "2026-12-14"
   },
   {
    "ia": "journaloffivewee00stut",
@@ -4533,6 +4534,95 @@
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no match. Online Books Page: none. Wikisource: nothing. Sentence search (“I have always heard that your people are horrid”): nothing. Biodiversity Heritage Library has page images with OCR (does not count). Reprints: print on demand only. Rule 4: first-person narrative of the author's 1912 journey. Not checked: Faded Page, WorldCat.",
    "note": "University of Toronto scan, 500 ppi, jp2 (alternatives: toriverplateback00holl, toriverplateback00hollrich, cu31924021078161). About xviii + 387 pp.; page map continuous to p. 387. 8 colour plates from the author's sketches, about 32 halftone plates (many with two photographs) and 32 figures in the text: heavy image work. Holland, director of the Carnegie Museum, takes a replica of Diplodocus to La Plata in 1912: Bahia, Rio, Santos, Montevideo, Buenos Aires, La Plata, the Paraná delta, Tucumán, São Paulo, home by Trinidad. Chapter I a short popular account of the geological ages."
+  },
+  {
+   "ia": "cu31924023017704",
+   "slug": "summer-ride-western-tibet-duncan",
+   "title": "A Summer Ride through Western Tibet",
+   "author": "Jane E. Duncan",
+   "year": 1906,
+   "place": "London",
+   "publisher": "Smith, Elder & Co.",
+   "images": 456,
+   "status": "queued",
+   "checked": "2026-12-14",
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; Online Books Page lists IA page images only; quoted-sentence web search found no text (Wikisource covered by web search only, API not reachable). Reprints: Collins Clear-Type Press about 1920 (before 1950: no bar); HardPress 2013, Alpha Edition 2019 (print on demand); an ICIMOD record of a 2010 Barnes & Noble ebook 'reprint' (a digitised e-text, not a publisher's edition; look before starting). Open Library shows no other edition. Not checked: WorldCat, Faded Page, DP in progress. Re-vetted from rejected: 'Collins Clear-Type reprint about 1920'.",
+   "note": "Cornell scan (Kirtas, 300 ppi, jp2), xviii + 341 pp.; folios continuous through p. 340, no text page missing. 93 illustrations and a map, about 25 as plates (list of plates), the rest in the text; not counted plate by plate. A Scotswoman's pony journey of 1904 through Kashmir, Ladakh and Baltistan: monasteries, villages, her servants, the Himis festival; plain, observant, lightly humorous."
+  },
+  {
+   "ia": "hawaiiandrevolut00krou",
+   "slug": "hawaii-and-a-revolution-krout",
+   "title": "Hawaii and a Revolution: The Personal Experiences of a Correspondent in the Sandwich Islands during the Crisis of 1893 and Subsequently",
+   "author": "Mary H. Krout",
+   "year": 1898,
+   "place": "New York",
+   "publisher": "Dodd, Mead and Company",
+   "images": 374,
+   "status": "waiting",
+   "checked": "2026-12-14",
+   "waiting_for": "Tom: does an Elibron/Adamant facsimile count as a real edition (preferences.md, question of 2026-12-14)?",
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found no text; LoC and rucont.ru hold scans or raw OCR only (do not count). Reprints: Adamant/Elibron 2001, Kessinger 2007, Creative Media Partners 2018–22; no other edition found (Open Library). Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted (Elibron 2001)'.",
+   "note": "BYU–Hawaii scan, 650 ppi, jp2; x + 329 pp.; folios continuous; frontispiece and 8 plates. A Chicago Inter-Ocean correspondent in Honolulu in 1893 and later: interviews with the ex-queen, Molokai, Hilo, Kilauea; a 31-page historical introduction. Lively reporting, strongly pro-annexation and dismissive of Hawaiian rule."
+  },
+  {
+   "ia": "seasonswithseaho00lamo",
+   "slug": "seasons-with-the-sea-horses-lamont",
+   "title": "Seasons with the Sea-Horses; or, Sporting Adventures in the Northern Seas",
+   "author": "James Lamont",
+   "year": 1861,
+   "place": "London",
+   "publisher": "Hurst and Blackett",
+   "images": 386,
+   "status": "waiting",
+   "checked": "2026-12-14",
+   "waiting_for": "Tom: does an Elibron/Adamant facsimile count as a real edition (preferences.md, question of 2026-12-14)?",
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; Online Books Page lists IA page images only; quoted-sentence search found nothing. Reprints: Elibron/Adamant, Kessinger 2007, Salzwasser 2022, Legare Street 2023; a 1980 Lost Cause Press microfiche (not an edition). Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Elibron Classics'.",
+   "note": "Smithsonian scan, 400 ppi, jp2; viii + 312 pp.; folios continuous (leaves 145–146 skipped by IA near p. 113: look at them). 7 plates, a vignette and a route map listed. Toronto scan of the Harper 1861 edition as a fallback (seasonswithseaho00lamouoft). Walrus, seal and bear hunting around Spitsbergen in 1858–59."
+  },
+  {
+   "ia": "russianjourney00procuoft",
+   "slug": "russian-journey-proctor",
+   "title": "A Russian Journey",
+   "author": "Edna Dean Proctor",
+   "year": 1872,
+   "place": "Boston",
+   "publisher": "James R. Osgood and Company",
+   "images": 342,
+   "status": "waiting",
+   "checked": "2026-12-14",
+   "waiting_for": "Tom: does an Elibron/Adamant facsimile count as a real edition (preferences.md, question of 2026-12-14)?",
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found nothing. Reprints: Houghton Mifflin revised editions 1890–1913 (before 1950); Adamant 2001, Kessinger 2008, Read Books 2010, British Library HPE 2011, HardPress. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Adamant Media 2001'.",
+   "note": "Toronto scan, 400 ppi, jp2; 321 pp., first edition; folios continuous; no illustrations. An American poet's journey of 1869 from St Petersburg and Moscow down the Volga to the Crimea."
+  },
+  {
+   "ia": "journalistinholy00copprich",
+   "slug": "journalist-in-the-holy-land-copping",
+   "title": "A Journalist in the Holy Land: Glimpses of Egypt and Palestine",
+   "author": "Arthur E. Copping",
+   "year": 1912,
+   "place": "New York",
+   "publisher": "Fleming H. Revell Company",
+   "images": 354,
+   "status": "waiting",
+   "checked": "2026-12-14",
+   "waiting_for": "Tom: does an Elibron/Adamant facsimile count as a real edition (preferences.md, question of 2026-12-14)?",
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found nothing. Reprints: Elibron Classics, Creative Media Partners 2022. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'Elibron Classics facsimile; scan lacks the plate facing p. 88'.",
+   "note": "UC scan, 400 ppi, jp2; xiv + 248 pp.; folios continuous. 16 coloured plates by Harold Copping and drawings in the text; the plate facing p. 88 is missing in every scan seen (say so in notes_on_text). Two brothers riding and camping through Galilee to Jerusalem, Bethlehem and the Dead Sea, after Cairo."
+  },
+  {
+   "ia": "b30497826",
+   "slug": "letters-from-italy-sharp",
+   "title": "Letters from Italy, Describing the Customs and Manners of That Country, in the Years 1765, and 1766",
+   "author": "Samuel Sharp",
+   "year": 1767,
+   "place": "London",
+   "publisher": "Henry and Cave",
+   "images": 330,
+   "status": "waiting",
+   "checked": "2026-12-14",
+   "waiting_for": "Tom: does an Elibron/Adamant facsimile count as a real edition (preferences.md, question of 2026-12-14)?",
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; Online Books Page lists IA page images only; quoted-sentence search found nothing; ECCO holds the 1766 text (does not count). Reprints: Adamant/Elibron 2005, Creative Media Partners 2018; no modern edition found. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted (Elibron 2005)'.",
+   "note": "Wellcome scan, 300 ppi, jp2; 307 pp., third edition; folios continuous; no plates. Long s throughout. A London surgeon's letters from Naples, Rome and elsewhere, with the 'Admonition' on crossing the Alps."
   }
  ],
  "rejected": [
@@ -4652,18 +4742,8 @@
    "checked": "2026-11-19"
   },
   {
-   "title": "Mary H. Krout, Hawaii and a Revolution",
-   "why": "reprinted (Elibron 2001)",
-   "checked": "2026-11-19"
-  },
-  {
    "title": "Helen Sanborn, A Winter in Central America and Mexico",
    "why": "reprinted (Popol Vuh Museum)",
-   "checked": "2026-11-19"
-  },
-  {
-   "title": "Samuel Sharp, Letters from Italy",
-   "why": "reprinted (Elibron 2005)",
    "checked": "2026-11-19"
   },
   {
@@ -5032,18 +5112,8 @@
    "checked": "2026-11-22"
   },
   {
-   "title": "James Lamont, Seasons with the Sea-Horses (1861), cu31924014116028",
-   "why": "reprinted by Elibron Classics",
-   "checked": "2026-11-22"
-  },
-  {
    "title": "W. S. Percival, The Land of the Dragon (1889), cu31924079597948",
    "why": "reprinted by Cambridge University Press 2010",
-   "checked": "2026-11-22"
-  },
-  {
-   "title": "Edna Dean Proctor, A Russian Journey (1872/1899), russianjourney01proc",
-   "why": "reprinted by Adamant Media 2001",
    "checked": "2026-11-22"
   },
   {
@@ -5320,11 +5390,6 @@
   {
    "title": "Jack, The Back Blocks of China",
    "why": "Greenwood 1969, Elibron, White Lotus 2008 reprints",
-   "checked": "2026-11-27"
-  },
-  {
-   "title": "Duncan, A Summer Ride through Western Tibet",
-   "why": "Collins Clear-Type reprint about 1920",
    "checked": "2026-11-27"
   },
   {
@@ -5812,11 +5877,6 @@
   {
    "title": "Doughty, Afoot through the Kashmir Valleys (1901)",
    "why": "reprinted, Sagar, New Delhi, 1971; Gulshan Books, 2017",
-   "checked": "2026-12-07"
-  },
-  {
-   "title": "Copping, A Journalist in the Holy Land (1911)",
-   "why": "Elibron Classics facsimile (a real reprint); scan lacks the plate facing p. 88",
    "checked": "2026-12-07"
   },
   {
