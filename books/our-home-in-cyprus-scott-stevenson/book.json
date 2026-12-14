@@ -1,6 +1,6 @@
 {
  "id": "our-home-in-cyprus-scott-stevenson",
- "version": 2,
+ "version": 3,
  "date": "2026-12-14",
  "title": "Our Home in Cyprus",
  "short_title": "Our Home in Cyprus",
@@ -32,6 +32,11 @@
    "version": 2,
    "date": "2026-12-14",
    "note": "15 errors found by the weekly re-transcription check of 2026-12-13 corrected: in the publisher’s catalogue the run-over lines of titles are printed in small capitals (p0389). Printer’s error marked: a comma for the full stop after “10s. 6d” (p0389)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-14",
+   "note": "The publisher’s catalogue proofread again against the scan: 95 corrections (leaves p0379–p0414): run-over lines of titles printed in small capitals (63), straight apostrophes made curly (22) and one full stop removed, figures printed upright moved out of the italics (4) and the italic s. and d. of two table heads, one heading’s capitals; printer’s errors marked: “Dem” for “Demy” (p0391) and “SKEDCHES” (p0402)."
   }
  ],
  "regions": [
@@ -109,12 +114,12 @@
   "p0068"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-29",
   "pages": 25,
   "recall": "124/124",
   "real_errors": 0,
   "fixed": 0,
-  "note": "text unchanged except listed fixes (v1: 6 random pages (30/30) and the 19 pages first read by OCR (94/94); one candidate, not an error (P.M. in small capitals).)"
+  "note": "text unchanged except listed fixes (v3: the publisher’s catalogue proofread again against the scan, 95 corrections; v1: 6 random pages (30/30) and the 19 pages first read by OCR (94/94); one candidate, not an error (P.M. in small capitals).)"
  }
 }

@@ -40,6 +40,7 @@ Scan check: all 11 sheets and 12 leaves at full size (Opus subagent, 2026-11-29)
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 2 | 2026-12-14 | PASS: our-home-in-cyprus-scott-stevenson v2 — 0 to fix, 4 waived; to look at: hyphen-joins 4, folios 2, contents 1, openings 1, verse-joins 1, accents 3, serial-commas 1, doubled-words 1, closed-compounds 11, missing-stop 1 — tools@b263fb947 2026-12-14 | as v1 (text unchanged except listed fixes) | 15 errors found by the weekly re-transcription audit of 2026-12-13, corrected (p0389: run-over title lines in small capitals); printer’s error marked: comma after “10s. 6d” (errata 2026-12-13) |
+| 3 | 2026-12-14 | PASS: our-home-in-cyprus-scott-stevenson v3 — 0 to fix, 4 waived; to look at: hyphen-joins 4, folios 2, contents 1, openings 1, verse-joins 1, accents 3, serial-commas 1, doubled-words 1, closed-compounds 11, missing-stop 1 — tools@8864882ff 2026-12-14 | as v1 (text unchanged except listed fixes) | the publisher’s catalogue (p0379–p0414) proofread again against the scan (errata 2026-12-14): 95 corrections — run-over title lines in small capitals 63, apostrophes 22, a full stop 1, figures out of italics 4, italic s./d. heads 2, a heading’s capitals 1; printer’s errors marked: “Dem” (p0391), “SKEDCHES” (p0402). Opus proofreading run $13.1, every page then read on crops |
 
 ## Known issues
 - The map named on the title page is not in the scanned copy (said in `notes_on_text`).

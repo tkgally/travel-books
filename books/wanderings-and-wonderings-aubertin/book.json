@@ -1,6 +1,6 @@
 {
  "id": "wanderings-and-wonderings-aubertin",
- "version": 3,
+ "version": 4,
  "date": "2026-12-14",
  "title": "Wanderings & Wonderings",
  "subtitle": "India, Burma, Kashmir, Ceylon, Singapore, Java, Siam, Japan, Manila, Formosa, Korea, China, Cambodia, Australia, New Zealand, Alaska, the States",
@@ -72,6 +72,11 @@
    "version": 3,
    "date": "2026-12-14",
    "note": "16 errors found by the weekly re-transcription check of 2026-12-13 corrected: in the publisher’s catalogue the figures of “8vo”, “12mo”, “24mo” and “32mo” are printed upright, only “vo” and “mo” italic (p0499)."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-14",
+   "note": "The publisher’s catalogue proofread again against the scan: 1,412 corrections (leaves p0480–p0559): 1,307 figures printed upright moved out of the italics (in 901 runs such as “Crown 8vo”, where only “Crown” and “vo” are italic, prices and volume numbers), 97 straight apostrophes made curly, and 8 corrections of small capitals (“Cox” six times, “Laws”, and “Etc.” in the contents)."
   }
  ],
  "divisions": [
@@ -303,12 +308,12 @@
   "p0173"
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-23",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
   "fixed": 0,
-  "note": "text unchanged except listed fixes (v1: 1 candidate: the capitals of a heading in the publisher’s list, not an error)"
+  "note": "text unchanged except listed fixes (v4: the publisher’s catalogue proofread again against the scan, 1,412 corrections; v1: 1 candidate: the capitals of a heading in the publisher’s list, not an error)"
  }
 }
