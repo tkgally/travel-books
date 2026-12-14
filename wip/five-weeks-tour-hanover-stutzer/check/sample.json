@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "five-weeks-tour-hanover-stutzer",
+ "bookdir": "wip/five-weeks-tour-hanover-stutzer",
+ "version": 1,
+ "seed": "five-weeks-tour-hanover-stutzer v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 29156,
+ "strata": {
+  "book": {
+   "words": 29156,
+   "pages": 205,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0024",
+   "words": 146,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0026",
+   "words": 148,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0055",
+   "words": 139,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0056",
+   "words": 137,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0063",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0072",
+   "words": 155,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0089",
+   "words": 147,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0099",
+   "words": 146,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0106",
+   "words": 139,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0108",
+   "words": 143,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0136",
+   "words": 146,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0143",
+   "words": 148,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0144",
+   "words": 146,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0171",
+   "words": 137,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0198",
+   "words": 159,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0218",
+   "words": 143,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "five-weeks-tour-hanover-stutzer",
+   "leaf": "p0219",
+   "words": 140,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+# tess_compare: 218 pages; 26 word items; 0 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+## Words
+p0009: print?   file “Weeks”, tesseract “Wecks”
+p0020: misread? file “surfacc”, tesseract “surface”
+p0022: print?   file “following”, tesseract “followimg”
+p0022: print?   file “going”, tesseract “geing”
+p0046: print?   file “into”, tesseract “mto”
+p0048: print?   file “soon”, tesseract “svon”
+p0051: print?   file “being”, tesseract “heing”
+p0056: print?   file “linen”, tesseract “Imen,”
+p0072: print?   file “linen”, tesseract “lmen.”
+p0074: print?   file “concerts”, tesseract “coneerts,”
+p0074: print?   file “virtue”, tesseract “yirtue”
+p0080: print?   file “resembling”, tesseract “resembliig”
+p0083: print?   file “ascend”, tesseract “‘scend”
+p0112: print?   file “keeping”, tesseract “keepmg”
+p0114: print?   file “one”, tesseract “ene”
+p0126: print?   file “nine”, tesseract “nime”
+p0133: print?   file “the”, tesseract “ithe”
+p0138: print?   file “advantage”, tesseract “adyantage.”
+p0145: print?   file “box”, tesseract “bex”
+p0156: print?   file “been”, tesseract “heen”
+p0169: print?   file “farms”, tesseract “farmis”
+p0172: print?   file “horses”, tesseract “horsés,”
+p0179: print?   file “military”, tesseract “mnilitary”
+p0198: print?   file “two”, tesseract “twe”
+p0217: print?   file “took”, tesseract “teok”
+p0220: print?   file “both”, tesseract “beth”
