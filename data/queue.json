@@ -4447,11 +4447,13 @@
    "place": "London",
    "publisher": "Francis and John Rivington; and P. A. Hannaford, Exeter",
    "images": 304,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no Measor. Online Books Page: HathiTrust page images only. Wikisource: API search found nothing by him (then rate-limited; title search not completed). Sentence search (“a miserable Bedouin woman appeared before us, and begged a morsel”): nothing. Africa Commons (Coherent Digital) has a listing (403; probably harvested scans): look again before starting. Reprints: print on demand only. Rule 4: first-person narrative (Malta, Alexandria, up the Nile to Abu Simbel, Cairo, Suez, Sinai, Aqaba, Petra, Hebron, Jerusalem, Dead Sea, Galilee, Damascus, Baalbek, Beirut). Not checked: WorldCat; Faded Page. Re-checked 2026-12-14 (session): web search; the Africa Commons listing mirrors the HathiTrust scan record (not a reading edition); a Blackwell's listing is a print-on-demand facsimile.",
    "note": "Scan: Library of Congress, 600 ppi, 304 images, jp2; clean. Folios 1–274 with no gaps (IA page_numbers.json). A frontispiece wood-engraving (caption sideways), a vignette of Philæ on the contents leaf (leaf 14), a list of subscribers (about 4 pp.). Nine chapters and an appendix. A few footnotes (scripture references). A clergyman's tour; camel disputes, a storm in camp, Jebel Musa. Some anti-Catholic and anti-Orthodox asides. No long s.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "ia": "journaloffivewee00stut",

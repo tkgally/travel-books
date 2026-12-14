@@ -2604,6 +2604,23 @@ class NoteParagraphs(unittest.TestCase):
         self.assertTrue(any("[[fn para]] with no earlier note" in x for x in w))
 
 
+class ItalicHyphenJoin(unittest.TestCase):
+    """A word split at a page break inside italics (<i>Sun-</i> | <i>day</i>) is joined like any other (review after 231 books)."""
+
+    def test_joined(self):
+        book, w = comp(["[[page 1]]\n# One\n\nThe <i>boule-</i>", "[[page 2]]\n[[cont]]<i>versement</i> was complete."])
+        self.assertEqual(inline.plain(texts(book)[1]), "The bouleversement was complete.")
+        self.assertTrue(any("boule" in x for x in w), w)
+
+    def test_kept_compound(self):
+        book, _ = comp(["[[page 1]]\n# One\n\nThe <i>anting-</i>", "[[page 2]]\n[[cont]]<i>anting</i> is old."], keep_hyphens=["p0002"])
+        self.assertEqual(inline.plain(texts(book)[1]), "The anting-anting is old.")
+
+    def test_small_capitals(self):
+        book, _ = comp(["[[page 1]]\n# One\n\n<sc>fireflies—new-</sc>", "[[page 2]]\n[[cont]]<sc>castle</sc> road."])
+        self.assertEqual(inline.plain(texts(book)[1]), "fireflies—newcastle road.")
+
+
 class CorrectionOrder(unittest.TestCase):
     """The book page lists printer's errors in page order: a correction in a footnote on an early page comes before
     one in the text of a later page of the same division (*A Visit to My Father-Land*, 2026-12-11). Invented text."""
