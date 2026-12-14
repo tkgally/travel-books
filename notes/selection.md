@@ -22,9 +22,9 @@
    other than brief excerpts. **A reprint or new edition published before 1950 does not count** (so a later
    printing such as Harper's of 1919 of *Going Down from Jerusalem* is no bar). Print-on-demand reprints of the
    scan (Kessinger, Forgotten Books, Palala, Nabu, Wentworth, HardPress, Franklin Classics, BiblioLife,
-   Creative Media Partners, Legare Street, Hansebooks, Sagwan, CreateSpace replicas and the like) never count. A
+   Creative Media Partners, Legare Street, Hansebooks, Sagwan, Elibron Classics/Adamant Media (Tom, 2026-12-14), CreateSpace replicas and the like) never count. A
    real edition by a regular publisher after 1950 does: reset type, a publisher's or scholarly edition, or a
-   facsimile from an established press (Cambridge Library Collection, Elibron/Adamant, Gorgias, Arno, Ganesha,
+   facsimile from an established press (Cambridge Library Collection, Gorgias, Arno, Ganesha,
    Routledge, Virago, Eland, Dover …). A translation into another language is not an edition of the English book.
    When the date of a reprint cannot be found, record that in the row and treat it as `waiting`, as before.
 4. **The book** (loosened, Tom, 2026-12-14). First-hand nonfiction by someone who travelled or lived away from
