@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "nile-journal-hornby",
+ "bookdir": "wip/nile-journal-hornby",
+ "version": 1,
+ "seed": "nile-journal-hornby v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 48209,
+ "strata": {
+  "book": {
+   "words": 48209,
+   "pages": 175,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0029",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0037",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0039",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0044",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0052",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0070",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0075",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0128",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0136",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0140",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0163",
+   "words": 307,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0167",
+   "words": 306,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0172",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0174",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0197",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0216",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "nile-journal-hornby",
+   "leaf": "p0221",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

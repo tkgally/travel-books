@@ -23,5 +23,143 @@
    "date": "2026-12-14",
    "note": "First publication."
   }
- ]
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Notes by M. L. H."
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0227",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "toc_entries": [
+  {
+   "at": "p0013",
+   "starts": "November 24th, 1905.",
+   "title": "24 November – 4 December 1905: The voyage out by Gibraltar and Marseilles"
+  },
+  {
+   "at": "p0027",
+   "starts": "Tuesday, Dec. 5th.",
+   "title": "5–11 December: Port Said, Cairo, and the start up the Nile"
+  },
+  {
+   "at": "p0039",
+   "starts": "Tuesday, Dec. 12th, 5th day.",
+   "title": "12–22 December: Up the river to Assiout"
+  },
+  {
+   "at": "p0049",
+   "starts": "Saturday, Dec. 23rd, 16th day.",
+   "title": "23–28 December: Assiout, Christmas, and Girgeh"
+  },
+  {
+   "at": "p0057",
+   "starts": "Friday, Dec. 29th, 22nd day.",
+   "title": "29 December 1905 – 2 January 1906: Abydos, the New Year, and Dendera"
+  },
+  {
+   "at": "p0070",
+   "starts": "Wednesday, Jan. 3rd, 27th day.",
+   "title": "3–7 January: Karnak and Luxor"
+  },
+  {
+   "at": "p0082",
+   "starts": "Monday, Jan. 8th, 32nd day.",
+   "title": "8–12 January: Esneh, Edfou, and Kom Ombo"
+  },
+  {
+   "at": "p0091",
+   "starts": "Saturday, Jan. 13th, 37th day.",
+   "title": "13–16 January: Assouan, the dam, and Philæ"
+  },
+  {
+   "at": "p0103",
+   "starts": "Wednesday, Jan. 17th, 41st day.",
+   "title": "17–22 January: Kalabsheh to Wady es Sabua"
+  },
+  {
+   "at": "p0116",
+   "starts": "Tuesday, Jan. 23rd, 47th day.",
+   "title": "23–27 January: Korosko, Amada, and Abou Simbel"
+  },
+  {
+   "at": "p0129",
+   "starts": "Sunday, Jan. 28th, 52nd day.",
+   "title": "28 January – 2 February: Wady Halfa"
+  },
+  {
+   "at": "p0139",
+   "starts": "Saturday, Feb. 3rd.",
+   "title": "3–5 February: By train to Khartoum; Omdurman"
+  },
+  {
+   "at": "p0148",
+   "starts": "Start in steamer",
+   "title": "6–11 February: Up the White Nile to Gor Abu Guma"
+  },
+  {
+   "at": "p0156",
+   "starts": "Monday, Feb. 12th.",
+   "title": "12–14 February: The battlefield of Omdurman and back to Halfa"
+  },
+  {
+   "at": "p0170",
+   "starts": "Thursday, Feb. 15th, 58th day.",
+   "title": "15–19 February: Down to Abou Simbel and the tomb of Pennut"
+  },
+  {
+   "at": "p0181",
+   "starts": "Tuesday, Feb. 20th, 63rd day.",
+   "title": "20–27 February: Derr, Korosko, and a tug to Assouan"
+  },
+  {
+   "at": "p0190",
+   "starts": "Wednesday, Feb. 28th, Ash Wednesday, 71st day.",
+   "title": "28 February – 4 March: Silsileh, Edfu, and Luxor"
+  },
+  {
+   "at": "p0195",
+   "starts": "Monday, March 5th, 76th day.",
+   "title": "5–7 March: Thebes and Karnak"
+  },
+  {
+   "at": "p0206",
+   "starts": "Thursday, March 8th, 79th day.",
+   "title": "8–17 March: Dendera, illness, and down to Cairo"
+  },
+  {
+   "at": "p0216",
+   "starts": "Sunday, March 18th, 89th and last day.",
+   "title": "18–22 March: The Mena Hotel and the Pyramids"
+  }
+ ],
+ "regions": [
+  "Egypt",
+  "Sudan"
+ ],
+ "period": "1905–1906",
+ "summary": [
+  "Emily Hornby, who had travelled before in Egypt, Sinai, and the Alps, kept this journal from 24 November 1905 to 22 March 1906. She sailed by P. & O. to Port Said, with M. and F. joining the ship at Marseilles. The three went up the Nile from Cairo in a hired dahabeah, the Hélène, to Luxor, Assouan, Philæ, Abou Simbel, and Wady Halfa. From there they went by train to Khartoum and by steamer up the White Nile, before coming back down the river to Cairo.",
+  "She writes of the temples and tombs, the dragoman and crew, Khartoum and the battlefield of Omdurman, and the palms drowned by the new dam at Assouan. The journal breaks off in mid-sentence; a note by M. L. H., who had it printed, says that she died soon after reaching home in April 1906. The plates in this second issue are from drawings by F. M. Hornby."
+ ],
+ "notes_on_text": [
+  "The journal has no divisions of its own; the contents entries, by dates and places, are the editor’s.",
+  "A leaf of plate paper between pp. 52 and 53 is blank in the scanned copy: a plate not printed, or missing.",
+  "The drawings carry the artist’s handwritten notes of place and date, which are part of the pictures; only three plates have a printed caption (“See Page …”)."
+ ],
+ "omitted_from_reading": "The index is in the JSON only."
 }
