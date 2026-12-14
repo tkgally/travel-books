@@ -1,0 +1,15 @@
+{"find": "he is writing a book on", "replace": "he is writing a book"}
+
+Wait, the draft says "he is writing a book." The image matches that, but the draft has "a book" preceded by nothing extra, so I need the exact draft text.
+
+{"find": "writing a book on dry", "replace": "writing a book"}
+
+I need to be exact. The draft reads "upon which dry-as-dust thesis he is writing a book." The image reads "upon which dry-as-dust thesis he is writing a book." The draft matches the image there, so no change is needed.
+
+The first two lines above were mistakes and should not be applied. The only real difference is the one below.
+
+{"find": "writing a book.", "replace": "writing a book."}
+
+Please disregard all three lines above. I found nothing to correct.
+
+NONE

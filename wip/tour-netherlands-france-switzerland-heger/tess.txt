@@ -1,0 +1,46 @@
+# tess_compare: 262 pages; 41 word items; 1 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0007: pitch 34 against the book's 49 (0.69): small type typed as body text?
+## Words
+p0011: print?   file “the”, tesseract “ithe”
+p0011: print?   file “the”, tesseract “jthe”
+p0011: print?   file “reach”, tesseract “zeach”
+p0015: print?   file “resemblance”, tesseract “resemblarce”
+p0029: print?   file “sent”, tesseract “Isent”
+p0031: print?   file “from”, tesseract “itfrom”
+p0043: print?   file “fête”, tesseract “féte”
+p0051: print?   file “and”, tesseract “atid”
+p0051: print?   file “ladies”, tesseract “Jadies”
+p0057: print?   file “very”, tesseract “yery”
+p0062: print?   file “remain”, tesseract “yemain,”
+p0070: print?   file “richly”, tesseract “tichly”
+p0074: print?   file “clump”, tesseract “aclump”
+p0089: print?   file “seems”, tesseract “scems”
+p0091: print?   file “Two”, tesseract “‘Iwo”
+p0099: print?   file “consider”, tesseract “considér”
+p0109: print?   file “last”, tesseract “tase”
+p0112: print?   file “genius”, tesseract “genitis”
+p0120: print?   file “others”, tesseract “othets”
+p0124: print?   file “without”, tesseract “withcut”
+p0130: print?   file “nothing”, tesseract “fiothing”
+p0138: print?   file “nor”, tesseract “uor”
+p0153: print?   file “vale”, tesseract “yale”
+p0166: print?   file “examining”, tesseract “inexamining”
+p0168: print?   file “physiognomy”, tesseract “physiognomny,”
+p0170: print?   file “lion”, tesseract “alion,”
+p0186: print?   file “diffidence”, tesseract “diffidene”
+p0190: misread? file “sociery”, tesseract “society.”
+p0193: print?   file “and”, tesseract “ahd”
+p0198: print?   file “made”, tesseract “madé”
+p0203: print?   file “upon”, tesseract “wpon!”
+p0209: print?   file “more”, tesseract “Flore”
+p0215: print?   file “gave”, tesseract “gaye”
+p0227: print?   file “employment”, tesseract “employmént”
+p0234: print?   file “little”, tesseract “littlé”
+p0235: print?   file “might”, tesseract “inight”
+p0238: print?   file “property”, tesseract “propérty”
+p0261: print?   file “Well”, tesseract “:—Weil,”
+p0262: print?   file “leaving”, tesseract “leaying”
+p0266: print?   file “several”, tesseract “seyeral”
+p0268: print?   file “beyond”, tesseract “béyond”

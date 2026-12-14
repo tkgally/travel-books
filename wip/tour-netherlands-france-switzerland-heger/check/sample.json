@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "tour-netherlands-france-switzerland-heger",
+ "bookdir": "wip/tour-netherlands-france-switzerland-heger",
+ "version": 1,
+ "seed": "tour-netherlands-france-switzerland-heger v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 52923,
+ "strata": {
+  "book": {
+   "words": 52923,
+   "pages": 252,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0036",
+   "words": 220,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0040",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0046",
+   "words": 204,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0051",
+   "words": 205,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0054",
+   "words": 228,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0072",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0076",
+   "words": 231,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0081",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0094",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0132",
+   "words": 192,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0169",
+   "words": 212,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0179",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0181",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0228",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0250",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0252",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-netherlands-france-switzerland-heger",
+   "leaf": "p0263",
+   "words": 215,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

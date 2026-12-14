@@ -1,0 +1,5 @@
+judge opus: 5 spots on 5 pages: {'verified': 2, 'draft': 3}; cost $0.21
+p0043 #1 [draft, sure: medium] draft '[[page 23]]' | verified '[[page 25]]' | judge reads '[[page 23]]'
+p0184 #1 [draft, sure: medium] draft 'waistcoat only' | verified 'waist-coat only' | judge reads 'waistcoat only'
+p0190 #1 [draft, sure: medium] draft 'sociery' | verified 'society' | judge reads 'sociery'
+p0207 #1 [verified, sure: medium] draft 'IT is more' | verified 'I<sc>t</sc> is more' | judge reads 'I<sc>t</sc> is more'

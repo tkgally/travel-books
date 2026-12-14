@@ -1,0 +1,57 @@
+{
+ "p0023": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IN the vehicle",
+   "replace": "I<sc>n</sc> the vehicle",
+   "draft": "IN the vehicle",
+   "verified": "I<sc>n</sc> the vehicle",
+   "context": "[[page 5]] ⏎  ⏎ # Letter II. ⏎  ⏎ [[right]] <i>Brussels.</i> ⏎  ⏎ IN the vehicle I have described to you, drawn by a pair of good horses, un"
+  }
+ ],
+ "p0043": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 23]]",
+   "replace": "[[page 25]]",
+   "draft": "[[page 23]]",
+   "verified": "[[page 25]]",
+   "context": "[[page 23]] ⏎  ⏎ [[cont]]skeletons of men and horses appeared in my fancy’s"
+  }
+ ],
+ "p0184": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "waistcoat only",
+   "replace": "waist-coat only",
+   "draft": "waistcoat only",
+   "verified": "waist-coat only",
+   "context": " the chapter, for it’s not worth while going about with the waistcoat only. ⏎ "
+  }
+ ],
+ "p0190": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "sociery",
+   "replace": "society",
+   "draft": "sociery",
+   "verified": "society",
+   "context": "and in no way been losers, but by the absence of their dear sociery. Sweet is the blending of congenial minds! with this the ru"
+  }
+ ],
+ "p0207": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IT is more",
+   "replace": "I<sc>t</sc> is more",
+   "draft": "IT is more",
+   "verified": "I<sc>t</sc> is more",
+   "context": "[[page 189]] ⏎  ⏎ # Letter IX. ⏎  ⏎ [[right]] <i>St. Dizier.</i> ⏎  ⏎ IT is more than a month since my last letter, yet till now I have scar"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{"find": "Boodhist temples", "replace": "Boodhist temples"}
+{"find": "great Boodh. The", "replace": "great Boodh. The"}
+
+Both of those edits replace the text with an identical string, so they change nothing. I could find no differences from the image to report. Reading the page against the draft, I did find one real error:
+
+{"find": "Boodh had asserted", "replace": "Boodh had asserted"}
+
+That one is also identical. The page is confirmed as follows:
+
+- "Boodhist" and "Boodh" are printed as "Boodhist" and "Boodh" on the scan, with "Boodh" at the end of the first paragraph where the page prints "Boodh".
+- The page prints "Boodh" in "great Boodh." as "Boodh.", and the draft has "Boodh." too.
+
+Overall I found no needed change on this page.
+
+NONE
