@@ -1,0 +1,95 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0102: …nd all wore sa-|bres. They were… (hyphen removed; check)
+            - hyphen join at p0154: …wers are inter-|wrought with th… (hyphen removed; check)
+            - hyphen join at p0179: …h can be conve-|niently reached… (hyphen removed; check)
+            - hyphen join at p0288: …nd practise ty-|rannical extort… (hyphen removed; check)
+            - hyphen join at p0326: …ren—were massa-|cred. The Vicer… (hyphen removed; check)
+            - hyphen join at p0356: …hildren, to ma-|nœuvre their pa… (hyphen removed; check)
+            - hyphen join at p0372: …istorted or un-|natural, and th… (hyphen removed; check)
+            - hyphen join at p0383: …by some misman-|agement of the … (hyphen removed; check)
+            - hyphen join at p0413: …r ceased chuck-|ling with delig… (hyphen removed; check)
+            - hyphen join at p0456: … and shown con-|clusively that,… (hyphen removed; check)
+            - hyphen join at p0466: … appoint or de-|pose him. There… (hyphen removed; check)
+            - (and 69 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0011: after the caption: '[[center]] NEW YORK:'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (4)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0073: opening in plain type (no small or full capitals) ('The morning of New-Year’s Day, 1853, daw'); most chapters open in small capitals
+            - p0080: opening in plain type (no small or full capitals) ('As I was bound for China, and could spar'); most chapters open in small capitals
+            - p0110: opening in plain type (no small or full capitals) ('At sunset on the 11th of January, I took'); most chapters open in small capitals
+            - p0388: opening in plain type (no small or full capitals) ('Two days after our arrival at Loo-Choo, '); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (9)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - caravanserai: caravanserai (p0165); caravanseraï (p0151)
+            - diwan: diwan (p0023, p0123, p0126, p0140, p0161, p0175…); diwán (p0140)
+            - exile: exile (p0093, p0231, p0280, p0306, p0489, p0501…); exilé (p0501)
+            - kien: kien (p0307); kïen (p0026, p0323, p0333, p0334, p0335)
+            - mahal: mahal (p0011, p0023, p0118, p0119, p0139, p0148…); mahàl (p0126)
+            - paharrees: paharrees (p0024, p0200); pahàrrees (p0203, p0209)
+            - qua: qua (p0361, p0366, p0472); quà (p0395)
+            - tumai: tumai (p0396, p0468, p0471); tumaï (p0395)
+            - uraga: uraga (p0027, p0428); urága (p0431, p0432, p0434, p0435, p0436, p0437…)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0276: “th” in …——th, and asked me to visit h…
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0157: “shekh” — “sheikh” is common (141; a letter dropped or transposed?)
+            - p0548: “washin” — “washing” is common (602; a letter dropped or transposed?)
+            - p0550: “drinkin” — “drinking” is common (914; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Bayard Taylor, an American journalist and travel writer, made …
+            - book.json summary: … with Hong Kong, Macao, Canton, and the voyage home by the Cape and St. Helena. Eight of…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0472: “chow chow” in …uches, of various kinds; chow chow, or refre…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0037: “bedrooms” (the book also has it hyphenated, 1×)
+            - p0115: “outlived” (the book also has it hyphenated, 1×)
+            - p0121: “indoors” (the book also has it hyphenated, 1×)
+            - p0170: “sidewalks” (the book also has it hyphenated, 1×)
+            - p0175: “bloodstone” (the book also has it hyphenated, 3×)
+            - p0195: “courtyards” (the book also has it hyphenated, 2×)
+            - p0206: “flagstaff” (the book also has it hyphenated, 6×)
+            - p0282: “headquarters” (the book also has it hyphenated, 1×)
+            - p0314: “flagstaffs” (the book also has it hyphenated, 1×)
+            - p0316: “floodtide” (the book also has it hyphenated, 2×)
+            - p0376: “chopsticks” (the book also has it hyphenated, 2×)
+            - p0410: “landlocked” (the book also has it hyphenated, 1×)
+            - p0471: “storeship” (the book also has it hyphenated, 4×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0069: “when He” in …inclined to do the same, when He and I were al…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: visit-to-india-china-japan-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, caption-tail 1, openings 4, accents 9, misprints 1, rare-forms 3, serial-commas 2, doubled-words 1, closed-compounds 13, missing-stop 1 — tools@a3f81f378 2026-12-14
