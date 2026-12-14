@@ -1,4 +1,0 @@
-judge opus: 3 spots on 2 pages: {'verified': 1, 'draft': 2}; cost $0.09
-p0009 #1 [verified, sure: medium] draft '<sc>Fellow of King’s College, Cambridge.</s' | verified '<sc>fellow of king’s college, cambridge.</s' | judge reads '<sc>fellow of king’s college, cambridge.</sc>'
-p0009 #2 [draft, sure: medium] draft '<sc>St. Paul’s Churchyard, and Waterloo Place</sc>;' | verified '<sc>st. paul’s churchyard, and waterloo place</sc>;' | judge reads '<sc>St. Paul’s Churchyard, and Waterloo Place</sc>;'
-p0252 #1 [draft, sure: high] draft '# Chapter IX.' | verified '# Chapter IX' | judge reads '# Chapter IX.'

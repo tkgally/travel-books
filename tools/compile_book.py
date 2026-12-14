@@ -165,8 +165,17 @@ def pbtok(leaf, number):
     return f"⟦pb:{leaf}:{number}⟧"
 
 
+def hyphen_outside(prev):
+    """A word split at a page break inside italics or small capitals ("<i>Sun-</i>" | "<i>day</i>") has its hyphen
+    inside the tag, so the join below did not see it and the editions showed "Sun- day" (38 places in 33 books,
+    found at the review after 231 books): the hyphen is moved outside the tag first."""
+    m = re.search(r"-</(i|b|sc)>$", prev)
+    return prev[:m.start()] + f"</{m.group(1)}>-" if m else prev
+
+
 def join_text(prev, text, leaf, number, keep, warn, what=""):
     tok = pbtok(leaf, number)
+    prev = hyphen_outside(prev)
     if prev.endswith("-"):
         if leaf in keep:
             return prev + tok + text
@@ -347,6 +356,7 @@ def _compile_pages(cfg, pages, images=None):
                 prev = flat[j] if j >= 0 else None
                 if (b["t"] == "p" and any(x["t"] == "image" and x["leaf"] == leaf for x in flat[j + 1:])
                         and prev is not None and prev["t"] == "p" and prev["leaf_end"] == leaf):
+                    prev["text"] = hyphen_outside(prev["text"])
                     if prev["text"].endswith("-") and leaf not in keep:
                         warn(f"hyphen join around an image at {leaf}: …{prev['text'][-15:]}|{no_side(b['text'])[:15]}… (hyphen removed; check)")
                         prev["text"] = prev["text"][:-1] + b["text"]
