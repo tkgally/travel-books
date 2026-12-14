@@ -312,8 +312,10 @@ from books by American and British visitors, with a list of {len(j["books"])} bo
 at the Internet Archive. That project was one of the starting points of this site.</p>
 <p>In November 2026 he decided that the books on the list will be added here gradually, about one in every three books
 published. The site will therefore come to have more books about Japan than about any other country.</p>
-<p>These books are here because they are on the list. The <a href="about.html#which-books">conditions that the other books
-meet</a> are applied to them less strictly: some have been reprinted since 1950 or have a digital text elsewhere, and
+<p>The list has its own limit, set when Tom Gally made it: it includes only books published between 1855 and 1912.
+These books are here because they are on that list. The <a href="about.html#which-books">conditions that the other books
+on this site meet</a>, among them that a book has not been reprinted by a regular publisher since 1950, are applied to
+them less strictly: some have been reprinted since then or have a digital text elsewhere, and
 some are histories, surveys, or guidebooks, not accounts of the author’s own travels. The ones most like the other books
 on this site are being done first. Those that have a text at Project Gutenberg are transcribed afresh from the scans,
 like the rest. All were published before 1914 and are in the public domain in the United States and Japan; where an
