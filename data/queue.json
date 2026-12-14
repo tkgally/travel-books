@@ -4394,11 +4394,13 @@
    "place": "London",
    "publisher": "John Lane, The Bodley Head",
    "images": 426,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (full csv): only her Two Dianas in Somaliland (#54501); no Casuals. Online Books Page: HathiTrust page images only. Wikisource: no page or index (search). Faded Page: none listed via OBP; direct search not scriptable. A digitized text exists in Adam Matthew's subscription database (TAMU catalogue), which does not count. Sentence search (“A grey bear allured us”): no hits. Reprints: Open Library shows only Read Books 2009, CreateSpace and Creative Media Partners 2022 (print-on-demand scan reprints); none real. Rule 4: first-person diary of a 1911 hunting and travel trip by the author and her cousin Cecily (Gibraltar, voyage, Tiflis, Daghestan, Vladikavkaz, Kabarda, over the main chain, stay with a prince); English original. Not checked: WorldCat; DP Canada work in progress. Re-checked 2026-12-14 (session): web search found no free text and no reprint; rule 3 (no reprint by a regular publisher since 1950) met.",
    "note": "Scan: University of California Libraries, 400 ppi, 426 images, jp2 zip and scandata (417 Normal, no foldouts). xii + 331 pp., ending 'THE END' on p. 331, followed by John Lane advertisements. Running heads continuous; the only gaps fall at chapter openings and plate leaves. 22 plates listed (frontispiece 'On the Road in Daghestan' + 21), not counted on the images. 18 chapters. A humorous voice; about a third is tur, bear and ollen hunting (chs. VII–X, XIV–XVI), the rest travel, Tiflis, Caucasian peoples and the prince's household. Ends with four lines quoted from R. W. Service's 'Songs of a Sourdough' ('By permission').",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "ia": "b33280022",
