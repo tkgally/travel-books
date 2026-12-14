@@ -1,0 +1,174 @@
+{
+ "p0008": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "PRINTERS, WHITEFRIARS.",
+   "replace": "P<sc>rinters</sc>, W<sc>hitefriars</sc>.",
+   "draft": "PRINTERS, WHITEFRIARS.",
+   "verified": "P<sc>rinters</sc>, W<sc>hitefriars</sc>.",
+   "context": "age ?]] ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]] BRADBURY AND EVANS, PRINTERS, WHITEFRIARS. ⏎ "
+  }
+ ],
+ "p0032": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sup>o</sup>.",
+   "replace": "C°",
+   "draft": "C<sup>o</sup>.",
+   "verified": "C°",
+   "context": " of Kiusiu Island]] ⏎ [[caption]] Published by Smith, Elder & C<sup>o</sup>. Cornhill, London, 1859. ⏎ "
+  }
+ ],
+ "p0071": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 43]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 43]]",
+   "context": "[[page ?]] ⏎ # Chapter VI. ⏎ [[subtitle]] Visit of United States Squadron—"
+  }
+ ],
+ "p0117": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Honololu",
+   "replace": "Honolulu",
+   "draft": "Honololu",
+   "verified": "Honolulu",
+   "context": "g steadily under close-reefed topsails. She had sailed from Honololu on the 18th of April, two days after H.M.S. <i>President,</"
+  }
+ ],
+ "p0146": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in the sun, In 1779",
+   "replace": "in the sun. In 1779",
+   "draft": "in the sun, In 1779",
+   "verified": "in the sun. In 1779",
+   "context": "64° Fahr.; and on one occasion the thermometer rose to 112° in the sun, In 1779, Captain Clarke experienced ⏎ "
+  }
+ ],
+ "p0148": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 117]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 117]]",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter XII. ⏎  ⏎ [[subtitle]] Departure from Petropolovski—"
+  }
+ ],
+ "p0180": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "south-west bold and prominent.",
+   "replace": "south-west bold",
+   "draft": "th-west bold and prominent.",
+   "verified": "th-west bold",
+   "context": "plains and inlets, with an outline of coast on the west and south-west bold and prominent. North of the island is a bay or harbour in shape of a horse"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "reef just mentioned: the bay is open to the north-east.\n\n[[image: engraving of a conical mountainous island rising from the sea, with clouds behind it]]",
+   "replace": "reef just mentioned: the bay is open to the north-east.",
+   "draft": " north-east.\n\n[[image: engraving of a conical mountainous island rising from the sea, with clouds behind it]]",
+   "verified": " north-east.",
+   "context": "he east limb formed of a woody hill, small islands, and the reef just mentioned: the bay is open to the north-east. ⏎  ⏎ [[image: engraving of a conical mountainous island rising from the sea, with clouds behind it]] ⏎  ⏎ I may here allude to our prisoners,—officers and men: the "
+  }
+ ],
+ "p0217": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 184]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 184]]",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter XVI. ⏎  ⏎ [[subtitle]] Graves—Memorial Gates—Graves "
+  }
+ ],
+ "p0315": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 315]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 315]]",
+   "context": "[[page ?]] ⏎ # Chapter XXI. ⏎ [[subtitle]] Natives fishing—Cape Lesseps—Ap"
+  }
+ ],
+ "p0321": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Pie De Langle.",
+   "replace": "Pie Dr Langle.",
+   "draft": "Pie De Langle.",
+   "verified": "Pie Dr Langle.",
+   "context": "eways]] ⏎  ⏎ [[caption]] Approach to Castries Bay. ⏎  ⏎ [[caption]] Pie De Langle. ⏎  ⏎ [[caption]] Jonquiere Bay,—Lat 50° 54 N.—Lon 42° S.E. ⏎  ⏎ [[c"
+  }
+ ],
+ "p0324": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sup>o</sup> Cornhill, London",
+   "replace": "Cº Cornhill, London",
+   "draft": "C<sup>o</sup> Cornhill, L",
+   "verified": "Cº Cornhill, L",
+   "context": "caption]] W K Bush. ⏎ [[caption]] Published by Smith, Elder & C<sup>o</sup> Cornhill, London, 1859. ⏎ "
+  }
+ ],
+ "p0336": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 294]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 294]]",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter XXII. ⏎  ⏎ [[subtitle]] Arrival of H.M.S. <i>Hornet<"
+  }
+ ],
+ "p0440": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]",
+   "replace": "[[page 338]]",
+   "draft": "[[page ?]]",
+   "verified": "[[page 338]]",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter XXVII. ⏎  ⏎ [[subtitle]] French sailor of the <i>Jas"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "quartz sand, all",
+   "replace": "quartz sand; all",
+   "draft": "quartz sand, all",
+   "verified": "quartz sand; all",
+   "context": " worked like a slave, hunting and procuring gold by washing quartz sand, all of which was taken from him for the benefit of his hosts; o"
+  }
+ ],
+ "p0484": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>a Classified Summary of Parliamentary Papers</sc>",
+   "replace": "<sc>A Classified Summary of Parliamentary Papers</sc>",
+   "draft": "<sc>a Classified ",
+   "verified": "<sc>A Classified ",
+   "context": "age 12]] ⏎  ⏎ ## Miscellaneous. ⏎  ⏎ ANNALS OF BRITISH LEGISLATION, <sc>a Classified Summary of Parliamentary Papers</sc>. Ed. by Professor <sc>Leone Levi</sc>. The yearly issue con"
+  }
+ ]
+}

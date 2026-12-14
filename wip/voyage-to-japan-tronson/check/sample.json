@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "voyage-to-japan-tronson",
+ "bookdir": "wip/voyage-to-japan-tronson",
+ "version": 1,
+ "seed": "voyage-to-japan-tronson v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 123742,
+ "strata": {
+  "book": {
+   "words": 123742,
+   "pages": 437,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0011",
+   "words": 134,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0042",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0120",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0141",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0158",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0186",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0238",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0254",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0268",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0329",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0332",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0352",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0353",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0356",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0380",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0400",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-to-japan-tronson",
+   "leaf": "p0480",
+   "words": 821,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

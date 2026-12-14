@@ -4,6 +4,7 @@
 
 | Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (Claude, API-equivalent) | OpenRouter $ | Preflight | Audit (until 2026-12-06: recall; real errors / pages. From then: re-transcription check, errors / pages / words) | Errors reported after publication |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| A Transport Voyage to the Mauritius (Blenkinsop) v1 | 2026-12-14 | 311 | Opus draft → Sonnet corrections (14 changes) → Opus judge; scan check, spot-read, summary and dating, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 25 parts) | 4 | 4 / 0 / 0 | 0 | 32.8 | 0 | PASS, 0 waived | re-transcription 0 / 17 / 3,331 (1 difference, a re-reader's comma) | |
 | Wanderings & Wonderings v3 | 2026-12-14 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as v2 | 16 errors found by the weekly re-transcription audit of 2026-12-13, corrected |
 | Our Home in Cyprus v2 | 2026-12-14 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as v1 | 15 errors found by the weekly re-transcription audit of 2026-12-13, corrected; 1 printer’s error marked (errata 2026-12-13) |
 | Twelve Years in Canterbury v4 | 2026-12-14 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as v3 | 1 error found by the weekly re-transcription audit of 2026-12-13, corrected |

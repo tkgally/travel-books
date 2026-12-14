@@ -1,0 +1,88 @@
+{
+ "id": "transport-voyage-mauritius-blenkinsop",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "A Transport Voyage to the Mauritius and Back; Touching at the Cape of Good Hope and St. Helena",
+ "short_title": "A Transport Voyage to the Mauritius",
+ "authors": [
+  {
+   "name": "By the author of “Paddiana” [attributed to Adam Blenkinsop]",
+   "sort": "Blenkinsop, Adam"
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1851,
+ "source": {
+  "ia_identifier": "transportvoyaget00londiala",
+  "contributor": "University of California Libraries"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "Head title"
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "regions": [
+  "Ireland",
+  "Madeira",
+  "Mauritius",
+  "South Africa",
+  "Saint Helena"
+ ],
+ "period": "about 1830",
+ "summary": [
+  "The anonymous author, an officer of a British regiment, embarked at Cork on 6 June of a year he does not give (probably about 1830, before slavery was abolished in Mauritius) in a transport barque carrying 195 soldiers. The ship called at Funchal and reached Mauritius late in September. He describes Port Louis, Pamplemousses, French Creole society, and slavery, and spent some months in barracks at Mahébourg. After his promotion he left in a trading brig by Algoa Bay and Mossel Bay to Cape Town, and sailed home by St. Helena to Dover.",
+  "The preface calls the book “an old journal revised” and says that names and dates are suppressed or altered. It is written in a joking manner. It condemns cruel slave-owners but argues against immediate abolition, and it speaks of Africans, Hottentots, and the Cape Dutch in the disparaging terms of its time. The last chapter quotes Cape newspaper advertisements of about 1848–1850, added when the journal was revised."
+ ],
+ "omitted_from_reading": "The printed contents (whose chapter summaries stand at the head of each chapter) and the head title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The book names neither its author nor the year of the voyage; the attribution to Adam Blenkinsop is the cataloguers’, and the date of about 1830 is inferred from the text (slavery still in force in Mauritius; Radama of Madagascar, d. 1828, spoken of as dead).",
+  "The scanned copy has the pencil and ink notes of an owner on a few pages; the printed text is given."
+ ],
+ "keep_hyphens": [
+  "p0171",
+  "p0211",
+  "p0265"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-14",
+  "pages": 17,
+  "words": 3331,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "transport-voyage-mauritius-blenkinsop v1"
+ }
+}
