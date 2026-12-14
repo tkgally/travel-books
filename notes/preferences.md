@@ -515,10 +515,9 @@ Tom accepted Claude's draft of looser rules, except that he set the reprint cut-
   entries of a letter or diary, as in *Letters from Southern India & Ceylon*, Williams, 1877) are shown in the reading
   editions as a small line at the start of the entry; other side-notes stay in the JSON only. A task for a future
   session: the markup and build change, then a new version of the Williams book.
+- **The About page (“Which books”) and the home page describe the new rules** (Tom, 2026-12-14, answering the question
+  put the same day), as does the JATSI page's “reprinted since 1950”.
 
 ## Questions for Tom
 
-- **The site's description of the rules** (2026-12-14). The About page (“Which books”) and the home page still give the
-  rules of 2026-11-19 (“not … published in print since 1914”, “a first-person … account of the author’s own travels”).
-  Should they be rewritten to match the rules of 2026-12-14? Assumed for now: they stay as they are until Tom answers,
-  and no book reprinted between 1914 and 1950 is published before then, so that the site stays true.
+(None open.)

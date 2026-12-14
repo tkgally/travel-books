@@ -4,12 +4,12 @@ This site publishes travel books from the past in forms that are easy to read an
 
 ## Which books
 
-For now a book is included only if all of these are true:
+A book is included only if all of these are true:
 
-- It is a first-person, nonfiction account of the author’s own travels, written in English and published before 1914.
-- A complete, good scan of it is at the [Internet Archive](https://archive.org/).
-- No other edition of its text made for reading is freely available on the Internet. Automatic text recognition (such as the Internet Archive’s), short excerpts, and texts in subscription or scholarly databases (such as EEBO and ECCO) do not count.
-- It has not been published in print since 1914, apart from short excerpts and print-on-demand copies of scans.
+- It is a first-hand, nonfiction account by someone who travelled or lived away from home: a journey, a stay abroad, travel letters or a diary, or sketches of places seen, most of it the author’s own experience. It was written in English (or translated by the author) and published before 1914. Guidebooks, fiction, compilations, and books mainly of history, statistics, or politics are not included.
+- A good scan of it is at the [Internet Archive](https://archive.org/), with all of its text. A picture missing from every scan does not keep a book out; the book’s notes on the text say what is missing, and a page of text missing from one copy may be supplied from another.
+- No other edition of its text made for reading is freely available on the Internet. Automatic text recognition (such as the Internet Archive’s), short excerpts, partial or unproofread texts, and texts in subscription or scholarly databases (such as EEBO and ECCO) do not count.
+- It has not been reprinted by a regular publisher since 1950. Reprints before 1950, short excerpts, and print-on-demand copies of scans do not count.
 - Having been published before 1914, it is taken to be in the public domain: its author and anyone whose pictures are in it are assumed to have died more than 70 years ago.
 
 Some books are here for a different reason. [Japan As They Saw It](https://www.gally.net/jatsi/index.html) is an earlier project of Tom Gally’s with a list of 247 books about Japan, published between 1855 and 1912 ([the list, and which of its books are here](japan-as-they-saw-it.html)). In November 2026 he decided to add the books of that list to this site gradually, about one in every three books published, so the site will have more books about Japan than about any other country. Those books are marked in the lists. They are included because they are on that list: some of them have been reprinted or have a digital text elsewhere, and some are not accounts of the author’s own travels. All are in the public domain in the United States and Japan; where an author is known to have died less than 70 years ago, the book’s page says so. Their texts are made in the same way as the others.

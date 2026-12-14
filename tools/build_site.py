@@ -197,8 +197,8 @@ def build_index(out, carousel="", nbooks=0):
     body = f"""<h1 class="visually-hidden">{SITE}</h1>
 <p>Travel books written in English and published before 1914, transcribed from library scans at the
 Internet Archive. Each can be read on this site or downloaded as EPUB, ODT, or JSON.{count}</p>
-<p>Most of the books were chosen because they are first-person accounts that have no other digital reading edition and were not
-reprinted after 1914. Books are also being added from the project <a href="{JATSI_PAGE}">{JATSI}</a>, so the site
+<p>Most of the books were chosen because they are first-hand accounts that have no other digital reading edition and have not
+been reprinted by a regular publisher since 1950. Books are also being added from the project <a href="{JATSI_PAGE}">{JATSI}</a>, so the site
 has more books about Japan than about other countries.</p>
 <p><a href="about.html">More about the project</a> and <a href="{QUALITY_PAGE}">how accurate the texts are</a>.</p>
 """
@@ -313,7 +313,7 @@ at the Internet Archive. That project was one of the starting points of this sit
 <p>In November 2026 he decided that the books on the list will be added here gradually, about one in every three books
 published. The site will therefore come to have more books about Japan than about any other country.</p>
 <p>These books are here because they are on the list. The <a href="about.html#which-books">conditions that the other books
-meet</a> are applied to them less strictly: some have been reprinted since 1914 or have a digital text elsewhere, and
+meet</a> are applied to them less strictly: some have been reprinted since 1950 or have a digital text elsewhere, and
 some are histories, surveys, or guidebooks, not accounts of the author’s own travels. The ones most like the other books
 on this site are being done first. Those that have a text at Project Gutenberg are transcribed afresh from the scans,
 like the rest. All were published before 1914 and are in the public domain in the United States and Japan; where an
