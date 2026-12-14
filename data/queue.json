@@ -4474,11 +4474,13 @@
    "place": "London",
    "publisher": "Printed by A. J. Valpy; sold by Longman, Hurst, Rees, Orme, and Browne",
    "images": 276,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue: no Thomas Heger. Online Books Page: no such title. Wikisource: web-form search found nothing. Sentence search (“the rising generation of Montmorency had no other occupation”): nothing. Open Library: the 1820 edition only. Reprints: none found. Rule 4: first-person letters on his tour of 1817 (Brussels and Waterloo, Paris with Père Lachaise and Montmorency, Geneva and Lausanne, home by Calais). Not checked: WorldCat. Re-checked 2026-12-14 (session): web search found no free text and no reprint; rule 3 (no reprint by a regular publisher since 1950) met.",
    "note": "Scan: Library of Congress, 300 ppi, 276 images, jp2. Some offset and foxing on the plate and title leaves; text clear. Engraved frontispiece. Ten letters with a preface, about 250 pp. IA has no page_numbers.json and OCR folios are spotty: gaps flagged at 32–35, 44–47, 69–73, 109–113, 119–122 must be checked on the scan (69–73 found continuous). An errata list at the end (pp. 18, 29, 54, 106, 192) to apply. Florid and sentimental, with lively scenes. Full title continues: “Containing a Variety of Incidents, with the Author’s Reflections, Serious and Lively”.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "ia": "recollectionsoff00dancrich",
