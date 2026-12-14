@@ -522,7 +522,9 @@ Tom accepted Claude's draft of looser rules, except that he set the reprint cut-
 
 - **Elibron Classics (Adamant Media) facsimiles count as print on demand** (Tom: “Elibron counts as print on demand”). They
   never bar a book under rule 3. So the five re-vetted books that waited on it (Krout, Lamont, Proctor, Copping, Sharp)
-  are queued, and `selection.md` rule 3 lists Elibron/Adamant with the print-on-demand reprints.
+  are queued, and `selection.md` rule 3 lists Elibron/Adamant with the print-on-demand reprints. More rejected rows blocked only by Elibron are left for a
+  later re-vetting (named by the subagent: White, *From Sphinx to Oracle*; Harris, *From Batum to Baghdad*; Mazuchelli,
+  *The Indian Alps*; Child, *The Pearl of Asia*).
 
 ## Questions for Tom
 
