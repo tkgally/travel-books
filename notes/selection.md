@@ -1,13 +1,14 @@
 # Choosing books
 
-## What qualifies (Tom, 2026-11-19 — all five, for the time being)
+## What qualifies (Tom, 2026-11-19; loosened 2026-12-14 — all five)
 
-1. **Scan.** A high-quality, complete scan is on the Internet Archive: every page readable, no text or
-   illustration missing or obscured. Checked before any transcription (`workflow.md` §1.4). If one scan is
-   inadequate another IA scan of the same edition may be used.
-   **A missing map alone does not fail a book** (Tom, 2026-11-22): it is published without the map and says so in
-   `notes_on_text`. A book that fails only for one or two other missing elements: ask Tom whether to make an exception
-   (`preferences.md`, Questions for Tom) and set it aside meanwhile.
+1. **Scan.** A high-quality scan is on the Internet Archive with **all the text**: every page of text readable.
+   Checked before any transcription (`workflow.md` §1.4). If one scan is inadequate another IA scan of the same
+   edition may be used.
+   **Missing pictures do not hold a book back** (Tom, 2026-12-14, widening his answer on maps of 2026-11-22): a map,
+   plate or photograph absent from every scan, or only partly shown, is left out and the book's `notes_on_text`
+   says so. **Missing text pages may be supplied from another copy or another edition** (as for *The Burden of the
+   Balkans* and *The Antipodes*), said in `notes_on_text`; a book is held back only when no copy supplies them.
 2. **No digital reading edition elsewhere.** No free text of the book made for reading is on the Internet: Project
    Gutenberg, Wikisource, Faded Page, A Celebration of Women Writers, or any other site that offers the whole text
    as a readable edition (web pages, EPUB and the like). Brief excerpts do not count. Nor do (Tom, 2026-11-20):
@@ -15,16 +16,22 @@
    - texts in **subscription library databases** (Alexander Street, Adam Matthew, Gale and the like);
    - texts in **online scholarly databases not formatted for immersive reading**, such as EEBO-TCP, ECCO-TCP and
      Evans-TCP, even where they are free.
+   - a partial or unproofread text (Tom, 2026-12-14).
    Record such a text in the queue row's `eligibility` when one is found; it is not a reason to reject the book.
-3. **Not reprinted.** No edition in print after 1914, other than brief excerpts. Print-on-demand reprints of
-   the scan (Kessinger, Forgotten Books, Palala, Nabu, Wentworth, HardPress, Franklin Classics, BiblioLife,
-   Creative Media Partners, Legare Street, Hansebooks, Sagwan, CreateSpace replicas and the like) do not
-   count. A real new edition does: reset type, a publisher's or scholarly edition, or a facsimile from an
-   established press (Cambridge Library Collection, Elibron/Adamant, Gorgias, Arno, Ganesha, Routledge,
-   Virago, Eland, Dover …). A translation into another language is not an edition of the English book.
-4. **The book.** First-person nonfiction account of the author's own travel, written in English (not a
-   translation), published before 1914. Any era, author, or part of the world. Not a guidebook, compilation,
-   or fiction; if scholars doubt the journey happened, leave it out.
+3. **Not reprinted after 1950** (Tom, 2026-12-14; the cut-off was 1914 until then). No real edition after 1950,
+   other than brief excerpts. **A reprint or new edition published before 1950 does not count** (so a later
+   printing such as Harper's of 1919 of *Going Down from Jerusalem* is no bar). Print-on-demand reprints of the
+   scan (Kessinger, Forgotten Books, Palala, Nabu, Wentworth, HardPress, Franklin Classics, BiblioLife,
+   Creative Media Partners, Legare Street, Hansebooks, Sagwan, CreateSpace replicas and the like) never count. A
+   real edition by a regular publisher after 1950 does: reset type, a publisher's or scholarly edition, or a
+   facsimile from an established press (Cambridge Library Collection, Elibron/Adamant, Gorgias, Arno, Ganesha,
+   Routledge, Virago, Eland, Dover …). A translation into another language is not an edition of the English book.
+   When the date of a reprint cannot be found, record that in the row and treat it as `waiting`, as before.
+4. **The book** (loosened, Tom, 2026-12-14). First-hand nonfiction by someone who travelled or lived away from
+   home, written in English (or translated into English by the author), published before 1914. Any era, author, or
+   part of the world. **Journeys, residence accounts, travel letters and diaries, and sketches of places seen all
+   count, if most of the book is the author's own experience.** Not a guidebook, fiction, or compilation, and not a
+   book that is mainly history, statistics or politics; if scholars doubt the journey happened, leave it out.
 
 5. **Public domain** (Tom, 2026-11-26, replacing the rule of 2026-11-19 that every author, editor and illustrator
    be found to have died more than 70 years ago): **every author, artist, engraver and photographer of a book
@@ -83,7 +90,7 @@ judgement and taste, sometimes after asking Tom. So:
   destinations, centuries, kinds of journey. Do not choose or pass over a book because of the author's gender
   (or nationality, or any such trait); the books already queued stay. Look at what is published and queued
   before adding, so that no one kind of author or destination comes to dominate.
-- **Within the tools' reach**: single volume, 150–450 pages, plain layout, footnotes at the page foot. Books
+- **Within the tools' reach**: single volume, **100 to about 550 pages** (Tom, 2026-12-14; was 150–450), plain layout, footnotes at the page foot. Books
   with side-notes, many tables, long passages in other scripts, or hundreds of plates wait until the tools
   handle them (`workflow.md` §"Not yet solved").
 - Books of their time contain views that are offensive now. That is not a reason to leave a book out or to
@@ -95,3 +102,9 @@ JATSI there is no need to look for more of them elsewhere.
 
 Keep at least six books `queued` that are not from JATSI, and four that are (`python3 tools/ledger.py`). Rejected candidates stay in `data/queue.json` under `rejected` with the
 reason, so that nobody checks them twice.
+
+**Re-vetting under the rules of 2026-12-14** (Tom): books rejected only for a reason those rules drop (a reprint
+before 1950, “not a journey” for a residence account, letters or sketches, a missing picture, length between 100
+and 150 or 450 and 550 pages) are looked at again, **a few at a time, the readable first**, when candidates are
+vetted. A row looked at again gets a dated note in `why`. A reprint after 1950 by a regular publisher still rules a
+book out.

@@ -1,6 +1,6 @@
 ---
 name: select-book
-description: Find and vet candidate travel books for the travel-books project (pre-1914, English, first-person, good Internet Archive scan, no other digital text, not reprinted after 1914) and add them to data/queue.json. Use when the queue is short or Tom asks for candidates.
+description: Find and vet candidate travel books for the travel-books project (pre-1914, English, first-person, good Internet Archive scan, no other digital text, no real reprint after 1950) and add them to data/queue.json. Use when the queue is short or Tom asks for candidates.
 ---
 
 # Select books
