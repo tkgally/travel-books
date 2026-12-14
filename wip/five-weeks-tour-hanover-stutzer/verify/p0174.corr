@@ -1,8 +1,0 @@
-Two differences from the image: "Custom-house" at the line end is hyphenated in the print, and the draft has "Flemish" where the page reads "Flemish" — I checked, and it matches. The one real error is "I was told", where the draft has "I was told" but omits the "I".
-
-{"find": "of which they could", "replace": "of which I was told they could"}
-{"find": "I was told I was told", "replace": "I was told"}
-
-Wait — the draft does not contain "of which I was told". Let me restate precisely:
-
-{"find": "word, we were", "replace": "word, we were"}
