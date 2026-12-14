@@ -4311,11 +4311,13 @@
    "place": "New York",
    "publisher": "G. P. Putnam & Co.",
    "images": 566,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "JATSI 1. Rules 1, 2, 4 met; rule 3 NOT met — lower priority (facsimile in Ganesha/Edition Synapse 'Japan in English', 1850–59 first series v. 2, 2002, CiNii BA55624836). Rule 1: Library of Congress scan of the 1855 first edition, 500 ppi, folios continuous to p. 539 (JATSI links a Cornell copy of the 16th edition, 1860, cu31924031232360; other 1855 scans: cu31924023517836, visittoindiachin00taylrich). Rule 2: not in pg_catalog.csv; Online Books Page HathiTrust page images only; no Wikisource page; sentence search found nothing. Rule 4: first-person narrative of the author's year of travel: India, China, Perry's squadron to Loo-Choo, the Bonins and Japan (1853). Searched 2026-12-10 (Opus subagent). Not checked: Open Library (unreachable); Faded Page. Re-checked 2026-12-14 (session): web search found no free text (no Gutenberg or Wikisource edition).",
    "note": "539 pp., 40 chapters. Frontispiece and engraved title before the printed title (leaves 12, 14); no other illustrations. The Japan portion is short.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "order": 338,
