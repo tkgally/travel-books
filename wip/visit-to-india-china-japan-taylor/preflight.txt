@@ -1,0 +1,139 @@
+[ FAIL (2)] meta: book.json: required fields present and sane
+            - book.json: missing 'regions'
+            - book.json: missing 'summary'
+[ FAIL (4)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0029: illegible mark 〓: 'Increase of the Squadron—Disposition of the Vessels—Passage to Canton—'
+            - p0029: illegible mark 〓: 'Farewell to China—Whampoa—A Musical Good-Bye—The Bogue Forts—The Last '
+            - p0097: illegible mark 〓: '[[subtitle]] Departure from Seerpore—Another Break-down—A Crippled Car'
+            - p0274: illegible mark 〓: '[[cont]]this increase o〓 speed was occasioned by the coolies, I discov'
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0011-1 (Oval engraving of the Taj Mahal seen across water, with domed buildings at either side, palm trees on the left, boats on the water and figures in the foreground)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[ FAIL (4)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'pital—The Eve of Departure, 48〓 Chapter XLI. Farewell to Chin'…
+            - text: …'ch to the Straits of Sunda, 50〓 Chapter XLII. Entering the St'…
+            - text: …' Break-down—A Crippled Cart—Pa〓snehr—Indian Horses and Driver'…
+            - text: …'to see whether this increase o〓 speed was occasioned by the c'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0102: …nd all wore sa-|bres. They were… (hyphen removed; check)
+            - hyphen join at p0154: …wers are inter-|wrought with th… (hyphen removed; check)
+            - hyphen join at p0179: …h can be conve-|niently reached… (hyphen removed; check)
+            - hyphen join at p0270: …t in the south-|west, and a nea… (hyphen removed; check) — the book prints “south-west” elsewhere: keep_hyphens?
+            - hyphen join at p0288: …nd practise ty-|rannical extort… (hyphen removed; check)
+            - hyphen join at p0326: …ren—were massa-|cred. The Vicer… (hyphen removed; check)
+            - hyphen join at p0356: …hildren, to ma-|nœuvre their pa… (hyphen removed; check)
+            - hyphen join at p0369: …. It was a one-|horse wheelbarr… (hyphen removed; check)
+            - hyphen join at p0372: …istorted or un-|natural, and th… (hyphen removed; check)
+            - hyphen join at p0383: …by some misman-|agement of the … (hyphen removed; check)
+            - hyphen join at p0413: …r ceased chuck-|ling with delig… (hyphen removed; check)
+            - hyphen join at p0456: … and shown con-|clusively that,… (hyphen removed; check)
+            - hyphen join at p0466: … appoint or de-|pose him. There… (hyphen removed; check)
+            - (and 68 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0135: page 11 after page 116 (p0134)
+            - p0136: page 118 after page 11 (p0135)
+            - p0472: page 464 after page 453 (p0471)
+            - p0473: page 455 after page 464 (p0472)
+[ FAIL (2)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0009: no page file
+            - p0010: no page file
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0140: closing ” with no opening “: 'We paid rather a hasty visit to the Diwán-e’-khaz, the Diwán'
+            - p0146: closing ” with no opening “: 'The moral of this story is rather awkwardly brought out, but'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0026: 'Chinese and Foreigners at Shanghai—Situation of the City—A Chinese Pro'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0011: after the caption: '[[center]] NEW YORK:'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (5)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0073: opening in plain type (no small or full capitals) ('The morning of New-Year’s Day, 1853, daw'); most chapters open in small capitals
+            - p0080: opening in plain type (no small or full capitals) ('As I was bound for China, and could spar'); most chapters open in small capitals
+            - p0110: opening in plain type (no small or full capitals) ('At sunset on the 11th of January, I took'); most chapters open in small capitals
+            - p0339: opening in plain type (no small or full capitals) ('Chinese and Foreigners at Shanghai—Situa'); most chapters open in small capitals
+            - p0388: opening in plain type (no small or full capitals) ('Two days after our arrival at Loo-Choo, '); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (11)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - busharat: bushàrat (p0022, p0137, p0144, p0147); bushârat (p0134)
+            - caravanserai: caravanserai (p0165); caravanseraï (p0151)
+            - diwan: diwan (p0023, p0123, p0126, p0140, p0161, p0175…); diwán (p0140)
+            - exile: exile (p0093, p0231, p0280, p0306, p0489, p0501…); exilé (p0501)
+            - kien: kien (p0307); kïen (p0026, p0323, p0333, p0334, p0335)
+            - mahal: mahal (p0011, p0023, p0118, p0119, p0139, p0148…); mahàl (p0126)
+            - paharrees: paharrees (p0024, p0200); pahàrrees (p0203); pahărrees (p0209)
+            - qua: qua (p0361, p0366, p0472); quà (p0395)
+            - quas: quas (p0394); quàs (p0027)
+            - tumai: tumai (p0396, p0468, p0471); tumaï (p0395)
+            - uraga: uraga (p0027, p0428); urága (p0431, p0432, p0434, p0435, p0436, p0437…)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0276: “th” in …——th, and asked me to visit h…
+[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0066: “entrace” — “entrance” is common (2450; a letter dropped or transposed?)
+            - p0075: “tweny” — “twenty” is common (6621; a letter dropped or transposed?)
+            - p0140: “spendid” — “splendid” is common (1878; a letter dropped or transposed?)
+            - p0157: “shekh” — “sheikh” is common (141; a letter dropped or transposed?)
+            - p0181: “agreeabe” — “agreeable” is common (994; a letter dropped or transposed?)
+            - p0213: “gound” — “ground” is common (7558; a letter dropped or transposed?)
+            - p0363: “ocasion” — “occasion” is common (2505; a letter dropped or transposed?)
+            - p0372: “encirling” — “encircling” is common (120; a letter dropped or transposed?)
+            - p0433: “ackowledge” — “acknowledge” is common (228; a letter dropped or transposed?)
+            - p0442: “greaty” — “greatly” is common (1763; a letter dropped or transposed?)
+            - p0547: “blosom” — “blossom” is common (477; a letter dropped or transposed?)
+            - p0548: “washin” — “washing” is common (598; a letter dropped or transposed?)
+            - p0550: “drinkin” — “drinking” is common (908; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0472: “chow chow” in …uches, of various kinds; chow chow, or refre…
+            - p0526: “the the” in …g and evening, sat under the the awning by…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (17)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0037: “bedrooms” (the book also has it hyphenated, 1×)
+            - p0078: “dockyard” (the book also has it hyphenated, 1×)
+            - p0115: “outlived” (the book also has it hyphenated, 1×)
+            - p0121: “indoors” (the book also has it hyphenated, 1×)
+            - p0170: “sidewalks” (the book also has it hyphenated, 1×)
+            - p0175: “bloodstone” (the book also has it hyphenated, 3×)
+            - p0195: “courtyards” (the book also has it hyphenated, 2×)
+            - p0206: “flagstaff” (the book also has it hyphenated, 6×)
+            - p0220: “thunderstorm” (the book also has it hyphenated, 2×)
+            - p0282: “headquarters” (the book also has it hyphenated, 1×)
+            - p0295: “sandbanks” (the book also has it hyphenated, 1×)
+            - p0314: “flagstaffs” (the book also has it hyphenated, 1×)
+            - p0316: “floodtide” (the book also has it hyphenated, 2×)
+            - p0376: “chopsticks” (the book also has it hyphenated, 2×)
+            - p0410: “landlocked” (the book also has it hyphenated, 1×)
+            - p0455: “lighthouse” (the book also has it hyphenated, 6×)
+            - p0471: “storeship” (the book also has it hyphenated, 4×)
+[ look (2)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0347: 'but Shanghai, in its horrid foulness, would be flattered by '
+            - p0539: 'the hollow chasms between them being filled with gorgeous ma'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (4)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0069: “when He” in …inclined to do the same, when He and I were al…
+            - p0191: “picture But” in …e awful sublimity of the picture But when their col…
+            - p0248: “trees The” in …groves of neem and mango trees The road was thron…
+            - p0417: “color The” in …flower of a dull orange color The ground was in ma…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: visit-to-india-china-japan-taylor v1 — 14 to fix, 0 waived; to look at: hyphen-joins 14, folios 4, quote-balance 2, contents 1, caption-tail 1, openings 5, accents 11, misprints 1, rare-forms 13, doubled-words 2, closed-compounds 17, after-block 2, missing-stop 4 — tools@664ca9fb2 2026-12-14
