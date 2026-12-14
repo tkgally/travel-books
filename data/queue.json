@@ -1860,11 +1860,13 @@
    "place": "London",
    "publisher": "Smith, Elder & Co.",
    "images": 497,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-23",
    "eligibility": "JATSI 11. Rules 1, 2, 4 met; rule 3 NOT met (lower priority). Rule 1: Harold B. Lee Library scan, colour 400 ppi, clean; voyagetojapankam00tron (University of California, 476 images, 400 ppi) has the 5 charts fully opened but a variant title page and no frontispiece. Rule 2: no text elsewhere (Gutenberg catalogue from the pglaf mirror, to 2026-11-08; The Online Books Page: IA and HathiTrust images only; Wikisource; web search of a sentence). Rule 3: Elibron Classics facsimile (ISBN 9781402179594); a Russian translation (Rubezh, 2019) does not count; not found under Ganesha in the NDL catalogue. Rule 4: first-person narrative of three seasons in H.M.S. Barracouta, 1854–56; about a third on Japan (Nagasaki, Hakodadi). Rule 5 (for the record): probably John Mortlock Tronson, RN surgeon, d. 1863 aged 33 (memorial record; inferred from the name); chart makers Bush, Freeman, May (no dates); Siebold 1796–1866. Searched 2026-11-23 (Opus subagent). Not checked: WorldCat, DP. Re-checked 2026-12-14 (session): web search of the title finds no text; reprints: Edition Synapse facsimile 2007 (ISBN 9784861660436) besides Elibron (rule 3 not met, as before).",
    "note": "About 414 pp. plus 24 pp. of publisher's advertisements. Tinted frontispiece, about 8 tinted views and 5 folding charts. In the Lee Library scan the charts are partly folded (leaves 26, 32, 151, 305, 408); take the charts from voyagetojapankam00tron, where they are opened (leaves 26, 32, 150, 302, 404). Chapters IV–VI are compiled history. Many romanized place names (Hakodadi, Nangasaki, Seghalien).",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "order": 100,
