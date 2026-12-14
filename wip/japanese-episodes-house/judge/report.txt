@@ -1,0 +1,8 @@
+judge opus: 7 spots on 7 pages: {'draft': 6, 'verified': 1}; cost $0.31
+p0025 #1 [draft, sure: low] draft '## II.' | verified '# II.' | judge reads '## II.'
+p0038 #1 [draft, sure: medium] draft 'behind him..' | verified 'behind him.' | judge reads 'behind him..'
+p0054 #1 [verified, sure: medium] draft 'my bad treatment' | verified 'my baa treatment' | judge reads 'my baa treatment'
+p0061 #1 [draft, sure: low] draft '## V.' | verified '# V.' | judge reads 'V.'
+p0086 #1 [draft, sure: low] draft '## II.' | verified '# II.' | judge reads '## II.'
+p0129 #1 [draft, sure: medium] draft '## VI.' | verified '# VI.' | judge reads '## VI.'
+p0155 #1 [draft, sure: low] draft '## IX.' | verified '# IX.' | judge reads '## IX.'
