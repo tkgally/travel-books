@@ -1,6 +1,4 @@
-[ FAIL (2)] meta: book.json: required fields present and sane
-            - book.json: missing 'regions'
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -14,16 +12,11 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0016: …and some sacri-|fice of dignity… (hyphen removed; check)
-            - hyphen join at p0077: …was wholly rap-|and lost in his… (hyphen removed; check)
             - hyphen join at p0161: …ng only as com-|panions the liz… (hyphen removed; check)
-            - hyphen join at p0171: … of these leaf-|animals in a di… (hyphen removed; check) — the book hyphenates other “leaf-” words: keep_hyphens?
-            - hyphen join at p0211: …t up a counter-|irritation by i… (hyphen removed; check) — the book hyphenates other “counter-” words: keep_hyphens?
             - hyphen join at p0228: …ld officer—sup-|ported by a sub… (hyphen removed; check)
-            - hyphen join at p0265: …you the cocked-|hats, Sar; all … (hyphen removed; check) — the book prints “cocked-hats” elsewhere: keep_hyphens?
             - (and 15 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
@@ -46,26 +39,20 @@
             - piece: piece (p0019, p0031, p0057, p0058, p0059, p0100…); pièce (p0199)
             - pieces: pieces (p0049, p0081, p0082, p0091, p0112, p0145…); pièces (p0162)
             - venus: venus (p0275); vénus (p0131)
-[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0082: “th” in …in a transport with the —th regiment on board, about…
-            - p0249: “wc” in …t, by happy coincidence, wc had given each other not…
-[look (12)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0041: “fishe” — “fishes” is common (207; a letter dropped or transposed?)
             - p0041: “thinne” — “thinner” is common (50; a letter dropped or transposed?)
             - p0060: “huff” — “buff” is common (46)
-            - p0150: “unfequently” — “unfrequently” is common (129; a letter dropped or transposed?)
             - p0153: “faste” — “faster” is common (199; a letter dropped or transposed?)
             - p0153: “heade” — “headed” is common (536; a letter dropped or transposed?)
             - p0166: “elfish” — “selfish” is common (139; a letter dropped or transposed?)
-            - p0173: “neghbouring” — “neighbouring” is common (740; a letter dropped or transposed?)
             - p0204: “cleane” — “cleaned” is common (145; a letter dropped or transposed?)
             - p0207: “boers” — “bowers” is common (44; a letter dropped or transposed?)
-            - p0227: “accesible” — “accessible” is common (178; a letter dropped or transposed?)
-            - p0270: “ocupied” — “occupied” is common (2116; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-[ look (1)] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-            - p0043: …'-ridden bones; and the gasping' / 'collapse of a sail against the'…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
@@ -81,12 +68,9 @@
             - p0138: “goodnatured” (the book also has it hyphenated, 2×)
             - p0199: “racecourse” (the book also has it hyphenated, 1×)
             - p0288: “pipeclay” (the book also has it hyphenated, 2×)
-[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0073: 'while a flock of Cape pigeons hovered about the ship as if t'
-            - p0211: 'to the tune of Yankee Doodle; but the unwearied persistency '
-            - p0254: 'when I suddenly perceived on a rock a few yards'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: transport-voyage-mauritius-blenkinsop v1 — 3 to fix, 0 waived; to look at: hyphen-joins 8, openings 1, accents 5, misprints 2, rare-forms 12, line-breaks 1, doubled-words 2, closed-compounds 7, after-block 3 — tools@c3493e2a1 2026-12-14
+preflight PASS: transport-voyage-mauritius-blenkinsop v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, openings 1, accents 5, misprints 1, rare-forms 8, doubled-words 2, closed-compounds 7 — tools@3e51dc666 2026-12-14
