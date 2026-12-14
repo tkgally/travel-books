@@ -34,6 +34,7 @@ Total Claude cost (API-equivalent, headless runs): $27.80.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-14 | preflight PASS: japanese-episodes-house v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, quote-balance 1, accents 3, rare-forms 2, serial-commas 1, doubled-words 1, closed-compounds 1 — tools@9e53fdbaa 2026-12-14 | re-transcription 0 errors / 17 pages / 3,471 words (0 differences) | spot-read 11 edits; rendered look: no faults |
+| 2 | 2026-12-14 | preflight PASS: japanese-episodes-house v2 — 0 to fix, 0 waived; to look at: hyphen-joins 13, quote-balance 1, accents 3, rare-forms 1, serial-commas 1, doubled-words 1, closed-compounds 1 — tools@fd20463a3 2026-12-14 | as v1 | “npon” (p0233) marked `[[corr]]` (preflight `rare-forms` had listed it; the spot-read marked only p0091's) |
 
 ## Known issues
 - The opening quotation mark before the decorated initial of the first sketch is not printed (a printer's convention), and none is supplied.

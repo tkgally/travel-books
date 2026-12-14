@@ -1,6 +1,6 @@
 {
  "id": "japanese-episodes-house",
- "version": 1,
+ "version": 2,
  "date": "2026-12-14",
  "title": "Japanese Episodes",
  "short_title": "Japanese Episodes",
@@ -27,6 +27,11 @@
    "version": 1,
    "date": "2026-12-14",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-14",
+   "note": "A turned letter (“npon”, p. 227) marked as a printer’s error, found at the review after 226 books."
   }
  ],
  "divisions": [
@@ -191,13 +196,14 @@
  "omitted_from_reading": "The printed contents is in the JSON only.",
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-14",
   "pages": 17,
   "words": 3471,
   "differences": 0,
   "errors": 0,
   "fixed": 0,
-  "seed": "japanese-episodes-house v1"
+  "seed": "japanese-episodes-house v1",
+  "note": "text unchanged except listed fixes"
  }
 }

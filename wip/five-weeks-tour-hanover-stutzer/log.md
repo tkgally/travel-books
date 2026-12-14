@@ -4,8 +4,7 @@ IA: journaloffivewee00stut (Library of Congress, Dobell Collection; 238 images, 
 Eligibility: vetted 2026-12-12 (Opus subagent; queue row); re-checked 2026-12-14 (session): a web search finds no text and no reprint.
 
 ## Status
-Stage reached: scan check PASS (Opus subagent, 2026-12-14); Drive cache complete (17 parts); Opus draft running (leaves 9–229).
-Next step: normalize, Sonnet corrections, review, judge.
+Published v1 2026-12-14.
 
 ## Page map
 Printed page = leaf − 14 throughout (p0015 = p. 1 … p0227 = p. 213).
@@ -16,10 +15,20 @@ Cover picture: the title page (p0009): the board has no title.
 Scan check: all sheets, every folio from strips, margins measured on every leaf, about 14 leaves at full size (Opus subagent, 2026-12-14): PASS.
 
 ## Decisions
+- Draft and corrections on whole pages; no pages refused by the filter.
+- Divisions: title page p0009, dedication p0011, contents p0013 (left out), the head title above Chapter I on p0015 a left-out `front` division with Chapter I as `"n": 2`; chapters I–VI with their summaries (`toc.subtitles: all`). The half-title p0007 stands before the title page and is not transcribed. The printer's imprint p0229 stays at the end of the last chapter.
+- Spot-read (Opus subagent, with items from the summary reader): 13 edits — `[[corr]]` surfacc, producc, dircction, scend (the “a” of “ascend” did not print), a stop missing after “prosperity”; contents entries not centred; buck-wheat and half-a-crown hyphenated as the book prints them; money spaced like the rest. Its change of the list of statues (p0098) to verse was undone by the session: a list is not verse; the plain paragraphs stand.
+- Summary (Opus subagent from the page files): names as the book spells them in the text quoted (Koster); modern forms of places in the summary.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-14 | opus | 221 | 14.20 | no errors, no refusals |
+| corrections | 2026-12-14 | sonnet | 221 | 7.27 | 3 changes |
+| judge | 2026-12-14 | opus | 1 spot | 0.04 | draft 1 |
+| re-transcription check | 2026-12-14 | opus | 17 pages, 2,460 words | 1.70 | 0 differences |
+
+Total Claude cost (API-equivalent, headless runs): $23.20.
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
