@@ -19,6 +19,7 @@ Cover picture: the title page (p0007): the board's title cannot be read.
 Scan check: all sheets, every folio, plates and charts at full size (Opus subagent, 2026-12-14): PASS. The earlier vetting's “charts partly folded” was wrong: the folded leaves are second photographs; the opened ones are here.
 
 ## Decisions
+- Crops (Opus subagent, 2026-12-14): 22 files. Tinted plates in colour, the rest grey; sideways plates turned upright. p0321 has four views with their own captions (p0321-1 to -4); p0424 three (-1 to -3); p0442 two; p0427 one crop of three profiles under one caption. p0324 (Castries Bay) has no caption on the plate (its title from the List of Illustrations). In p0321-2 the neighbouring view's caption, which runs into its frame, was painted out with the paper tone. Plate caption “PIE Dᴱ LANGLE.” as engraved. The hole in the chart p0306 shows as a dark spot.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
