@@ -21,8 +21,8 @@ one book where possible, and stops by its context budget (`RESUME.md` §3, `tool
 ## Hard rules
 
 - **Eligibility is checked before any work on a book** (`notes/selection.md`): complete good scan on IA; no
-  free digital reading edition elsewhere (databases such as EEBO, ECCO or subscription ones do not count); no real print edition after 1914; first-person nonfiction travel, written
-  in English, published before 1914. Every author, artist and photographer of such a book is assumed to have died more than 70
+  free digital reading edition elsewhere (databases such as EEBO, ECCO or subscription ones do not count); no real edition by a regular publisher after 1950 (earlier reprints and print on demand do not count; Tom, 2026-12-14);
+  first-hand nonfiction travel (journeys, residence accounts, letters, sketches), written in English, published before 1914. Every author, artist and photographer of such a book is assumed to have died more than 70
   years ago (Tom, 2026-11-26): no death dates are needed. Record what was checked in `data/queue.json`. If a published book is
   later found to fail a criterion, tell Tom; do not silently remove it.
 - **The JATSI books** (Tom, 2026-11-20): the 247 books of his list "Japan As They Saw It" (`data/jatsi.json`) are

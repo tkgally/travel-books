@@ -494,10 +494,31 @@ book's files once” for these two books.
 - **The site moved to Cloudflare** (Tom, 2026-12-12): it is served at https://www.gally.net/travel-books/ and no longer by GitHub Pages, so the 1 GB question above is settled without shrinking the pictures. Cloudflare allows 100,000 files of at most 25 MiB each; the total size is not limited. The routine may publish again.
   This answers the question of 2026-12-10 about GitHub Pages' 1 GB limit (the site had reached it; options were smaller pictures, pictures elsewhere, or the JSON only in the Release files): none of them is needed.
 
+## 2026-12-14 (the looser selection rules)
+
+Tom accepted Claude's draft of looser rules, except that he set the reprint cut-off himself. Recorded in `selection.md`:
+- **Rule 1, scan:** missing pictures (maps, plates, photographs) never hold a book back (`notes_on_text` says what is
+  missing); missing text pages may come from another copy or edition; a book is held back only when no copy has them.
+- **Rule 2, no free reading edition:** unchanged; a partial or unproofread text does not count.
+- **Rule 3, reprints** (Tom's own words, on a voice call): “change the date … from 1914 to 1950. … if a book has been
+  reprinted before 1950, it is eligible. But if it was reprinted … by a regular publisher, not just as a print on
+  demand version, after 1950, then it would no longer count.” This settles the question of 2026-12-09 on *Going Down
+  from Jerusalem* (Harper's 1919 printing): no bar.
+- **Rule 4, the book:** first-hand nonfiction by someone who travelled or lived away from home, in English or the
+  author's own translation, before 1914; journeys, residence accounts, travel letters and diaries, and sketches of
+  places seen count if most of the book is the author's own experience. Still not: guidebooks, fiction, compilations,
+  or books mainly of history, statistics or politics.
+- **Rule 5:** unchanged. **Length:** 100 to about 550 pages.
+- **Books rejected under the old rules are looked at again**, a few at a time, readable first, where the only reason
+  was one these rules drop.
+- **Answer to the question of 2026-11-22 on dating side-notes: yes.** Side-notes that give only a place and date (the
+  entries of a letter or diary, as in *Letters from Southern India & Ceylon*, Williams, 1877) are shown in the reading
+  editions as a small line at the start of the entry; other side-notes stay in the JSON only. A task for a future
+  session: the markup and build change, then a new version of the Williams book.
+
 ## Questions for Tom
 
-- **Side-notes that date the entries of a letter or diary** (*Letters from Southern India & Ceylon*, Williams, 1877; 2026-11-22). The book prints
-  the place and date of each new entry within a letter in the margin (“Poona, Friday, 8th Dec.”, about 30 of them). By the standing rule (from
-  *Embassy to China*: side-notes are left out of the reading editions) they are in the JSON only, so the reading editions lose the dates of the
-  entries; the book page says so. Should such side-notes be shown in the editions (for example as a small line or a run-in date at the start of
-  the paragraph), for this book and others like it? Assumed for now: the standing rule; a new version can show them.
+- **The site's description of the rules** (2026-12-14). The About page (“Which books”) and the home page still give the
+  rules of 2026-11-19 (“not … published in print since 1914”, “a first-person … account of the author’s own travels”).
+  Should they be rewritten to match the rules of 2026-12-14? Assumed for now: they stay as they are until Tom answers,
+  and no book reprinted between 1914 and 1950 is published before then, so that the site stays true.
