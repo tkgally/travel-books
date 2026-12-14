@@ -4416,11 +4416,13 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 324,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (full csv): nothing under Blenkinsop, Paddiana or the title. Online Books Page: no listing. Wikisource: no page or index. Sentence search (“Monsieur Philippon was one of the most prosperous habitans”): no hits. Reprints: Open Library lists only 1851 Murray copies; none found. Rule 4: first-person journal of a junior army officer's troopship voyage from Cork to Mauritius with his regiment, his stay on the island, and the return by Algoa Bay, the Cape, St Helena and Ascension; Madeira on the way out. Attribution to Adam Blenkinsop from the Royal Museums Greenwich catalogue and Open Library (cataloguers' brackets): the title page names no author. Not checked: WorldCat.",
    "note": "Scan: University of California Libraries, 500 ppi, 324 images, jp2 zip; no scandata. viii + 303 pp., no plates or maps. Running heads continuous pp. 1–303. 8 chapters with long synopsis heads. The preface calls it 'a book of gossip', with names and dates 'suppressed or altered'. Humorous, anecdotal: shipboard life, Port Louis, Pamplemousses, Creole planters, slaves (before the abolition of 1835), Mahébourg, Algoa Bay, Constantia. Some French phrases.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "ia": "tourinegyptarabi00meas",

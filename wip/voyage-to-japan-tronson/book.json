@@ -83,6 +83,12 @@
  "toc": {
   "subtitles": "all"
  },
+ "keep_hyphens": [
+  "p0278",
+  "p0280",
+  "p0286",
+  "p0316"
+ ],
  "waivers": [
   {
    "check": "leaves",
