@@ -288,6 +288,10 @@ class Ctx:
                 lv = b["level"]
                 body.append(f'<h{lv}>{pbs}{self.inline(b["text"])}</h{lv}>')
             elif t == "paragraph":
+                # dating side-notes that open the paragraph: a small line of their own before it (Tom, 2026-12-14)
+                dls, text = inline.datelines(b["text"])
+                for dl in dls:
+                    body.append(f'<p class="dateline">{pbs}{self.inline(dl)}</p>'); pbs = ""
                 cls = []
                 if b.get("role") == "subtitle":
                     cls += ["subtitle", "short"] if short_subtitle(b["text"]) else ["subtitle"]
@@ -296,7 +300,7 @@ class Ctx:
                 elif prev in (None, "heading", "break", "subtitle", "table", "quote", "verse"):
                     cls.append("first")
                 c = f' class="{" ".join(cls)}"' if cls else ""
-                body.append(f'<p{c}>{pbs}{self.inline(b["text"])}</p>')
+                body.append(f'<p{c}>{pbs}{self.inline(text)}</p>')
             elif t == "quote":
                 ps = []
                 for i, p in enumerate(b["paragraphs"]):

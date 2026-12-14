@@ -53,6 +53,7 @@ STYLES = f"""<?xml version="1.0" encoding="UTF-8"?>
 <style:style style:name="Standard" style:family="paragraph" style:class="text"><style:paragraph-properties fo:line-height="130%" fo:orphans="2" fo:widows="2"/></style:style>
 {pstyle("Text_20_body", "Text Body", para='fo:text-indent="0.6cm" fo:text-align="justify" fo:margin-top="0cm" fo:margin-bottom="0cm"')}
 {pstyle("First_20_Paragraph", "First Paragraph", "Text_20_body", para='fo:text-indent="0cm"', nxt="Text_20_body")}
+{pstyle("Dateline", "Dateline", para='fo:text-align="start" fo:margin-top="0.3cm" fo:margin-bottom="0.1cm" fo:keep-with-next="always"', text='fo:font-size="9pt" fo:font-style="italic"', nxt="First_20_Paragraph")}
 {pstyle("Heading_20_1", "Heading 1", para='fo:text-align="center" fo:margin-top="2cm" fo:margin-bottom="0.8cm" fo:break-before="page" fo:keep-with-next="always"', text='fo:font-size="16pt" fo:hyphenate="false"', nxt="First_20_Paragraph", outline=1)}
 {pstyle("Heading_20_2", "Heading 2", para='fo:text-align="center" fo:margin-top="0.8cm" fo:margin-bottom="0.5cm" fo:keep-with-next="always"', text='fo:font-size="13pt" fo:hyphenate="false"', nxt="First_20_Paragraph", outline=2)}
 {pstyle("Heading_20_3", "Heading 3", para='fo:text-align="center" fo:margin-top="0.6cm" fo:margin-bottom="0.3cm" fo:keep-with-next="always"', text='fo:font-size="11.5pt" fo:font-style="italic" fo:hyphenate="false"', nxt="First_20_Paragraph", outline=3)}
@@ -238,6 +239,9 @@ class Odt:
                 lv = b["level"]
                 out.append(f'<text:h text:style-name="Heading_20_{lv}" text:outline-level="{lv}">{pbs}{self.inline(b["text"])}</text:h>')
             elif t == "paragraph":
+                dls, text = inline.datelines(b["text"])      # dating side-notes: a small line before (Tom, 2026-12-14)
+                for dl in dls:
+                    out.append(self.p("Dateline", pbs + self.inline(dl))); pbs = ""
                 if b.get("role") == "subtitle":
                     st = "Chapter_20_Title" if rh.short_subtitle(b["text"]) else "Chapter_20_Summary"
                 elif b.get("align") == "right":
@@ -248,7 +252,7 @@ class Odt:
                     st = "First_20_Paragraph"
                 else:
                     st = "Text_20_body"
-                out.append(self.p(st, pbs + self.inline(b["text"])))
+                out.append(self.p(st, pbs + self.inline(text)))
             elif t == "quote":
                 for i, q in enumerate(b["paragraphs"]):
                     st = {"right": "QuoteRight", "center": "QuoteCenter"}.get(q.get("align"), "Quotation")
