@@ -520,4 +520,12 @@ Tom accepted Claude's draft of looser rules, except that he set the reprint cut-
 
 ## Questions for Tom
 
-(None open.)
+- **(2026-12-14) Elibron Classics / Adamant Media facsimiles: print on demand, or a real edition?** `selection.md` rule 3
+  (drafted by Claude, 2026-12-14) lists “Elibron/Adamant” among the established presses whose facsimiles count as a real
+  edition after 1950, next to Cambridge Library Collection, Gorgias and Arno. But Elibron Classics was Adamant Media's
+  print-on-demand line of scan facsimiles (2000s), much like Kessinger, which never counts. Re-vetting the books rejected
+  under the old rules (as you asked) found five that are blocked only by an Elibron/Adamant reprint: Krout, *Hawaii and a
+  Revolution* (1898); Lamont, *Seasons with the Sea-Horses* (1861); Proctor, *A Russian Journey* (1872); Copping, *A Journalist
+  in the Holy Land* (1912); Sharp, *Letters from Italy* (1767, long s). Their vetting is done (session of 2026-12-14). If
+  Elibron/Adamant counts as print on demand, they are queued and rule 3 is corrected; if not, they stay rejected. Meanwhile
+  they are not queued (assumed: the rule as written stands).
