@@ -18,7 +18,7 @@ Book picture: the cover (p0001).
 ## Decisions
 - No contents and no letter titles in print: one reading division “Letters” (from p0009, `title`), with 24 editor's contents entries `toc_entries`, “Letter N.” and the
   place and date printed at the head of each letter. Said in notes_on_text.
-- Dated entries inside the letters have their place and date as side-notes (31): kept as `[[side:]]`, left out of the editions by the standing rule (assumed);
+- Dated entries inside the letters have their place and date as side-notes (31): kept as `[[side:]]`, left out of the editions by the standing rule (assumed); since v2 `[[side date:]]`, shown as a small line at the start of each entry (Tom, 2026-12-14);
   question for Tom in preferences.md. Said in notes_on_text.
 - Plate captions: the facsimile handwriting under each sketch, transcribed as written (Groupe, Brouch, Febry, Jany, Martimund), lines joined; the verifier had
   dropped three of them (length outliers, restored). The crops include the lettering.
@@ -37,10 +37,10 @@ Book picture: the cover (p0001).
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-22 | PASS, 0 waived (tools@e1ca6397) | 28/30, 0 real / 6 pages | spot-read: an accent, a caption place-name, 3 misprints, a [[cont]]; rendered look: no faults |
+| 2 | 2026-12-14 | preflight PASS: letters-southern-india-ceylon-williams v2 — 0 to fix, 0 waived; to look at: hyphen-joins 1, accents 2, serial-commas 4, closed-compounds 5 — tools@1fac68547 2026-12-14 (with the uncommitted dateline change) | v1 record copied (text unchanged) | the 31 dating side-notes shown in the editions (`[[side date:]]`); rendered look of one page: the line stands small and italic above its entry |
 
 ## Known issues
 - The “Letters” page (02.html) has no heading element: the division has no printed heading, and the renderers add none for a division made by `divisions` with a `title` (live pass, review after fifty books). For a later session: a heading from the division title (visible or for screen readers), with a test, checking that `conservation` still holds on every book.
-- The dates of entries (side-notes) are not in the reading editions (question for Tom).
 
 ## 2026-11-23: pictures reduced
 

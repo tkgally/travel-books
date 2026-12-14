@@ -1592,6 +1592,59 @@ class SideNotes(unittest.TestCase):
         self.assertTrue(preflight.compare(" ".join(ps), " ".join(js), "side-notes"))
 
 
+class DatingSideNotes(unittest.TestCase):
+    """Side-notes giving only the place and date of an entry (Tom, 2026-12-14, Letters from Southern India):
+    [[side date: …]] is kept in the JSON as <side kind="date"> and shown by the editions as a line before the entry."""
+
+    def test_convert(self):
+        s = inline.convert("[[side date: Poona, 8th Dec.]] We returned [[side: Kali Caves.]] to this place.")
+        self.assertEqual(s, '<side kind="date">Poona, 8th Dec.</side>We returned <side>Kali Caves.</side>to this place.')
+        self.assertEqual(inline.sides(s), ["Poona, 8th Dec.", "Kali Caves."])
+        self.assertEqual(inline.plain(s), "We returned to this place.")
+        self.assertEqual(inline.datelines(s), (["Poona, 8th Dec."], "We returned <side>Kali Caves.</side>to this place."))
+        self.assertEqual(inline.datelines("Plain."), ([], "Plain."))
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.dir = os.path.join(self.tmp, "sample-journey-doe")
+        shutil.copytree(SAMPLE, self.dir)
+        p = os.path.join(self.dir, "pages", "p0004.txt")
+        t = open(p, encoding="utf-8").read()
+        self.assertIn("W<sc>e</sc> left", t)
+        open(p, "w", encoding="utf-8").write(t.replace("W<sc>e</sc> left", "[[side date: Quillan, Monday.]] W<sc>e</sc> left", 1))
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_editions_show_datelines(self):
+        book, _ = compile_book.compile_book(self.dir)
+        _, report, res = preflight.run(self.dir, skip_epubcheck=True)
+        for k in ("conservation", "markup", "stray-markup", "compile"):
+            self.assertEqual(res.get(k, []), [], report)
+        out = os.path.join(self.tmp, "site")
+        build_site.build_book(out, self.dir)
+        bdir = os.path.join(out, "books", book["id"])
+        html = "".join(open(os.path.join(bdir, f), encoding="utf-8").read() for f in os.listdir(bdir) if f.endswith(".html"))
+        self.assertIn('<p class="dateline">Quillan, Monday.</p>', html)
+        odt = zipfile.ZipFile(os.path.join(bdir, book["id"] + ".odt")).read("content.xml").decode("utf-8")
+        self.assertIn('text:style-name="Dateline">Quillan, Monday.</text:p>', odt)
+        epub = zipfile.ZipFile(os.path.join(bdir, book["id"] + ".epub"))
+        self.assertTrue(any('<p class="dateline">Quillan, Monday.</p>' in epub.read(n).decode("utf-8") for n in epub.namelist() if n.endswith(".xhtml")))
+
+    def test_lost_dateline_is_caught(self):
+        book = {"divisions": [{"reading": True, "kind": "chapter", "notes": [], "blocks": [
+            {"type": "paragraph", "text": '<side kind="date">Monday.</side>Text.'}]}]}
+        self.assertEqual(preflight.json_datelines(book), ["Monday."])
+        self.assertEqual(preflight.html_datelines('<p class="dateline">Monday.</p><p>Text.</p>'), ["Monday."])
+        self.assertEqual(preflight.html_text('<p class="dateline">Monday.</p><p>Text.</p>').split(), ["Text."])
+        self.assertTrue(preflight.compare("Monday.", "", "datelines"))
+
+    def test_mid_paragraph_dateline_listed(self):
+        items = preflight.check_markup([("p0001", "[[page 1]]\nText [[side date: Monday.]] more.")])
+        self.assertTrue(any("not at the start" in i for i in items), items)
+        self.assertEqual(preflight.check_markup([("p0001", "[[page 1]]\n[[side date: Monday.]] Text.")]), [])
+
+
 class LostText(unittest.TestCase):
     """Text lost in the scan (Tom, 2026-11-20): letters inferred from the context are marked in the JSON only
     ([[supplied …]] → <supplied>, plain in the editions); a loss that cannot be inferred is [[gap]] → […] everywhere."""

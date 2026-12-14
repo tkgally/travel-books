@@ -4,6 +4,7 @@
 
 | Book and version | Date | Leaves | Pipeline | Spots judged | Judge sided with draft / verifier / neither | Scan checks that overturned the judge | Cost $ (Claude, API-equivalent) | OpenRouter $ | Preflight | Audit (until 2026-12-06: recall; real errors / pages. From then: re-transcription check, errors / pages / words) | Errors reported after publication |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Letters from Southern India & Ceylon (Williams) v2 | 2026-12-14 | — | no model calls: the 31 dating side-notes marked `[[side date:]]` and shown in the editions (Tom, 2026-12-14; builder change with test `DatingSideNotes`) | — | — | — | 0 | 0 | PASS, 0 waived | v1 record copied (text unchanged) | |
 | A Nile Journal (Hornby) v1 | 2026-12-14 | 220 | Opus draft → Sonnet corrections (18 changes) → Opus judge; scan check, crops, summary and section entries, spot-read, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 16 parts) | 8 | 7 / 1 / 0 | 0 | 25.4 | 0 | PASS, 0 waived | re-transcription 0 / 17 / 4,681 (24 differences: small-capital markup form) | |
 | Journal of a Five Weeks Tour (Stutzer) v1 | 2026-12-14 | 221 | Opus draft → Sonnet corrections (3 changes) → Opus judge; scan check, spot-read, summary, rendered look by Opus subagents; Drive uploads (Sonnet subagent, 17 parts) | 1 | 1 / 0 / 0 | 0 | 23.2 | 0 | PASS, 0 waived | re-transcription 0 / 17 / 2,460 (0 differences) | |
 | Japanese Episodes v2 | 2026-12-14 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as v1 | a turned letter marked (review after 226 books) |

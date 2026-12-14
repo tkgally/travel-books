@@ -88,7 +88,7 @@ def squash(s):
 
 # ---------------------------------------------------------------- text streams
 
-SIDE = re.compile(r"\s*\[\[side:\s*([^\[\]]*?)\s*\]\]\s*")
+SIDE = re.compile(r"\s*\[\[side(?: date)?:\s*([^\[\]]*?)\s*\]\]\s*")
 
 
 def page_streams(pages, captions=None, sides=None, streams=None):
@@ -156,7 +156,13 @@ def json_streams(book, reading_only=False, captions=None, sides=None, streams=No
     return " ".join(main), " ".join(notes)
 
 
+def html_datelines(x):
+    """The dating side-notes shown as lines of their own (render_html: <p class="dateline">), as text."""
+    return [html_text(m) for m in re.findall(r'<p class="dateline">(.*?)</p>', x, flags=re.S)]
+
+
 def html_text(x):
+    x = re.sub(r'<p class="dateline">.*?</p>', " ", x, flags=re.S)     # compared apart (html_datelines)
     x = re.sub(r'<a class="pb"[^>]*>.*?</a>|<span class="pb"[^>]*>.*?</span>', "", x, flags=re.S)
     x = re.sub(r'<a class="note(?:ref|back)"[^>]*>.*?</a>|<span class="noteback">.*?</span>', "", x, flags=re.S)
     x = re.sub(r"</(p|h\d|td|figcaption|span)>|<br/>", " ", x)
@@ -180,7 +186,9 @@ SKIP_STYLES = {"Title", "Subtitle", "Author", "Imprint", "Edition_20_Note", "Sec
                # stands outside <article> on the web and outside <section> in the EPUB
                "Added_20_Heading",
                # the generated contents list after the title page (render_odt.contents): not book text
-               "Contents_20_Heading", "Contents_20_1", "Contents_20_2", "Contents_20_3"}
+               "Contents_20_Heading", "Contents_20_1", "Contents_20_2", "Contents_20_3",
+               # dating side-notes shown as lines of their own: compared apart (odt_datelines)
+               "Dateline"}
 
 
 def odt_streams(data):
@@ -214,6 +222,18 @@ def odt_streams(data):
                 walk(c)
     walk(body)
     return " ".join(main), " ".join(notes)
+
+
+def odt_datelines(data):
+    """The text of the ODT's Dateline paragraphs (dating side-notes, render_odt), in order."""
+    root = ET.fromstring(zipfile.ZipFile(data).read("content.xml"))
+    return ["".join(p.itertext()) for p in root.iter(T + "p") if p.get(T + "style-name") == "Dateline"]
+
+
+def json_datelines(book):
+    """The dating side-notes that open paragraphs of the reading divisions (shown by the editions), as plain text."""
+    return [inline.plain(x) for d in rh.reading_divisions(book) for b in d["blocks"] if b.get("type") == "paragraph"
+            for x in inline.datelines(b["text"])[0]]
 
 
 def caption_key(c):
@@ -255,6 +275,8 @@ def check_markup(pages):
         if not lines or not re.fullmatch(r"\[\[page [^\]]*\]\]", lines[0].strip()):
             items.append(f"{leaf}: first line is not [[page N]]")
         for ln in lines:
+            if re.search(r"\S\s*\[\[side date:", ln) and not re.match(r"\s*(\[\[side date:[^\[\]]*\]\]\s*)+\[\[side date:", ln):
+                items.append(f"{leaf}: [[side date: …]] not at the start of a paragraph (the editions show it only there): {ln.strip()[:70]!r}")
             rest = compile_book.MARK.sub("", ln)
             if "[[" in rest or "]]" in rest:
                 items.append(f"{leaf}: unknown or broken [[…]]: {ln.strip()[:70]!r}")
@@ -604,7 +626,7 @@ def check_missing_stop(pages):
             if line.lstrip().startswith(("|", "#")):
                 continue
             line = re.sub(r"\[\[corr [^\]]*\]\]", " ; ", line)
-            line = re.sub(r"\[\[image:[^\]]*\]\]|\[\[side:[^\]]*\]\]", " ; ", line)
+            line = re.sub(r"\[\[image:[^\]]*\]\]|\[\[side(?: date)?:[^\]]*\]\]", " ; ", line)
             line = re.sub(r"\[\[[^\]]*\]\]", " ", line)
             line = re.sub(r"<[^>]+>", "", line)
             for m in MISSING_STOP.finditer(line):
@@ -622,7 +644,7 @@ def _doubled_plain(t):
     """Prose of a page for the doubled-word list: verse, tables, headings, [[corr]], markup and tags taken out."""
     t = re.sub(r"<verse>.*?</verse>", "\n\n", t, flags=re.S)
     t = "\n".join(l for l in t.split("\n") if not l.lstrip().startswith(("|", "#")))
-    t = re.sub(r"\[\[corr [^\]]*\]\]|\[\[image:[^\]]*\]\]|\[\[side:[^\]]*\]\]|\[\[page [^\]]*\]\]", " ; ", t)
+    t = re.sub(r"\[\[corr [^\]]*\]\]|\[\[image:[^\]]*\]\]|\[\[side(?: date)?:[^\]]*\]\]|\[\[page [^\]]*\]\]", " ; ", t)
     t = re.sub(r"<i>.*?</i>", " ; ", t, flags=re.S)
     t = re.sub(r"\[\[[^\]]*\]\]", "", t)
     return re.sub(r"<[^>]+>", "", t)
@@ -678,7 +700,7 @@ def _plain_words(pages):
     """(leaf, word) for each lower-case word outside italics, notes markup and [[corr]], leaving out the first word
     of a page that continues the last (it may be the end of a hyphenated word) and a word ending in a hyphen."""
     for leaf, t in pages:
-        t = re.sub(r"\[\[corr [^\]]*\]\]|\[\[side:[^\]]*\]\]|<i>.*?</i>", " ", t, flags=re.S)
+        t = re.sub(r"\[\[corr [^\]]*\]\]|\[\[side(?: date)?:[^\]]*\]\]|<i>.*?</i>", " ", t, flags=re.S)
         t = re.sub(r"\[\[cont\]\]\s*\S*", " ", t)
         t = re.sub(r"\[\[[^\]]*\]\]", " ", t)
         t = re.sub(r"<[^>]+>", "", t)
@@ -1324,6 +1346,10 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["conservation"] += compare(rm, wm, "JSON→web text") + compare(rn, wn, "JSON→web notes")
         res["conservation"] += compare(rm, em, "JSON→EPUB text") + compare(rn, en, "JSON→EPUB notes")
         res["conservation"] += compare(rm, om, "JSON→ODT text")
+        jd = " ".join(json_datelines(book))
+        res["conservation"] += compare(jd, " ".join(x for d in web for x in html_datelines(d)), "JSON→web datelines")
+        res["conservation"] += compare(jd, " ".join(x for d in ep for x in html_datelines(d)), "JSON→EPUB datelines")
+        res["conservation"] += compare(jd, " ".join(odt_datelines(odt_path)), "JSON→ODT datelines")
         if sorted(squash(inline.plain(n["text"])) for d in rh.reading_divisions(book) for n in d["notes"]) != \
                 sorted(squash(x) for x in odt_notes(odt_path)):
             res["conservation"].append("JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON")

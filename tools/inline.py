@@ -13,6 +13,9 @@ Book JSON inline markup (documented for users in docs/json-format.md) is a well-
   <gap>[…]</gap>                      letters lost in the scan that could not be inferred; […] everywhere
   <side>Arrival at Macao.</side>      a marginal note (side-note) printed beside the line whose first word follows it;
                                       kept in the JSON, left out of the reading editions (drop_sides) and of plain()
+  <side kind="date">Poona, 8th Dec.</side>   a side-note that gives only the place and date of a letter's or diary's
+                                      entry (page markup [[side date: …]]); at the start of a paragraph the reading
+                                      editions show it as a small line before the entry (datelines; Tom, 2026-12-14)
 """
 import html, re
 
@@ -65,8 +68,8 @@ def convert(text, warn=lambda m: None, ctx=""):
     Note references come out as <noteref mark="*"/> placeholders; compile_book resolves them."""
     # a side-note stands before the word it is printed beside: the space after it goes, so that dropping it
     # leaves the sentence as printed; one at the end of a paragraph takes the space before it instead
-    text = re.sub(r"\s*\[\[side:\s*([^\[\]]*?)\s*\]\]\s*$", r"⟦side⟧\1⟦/side⟧", text)
-    text = re.sub(r"\[\[side:\s*([^\[\]]*?)\s*\]\]\s*", r"⟦side⟧\1⟦/side⟧", text)
+    text = re.sub(r"\s*\[\[side( date)?:\s*([^\[\]]*?)\s*\]\]\s*$", lambda m: f"⟦side{'d' if m.group(1) else ''}⟧{m.group(2)}⟦/side⟧", text)
+    text = re.sub(r"\[\[side( date)?:\s*([^\[\]]*?)\s*\]\]\s*", lambda m: f"⟦side{'d' if m.group(1) else ''}⟧{m.group(2)}⟦/side⟧", text)
     text = smart_quotes(text)
     hold = []
 
@@ -86,6 +89,7 @@ def convert(text, warn=lambda m: None, ctx=""):
     text = re.sub(r'<pref to="(\w+)">(.*?)</pref>', lambda m: keep(f'<pageref n="{m.group(1)}">') + m.group(2) + keep("</pageref>"), text)
     text = re.sub(r"<pref>(.*?)</pref>",
                   lambda m: keep('<pageref n="%s">' % re.sub(r"[^0-9A-Za-z]", "", m.group(1))) + m.group(1) + keep("</pageref>"), text)
+    text = text.replace("⟦sided⟧", keep('<side kind="date">'))
     text = text.replace("⟦side⟧", keep("<side>")).replace("⟦/side⟧", keep("</side>"))
     text = re.sub(r"⟦pb:([^:⟧]*):([^⟧]*)⟧", lambda m: keep(f'<pb n="{attr(m.group(2))}" leaf="{m.group(1)}"/>'), text)
     parts = TAG_RE.split(text)
@@ -190,15 +194,26 @@ def swap_italics(s):
 
 def drop_sides(s):
     """An inline string without its side-notes (the reading editions leave them out: Tom, 2026-11-19)."""
-    if "<side>" not in s:
+    if "<side" not in s:
         return s
-    out = re.sub(r"<side>.*?</side>", "", s, flags=re.S)
+    out = re.sub(r"<side\b[^>]*>.*?</side>", "", s, flags=re.S)
     return out.rstrip() if s.rstrip().endswith("</side>") else out
 
 
 def sides(s):
     """The plain text of each side-note in an inline string."""
-    return [plain(m.group(1)) for m in re.finditer(r"<side>(.*?)</side>", s, flags=re.S)]
+    return [plain(m.group(1)) for m in re.finditer(r"<side\b[^>]*>(.*?)</side>", s, flags=re.S)]
+
+
+def datelines(s):
+    """(the dating side-notes that open an inline string, as inline strings; the string without them).
+    The reading editions show such a note as a small line before its paragraph (Tom, 2026-12-14)."""
+    out = []
+    while True:
+        m = re.match(r'\s*<side kind="date">(.*?)</side>', s, flags=re.S)
+        if not m:
+            return out, s
+        out.append(m.group(1)); s = s[m.end():]
 
 
 def plain(s, corrected=True):

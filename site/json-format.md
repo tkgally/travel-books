@@ -65,6 +65,7 @@ Every text string is a well-formed XML fragment. The characters `&`, `<` and `>`
 | `<supplied>e of</supplied>` | letters lost in the scanned copy (at a fold, a tear, or a blot) and supplied by the editors from the context; the reading editions show them without a mark |
 | `<gap>[…]</gap>` | letters lost in the scanned copy that could not be supplied; the reading editions show […] |
 | `<side>Arrival at Macao.</side>` | a marginal note (side-note) printed beside the line that starts with the word after it; the HTML, EPUB, and ODT editions leave side-notes out |
+| `<side kind="date">Poona, 8th Dec.</side>` | a side-note that gives only the place and date of a letter’s or diary’s entry; at the start of a paragraph the HTML, EPUB, and ODT editions show it as a small line before the paragraph |
 
 To get the plain text of a string, remove the elements and keep their content, except `noteref` (drop the mark) and `side` (drop the side-note, or keep it apart). To get the text exactly as printed, replace each `corr` element by its `orig`.
 

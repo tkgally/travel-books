@@ -72,7 +72,7 @@ def plain_lines(page_text):
         s = s.replace("[[gap]]", " [gap] ")
         s = re.sub(r"\[\[fnref [^\]]*\]\]", " [ref] ", s)
         s = re.sub(r"^\[\[fn [^\]]*\]\] ?", "[note] ", s)
-        s = re.sub(r"\[\[side: ([^\]]*)\]\]", r" \1 ", s)
+        s = re.sub(r"\[\[side(?: date)?: ([^\]]*)\]\]", r" \1 ", s)
         s = re.sub(r"\[\[[a-z]+\]\] ?", "", s)                 # cont, subtitle, caption, right, center, stream
         s = re.sub(r"^#{1,3} ", "", s)
         s = re.sub(r"</?pref[^>]*>", "", s)

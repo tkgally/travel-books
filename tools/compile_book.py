@@ -31,7 +31,7 @@ FORMAT = "travel-books-json/1"
 KINDS = ("front", "titlepage", "dedication", "preface", "contents", "illustrations", "introduction", "part",
          "chapter", "appendix", "notes", "glossary", "index", "errata", "advertisements", "back")
 MARK = re.compile(r"\[\[(?:page [^\[\]]*|blank|break|cont|stream|right|center|subtitle|caption|image:[^\[\]]*|fn [^\[\]]+|"
-                  r"fnref [^\[\]]+|corr [^|\[\]]*\|[^\[\]]*|side:[^\[\]]*|supplied [^\[\]]+|gap)\]\]")
+                  r"fnref [^\[\]]+|corr [^|\[\]]*\|[^\[\]]*|side(?: date)?:[^\[\]]*|supplied [^\[\]]+|gap)\]\]")
 BLOCK_TAGS = ("blockquote", "verse")
 NOT_READING = ("front", "contents", "illustrations", "index", "advertisements", "back", "errata")
 SPLIT_CHARS = 50000     # a reading division with sections and more plain text than this is split at them
@@ -158,7 +158,7 @@ def parse_page(text, leaf):
 
 def no_side(text):
     """Text without its side-notes (for messages that quote the words of a join)."""
-    return re.sub(r"\[\[side:[^\[\]]*\]\]\s*", "", text)
+    return re.sub(r"\[\[side(?: date)?:[^\[\]]*\]\]\s*", "", text)
 
 
 def pbtok(leaf, number):
