@@ -489,8 +489,8 @@
    "eligibility": "JATSI 17. Four of five. Rule 1: JATSI's link (in.ernet.dli.2015.237533) is a bilevel, blotched Digital Library of India scan: not usable. india.history.resource.89172 is the same edition at 300 ppi greyscale, clean, woodcuts present (no library named; do the full scan check; aresidenceatnag01hookgoog, Harvard/Google, is a fallback). Rule 2: no text elsewhere. Rule 3 NOT met: Ganesha / Edition Synapse 'Japan in English' (2002) and Elibron. Rule 4: the British consul's first-person account in the first five chapters, including his wife's letters; the other ten chapters are description. Rule 5: Christopher Pemberton Hodgson 1821–1865 (DNB); Mrs Hodgson, name and dates not found, a married woman with a child in 1859 (born before 1856); Sir William Jackson Hooker 1785–1865 and 'Mr. Black' of the Kew herbarium (in post in 1861; born before 1856) for the catalogue of plants. Searched 2026-11-20 (Opus subagent, sample checked): Project Gutenberg catalogue, The Online Books Page, Wikisource (title search; the API was rate-limited at times), a web search of a sentence from the book, Open Library and web searches for reprints incl. Ganesha / Edition Synapse 'Japan in English'. Not checked: WorldCat, Distributed Proofreaders in progress. Rule 5 no longer applies to JATSI books (Tom, 2026-11-20); the dates are kept for the record. Re-checked 2026-11-23: scan check (Opus subagent) of india.history.resource.89172: all pages present (Royal Asiatic Society, Bombay, copy; DLI scan, JP2s in colour); no other free text found.",
    "note": "xvi + about 350 pp.; 6 woodcuts, artist not named; small tables of coin values (pp. 293–299); pp. 327–350 are a catalogue of Latin plant names.",
    "started": "2026-11-23",
-   "version": 1,
-   "published": "2026-11-23"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "order": 26,
@@ -829,8 +829,8 @@
    "eligibility": "Checked 2026-11-20 (Opus subagent): not in pg_catalog.csv; not on The Online Books Page; no Wikisource results; web search of a distinctive sentence found nothing; raw HathiTrust OCR on distantreader.org (not a text edition). Author 1809–1875 (Christchurch City Libraries heritage profile). TO CLOSE BEFORE STARTING: Early New Zealand Books (enzb.auckland.ac.nz answered 403), NZETC, the Capper Press facsimile series of the 1970s–80s (an established-press facsimile would count), WorldCat. IA's date 1850 is wrong (Spectator review, 2 Nov 1867). Re-checked 2026-11-20 (session): web searches for a reprint, facsimile (Capper Press and others) or ISBN edition found none (only the 1867 edition in booksellers' and museum listings, HathiTrust OCR on distantreader.org); NZETC is closed (archived by the National Library); Early New Zealand Books answered 403 again (The Online Books Page, which indexes ENZB, lists nothing).",
    "note": "University of California scan, 400 ppi; no illustrations; journal with dated entries; 16 pp. of advertisements. A widow's journal: Canterbury, the other provinces, Sydney and Melbourne, the voyage home by the Red Sea and Marseilles.",
    "started": "2026-11-20",
-   "version": 3,
-   "published": "2026-11-22"
+   "version": 4,
+   "published": "2026-12-14"
   },
   {
    "order": 44,
@@ -1349,8 +1349,8 @@
    "eligibility": "Checked 2026-11-22 (Opus subagent; PG checked by the session): not in pg_catalog.csv; The Online Books Page, Wikisource: nothing; web search of a sentence: nothing. Reprints: Kessinger only. Rule 5: dates not found; a captain in the Royal Artillery in 1872 and author of Try Lapland (1870), so born well before 1856. Plates uncredited (check). Not checked: WorldCat. Re-checked 2026-11-22: a web search of the title and of the author: no reprint or text found; IA metadata gives Alexander Hadden Hutchinson.",
    "note": "Cornell (Kirtas) scan, 300 ppi; a few plates; the frontispiece seems the author's portrait. Berlin and Breslau to Cracow and the Wieliczka salt mine, by cart to Zakopane in the Tatra, over into Hungary (Javorina, the Fish Lake). Humorous: a double peasant wedding, the parish priest, fording rivers.",
    "started": "2026-11-22",
-   "version": 1,
-   "published": "2026-11-22"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "order": 73,
@@ -1563,8 +1563,8 @@
    "eligibility": "JATSI 89. Rules 1–4 met, rule 1 with the map left out (Tom, 2026-11-22: a book missing only a map may be published). Rule 1: only two IA scans, both Google (University of California wanderingswonde01aubegoog, with the portrait frontispiece; Harvard wanderingswonde00aubegoog); text pages clean greyscale; the folding map at the end is scanned folded in both, so it is missing (say so in notes_on_text); the 6 plates not yet checked one by one. Rule 2: no text elsewhere (Gutenberg catalogue from the pglaf mirror, to 2025-06; The Online Books Page; Wikisource author page; web search of a sentence). Rule 3: only print-on-demand (Forgotten Books); not found in the NDL catalogue under Ganesha. Rule 4: first-person narrative of a journey round the world 1888–91, addressed to four friends; ch. XXVI (pp. 262–301) on Japan. Rule 5 (for the record): John James Aubertin 1818–1900. Searched 2026-11-22 (Opus subagent). Not checked: WorldCat, DP. Re-checked 2026-11-23: web search finds only the Forgotten Books print-on-demand reprint.",
    "note": "448 pp. plus 80 pp. of publisher's list (leave out of the reading editions). Portrait frontispiece, 6 plates, folding map missing. A strong, eccentric voice: Ming tombs, camel trains at the Nankou pass, an evening at Sir Robert Hart's. Long (562 images).",
    "started": "2026-11-23",
-   "version": 2,
-   "published": "2026-12-06"
+   "version": 3,
+   "published": "2026-12-14"
   },
   {
    "order": 84,
@@ -1581,8 +1581,8 @@
    "eligibility": "Checked 2026-11-22 (Opus subagent): (1) University of California scan, 500 ppi, jp2 zip present. (2) Not in pg_catalog.csv ('Tomes', 'Panama in'); The Online Books Page: HathiTrust page images only; no web hit for a sentence from the middle ('compounding a draught for a brother Yankee'); Faded Page nothing. Wikisource NOT checked (API rate-limited): check before starting. (3) Open Library: print-on-demand only (Michigan SPO 2005 scan reprint, Nabu-type 2011, Creative Media 2018). (4) First-person account of the inaugural excursion of the Panama Railroad, February 1855. (5) Robert Tomes 1817–1882 (LC heading; Wikipedia). No illustrations. Re-checked 2026-11-22 (session): web search: no Wikisource or Gutenberg text; the University of Michigan Making of America copy is page images with raw OCR (does not count); Wikisource API rate-limited again. Engravings signed D.C.H., Lossing-Barritt (Benson J. Lossing 1813–1891), Anthony sc. (A. V. S. Anthony 1835–1906): engravers of the period.",
    "note": "Clean library scan; page images not yet looked at. Eight chapters: New York to Aspinwall, the railway ride, Panama, Taboga, the Pearl Islands. Ch. IV ('The Railroad Considered') is about the company; the rest a lively, ironic narrative of the excursion party.",
    "started": "2026-11-22",
-   "version": 1,
-   "published": "2026-11-22"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "order": 85,
@@ -1955,8 +1955,8 @@
    "eligibility": "Checked 2026-11-25 (Opus subagent): pg_catalog.csv (full): none. Web searches: no Faded Page or Wikisource text, no edition after 1895; exact-sentence search: nothing. Canadiana and BHL: page images only. Somerset 1874–1945 (thepeerage); preface and sketches by Arthur Joseph Hungerford Pollen 1866–1937 (BnF). Wikisource API not reachable.",
    "note": "Edmonton Public Library scan, 360 ppi. 1893 hunting and exploring trip from Athabasca Landing up the Peace and Pine rivers into northern British Columbia; passages from Pollen's journal. About 110 illustrations (sketches and photographs), many small in the text; 4 maps, probably folding: check they are opened.",
    "started": "2026-11-26",
-   "version": 1,
-   "published": "2026-11-26"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "order": 105,
@@ -2634,8 +2634,8 @@
    "eligibility": "Vetted 2026-11-28 (Opus subagent). Project Gutenberg: complete pg_catalog.csv (pglaf mirror): nothing by her or of this title. Online Books Page: page images only (Google, archive.org). Wikisource title search: 0 hits. Exact-sentence web search: no text. Reprints: Franklin Classics 2018 and Creative Media Partners 2022 (print-on-demand) only. Sylvia Ioannou Foundation: a catalogue record (third edition), at most a scan. Not checked: WorldCat. 2026-11-29 (session, before starting): pg_catalog.csv download cut off by the proxy (retried in the background); web search of title + reprint/ebook: Kessinger facsimile (ISBN 9781437264098, print on demand) and the Sylvia Ioannou Foundation scan (images, rights reserved) only; no reading text, no real reprint.",
    "note": "IA scan of a Claremont School of Theology copy, second edition 1880, 360 ppi, clean. About 332 pp.: introduction (a letter to her mother), 26 chapters with summaries, an appendix (pp. 319–332), about 31 pp. of advertisements. 8 plates listed (frontispiece Site of ancient Paphos; facing pp. 9, 61, 95, 111, 197, 277, 283) and 'a map' on the title page: plate gaps at every listed position, the map not seen: check it at the scan check. The wife of the civil commissioner of Kyrenia: a year in a Turkish house at Kyrenia (1878–79) and rides across the island (Famagusta, the Karpass, Troödos, Mount Olympus in snow). Second book by this author on the shelf (Our Ride through Asia Minor).",
    "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "order": 275,
@@ -3761,8 +3761,8 @@
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no match. Runeberg: raw unproofread OCR behind page images (does not count). Reprints: print on demand only (Kessinger, HardPress, Franklin Classics, Forgotten Books, Legare, Hansebooks). Not checked: Faded Page, WorldCat. Re-checked 2026-12-07: pg_catalog.csv has two other books by Williams (The Chemistry of Cookery, Science in Short Chapters), not this one.",
    "note": "Cornell scan: text complete, pp. 1–332 continuous; four tinted plates present; the frontispiece ‘The Midnight Sun’ photographed cropped, the plate ‘The Skieggedals Foss’ (facing p. 266) absent, the map absent. The Google scan of the same 1859 setting (throughnorwaywi04willgoog) has the full frontispiece and the Skieggedals plate: take those two leaves from it (workflow §1.4, extra_leaves); the map is in neither (a missing map alone is allowed; said in notes_on_text). A solitary walking tour: fjords, glaciers, Lapps; very readable.",
    "started": "2026-12-07",
-   "version": 1,
-   "published": "2026-12-07"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "ia": "ourjourneyaroun00clar",
@@ -4177,8 +4177,8 @@
    "eligibility": "JATSI 114. Rules 1–4 met. Rule 1: Cornell scan (Kirtas, greyscale, 300 ppi), complete. Folios in the OCR run without a gap; pages 136, 140 and 354 were looked at: sharp text, clean wood-engravings. Fifth edition (1895), which adds seven chapters of 'Bits of China' to the Japan chapters of the editions of 1892–94 (Hutchinson); JATSI lists 1895. Rule 2: no text elsewhere. Searched the Project Gutenberg catalogue (Sladen's other books are there, not this one), the Online Books Page, Wikisource, and a web search of two sentences (preface and chapter I). Apple Books and Kessinger copies are paid print-on-demand replicas. Rule 3: only print-on-demand reprints (Kessinger 2010, BiblioLife). CiNii also lists period reissues by Newnes ([190-]) and by Collins' Clear-Type Press (Illustrated Pocket Classics 146A, undated); not checked whether the Collins one was printed after 1914. Rule 4: first-person dated diary of some seven months in Japan in 1889–90 (Yokohama, Tokyo, Nikko, Kyoto with the Duke of Connaught, Nagasaki), then Shanghai, Hong Kong, Canton and Macao. Searched 2026-12-10 (Opus subagent). Not checked: WorldCat, Faded Page; the date of the Collins reissue (check before starting). Re-checked 2026-12-11 (Opus subagent): the Collins Clear-Type Press reissue (Illustrated Pocket Classics 146A) is undated; the series began in 1903 and had 100 titles by 1908, so 146A probably first appeared about 1908–10, but undated reprints of the series continued into the 1920s, so a printing after 1914 cannot be ruled out (no dated copy found; WorldCat, Jisc and the BL unreachable). No Ganesha/Synapse, Kegan Paul or Elibron reprint found; no PG or Wikisource text. As a JATSI book only a good scan is required (CLAUDE.md). Scan changed to japsathome00sladrich (University of California, IA Richmond, 500 ppi, 382 images, same 5th edition).",
    "note": "xvi + 354 pp. Collotype portrait frontispiece and about 100 illustrations in the text, many of them Japanese drawings, with captions. Chapter XV is mostly quotation from Chamberlain's translation of the Greater Learning for Women. The book ends on p. 354 with 'into the French slums' and no full stop, as printed (seen on the scan). Kirtas scan: look for a UC scan of the 1895 edition before fetching.",
    "started": "2026-12-11",
-   "version": 1,
-   "published": "2026-12-11"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "order": 331,

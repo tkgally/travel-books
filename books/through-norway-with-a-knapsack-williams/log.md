@@ -37,6 +37,7 @@ Scan check (Opus subagent, 2026-12-07): all sheets; every folio; plates and edge
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-14 | PASS: through-norway-with-a-knapsack-williams v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, folios 1, caption-tail 1, accents 10, rare-forms 6, serial-commas 5, closed-compounds 11, missing-stop 1 — tools@c3493e2a1 2026-12-14 | as v1 (text unchanged except listed fixes) | printer’s error marked: full stop after “fever” (p0237; errata 2026-12-13) |
 
 ## Known issues
 - The book page lists the printer's errors corrected with p. 209 (a chapter summary) before pp. 2, 5, 14: the renderer takes the corrections in chapter headings first. A renderer change for a later session.

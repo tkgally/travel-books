@@ -55,16 +55,16 @@
 
 And this is a…
 [look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0021: “aud” — “and” is common (572713)
-            - p0052: “ted” — “fed” is common (601)
-            - p0054: “souce” — “source” is common (749; a letter dropped or transposed?)
-            - p0069: “tane” — “fane” is common (40)
-            - p0074: “chokin” — “choking” is common (51; a letter dropped or transposed?)
-            - p0170: “oasts” — “coasts” is common (214; a letter dropped or transposed?)
-            - p0172: “bung” — “hung” is common (1455)
-            - p0255: “delivere” — “delivered” is common (428; a letter dropped or transposed?)
-            - p0256: “readed” — “dreaded” is common (211; a letter dropped or transposed?)
-            - p0258: “articels” — “articles” is common (1379; a letter dropped or transposed?)
+            - p0021: “aud” — “and” is common (606369)
+            - p0052: “ted” — “fed” is common (638)
+            - p0054: “souce” — “source” is common (811; a letter dropped or transposed?)
+            - p0069: “tane” — “fane” is common (41)
+            - p0074: “chokin” — “choking” is common (59; a letter dropped or transposed?)
+            - p0170: “oasts” — “coasts” is common (233; a letter dropped or transposed?)
+            - p0172: “bung” — “hung” is common (1516)
+            - p0255: “delivere” — “delivered” is common (478; a letter dropped or transposed?)
+            - p0256: “readed” — “dreaded” is common (220; a letter dropped or transposed?)
+            - p0258: “articels” — “articles” is common (1478; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …le Club, the New Year festival, firemen and wrestlers, curio sho…
@@ -95,9 +95,10 @@ And this is a…
             - p0334: “hillside” (the book also has it hyphenated, 2×)
             - p0367: “secondhand” (the book also has it hyphenated, 5×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0018: “as She” in …XXVII. “English as She is Spoke” in…
             - p0253: “as She” in …“English as She is Spoke” in…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: japs-at-home-sladen v1 — 0 to fix, 0 waived; to look at: hyphen-joins 1, quote-balance 1, caption-tail 1, openings 1, accents 13, misprints 1, rare-forms 10, serial-commas 3, doubled-words 4, closed-compounds 13, missing-stop 2 — tools@cb6550be0 2026-12-11
+preflight PASS: japs-at-home-sladen v2 — 0 to fix, 0 waived; to look at: hyphen-joins 1, quote-balance 1, caption-tail 1, openings 1, accents 13, misprints 1, rare-forms 10, serial-commas 3, doubled-words 4, closed-compounds 13, missing-stop 2 — tools@b263fb947 2026-12-14

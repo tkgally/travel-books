@@ -37,6 +37,7 @@ Scan check: all 10 sheets and full-size leaves by an Opus subagent 2026-11-23: G
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-23 | preflight PASS: residence-at-nagasaki-and-hakodate-hodgson v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 43, rare-forms 15, serial-commas 3, missing-stop 1 — tools@ec86d4f9 2026-11-23 | 30/30; 0 real errors in 6 pages | spot-reads (Opus subagents): judge spots, front matter, notes, tables, catalogue (8 misprints marked there), 27 diacritics fixed; rendered look: roundel made an ornament, coin cuts rescaled |
+| 2 | 2026-12-14 | PASS: residence-at-nagasaki-and-hakodate-hodgson v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, openings 2, accents 43, rare-forms 17, serial-commas 3, doubled-words 1, closed-compounds 9, after-block 1, missing-stop 1 — tools@b263fb947 2026-12-14 | as v1 (text unchanged except listed fixes) | 1 error found by the weekly re-transcription audit of 2026-12-13, corrected (p0201: “Gōsānghăy”) |
 
 ## Known issues
 - Faint show-through behind some woodcuts (p0325, p0194, p0321): in the scan.

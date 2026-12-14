@@ -1,7 +1,7 @@
 {
  "id": "residence-at-nagasaki-and-hakodate-hodgson",
- "version": 1,
- "date": "2026-11-23",
+ "version": 2,
+ "date": "2026-12-14",
  "title": "A Residence at Nagasaki and Hakodate in 1859–1860",
  "subtitle": "With an Account of Japan Generally. With a Series of Letters on Japan, by His Wife",
  "short_title": "A Residence at Nagasaki and Hakodate",
@@ -46,6 +46,11 @@
    "version": 1,
    "date": "2026-11-23",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-14",
+   "note": "1 error found by the weekly re-transcription check of 2026-12-13 corrected: “Gōsānghăy” with a macron over the o as printed (p0201)."
   }
  ],
  "divisions": [
@@ -90,11 +95,12 @@
   "p0242"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-23",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }
