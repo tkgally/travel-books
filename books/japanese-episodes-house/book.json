@@ -1,0 +1,203 @@
+{
+ "id": "japanese-episodes-house",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "Japanese Episodes",
+ "short_title": "Japanese Episodes",
+ "authors": [
+  {
+   "name": "Edward H. House",
+   "sort": "House, Edward H."
+  }
+ ],
+ "place": "Boston",
+ "publisher": "James R. Osgood and Company",
+ "year": 1881,
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "japaneseepisodes00hous",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   261
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "ornaments": [
+  "p0007-1",
+  "p0007-2"
+ ],
+ "regions": [
+  "Japan"
+ ],
+ "period": "1870–1872",
+ "summary": [
+  "Edward H. House, an American employed by the Japanese government, lived in Tokyo in the early 1870s. In “Little Fountain of Sakanoshita” he spends seventeen days, probably in 1872, at an inn in a mountain village on the Tokaido and helps the innkeeper’s daughter marry a rickshaw runner. “To Fuziyama and Back” is a week’s trip from Yokohama to the summit of Mount Fuji in September 1870.",
+  "“A Japanese Statesman at Home” tells of two dinners in December 1870, given by the American consul, with whom House lived, and by the councillor Hirosawa, who was murdered in February 1871. “A Day in a Japanese Theatre” is a day at a theatre in Asakusa, with the badger tale “Bumbuku Chagama” and the play made from it. The preface says the details of the first sketch are true, “although fiction may have helped to weave together the several facts.”"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0013",
+   "starts": "I.",
+   "title": "I. The Inn at Sakanoshita"
+  },
+  {
+   "at": "p0025",
+   "starts": "II.",
+   "title": "II. Koïzumi as Guide"
+  },
+  {
+   "at": "p0036",
+   "starts": "III.",
+   "title": "III. The Broken Jin-riki-sha"
+  },
+  {
+   "at": "p0049",
+   "starts": "IV.",
+   "title": "IV. A New Jin-riki-sha"
+  },
+  {
+   "at": "p0061",
+   "starts": "V.",
+   "title": "V. Koïzumi’s Plot and the Wedding"
+  },
+  {
+   "at": "p0074",
+   "starts": "VI.",
+   "title": "VI. Leaving Sakanoshita"
+  },
+  {
+   "at": "p0076",
+   "starts": "I.",
+   "title": "I. Setting Out from Yokohama"
+  },
+  {
+   "at": "p0086",
+   "starts": "II.",
+   "title": "II. Odawara to Miyanoshita"
+  },
+  {
+   "at": "p0098",
+   "starts": "III.",
+   "title": "III. Up to Station Eight"
+  },
+  {
+   "at": "p0110",
+   "starts": "IV.",
+   "title": "IV. A Night below the Summit"
+  },
+  {
+   "at": "p0121",
+   "starts": "V.",
+   "title": "V. The Descent to Subasiri"
+  },
+  {
+   "at": "p0129",
+   "starts": "VI.",
+   "title": "VI. Misima"
+  },
+  {
+   "at": "p0136",
+   "starts": "VII.",
+   "title": "VII. Hakone Lake"
+  },
+  {
+   "at": "p0144",
+   "starts": "VIII.",
+   "title": "VIII. Hata and the Bay"
+  },
+  {
+   "at": "p0155",
+   "starts": "IX.",
+   "title": "IX. Ye no Sima and Home by Sea"
+  },
+  {
+   "at": "p0161",
+   "starts": "I.",
+   "title": "I. Guests at Zemfuku-ji"
+  },
+  {
+   "at": "p0171",
+   "starts": "II.",
+   "title": "II. The Dinner at the Legation"
+  },
+  {
+   "at": "p0180",
+   "starts": "III.",
+   "title": "III. Hirosawa’s House on Kudan"
+  },
+  {
+   "at": "p0191",
+   "starts": "IV.",
+   "title": "IV. The Japanese Dinner and the Dancers"
+  },
+  {
+   "at": "p0202",
+   "starts": "V.",
+   "title": "V. The Murder of Hirosawa"
+  },
+  {
+   "at": "p0206",
+   "starts": "I.",
+   "title": "I. The Theatre and Its Audience"
+  },
+  {
+   "at": "p0217",
+   "starts": "II.",
+   "title": "II. The Opening Dance"
+  },
+  {
+   "at": "p0227",
+   "starts": "III.",
+   "title": "III. The Badger Teapot"
+  },
+  {
+   "at": "p0238",
+   "starts": "IV.",
+   "title": "IV. Acting, Backstage, and Dances"
+  },
+  {
+   "at": "p0248",
+   "starts": "V.",
+   "title": "V. Afternoon and a Candlelit First Night"
+  }
+ ],
+ "notes_on_text": [
+  "The preface says that every detail of the first sketch is authentic, “although fiction may have helped to weave together the several facts.”",
+  "The contents entries for the numbered sections of each sketch are the editor’s; the book numbers its sections without titles.",
+  "Japanese names are spelled as printed (Fuziyama, Tokio, Ye no Sima, Misima)."
+ ],
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-14",
+  "pages": 17,
+  "words": 3471,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japanese-episodes-house v1"
+ }
+}

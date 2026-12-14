@@ -1,7 +1,0 @@
-{"find": "<i>régimes</i>", "replace": "<i>régimes</i>"}
-
-Wait — the image shows "régimes" with accent, so that matches. The only real differences are:
-
-{"find": "ambassadorial <i>régimes</i>", "replace": "ambassadorial <i>régimes</i>"}
-
-NONE
