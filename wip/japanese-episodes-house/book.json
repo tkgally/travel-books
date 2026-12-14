@@ -188,5 +188,16 @@
   "The contents entries for the numbered sections of each sketch are the editor’s; the book numbers its sections without titles.",
   "Japanese names are spelled as printed (Fuziyama, Tokio, Ye no Sima, Misima)."
  ],
- "omitted_from_reading": "The printed contents is in the JSON only."
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-14",
+  "pages": 17,
+  "words": 3471,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japanese-episodes-house v1"
+ }
 }
