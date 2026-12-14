@@ -4452,11 +4452,13 @@
    "place": "London",
    "publisher": "Marchant, printer",
    "images": 238,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-12",
    "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue: no Stutzer. Online Books Page: no Henry Lewis Stutzer. Wikisource: API search found only German dictionary entries. Sentence search (“I preferred this mode of travelling, though aware of its inconveniences”): nothing. Open Library: the 1819 edition only. Reprints: none found. Rule 4: first-person journal: London to Cuxhaven, Hanover, the Deister hills, home by Westphalia, the Rhine, Brussels and Waterloo. Not checked: WorldCat. Re-checked 2026-12-14 (session): a web search finds no text and no reprint.",
    "note": "Scan: Library of Congress (Dobell Collection), 600 ppi, 238 images, jp2; clean, small pages. Folios 1–213 with no gaps (IA page_numbers.json). Six chapters, dedication and contents; no plates. About 25,000 words: a short book. No long s.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "ia": "tourthroughparto00hege",
