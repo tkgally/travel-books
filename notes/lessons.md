@@ -177,6 +177,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   (UC copy) that IA's own page numbers did not show; another library's scan supplied them page by page.
 
 ## Trigger: a carelessly printed book
+- A figure “1” printed for the pronoun “I” (wrong sort) is typed faithfully by every stage and listed by no check (*A Nile Journal*, three times, 2026-12-14: found by the rendered look). In the spot-read, look at every “ 1 ” between words.
 - A syllable printed twice across a line-end hyphen (“abso-|solutely”, *Voyage to Japan* p0082, 2026-12-14) is joined by every stage into a non-word that no list caught; the rendered look's reader saw it. A candidate for preflight (a word of the form X+Y where Y is a common word starting with the end of X).
 - Words run together by tight setting (“atstated”, “andjudicial”, “fall,and”) are copied by every stage and missed by the spot-read; the rendered look found them (*Travels and Experiences in Canada*, 2026-12-11). Grep the page files for `[a-z][,;][a-z]` and for common words joined (`\b(and|at|the|of|to)[a-z]{4,}\b` not in the collection) before the build.
 - A spot-reader given `rare-forms` in such a book marks every misspelling (*A Hoosier in Honduras*, 2026-12-09: 75 marks, 41 of them spellings that could be the author's: stiring, intelect, marraige, govenor twice, burrying twice). Tell it the rule of `style.md` (turned, wrong or dropped letters, doubled words: marked; consonant doubling, ie/ei and other spellings: as printed), and read its list before it stands.

@@ -1,9 +1,0 @@
-judge opus: 8 spots on 8 pages: {'draft (could not undo: edit by hand)': 3, 'draft': 4, 'verified': 1}; cost $0.35
-p0008 #1 [draft (could not undo: edit by hand), sure: high] draft '\n[[caption]] <i>See Page <pref>97</pref></i>' | verified '' | judge reads '\n[[caption]] <i>See Page <pref>97</pref></i>'
-p0062 #1 [draft, sure: medium] draft 'hot coffee, After' | verified 'hot coffee. After' | judge reads 'hot coffee, After'
-p0063 #1 [verified, sure: medium] draft '<sc>Dec</sc>, 30th' | verified '<sc>Dec</sc>. 30th' | judge reads '<sc>Dec</sc>. 30th'
-p0077 #1 [draft (could not undo: edit by hand), sure: high] draft '[[caption]] <i>See Page <pref>65</pref>.</i>' | verified '' | judge reads '[[caption]] <i>See Page <pref>65</pref>.</i>'
-p0098 #1 [draft, sure: low] draft 'corated base; Philae]]' | verified 'corated base]]' | judge reads 'corated base; Philae]]'
-p0126 #1 [draft, sure: low] draft 'a small seated figure in a dark recess, hand-lettered "Abou Simbel. Niche North"' | verified 'a small standing figure in a dark recess' | judge reads 'a small seated figure in a dark recess, hand-lettered "Abou Simbel. Niche North"'
-p0219 #1 [draft (could not undo: edit by hand), sure: high] draft '\n[[caption]] <i>See Page <pref>179</pref>.</i>' | verified '' | judge reads '\n[[caption]] <i>See Page <pref>179</pref>.</i>'
-p0226 #1 [draft, sure: medium] draft 'HERE, “the hand' | verified 'H<sc>ere</sc>, “the hand' | judge reads 'HERE, “the hand'
