@@ -1,0 +1,5 @@
+judge opus: 4 spots on 4 pages: {'draft': 3, 'draft (could not undo: edit by hand)': 1}; cost $0.16
+p0045 #1 [draft, sure: high] draft 'e have even a more ample' | verified 'e have even more ample' | judge reads 'e have even a more ample'
+p0059 #1 [draft (could not undo: edit by hand), sure: high] draft 'blockquote>\n“Katty,' | verified 'blockquote>\n[[cont]] Katty,' | judge reads 'blockquote>\n“Katty,'
+p0140 #1 [draft, sure: high] draft 'ecstacy' | verified 'ecstasy' | judge reads 'ecstacy'
+p0270 #1 [draft, sure: high] draft 'ocupied' | verified 'occupied' | judge reads 'ocupied'
