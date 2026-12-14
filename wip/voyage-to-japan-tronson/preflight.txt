@@ -1,16 +1,10 @@
-[ FAIL (2)] meta: book.json: required fields present and sane
-            - book.json: missing 'regions'
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
-[ FAIL (4)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
-            - p0139: etropolovski Church .'…
-            - p0139: vatska, or Koriatski .'…
-            - p0139: oselskoi Volcano . .'…
-            - p0139: ilutchinsky Volohan .'…
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
 [       ok] links: every link inside the book's web pages and EPUB has a target
@@ -18,22 +12,14 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0278: …Island, twenty-|five miles from… (hyphen removed; check) — the book prints “twenty-five” elsewhere: keep_hyphens?
-            - hyphen join at p0280: … Pagoda of Nan-|king, which was… (hyphen removed; check)
-            - hyphen join at p0286: …d to the south-|east: a fair wi… (hyphen removed; check) — the book prints “south-east” elsewhere: keep_hyphens?
-            - hyphen join at p0316: …ed by a double-|bladed paddle. … (hyphen removed; check) — the book prints “double-bladed” elsewhere: keep_hyphens?
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - (and 7 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (3)] folios: printed page numbers that break the sequence
-            - p0182: page 118 after page 147 (p0181)
-            - p0183: page 149 after page 118 (p0182)
+[ look (1)] folios: printed page numbers that break the sequence
             - p0474: page 2 after page 414 (p0472)
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0485: closing ” with no opening “: '‘Those who would understand what Mormonism is can do no bett'
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
@@ -41,13 +27,10 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (3)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0488: opening in full capitals ('THE ENGLISH IN WESTERN INDIA: <sc>being '); most chapters open in small capitals
-            - p0495: opening in full capitals ('THE PARENTS’ CABINET <sc>of</sc> A<sc>mu'); most chapters open in small capitals
-            - p0496: opening in full capitals ('POEMS. By Lieut.-Col. <sc>William Read.<'); most chapters open in small capitals
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[look (16)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[look (15)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - ah: ah (p0013, p0039, p0111, p0134, p0367); āh (p0367)
             - ak: ak (p0367); āk (p0367)
             - beche: beche (p0207); bêche (p0431)
@@ -59,36 +42,24 @@
             - oh: oh (p0396, p0403, p0432); ōh (p0041)
             - pah: pah (p0367); pāh (p0367)
             - shan: shan (p0238); shān (p0014, p0084, p0086)
-            - tah: tah (p0367); tāh (p0367)
+            - tah: tah (p0367, p0485); tāh (p0367)
             - talkee: talkee (p0193); talkēē (p0367)
             - tcha: tcha (p0391); tchà (p0292, p0297)
-            - via: viá (p0232); viâ (p0177, p0207)
             - ye: ye (p0066, p0067, p0124, p0232, p0432); yé (p0367)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0027: “tez” — “fez” is common (97)
-            - p0044: “writs” — “writes” is common (230; a letter dropped or transposed?)
+            - p0044: “writs” — “writes” is common (231; a letter dropped or transposed?)
             - p0060: “cuningly” — “cunningly” is common (52; a letter dropped or transposed?)
-            - p0064: “arived” — “arrived” is common (4343; a letter dropped or transposed?)
+            - p0064: “arived” — “arrived” is common (4355; a letter dropped or transposed?)
             - p0064: “speake” — “speaker” is common (149; a letter dropped or transposed?)
-            - p0065: “perpetuall” — “perpetually” is common (164; a letter dropped or transposed?)
+            - p0065: “perpetuall” — “perpetually” is common (170; a letter dropped or transposed?)
             - p0076: “hereof” — “thereof” is common (186; a letter dropped or transposed?)
             - p0270: “comrad” — “comrade” is common (100; a letter dropped or transposed?)
-            - p0475: “usefui” — “useful” is common (1215)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-[look (10)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0473: 1 line(s) above '# New and Standard Works' end the reading division before: '[[right]] 65, <i>Cornhill, London, June,</i> 1859.'
-            - p0474: '# New Publications.' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0475: '# New Publications—<i>continued.</i>' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0479: '# New Works on India and the East—<i>Continued.</i' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0481: '# New Works on India and the East—<i>Continued.</i' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0488: '# Works on India and the East.' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0491: '# Cheap Series of Popular Fictions—' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0492: '# New Novels.' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0495: '# New Books for Young Readers.' inside the matter left out from p0473 has no divisions entry: a reading chapter
-            - p0496: '# Poetry.' inside the matter left out from p0473 has no divisions entry: a reading chapter
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
@@ -123,4 +94,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: voyage-to-japan-tronson v1 — 7 to fix, 5 waived; to look at: hyphen-joins 5, folios 3, quote-balance 1, openings 3, accents 16, rare-forms 9, omitted-edges 10, closed-compounds 24 — tools@66b5faf67 2026-12-14
+preflight PASS: voyage-to-japan-tronson v1 — 0 to fix, 5 waived; to look at: hyphen-joins 1, folios 1, accents 15, rare-forms 8, closed-compounds 24 — tools@e04af7538 2026-12-14

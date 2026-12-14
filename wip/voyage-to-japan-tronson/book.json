@@ -115,5 +115,34 @@
    "match": "p0410",
    "why": "the folding chart photographed again folded as bound; the opened chart is the leaf before or after it"
   }
- ]
+ ],
+ "regions": [
+  "Japan",
+  "China",
+  "Hong Kong",
+  "Russia",
+  "Korea"
+ ],
+ "period": "1854–1856",
+ "summary": [
+  "J. M. Tronson, an officer of the Royal Navy, describes his service in the paddle steam-sloop Barracouta on the East India and China station in 1854, 1855, and 1856, during the war with Russia. In September 1854 the ship sails with Sir James Stirling’s squadron to Nagasaki, where Stirling makes a convention with Japan. Chapters IV–VI are a history of Japan’s dealings with foreigners, with the texts of the treaties. Back in China the ship joins expeditions against pirates near Hong Kong and sees fighting between rebels and imperial forces on the Pearl River.",
+  "In 1855 the squadron looks for the Russian ships and finds Petropavlovsk in Kamchatka deserted; the Barracouta then goes to Ayan, the Gulf of Amoor, Seghalien, Hakodadi, Shanghai, and Chusan. In 1856 she sails along the coast of Tartary to De Castries Bay and visits the Corea, then returns by Nagasaki to Hong Kong. There are charts and views by his messmates and a list of Ghiliack words."
+ ],
+ "omitted_from_reading": "The printed contents (whose chapter summaries stand at the head of each chapter), the list of illustrations, the running title above Chapter I, and the publisher’s catalogue (24 pages) are in the JSON only.",
+ "notes_on_text": [
+  "Place names are spelled as printed (Nangasaki, Hakodadi, Kamtschatka, Amoor, Seghalien, Corea).",
+  "The track chart, which faces the first page of Chapter I, is shown at the head of that chapter. The publishers’ imprints and the artists’ names engraved on the plates are not transcribed; the plates’ titles are the captions. The view of Castries Bay has no title on the plate.",
+  "The scanned copy has an owner’s pencil notes in the list of illustrations; they are not transcribed."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-14",
+  "pages": 17,
+  "words": 4962,
+  "differences": 10,
+  "errors": 6,
+  "fixed": 6,
+  "seed": "voyage-to-japan-tronson v1"
+ }
 }
