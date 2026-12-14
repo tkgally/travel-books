@@ -407,6 +407,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A subagent's report of lost text is checked with `grep` on the page file before anything is re-run (*Land of the
   North Wind* p0317: "11 lines missing" were there; its view of the line was cut).
 
+- A subagent that found its tesseract calls slow ran `pkill tesseract`, killing another subagent's crops (2026-12-14, Herbert and Taylor spot-reads at once); that one re-ran them. Put “never kill processes you did not start” in every brief that runs tesseract alongside another agent.
 - Never `git stash` while a subagent is writing a file in the repo (Drive `setid`, a spot-read): the stash took four part ids and the subagent's later writes went to the reverted file; merged by hand (2026-12-03). Commit with `git add` instead.
 - CI (`pages.yml`) installs only Pillow before the tests: a test that needs another package must add it there (a test importing `crop_image` broke the deploy on 2026-11-19).
 - `sleep` in a foreground command is blocked: run long commands in the background and do other work meanwhile.
