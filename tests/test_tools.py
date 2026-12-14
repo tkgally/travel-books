@@ -3077,6 +3077,12 @@ class TessCompare(unittest.TestCase):
                       f"<span class='ocrx_word' title='bbox 1 1 2 2'>w{i}</span></span>" for i in range(8))
             + "</div>")
 
+    def test_leaf_range_numbers(self):
+        self.assertEqual(__import__("tess_compare").leaf_range("p0010-p0300"), ("p0010", "p0300"))
+        self.assertEqual(__import__("tess_compare").leaf_range("9-393"), ("p0009", "p0393"))
+        with self.assertRaises(SystemExit):
+            __import__("tess_compare").leaf_range("p9-x")
+
     def test_parse_and_pitch(self):
         import tess_compare as tc
         lines, words = tc.parse_hocr(self.HOCR)

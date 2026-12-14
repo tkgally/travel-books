@@ -24,5 +24,41 @@
    "date": "2026-12-14",
    "note": "First publication."
   }
- ]
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Engraved Title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0031",
+   "kind": "front",
+   "title": "India, China, and Japan"
+  },
+  {
+   "at": "p0031",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "frontispiece": "p0008-1"
 }

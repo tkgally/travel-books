@@ -186,8 +186,19 @@ def hocr(image, cache):
 
 
 def leaf_range(spec):
+    """'p0010-p0300' or '10-300' (leaf numbers, as ocr_claude.py --pages takes them) -> ('p0010', 'p0300').
+    A bare '9-393' once matched no leaf without a word (Herbert, 2026-12-14)."""
     a, _, b = spec.partition("-")
-    return a, (b or a)
+    b = b or a
+
+    def name(x):
+        x = x.strip()
+        if re.fullmatch(r"\d+", x):
+            return f"p{int(x):04d}"
+        if not re.fullmatch(r"p\d{4}", x):
+            raise SystemExit(f"--leaves: not a leaf name or number: {x!r}")
+        return x
+    return name(a), name(b)
 
 
 def main():

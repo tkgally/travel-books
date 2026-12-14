@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "casuals-in-the-caucasus-herbert",
+ "bookdir": "wip/casuals-in-the-caucasus-herbert",
+ "version": 1,
+ "seed": "casuals-in-the-caucasus-herbert v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 93706,
+ "strata": {
+  "book": {
+   "words": 93706,
+   "pages": 347,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0051",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0062",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0080",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0095",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0109",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0114",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0117",
+   "words": 239,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0149",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0152",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0161",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0197",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0238",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0310",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0366",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0375",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0376",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "casuals-in-the-caucasus-herbert",
+   "leaf": "p0405",
+   "words": 492,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

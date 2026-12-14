@@ -24,5 +24,59 @@
    "date": "2026-12-14",
    "note": "First publication."
   }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "title": "Casuals in the Caucasus"
+  },
+  {
+   "at": "p0019",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0395",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "edition_statement": "First edition (1912)",
+ "regions": [
+  "Gibraltar",
+  "Georgia",
+  "Russia"
+ ],
+ "period": "c. 1910",
+ "subjects": [
+  "hunting",
+  "the Caucasus",
+  "Georgia",
+  "Daghestan"
+ ],
+ "summary": "Agnes Herbert, who had written of hunting trips in Somaliland and Alaska, gives the diary of a sporting holiday in the Caucasus with her cousins Cecily Windus and Colonel Kenneth Baird. A friend’s yacht takes them from Gibraltar to Batoum; from Tiflis they go by cart and on horseback to the mountains of Daghestan, where they hunt tûr, bear, and stag, and later travel by Vladikavkaz and Kabarda over the main chain of the Caucasus to stay with a prince. There are chapters on the peoples of the region and on Tiflis. The tone is light and joking, and the book describes the killing of animals. Each chapter opens with lines from Shakespeare. The year of the journey is not given; it was made between 1907 and 1912. The book has 22 photographs.",
+ "omitted_from_reading": "The half-titles, the list of the author’s other books, the printed contents and list of illustrations, the head-title above Chapter I, and the publisher’s advertisements and catalogue at the end are in the JSON only.",
+ "notes_on_text": [
+  "The pictures of Kasbek and the Darial Pass are printed across two facing pages; the two halves are joined here, and the letters of their captions lost in the fold (“Kasbe[k]”, “The D[ari]al Pass”) are supplied from the list of illustrations."
  ]
 }
