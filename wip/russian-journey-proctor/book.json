@@ -1,0 +1,35 @@
+{
+ "id": "russian-journey-proctor",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "A Russian Journey",
+ "short_title": "A Russian Journey",
+ "authors": [
+  {
+   "name": "Edna Dean Proctor",
+   "sort": "Proctor, Edna Dean"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "James R. Osgood and Company",
+ "year": 1872,
+ "edition_statement": "First edition",
+ "regions": [],
+ "period": "",
+ "source": {
+  "ia_identifier": "russianjourney00procuoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [0, 92, 93, 172, 173, 326, 327, 345, 346, 347, 348, 349]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0009", "kind": "contents"}
+ ]
+}
