@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "japan-amoor-pacific-tilley",
+ "bookdir": "wip/japan-amoor-pacific-tilley",
+ "version": 1,
+ "seed": "japan-amoor-pacific-tilley v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 113630,
+ "strata": {
+  "book": {
+   "words": 113630,
+   "pages": 404,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0011",
+   "words": 361,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0066",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0067",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0092",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0094",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0119",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0130",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0142",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0161",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0185",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0209",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0298",
+   "words": 301,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0304",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0341",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0356",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0368",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-amoor-pacific-tilley",
+   "leaf": "p0425",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
