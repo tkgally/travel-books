@@ -1,0 +1,95 @@
+{
+ "p0006": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>london</sc>",
+   "replace": "LONDON",
+   "draft": "<sc>london</sc>",
+   "verified": "LONDON",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <sc>london</sc> ⏎  ⏎ [[center]] <sc>printed by spottiswoode and co.</sc> ⏎  ⏎ [[cen"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>printed by spottiswoode and co.</sc>",
+   "replace": "PRINTED BY SPOTTISWOODE AND CO.",
+   "draft": "<sc>printed by spottiswoode and co.</sc>",
+   "verified": "PRINTED BY SPOTTISWOODE AND CO.",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] LONDON ⏎  ⏎ [[center]] <sc>printed by spottiswoode and co.</sc> ⏎  ⏎ [[center]] <sc>new-street square</sc> ⏎ "
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>new-street square</sc>",
+   "replace": "NEW-STREET SQUARE",
+   "draft": "<sc>new-street square</sc>",
+   "verified": "NEW-STREET SQUARE",
+   "context": "DON ⏎  ⏎ [[center]] PRINTED BY SPOTTISWOODE AND CO. ⏎  ⏎ [[center]] <sc>new-street square</sc> ⏎ "
+  }
+ ],
+ "p0045": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Quære,</i>",
+   "replace": "<i>Quœre,</i>",
+   "draft": "<i>Quære,</i>",
+   "verified": "<i>Quœre,</i>",
+   "context": "l, amounting, I am told, sometimes to upwards of a barrel. (<i>Quære,</i> does Dr. De Jongh know anything of <i>Squalus Groenlandicus"
+  }
+ ],
+ "p0062": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Balæna albicans</i>)",
+   "replace": "<i>Balœna albicans</i>)",
+   "draft": "<i>Balæna albicans<",
+   "verified": "<i>Balœna albicans<",
+   "context": "ikelihood of falling in with white whales (<i>Beluga</i> or <i>Balæna albicans</i>), it is usual to carry one harpoon of a different constructi"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<i>Balæna albicans,</i>",
+   "replace": "<i>Balœna albicans,</i>",
+   "draft": "<i>Balæna albicans,",
+   "verified": "<i>Balœna albicans,",
+   "context": " a walrus, the toughest part of their body; but the skin of <i>Balæna albicans,</i> on the contrary, is quite tender, gristly, and gelatinous, "
+  }
+ ],
+ "p0219": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "nòt",
+   "replace": "not",
+   "draft": "nòt",
+   "verified": "not",
+   "context": "led the most of them about Ryk-Yse Island, still I think it nòt improbable that they actually did so at Gillies’ Land, but "
+  }
+ ],
+ "p0370": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the sportman’s taste",
+   "replace": "the sportsman’s taste",
+   "draft": "the sportman’s taste",
+   "verified": "the sportsman’s taste",
+   "context": "find notes and pictures, too, of which they know the value, the sportman’s taste is gratified by chronicles of sport, the lover of adventure"
+  }
+ ],
+ "p0374": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "impor ant",
+   "replace": "important",
+   "draft": "impor ant",
+   "verified": "important",
+   "context": "k, which refers to eventful times and brings before us some impor ant personages. It cannot fail to make a powerful impression on"
+  }
+ ]
+}

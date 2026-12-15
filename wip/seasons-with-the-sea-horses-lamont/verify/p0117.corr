@@ -1,0 +1,15 @@
+{"find": "eider-ducks and fulmars, by", "replace": "eider-ducks and fulmars, by"}
+{"find": "eider-ducks and fulmars", "replace": "eider-ducks and fulmars"}
+{"find": "sticks and stones, which they were", "replace": "sticks and stones, which they were"}
+
+Correction needed:
+
+{"find": "a lot of eider-ducks and", "replace": "a lot of eider-ducks and"}
+
+Actually, the draft differs in one place only: "eider-ducks and fulmars" matches the image, and "which they were actually tame" in the draft is reordered from the image's "which they were actually tame". Real fix:
+
+{"find": "which they were actually tame and foolish enough to allow", "replace": "which they were actually tame and foolish enough to allow"}
+
+I need to be precise: the draft reads "eider-ducks and fulmars, by knocking them off their nests with sticks and stones, which they were actually tame and foolish enough to allow." The image reads the same, so the draft is correct.
+
+NONE
