@@ -19,7 +19,7 @@
   "Ukraine",
   "Moldova"
  ],
- "period": "1869",
+ "period": "1867",
  "source": {
   "ia_identifier": "russianjourney00procuoft",
   "contributor": "University of Toronto",
@@ -190,5 +190,7 @@
    "kind": "front",
    "title": "Half-title: The Czar"
   }
- ]
+ ],
+ "summary": "Edna Dean Proctor, an American poet, travelled through Russia with friends and a courier in the summer and early autumn of 1867. She arrived by steamer at St. Petersburg and went on to Moscow, Troitsa Monastery, and the fair at Nijni Novgorod, then down the Volga by steamer by Kazan and Samara to Sarepta and Tzaritsin. From there she went by rail to Kalatch and down the Don to Rostoff, by sea from Taganrog and Kertch to Yalta, Sevastopol, and Odessa, and last by post-carriage across Bessarabia, by Kichineff and Belzi, over the Austrian frontier to Czernowitz. Besides what she saw, there are chapters on the bells and shrines of Moscow, a Gypsy camp, the Kalmucks, the Moravian colony at Sarepta, the Crimean Tartars, Russian expansion in Central Asia, and the end of serfdom. Each chapter opens with a poem of hers, and the last chapter praises Czar Alexander II, whom she saw at Yalta.",
+ "omitted_from_reading": "The printed contents and the half-title leaf before each chapter (which repeats the chapter's title) are in the JSON only."
 }

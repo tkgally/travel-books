@@ -15,27 +15,76 @@
  "publisher": "Dodd, Mead and Company",
  "year": 1898,
  "edition_statement": "New York edition (1898)",
- "regions": ["Hawaii"],
+ "regions": [
+  "Hawaii",
+  "Samoa",
+  "New Zealand",
+  "Australia"
+ ],
  "period": "1893–94",
  "source": {
   "ia_identifier": "hawaiiandrevolut00krou",
   "contributor": "BYU–Hawaii, Joseph F. Smith Library",
-  "hidden_leaves": [0, 373]
+  "hidden_leaves": [
+   0,
+   373
+  ]
  },
  "history": [
-  {"version": 1, "date": "2026-12-15", "note": "First publication."}
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
  ],
  "divisions": [
-  {"at": "p0005", "kind": "front", "title": "Half-title"},
-  {"at": "p0009", "kind": "titlepage", "title": "Title Page"},
-  {"at": "p0011", "kind": "dedication", "title": "Dedication"},
-  {"at": "p0013", "kind": "preface"},
-  {"at": "p0017", "kind": "contents"},
-  {"at": "p0021", "kind": "illustrations"},
-  {"at": "p0023", "kind": "introduction"},
-  {"at": "p0055", "kind": "front", "title": "Hawaii and a Revolution (head-title)"},
-  {"at": "p0055", "n": 2, "kind": "chapter"},
-  {"at": "p0359", "kind": "index"}
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0055",
+   "kind": "front",
+   "title": "Hawaii and a Revolution (head-title)"
+  },
+  {
+   "at": "p0055",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0359",
+   "kind": "index"
+  }
  ],
- "frontispiece": "p0008-1"
+ "frontispiece": "p0008-1",
+ "summary": "Mary H. Krout, a Chicago newspaper correspondent, reached Honolulu in February 1893, weeks after the fall of Queen Liliuokalani, and stayed until the spring; she went back in January 1894 and saw the Republic of Hawaii proclaimed on July 4, 1894. An introduction gives the history of the monarchy from 1887. She tells how she persuaded her paper to send her, though she was still walking on crutches, and describes Honolulu, the American marines at Camp Boston, the palace, audiences with Queen Kapiolani and Liliuokalani, Hilo and the crater of Kilauea, the Chinese, the lepers, and native customs. One chapter covers a voyage to New Zealand and Australia by Samoa, where she saw Robert Louis Stevenson. She supports the Provisional Government and annexation to the United States, writes severely of Kalakaua, Liliuokalani, President Cleveland, and his envoy Blount, and calls the Hawaiians “a fading race.” The book has eight photographs.",
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the head-title before Chapter I, and the index are in the JSON only."
 }
