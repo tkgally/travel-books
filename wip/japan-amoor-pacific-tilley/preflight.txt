@@ -1,17 +1,8 @@
-[ FAIL (2)] meta: book.json: required fields present and sane
-            - book.json: missing 'regions'
-            - book.json: missing 'summary'
-[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0155: first line is not [[page N]]
-[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0147
-            - [[cont]] not at the top of a page, dropped: p0148
-            - note '*' on p0022 has no reference in division d007
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
-[ FAIL (2)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'ly failed. I haven’t written `[[blank]]`, because that would r'…
-            - text: …'ed. I haven’t written `[[blank]]`, because that would record a'…
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -21,16 +12,12 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0080: …or rather fore-|stalling, the o… (hyphen removed; check) — the book hyphenates other “fore-” words: keep_hyphens?
-            - hyphen join at p0208: …iment and good-|humour, till th… (hyphen removed; check) — the book prints “good-humour” elsewhere: keep_hyphens?
-            - hyphen join at p0409: …he storm above-|mentioned, we h… (hyphen removed; check)
             - (and 26 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (2)] folios: printed page numbers that break the sequence
-            - p0217: page 183 after page 187 (p0216)
+[ look (1)] folios: printed page numbers that break the sequence
             - p0416: page 386 after page 386 (p0415)
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
@@ -47,33 +34,30 @@
             - p0174: opening in plain type (no small or full capitals) ('No sooner had we landed in the long, nar'); most chapters open in small capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[look (16)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[look (15)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0004, p0008, p0009, p0010, p0011, p0012…); à (p0024, p0073, p0083, p0118, p0139, p0282…)
             - adobe: adobé (p0297); adōbe (p0308)
             - borne: borne (p0020, p0152, p0179, p0199, p0228, p0279…); borné (p0285)
             - etiquette: etiquette (p0101, p0102, p0209, p0413); étiquette (p0071)
             - francisco: francisco (p0013, p0050, p0214, p0238, p0278, p0279…); françisco (p0292)
-            - gredin: gredin (p0015a, p0071, p0151); grédin (p0123)
+            - gredin: gredin (p0015a, p0017, p0025, p0071, p0151); grédin (p0123)
             - mate: mate (p0241); maté (p0426)
             - mile: mile (p0043, p0044, p0045, p0166, p0174, p0252…); milé (p0330)
             - mouravief: mouravief (p0168); mouraviëf (p0011, p0117)
-            - muravief: muravief (p0012, p0163, p0174, p0175, p0177, p0182…); muraviëf (p0146, p0219, p0222, p0224)
+            - muravief: muravief (p0163, p0174, p0175, p0177, p0182, p0196…); muraviëf (p0012, p0146, p0201, p0219, p0222, p0224)
             - pampero: pampero (p0015, p0401, p0409, p0432); pàmpero (p0410)
             - pele: pele (p0351); pêle (p0030)
             - pina: pina (p0055, p0056); pinâ (p0065)
-            - via: vià (p0284); viá (p0297)
             - vosmerka: vosmerka (p0013, p0247); vosmërka (p0256)
             - zugar: zugar (p0118); zugár (p0012, p0200, p0226, p0232)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0111: “indoos” — “indoors” is common (97; a letter dropped or transposed?)
-            - p0180: “reponsible” — “responsible” is common (371; a letter dropped or transposed?)
-            - p0182: “virtu” — “virtue” is common (376; a letter dropped or transposed?)
-            - p0307: “beiug” — “being” is common (22275)
-            - p0309: “panful” — “painful” is common (441; a letter dropped or transposed?)
+            - p0182: “virtu” — “virtue” is common (380; a letter dropped or transposed?)
+            - p0309: “panful” — “painful” is common (446; a letter dropped or transposed?)
             - p0316: “rants” — “grants” is common (62; a letter dropped or transposed?)
-            - p0428: “hankerchief” — “handkerchief” is common (353; a letter dropped or transposed?)
-            - p0430: “funding” — “founding” is common (55; a letter dropped or transposed?)
+            - p0428: “hankerchief” — “handkerchief” is common (357; a letter dropped or transposed?)
+            - p0430: “funding” — “founding” is common (57; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
@@ -87,16 +71,13 @@
             - p0343: “Ola Ola” in …who had been singing the Ola Ola. Cursing h…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (17)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0011: “remaking” (the book also has it hyphenated, 1×)
+[look (14)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0027: “inshore” (the book also has it hyphenated, 2×)
             - p0080: “seaweed” (the book also has it hyphenated, 4×)
             - p0080: “seaweed” (the book also has it hyphenated, 4×)
             - p0085: “storehouses” (the book also has it hyphenated, 2×)
             - p0119: “woodwork” (the book also has it hyphenated, 1×)
-            - p0176: “outbuildings” (the book also has it hyphenated, 1×)
             - p0204: “seaweed” (the book also has it hyphenated, 4×)
-            - p0211: “barefooted” (the book also has it hyphenated, 1×)
             - p0230: “seaweed” (the book also has it hyphenated, 4×)
             - p0258: “seashore” (the book also has it hyphenated, 3×)
             - p0271: “outdoor” (the book also has it hyphenated, 1×)
@@ -105,11 +86,9 @@
             - p0343: “cockroaches” (the book also has it hyphenated, 1×)
             - p0345: “midday” (the book also has it hyphenated, 2×)
             - p0388: “seashore” (the book also has it hyphenated, 3×)
-[ look (2)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0042: 'the height of his ambition may be found in any of the beauti'
-            - p0344: 'gave us a familiar good morning in English, that proclaimed '
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: japan-amoor-pacific-tilley v1 — 10 to fix, 0 waived; to look at: hyphen-joins 4, folios 2, contents 1, openings 2, accents 16, rare-forms 8, doubled-words 5, closed-compounds 17, after-block 2 — tools@b7a629a00 2026-12-15
+preflight PASS: japan-amoor-pacific-tilley v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, contents 1, openings 2, accents 15, rare-forms 6, doubled-words 5, closed-compounds 14 — tools@479a95c63 2026-12-15

@@ -92,14 +92,135 @@
   },
   {
    "at": "p0016",
-   "n": 2,
-   "kind": "chapter"
+   "kind": "chapter",
+   "toc_title": "Chapter I. Teneriffe, the Cape Verde Islands, and Rio Janeiro",
+   "n": 2
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Simon’s Bay, Cape Town, and the Paarl"
+  },
+  {
+   "at": "p0043",
+   "kind": "chapter",
+   "toc_title": "Chapter III. Java, Banca, and Singapore"
+  },
+  {
+   "at": "p0052",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Manilla"
+  },
+  {
+   "at": "p0070",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Nangasaki"
+  },
+  {
+   "at": "p0086",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. A Sketch of the History of Japan"
+  },
+  {
+   "at": "p0117",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Hakodadi"
+  },
+  {
+   "at": "p0151",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Kanagawa, Yokahama, and the Bay of Yedo"
+  },
+  {
+   "at": "p0174",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Yedo"
+  },
+  {
+   "at": "p0200",
+   "kind": "chapter",
+   "toc_title": "Chapter X. Yedo and Oodzee"
+  },
+  {
+   "at": "p0232",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Through the Gulf of Tartary to the Amoor"
+  },
+  {
+   "at": "p0247",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Nicholaivsk"
+  },
+  {
+   "at": "p0267",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. The Russian Colonies of the Amoor"
+  },
+  {
+   "at": "p0279",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. St. Francisco"
+  },
+  {
+   "at": "p0294",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. Sacramento and the Mines of California"
+  },
+  {
+   "at": "p0321",
+   "kind": "chapter",
+   "toc_title": "Chapter XVI. Honolulu"
+  },
+  {
+   "at": "p0337",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. A Tour round Oahu"
+  },
+  {
+   "at": "p0364",
+   "kind": "chapter",
+   "toc_title": "Chapter XVIII. Tahiti"
+  },
+  {
+   "at": "p0373",
+   "kind": "chapter",
+   "toc_title": "Chapter XIX. A Tour round Tahiti"
+  },
+  {
+   "at": "p0401",
+   "kind": "chapter",
+   "toc_title": "Chapter XX. Eimeo and the Straits of Magellan"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "toc_title": "Chapter XXI. Monte Video and Buenos Ayres"
   }
  ],
  "frontispiece": "p0007-1",
  "subtitle": "With Notices of Other Places, Comprised in a Voyage of Circumnavigation in the Imperial Russian Corvette “Rynda,” in 1858–1860",
  "summary": "Henry Arthur Tilley, an Englishman with little experience of travel, accepted an offer in September 1858 to sail round the world in the Russian corvette Rynda, flagship of Commodore Popoff’s squadron bound for the Amoor. The voyage goes by Teneriffe, the Cape Verde Islands, Rio de Janeiro, the Cape, Java, Singapore, Manilla, Hong Kong, and Shanghai to Japan, where he spent more than three months at Nangasaki, Hakodadi, and Yedo (Tokyo) and was there when a Russian officer and a sailor were murdered. He says he was the first Englishman to land at Nicholaivsk, at the mouth of the Amoor. The return is by San Francisco and the California gold mines, Honolulu, Tahiti, the Straits of Magellan, Monte Video, and Buenos Ayres. Chapter VI is a survey of Japan’s history and people, not his own observation. He approves of the French protectorate in Tahiti and calls Pacific islanders “savages.”",
  "keep_hyphens": [
+  "p0208",
   "p0409"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-15",
+  "pages": 17,
+  "words": 4945,
+  "differences": 3,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japan-amoor-pacific-tilley v1"
+ },
+ "omitted_from_reading": "The printed contents, the list of illustrations, the errata, and the head-title before Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The printed errata (a leaf missing from the scanned copy, taken from the Digital Library of India copy) are applied in the text; each correction is listed below and the printed readings are kept in the JSON.",
+  "Pages 346 and 402, damaged in the scanned copy (Asiatic Society of Bombay), are taken from the Digital Library of India copy of the same edition.",
+  "Pages i–iv (before the title page) and the publisher’s advertisements are not in the scanned copies.",
+  "Page 188 is misnumbered 183 in print.",
+  "The chapters have no titles in print, only long summaries of their contents; the contents of this edition give each chapter a short title of the places it covers, supplied by the editor."
  ]
 }
