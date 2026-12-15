@@ -1,0 +1,118 @@
+{
+ "id": "seasons-with-the-sea-horses-lamont",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Seasons with the Sea-Horses",
+ "subtitle": "or, Sporting Adventures in the Northern Seas",
+ "short_title": "Seasons with the Sea-Horses",
+ "authors": [
+  {
+   "name": "James Lamont",
+   "sort": "Lamont, James"
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1861,
+ "edition_statement": "First edition",
+ "regions": [
+  "Norway",
+  "Svalbard"
+ ],
+ "period": "1858–59",
+ "source": {
+  "ia_identifier": "seasonswithseaho00lamo",
+  "contributor": "Smithsonian Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   33,
+   34,
+   93,
+   94,
+   145,
+   146,
+   165,
+   166,
+   279,
+   280,
+   331,
+   332,
+   383,
+   384,
+   385,
+   386,
+   387
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "Sporting Adventures in the Northern Seas (head-title)"
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0345",
+   "kind": "front",
+   "title": "Appendix (half-title)"
+  },
+  {
+   "at": "p0347",
+   "kind": "appendix",
+   "toc_title": "Appendix: List of Specimens of Rocks, Fossils, Animal Remains, &c."
+  },
+  {
+   "at": "p0363",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0376",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0377",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0378",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1"
+}
