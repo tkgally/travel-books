@@ -4578,10 +4578,11 @@
    "place": "London",
    "publisher": "Hurst and Blackett",
    "images": 386,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-14",
-   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; Online Books Page lists IA page images only; quoted-sentence search found nothing. Reprints: Elibron/Adamant, Kessinger 2007, Salzwasser 2022, Legare Street 2023; a 1980 Lost Cause Press microfiche (not an edition). Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Elibron Classics'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14).",
-   "note": "Smithsonian scan, 400 ppi, jp2; viii + 312 pp.; folios continuous (leaves 145–146 skipped by IA near p. 113: look at them). 7 plates, a vignette and a route map listed. Toronto scan of the Harper 1861 edition as a fallback (seasonswithseaho00lamouoft). Walrus, seal and bear hunting around Spitsbergen in 1858–59."
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; Online Books Page lists IA page images only; quoted-sentence search found nothing. Reprints: Elibron/Adamant, Kessinger 2007, Salzwasser 2022, Legare Street 2023; a 1980 Lost Cause Press microfiche (not an edition). Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Elibron Classics'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14). Re-checked 2026-12-15 (session): not in pg_catalog.csv; web search finds only BHL/IA/Michigan page images and catalogue records.",
+   "note": "Smithsonian scan, 400 ppi, jp2; viii + 312 pp.; folios continuous (leaves 145–146 skipped by IA near p. 113: look at them). 7 plates, a vignette and a route map listed. Toronto scan of the Harper 1861 edition as a fallback (seasonswithseaho00lamouoft). Walrus, seal and bear hunting around Spitsbergen in 1858–59.",
+   "started": "2026-12-15"
   },
   {
    "ia": "russianjourney00procuoft",
