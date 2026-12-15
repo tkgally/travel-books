@@ -1,0 +1,40 @@
+{
+ "id": "in-bamboo-lands-baxter",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "In Bamboo Lands",
+ "short_title": "In Bamboo Lands",
+ "authors": [
+  {
+   "name": "Katharine Schuyler Baxter",
+   "sort": "Baxter, Katharine Schuyler"
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Merriam Company",
+ "year": 1895,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": ["Canada", "Japan"],
+ "period": "",
+ "source": {
+  "ia_identifier": "inbamboolands00baxt",
+  "contributor": "University of North Carolina at Chapel Hill",
+  "hidden_leaves": [0, 397]
+ },
+ "history": [
+  {"version": 1, "date": "2026-12-15", "note": "First publication."}
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0009", "kind": "dedication", "title": "Dedication"},
+  {"at": "p0011", "kind": "preface"},
+  {"at": "p0013", "kind": "contents"},
+  {"at": "p0015", "kind": "illustrations"},
+  {"at": "p0019", "kind": "front", "title": "In Bamboo Lands (head-title)"},
+  {"at": "p0019", "n": 2, "kind": "chapter"},
+  {"at": "p0385", "kind": "glossary"}
+ ],
+ "frontispiece": "p0006-1",
+ "ornaments": ["p0007-1", "p0009-1"]
+}
