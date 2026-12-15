@@ -1,0 +1,141 @@
+{
+ "id": "seasons-with-the-sea-horses-lamont",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Seasons with the Sea-Horses",
+ "subtitle": "or, Sporting Adventures in the Northern Seas",
+ "short_title": "Seasons with the Sea-Horses",
+ "authors": [
+  {
+   "name": "James Lamont",
+   "sort": "Lamont, James"
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1861,
+ "edition_statement": "First edition",
+ "regions": [
+  "Norway",
+  "Svalbard"
+ ],
+ "period": "1858–59",
+ "source": {
+  "ia_identifier": "seasonswithseaho00lamo",
+  "contributor": "Smithsonian Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   33,
+   34,
+   93,
+   94,
+   145,
+   146,
+   165,
+   166,
+   279,
+   280,
+   331,
+   332,
+   383,
+   384,
+   385,
+   386,
+   387
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "Sporting Adventures in the Northern Seas (head-title)"
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0345",
+   "kind": "front",
+   "title": "Appendix (half-title)"
+  },
+  {
+   "at": "p0347",
+   "kind": "appendix",
+   "toc_title": "Appendix: List of Specimens of Rocks, Fossils, Animal Remains, &c."
+  },
+  {
+   "at": "p0363",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0376",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0377",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0378",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "summary": "James Lamont, a Scottish sportsman with an interest in geology, made a short trip to Spitzbergen in his yacht “Ginevra” in August 1858 and went back in 1859 with Lord David Kennedy. From Leith they sailed by Lerwick and the Namsen River to Hammerfest, where they hired a small sloop, the “Anna Louisa,” and a Norwegian crew. Most of the book tells of hunting from open boats among the ice off eastern Spitzbergen, with notes on the walrus hunters, glaciers, geology, and Arctic exploration. By Lamont’s count they killed 46 walruses, 88 seals, 8 polar bears, 61 reindeer, and a white whale, and lost about 60 more; two bear cubs were taken alive and sold in Paris. He describes the killing of whole herds of walrus on shore by other hunters and expects the walrus to die out. An appendix describes his rocks and fossils. There are eight engravings and a map.",
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the head-title before Chapter I, the half-title of the appendix, and the publisher’s advertisements are in the JSON only.",
+ "keep_hyphens": [
+  "p0016",
+  "p0227",
+  "p0286",
+  "p0338",
+  "p0353"
+ ],
+ "notes_on_text": [
+  "The seventeenth chapter is headed “Chap. XVIII.” in print (the printed contents call it XVII); there is no chapter numbered XVII in the text."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-15",
+  "pages": 17,
+  "words": 4268,
+  "differences": 10,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "seasons-with-the-sea-horses-lamont v1"
+ }
+}
