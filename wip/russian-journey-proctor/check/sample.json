@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "russian-journey-proctor",
+ "bookdir": "wip/russian-journey-proctor",
+ "version": 1,
+ "seed": "russian-journey-proctor v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 48620,
+ "strata": {
+  "book": {
+   "words": 48620,
+   "pages": 245,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0021",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0055",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0069",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0108",
+   "words": 106,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0112",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0129",
+   "words": 219,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0132",
+   "words": 213,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0171",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0182",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0187",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0198",
+   "words": 195,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0220",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0228",
+   "words": 201,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0230",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0273",
+   "words": 212,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0285",
+   "words": 120,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "russian-journey-proctor",
+   "leaf": "p0316",
+   "words": 122,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "hawaii-and-a-revolution-krout",
+ "bookdir": "wip/hawaii-and-a-revolution-krout",
+ "version": 1,
+ "seed": "hawaii-and-a-revolution-krout v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 76525,
+ "strata": {
+  "book": {
+   "words": 76525,
+   "pages": 327,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0070",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0096",
+   "words": 247,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0103",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0167",
+   "words": 233,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0182",
+   "words": 236,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0213",
+   "words": 248,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0215",
+   "words": 171,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0225",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0230",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0304",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0323",
+   "words": 192,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0327",
+   "words": 172,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0335",
+   "words": 179,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0347",
+   "words": 240,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0353",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0357",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "hawaii-and-a-revolution-krout",
+   "leaf": "p0361",
+   "words": 452,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

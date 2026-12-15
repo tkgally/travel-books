@@ -1,0 +1,6 @@
+judge opus: 6 spots on 6 pages: {'draft': 5, 'verified': 1}; cost $0.27
+p0019 #1 [draft, sure: medium] draft '[page xiii]]\n\n[[center]]' | verified '[page xiii]]\n\n# Contents.\n\n[[center]]' | judge reads '[page xiii]]\n\n[[center]]'
+p0023 #1 [draft, sure: high] draft '[[page 1]]' | verified '[[page ?]]' | judge reads '[[page 1]]'
+p0203 #1 [draft, sure: high] draft '[[right]] “(<i>Signed</' | verified '[[right]] (<i>Signed</' | judge reads '[[right]] “(<i>Signed</'
+p0223 #1 [draft, sure: medium] draft 'WHEN you arrive' | verified 'W<sc>hen</sc> you arrive' | judge reads 'WHEN you arrive'
+p0280 #1 [draft, sure: medium] draft 'THE excellence' | verified 'T<sc>he</sc> excellence' | judge reads 'THE excellence'

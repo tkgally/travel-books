@@ -1,0 +1,41 @@
+{
+ "id": "hawaii-and-a-revolution-krout",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Hawaii and a Revolution",
+ "subtitle": "The Personal Experiences of a Correspondent in the Sandwich Islands during the Crisis of 1893 and Subsequently",
+ "short_title": "Hawaii and a Revolution",
+ "authors": [
+  {
+   "name": "Mary H. Krout",
+   "sort": "Krout, Mary H."
+  }
+ ],
+ "place": "New York",
+ "publisher": "Dodd, Mead and Company",
+ "year": 1898,
+ "edition_statement": "New York edition (1898)",
+ "regions": ["Hawaii"],
+ "period": "1893–94",
+ "source": {
+  "ia_identifier": "hawaiiandrevolut00krou",
+  "contributor": "BYU–Hawaii, Joseph F. Smith Library",
+  "hidden_leaves": [0, 373]
+ },
+ "history": [
+  {"version": 1, "date": "2026-12-15", "note": "First publication."}
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front", "title": "Half-title"},
+  {"at": "p0009", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0011", "kind": "dedication", "title": "Dedication"},
+  {"at": "p0013", "kind": "preface"},
+  {"at": "p0017", "kind": "contents"},
+  {"at": "p0021", "kind": "illustrations"},
+  {"at": "p0023", "kind": "introduction"},
+  {"at": "p0055", "kind": "front", "title": "Hawaii and a Revolution (head-title)"},
+  {"at": "p0055", "n": 2, "kind": "chapter"},
+  {"at": "p0359", "kind": "index"}
+ ],
+ "frontispiece": "p0008-1"
+}
