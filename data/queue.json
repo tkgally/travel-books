@@ -4561,10 +4561,13 @@
    "place": "New York",
    "publisher": "Dodd, Mead and Company",
    "images": 374,
-   "status": "queued",
+   "status": "published",
    "checked": "2026-12-14",
-   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found no text; LoC and rucont.ru hold scans or raw OCR only (do not count). Reprints: Adamant/Elibron 2001, Kessinger 2007, Creative Media Partners 2018–22; no other edition found (Open Library). Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted (Elibron 2001)'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14).",
-   "note": "BYU–Hawaii scan, 650 ppi, jp2; x + 329 pp.; folios continuous; frontispiece and 8 plates. A Chicago Inter-Ocean correspondent in Honolulu in 1893 and later: interviews with the ex-queen, Molokai, Hilo, Kilauea; a 31-page historical introduction. Lively reporting, strongly pro-annexation and dismissive of Hawaiian rule."
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found no text; LoC and rucont.ru hold scans or raw OCR only (do not count). Reprints: Adamant/Elibron 2001, Kessinger 2007, Creative Media Partners 2018–22; no other edition found (Open Library). Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted (Elibron 2001)'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14). Re-checked 2026-12-15 (session): not in pg_catalog.csv; web search finds only HathiTrust page images and catalogue records.",
+   "note": "BYU–Hawaii scan, 650 ppi, jp2; x + 329 pp.; folios continuous; frontispiece and 8 plates. A Chicago Inter-Ocean correspondent in Honolulu in 1893 and later: interviews with the ex-queen, Molokai, Hilo, Kilauea; a 31-page historical introduction. Lively reporting, strongly pro-annexation and dismissive of Hawaiian rule.",
+   "started": "2026-12-15",
+   "version": 1,
+   "published": "2026-12-15"
   },
   {
    "ia": "seasonswithseaho00lamo",
@@ -4589,11 +4592,13 @@
    "place": "Boston",
    "publisher": "James R. Osgood and Company",
    "images": 342,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-14",
    "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found nothing. Reprints: Houghton Mifflin revised editions 1890–1913 (before 1950); Adamant 2001, Kessinger 2008, Read Books 2010, British Library HPE 2011, HardPress. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Adamant Media 2001'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14). Re-checked 2026-12-15 (session): not in pg_catalog.csv; a web search found only IA/DLI/HathiTrust OCR (no reading edition).",
    "note": "Toronto scan, 400 ppi, jp2; 321 pp., first edition; folios continuous; no illustrations. An American poet's journey of 1869 from St Petersburg and Moscow down the Volga to the Crimea.",
-   "started": "2026-12-15"
+   "started": "2026-12-15",
+   "version": 1,
+   "published": "2026-12-15"
   },
   {
    "ia": "journalistinholy00copprich",

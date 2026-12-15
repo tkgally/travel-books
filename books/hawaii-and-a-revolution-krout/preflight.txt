@@ -1,0 +1,113 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0065: …hese are requi-|sites that any … (hyphen removed; check)
+            - hyphen join at p0098: …. What a trans-|formation scene… (hyphen removed; check)
+            - hyphen join at p0195: … with the orna-|mentation of ta… (hyphen removed; check)
+            - hyphen join at p0226: …ssary, the dis-|eased portion b… (hyphen removed; check)
+            - hyphen join at p0227: …speedy betroth-|als, marrying a… (hyphen removed; check)
+            - hyphen join at p0261: …this green car-|peted space. On… (hyphen removed; check)
+            - hyphen join at p0330: …d in improvisa-|tion, and their… (hyphen removed; check)
+            - (and 19 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (47)] contents: entries of the printed contents with no matching heading
+            - p0017: 'Introduction 1–31'
+            - p0017: 'The Old Kamehamehas.—The Crisis of 1887.—The Gibson Cabinet dismissed.'
+            - p0017: 'The First Impulse 33–41'
+            - p0017: 'A Newspaper Manager.—A Rebuff.—Feminine Diplomacy.—Success.'
+            - p0017: 'Disappointments 42–63'
+            - p0017: 'A Farewell Dinner.—Disaster.—An Unlucky Family.—Female War-Corresponde'
+            - p0017: 'From Chicago to Hawaii 64–77'
+            - p0017: 'My Guardian Angel.—San Francisco.—The High-Binders.—Voyage to Hawaii.—'
+            - p0017: 'A First Impression 78–83'
+            - p0017: 'The Royal Hotel.—The Native at Home.—Bitter Disappointment.'
+            - p0018: 'In Honolulu 84–100'
+            - p0018: 'A Cosmopolitan Society.—The Labour System.—Japanese Immigrants.—The Ha'
+            - p0018: 'The Home of Kaiulani 101–108'
+            - p0018: 'An Unusual Palace.—A Perilous Adventure.—Rapid Growth of Trees.'
+            - p0018: 'An Ostrich Farm 109–113'
+            - p0018: 'Ostrich Incubators.—Division of Labour.'
+            - p0018: 'Camp Routine.—Sailors’ Occupations.—“Finnegan.”—A Sailor’s Handiwork.'
+            - p0018: 'King Kalakaua’s Palace 122–137'
+            - p0018: 'The Royal Picture Gallery.—Insignia.—The Royal Mantles.—Disused Crowns'
+            - p0018: 'The President’s Commissioner 138–149'
+            - p0018: 'President Cleveland’s Action.—Great Expectations.—The United States En'
+            - p0018: 'The Annexation Club.—Mr. Stevens, the United States Minister.—A Domest'
+            - p0018: 'Violated Coronets 165–171'
+            - p0018: 'The Crowns are Stolen.—A Dog Fight.—General Holiday.'
+            - p0019: 'The Princess Kaiulani 172–177'
+            - p0019: 'Her Appeal.—The Princess in Washington.—Farewell Manifesto.'
+            - p0019: 'The Chinese Population 178–186'
+            - p0019: 'Chinese Worshippers.—A Chinese School.—A Chinese Matron.—A Chinese Fir'
+            - p0019: 'The Queen Dowager 187–194'
+            - p0019: 'The Queen’s Apartment.—My Interview.—Native Dress.'
+            - p0019: 'The Leper Settlement 195–202'
+            - p0019: 'First Signs of Leprosy.—Cheerfulness of the Lepers.—Molokai.'
+            - p0019: 'Admiral Brown.—The Queen’s Daily Life.'
+            - p0019: 'The Blount Administration 209–214'
+            - p0019: 'Mr. Willis.—Return to Honolulu.'
+            - p0019: 'In Hilo 215–234'
+            - p0019: 'Mahukona.—A Rough Voyage.—A Titanic Highway.—A Catastrophe.—Mrs. Bisho'
+            - p0019: 'Chinese and Japanese.—Half-way House.—In the Crater.—A Guest Book.—A M'
+            - p0019: 'Social Life 250–263'
+            - p0019: 'Mark Twain’s Experiences.—Effects of Education.—Hawaiian Breakfast.—Ma'
+            … 7 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0021: opening in small capitals ('N<sc>ative</sc> W<sc>omen selling</sc> L'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0009, p0010, p0013, p0014, p0015…); à (p0061, p0257)
+            - charge: charge (p0033, p0108, p0186, p0209, p0224, p0240…); chargé (p0326)
+            - opera: opera (p0198, p0280, p0301); opéra (p0031)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0242: “tomates” — “tomatoes” is common (54; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …nes at Camp Boston, the palace, audiences with Queen Kapiolani and Liliuokalani, Hilo a…
+            - book.json summary: …een Kapiolani and Liliuokalani, Hilo and the crater of Kilaue…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (9)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0032: “flagship” (the book also has it hyphenated, 3×)
+            - p0044: “warships” (the book also has it hyphenated, 1×)
+            - p0078: “headlines” (the book also has it hyphenated, 1×)
+            - p0130: “bedchamber” (the book also has it hyphenated, 3×)
+            - p0187: “sidewalk” (the book also has it hyphenated, 3×)
+            - p0211: “textbooks” (the book also has it hyphenated, 2×)
+            - p0325: “goodwill” (the book also has it hyphenated, 1×)
+            - p0354: “sidewalk” (the book also has it hyphenated, 3×)
+            - p0361: “horsewomen” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: hawaii-and-a-revolution-krout v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, contents 47, openings 1, accents 3, rare-forms 1, serial-commas 2, closed-compounds 9 — tools@b7a629a00 2026-12-15

@@ -1,0 +1,213 @@
+{
+ "id": "russian-journey-proctor",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "A Russian Journey",
+ "short_title": "A Russian Journey",
+ "authors": [
+  {
+   "name": "Edna Dean Proctor",
+   "sort": "Proctor, Edna Dean"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "James R. Osgood and Company",
+ "year": 1872,
+ "edition_statement": "First edition",
+ "regions": [
+  "Russia",
+  "Ukraine",
+  "Moldova"
+ ],
+ "period": "1867",
+ "source": {
+  "ia_identifier": "russianjourney00procuoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   92,
+   93,
+   172,
+   173,
+   326,
+   327,
+   345,
+   346,
+   347,
+   348,
+   349
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "front",
+   "title": "Half-title: St. Petersburg"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "Half-title: St. Isaac’s and the Crown Jewels"
+  },
+  {
+   "at": "p0035",
+   "kind": "front",
+   "title": "Half-title: To Moscow"
+  },
+  {
+   "at": "p0043",
+   "kind": "front",
+   "title": "Half-title: The Shrines of Moscow"
+  },
+  {
+   "at": "p0057",
+   "kind": "front",
+   "title": "Half-title: Moscow Beyond the Kremlin"
+  },
+  {
+   "at": "p0071",
+   "kind": "front",
+   "title": "Half-title: Moscow Bells"
+  },
+  {
+   "at": "p0079",
+   "kind": "front",
+   "title": "Half-title: Troitsa Monastery"
+  },
+  {
+   "at": "p0097",
+   "kind": "front",
+   "title": "Half-title: The Fair of Nijni"
+  },
+  {
+   "at": "p0109",
+   "kind": "front",
+   "title": "Half-title: Asia at Nijni"
+  },
+  {
+   "at": "p0123",
+   "kind": "front",
+   "title": "Half-title: Kazan"
+  },
+  {
+   "at": "p0137",
+   "kind": "front",
+   "title": "Half-title: The Volga, to Samara"
+  },
+  {
+   "at": "p0153",
+   "kind": "front",
+   "title": "Half-title: A Gypsy Encampment"
+  },
+  {
+   "at": "p0165",
+   "kind": "front",
+   "title": "Half-title: The Empire of the East"
+  },
+  {
+   "at": "p0177",
+   "kind": "front",
+   "title": "Half-title: The Volga, to Kamyschin"
+  },
+  {
+   "at": "p0193",
+   "kind": "front",
+   "title": "Half-title: Kalmucks and Moravians"
+  },
+  {
+   "at": "p0209",
+   "kind": "front",
+   "title": "Half-title: The Cossack Country"
+  },
+  {
+   "at": "p0223",
+   "kind": "front",
+   "title": "Half-title: Rostoff and the Lower Don"
+  },
+  {
+   "at": "p0235",
+   "kind": "front",
+   "title": "Half-title: The Azoff and Euxine Seas"
+  },
+  {
+   "at": "p0245",
+   "kind": "front",
+   "title": "Half-title: Yalta and the Crimean Tartars"
+  },
+  {
+   "at": "p0255",
+   "kind": "front",
+   "title": "Half-title: The Crimean Coast and Alupka"
+  },
+  {
+   "at": "p0267",
+   "kind": "front",
+   "title": "Half-title: Baidar Gate and Valley"
+  },
+  {
+   "at": "p0275",
+   "kind": "front",
+   "title": "Half-title: Sevastopol"
+  },
+  {
+   "at": "p0283",
+   "kind": "front",
+   "title": "Half-title: Odessa"
+  },
+  {
+   "at": "p0295",
+   "kind": "front",
+   "title": "Half-title: Over the Steppe to Kichineff"
+  },
+  {
+   "at": "p0305",
+   "kind": "front",
+   "title": "Half-title: Kichineff to Belzi"
+  },
+  {
+   "at": "p0317",
+   "kind": "front",
+   "title": "Half-title: The Frontier"
+  },
+  {
+   "at": "p0329",
+   "kind": "front",
+   "title": "Half-title: The Czar"
+  }
+ ],
+ "summary": "Edna Dean Proctor, an American poet, travelled through Russia with friends and a courier in the summer and early autumn of 1867. She arrived by steamer at St. Petersburg and went on to Moscow, Troitsa Monastery, and the fair at Nijni Novgorod, then down the Volga by steamer by Kazan and Samara to Sarepta and Tzaritsin. From there she went by rail to Kalatch and down the Don to Rostoff, by sea from Taganrog and Kertch to Yalta, Sevastopol, and Odessa, and last by post-carriage across Bessarabia, by Kichineff and Belzi, over the Austrian frontier to Czernowitz. Besides what she saw, there are chapters on the bells and shrines of Moscow, a Gypsy camp, the Kalmucks, the Moravian colony at Sarepta, the Crimean Tartars, Russian expansion in Central Asia, and the end of serfdom. Each chapter opens with a poem of hers, and the last chapter praises Czar Alexander II, whom she saw at Yalta.",
+ "omitted_from_reading": "The printed contents and the half-title leaf before each chapter (which repeats the chapter’s title) are in the JSON only.",
+ "keep_hyphens": [
+  "p0056"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-15",
+  "pages": 17,
+  "words": 3258,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "russian-journey-proctor v1"
+ },
+ "ornaments": [
+  "p0007-1"
+ ]
+}
