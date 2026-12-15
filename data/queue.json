@@ -2861,10 +2861,11 @@
    "place": "London",
    "publisher": "Smith, Elder and Co.",
    "images": 440,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-28",
-   "eligibility": "JATSI 18. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rule 3 not met: Ganesha / Edition Synapse “Japan in English” 1st series v. 12 (2002; CiNii BA55655046): lower priority. Rules 2 and 4 met: no text found; first-person narrative of the Russian corvette Rynda's voyage of 1858–60, Japan chs. V–XI (about 165 of 405 pp.; ch. VI a compiled survey).",
-   "note": "Text and seven plates from the Asiatic Society of Bombay scan (300 ppi, grey, jp2); its frontispiece “House at Yedo” is missing: crop it from in.ernet.dli.2015.31614 leaf 6 (DLI, bilevel) as an extra leaf. Errata leaf to apply. Romanizations (Nangasaki, Hakodadi, Yakuama) as printed."
+   "eligibility": "JATSI 18. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rule 3 not met: Ganesha / Edition Synapse “Japan in English” 1st series v. 12 (2002; CiNii BA55655046): lower priority. Rules 2 and 4 met: no text found; first-person narrative of the Russian corvette Rynda's voyage of 1858–60, Japan chs. V–XI (about 165 of 405 pp.; ch. VI a compiled survey). Re-checked 2026-12-15 (session): not in pg_catalog.csv; a web search found only IA/DLI/HathiTrust OCR (no reading edition).",
+   "note": "Text and seven plates from the Asiatic Society of Bombay scan (300 ppi, grey, jp2); its frontispiece “House at Yedo” is missing: crop it from in.ernet.dli.2015.31614 leaf 6 (DLI, bilevel) as an extra leaf. Errata leaf to apply. Romanizations (Nangasaki, Hakodadi, Yakuama) as printed.",
+   "started": "2026-12-15"
   },
   {
    "order": 287,
@@ -4588,10 +4589,11 @@
    "place": "Boston",
    "publisher": "James R. Osgood and Company",
    "images": 342,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-14",
-   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found nothing. Reprints: Houghton Mifflin revised editions 1890–1913 (before 1950); Adamant 2001, Kessinger 2008, Read Books 2010, British Library HPE 2011, HardPress. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Adamant Media 2001'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14).",
-   "note": "Toronto scan, 400 ppi, jp2; 321 pp., first edition; folios continuous; no illustrations. An American poet's journey of 1869 from St Petersburg and Moscow down the Volga to the Crimea."
+   "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found nothing. Reprints: Houghton Mifflin revised editions 1890–1913 (before 1950); Adamant 2001, Kessinger 2008, Read Books 2010, British Library HPE 2011, HardPress. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'reprinted by Adamant Media 2001'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14). Re-checked 2026-12-15 (session): not in pg_catalog.csv; a web search found only IA/DLI/HathiTrust OCR (no reading edition).",
+   "note": "Toronto scan, 400 ppi, jp2; 321 pp., first edition; folios continuous; no illustrations. An American poet's journey of 1869 from St Petersburg and Moscow down the Volga to the Crimea.",
+   "started": "2026-12-15"
   },
   {
    "ia": "journalistinholy00copprich",
