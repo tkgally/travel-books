@@ -116,5 +116,26 @@
  ],
  "frontispiece": "p0008-1",
  "summary": "James Lamont, a Scottish sportsman with an interest in geology, made a short trip to Spitzbergen in his yacht “Ginevra” in August 1858 and went back in 1859 with Lord David Kennedy. From Leith they sailed by Lerwick and the Namsen River to Hammerfest, where they hired a small sloop, the “Anna Louisa,” and a Norwegian crew. Most of the book tells of hunting from open boats among the ice off eastern Spitzbergen, with notes on the walrus hunters, glaciers, geology, and Arctic exploration. By Lamont’s count they killed 46 walruses, 88 seals, 8 polar bears, 61 reindeer, and a white whale, and lost about 60 more; two bear cubs were taken alive and sold in Paris. He describes the killing of whole herds of walrus on shore by other hunters and expects the walrus to die out. An appendix describes his rocks and fossils. There are eight engravings and a map.",
- "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the head-title before Chapter I, the half-title of the appendix, and the publisher’s advertisements are in the JSON only."
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the head-title before Chapter I, the half-title of the appendix, and the publisher’s advertisements are in the JSON only.",
+ "keep_hyphens": [
+  "p0016",
+  "p0227",
+  "p0286",
+  "p0338",
+  "p0353"
+ ],
+ "notes_on_text": [
+  "The seventeenth chapter is headed “Chap. XVIII.” in print (the printed contents call it XVII); there is no chapter numbered XVII in the text."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-15",
+  "pages": 17,
+  "words": 4268,
+  "differences": 10,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "seasons-with-the-sea-horses-lamont v1"
+ }
 }
