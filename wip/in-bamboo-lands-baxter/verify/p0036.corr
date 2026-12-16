@@ -1,6 +1,0 @@
-{"find": "salmon, and shipping it", "replace": "salmon, and shipping it"}
-{"find": "canning of salmon, and shipping it to all", "replace": "canning of salmon, and shipping it to all"}
-
-Wait — the draft says "salmon, and shipping it", so those two lines change nothing. The only real difference is the page image's "and shipping" versus the draft's "and shipping it to all parts of the world." Checking again, the image reads "of salmon, and shipping it to all parts", so the draft's "salmon, and shipping it" matches. Correct output:
-
-NONE

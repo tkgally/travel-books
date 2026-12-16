@@ -4648,9 +4648,11 @@
    "images": 398,
    "eligibility": "JATSI 108. Vetted 2026-12-15 (Opus subagent). Rules 1, 2, 4 met; rule 3 NOT met — lower priority: Kegan Paul Japan Library, In the Bamboo Lands of Japan, c2003 (CiNii; ISBN 071030952X). Rule 2: not in pg_catalog.csv, Online Books Page or Wikisource search; sentence search (“not to gather mushrooms”) nothing. Rule 1: UNC scan, 500 ppi colour, pages 1–381 continuous. Not checked: Faded Page; Cornell copy thumbnails.",
    "note": "About 128 halftones (most in the text), frontispiece “A Grove of Bamboo”; Chapter I crosses Canada by the CPR (seven plates); black-letter running heads; glossary pp. 379–81; folding map of Japan photographed whole; macrons (Tōkyō); one coin character inside a picture, p. 249. Alternatives: inbamboolandsjap00baxtrich (UC, 1896), cu31924023267861 (Cornell, 300 ppi). The same text appeared as In Beautiful Japan (1895). Most readable of the 2026-12-15 batch.",
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-15",
-   "started": "2026-12-15"
+   "started": "2026-12-15",
+   "version": 1,
+   "published": "2026-12-15"
   },
   {
    "order": 340,
