@@ -1,0 +1,67 @@
+{
+ "id": "across-america-and-asia-pumpelly",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Across America and Asia",
+ "short_title": "Across America and Asia",
+ "authors": [
+  {
+   "name": "Raphael Pumpelly",
+   "sort": "Pumpelly, Raphael"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Leypoldt & Holt",
+ "year": 1870,
+ "edition_statement": "Second edition, revised",
+ "collection": "jatsi",
+ "regions": [
+  "United States",
+  "Hawaii",
+  "Japan",
+  "China",
+  "Mongolia",
+  "Siberia"
+ ],
+ "period": "1860–65",
+ "source": {
+  "ia_identifier": "cu31924013977727",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0016",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0020",
+   "kind": "contents"
+  },
+  {
+   "at": "p0508",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0007-1"
+}
