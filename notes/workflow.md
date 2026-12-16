@@ -85,7 +85,7 @@ LibreOffice (`soffice`) is in the image; preflight needs it for the ODT check.
    python3 $R/tools/contact_sheets.py $B/pages $B/sheets
    ```
    No `_jp2.zip`/`.tar` → another scan of the same edition, or the book is not eligible.
-4. **Completeness and quality check — before anything is spent.** Look at ALL the contact sheets, and at full
+4. **Completeness and quality check — before anything is spent.** Run `python3 $R/tools/text_widths.py $B/pages --leaves <text range>` and look at every leaf it lists whole (a text block the scanner cropped and padded with white: *Across America and Asia*, 2026-12-16, five leaves the scan check passed). Look at ALL the contact sheets, and at full
    size at a dozen pages spread through the book plus anything that looks odd on the sheets. The scan fails if
    any page is missing (follow the printed page numbers through; `leaves.json` has IA's own numbering),
    duplicated in place of another, cut off, out of focus, hidden by a hand, a fold or a loose slip of paper (IA's page
