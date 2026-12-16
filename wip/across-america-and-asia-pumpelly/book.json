@@ -109,6 +109,7 @@
  ],
  "notes_on_text": [
   "In the scanned copy the scanner cut off the edge of the text on pages 1, 5, 32, 54, 106, and 112; the letters lost there (most of them on page 54) are supplied from other printings from the same plates (the London issue of 1870 for page 1, the fifth edition of 1871 for the rest), and everything visible in the scanned copy is followed as printed.",
+  "The caption of the frontispiece is too faint to read in the scanned copy and is taken from the fifth edition of 1871.",
   "The folding maps are shown at the width of the page, where their names cannot be read; the scan at the Internet Archive shows them in full. The Arizona map, which faces page 1, is placed after the first page of Chapter I.",
   "Pencil underlining and notes by a reader of the scanned copy are left out."
  ],
@@ -119,5 +120,33 @@
   "p0239",
   "p0259",
   "p0379"
- ]
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0018",
+   "why": "ditto marks printed as turned commas (“ “) in the list of illustrations, typed as printed"
+  },
+  {
+   "check": "spacing",
+   "match": "p0232",
+   "why": "ditto marks printed as turned commas (“ “ “) in a table, typed as printed"
+  },
+  {
+   "check": "quote-balance",
+   "match": "p0497",
+   "why": "the closing quotation mark of Appendix II is printed; the opening one is not printed anywhere (pp. 432–39 read on the scan)"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-16",
+  "pages": 17,
+  "words": 6416,
+  "differences": 2,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "across-america-and-asia-pumpelly v1"
+ }
 }
