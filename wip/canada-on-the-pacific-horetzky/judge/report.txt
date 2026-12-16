@@ -1,0 +1,3 @@
+judge opus: 2 spots on 2 pages: {'verified': 2}; cost $0.08
+p0009 #1 [verified, sure: high] draft ' HORETZKY.\n\n' | verified ' HORETZKY.\n\n[[image: ornamental rule]]\n\n' | judge reads ' HORETZKY.\n\n[[image: ornamental rule]]\n\n'
+p0021 #1 [verified, sure: medium] draft '[[page ?]]\n\n# Chapte' | verified '[[page ?]]\n\n[[image: decorative ornamental header]]\n\n# Chapte' | judge reads '[[page ?]]\n\n[[image: decorative ornamental header]]\n\n# Chapte'

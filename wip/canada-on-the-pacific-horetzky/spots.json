@@ -1,0 +1,24 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] BY CHARLES HORETZKY.\n\n",
+   "replace": "[[center]] BY CHARLES HORETZKY.\n\n[[image: ornamental rule]]\n\n",
+   "draft": " HORETZKY.\n\n",
+   "verified": " HORETZKY.\n\n[[image: ornamental rule]]\n\n",
+   "context": "OUTE AND NOTICES OF THE INDIAN TRIBES OF BRITISH COLUMBIA. ⏎  ⏎ [[center]] BY CHARLES HORETZKY. ⏎  ⏎ [[center]] MONTREAL: ⏎  ⏎ [[center]] DAWSON BROTHERS, PUBLISHERS"
+  }
+ ],
+ "p0021": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n\n# Chapter I.",
+   "replace": "[[page ?]]\n\n[[image: decorative ornamental header]]\n\n# Chapter I.",
+   "draft": "[[page ?]]\n\n# Chapte",
+   "verified": "[[page ?]]\n\n[[image: decorative ornamental header]]\n\n# Chapte",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter I. ⏎  ⏎ [[subtitle]] Edmonton to Assiniboine. ⏎  ⏎ [[subtitle]] The St"
+  }
+ ]
+}

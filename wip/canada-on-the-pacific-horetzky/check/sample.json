@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "canada-on-the-pacific-horetzky",
+ "bookdir": "wip/canada-on-the-pacific-horetzky",
+ "version": 1,
+ "seed": "canada-on-the-pacific-horetzky v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 58569,
+ "strata": {
+  "book": {
+   "words": 58569,
+   "pages": 247,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0065",
+   "words": 248,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0073",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0088",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0100",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0106",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0123",
+   "words": 251,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0135",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0158",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0164",
+   "words": 237,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0193",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0202",
+   "words": 239,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0228",
+   "words": 203,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0241",
+   "words": 251,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0244",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0252",
+   "words": 239,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0256",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "canada-on-the-pacific-horetzky",
+   "leaf": "p0258",
+   "words": 234,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
