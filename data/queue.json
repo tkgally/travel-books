@@ -4830,11 +4830,13 @@
    "place": "Montreal",
    "publisher": "Dawson Brothers",
    "images": 274,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-16",
    "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): no Horetzky. Online Books Page: archive.org page images only. Wikisource search: no transcription. Web search: scans at Canadiana (oocihm.07247), Calgary, Toronto PL, Michigan, UBC (page images, do not count). Quoted sentence from p. 98: nothing. Reprints: Kessinger and another print-on-demand listing only. WorldCat not checked. Re-checked 2026-12-16: web search finds no free reading text (Canadiana, HathiTrust, UBC Open Collections, Calgary, TPL: page images or raw OCR); scan check PASS (map and folding section opened and whole).",
    "note": "University of Toronto (Fisher) copy, IA 2019, 300 ppi, jp2 present, 274 images. Pp. [1]–244 with two appendices (the Indians of British Columbia; topography and geology). A folding map seems bound after the contents; unreadable OCR on the last leaves: look at both at the scan check. The 1872 survey journey for the Pacific railway: Edmonton by the Peace River, a winter walk with Babine guides to the Skeena, then by steamer along the coast to Vancouver Island and San Francisco. Chapter XII and Appendix II are geology.",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   }
  ],
  "rejected": [
