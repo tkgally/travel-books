@@ -2073,6 +2073,31 @@ class OmittedEdges(unittest.TestCase):
         self.assertEqual([i.split(":")[0] for i in items], ["p0244"])
         self.assertEqual(preflight.check_omitted_edges(pages, divs, frontispiece=["p0244-1"]), [])
 
+    def test_plate_bound_after_the_index_listed(self):
+        # *A Summer Ride through Western Tibet* (2026-12-16): the folding map, a leaf of pictures only bound after
+        # the index (kind index, left out), was in no edition; the check passed over pictures in an index.
+        divs = [{"at": "p0012", "kind": "titlepage"}, {"at": "p0443", "kind": "index"}]
+        pages = [("p0012", "[[page ?]]\n\n[[center]] A Title\n"),
+                 ("p0443", "[[page 338]]\n\n# Index\n\nAbruguma, 152\n"),
+                 ("p0446", "[[page 341]]\n\nZoji La, 15\n"),
+                 ("p0448", "[[page ?]]\n[[image: a folding map]]\n[[caption]] Map.\n")]
+        items = preflight.check_omitted_edges(pages, divs)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0448"])
+        divs.append({"at": "p0448", "kind": "back", "title": "Map", "reading": True})
+        self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
+        # a map bound before Chapter I inside the contents, read after the chapter's first page by `leaf_order`
+        # (*Across America and Asia*): listed in binding order, not in reading order
+        divs = [{"at": "p0010", "kind": "titlepage"}, {"at": "p0020", "kind": "contents"}]
+        pages2 = [("p0010", "[[page ?]]\n\n[[center]] A Title\n"), ("p0020", "[[page ?]]\n# Contents.\n\nChapter I, 1\n"),
+                  ("p0028", "[[page ?]]\n[[image: a map]]\n[[caption]] Map.\n"), ("p0031", "[[page 1]]\n# Chapter I.\n\nText.\n")]
+        self.assertEqual(len(preflight.check_omitted_edges(pages2, divs)), 1)
+        self.assertEqual(preflight.check_omitted_edges(compile_book.apply_leaf_order(pages2, [["p0031", "p0028"]]), divs), [])
+        # a picture inside the publishers' advertisements is left out with them: not listed
+        divs = [{"at": "p0012", "kind": "titlepage"}, {"at": "p0450", "kind": "advertisements"}]
+        pages = [pages[0], ("p0450", "[[page ?]]\n\n# New Works.\n\nA book.\n"),
+                 ("p0451", "[[page ?]]\n[[image: a publisher's sample plate]]\n[[caption]] From a new book.\n")]
+        self.assertEqual(preflight.check_omitted_edges(pages, divs), [])
+
     def test_plate_leaf_inside_left_out_list_listed(self):
         # *Wanderings in a Wild Country* (2026-11-29), *Clark* and *Whittingham* before it: a folding map bound after
         # the list of illustrations falls into that division and is in no edition; only the rendered looks saw it.
