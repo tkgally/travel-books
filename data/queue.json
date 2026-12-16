@@ -4334,11 +4334,13 @@
    "place": "New York",
    "publisher": "Leypoldt & Holt",
    "images": 524,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-10",
    "eligibility": "JATSI 28. Rules 1, 2, 4 met; rule 3 NOT met — lower priority (Ganesha/Edition Synapse 'Japan in English', 1870–79 first series v. 15, 2003, CiNii; an Elibron Classics facsimile of the London 1870 edition per a search listing, not confirmed). Rule 1: Cornell scan of the 'Second edition, revised', 1870, 300 ppi; folios continuous to p. 453, every listed plate and map has a leaf (other IA copies are Google scans); folding maps not looked at. Rule 2: not in pg_catalog.csv; Online Books Page HathiTrust images only; no Wikisource text; sentence search found nothing. Rule 4: first-person narrative (Arizona 1860–61, Japan as government mining engineer in Yesso, China, home by Mongolia and Siberia); one chapter on Japanese art by John La Farge. Searched 2026-12-10 (Opus subagent). Not checked: Open Library; the folding maps. Re-checked 2026-12-16: web search finds no free text (Michigan's Making of America has page images with raw OCR only, which does not count); scan check PASS (all maps and plates present, folding maps opened).",
    "note": "xvi + 453 pp. with appendices (geology, tables). Frontispiece, Mercator chart, 4 maps (Arizona, Southern Yesso, Tang Ho; folding), 25 illustrations, about 11 full-page plates.",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "ia": "lettersfromegypt00brom",
