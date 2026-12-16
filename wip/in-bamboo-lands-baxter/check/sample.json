@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "in-bamboo-lands-baxter",
+ "bookdir": "wip/in-bamboo-lands-baxter",
+ "version": 1,
+ "seed": "in-bamboo-lands-baxter v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 57460,
+ "strata": {
+  "book": {
+   "words": 57460,
+   "pages": 231,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0078",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0081",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0118",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0159",
+   "words": 116,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0164",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0173",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0179",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0205",
+   "words": 109,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0267",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0289",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0294",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0303",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0312",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0338",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0353",
+   "words": 130,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0357",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-bamboo-lands-baxter",
+   "leaf": "p0373",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

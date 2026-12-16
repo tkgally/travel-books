@@ -1,0 +1,73 @@
+{
+ "id": "summer-ride-western-tibet-duncan",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "A Summer Ride through Western Tibet",
+ "short_title": "A Summer Ride through Western Tibet",
+ "authors": [
+  {
+   "name": "Jane E. Duncan",
+   "sort": "Duncan, Jane E."
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder & Co.",
+ "year": 1906,
+ "edition_statement": "First edition",
+ "regions": [
+  "India"
+ ],
+ "period": "1904",
+ "source": {
+  "ia_identifier": "cu31924023017704",
+  "contributor": "Cornell University Library"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "contents"
+  },
+  {
+   "at": "p0024",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0437",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0441",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0443",
+   "kind": "index"
+  },
+  {
+   "at": "p0450",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0009-1"
+}
