@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "summer-ride-western-tibet-duncan",
+ "bookdir": "wip/summer-ride-western-tibet-duncan",
+ "version": 1,
+ "seed": "summer-ride-western-tibet-duncan v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 103629,
+ "strata": {
+  "book": {
+   "words": 103629,
+   "pages": 337,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0049",
+   "words": 331,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0111",
+   "words": 348,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0125",
+   "words": 345,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0137",
+   "words": 334,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0157",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0171",
+   "words": 237,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0178",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0269",
+   "words": 362,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0282",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0312",
+   "words": 347,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0348",
+   "words": 319,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0371",
+   "words": 334,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0375",
+   "words": 348,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0416",
+   "words": 308,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0417",
+   "words": 351,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0439",
+   "words": 358,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-ride-western-tibet-duncan",
+   "leaf": "p0442",
+   "words": 189,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
