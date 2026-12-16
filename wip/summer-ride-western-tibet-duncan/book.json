@@ -90,5 +90,15 @@
   "fixed": 0,
   "seed": "summer-ride-western-tibet-duncan v1"
  },
- "summary": "(to be written)"
+ "summary": "Jane E. Duncan went from India to Kashmir in April 1904 and spent the summer travelling with ponies, servants, and tents through Ladakh and Baltistan, then called Western Tibet. From Srinagar she crossed the Zoji La to Leh, saw the devil dance at the monastery of Himis, rode over the Chang La to the lake of Pangkong, went down the Indus by Khalatse and the Hanu valley, and made a long stay at Khapallu on the Shayok before going on to Skardo and back to Kashmir by the Gilgit road in September. She describes villages, monasteries, a wedding, a funeral, her servants, prices, and local crafts. The book includes Tibetan songs and music taken down by the Moravian missionary A. H. Francke, his readings of rock inscriptions in an appendix, 74 photographs, drawings, and a map.",
+ "omitted_from_reading": "The half-title, the printed contents (with a summary of each chapter), the lists of plates and illustrations, the index, and the publishers’ advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The folding map at the end of the book is shown at the width of the page, where its names cannot be read; the scan at the Internet Archive shows it in full.",
+  "The pieces of music and the facsimiles of Tibetan inscriptions are shown as pictures; the inscriptions’ translations and transliterations are given as printed."
+ ],
+ "keep_hyphens": [
+  "p0120",
+  "p0199",
+  "p0303"
+ ]
 }
