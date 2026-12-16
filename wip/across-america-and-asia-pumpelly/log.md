@@ -4,7 +4,7 @@ IA: cu31924013977727 (Cornell, Kirtas, 300 ppi, jp2; 524 leaves; 35 leaves store
 Eligibility: JATSI 28 (queue row, vetted 2026-12-10): rules 1, 2, 4 met; rule 3 not met (Edition Synapse "Japan in English" 2003): lower priority, done as a JATSI book. Re-checked 2026-12-16: no free text (Making of America: page images and raw OCR only).
 
 ## Status
-Stage reached: (a) scan check PASS (Opus subagent, 2026-12-16); Drive upload by subagent; Opus draft running on leaves 7–515 (2026-12-16).
+Stage reached: (c) preflight PASS, check done; rendered look running (2026-12-16).
 
 ## Page map
 p0000 cover · p0001–03 bookplate, Cornell slips · p0004–06 blank · p0007 frontispiece (Daibutsu) · p0008–09 blank · p0010 title (i; owl device) · p0011 copyright · p0012 dedication to Anson Burlingame · p0013–14 blank · p0015 Mercator chart (faces the preface) · p0016–17 preface v–vi (R. P.) · p0018 list of illustrations and maps (vii) · p0019 blank · p0020–27 contents ix–xvi (chapter summaries) · p0028 Arizona map (folding; faces p. 1) · p0029–30 blank · chapters I p0031 (p. 1; head-title “Across America and Asia.”) … XXVIII p0465 (p. 407) · Appendices I p0486 (p. 428), II p0490 (mid-page), III p0497, IV p0500–p0503 · p0505 Appendix V folding table (p. 446) · index p0508–15 (pp. 447–54) · p0516–22 blank · p0523 back cover. No advertisements.
@@ -15,10 +15,22 @@ Specials: footnotes (*), long ones in small type in the La Farge essay; tables p
 Scan check: every folio i–xvi, 1–454; all maps and plates in the list present; folding maps and table opened and whole; edges measured on every leaf; 14 leaves at full size (Opus subagent, 2026-12-16): PASS.
 
 ## Decisions
+- Six leaves (pp. 1, 5, 32, 54, 106, 112) have their text block cropped by the scanner and padded with white, so the scan check passed them; found from the draft's 〓 on p0088 and p0142, then by measuring the text width of every leaf (now `tools/text_widths.py`). The other IA copies are other printings from the same plates (1870 first, London issue; 1871 fifth edition), differing in small points (p. 112 “services:” ours, “services.” theirs): so our pages are kept and only the letters lost at the cut edge are taken from them (London issue n25 for p. 1; acrossamericaasi0000unse_h3n8 n30, n59, n83, n137, n143). Most were already right in the draft; p. 54 had 33 gaps. Said in notes_on_text. The contents leaf p0021 is cut too: two words `[[supplied]]`.
+- Frontispiece caption unreadable in our copy: taken from the 1871 copy (h3n8 n7), in notes_on_text.
+- Arizona map (faces p. 1, bound before it): `leaf_order` places it after the first page of Chapter I.
+- Head-title on p. 1: kind `front`. Appendices: a part heading; contents titles for the long appendix subtitles and for Chapter XIV (La Farge).
+- Ditto marks printed as turned commas (p0018, p0232): typed as printed, `spacing` waived; Appendix II's closing quotation mark has no opening one in print: `quote-balance` waived.
+- “Buddism” (7 times) is the author's spelling. Printer's errors marked: conntry, againt, ommitted, Continuiug, Hankan, materia, whc (found by the check), Japan (stop), ub.
+- The table in the note on p. 402 is printed inside the note: one note line with the heads and entries separated by semicolons.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-16 | Opus | 509 | 39.14 | leaves 7–515; none refused; a stray model note on p0031 |
+| corrections | 2026-12-16 | Sonnet | 509 | 18.43 | 32 spots |
+| judge | 2026-12-16 | Opus | 21 | 0.97 | 30 to look at; p0356 lost a sentence end and p0505 its heading (restored) |
+| crops, cut pages, spot-reads | 2026-12-16 | Opus subagents | — | — | 29 crops; six cut pages repaired; about 60 fixes (Appendix V: 16 cells) |
+| re-transcription check | 2026-12-16 | Opus | 17 | 2.10 | 6,416 words; 2 differences, 1 error (an unmarked misprint “whc”), fixed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
