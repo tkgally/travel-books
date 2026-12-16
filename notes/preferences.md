@@ -528,4 +528,4 @@ Tom accepted Claude's draft of looser rules, except that he set the reprint cut-
 
 ## Questions for Tom
 
-(None open.)
+- **2026-12-16: Reprint Services Corp.** J. W. De Forest, *Oriental Acquaintance; or, Letters from Syria* (1856) was reprinted, probably in the 1990s, by Reprint Services Corp. (Irvine, California) as part of a 17-volume “Works of John W. De Forest” (ISBN 0781211549): a house that makes facsimiles to order for libraries. Does that count as print on demand (no bar) or as a real edition after 1950? The book waits in the queue until you say.

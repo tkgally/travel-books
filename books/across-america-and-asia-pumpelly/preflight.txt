@@ -1,0 +1,140 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0047: …n, and Mr. Hop-|kins were kille… (hyphen removed; check)
+            - hyphen join at p0137: …that the scien-|tists of the we… (hyphen removed; check)
+            - hyphen join at p0235: …oicest of heir-|looms, which mo… (hyphen removed; check)
+            - hyphen join in a note at p0247: …alous semi-cen-|tauric, many-le… (hyphen removed; check)
+            - hyphen join at p0315: …its natural en-|dowment, shall … (hyphen removed; check)
+            - hyphen join at p0420: …d even the sec-|tarian tracts w… (hyphen removed; check)
+            - (and 49 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (35)] contents: entries of the printed contents with no matching heading
+            - p0020: 'The Overland Coach.'
+            - p0020: 'Discomfort of a crowded coach—A border family—Dipping—1. Indian Territ'
+            - p0020: 'The Santa Rita Valley.'
+            - p0020: 'Influence of climate and vegetation upon the scenery of Arizona—Journe'
+            - p0021: 'Frontier morals—29. Prospects of Arizona—Need of improved means of tra'
+            - p0021: 'Massacre at the Canoa—45. Remarkable escape of William Rhodes—One man '
+            - p0021: 'Departure for Japan—Narrow escape—68. Approach to the Sandwich Islands'
+            - p0022: 'Excursion to Kamakura and the Daibutz—79. Colossal statue of Budda—80.'
+            - p0022: 'Yokohama (Continued).'
+            - p0022: 'Geological and geographical sketch of Japan—85. Japanese chronology an'
+            - p0022: 'Yoritomo—Taikosama—115. Organization of the Government—115. Classifica'
+            - p0022: 'Wodowara Bay—View of Fuziyama—128. Inosima—129. Yeddo—131. Temperament'
+            - p0022: 'Arrival at Hakodade—First journey inland—143. Japanese horses—145. Min'
+            - p0023: 'Sintuism—158. Sintu festival—159. Worship of ancestors—160. Fetichism—'
+            - p0023: 'The West Coast—169. Petroleum—Recent strata—The Ainos—170. Gold washin'
+            - p0023: 'The Raiden—Volcanic rocks—183. Geological structure of Southern Yesso—'
+            - p0023: 'Gradual appreciation of Japanese art in the West—195. Its characterist'
+            - p0023: 'Shanghai—203. Foreign estimate of the Chinese—204. Specimen of foreign'
+            - p0023: 'The Sinian system of mountains—Mountains and rivers—207. Climate—Diver'
+            - p0024: 'Shipwrecked—215. Siege of Nanking—The rebellion—217. General Ward and '
+            - p0024: 'Fever—Our boat—229. Tungting lake—Pagodas and Fungshui—230. Serious ad'
+            - p0024: 'Incentives to emigration and reasons why the Chinese return home—247. '
+            - p0024: 'Taku—Tientsin—266. Plain of Chih-li—Sand-storms—267. Granite Causeways'
+            - p0024: 'Journey on the plain—283. Buddist Monastery—The Sacred Cave—285. Buddi'
+            - p0025: 'Interview with the Tsungli-yamun—287. Commissioned to examine the coal'
+            - p0025: 'Tombs of the Ming dynasty—306. Nankau pass—307. Marble-arch—The great '
+            - p0025: 'War of 1840—339. The last war—340. Fall of Peking—Prince Kung and the '
+            - p0025: 'An erratic missionary—359. Condition of Christian missions in China—36'
+            - p0026: 'Voyage—Immense numbers of Medusæ—365. Departure from Peking—366. Our c'
+            - p0026: 'Russian baths—388. Gold deposits of Eastern Siberia—Frozen inundations'
+            - p0026: 'Siberia (Continued).'
+            - p0026: 'Preparations for journey to Europe—Methods of travelling—407. Travelli'
+            - p0027: 'Agricultural productions of the Province of Chihli; from Report of Mr.'
+            - p0027: 'Analysis of Chinese and Japanese coals; made for R. Pumpelly by Mr. J.'
+            - p0027: 'Tabular statement of the production of the private gold-washings of Tr'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (6)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - berthemy: berthemy (p0508); berthémy (p0416)
+            - charge: charge (p0031, p0049, p0079, p0081, p0190, p0211…); chargé (p0160)
+            - ho: ho (p0018, p0118, p0254, p0258, p0259, p0262…); hò (p0017)
+            - ye: ye (p0352); yé (p0352)
+            - yoshitzune: yoshitzune (p0125, p0130, p0131, p0515); yoshitzunè (p0210)
+            - yu: yu (p0246, p0367, p0368, p0372, p0509, p0515); yü (p0353)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0035: “tatoo” — “tattoo” is common (59; a letter dropped or transposed?)
+            - p0077: “amunition” — “ammunition” is common (259; a letter dropped or transposed?)
+            - p0147: “frize” — “frieze” is common (64; a letter dropped or transposed?)
+            - p0177: “tiu” — “tin” is common (538)
+            - p0206: “overgrow” — “overgrown” is common (209; a letter dropped or transposed?)
+            - p0317: “ratifying” — “gratifying” is common (146; a letter dropped or transposed?)
+            - p0317: “impor” — “import” is common (187; a letter dropped or transposed?)
+            - p0372: “suh” — “sub” is common (146)
+            - p0416: “framer” — “farmer” is common (425; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ers on the politics, religions, and trade of Japan and China, an essay on J…
+            - book.json summary: … Japanese art by John La Farge, maps and engravings, and appe…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (33)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0038: “watershed” (the book also has it hyphenated, 6×)
+            - p0054: “firearms” (the book also has it hyphenated, 2×)
+            - p0084: “southwestward” (the book also has it hyphenated, 1×)
+            - p0107: “transshipment” (the book also has it hyphenated, 1×)
+            - p0109: “underclothing” (the book also has it hyphenated, 1×)
+            - p0117: “woodwork” (the book also has it hyphenated, 2×)
+            - p0119: “woodwork” (the book also has it hyphenated, 2×)
+            - p0120: “seaweed” (the book also has it hyphenated, 6×)
+            - p0131: “reappeared” (the book also has it hyphenated, 3×)
+            - p0160: “hillsides” (the book also has it hyphenated, 4×)
+            - p0162: “presupposes” (the book also has it hyphenated, 3×)
+            - p0177: “woodcuts” (the book also has it hyphenated, 2×)
+            - p0189: “semicircle” (the book also has it hyphenated, 2×)
+            - p0237: “hillsides” (the book also has it hyphenated, 4×)
+            - p0259: “superabundant” (the book also has it hyphenated, 1×)
+            - p0264: “watershed” (the book also has it hyphenated, 6×)
+            - p0282: “earthenware” (the book also has it hyphenated, 1×)
+            - p0290: “lookout” (the book also has it hyphenated, 3×)
+            - p0296: “hillside” (the book also has it hyphenated, 4×)
+            - p0298: “widespread” (the book also has it hyphenated, 4×)
+            - p0304: “tenfold” (the book also has it hyphenated, 1×)
+            - p0316: “standpoint” (the book also has it hyphenated, 2×)
+            - p0371: “timeworn” (the book also has it hyphenated, 1×)
+            - p0385: “southwesterly” (the book also has it hyphenated, 1×)
+            - p0387: “lookout” (the book also has it hyphenated, 3×)
+            - p0411: “gunboats” (the book also has it hyphenated, 2×)
+            - p0413: “widespread” (the book also has it hyphenated, 4×)
+            - p0419: “widespread” (the book also has it hyphenated, 4×)
+            - p0425: “snowstorm” (the book also has it hyphenated, 2×)
+            - p0425: “sheepskin” (the book also has it hyphenated, 2×)
+            - p0483: “steamboat” (the book also has it hyphenated, 1×)
+            - p0488: “contradistinction” (the book also has it hyphenated, 2×)
+            - p0494: “widespread” (the book also has it hyphenated, 4×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: across-america-and-asia-pumpelly v1 — 0 to fix, 12 waived; to look at: hyphen-joins 7, contents 35, accents 6, rare-forms 9, serial-commas 2, closed-compounds 33 — tools@b3a89a7d7 2026-12-16

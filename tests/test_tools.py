@@ -8,6 +8,7 @@ import copy, json, os, re, shutil, subprocess, sys, tempfile, unittest, zipfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "tools"))
+import text_widths  # noqa: E402
 import build_site, carousel, compile_book, releases, ledger, running_quotes, corrections, crop_image, drive_cache, inline, judge, normalize, preflight, render_epub, render_odt, review, session_meter  # noqa: E402
 import render_html as rh  # noqa: E402
 
@@ -994,6 +995,25 @@ class NormalizeNoteMarkSpace(unittest.TestCase):
         out = normalize.norm_page("[[page 1]]\nThe shojees</i> [[fnref *]] (sliding doors) and wreaths [[fnref 1]] slowly.\n")
         self.assertIn("shojees</i>[[fnref *]] (sliding", out)
         self.assertIn("wreaths[[fnref 1]] slowly", out)
+
+
+class TextWidths(unittest.TestCase):
+    """A leaf whose text block the scanner cropped (white padding round it) is listed; whole pages are not."""
+    def test_cropped_leaf_listed(self):
+        from PIL import Image, ImageDraw
+        d = tempfile.mkdtemp()
+        try:
+            for n in range(1, 8):
+                im = Image.new("L", (600, 900), 255)
+                dr = ImageDraw.Draw(im)
+                right = 420 if n == 4 else 500          # leaf 4: lines cut 80 px short, white beyond
+                for y in range(150, 760, 20):
+                    dr.rectangle((100, y, right, y + 8), fill=0)
+                im.save(os.path.join(d, "p%04d.jpg" % n))
+            out = text_widths.narrow(d)
+            self.assertEqual([r[0] for r in out], ["p0004"])
+        finally:
+            shutil.rmtree(d)
 
 
 class ImageLimits(unittest.TestCase):
