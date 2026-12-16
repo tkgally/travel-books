@@ -411,7 +411,8 @@ def check_omitted_edges(pages, divisions=(), ornaments=(), frontispiece=()):
     inside a `front` division after the title page (the book's title printed above Chapter I) is in no edition;
     (d) a picture on a later leaf of a left-out division after the title page (a folding map bound after the list
     of illustrations: *Clark*, *Whittingham*, *Wanderings in a Wild Country*, 2026-11-29) is in no edition unless
-    `frontispiece` moves it."""
+    `frontispiece` moves it; a plate bound after the index is such a leaf too (*A Summer Ride through Western Tibet*,
+    2026-12-16: the folding map), but not a picture in the publishers' advertisements."""
     def omitted(d):
         return d.get("reading") is False or (d.get("kind") in compile_book.NOT_READING and d.get("reading") is not True)
     entries = {(d["at"], d.get("n", 1)): d for d in divisions if d.get("at")}
@@ -434,7 +435,7 @@ def check_omitted_edges(pages, divisions=(), ornaments=(), frontispiece=()):
         heads = [i for i, ln in enumerate(lines) if ln.startswith("# ")]
         if not heads and (leaf, 1) in entries:          # a division with no heading (a title page, a map)
             d = entries[(leaf, 1)]
-            cur = (omitted(d) and d.get("kind") not in ("advertisements", "index", "back"), leaf)
+            cur = (omitted(d) and d.get("kind") not in ("advertisements", "back"), leaf)
         # a leaf with nothing but pictures and their captions: a plate, not a page of the list it is bound in
         plate = not any(ln.strip() and not re.match(r"\[\[(page [^\]]*|image:.*|caption.*|blank)\]?\]?", ln.strip())
                         and not ln.strip().startswith(("[[image:", "[[caption]]")) for ln in lines)
@@ -443,7 +444,7 @@ def check_omitted_edges(pages, divisions=(), ornaments=(), frontispiece=()):
             if ln.startswith("# "):
                 k += 1
                 d = entries.get((leaf, k))
-                cur = (bool(d) and omitted(d) and d.get("kind") not in ("advertisements", "index", "back"), leaf)
+                cur = (bool(d) and omitted(d) and d.get("kind") not in ("advertisements", "back"), leaf)
             elif ln.strip().startswith("[[image:"):
                 n += 1
                 pid = f"{leaf}-{n}"
@@ -1305,7 +1306,8 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["sc-caps"] = check_sc(pages)
         res["heading-caps"] = check_heading_caps(pages)
         res["running-heads"] = check_running_heads(pages, cfg.get("divisions") or [])
-        res["omitted-edges"] = check_omitted_edges(pages, cfg.get("divisions") or [], set(cfg.get("ornaments") or []), cfg.get("frontispiece") or ())
+        res["omitted-edges"] = check_omitted_edges(compile_book.apply_leaf_order(pages, cfg.get("leaf_order")),   # in reading order
+                                                   cfg.get("divisions") or [], set(cfg.get("ornaments") or []), cfg.get("frontispiece") or ())
         res["hyphen-joins"] = triage_hyphen_joins([w for w in warnings if w.startswith("hyphen join")], pages)
         res["compile"] = [w for w in warnings if not w.startswith("hyphen join")]
         res["folios"] = check_folios(pages)
