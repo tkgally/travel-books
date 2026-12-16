@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "across-america-and-asia-pumpelly",
+ "bookdir": "wip/across-america-and-asia-pumpelly",
+ "version": 1,
+ "seed": "across-america-and-asia-pumpelly v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 182213,
+ "strata": {
+  "book": {
+   "words": 182213,
+   "pages": 457,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0063",
+   "words": 406,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0064",
+   "words": 373,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0083",
+   "words": 397,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0128",
+   "words": 364,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0133",
+   "words": 389,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0167",
+   "words": 398,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0171",
+   "words": 410,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0230",
+   "words": 399,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0279",
+   "words": 116,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0297",
+   "words": 336,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0311",
+   "words": 416,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0318",
+   "words": 406,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0336",
+   "words": 394,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0347",
+   "words": 430,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0411",
+   "words": 400,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0414",
+   "words": 388,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "across-america-and-asia-pumpelly",
+   "leaf": "p0419",
+   "words": 394,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

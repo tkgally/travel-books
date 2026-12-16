@@ -1,0 +1,316 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: summary has 3 words (30–220 expected)
+[FAIL (15)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0007: illegible mark 〓: '[[caption]] 〓'
+            - p0007: illegible mark 〓: '[[caption]] 〓'
+            - p0088: illegible mark 〓: '[[cont]]was supposed by his friends that they had come to assassi〓 the'
+            - p0088: illegible mark 〓: '“That is not likely to be their object,” said Don Renrigo, “〓 though t'
+            - p0088: illegible mark 〓: 'Our suspicions of the morning were thus confirmed, and th〓 cessity of '
+            - p0088: illegible mark 〓: 'San Domingo lies on the boundary, and the trail leaving〓 ranch keeps f'
+            - p0088: illegible mark 〓: 'One night, as we were skirting the desert along the base 〓 barren sier'
+            - p0088: illegible mark 〓: '“Here’s where the d—d greasers[[fnref *]] overtook us, and we whi〓 the'
+            - p0088: illegible mark 〓: 'As the man had said that he had never been over the roa〓 fore, I thoug'
+            - p0088: illegible mark 〓: '“I thought you had never been this way before, Willia〓 said to him.'
+            - p0088: illegible mark 〓: '“Maybe I haven’t; maybe I dreamt it; but when you g〓'
+            - p0142: illegible mark 〓: 'Late in the afternoon we reached the village of Koyasu, built on the h'
+            - p0142: illegible mark 〓: 'Although it was raining furiously, and we were already drenched to the'
+            - p0142: illegible mark 〓: 'Inwardly cursing the <i>yakoninerie</i> (as Sir R. Alcock aptly calls '
+            - p0505: unknown tag: '| 1843. | ⅓ | 485 | .. | .. | 1 | 36⅙ | .. | 27⅞ | .. | .. | .. | .. |'
+[FAIL (33)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0007-1 (Photograph of the great bronze seated Buddha (Daibutsu) at Kamakura, with lanterns and an altar before it and trees behind)
+            - missing image file for p0010-1 (publisher's device: an owl perched on books)
+            - missing image file for p0015-1 (Map of the world on Mercator's projection, showing the author's route across America, the Pacific, Japan, China, Mongolia, Siberia and Russia to Europe)
+            - note reference '*' (occurrence 2) has no note in division d005 (p0018…)
+            - note reference '*' (occurrence 3) has no note in division d005 (p0018…)
+            - note reference '*' (occurrence 4) has no note in division d005 (p0018…)
+            - note reference '*' (occurrence 5) has no note in division d005 (p0018…)
+            - missing image file for p0028-1 (Folding map of Arizona with part of Sonora and California, to accompany R. Pumpelly's narrative, from the latest Maps of the U.S. Engineer Department)
+            - missing image file for p0043-1 (Engraving, printed sideways on the page, of a valley floor with scattered bushes, lying between rocky bluffs with trees, and hills and sky beyond)
+            - missing image file for p0071-1 (Engraving of tall saguaro cacti in a desert landscape, with a dead branching cactus skeleton on the left, a figure holding a long pole between them, prickly pear in the foreground, and mountains behind)
+            - missing image file for p0092-1 (Engraving, printed sideways, of a desert landscape at dawn: an agave or yucca with a tall flowering stalk and a spreading cactus in the foreground, with low ridges and distant mountains beyond)
+            - missing image file for p0105-1 (a volcanic crater rising from the sea, with hills behind it)
+            - missing image file for p0165-1 (Engraving of a wooded rocky island in the sea, with the snow-capped cone of Fuji rising behind)
+            - missing image file for p0179-1 (Folding geological map, "Geological Route-Sketch, Southern Yesso, Japan", of the coast and Volcano Bay from Ousubets and Iwanai to Hakodade and Esan, with a section A–B and a profile of the west coast from C. Moteta to Tomarigawa along the left side)
+            - missing image file for p0208-1 (engraving of a volcanic mountain with two peaks rising behind a wooded shore and bay)
+            - missing image file for p0215-1 (two diagrams of gold washing, a cross section of a creek between banks with a pile of stones in the middle, and a plan of the creek widened round a long oval pile of stones, with a reservoir at one end)
+            - missing image file for p0222-1 (diagram of polygonal blocks with concentric rounded forms inside them)
+            - missing image file for p0222-2 (diagram of rock masses enclosed in bands of sulphur)
+            - missing image file for p0242-1 (Plate of Japanese woodcut sketches: an archer drawing a bow, birds in flight, a flowering tree, a figure tumbling before a ghostly shape, chicks, cranes and egrets, a winged insect, and men with a palanquin beside two robed figures)
+            - missing image file for p0245-1 (Japanese woodcut of twelve bald men's heads with different expressions, arranged in a grid of three columns and four rows, with Japanese characters at the top and right side)
+            - missing image file for p0248-1 (Japanese woodcuts: above, a kneeling woman in a kimono with long pins in her hair, inside a room; below, two winged long-nosed tengu figures carrying a bundle hung from a pole between them)
+            - missing image file for p0252-1 (Japanese woodcut of workmen at various trades: a man carrying a basket hat and tub, a net-maker, a man with a pole over a fallen figure, a man wielding a mallet, a wheelwright, men with a large drum, a man pounding in a tub, a man treading a rice-pounding lever, a man at hanging scales, and a straw bale)
+            - missing image file for p0326-1 (Engraving of the round, triple-roofed Temple of Heaven on its balustraded marble terraces)
+            - missing image file for p0327-1 (engraving of the tiered circular roofs of the Temple of Heaven, Pekin, with a tablet hung under the upper eave)
+            - missing image file for p0328-1 (Stone gateway with two tall pillars topped by finials and cloud ornaments, framing steps up a terraced marble altar with carved balustrades; a figure stands beside the left pillar)
+            - missing image file for p0330-1 (Engraving, printed sideways, of a terraced marble altar with balustrades, approached through a gateway of carved pillars, with trees in the foreground)
+            - missing image file for p0356-1 (engraved portrait of an elderly Korean man with a long white beard, wearing a tall brimmed hat)
+            - missing image file for p0357-1 (engraved heads of two Corean men, one wearing a tall broad-brimmed hat, the other a cap with a top-knot)
+            - missing image file for p0360-1 (Folding geological route map of the Yangho District, between Tatung and Peking, by Raphael Pumpelly, with a colour key to the rock formations)
+            - missing image file for p0363-1 (A great arched gateway with a carved stone arch set in a crenellated wall, houses on either side and figures in the road beneath)
+            - missing image file for p0365-1 (Engraving, printed sideways on the page, of the Great Wall of China winding over hills, with a square watch-tower and a gateway in the foreground, and figures on a road)
+            - missing image file for p0444-1 (Engraved head of a Mongol man with a broad round hat and drooping moustache)
+            - missing image file for p0444-2 (Engraved half-length figure of a Mongol man in a turban and padded coat)
+[ FAIL (5)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: insert …fOccurrenceofSulphur[]→[*]""180ChangefromPolyg…
+            - pages→JSON text: insert …icalForminRockMasses[]→[*]""180JapaneseWoodCut…
+            - pages→JSON text: insert …e1MapofSouthernYesso[]→[*]""143MapoftheYangHoD…
+            - pages→JSON text: insert …oftheYangHoDistrict.[]→[*]…
+            - JSON→ODT text: texts differ from character 236: …rnments.SECONDEDITION,REVISED.NEWYORKLEYPOLDT&HOLT1870〓〓Ente… / …rnments.SECONDEDITION,REVISED.[Illustration:publisher'sdevic…
+[FAIL (39)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'NEW YORK LEYPOLDT & HOLT 1870 〓\n〓 Entered according to Act of'…
+            - text: …'W YORK LEYPOLDT & HOLT 1870 〓\n〓 Entered according to Act of C'…
+            - text: …' that they had come to assassi〓 the general. “That is not lik'…
+            - text: …'r object,” said Don Renrigo, “〓 though they are cut-throats, '…
+            - text: …' they belong to my party, and 〓 served under me. It is more p'…
+            - text: …'ore probable,” he continued, “〓 they are following you, as I '…
+            - text: …'ve heard of a plot to waylay y〓 Our suspicions of the morning'…
+            - text: …'ng were thus confirmed, and th〓 cessity of being prepared for'…
+            - text: …'r an attack became more appare〓 San Domingo lies on the bound'…
+            - text: …'oundary, and the trail leaving〓 ranch keeps for a few miles s'…
+            - text: …'th of the line, and then enter〓 United States territory. To t'…
+            - text: …'To this point Don Remigo accom〓 ied us, to show us the last w'…
+            - text: …'ring-place before entering upo〓 desert. As we returned from t'…
+            - text: …' this spring to the road, two 〓 were seen, who, having passed'…
+            - text: …'assed us unnoticed, were trave〓 north. They proved to be two '…
+            - text: …' be two Americans, on their wa〓 Fort Yuma, and they readily j'…
+            - text: …'y joined us. Our party now num〓 six well-armed men, and we fe'…
+            - text: …'t ourselves able to cope with 〓 Mexicans. The size of our for'…
+            - text: …'e now rendered it possible to 〓 a watch without much fatigue '…
+            - text: …'e to any member of the party; 〓 our greatest danger lay in th'…
+            - text: …'exposure of our animals, and c〓 quently of ourselves, to deat'…
+            - text: …' from thirst. Soon we would ha〓 enter upon the broad waterles'…
+            - text: …' region, and the bones of anim〓 ready bordering our trail war'…
+            - text: …'us of the sufferings of past y〓 One night, as we were skirtin'…
+            - text: …'ing the desert along the base 〓 barren sierra, Williams and m'…
+            - text: …'self had fallen behind the car〓 when my companion, from over-'…
+            - text: …'r-use of our Spanish brandy, b〓 to talk freely to himself. We'…
+            - text: …'were just approaching a bold, 〓 spur of the sierra, while imm'…
+            - text: …'ediately before us the trail w〓 between immense fragments of '…
+            - text: …'s of rock fallen from the moun〓 above. Williams stopped his h'…
+            - text: …'is horse, and looking at the r〓 said, half aloud: “Here’s whe'…
+            - text: …'easers overtook us, and we whi〓 them.” As the man had said th'…
+            - text: …'he had never been over the roa〓 fore, I thought it at first o'…
+            - text: …'r been this way before, Willia〓 said to him. “Maybe I haven’t'…
+            - text: …'be I dreamt it; but when you g〓 that spur you’ll see two tall'…
+            - text: …'prise not a child followed us 〓 the street, and the few peopl'…
+            - text: …'ould find better accommodation〓 little further up the street;'…
+            - text: …' prostrating the proprietor, t〓 in one place the gates were r'…
+            - text: …'serious results. Once in, we w〓 treated well, not only by the'…
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0232:  “ “ steel'…
+            - p0232:  “ “ mats and ropes'…
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (28)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0165-1.jpg'
+            - web 12.html: missing image 'images/p0179-1.jpg'
+            - web 25.html: missing image 'images/p0356-1.jpg'
+            - web 25.html: missing image 'images/p0357-1.jpg'
+            - web 01.html: missing image 'images/p0010-1.jpg'
+            - web 01.html: missing image 'images/p0007-1.jpg'
+            - web 23.html: missing image 'images/p0326-1.jpg'
+            - web 23.html: missing image 'images/p0327-1.jpg'
+            - web 23.html: missing image 'images/p0328-1.jpg'
+            - web 23.html: missing image 'images/p0330-1.jpg'
+            - web 26.html: missing image 'images/p0360-1.jpg'
+            - web 26.html: missing image 'images/p0363-1.jpg'
+            - web 26.html: missing image 'images/p0365-1.jpg'
+            - web 05.html: missing image 'images/p0043-1.jpg'
+            - web 02.html: missing image 'images/p0015-1.jpg'
+            - web 08.html: missing image 'images/p0105-1.jpg'
+            - web 07.html: missing image 'images/p0092-1.jpg'
+            - web 15.html: missing image 'images/p0208-1.jpg'
+            - web 15.html: missing image 'images/p0215-1.jpg'
+            - web 15.html: missing image 'images/p0222-1.jpg'
+            - web 15.html: missing image 'images/p0222-2.jpg'
+            - web 29.html: missing image 'images/p0444-1.jpg'
+            - web 29.html: missing image 'images/p0444-2.jpg'
+            - web 17.html: missing image 'images/p0242-1.jpg'
+            - web 17.html: missing image 'images/p0245-1.jpg'
+            - web 17.html: missing image 'images/p0248-1.jpg'
+            - web 17.html: missing image 'images/p0252-1.jpg'
+            - web 06.html: missing image 'images/p0071-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (28)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/01.xhtml(19,93): Referenced resource "OEBPS/images/p0010-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/01.xhtml(23,172): Referenced resource "OEBPS/images/p0007-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/02.xhtml(10,201): Referenced resource "OEBPS/images/p0015-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/05.xhtml(12,195): Referenced resource "OEBPS/images/p0043-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/06.xhtml(47,251): Referenced resource "OEBPS/images/p0071-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/07.xhtml(68,242): Referenced resource "OEBPS/images/p0092-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/08.xhtml(14,109): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/12.xhtml(12,144): Referenced resource "OEBPS/images/p0165-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/12.xhtml(55,299): Referenced resource "OEBPS/images/p0179-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/15.xhtml(11,134): Referenced resource "OEBPS/images/p0208-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/15.xhtml(25,251): Referenced resource "OEBPS/images/p0215-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/15.xhtml(47,119): Referenced resource "OEBPS/images/p0222-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/15.xhtml(48,101): Referenced resource "OEBPS/images/p0222-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/17.xhtml(23,281): Referenced resource "OEBPS/images/p0242-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/17.xhtml(24,223): Referenced resource "OEBPS/images/p0245-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/17.xhtml(28,238): Referenced resource "OEBPS/images/p0248-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/17.xhtml(35,354): Referenced resource "OEBPS/images/p0252-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/23.xhtml(38,139): Referenced resource "OEBPS/images/p0326-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/23.xhtml(39,160): Referenced resource "OEBPS/images/p0327-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/23.xhtml(41,229): Referenced resource "OEBPS/images/p0328-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/23.xhtml(45,200): Referenced resource "OEBPS/images/p0330-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/25.xhtml(72,144): Referenced resource "OEBPS/images/p0356-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/25.xhtml(75,153): Referenced resource "OEBPS/images/p0357-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/26.xhtml(17,191): Referenced resource "OEBPS/images/p0360-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/26.xhtml(20,178): Referenced resource "OEBPS/images/p0363-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/26.xhtml(23,218): Referenced resource "OEBPS/images/p0365-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/29.xhtml(116,125): Referenced resource "OEBPS/images/p0444-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-02pmi9hb/books/across-america-and-asia-pumpelly/across-america-and-asia-pumpelly.epub/OEBPS/text/29.xhtml(117,121): Referenced resource "OEBPS/images/p0444-2.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0047: …n, and Mr. Hop-|kins were kille… (hyphen removed; check)
+            - hyphen join at p0062: …e minds of new-|comers who, sud… (hyphen removed; check) — the book prints “new-comers” elsewhere: keep_hyphens?
+            - hyphen join at p0137: …that the scien-|tists of the we… (hyphen removed; check)
+            - hyphen join at p0185: …zle from a box-|bellows. The sm… (hyphen removed; check)
+            - hyphen join at p0225: …Brilliant star-|fishes and shel… (hyphen removed; check)
+            - hyphen join at p0235: …oicest of heir-|looms, which mo… (hyphen removed; check)
+            - hyphen join at p0239: … brutal chromo-|lithographs by … (hyphen removed; check)
+            - hyphen join at p0259: …the lofty Kwen-|lun, supply the… (hyphen removed; check) — the book prints “kwen-lun” elsewhere: keep_hyphens?
+            - hyphen join at p0315: …its natural en-|dowment, shall … (hyphen removed; check)
+            - hyphen join at p0379: …s of the table-|land, and here,… (hyphen removed; check) — the book prints “table-land” elsewhere: keep_hyphens?
+            - hyphen join at p0420: …d even the sec-|tarian tracts w… (hyphen removed; check)
+            - (and 48 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0451: page 293 after page 392 (p0450)
+            - p0452: page 394 after page 293 (p0451)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0497: closing ” with no opening “: '2. In a religious point of view, the movement at present is '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (35)] contents: entries of the printed contents with no matching heading
+            - p0020: 'The Overland Coach.'
+            - p0020: 'Discomfort of a crowded coach—A border family—Dipping—1. Indian Territ'
+            - p0020: 'The Santa Rita Valley.'
+            - p0020: 'Influence of climate and vegetation upon the scenery of Arizona—Journe'
+            - p0021: 'Frontier morals—29. Prospects of Arizona—Need of improved means of tra'
+            - p0021: 'Massacre at the Canoa—45. Remarkable escape of William Rhodes—One man '
+            - p0021: 'Departure for Japan—Narrow escape—68. Approach to the Sandwich Islands'
+            - p0022: 'Excursion to Kamakura and the Daibutz—79. Colossal statue of Budda—80.'
+            - p0022: 'Yokohama (Continued).'
+            - p0022: 'Geological and geographical sketch of Japan—85. Japanese chronology an'
+            - p0022: 'Yoritomo—Taikosama—115. Organization of the Government—115. Classifica'
+            - p0022: 'Wodowara Bay—View of Fuziyama—128. Inosima—129. Yeddo—131. Temperament'
+            - p0022: 'Arrival at Hakodade—First journey inland—143. Japanese horses—145. Min'
+            - p0023: 'Sintuism—158. Sintu festival—159. Worship of ancestors—160. Fetichism—'
+            - p0023: 'The West Coast—169. Petroleum—Recent strata—The Ainos—170. Gold washin'
+            - p0023: 'The Raiden—Volcanic rocks—183. Geological structure of Southern Yesso—'
+            - p0023: 'Gradual appreciation of Japanese art in the West—195. Its characterist'
+            - p0023: 'Shanghai—203. Foreign estimate of the Chinese—204. Specimen of foreign'
+            - p0023: 'The Sinian system of mountains—Mountains and rivers—207. Climate—Diver'
+            - p0024: 'Shipwrecked—215. Siege of Nanking—The rebellion—217. General Ward and '
+            - p0024: 'Fever—Our boat—229. Tungting lake—Pagodas and Fungshui—230. Serious ad'
+            - p0024: 'Incentives to emigration and reasons why the Chinese return home—247. '
+            - p0024: 'Taku—Tientsin—266. Plain of Chih-li—Sand-storms—267. Granite Causeways'
+            - p0024: 'Journey on the plain—283. Buddist Monastery—The Sacred Cave—285. Buddi'
+            - p0025: 'Interview with the Tsungli-yamun—287. Commissioned to examine the coal'
+            - p0025: 'Tombs of the Ming dynasty—306. Nankau pass—307. Marble-arch—The great '
+            - p0025: 'War of 1840—339. The last war—340. Fall of Peking—Prince Kung and the '
+            - p0025: 'An erratic missionary—359. Condition of Christian missions in China—36'
+            - p0026: 'Voyage—Immense numbers of Medusæ—365. Departure from Peking—366. Our c'
+            - p0026: 'Russian baths—388. Gold deposits of Eastern Siberia—Frozen inundations'
+            - p0026: 'Siberia (Continued).'
+            - p0026: 'Preparations for journey to Europe—Methods of travelling—407. Travelli'
+            - p0027: 'Agricultural productions of the Province of Chihli; from Report of Mr.'
+            - p0027: 'Analysis of Chinese and Japanese coals; made for R. Pumpelly by Mr. J.'
+            - p0027: 'Tabular statement of the production of the private gold-washings of Tr'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0460: after the notes: '| <sc>Imports.</sc> | Roubles (silver). | <sc>Exports.</sc> '
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (8)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - berthemy: berthemy (p0508); berthémy (p0416)
+            - charge: charge (p0031, p0049, p0079, p0081, p0190, p0211…); chargé (p0160)
+            - deity: deity (p0129, p0150, p0200, p0201, p0202, p0329…); deïty (p0197)
+            - ho: ho (p0018, p0118, p0254, p0258, p0259, p0262…); hò (p0017)
+            - too: too (p0049, p0050, p0056, p0066, p0080, p0083…); toö (p0347)
+            - ye: ye (p0352); yé (p0352)
+            - yoshitzune: yoshitzune (p0125, p0130, p0131, p0515); yoshitzunè (p0210)
+            - yu: yu (p0246, p0367, p0368, p0372, p0509, p0515); yü (p0353)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0088: “th” in …were thus confirmed, and th〓 cessity of being prepar…
+[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0035: “tatoo” — “tattoo” is common (59; a letter dropped or transposed?)
+            - p0077: “amunition” — “ammunition” is common (259; a letter dropped or transposed?)
+            - p0082: “conntry” — “country” is common (17264)
+            - p0088: “assassi” — “assassin” is common (59; a letter dropped or transposed?)
+            - p0088: “appare” — “apparel” is common (163; a letter dropped or transposed?)
+            - p0088: “ied” — “led” is common (2559)
+            - p0088: “trave” — “travel” is common (1966; a letter dropped or transposed?)
+            - p0132: “againt” — “against” is common (6744; a letter dropped or transposed?)
+            - p0147: “frize” — “frieze” is common (64; a letter dropped or transposed?)
+            - p0177: “tiu” — “tin” is common (538)
+            - p0206: “overgrow” — “overgrown” is common (209; a letter dropped or transposed?)
+            - p0278: “ommitted” — “committed” is common (500; a letter dropped or transposed?)
+            - p0317: “ratifying” — “gratifying” is common (146; a letter dropped or transposed?)
+            - p0317: “impor” — “import” is common (187; a letter dropped or transposed?)
+            - p0372: “suh” — “sub” is common (146)
+            - p0416: “framer” — “farmer” is common (425; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[ look (1)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+            - p0028: picture p0028-1 on a leaf bound inside the left-out division that starts on p0020: in no edition; give it a reading division or list it in `frontispiece`
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (37)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0038: “watershed” (the book also has it hyphenated, 5×)
+            - p0038: “watershed” (the book also has it hyphenated, 5×)
+            - p0054: “firearms” (the book also has it hyphenated, 2×)
+            - p0084: “southwestward” (the book also has it hyphenated, 1×)
+            - p0107: “transshipment” (the book also has it hyphenated, 1×)
+            - p0109: “underclothing” (the book also has it hyphenated, 1×)
+            - p0117: “woodwork” (the book also has it hyphenated, 2×)
+            - p0119: “woodwork” (the book also has it hyphenated, 2×)
+            - p0120: “seaweed” (the book also has it hyphenated, 6×)
+            - p0131: “reappeared” (the book also has it hyphenated, 2×)
+            - p0160: “hillsides” (the book also has it hyphenated, 4×)
+            - p0162: “presupposes” (the book also has it hyphenated, 3×)
+            - p0177: “woodcuts” (the book also has it hyphenated, 2×)
+            - p0189: “semicircle” (the book also has it hyphenated, 2×)
+            - p0237: “hillsides” (the book also has it hyphenated, 4×)
+            - p0259: “superabundant” (the book also has it hyphenated, 1×)
+            - p0264: “watershed” (the book also has it hyphenated, 5×)
+            - p0282: “earthenware” (the book also has it hyphenated, 1×)
+            - p0290: “lookout” (the book also has it hyphenated, 3×)
+            - p0296: “hillside” (the book also has it hyphenated, 4×)
+            - p0298: “widespread” (the book also has it hyphenated, 4×)
+            - p0304: “tenfold” (the book also has it hyphenated, 1×)
+            - p0316: “standpoint” (the book also has it hyphenated, 2×)
+            - p0355: “chopsticks” (the book also has it hyphenated, 2×)
+            - p0371: “timeworn” (the book also has it hyphenated, 1×)
+            - p0379: “sunburnt” (the book also has it hyphenated, 1×)
+            - p0385: “southwesterly” (the book also has it hyphenated, 1×)
+            - p0387: “lookout” (the book also has it hyphenated, 3×)
+            - p0411: “gunboats” (the book also has it hyphenated, 2×)
+            - p0413: “widespread” (the book also has it hyphenated, 4×)
+            - p0419: “widespread” (the book also has it hyphenated, 4×)
+            - p0425: “snowstorm” (the book also has it hyphenated, 2×)
+            - p0425: “sheepskin” (the book also has it hyphenated, 2×)
+            - p0474: “reappeared” (the book also has it hyphenated, 2×)
+            - p0483: “steamboat” (the book also has it hyphenated, 1×)
+            - p0488: “contradistinction” (the book also has it hyphenated, 2×)
+            - p0494: “widespread” (the book also has it hyphenated, 4×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0315: 'will feel the least anxiety in contemplating the future. To '
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: across-america-and-asia-pumpelly v1 — 153 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, quote-balance 1, contents 35, note-tail 1, accents 8, misprints 1, rare-forms 16, omitted-edges 1, closed-compounds 37, after-block 1 — tools@55e3c8e0f 2026-12-16
