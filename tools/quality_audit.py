@@ -365,6 +365,18 @@ def audits(path=None):
     return [json.loads(ln) for ln in open(p, encoding="utf-8") if ln.strip()] if os.path.exists(p) else []
 
 
+
+def record_book_check(path, rec):
+    """Write the book check's line in book_checks.jsonl, replacing an earlier line for the same book and version:
+    a report re-run after a spot's decision is corrected must not leave the first count (*A Summer Ride through
+    Western Tibet*, 2026-12-16: a re-reader's error first recorded as the text's kept "errors": 1)."""
+    key = (rec["book"], rec["version"])
+    keep = [x for x in audits(path) if (x.get("book"), x.get("version")) != key] if os.path.exists(path) else []
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        for x in keep + [rec]:
+            f.write(json.dumps(x, ensure_ascii=False) + "\n")
+
 def cmd_sample(a):
     sf = os.path.join(a.run, "sample.json")
     if os.path.exists(sf):
@@ -974,12 +986,8 @@ def cmd_report(a):
                "words": r["overall"]["words"], "differences": r["spots"], "errors": r["overall"]["errors"], "fixed": 0,
                "seed": s["seed"]}
         print("\nbook.json \"audit\" (set \"fixed\" when the errors are corrected in the page files):\n" + json.dumps(rec, ensure_ascii=False))
-        bl = os.path.join(QDIR, "book_checks.jsonl")        # errors found before publication, for the reviews
-        key = (s["book"], rec["version"])
-        if not any((x.get("book"), x.get("version")) == key for x in audits(bl)):
-            os.makedirs(QDIR, exist_ok=True)
-            with open(bl, "a", encoding="utf-8") as f:
-                f.write(json.dumps(dict(rec, book=s["book"], kinds=r["kinds"], cost=r["cost"]), ensure_ascii=False) + "\n")
+        record_book_check(os.path.join(QDIR, "book_checks.jsonl"),     # errors found before publication, for the reviews
+                          dict(rec, book=s["book"], kinds=r["kinds"], cost=r["cost"]))
         for e in r["errors"]:
             print(f"  fix {e['leaf']}: “{e['text']}” → printed “{e['printed']}” (…{e['before']} | {e['after']}…)")
         return

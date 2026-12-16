@@ -1016,6 +1016,22 @@ class TextWidths(unittest.TestCase):
             shutil.rmtree(d)
 
 
+class BookCheckRecord(unittest.TestCase):
+    """A report re-run after a decision is corrected replaces the book's line in book_checks.jsonl (2026-12-16)."""
+    def test_rerun_replaces_line(self):
+        import quality_audit
+        d = tempfile.mkdtemp()
+        try:
+            p = os.path.join(d, "book_checks.jsonl")
+            quality_audit.record_book_check(p, {"book": "other", "version": 1, "errors": 2})
+            quality_audit.record_book_check(p, {"book": "a-book", "version": 1, "errors": 1})
+            quality_audit.record_book_check(p, {"book": "a-book", "version": 1, "errors": 0})
+            rows = quality_audit.audits(p)
+            self.assertEqual([(r["book"], r["errors"]) for r in rows], [("other", 2), ("a-book", 0)])
+        finally:
+            shutil.rmtree(d)
+
+
 class ImageLimits(unittest.TestCase):
     """Every picture in books/ and wip/ is within crop_image's limits (Tom, 2026-11-23: the site and repository stay small)."""
     def test_pictures_in_the_repository(self):
