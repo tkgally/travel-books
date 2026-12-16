@@ -4550,11 +4550,13 @@
    "place": "London",
    "publisher": "Smith, Elder & Co.",
    "images": 456,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-14",
    "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; Online Books Page lists IA page images only; quoted-sentence web search found no text (Wikisource covered by web search only, API not reachable). Reprints: Collins Clear-Type Press about 1920 (before 1950: no bar); HardPress 2013, Alpha Edition 2019 (print on demand); an ICIMOD record of a 2010 Barnes & Noble ebook 'reprint' (a digitised e-text, not a publisher's edition; look before starting). Open Library shows no other edition. Not checked: WorldCat, Faded Page, DP in progress. Re-vetted from rejected: 'Collins Clear-Type reprint about 1920'. Re-checked 2026-12-16: web search finds no free text; the ICIMOD 'open' record is a one-page note pointing to the sold Barnes & Noble ebook and a Nabu print-on-demand reprint (no bar).",
    "note": "Cornell scan (Kirtas, 300 ppi, jp2), xviii + 341 pp.; folios continuous through p. 340, no text page missing. 93 illustrations and a map, about 25 as plates (list of plates), the rest in the text; not counted plate by plate. A Scotswoman's pony journey of 1904 through Kashmir, Ladakh and Baltistan: monasteries, villages, her servants, the Himis festival; plain, observant, lightly humorous.",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "ia": "hawaiiandrevolut00krou",
