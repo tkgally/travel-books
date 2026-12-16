@@ -69,9 +69,15 @@
    "kind": "chapter"
   },
   {
+   "at": "p0238",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. An Essay on Japanese Art, by John La Farge"
+  },
+  {
    "at": "p0486",
    "n": 2,
-   "kind": "appendix"
+   "kind": "appendix",
+   "toc_title": "Appendix I. Report of Consul Harvey on the Rebellion"
   },
   {
    "at": "p0490",
@@ -79,15 +85,18 @@
   },
   {
    "at": "p0497",
-   "kind": "appendix"
+   "kind": "appendix",
+   "toc_title": "Appendix III. Agricultural Productions of China"
   },
   {
    "at": "p0500",
-   "kind": "appendix"
+   "kind": "appendix",
+   "toc_title": "Appendix IV. Analyses of Chinese and Japanese Coals"
   },
   {
    "at": "p0505",
-   "kind": "appendix"
+   "kind": "appendix",
+   "toc_title": "Appendix V. Gold Placers of Trans-Baikal, 1843–1863"
   },
   {
    "at": "p0508",
@@ -96,7 +105,7 @@
  ],
  "frontispiece": "p0007-1",
  "summary": "Raphael Pumpelly, a young American mining engineer, went to Arizona in 1860 to run a silver mine in the Santa Rita mountains, and left it in 1861, escaping across the desert. In 1861 he sailed from San Francisco to Japan, where the government employed him to survey the mineral resources of Yesso. In China he travelled up the Yangtze, visiting coal mines near Peking, and journeying along the Great Wall, and in 1864–65 crossed Mongolia and Siberia to St. Petersburg. Besides the narrative there are chapters on the politics, religions, and trade of Japan and China, an essay on Japanese art by John La Farge, maps and engravings, and appendices on geology, mining, and agriculture.",
- "subtitle": "Notes of a Five Years’ Journey around the World, and of Residence in Arizona, Japan, and China",
+ "subtitle": "Notes of a Five Years’ Journey around the World and of Residence in Arizona, Japan and China",
  "omitted_from_reading": "The printed contents (with a summary of each chapter), the list of illustrations, and the index are in the JSON only.",
  "leaf_order": [
   [
