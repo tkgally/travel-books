@@ -55,7 +55,6 @@
   },
   {
    "at": "p0026",
-   "n": 2,
    "kind": "illustrations"
   },
   {
@@ -79,5 +78,17 @@
    "kind": "advertisements"
   }
  ],
- "frontispiece": "p0009-1"
+ "frontispiece": "p0009-1",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-16",
+  "pages": 17,
+  "words": 5444,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "summer-ride-western-tibet-duncan v1"
+ },
+ "summary": "(to be written)"
 }

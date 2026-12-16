@@ -1,0 +1,127 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: summary has 3 words (30–220 expected)
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0120: …e-looking farm-|houses standing… (hyphen removed; check) — the book prints “farm-houses” elsewhere: keep_hyphens?
+            - hyphen join at p0199: … at the custom-|house went ther… (hyphen removed; check) — the book prints “custom-house” elsewhere: keep_hyphens?
+            - hyphen join at p0303: …nto the candle-|light at dinner… (hyphen removed; check) — the book hyphenates other “candle-” words: keep_hyphens?
+            - hyphen join at p0320: … and are rever-|enced as martyr… (hyphen removed; check)
+            - (and 4 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (5)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0172: closing ” with no opening “: 'I most humbly and respectfully beg. I hope you will kindly t'
+            - p0172: closing ” with no opening “: 'Leh.”'
+            - p0173: closing ” with no opening “: 'Gulamali.”'
+            - p0349: closing ” with no opening “: 'P.O. Skardo.”'
+            - p0350: closing ” with no opening “: 'Headmaster Khaplu.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (29)] contents: entries of the printed contents with no matching heading
+            - p0016: 'Srinagar: plans for the journey to Western Tibet: position and history'
+            - p0016: 'The Sind Valley and the Zoji La, 14'
+            - p0016: 'Departure from Srinagar: a tumble-down Venice: Gunderbal: an unhurried'
+            - p0016: 'Matayan to Dras: absence of natural vegetation: gold-workings: winter '
+            - p0017: 'Statue of Chamba, the future Buddha: the Namika La: mixed population: '
+            - p0017: 'A mile-stone: Pitak: Leh: the climate: flowers and vegetables: visitor'
+            - p0017: 'Pashmina goats: interior of the gompa: first day of the Devil Dance: t'
+            - p0017: 'The Commissioner’s tamasha: dances round a bonfire: breake-up of our p'
+            - p0018: 'The ascent to the Chang La: the hla-tho on the summit: Moorcroft’s exp'
+            - p0018: 'A jungle dog: flowers on the mountains: setting Habibullah’s collar-bo'
+            - p0018: 'Habibullah and the pony as invalids: gaieties at Leh: a funeral on the'
+            - p0018: 'Aziz Khan and the Tibetan Expedition: Habibullah’s letter: another baz'
+            - p0019: 'Unpopularity of sportswomen: trickery of shikaris: kyang: increased nu'
+            - p0019: 'Terrifying description of the route through Baltistan: large fortress '
+            - p0019: 'Great variety of Tibetan tunes and songs: “The ABC Song”: “The Tibetan'
+            - p0020: 'A little known district: Skirbichan: guardian spirit of the tamarisks:'
+            - p0020: 'Choosing a camping-place: exchanging pins for needles: a startling fin'
+            - p0020: 'Change of scenery: great variety of flowers: dress of Hanu women: cros'
+            - p0020: 'A parao: the Shayok river: water-worn boulders 1000 feet above the riv'
+            - p0021: 'The bagh: the Rajah’s family: a Hamlet-like relationship: the “big” an'
+            - p0021: 'Sending for letters: date of the big tamasha held once in thirty-six y'
+            - p0021: 'A midnight tamasha: the claque: abstinence of the people: the mosque a'
+            - p0021: 'The prelude: gay dancers: a sacred dance: matchlock guns: a “lord of m'
+            - p0022: 'Good-bye to Khapallu: the zak ferry: skins collapsing: a zak sixty yea'
+            - p0022: 'The post-master: a hawking party: the killas at Skardo: the Dogra sieg'
+            - p0022: 'Trip to Sadpor: primitive butter-making: the Buddha rock: the inscript'
+            - p0023: 'Wrath in the camp: no supplies: a letter to the Tehsildar: an intervie'
+            - p0023: 'Leaving Skardo: a vision: vegetation on the mountains: the Burji La: t'
+            - p0023: 'The “ant-gold” of Herodotus: marmots throwing out particles of gold: o'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0292: after the caption: '[[right]] <i>Drawn by the Author.</i>'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0450: opening in full capitals ('ROBERT BROWNING AND ALFRED DOMETT. Edite'); most chapters open in small capitals
+            - p0451: opening in full capitals ('THE VOYAGE OF THE “DISCOVERY.” By Capt. '); most chapters open in small capitals
+[ look (4)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0218: verse continued from p0217: stanzas before [4, 2] | here [2, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0219: verse continued from p0218: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0438: verse continued from p0437: stanzas before [3] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0442: verse continued from p0441: stanzas before [4] | here [4, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (10)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - goitre: goitre (p0286, p0299); goïtre (p0021)
+            - khalatse: khalatse (p0014, p0017, p0019, p0025, p0080, p0081…); ḳhalatse (p0202)
+            - ladakh: ladakh (p0014, p0017, p0018, p0019, p0025, p0028…); ladâkh (p0199, p0201)
+            - ladakhi: ladakhi (p0021, p0024, p0062, p0073, p0099, p0141…); ladâkhî (p0199, p0439, p0440)
+            - sang: sang (p0052, p0116, p0217); sáng (p0217)
+            - shab: shab (p0217); sháb (p0217)
+            - son: son (p0070, p0172, p0198, p0266, p0282, p0306…); soṅ (p0391)
+            - via: via (p0091, p0130, p0375); viâ (p0187)
+            - yarkand: yarkand (p0090, p0163, p0193, p0261, p0446); yârkand (p0199)
+            - γtsong: γtsong (p0438, p0439); γtsoňg (p0437)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0083: “anytbing” — “anything” is common (3759)
+            - p0198: “srong” — “strong” is common (3895; a letter dropped or transposed?)
+            - p0198: “rdugs” — “drugs” is common (47; a letter dropped or transposed?)
+            - p0339: “ravelled” — “travelled” is common (993; a letter dropped or transposed?)
+            - p0387: “inners” — “dinners” is common (139; a letter dropped or transposed?)
+            - p0392: “begar” — “beggar” is common (166; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0083: “it it” in …and if a thing drops on it it is caked wi…
+            - p0321: “in in” in …pread. A post was driven in in the middle,…
+            - p0369: “in in” in …f basket-work for living in in warm weathe…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (12)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0021: “knucklebones” (the book also has it hyphenated, 1×)
+            - p0044: “overhead” (the book also has it hyphenated, 1×)
+            - p0192: “farmhouses” (the book also has it hyphenated, 3×)
+            - p0236: “fireplace” (the book also has it hyphenated, 1×)
+            - p0255: “uphill” (the book also has it hyphenated, 1×)
+            - p0271: “riverside” (the book also has it hyphenated, 1×)
+            - p0275: “outdoor” (the book also has it hyphenated, 1×)
+            - p0344: “intermarriages” (the book also has it hyphenated, 1×)
+            - p0364: “outspread” (the book also has it hyphenated, 1×)
+            - p0370: “commonplace” (the book also has it hyphenated, 1×)
+            - p0373: “overrun” (the book also has it hyphenated, 1×)
+            - p0431: “farmhouses” (the book also has it hyphenated, 3×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0191: “tribes The” in …for salt with the nomad tribes The salt is carrie…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: summer-ride-western-tibet-duncan v1 — 1 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 5, contents 29, caption-tail 1, openings 2, verse-joins 4, accents 10, rare-forms 6, doubled-words 3, closed-compounds 12, missing-stop 1 — tools@438010656 2026-12-16
