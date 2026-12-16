@@ -4741,6 +4741,97 @@
    "note": "LoC scan, 400 ppi, pp. 3–421 continuous; no illustrations; worn stereotype plates (OCR poor): check letters on the images. Dedication and a note before the title page. Alternatives fromegypttojapan00fiel_0 (Princeton, 13th ed., two duplicated leaves), fromegypttojapan0000fiel (15th ed., 1889).",
    "status": "queued",
    "checked": "2026-12-15"
+  },
+  {
+   "order": 345,
+   "ia": "orientalacquaint00deforich",
+   "slug": "oriental-acquaintance-de-forest",
+   "title": "Oriental Acquaintance; or, Letters from Syria",
+   "author": "J. W. De Forest",
+   "year": 1856,
+   "place": "New York",
+   "publisher": "Dix, Edwards & Co.",
+   "images": 320,
+   "status": "waiting",
+   "checked": "2026-12-16",
+   "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): De Forest's fiction only, not this book. Online Books Page (de forest + oriental): nothing. Wikisource search: only encyclopedia entries that mention it. Faded Page: web search only, nothing. Sentence search (“it would be delightful to retire into a turban”): nothing. Reprints: Kessinger 2008 (print on demand); Reprint Services Corp (Irvine, Calif.), ISBN 0781211549, part of a 17-volume 'Works of John W. De Forest', 285 pp., undated (probably 1990s): a library facsimile-to-order house, not named in selection.md (question for Tom, 2026-12-16). Open Library: no other edition. WorldCat not checked.",
+   "waiting_for": "Tom: does a Reprint Services Corp facsimile (1990s, made to order for libraries) count as print on demand?",
+   "note": "University of California copy (rich8 scanner, 500 ppi), jp2 zip present; page_numbers.json gives pp. 9–285 continuous, with front matter (title, contents) on leaves before p. 9. No plates or maps. Fourteen letters from a young American (the later novelist) living with his missionary brother in Syria about 1850–51: Smyrna and Rhodes, Beirut society, Jerusalem and the Jordan with pilgrims, a summer in Bhamdun on Mount Lebanon, Druse sheikhs, the Cedars, Damascus, Syrian talk and manners, ruins. Running heads change with the letter's subject; contents give long summaries for each letter."
+  },
+  {
+   "order": 346,
+   "ia": "camptrampinafric00tord_0",
+   "slug": "camp-and-tramp-african-wilds-torday",
+   "title": "Camp and Tramp in African Wilds",
+   "author": "E. Torday",
+   "year": 1913,
+   "place": "Philadelphia; London",
+   "publisher": "J. B. Lippincott Company; Seeley, Service & Co.",
+   "images": 392,
+   "status": "queued",
+   "checked": "2026-12-16",
+   "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): Torday only as translator of a novel. Online Books Page: HathiTrust page images only. Wikisource search: nothing. Faded Page: web search only, nothing. Sentence search (“lightning is a cat which lives in the clouds”): nothing. Reprints: Open Library lists only 1913 and Creative Media Partners 2018 and 2022 (print on demand); ISBN 9781017681246 is Legare Street (print on demand). No reprint found by Negro Universities Press, Greenwood, Johnson or Cass. WorldCat not checked.",
+   "note": "Princeton Theological Seminary copy, 350 ppi, jp2 zip present (the other IA copies are Google scans). xvi + 315 pp. Frontispiece and 41 more plates listed (the title page says 45 and a map); page_numbers.json shows 32 unnumbered plate leaves (many with two plates). Nine captions missing from the OCR: confirm at the scan check. The map is not in the list: look at leaves 381–390. Dedication in Hungarian. Torday, a Hungarian ethnographer writing in English, tells of 1900–07 in the Congo: river steamers, Lake Tanganyika, trading posts, the Kwilu, palavers with chiefs, cooks and porters. Chapters IV–V, VIII, XI and XV are ethnographic; XVII–XVIII (pp. 269–312) are Bambala folk tales."
+  },
+  {
+   "order": 347,
+   "ia": "teaplanterslifei00bark",
+   "slug": "tea-planters-life-assam-barker",
+   "title": "A Tea Planter's Life in Assam",
+   "author": "George M. Barker",
+   "year": 1884,
+   "place": "Calcutta; Bombay; London",
+   "publisher": "Thacker, Spink & Co.; Thacker & Co.; W. Thacker & Co.",
+   "images": 302,
+   "status": "queued",
+   "checked": "2026-12-16",
+   "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): nothing. Online Books Page: nothing. Wikisource search: nothing. Faded Page: web search only, nothing. Sentence search (“beastly unhealthy hole; better not go there”): nothing. Reprints: Kessinger 2007, BiblioBazaar 2008, CreateSpace 2013, Palala, General Books, all print on demand. No Indian reprint found. southasiacommons.net has an entry (403; probably page images only, not confirmed). WorldCat not checked.",
+   "note": "Brigham Young University copy, 500 ppi, jp2 zip present. viii + 247 pp., complete to the last page and the publisher's advertisements. 75 small drawings by the author in the text (no list; frontispiece 'A Tea Garden'). Some folios missing in the OCR where cuts fill a page: check at the scan check. A planter's own account of 1880s Assam: the voyage out, Calcutta, the Brahmaputra steamers, the bungalow, servants, insects, tigers and elephants, earthquakes, clearing and manufacture, recruitment of labour, the coolie hospital, isolation. Chapter VII on labour speaks for the planters and is of its time; parts are advice to intending planters."
+  },
+  {
+   "order": 348,
+   "ia": "vignettesfromfin00bayl",
+   "slug": "vignettes-from-finland-clive-bayley",
+   "title": "Vignettes from Finland; or, Twelve Months in Strawberry Land",
+   "author": "A. M. C. Clive-Bayley [Annie Margaret Clive Bayley]",
+   "year": 1895,
+   "place": "London",
+   "publisher": "Sampson Low, Marston and Company",
+   "images": 330,
+   "status": "queued",
+   "checked": "2026-12-16",
+   "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): no match. Online Books Page: none. Wikisource: web search only (API rate-limited): search again before starting. Faded Page: web search only, nothing. Quoted sentences from pp. 1 and 147: nothing. Doria (National Library of Finland): PDF page images only (does not count). Open Library: 1895 editions and Adamant Media 2004 (Elibron, print on demand). WorldCat not checked.",
+   "note": "BYU scan, 400 ppi, jp2 present, 330 images. Pp. 1–301 with index. List of 14 plates; IA's page map is guessed and shows no plate leaves: count the plates at the scan check. No map. Letters from a year in Finland, 1893–94: railway and lake journeys, Saima, Ladoga, Valamo monastery, Helsingfors, peasant life, Russians in Finland. Some Finnish and Swedish words."
+  },
+  {
+   "order": 349,
+   "ia": "samoaumawhereli00chur",
+   "slug": "samoa-uma-churchill",
+   "title": "Samoa ‘Uma, Where Life Is Different",
+   "author": "Llewella Pierce Churchill",
+   "year": 1902,
+   "place": "New York",
+   "publisher": "Forest and Stream Publishing Company",
+   "images": 358,
+   "status": "queued",
+   "checked": "2026-12-16",
+   "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): no match. Online Books Page: none. Wikisource and Gutenberg by web search: only other Samoa books. Quoted sentence from p. 167: nothing. No reprint of any kind found. Faded Page and A Celebration of Women Writers not searched directly. WorldCat not checked. Re-vetted from rejected: 'dates not found' (the death-date rule was dropped, Tom 2026-11-26).",
+   "note": "BYU–Hawaii scan, 500 ppi, jp2 present, 358 images (de luxe copy no. 12). Pp. 13–295, 24 chapters. 25 photographic plates listed (frontispiece portrait and 24); IA's page map shows a plate and blank at each. No map. A residence account by the wife of the American consul at Apia: Samoan family life, kava, the siva, fishing, the palolo, a schooner wreck, beachcombers and missionaries, the copra trade. Samoan words with ‘okina marks throughout; two short Samoan songs with English versions."
+  },
+  {
+   "order": 350,
+   "ia": "canadaonpacificb00hore_1",
+   "slug": "canada-on-the-pacific-horetzky",
+   "title": "Canada on the Pacific: Being an Account of a Journey from Edmonton to the Pacific by the Peace River Valley; and of a Winter Voyage along the Western Coast of the Dominion",
+   "author": "Charles Horetzky",
+   "year": 1874,
+   "place": "Montreal",
+   "publisher": "Dawson Brothers",
+   "images": 274,
+   "status": "queued",
+   "checked": "2026-12-16",
+   "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): no Horetzky. Online Books Page: archive.org page images only. Wikisource search: no transcription. Web search: scans at Canadiana (oocihm.07247), Calgary, Toronto PL, Michigan, UBC (page images, do not count). Quoted sentence from p. 98: nothing. Reprints: Kessinger and another print-on-demand listing only. WorldCat not checked.",
+   "note": "University of Toronto (Fisher) copy, IA 2019, 300 ppi, jp2 present, 274 images. Pp. [1]–244 with two appendices (the Indians of British Columbia; topography and geology). A folding map seems bound after the contents; unreadable OCR on the last leaves: look at both at the scan check. The 1872 survey journey for the Pacific railway: Edmonton by the Peace River, a winter walk with Babine guides to the Skeena, then by steamer along the coast to Vancouver Island and San Francisco. Chapter XII and Appendix II are geology."
   }
  ],
  "rejected": [
@@ -4982,11 +5073,6 @@
   {
    "title": "Perowne, Russian Hosts and English Guests in Central Asia (1898)",
    "why": "author 1863–1954 qualifies, but many photographs by Miss Carey and the Hon. A. Capell, whose dates are not settled: possible later (vetting by subagents, 2026-11-20)",
-   "checked": "2026-11-20"
-  },
-  {
-   "title": "Churchill, Samoa 'Uma (1902)",
-   "why": "Llewella Pierce Churchill's dates not found, probably born after 1856 (vetting by subagents, 2026-11-20)",
    "checked": "2026-11-20"
   },
   {
