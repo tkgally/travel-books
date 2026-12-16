@@ -56,9 +56,18 @@
   {
    "at": "p0015",
    "kind": "contents"
+  },
+  {
+   "at": "p0232",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0247",
+   "kind": "appendix",
+   "toc_title": "Appendix II. The Western Limit of the Fertile Belt and the Rocky Mountains"
   }
  ],
- "summary": "In September 1872 Charles Horetzky, of the Canadian Pacific Railway survey, left Edmonton with the botanist Dr. Macoun to see whether the railway could cross the Rocky Mountains by the valley of the Peace River. They went by Fort Assiniboine, Lesser Slave Lake, Dunvegan, and Fort St. John to the Rocky Mountain Portage; from there Horetzky went on into the winter, on snow-shoes and with hired guides, by Stewart’s Lake and Hazelton to the Naas and Fort Simpson on the coast, and then by steamer to Nanaimo and San Francisco. He writes of the guides, the food, the cold, the Hudson’s Bay posts, and the Indian villages. Later chapters treat the geology of Vancouver Island and the railway routes, with tables of distances and elevations; two appendices describe the Indians of British Columbia and the country at the western edge of the fertile belt. There is a map and a folding section.",
+ "summary": "In September 1872 Charles Horetzky, of the Canadian Pacific Railway survey, left Edmonton with the botanist Dr. Macoun to see whether the railway could cross the Rocky Mountains by the valley of the Peace River. They went by Fort Assiniboine, Lesser Slave Lake, Dunvegan, and Fort St. John to the Rocky Mountain Portage; from there Horetzky went on into the winter, on snow-shoes and with hired guides, by Stewart’s Lake and Hazelton to the Naas and Fort Simpson on the coast, and then by sea to Nanaimo and San Francisco. He writes of the guides, the food, the cold, the Hudson’s Bay posts, and the Indian villages. Later chapters treat the geology of Vancouver Island and the railway routes, with tables of distances and elevations; two appendices describe the Indians of British Columbia and the country at the western edge of the fertile belt. There is a map and a folding section.",
  "ornaments": [
   "p0009-1",
   "p0011-1",
@@ -105,5 +114,19 @@
  "omitted_from_reading": "The half-title and the printed contents (with a summary of each chapter) are in the JSON only.",
  "notes_on_text": [
   "The folding map, bound after the contents, is placed after the first page of Chapter I; it and the folding section in Chapter XIV are shown at the width of the page, where their lettering cannot be read; the scan at the Internet Archive shows them in full."
- ]
+ ],
+ "keep_hyphens": [
+  "p0067"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-16",
+  "pages": 17,
+  "words": 4146,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "canada-on-the-pacific-horetzky v1"
+ }
 }
