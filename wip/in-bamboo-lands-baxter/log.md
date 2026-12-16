@@ -14,10 +14,22 @@ Specials: black-letter running heads; macrons (Tōkyō, Shōgun) and circumflexe
 Scan check: all sheets, every folio, an edge scan of every leaf, the map, 14 leaves at full size (Opus subagent, 2026-12-15): PASS.
 
 ## Decisions
+- Glossary leaves p0385–p0387 read at full size from IA's page endpoint (a second, small request to IA, 2026-12-16; IA's page index is one higher than the leaf here).
+- Plates p0023, p0247, p0375 carry small plate-series numbers (2, 16, 24), not folios: `[[page ?]]`.
+- The temple document on pp. 254–55 is set in the text type: plain paragraphs; its display title a `[[center]] <sc>` line; the quotation is never opened in print: `[[corr |“]]` (assumed unmistakable).
+- Broken letters (a damaged l in coal, slightly, itself, knowledge) typed plainly; wrong letters printed (anounced, mcre, lilics, solenm, sacreds cenes, he, visitt) marked [[corr]]; a missing stop on p. 257 marked.
+- “Six Shöguns” (p. 177) printed with a diaeresis: kept, not unmistakable. 大 on p. 249 typed as printed.
+- Chapter subtitles at the openings print Tokyo, Nikko, Tokaido without macrons (the printed contents has them): typed as printed.
+- Running heads typed as headings by the draft or the verifier (List of Illustrations ×3, Glossary ×2, Mutsuhito and Haruko) removed; p0297 picture moved so that “continu-|ally” joins.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-15 | Opus | 384 | 27.05 | leaves 6–389; none refused |
+| corrections | 2026-12-15/16 | Sonnet | 384 | 13.73 | 50 spots |
+| judge | 2026-12-16 | Opus | 31 | 1.57 | 40 to look at; picture moves, running heads |
+| spot-reads | 2026-12-16 | Opus subagents ×2 | — | — | front matter, glossary, verse, document, preflight and tesseract lists: about 20 fixes |
+| re-transcription check | 2026-12-16 | Opus | 17 | 1.94 | 4,307 words, 0 differences |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
