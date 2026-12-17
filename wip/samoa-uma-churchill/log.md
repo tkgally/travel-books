@@ -15,10 +15,21 @@ Specials: ‘okina as a small raised mark in Samoan words; verse p0023, p0139, p
 Scan check: all sheets, folio strips, plate captions, edges, text_widths (Opus subagent, 2026-12-17): PASS.
 
 ## Decisions
+- Contents: the preface (“Samoa ‘Uma”), the Orator plate with its Samoan verse and translation (bound after the list of illustrations) as a reading page of its own, and the 24 chapters by their printed titles. Chapters 10–18 pages: no sections.
+- The verse on the Orator plate is printed in two columns (Samoan and English) beside the photograph: a two-column table.
+- The ‘okina typed ‘ (U+2018) as printed (a small raised mark); macrons as printed (ā, Taū).
+- p. 153: the running head “The Palolo Anniversary” typed as a heading by the draft; removed; a `[[break]]` before “Since the time …” for the space left at the foot of p. 152.
+- Printer's errors marked: safey, greeeted, too (“Glory be too thee”), is is, begininng, Whereever. “XXII” without a stop as printed.
+- Frontispiece caption: the facsimile signature in two lines. Period 1896–99 from William Churchill's term as Consul-General (the book gives no dates; the summary says so; assumed).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-17 | Opus | 345 | 23.80 | leaves 5-10,13-351; none refused, no 〓 |
+| corrections | 2026-12-17 | Sonnet | 345 | 11.82 | 53 changes (46 markup); 7 spots |
+| judge | 2026-12-17 | Opus | 7 | 0.15 | the contents' chapter lines, a running head |
+| crops, spot-read, rendered look | 2026-12-17 | Opus subagents | — | — | 24 plates + ornament + cover; spot-read 20 fixes (6 misprints marked, contents retyped as printed) |
+| re-transcription check | 2026-12-17 | Opus | 17 | 1.78 | 4,371 words; 0 differences |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

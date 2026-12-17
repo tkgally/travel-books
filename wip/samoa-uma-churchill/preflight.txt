@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -13,10 +12,8 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0090: …ds to a finely-|educated taste … (hyphen removed; check)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0134: …stination. Pro-|visioned only f… (hyphen removed; check)
             - hyphen join at p0172: …ad such a duck-|ing, for the re… (hyphen removed; check)
             - hyphen join at p0264: …offered inform-|ally a small po… (hyphen removed; check)
@@ -40,21 +37,22 @@
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
-            - a: a (p0015, p0017, p0018, p0021, p0022, p0025…); ā (p0066, p0351)
+            - a: a (p0015, p0017, p0018, p0019, p0021, p0022…); ā (p0066, p0351)
             - tau: tau (p0246); taū (p0328, p0329)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0035: “safey” — “safety” is common (985; a letter dropped or transposed?)
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0070: “ili” — “ill” is common (1799)
             - p0115: “retted” — “fretted” is common (44; a letter dropped or transposed?)
             - p0126: “molding” — “moulding” is common (46; a letter dropped or transposed?)
-            - p0309: “begininng” — “beginning” is common (1683; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ay. Most of it is set on Upolu, around Apia and the village of Vaial…
+            - book.json summary: …o the crater island of Apolima, and on foot to the Tuasivi ridge to shoot flying foxes and pigeons with Samoan …
+            - book.json summary: … the siva, handicrafts, canoes, fishing by torchlight and with a weed that stu…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[look (11)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[look (10)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0018: “Pago Pago” in …been made in the case of Pago Pago, which ha…
             - p0032: “Pago Pago” in …to run to Tutuila, where Pago Pago harbor de…
             - p0033: “Pago Pago” in …he land-locked waters of Pago Pago, the Amer…
@@ -64,13 +62,11 @@
             - p0037: “Pago Pago” in …o the coaling station in Pago Pago, Tutuila,…
             - p0037: “Pago Pago” in …s been re-established at Pago Pago and is no…
             - p0123: “Pago Pago” in …s, and came to land near Pago Pago in Tutuil…
-            - p0262: “is is” in …al form. The Society (it is is generally k…
             - p0339: “Pago Pago” in …; ; Oceanic Hotel, Pago Pago…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[ look (3)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0104: “headdress” (the book also has it hyphenated, 2×)
-            - p0196: “breadfruit” (the book also has it hyphenated, 9×)
             - p0215: “topheavy” (the book also has it hyphenated, 1×)
             - p0222: “tradewind” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
@@ -78,4 +74,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: samoa-uma-churchill v1 — 2 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 2, caption-tail 1, accents 2, rare-forms 5, doubled-words 11, closed-compounds 4 — tools@2cd44cdbc 2026-12-17
+preflight PASS: samoa-uma-churchill v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 2, caption-tail 1, accents 2, rare-forms 3, serial-commas 3, doubled-words 10, closed-compounds 3 — tools@1754f0003 2026-12-17
