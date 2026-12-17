@@ -1,0 +1,81 @@
+{
+ "id": "tea-planters-life-assam-barker",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "A Tea Planter’s Life in Assam",
+ "short_title": "A Tea Planter’s Life in Assam",
+ "authors": [
+  {
+   "name": "George M. Barker",
+   "sort": "Barker, George M."
+  }
+ ],
+ "place": "Calcutta",
+ "publisher": "Thacker, Spink & Co.; Bombay: Thacker & Co.; London: W. Thacker & Co.",
+ "year": 1884,
+ "edition_statement": "First edition",
+ "regions": [
+  "India"
+ ],
+ "period": "",
+ "source": {
+  "ia_identifier": "teaplanterslifei00bark",
+  "contributor": "Brigham Young University",
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   52,
+   53,
+   86,
+   87,
+   305
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0015",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0266",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "summary": "",
+ "omitted_from_reading": "The half-title, the printed contents (with a summary of each chapter), and the publisher’s advertisements and catalogue are in the JSON only.",
+ "notes_on_text": [],
+ "keep_hyphens": []
+}
