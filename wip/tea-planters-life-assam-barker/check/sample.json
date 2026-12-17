@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "tea-planters-life-assam-barker",
+ "bookdir": "wip/tea-planters-life-assam-barker",
+ "version": 1,
+ "seed": "tea-planters-life-assam-barker v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 69989,
+ "strata": {
+  "book": {
+   "words": 69989,
+   "pages": 277,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0029",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0039",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0050",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0054",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0077",
+   "words": 252,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0088",
+   "words": 162,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0096",
+   "words": 236,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0102",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0118",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0138",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0166",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0196",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0241",
+   "words": 128,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0270",
+   "words": 488,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0273",
+   "words": 396,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0275",
+   "words": 379,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tea-planters-life-assam-barker",
+   "leaf": "p0286",
+   "words": 369,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
