@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "samoa-uma-churchill",
+ "bookdir": "wip/samoa-uma-churchill",
+ "version": 1,
+ "seed": "samoa-uma-churchill v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 78289,
+ "strata": {
+  "book": {
+   "words": 78289,
+   "pages": 280,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0038",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0097",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0121",
+   "words": 178,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0133",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0148",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0154",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0157",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0192",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0217",
+   "words": 136,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0218",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0219",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0249",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0266",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0297",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0315",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0324",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "samoa-uma-churchill",
+   "leaf": "p0330",
+   "words": 312,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

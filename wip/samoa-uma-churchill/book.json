@@ -1,0 +1,86 @@
+{
+ "id": "samoa-uma-churchill",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Samoa ‘Uma, Where Life Is Different",
+ "short_title": "Samoa ‘Uma",
+ "authors": [
+  {
+   "name": "Llewella Pierce Churchill",
+   "sort": "Churchill, Llewella Pierce"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Forest and Stream Publishing Company",
+ "year": 1902,
+ "edition_statement": "First edition (de luxe copy, no. 12)",
+ "regions": [
+  "Samoa"
+ ],
+ "period": "",
+ "source": {
+  "ia_identifier": "samoaumawhereli00chur",
+  "contributor": "Brigham Young University–Hawaii",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   357
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Limitation notice"
+  },
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "His Pronunciamento the Orator",
+   "reading": true
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "summary": "",
+ "omitted_from_reading": "The limitation notice, the half-title, the printed contents, and the list of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "keep_hyphens": [],
+ "ornaments": [
+  "p0013-1"
+ ]
+}
