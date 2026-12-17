@@ -1,8 +1,0 @@
-judge opus: 7 spots on 3 pages: {'draft': 7}; cost $0.15
-p0020 #1 [draft, sure: high] draft 'XX. T<sc>he</sc' | verified '[[center]] Chapter XX.\n\n[[center]] T<sc>he</sc' | judge reads 'XX. T<sc>he</sc'
-p0020 #2 [draft, sure: high] draft 'XXI. T<sc>he</sc' | verified '[[center]] Chapter XXI.\n\n[[center]] T<sc>he</sc' | judge reads 'XXI. T<sc>he</sc'
-p0020 #3 [draft, sure: high] draft 'XXII. T<sc>he</sc' | verified '[[center]] Chapter XXII.\n\n[[center]] T<sc>he</sc' | judge reads 'XXII. T<sc>he</sc'
-p0020 #4 [draft, sure: high] draft 'XXIII. S<sc>ome</s' | verified '[[center]] Chapter XXIII.\n\n[[center]] S<sc>ome</s' | judge reads 'XXIII. S<sc>ome</s'
-p0020 #5 [draft, sure: high] draft 'XXIV. P<sc>apalan' | verified '[[center]] Chapter XXIV.\n\n[[center]] P<sc>apalan' | judge reads 'XXIV. P<sc>apalan'
-p0191 #1 [draft, sure: medium] draft '# The Palolo Anniversary.\n\nSince' | verified 'Since' | judge reads 'THE PALOLO ANNIVERSARY.\n\nSince'
-p0319 #1 [draft, sure: high] draft 'Whereever' | verified 'Wherever' | judge reads 'Whereever'
