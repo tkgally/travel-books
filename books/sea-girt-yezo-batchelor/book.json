@@ -1,0 +1,93 @@
+{
+ "id": "sea-girt-yezo-batchelor",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Sea-Girt Yezo: Glimpses at Missionary Work in North Japan",
+ "short_title": "Sea-Girt Yezo",
+ "authors": [
+  {
+   "name": "John Batchelor",
+   "sort": "Batchelor, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "Church Missionary Society",
+ "year": 1902,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1877–1902",
+ "source": {
+  "ia_identifier": "seagirtyezoglimp00batc",
+  "contributor": "University of California, Los Angeles",
+  "hidden_leaves": [
+   0,
+   137
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0010",
+   "kind": "contents"
+  },
+  {
+   "at": "p0012",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0013",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "summary": "John Batchelor, a Church Missionary Society clergyman, wrote this short book for young people in 1902, after some twenty-five years in Yezo (Hokkaido). He came from Hong Kong in poor health in the later 1870s, learned Japanese at Hakodate and Ono, lived for months in Chief Penri’s hut at Piratori writing down the Ainu language, and was later in charge of the mission’s Sapporo district. The book describes the island’s climate, insects, winters, plants, birds, and animals; the beginnings of the mission at Hakodate; early Japanese friends and converts; the Hakodate fire of December 1879; and the mission’s preaching tours, schools, and medical work, including a rest house for sick Ainu at Sapporo. Most of it is about the mission and conversions. Batchelor calls Ainu and Japanese beliefs heathen, describes charms and folk remedies as superstition, and expects the Ainu to die out.",
+ "omitted_from_reading": "The printed contents and the list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The bottom of the frontispiece (“Chief Penri and his companions”, printed sideways) is hidden under its tissue guard in the only scan.",
+  "Where body text is printed inside the outline of a picture (pp. 13, 47, 55, 63, 67), it is painted out of the picture and given in the text.",
+  "The photograph printed across pp. 40–41 is shown as one picture, its two halves side by side."
+ ],
+ "keep_hyphens": [],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-17",
+  "pages": 17,
+  "words": 3943,
+  "differences": 6,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "sea-girt-yezo-batchelor v1"
+ },
+ "ornaments": [
+  "p0009-1",
+  "p0047-1",
+  "p0070-1",
+  "p0105-1",
+  "p0126-1"
+ ]
+}
