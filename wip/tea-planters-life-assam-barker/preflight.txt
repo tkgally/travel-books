@@ -1,208 +1,19 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[FAIL (75)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0006-1 (Engraving, printed sideways on the page, of a tea garden: workers among rows of tea bushes, with tall bare trees, a path and a distant tree line under the sky)
-            - missing image file for p0022-1 (Line drawing of a veiled Egyptian woman, head and shoulders)
-            - missing image file for p0022-2 (Line drawing of a bearded man standing barefoot, holding ostrich feathers and a sack)
-            - missing image file for p0024-1 (a turbaned man seated cross-legged on the ground, playing a pipe before a coiled snake)
-            - missing image file for p0025-1 (A young Somali boy sitting in a dugout canoe and paddling, with hills in the background)
-            - missing image file for p0026-1 (a boy holding a rope that leads a saddled camel standing on sandy ground)
-            - missing image file for p0031-1 (Engraving, printed sideways, of a large multi-storey corner hotel building with arched ground-floor windows and a balustraded roof)
-            - missing image file for p0033-1 (Sketch of a native standing barefoot, wrapped in a cloth, with a hand raised to the forehead in greeting)
-            - missing image file for p0035-1 (Engraving of the domed Post Office building in Calcutta, with colonnades, steps and trees in front)
-            - missing image file for p0037-1 (drawing of a many-tiered Burmese pagoda with carved roofs on pillars, with a seated figure on each side)
-            - missing image file for p0039-1 (sketch of a native seen from behind, squatting on the ground with one arm resting on his knee)
-            - missing image file for p0040-1 (A bent, thin man with a water-skin slung over his shoulder, sprinkling water from its nozzle)
-            - missing image file for p0040-2 (A barber in a turban shaving the head of a man seated on the ground with his back turned)
-            - missing image file for p0041-1 (Four bearers standing around a closed box-like palanquin with a long pole running through it)
-            - missing image file for p0043-1 (an Indian woman walking, carrying a bundle of sticks on her head and a baby slung at her side)
-            - missing image file for p0044-1 (a broad flight of steps leading down to the water beneath a large gateway with three arches and pinnacled towers; bathers stand in the water and boats are moored at either side)
-            - missing image file for p0045-1 (engraving of an adjutant bird standing on one leg in grass)
-            - missing image file for p0048-1 (Drawing of a standing Indian manservant in a turban-like cap, buttoned coat and sash, hands folded)
-            - missing image file for p0050-1 (drawing of an Indian woman seated beside a chair, one hand raised to her head)
-            - missing image file for p0051-1 (A native washerman standing beside a table, pressing cloth with a heavy box iron)
-            - missing image file for p0057-1 (a long, flat paddle steamer with two funnels on the river)
-            - missing image file for p0058-1 (a river steamer with a tall funnel, a flat lashed on each side, on the water)
-            - missing image file for p0061-1 (A native trading boat under a single square sail, with a thatched roof over the stern and a steersman standing on the poop at a long steering oar)
-            - missing image file for p0065-1 (Two men in a long narrow dug-out canoe on a river, one standing with a pole at the stern, the other crouching at the bow, reeds on the far bank)
-            - missing image file for p0067-1 (a small boat overturned beneath a collapsing river bank overgrown with tall reeds, two men swimming in the water)
-            - missing image file for p0070-1 (engraving of an alligator lying on a sandbank at the water's edge, with a turtle near it)
-            - missing image file for p0073-1 (a rough bamboo and thatch shelter on a river bank, with a figure standing beside it at the water's edge)
-            - missing image file for p0075-1 (a steep rocky island with a small temple on its summit rising from the river, a boat on the water to the left)
-            - missing image file for p0076-1 (a bearded man in a turban sitting cross-legged on a low platform, with small pots and weights before him)
-            - missing image file for p0080-1 (drawing of an old woman standing waist-deep in a river, fishing with a stick, with palm trees, a domed building and a house on the far bank)
-            - missing image file for p0081-1 (sketch of a river with a boat, a bank of tall reeds on the left, and smoke from the burning jungle filling the sky)
-            - missing image file for p0088-1 (A covered landing flat moored at a river bank lined with tall grass and trees, a small boat on the water and a steamer in the distance)
-            - missing image file for p0093-1 (drawing of the head and shoulders of an Assamese man with close-cropped hair and rings in his ear)
-            - missing image file for p0096-1 (a turbaned native squatting on the ground, wrapped in a cloth, smoking a hubble-bubble pipe)
-            - missing image file for p0098-1 (a native man in a wide flat hat and loincloth, holding a staff, his legs grossly swollen)
-            - missing image file for p0098-2 (a native man standing with a staff, his abdomen greatly distended)
-            - missing image file for p0099-1 (a Naga woman standing barefoot, carrying a large basket on her back supported by a band round her forehead)
-            - missing image file for p0103-1 (A woman seated on the raised verandah of a thatched bungalow on posts, another figure standing in the doorway, and four native women squatting on the ground before her holding out offerings)
-            - missing image file for p0106-1 (A bullock cart drawn by two yoked oxen, with a driver seated on the shaft in front of a load of boxes)
-            - missing image file for p0110-1 (pen drawing, printed sideways, of a man in a sun helmet driving a horse and two-wheeled cart towards a collapsed wooden bridge)
-            - missing image file for p0111-1 (A native boat being poled across flooded country, with trees and bushes standing out of the water)
-            - missing image file for p0113-1 (pen drawing of a long, low thatched bungalow with a lattice-screened verandah on posts, a tree behind it and plants by the end of the verandah; printed sideways on the page)
-            - missing image file for p0116-1 (A man in a hat seated on a wooden chair at a table, reading and waving a whisk over his head; a butterfly net and a hat hang on the wall behind him)
-            - missing image file for p0117-1 (drawing of a standing Indian man in a long white coat and dhoti, holding a paper)
-            - missing image file for p0119-1 (A man asleep in a long reclining camp chair, legs up, beside a small table with a glass, a bottle and a hat)
-            - missing image file for p0122-1 (A turbaned sweeper stooping forward and sweeping the ground with a short broom)
-            - missing image file for p0123-1 (A native groom in a turban holding a saddled horse by the bridle)
-            - missing image file for p0124-1 (A man seen from behind, walking, with a bamboo pole over his shoulder from which bunches of chickens hang head downwards at both ends)
-            - missing image file for p0126-1 (a thatched hut raised on stilts beside a river, with steps up to it, a palm tree, reeds in the water, and another hut and a figure in the distance)
-            - missing image file for p0132-1 (a seated Indian servant pulling a punkah cord, with his hands raised to his face)
-            - missing image file for p0145-1 (A planter in a broad-brimmed hat, shirt and high boots, standing with a stick beside a felled log)
-            - missing image file for p0147-1 (a newly cleared stretch of land with felled logs and tree stumps in the foreground, a dead tree on the right and forest behind)
-            - missing image file for p0148-1 (a coolie in a loincloth and head-cloth, standing on broken ground and working with a long-handled hoe)
-            - missing image file for p0150-1 (a woman standing and carrying a basket on her head)
-            - missing image file for p0152-1 (a road running between rows of thatched huts, with a few figures walking on it and a line of ducks in the foreground)
-            - missing image file for p0154-1 (drawing of a woman in a head-cloth plucking tea leaves from the bushes, with a basket beside her)
-            - missing image file for p0157-1 (Workers in a shed weighing baskets of tea leaf on large hanging scales, with women carrying baskets on their heads and a man raking leaf on the floor)
-            - missing image file for p0158-1 (Interior of a withering house with an open-raftered roof, racks of withering frames on either side and two men standing among them)
-            - missing image file for p0159-1 (Interior of a tall timber tea-house with a pitched roof, a loft and ladder, and rows of round baskets on the floor with workers among them)
-            - missing image file for p0163-1 (A man turning the handle of a large cylindrical bamboo sieve mounted on trestles, with another man at the far end)
-            - missing image file for p0167-1 (a European in a sun helmet pointing with a cane while native coolies pack tea into chests, one man carrying a tray of tea leaves on his head)
-            - missing image file for p0168-1 (a humped bull with long curved horns and a dark head, standing on open ground beside a bush)
-            - missing image file for p0178-1 (two coolies carrying a load of rice slung in a net from a bamboo pole across their shoulders)
-            - missing image file for p0183-1 (two coolies seated on the deck of a river steamer under an awning, one shrouded in a cloth, the other smoking a hookah, with a small naked child standing between them)
-            - missing image file for p0185-1 (back views of two heads, one shaved bald, the other with a mass of matted hair hanging down the back)
-            - missing image file for p0193-1 (a coolie standing and beating a barrel-shaped drum slung at his waist)
-            - missing image file for p0195-1 (carved figure of the many-armed goddess Doorga standing on a lion, slaying a demon)
-            - missing image file for p0198-1 (A native crouching on one knee in long grass, holding a gun, looking out over bushes towards water)
-            - missing image file for p0214-1 (a hen with chicks beside a fowl whose feathers stand up reversed)
-            - missing image file for p0225-1 (a turbaned mahout seated on the head of an elephant, seen from behind)
-            - missing image file for p0227-1 (an elephant carrying two riders and baggage climbs a steep river bank under a railway bridge, while a man holding an umbrella tumbles off its back)
-            - missing image file for p0241-1 (A tank with wooden landing-stages, a man drawing water with a pot and another seated on the bank, a fence and trees behind)
-            - missing image file for p0242-1 (a coolie walking with a pole across his shoulder, a round water-pot hanging by cords from each end)
-            - missing image file for p0243-1 (Interior of a long thatched hospital shed with rows of low plank beds with patients lying on them; a European in a hat bends over a patient, a native attendant beside him, and figures stand in the doorway at the far end)
-            - missing image file for p0244-1 (a sick coolie sitting huddled on the ground, wrapped from head to foot in a blanket)
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT text: texts differ from character 158: …Lim.;London:W.THACKER&CO.1884.ATeaGarden.Preface.THEgreatdif… / …Lim.;London:W.THACKER&CO.1884.[Illustration:Engraving,printe…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[FAIL (75)] links: every link inside the book's web pages and EPUB has a target
-            - web 01.html: missing image 'images/p0006-1.jpg'
-            - web 05.html: missing image 'images/p0057-1.jpg'
-            - web 05.html: missing image 'images/p0058-1.jpg'
-            - web 05.html: missing image 'images/p0061-1.jpg'
-            - web 05.html: missing image 'images/p0065-1.jpg'
-            - web 05.html: missing image 'images/p0067-1.jpg'
-            - web 05.html: missing image 'images/p0070-1.jpg'
-            - web 05.html: missing image 'images/p0073-1.jpg'
-            - web 05.html: missing image 'images/p0075-1.jpg'
-            - web 05.html: missing image 'images/p0076-1.jpg'
-            - web 05.html: missing image 'images/p0080-1.jpg'
-            - web 05.html: missing image 'images/p0081-1.jpg'
-            - web 03.html: missing image 'images/p0022-1.jpg'
-            - web 03.html: missing image 'images/p0022-2.jpg'
-            - web 03.html: missing image 'images/p0024-1.jpg'
-            - web 03.html: missing image 'images/p0025-1.jpg'
-            - web 03.html: missing image 'images/p0026-1.jpg'
-            - web 08.html: missing image 'images/p0145-1.jpg'
-            - web 08.html: missing image 'images/p0147-1.jpg'
-            - web 08.html: missing image 'images/p0148-1.jpg'
-            - web 08.html: missing image 'images/p0150-1.jpg'
-            - web 08.html: missing image 'images/p0152-1.jpg'
-            - web 08.html: missing image 'images/p0154-1.jpg'
-            - web 08.html: missing image 'images/p0157-1.jpg'
-            - web 08.html: missing image 'images/p0158-1.jpg'
-            - web 08.html: missing image 'images/p0159-1.jpg'
-            - web 08.html: missing image 'images/p0163-1.jpg'
-            - web 08.html: missing image 'images/p0167-1.jpg'
-            - web 08.html: missing image 'images/p0168-1.jpg'
-            - web 09.html: missing image 'images/p0178-1.jpg'
-            - web 09.html: missing image 'images/p0183-1.jpg'
-            - web 09.html: missing image 'images/p0185-1.jpg'
-            - web 09.html: missing image 'images/p0193-1.jpg'
-            - web 09.html: missing image 'images/p0195-1.jpg'
-            - web 09.html: missing image 'images/p0198-1.jpg'
-            - web 04.html: missing image 'images/p0031-1.jpg'
-            - web 04.html: missing image 'images/p0033-1.jpg'
-            - web 04.html: missing image 'images/p0035-1.jpg'
-            - web 04.html: missing image 'images/p0037-1.jpg'
-            - web 04.html: missing image 'images/p0039-1.jpg'
-            - web 04.html: missing image 'images/p0040-1.jpg'
-            - web 04.html: missing image 'images/p0040-2.jpg'
-            - web 04.html: missing image 'images/p0041-1.jpg'
-            - web 04.html: missing image 'images/p0043-1.jpg'
-            - web 04.html: missing image 'images/p0044-1.jpg'
-            - web 04.html: missing image 'images/p0045-1.jpg'
-            - web 04.html: missing image 'images/p0048-1.jpg'
-            - web 04.html: missing image 'images/p0050-1.jpg'
-            - web 04.html: missing image 'images/p0051-1.jpg'
-            - web 07.html: missing image 'images/p0113-1.jpg'
-            - web 07.html: missing image 'images/p0116-1.jpg'
-            - web 07.html: missing image 'images/p0117-1.jpg'
-            - web 07.html: missing image 'images/p0119-1.jpg'
-            - web 07.html: missing image 'images/p0122-1.jpg'
-            - web 07.html: missing image 'images/p0123-1.jpg'
-            - web 07.html: missing image 'images/p0124-1.jpg'
-            - web 07.html: missing image 'images/p0126-1.jpg'
-            - web 07.html: missing image 'images/p0132-1.jpg'
-            - web 11.html: missing image 'images/p0241-1.jpg'
-            - web 11.html: missing image 'images/p0242-1.jpg'
-            - web 11.html: missing image 'images/p0243-1.jpg'
-            - web 11.html: missing image 'images/p0244-1.jpg'
-            - web 10.html: missing image 'images/p0214-1.jpg'
-            - web 10.html: missing image 'images/p0225-1.jpg'
-            - web 10.html: missing image 'images/p0227-1.jpg'
-            - web 06.html: missing image 'images/p0088-1.jpg'
-            - web 06.html: missing image 'images/p0093-1.jpg'
-            - web 06.html: missing image 'images/p0096-1.jpg'
-            - web 06.html: missing image 'images/p0098-1.jpg'
-            - web 06.html: missing image 'images/p0098-2.jpg'
-            - web 06.html: missing image 'images/p0099-1.jpg'
-            - web 06.html: missing image 'images/p0103-1.jpg'
-            - web 06.html: missing image 'images/p0106-1.jpg'
-            - web 06.html: missing image 'images/p0110-1.jpg'
-            - web 06.html: missing image 'images/p0111-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/01.xhtml(17,208): Referenced resource "OEBPS/images/p0006-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/03.xhtml(14,109): Referenced resource "OEBPS/images/p0022-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/03.xhtml(15,134): Referenced resource "OEBPS/images/p0022-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/03.xhtml(16,136): Referenced resource "OEBPS/images/p0024-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/03.xhtml(18,137): Referenced resource "OEBPS/images/p0025-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/03.xhtml(19,122): Referenced resource "OEBPS/images/p0026-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(12,263): Referenced resource "OEBPS/images/p0031-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(15,154): Referenced resource "OEBPS/images/p0033-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(16,148): Referenced resource "OEBPS/images/p0035-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(19,153): Referenced resource "OEBPS/images/p0037-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(21,143): Referenced resource "OEBPS/images/p0039-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(23,142): Referenced resource "OEBPS/images/p0040-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(24,138): Referenced resource "OEBPS/images/p0040-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(26,142): Referenced resource "OEBPS/images/p0041-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(30,143): Referenced resource "OEBPS/images/p0043-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(33,226): Referenced resource "OEBPS/images/p0044-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(36,108): Referenced resource "OEBPS/images/p0045-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(41,148): Referenced resource "OEBPS/images/p0048-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(43,127): Referenced resource "OEBPS/images/p0050-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/04.xhtml(45,130): Referenced resource "OEBPS/images/p0051-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(12,107): Referenced resource "OEBPS/images/p0057-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(14,126): Referenced resource "OEBPS/images/p0058-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(18,195): Referenced resource "OEBPS/images/p0061-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(23,193): Referenced resource "OEBPS/images/p0065-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(25,162): Referenced resource "OEBPS/images/p0067-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(27,138): Referenced resource "OEBPS/images/p0070-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(32,153): Referenced resource "OEBPS/images/p0073-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(36,159): Referenced resource "OEBPS/images/p0075-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(38,154): Referenced resource "OEBPS/images/p0076-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-kwv7cn9g/books/tea-planters-life-assam-barker/tea-planters-life-assam-barker.epub/OEBPS/text/05.xhtml(46,189): Referenced resource "OEBPS/images/p0080-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0058: …ins and dining-|saloon, the aft… (hyphen removed; check)
-            - hyphen join at p0099: …ing, or hubble-|bubble sucking,… (hyphen removed; check) — the book prints “hubble-bubble” elsewhere: keep_hyphens?
-            - hyphen join at p0161: …hinery for tea-|making, the use… (hyphen removed; check) — the book prints “tea-making” elsewhere: keep_hyphens?
-            - hyphen join at p0218: …ment of tender-|hearted sympath… (hyphen removed; check) — the book prints “tender-hearted” elsewhere: keep_hyphens?
-            - hyphen join at p0224: … in the curled-|up end of the t… (hyphen removed; check)
-            - hyphen join at p0231: … flavour. Pine-|apples combine … (hyphen removed; check)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - (and 10 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [ look (1)] folios: printed page numbers that break the sequence
@@ -216,27 +27,22 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0268: opening in small capitals ('H<sc>istory</sc>, B<sc>iography</sc>, P<'); most chapters open in full capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0005, p0006, p0009, p0011, p0012, p0013…); à (p0108)
-[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0145: “thc” in …in size and shape, from thc broad grey-green leaf of…
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0281: “Th” in …ughout the World. By Dr. Th. Christlieb. Translated…
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0011: “wiil” — “will” is common (22981)
-            - p0090: “commnnication” — “communication” is common (742)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0132: “topis” — “topics” is common (85; a letter dropped or transposed?)
-            - p0145: “thc” — “the” is common (1296121)
-            - p0163: “wihch” — “which” is common (114450; a letter dropped or transposed?)
-            - p0189: “conounded” — “confounded” is common (87; a letter dropped or transposed?)
-            - p0199: “faternity” — “fraternity” is common (64; a letter dropped or transposed?)
-            - p0249: “harships” — “hardships” is common (221; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
-            - book.json omitted_from_reading: …ith a summary of each chapter), and the publisher’s advertisements and catalogue are in the…
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …the Assamese and their customs, bungalow life and servants, the openin…
+            - book.json summary: … “coolies” and their contracts, insects and wild animals, health…
+            - book.json summary: …acts, insects and wild animals, health and disease, and the tea…
+            - book.json omitted_from_reading: …lf-title, the printed contents, and the publisher’s advertisements and catalogue are in the…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -251,4 +57,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: tea-planters-life-assam-barker v1 — 184 to fix, 0 waived; to look at: hyphen-joins 7, folios 1, accents 1, misprints 2, rare-forms 8, serial-commas 1, closed-compounds 2 — tools@f11593bac 2026-12-17
+preflight PASS: tea-planters-life-assam-barker v1 — 0 to fix, 0 waived; to look at: hyphen-joins 1, folios 1, openings 1, accents 1, misprints 1, rare-forms 1, serial-commas 4, closed-compounds 2 — tools@f9fa35d0b 2026-12-17
