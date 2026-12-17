@@ -1,0 +1,101 @@
+{
+ "id": "samoa-uma-churchill",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Samoa ‘Uma, Where Life Is Different",
+ "short_title": "Samoa ‘Uma",
+ "authors": [
+  {
+   "name": "Llewella Pierce Churchill",
+   "sort": "Churchill, Llewella Pierce"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Forest and Stream Publishing Company",
+ "year": 1902,
+ "edition_statement": "First edition (de luxe copy, no. 12)",
+ "regions": [
+  "Samoa"
+ ],
+ "period": "1896–99",
+ "source": {
+  "ia_identifier": "samoaumawhereli00chur",
+  "contributor": "Brigham Young University–Hawaii",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   357
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Limitation notice"
+  },
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "His Pronunciamento the Orator",
+   "reading": true
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "summary": "Llewella Pierce Churchill, wife of the American Consul-General, kept house at the Consulate at Apia in the late 1890s, when Germany, Great Britain, and the United States governed Samoa together; the book gives no dates for her stay. Most of it is set on Upolu, around Apia and the village of Vaiala. She goes by open rowboat past Manono to the crater island of Apolima, and on foot to the Tuasivi ridge to shoot flying foxes and pigeons with Samoan companions. Chapters describe the Samoan family and household, ceremonies, kava, the siva, handicrafts, canoes, fishing by torchlight and with a weed that stuns fish, the palolo, insects in the house, the wreck of a schooner, beachcombers’ marriages, missionaries, the copra trade, a horse race, and the sliding rock of Papase‘ea. She calls the Samoans “savages” and writes of them in the superior tone usual in her time.",
+ "omitted_from_reading": "The limitation notice, the half-title, the printed contents, and the list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The frontispiece’s caption is the author’s facsimile signature. The plates printed sideways are shown upright."
+ ],
+ "keep_hyphens": [
+  "p0090"
+ ],
+ "ornaments": [
+  "p0013-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-17",
+  "pages": 17,
+  "words": 4371,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "samoa-uma-churchill v1"
+ }
+}

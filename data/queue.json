@@ -4824,11 +4824,13 @@
    "place": "New York",
    "publisher": "Forest and Stream Publishing Company",
    "images": 358,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-16",
    "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): no match. Online Books Page: none. Wikisource and Gutenberg by web search: only other Samoa books. Quoted sentence from p. 167: nothing. No reprint of any kind found. Faded Page and A Celebration of Women Writers not searched directly. WorldCat not checked. Re-vetted from rejected: 'dates not found' (the death-date rule was dropped, Tom 2026-11-26).",
    "note": "BYU–Hawaii scan, 500 ppi, jp2 present, 358 images (de luxe copy no. 12). Pp. 13–295, 24 chapters. 25 photographic plates listed (frontispiece portrait and 24); IA's page map shows a plate and blank at each. No map. A residence account by the wife of the American consul at Apia: Samoan family life, kava, the siva, fishing, the palolo, a schooner wreck, beachcombers and missionaries, the copra trade. Samoan words with ‘okina marks throughout; two short Samoan songs with English versions.",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "order": 350,

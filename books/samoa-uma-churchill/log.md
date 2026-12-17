@@ -4,7 +4,7 @@ IA: samoaumawhereli00chur (Brigham Young University–Hawaii; 358 leaves; de lux
 Eligibility: queued 2026-12-16 (Opus subagent); re-checked 2026-12-17: no free reading text (surfresearch.com.au reproduces only pp. 97, 103–111); no reprint found.
 
 ## Status
-Stage reached: scan check PASS; Opus draft running (leaves 5-10,13-351).    Next step: normalize, Sonnet corrections, review, judge (`$S/bin/stage23.sh samoa-uma-churchill $S/samoa`, a script of this session: the commands of workflow §3).
+Published v1 2026-12-17.
 
 ## Page map
 p0000 colour card (hidden) · p0001 cover · p0002–03 endpapers (inscriptions) · p0004 IA bookplate (not drafted) · p0005 limitation notice (no. 12) · p0006 blank · p0007 half-title · p0008–09 blank · p0010 frontispiece portrait (facsimile signature) · p0011–12 tissue shots (hidden) · p0013 title · p0014 copyright · p0015 dedication · p0016 blank · p0017–18 preface (“Samoa ‘Uma”, signed Ll. P. C.) · p0019–20 contents · p0021–22 list of illustrations (24 with the frontispiece) · p0023 plate (the Orator, with a Samoan verse) · p0024 blank · p0025 Chapter I (p. 13) … p0351 (p. 295, last page, a farewell song) · p0352–55 blanks · p0356 back cover · p0357 colour card (hidden). No index, no advertisements.
@@ -15,13 +15,26 @@ Specials: ‘okina as a small raised mark in Samoan words; verse p0023, p0139, p
 Scan check: all sheets, folio strips, plate captions, edges, text_widths (Opus subagent, 2026-12-17): PASS.
 
 ## Decisions
+- Contents: the preface (“Samoa ‘Uma”), the Orator plate with its Samoan verse and translation (bound after the list of illustrations) as a reading page of its own, and the 24 chapters by their printed titles. Chapters 10–18 pages: no sections.
+- The verse on the Orator plate is printed in two columns (Samoan and English) beside the photograph: a two-column table.
+- The ‘okina typed ‘ (U+2018) as printed (a small raised mark); macrons as printed (ā, Taū).
+- p. 153: the running head “The Palolo Anniversary” typed as a heading by the draft; removed; a `[[break]]` before “Since the time …” for the space left at the foot of p. 152.
+- Printer's errors marked: safey, greeeted, too (“Glory be too thee”), is is, begininng, Whereever. “XXII” without a stop as printed.
+- Frontispiece caption: the facsimile signature in two lines. Period 1896–99 from William Churchill's term as Consul-General (the book gives no dates; the summary says so; assumed).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-17 | Opus | 345 | 23.80 | leaves 5-10,13-351; none refused, no 〓 |
+| corrections | 2026-12-17 | Sonnet | 345 | 11.82 | 53 changes (46 markup); 7 spots |
+| judge | 2026-12-17 | Opus | 7 | 0.15 | the contents' chapter lines, a running head |
+| crops, spot-read, rendered look | 2026-12-17 | Opus subagents | — | — | 24 plates + ornament + cover; spot-read 20 fixes (6 misprints marked, contents retyped as printed) |
+| re-transcription check | 2026-12-17 | Opus | 17 | 1.78 | 4,371 words; 0 differences |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-17 | preflight PASS, 0 waived — tools@1754f0003 | re-transcription 0 errors / 17 pages / 4,371 words (0 differences) | first publication |
 
 ## Known issues
+- The race card (Chapter XXI) is justified inside a narrow quotation at phone width: wide gaps between words.

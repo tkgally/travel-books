@@ -24,7 +24,6 @@ Scan check: all folios; map and section opened and whole; edges; text_widths.py 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-16 | preflight PASS, 0 waived — tools@65aad8a6a | re-transcription 0 errors / 17 pages / 4,146 words (2 differences, the re-reader's) | first publication |
 | draft | 2026-12-16 | Opus | 260 | 17.87 | leaves 7–266; none refused |
 | corrections | 2026-12-16 | Sonnet | 260 | 8.91 | 2 spots (both ornaments) |
 | judge | 2026-12-16 | Opus | 2 | 0.08 | |
@@ -34,6 +33,7 @@ Scan check: all folios; map and section opened and whole; edges; text_widths.py 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-16 | preflight PASS, 0 waived — tools@65aad8a6a | re-transcription 0 errors / 17 pages / 4,146 words (2 differences, the re-reader's) | first publication |
 
 ## Known issues
 - The two lines under the first route table (p. 208) render one flush, one indented.
