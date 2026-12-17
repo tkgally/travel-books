@@ -1,0 +1,328 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <sc>xix. uji</sc>, <pref>322</pref>",
+   "replace": "[[center]] XIX.\n\n[[center]] <sc>Uji</sc>, <pref>322</pref>",
+   "draft": "[[center]] <sc>xix. uji</sc>, <pr",
+   "verified": "[[center]] XIX.\n\n[[center]] <sc>Uji</sc>, <pr",
+   "context": "[[page viii]] ⏎  ⏎ [[center]] <sc>xix. uji</sc>, <pref>322</pref> ⏎  ⏎ [[center]] <sc>xx. koyasan</sc>, <pref>328</pref> ⏎  ⏎ [[cente"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[center]] <sc>xx. koyasan</sc>, <pref>328</pref>",
+   "replace": "[[center]] XX.\n\n[[center]] <sc>Koyasan</sc>, <pref>328</pref>",
+   "draft": "[[center]] <sc>xx. koyasan</sc>,",
+   "verified": "[[center]] XX.\n\n[[center]] <sc>Koyasan</sc>,",
+   "context": "[[center]] XIX. ⏎  ⏎ [[center]] <sc>Uji</sc>, <pref>322</pref> ⏎  ⏎ [[center]] <sc>xx. koyasan</sc>, <pref>328</pref> ⏎  ⏎ [[center]] <sc>xxi. yoshino</sc>, <pref>350</pref> ⏎  ⏎ [[cent"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "[[center]] <sc>xxi. yoshino</sc>, <pref>350</pref>",
+   "replace": "[[center]] XXI.\n\n[[center]] <sc>Yoshino</sc>, <pref>350</pref>",
+   "draft": "[[center]] <sc>xxi. yoshino</sc>,",
+   "verified": "[[center]] XXI.\n\n[[center]] <sc>Yoshino</sc>,",
+   "context": "enter]] XX. ⏎  ⏎ [[center]] <sc>Koyasan</sc>, <pref>328</pref> ⏎  ⏎ [[center]] <sc>xxi. yoshino</sc>, <pref>350</pref> ⏎  ⏎ [[center]] <sc>xxii. buddhism</sc>, <pref>363</pref> ⏎  ⏎ [[ce"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "[[center]] <sc>xxii. buddhism</sc>, <pref>363</pref>",
+   "replace": "[[center]] XXII.\n\n[[center]] <sc>Buddhism</sc>, <pref>363</pref>",
+   "draft": "[[center]] <sc>xxii. buddhism</sc>",
+   "verified": "[[center]] XXII.\n\n[[center]] <sc>Buddhism</sc>",
+   "context": "nter]] XXI. ⏎  ⏎ [[center]] <sc>Yoshino</sc>, <pref>350</pref> ⏎  ⏎ [[center]] <sc>xxii. buddhism</sc>, <pref>363</pref> ⏎  ⏎ [[center]] <sc>appendix</sc>, <pref>375</pref> ⏎  ⏎ [[center]]"
+  }
+ ],
+ "p0011": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the governor of yokohama walking—private visit,</sc>",
+   "replace": "THE GOVERNOR OF YOKOHAMA WALKING—PRIVATE VISIT,",
+   "draft": "<sc>the governor of yokohama walking—private visit,</sc>",
+   "verified": "THE GOVERNOR OF YOKOHAMA WALKING—PRIVATE VISIT,",
+   "context": "[[page ?]] ⏎  ⏎ # Illustrations. ⏎  ⏎ <sc>the governor of yokohama walking—private visit,</sc> <pref>9</pref> ⏎  ⏎ <sc>the governor of yokohama on an official"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>the governor of yokohama on an official visit,</sc>",
+   "replace": "THE GOVERNOR OF YOKOHAMA ON AN OFFICIAL VISIT,",
+   "draft": "<sc>the governor of yokohama on an official visit,</sc>",
+   "verified": "THE GOVERNOR OF YOKOHAMA ON AN OFFICIAL VISIT,",
+   "context": "GOVERNOR OF YOKOHAMA WALKING—PRIVATE VISIT, <pref>9</pref> ⏎  ⏎ <sc>the governor of yokohama on an official visit,</sc> <pref>11</pref> ⏎  ⏎ <sc>stopping at a village,</sc> <pref>24</"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>stopping at a village,</sc>",
+   "replace": "STOPPING AT A VILLAGE,",
+   "draft": "<sc>stopping at a village,</sc>",
+   "verified": "STOPPING AT A VILLAGE,",
+   "context": "GOVERNOR OF YOKOHAMA ON AN OFFICIAL VISIT, <pref>11</pref> ⏎  ⏎ <sc>stopping at a village,</sc> <pref>24</pref> ⏎  ⏎ <sc>using the highroad,</sc> <pref>26</pre"
+  },
+  {
+   "n": 4,
+   "kind": "words",
+   "find": "<sc>using the highroad,</sc>",
+   "replace": "USING THE HIGHROAD,",
+   "draft": "<sc>using the highroad,</sc>",
+   "verified": "USING THE HIGHROAD,",
+   "context": "T, <pref>11</pref> ⏎  ⏎ STOPPING AT A VILLAGE, <pref>24</pref> ⏎  ⏎ <sc>using the highroad,</sc> <pref>26</pref> ⏎  ⏎ <sc>sokokura village hot springs,</sc> <pr"
+  },
+  {
+   "n": 5,
+   "kind": "words",
+   "find": "<sc>sokokura village hot springs,</sc>",
+   "replace": "SOKOKURA VILLAGE HOT SPRINGS,",
+   "draft": "<sc>sokokura village hot springs,</sc>",
+   "verified": "SOKOKURA VILLAGE HOT SPRINGS,",
+   "context": "LAGE, <pref>24</pref> ⏎  ⏎ USING THE HIGHROAD, <pref>26</pref> ⏎  ⏎ <sc>sokokura village hot springs,</sc> <pref>32</pref> ⏎  ⏎ <sc>theatre,</sc> <pref>51</pref> ⏎  ⏎ <sc>ske"
+  },
+  {
+   "n": 6,
+   "kind": "words",
+   "find": "<sc>theatre,</sc>",
+   "replace": "THEATRE,",
+   "draft": "<sc>theatre,</sc>",
+   "verified": "THEATRE,",
+   "context": "f>26</pref> ⏎  ⏎ SOKOKURA VILLAGE HOT SPRINGS, <pref>32</pref> ⏎  ⏎ <sc>theatre,</sc> <pref>51</pref> ⏎  ⏎ <sc>sketches in the theatre,</sc> <pref>52"
+  },
+  {
+   "n": 7,
+   "kind": "words",
+   "find": "<sc>sketches in the theatre,</sc>",
+   "replace": "SKETCHES IN THE THEATRE,",
+   "draft": "<sc>sketches in the theatre,</sc>",
+   "verified": "SKETCHES IN THE THEATRE,",
+   "context": "AGE HOT SPRINGS, <pref>32</pref> ⏎  ⏎ THEATRE, <pref>51</pref> ⏎  ⏎ <sc>sketches in the theatre,</sc> <pref>52</pref> ⏎  ⏎ <sc>sunrise on fusi, eighth station,</sc> "
+  },
+  {
+   "n": 8,
+   "kind": "words",
+   "find": "<sc>sunrise on fusi, eighth station,</sc>",
+   "replace": "SUNRISE ON FUSI, EIGHTH STATION,",
+   "draft": "<sc>sunrise on fusi, eighth station,</sc>",
+   "verified": "SUNRISE ON FUSI, EIGHTH STATION,",
+   "context": " <pref>51</pref> ⏎  ⏎ SKETCHES IN THE THEATRE, <pref>52</pref> ⏎  ⏎ <sc>sunrise on fusi, eighth station,</sc> <pref>58</pref> ⏎  ⏎ <sc>summit of fusiyama,</sc> <pref>60</pre"
+  },
+  {
+   "n": 9,
+   "kind": "words",
+   "find": "<sc>summit of fusiyama,</sc>",
+   "replace": "SUMMIT OF FUSIYAMA,",
+   "draft": "<sc>summit of fusiyama,</sc>",
+   "verified": "SUMMIT OF FUSIYAMA,",
+   "context": "2</pref> ⏎  ⏎ SUNRISE ON FUSI, EIGHTH STATION, <pref>58</pref> ⏎  ⏎ <sc>summit of fusiyama,</sc> <pref>60</pref> ⏎  ⏎ <sc>hashiri dai miojin,</sc> <pref>80</pre"
+  },
+  {
+   "n": 10,
+   "kind": "words",
+   "find": "<sc>hashiri dai miojin,</sc>",
+   "replace": "HASHIRI DAI MIOJIN,",
+   "draft": "<sc>hashiri dai miojin,</sc>",
+   "verified": "HASHIRI DAI MIOJIN,",
+   "context": "TION, <pref>58</pref> ⏎  ⏎ SUMMIT OF FUSIYAMA, <pref>60</pref> ⏎  ⏎ <sc>hashiri dai miojin,</sc> <pref>80</pref> ⏎  ⏎ <sc>disused prisons at nikko,</sc> <pref>8"
+  },
+  {
+   "n": 11,
+   "kind": "words",
+   "find": "<sc>disused prisons at nikko,</sc>",
+   "replace": "DISUSED PRISONS AT NIKKO,",
+   "draft": "<sc>disused prisons at nikko,</sc>",
+   "verified": "DISUSED PRISONS AT NIKKO,",
+   "context": "YAMA, <pref>60</pref> ⏎  ⏎ HASHIRI DAI MIOJIN, <pref>80</pref> ⏎  ⏎ <sc>disused prisons at nikko,</sc> <pref>89</pref> ⏎  ⏎ <sc>hanya,</sc> <pref>98</pref> ⏎  ⏎ <sc>kengo"
+  },
+  {
+   "n": 12,
+   "kind": "words",
+   "find": "<sc>hanya,</sc>",
+   "replace": "HANYA,",
+   "draft": "<sc>hanya,</sc>",
+   "verified": "HANYA,",
+   "context": "<pref>80</pref> ⏎  ⏎ DISUSED PRISONS AT NIKKO, <pref>89</pref> ⏎  ⏎ <sc>hanya,</sc> <pref>98</pref> ⏎  ⏎ <sc>kengon fall,</sc> <pref>100</pref> ⏎  ⏎ <s"
+  },
+  {
+   "n": 13,
+   "kind": "words",
+   "find": "<sc>kengon fall,</sc>",
+   "replace": "KENGON FALL,",
+   "draft": "<sc>kengon fall,</sc>",
+   "verified": "KENGON FALL,",
+   "context": " PRISONS AT NIKKO, <pref>89</pref> ⏎  ⏎ HANYA, <pref>98</pref> ⏎  ⏎ <sc>kengon fall,</sc> <pref>100</pref> ⏎  ⏎ <sc>morning at lake chiusenji,</sc> <pref"
+  },
+  {
+   "n": 14,
+   "kind": "words",
+   "find": "<sc>morning at lake chiusenji,</sc>",
+   "replace": "MORNING AT LAKE CHIUSENJI,",
+   "draft": "<sc>morning at lake chiusenji,</sc>",
+   "verified": "MORNING AT LAKE CHIUSENJI,",
+   "context": "ef> ⏎  ⏎ HANYA, <pref>98</pref> ⏎  ⏎ KENGON FALL, <pref>100</pref> ⏎  ⏎ <sc>morning at lake chiusenji,</sc> <pref>102</pref> ⏎  ⏎ <sc>sunrise on the river,</sc> <pref>124<"
+  },
+  {
+   "n": 15,
+   "kind": "words",
+   "find": "<sc>sunrise on the river,</sc>",
+   "replace": "SUNRISE ON THE RIVER,",
+   "draft": "<sc>sunrise on the river,</sc>",
+   "verified": "SUNRISE ON THE RIVER,",
+   "context": "ef>100</pref> ⏎  ⏎ MORNING AT LAKE CHIUSENJI, <pref>102</pref> ⏎  ⏎ <sc>sunrise on the river,</sc> <pref>124</pref> ⏎  ⏎ <sc>rocks at choshi,</sc> <pref>128</pref"
+  },
+  {
+   "n": 16,
+   "kind": "words",
+   "find": "<sc>rocks at choshi,</sc>",
+   "replace": "ROCKS AT CHOSHI,",
+   "draft": "<sc>rocks at choshi,</sc>",
+   "verified": "ROCKS AT CHOSHI,",
+   "context": ", <pref>102</pref> ⏎  ⏎ SUNRISE ON THE RIVER, <pref>124</pref> ⏎  ⏎ <sc>rocks at choshi,</sc> <pref>128</pref> ⏎  ⏎ <sc>william adams’s tomb,</sc> <pref>134<"
+  },
+  {
+   "n": 17,
+   "kind": "words",
+   "find": "<sc>william adams’s tomb,</sc>",
+   "replace": "WILLIAM ADAMS’S TOMB,",
+   "draft": "<sc>william adams’s tomb,</sc>",
+   "verified": "WILLIAM ADAMS’S TOMB,",
+   "context": "RIVER, <pref>124</pref> ⏎  ⏎ ROCKS AT CHOSHI, <pref>128</pref> ⏎  ⏎ <sc>william adams’s tomb,</sc> <pref>134</pref> ⏎  ⏎ <sc>ikao,</sc> <pref>206</pref> ⏎ "
+  },
+  {
+   "n": 18,
+   "kind": "words",
+   "find": "<sc>ikao,</sc>",
+   "replace": "IKAO,",
+   "draft": "<sc>ikao,</sc>",
+   "verified": "IKAO,",
+   "context": ", <pref>128</pref> ⏎  ⏎ WILLIAM ADAMS’S TOMB, <pref>134</pref> ⏎  ⏎ <sc>ikao,</sc> <pref>206</pref> ⏎ "
+  }
+ ],
+ "p0070": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "rays of the sun. We all watched",
+   "replace": "rays of the\n\n[[image: Stone-walled hut on the mountainside with a flag on a pole and figures kneeling on the platform in front]]\n[[caption]] Fig. 8.—<i>Sunrise on Fusi, eighth station.</i>\n\n[[cont]]sun. We all watched",
+   "draft": "rays of the sun. We all ",
+   "verified": "rays of the\n\n[[image: Stone-walled hut on the mountainside with a flag on a pole and figures kneeling on the platform in front]]\n[[caption]] Fig. 8.—<i>Sunrise on Fusi, eighth station.</i>\n\n[[cont]]sun. We all ",
+   "context": "r knees on the little platform in front, to watch the first rays of the sun. We all watched, and on the first glint of the rays, all the pilgrims prost"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "luminary, remaining so prostrate for about three minutes. They then all rose and began the ascent, to which their good spirits, the brightness of the day, and the tinkling of the bells cheered them on.\n\n[[image: Stone-walled hut on the mountainside with a flag on a pole and figures kneeling on the platform in front]]\n[[caption]] Fig. 8.—<i>Sunrise on Fusi, eighth station.</i>",
+   "replace": "luminary, remaining so prostrate for about three minutes. They then all rose and began the ascent, to which their good spirits, the brightness of the day, and the tinkling of the bells cheered them on.",
+   "draft": "red them on.\n\n[[image: Stone-walled hut on the mountainside with a flag on a pole and figures kneeling on the platform in front]]\n[[caption]] Fig. 8.—<i>Sunrise on Fusi, eighth station.</i>",
+   "verified": "red them on.",
+   "context": "rostrated themselves with great reverence before the rising luminary, remaining so prostrate for about three minutes. They then all rose and began the ascent, to which their good spirits, the brightness of the day, and the tinkling of the bells cheered them on. ⏎  ⏎ [[image: Stone-walled hut on the mountainside with a flag on a pole and figures kneeling on the platform in front]] ⏎ [[caption]] Fig. 8.—<i>Sunrise on Fusi, eighth station.</i> ⏎  ⏎ Having made a better breakfast, I took a look at the heigh"
+  }
+ ],
+ "p0072": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "loose lava and sand, taking",
+   "replace": "loose lava\n\n[[image: Sketch of the summit of Fusiyama, with lines of huts along the path at the crater rim]]\n[[caption]] Fig. 9.—<i>Summit of Fusiyama.</i>\n\n[[cont]] and sand, taking",
+   "draft": "loose lava and sand, t",
+   "verified": "loose lava\n\n[[image: Sketch of the summit of Fusiyama, with lines of huts along the path at the crater rim]]\n[[caption]] Fig. 9.—<i>Summit of Fusiyama.</i>\n\n[[cont]] and sand, t",
+   "context": "y rapidly, taking an independent straight route through the loose lava and sand, taking us about an hour and a half to reach the “sand-brushing-awa"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "goes up the mountain,\n\n[[image: Sketch of the summit of Fusiyama, with lines of huts along the path at the crater rim]]\n[[caption]] Fig. 9.—<i>Summit of Fusiyama.</i>",
+   "replace": "goes up the mountain,",
+   "draft": "he mountain,\n\n[[image: Sketch of the summit of Fusiyama, with lines of huts along the path at the crater rim]]\n[[caption]] Fig. 9.—<i>Summit of Fusiyama.</i>",
+   "verified": "he mountain,",
+   "context": "saying at Yumoto of the mountain Shirane, “He is a fool who goes up the mountain, ⏎  ⏎ [[image: Sketch of the summit of Fusiyama, with lines of huts along the path at the crater rim]] ⏎ [[caption]] Fig. 9.—<i>Summit of Fusiyama.</i> ⏎ "
+  }
+ ],
+ "p0090": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Tokungawa",
+   "replace": "Tokugawa",
+   "draft": "Tokungawa",
+   "verified": "Tokugawa",
+   "context": "anctity long before the bones of the first and third of the Tokungawa family were laid there. Indeed it was probably the acknowle"
+  }
+ ],
+ "p0114": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "shooting nor fishing, nor killing anything, is allowed within the lands belonging to the abbeys of Nikko and Chiusenji. The lake is about six miles in length and two in width (with no grandeur or ruggedness about it as first seen). The lake and plain have been known for centuries to all Japan as Chiusenji, but",
+   "replace": "shooting nor",
+   "draft": "shooting nor fishing, nor killing anything, is allowed within the lands belonging to the abbeys of Nikko and Chiusenji. The lake is about six miles in length and two in width (with no grandeur or ruggedness about it as first seen). The lake and plain have been known for centuries to all Japan as Chiusenji, but",
+   "verified": "shooting nor",
+   "context": "tering the village we passed a board notifying that neither shooting nor fishing, nor killing anything, is allowed within the lands belonging to the abbeys of Nikko and Chiusenji. The lake is about six miles in length and two in width (with no grandeur or ruggedness about it as first seen). The lake and plain have been known for centuries to all Japan as Chiusenji, but ⏎  ⏎ [[image: Two line drawings: above, mountains rising behind"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[caption]] Fig. 14.—<i>Morning at Lake Chiusenji.</i>",
+   "replace": "[[caption]] Fig. 14.—<i>Morning at Lake Chiusenji.</i>\n\n[[cont]]fishing, nor killing anything, is allowed within the lands belonging to the abbeys of Nikko and Chiusenji. The lake is about six miles in length and two in width (with no grandeur or ruggedness about it as first seen). The lake and plain have been known for centuries to all Japan as Chiusenji, but",
+   "draft": "iusenji.</i>",
+   "verified": "iusenji.</i>\n\n[[cont]]fishing, nor killing anything, is allowed within the lands belonging to the abbeys of Nikko and Chiusenji. The lake is about six miles in length and two in width (with no grandeur or ruggedness about it as first seen). The lake and plain have been known for centuries to all Japan as Chiusenji, but",
+   "context": " crouching on a wooden jetty at the water's edge, washing]] ⏎ [[caption]] Fig. 14.—<i>Morning at Lake Chiusenji.</i> ⏎ "
+  }
+ ],
+ "p0146": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": " he but the means, to his much-loved Gillingham. From his tomb a good view is now got of the bay of Yokoska, with the excellent docks and factories of the Government, from which it is now turning out ironclads.",
+   "replace": "",
+   "draft": " he but the means, to his much-loved Gillingham. From his tomb a good view is now got of the bay of Yokoska, with the excellent docks and factories of the Government, from which it is now turning out ironclads.",
+   "verified": "",
+   "context": "he path which he knew so well, and which would lead him, had he but the means, to his much-loved Gillingham. From his tomb a good view is now got of the bay of Yokoska, with the excellent docks and factories of the Government, from which it is now turning out ironclads. ⏎  ⏎ [[image: Drawing of a raised stone tomb platform with step"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<i>William Adams’s tomb.</i>\n\nAdams",
+   "replace": "<i>William Adams’s tomb.</i>\n\n[[cont]]he but the means, to his much-loved Gillingham. From his tomb a good view is now got of the bay of Yokoska, with the excellent docks and factories of the Government, from which it is now turning out ironclads.\n\nAdams",
+   "draft": " tomb.</i>\n\nAdams",
+   "verified": " tomb.</i>\n\n[[cont]]he but the means, to his much-loved Gillingham. From his tomb a good view is now got of the bay of Yokoska, with the excellent docks and factories of the Government, from which it is now turning out ironclads.\n\nAdams",
+   "context": "numents on top, hills and sea behind]] ⏎ [[caption]] Fig. 17.—<i>William Adams’s tomb.</i> ⏎  ⏎ Adams had a place of residence in Yedo, in the street known as An"
+  }
+ ],
+ "p0186": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "all the Batterens back",
+   "replace": "all the Battereng back",
+   "draft": "the Batterens back",
+   "verified": "the Battereng back",
+   "context": " have peace, and to be free from agitation, and I will send all the Batterens back to their own country.” ⏎  ⏎ The two officers, Massuda yay mon n"
+  }
+ ],
+ "p0302": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "temple of Hooganji",
+   "replace": "temple of Hoonganji",
+   "draft": "emple of Hooganji",
+   "verified": "emple of Hoonganji",
+   "context": "ample grounds the fine lofty and wide-extending roof of the temple of Hooganji, which may almost be called the perfection of wooden archit"
+  }
+ ],
+ "p0407": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# Index.",
+   "replace": "# Index",
+   "draft": "# Index.",
+   "verified": "# Index",
+   "context": "[[page ?]] ⏎  ⏎ # Index. ⏎  ⏎ Adams, Will, <pref>83</pref>, <pref>85</pref>, <pref>133</"
+  }
+ ]
+}
