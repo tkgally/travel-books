@@ -1,0 +1,103 @@
+{
+ "id": "gleanings-from-japan-dickson",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Gleanings from Japan",
+ "short_title": "Gleanings from Japan",
+ "authors": [
+  {
+   "name": "W. G. Dickson [Walter G. Dickson]",
+   "sort": "Dickson, W. G."
+  }
+ ],
+ "place": "Edinburgh and London",
+ "publisher": "William Blackwood and Sons",
+ "year": 1889,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1883–84",
+ "source": {
+  "ia_identifier": "gleaningsfromjap00dickiala",
+  "contributor": "University of California, Los Angeles"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0013",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0387",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0407",
+   "kind": "index"
+  }
+ ],
+ "summary": "W. G. Dickson, author of an earlier history of Japan, had lived in Yokohama in the early 1860s and went back in 1883–84; this book records that visit. With a Japanese friend he went to the hot springs at Miyanoshta, climbed Fusiyama, and visited Nikko, Chiusenji, Choshi, Atami, Ikao, and Kofu, then followed the Nakasendo to Assamayama. Further west he saw Kobe, Osaka, Miajima, Nagasaki, Kioto, Lake Biwa, Narra, Uji, Koyasan, and Yoshino. He went by rail, steamer, jinriksha, waggonette, and pony, and much of the way on foot, and often compares what he found with the 1860s. Some chapters are not travel: a Japanese account of the Roman Catholic missions, a story from Japanese history, and a report by Buddhist abbots; he writes harshly of the Jesuits. An appendix of notes on Liukiu is compiled from other sources. There are twenty-seven drawings.",
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, and the index are in the JSON only.",
+ "notes_on_text": [
+  "A column of carved characters printed inside a sentence on p. 381 (“such as … ; but to what language these belong is unknown”) is shown as a picture where it stands, and the rest of the sentence follows it as a new paragraph.",
+  "Two drawings have text printed inside their outline (part of a paragraph beside Fig. 1 on p. 9, and the caption of Fig. 22 on p. 242); in the pictures that text is painted out, and it is given in the text."
+ ],
+ "keep_hyphens": [
+  "p0054",
+  "p0187"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0004",
+   "why": "The Internet Archive’s “Digitized by” card, not a leaf of the book."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-17",
+  "pages": 17,
+  "words": 5063,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "gleanings-from-japan-dickson v1"
+ }
+}
