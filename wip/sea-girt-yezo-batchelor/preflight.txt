@@ -1,0 +1,270 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (78)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - book.json divisions entry matches no division start: at p0005 n 1
+            - missing image file for p0006-1 (Photograph, printed sideways on the page, of a group of Ainu men and women in patterned robes standing in front of a thatched hut with a wooden doorway)
+            - missing image file for p0007-1 (ornamental initials S and Y decorated with flowers, and small daisy ornaments)
+            - missing image file for p0009-1 (decorative headpiece of honeysuckle and leaves around a heart framing a portrait of a young woman in a bonnet)
+            - missing image file for p0013-1 (Photograph of a rushing, foaming mountain stream among rocks)
+            - missing image file for p0015-1 (A herd of deer, several stags with large antlers, standing on a rocky, bushy knoll with mountains behind)
+            - missing image file for p0016-1 (specimen of Japanese and Chinese characters written vertically with a brush)
+            - missing image file for p0017-1 (Photograph portrait of a man with a long beard, in a dark coat with a watch chain)
+            - missing image file for p0018-1 (Map of the Hokkaido, or Yezo, with a scale of English miles)
+            - missing image file for p0019-1 (Steam rising from boiling sulphur springs among rocks and pine trees, with hills behind)
+            - missing image file for p0021-1 (Photograph of a group of Ainu boys with hoes and spades working a sloping field, with trees, a thatched hut and a valley beyond)
+            - missing image file for p0022-1 (Photograph, printed sideways on the page, of a forest pathway beside a steep, tree-covered slope; two small figures stand on the path and fallen trunks lie in the foreground)
+            - missing image file for p0023-1 (photograph of a bearded Ainu man kneeling in long grass, drawing a long bow with an arrow)
+            - missing image file for p0024-1 (Oval photograph of an elderly bearded Ainu man in a dark robe, seated cross-legged on a mat)
+            - missing image file for p0025-1 (A Japanese labourer in a straw rain-cape and sandals, carrying a hoe over his shoulder with a hat and radishes hanging from it, and a wooden bucket in his hand)
+            - missing image file for p0026-1 (Photograph of a bearded Ainu man in a patterned robe standing in a dug-out canoe on a river, pushing with a long pole; another canoe and thick bushes behind him)
+            - missing image file for p0027-1 (An Ainu man in a patterned robe and straw hat carrying two bundles of firewood on a pole across his shoulders)
+            - missing image file for p0028-1 (Photograph of the harbour at Hakodate: boats moored in the foreground, the town along the shore, and a wooded hill rising behind it)
+            - missing image file for p0030-1 (Photograph of two Ainu boys standing with white goats in a field, a thatched hut on the right and a wooden house among trees behind)
+            - missing image file for p0031-1 (Photograph of a two-storey wooden mission house with a lower building beside it, and a group of Japanese women, children and foreigners standing in front of a fence)
+            - missing image file for p0032-1 (an oval photograph of a small white wooden church with a cross on the gable, a group of people at its door, a fence and a field in front and hills behind)
+            - missing image file for p0034-1 (Street in Hakodate with shops and banners, the tall white steeple of the new church rising against the hill behind)
+            - missing image file for p0035-1 (Photograph of a large group of Japanese men and women, with some Europeans, seated and standing outside a weather-boarded building with glazed windows, trees behind, grass in front; printed sideways on the page)
+            - missing image file for p0037-1 (two mosquitoes)
+            - missing image file for p0040-1 (A country road between fences and low bushes, with water and wooded ground beyond and mountains in the background)
+            - missing image file for p0042-1 (Photograph of Japanese travellers on a forest road: two riders on ponies, a pack-horse laden with boxes led by a boy in a wide straw hat, and a man in a long robe leading a horse)
+            - missing image file for p0043-1 (Painting of a bearded missionary in a wide, bowl-shaped hat and a cape, standing beside his bicycle on a path in front of a fence and trees)
+            - missing image file for p0045-1 (Engraving, printed sideways: a village street with a woman in a wide hat and straw rain-cape leading a pack-horse loaded with bundles, a boy carrying a pole, a child with a paper umbrella, children by a basket, and a dog)
+            - missing image file for p0046-1 (A large Ainu hut with a tiered thatched roof and reed walls, a figure standing by the doorway, hills and bare trees behind)
+            - missing image file for p0047-1 (silhouette of a rat)
+            - missing image file for p0049-1 (Japanese children in winter clothes throwing snowballs on either side of a large snowman with a face)
+            - missing image file for p0049-2 (Photograph of a Japanese boy in a patterned kimono pushing a large snowball)
+            - missing image file for p0051-1 (Photograph of houses and fences buried in deep snow, with a path cut through the drifts)
+            - missing image file for p0052-1 (photograph of Hakodate in winter, the town by the bay seen across snow, with a hill on the right)
+            - missing image file for p0053-1 (Snow-covered houses among pine trees at the foot of a steep wooded mountain)
+            - missing image file for p0055-1 (Photograph of two Japanese women in striped kimonos in a matted room, one bowing low to the floor and the other kneeling opposite, with cushions, a tray and a teapot on the floor in front)
+            - missing image file for p0056-1 (photograph of two Japanese country-women in head-cloths, one carrying a large basket of brushwood on her back, the other holding a bundle of sticks)
+            - missing image file for p0059-1 (Japanese street in a snowstorm: rickshaws with hooded passengers, figures under paper umbrellas, and in the foreground a girl in a kimono bent against the wind holding an umbrella)
+            - missing image file for p0062-1 (Photograph of a wooden church with a gabled front, hung with Japanese lanterns, banners and a large lettered cloth, with men in Japanese and Western dress standing before it)
+            - missing image file for p0063-1 (Photograph of a bearded Japanese man in a dark coat standing beside a chair, with a woman in kimono seated holding a small child)
+            - missing image file for p0065-1 (a drawing of a maidenhair fern, signed with a monogram)
+            - missing image file for p0067-1 (Japanese paper lanterns hanging from a frame hung with mistletoe, with a small bird perched on a branch)
+            - missing image file for p0069-1 (silhouette of a mouse lying on its side, holding a stalk)
+            - missing image file for p0069-2 (silhouette of a mouse standing upright on its hind legs, seen from behind)
+            - missing image file for p0071-1 (photograph of a small Ainu boy standing barefoot in a striped robe with a sash)
+            - missing image file for p0072-1 (Photograph of Japanese carpenters at work shaping timbers in a yard, with onlookers seated and standing in front of a building)
+            - missing image file for p0073-1 (photograph of two Japanese girls standing before a wall of boulders, each carrying a baby on her back)
+            - missing image file for p0074-1 (Photograph of an Ainu family in a garden before pine trees: a young woman standing with a baby in her arms, and a bearded man seated beside her)
+            - missing image file for p0075-1 (photograph of a Japanese woman kneeling and a small boy writing at a low desk, with a woman standing beside them)
+            - missing image file for p0079-1 (Photograph of two Buddhist priests in robes, one standing with a rosary, the other kneeling and reading a book)
+            - missing image file for p0080-1 (Picture of Amida, a robed figure standing on a lotus, with a halo and rays behind)
+            - missing image file for p0082-1 (Hakodate seen across the harbour, with houses along the shore under steep peaked hills, and sailing junks and boats in the foreground)
+            - missing image file for p0083-1 (Photograph of a Japanese clergyman standing beside his seated wife in kimono and his young son, in a studio)
+            - missing image file for p0086-1 (Photograph of an elderly Japanese man with a long white beard, seated, wearing a dark kimono and haori)
+            - missing image file for p0088-1 (Photograph, printed sideways, of a Buddhist temple altar with a carved and ornamented shrine, and a shaven-headed priest kneeling before it)
+            - missing image file for p0091-1 (photograph of a shaven-headed Buddhist priest kneeling on a cushion with hands joined in prayer before a small draped table bearing a bell, a lacquered box and a large inscribed wooden case)
+            - missing image file for p0093-1 (Seated stone statue of a shaven-headed figure with a haloed staff, on a lotus pedestal, beside wooden posts inscribed with Chinese characters, before a temple)
+            - missing image file for p0096-1 (A hanging Japanese paper lantern with a tassel)
+            - missing image file for p0097-1 (photograph of a young Japanese woman standing in snow, wrapped in a hood and heavy winter kimono, holding a closed umbrella, with snow-covered shrubs behind her)
+            - missing image file for p0100-1 (photograph of a small white weatherboarded church with a tall spire, behind a white picket fence)
+            - missing image file for p0103-1 (photograph of a large group of Ainu men, women and children seated and standing in front of a thatched building)
+            - missing image file for p0104-1 (Photograph, printed sideways, of the inside of an Ainu hut: a figure sits hunched by the hearth among mats, poles, vessels and household goods)
+            - missing image file for p0105-1 (ornamental tailpiece)
+            - missing image file for p0106-1 (circular photograph of two small Ainu children standing in front of a reed fence)
+            - missing image file for p0111-1 (four children seated on a fallen tree trunk spanning a gully, with wooded hills and a peak behind)
+            - missing image file for p0112-1 (Photograph of a young Ainu woman in a dark kimono, kneeling on a mat with her hands folded in her lap)
+            - missing image file for p0113-1 (Interior of a Japanese house: a mother holding a baby and a child kneel on the mats, a man bends over them, an old bearded man stands holding a cup, and a woman enters carrying a tray; a hanging scroll with Japanese writing is on the wall)
+            - missing image file for p0115-1 (photograph of a bearded European clergyman in a dark suit standing among four bearded Ainu men in robes, beside a reed-thatched wall)
+            - missing image file for p0116-1 (Photograph of a doctor seated at a table with a Japanese patient in a dispensary, shelves of bottles behind)
+            - missing image file for p0117-1 (photograph of a young Ainu man on crutches, holding a cap, standing before a reed fence)
+            - missing image file for p0118-1 (Photograph of a large thatched hut with a group of Ainu men, women and children standing on a path beside a garden)
+            - missing image file for p0119-1 (Photograph of a bearded Ainu man in an embroidered robe, holding a bowl with a moustache-lifter, a whittled willow-shaving wand standing before him)
+            - missing image file for p0121-1 (photograph of two carved wooden Japanese statues, a grimacing figure with one hand behind his head on the left and a larger seated figure holding a sword upright on the right)
+            - missing image file for p0122-1 (photograph of an old Ainu man with long hair and a long white beard, wearing a striped and embroidered robe)
+            - missing image file for p0125-1 (Photograph of three stone idols on stone bases with small stones heaped before them, set against a rock face)
+            - missing image file for p0126-1 (Harvest scene: a horse-drawn wagon piled high with sheaves, men loading it, trees and stooks in a field)
+            - missing image file for p0127-1 (Photograph of a smiling Japanese woman in kimono carrying a baby on her back)
+            - missing image file for p0131-1 (two small masks used as charms, one with a plump white face, the other with a black scowling face)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 12: …SEAGIRTYEZO.GlimpsesatMissionaryWorkinNort… / …SEAGIRTYEZO.[Illustration:ornamentalinitia…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (77)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0111-1.jpg'
+            - web 12.html: missing image 'images/p0112-1.jpg'
+            - web 12.html: missing image 'images/p0113-1.jpg'
+            - web 12.html: missing image 'images/p0115-1.jpg'
+            - web 12.html: missing image 'images/p0116-1.jpg'
+            - web 12.html: missing image 'images/p0117-1.jpg'
+            - web 12.html: missing image 'images/p0118-1.jpg'
+            - web 12.html: missing image 'images/p0119-1.jpg'
+            - web 01.html: missing image 'images/p0007-1.jpg'
+            - web 01.html: missing image 'images/p0006-1.jpg'
+            - web 01.html: missing image 'images/p0009-1.jpg'
+            - web 05.html: missing image 'images/p0028-1.jpg'
+            - web 05.html: missing image 'images/p0030-1.jpg'
+            - web 05.html: missing image 'images/p0031-1.jpg'
+            - web 05.html: missing image 'images/p0032-1.jpg'
+            - web 05.html: missing image 'images/p0034-1.jpg'
+            - web 05.html: missing image 'images/p0035-1.jpg'
+            - web 05.html: missing image 'images/p0037-1.jpg'
+            - web 08.html: missing image 'images/p0067-1.jpg'
+            - web 08.html: missing image 'images/p0069-1.jpg'
+            - web 08.html: missing image 'images/p0069-2.jpg'
+            - web 09.html: missing image 'images/p0071-1.jpg'
+            - web 09.html: missing image 'images/p0072-1.jpg'
+            - web 09.html: missing image 'images/p0073-1.jpg'
+            - web 09.html: missing image 'images/p0074-1.jpg'
+            - web 09.html: missing image 'images/p0075-1.jpg'
+            - web 09.html: missing image 'images/p0079-1.jpg'
+            - web 09.html: missing image 'images/p0080-1.jpg'
+            - web 09.html: missing image 'images/p0082-1.jpg'
+            - web 04.html: missing image 'images/p0013-1.jpg'
+            - web 04.html: missing image 'images/p0015-1.jpg'
+            - web 04.html: missing image 'images/p0016-1.jpg'
+            - web 04.html: missing image 'images/p0017-1.jpg'
+            - web 04.html: missing image 'images/p0018-1.jpg'
+            - web 04.html: missing image 'images/p0019-1.jpg'
+            - web 04.html: missing image 'images/p0021-1.jpg'
+            - web 04.html: missing image 'images/p0022-1.jpg'
+            - web 04.html: missing image 'images/p0023-1.jpg'
+            - web 04.html: missing image 'images/p0024-1.jpg'
+            - web 04.html: missing image 'images/p0025-1.jpg'
+            - web 04.html: missing image 'images/p0026-1.jpg'
+            - web 04.html: missing image 'images/p0027-1.jpg'
+            - web 07.html: missing image 'images/p0049-2.jpg'
+            - web 07.html: missing image 'images/p0051-1.jpg'
+            - web 07.html: missing image 'images/p0052-1.jpg'
+            - web 07.html: missing image 'images/p0053-1.jpg'
+            - web 07.html: missing image 'images/p0055-1.jpg'
+            - web 07.html: missing image 'images/p0056-1.jpg'
+            - web 07.html: missing image 'images/p0059-1.jpg'
+            - web 07.html: missing image 'images/p0062-1.jpg'
+            - web 07.html: missing image 'images/p0063-1.jpg'
+            - web 07.html: missing image 'images/p0065-1.jpg'
+            - web 11.html: missing image 'images/p0097-1.jpg'
+            - web 11.html: missing image 'images/p0100-1.jpg'
+            - web 11.html: missing image 'images/p0103-1.jpg'
+            - web 11.html: missing image 'images/p0104-1.jpg'
+            - web 11.html: missing image 'images/p0105-1.jpg'
+            - web 11.html: missing image 'images/p0106-1.jpg'
+            - web 14.html: missing image 'images/p0127-1.jpg'
+            - web 14.html: missing image 'images/p0131-1.jpg'
+            - web 10.html: missing image 'images/p0083-1.jpg'
+            - web 10.html: missing image 'images/p0086-1.jpg'
+            - web 10.html: missing image 'images/p0088-1.jpg'
+            - web 10.html: missing image 'images/p0091-1.jpg'
+            - web 10.html: missing image 'images/p0093-1.jpg'
+            - web 10.html: missing image 'images/p0096-1.jpg'
+            - web 13.html: missing image 'images/p0121-1.jpg'
+            - web 13.html: missing image 'images/p0122-1.jpg'
+            - web 13.html: missing image 'images/p0125-1.jpg'
+            - web 13.html: missing image 'images/p0126-1.jpg'
+            - web 06.html: missing image 'images/p0040-1.jpg'
+            - web 06.html: missing image 'images/p0042-1.jpg'
+            - web 06.html: missing image 'images/p0043-1.jpg'
+            - web 06.html: missing image 'images/p0045-1.jpg'
+            - web 06.html: missing image 'images/p0046-1.jpg'
+            - web 06.html: missing image 'images/p0047-1.jpg'
+            - web 06.html: missing image 'images/p0049-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/01.xhtml(9,127): Referenced resource "OEBPS/images/p0007-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/01.xhtml(19,201): Referenced resource "OEBPS/images/p0006-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/01.xhtml(21,159): Referenced resource "OEBPS/images/p0009-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(9,110): Referenced resource "OEBPS/images/p0013-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(16,154): Referenced resource "OEBPS/images/p0015-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(18,125): Referenced resource "OEBPS/images/p0016-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(22,131): Referenced resource "OEBPS/images/p0017-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(23,109): Referenced resource "OEBPS/images/p0018-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(26,137): Referenced resource "OEBPS/images/p0019-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(30,177): Referenced resource "OEBPS/images/p0021-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(32,306): Referenced resource "OEBPS/images/p0022-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(33,139): Referenced resource "OEBPS/images/p0023-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(34,141): Referenced resource "OEBPS/images/p0024-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(35,209): Referenced resource "OEBPS/images/p0025-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(37,210): Referenced resource "OEBPS/images/p0026-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/04.xhtml(38,159): Referenced resource "OEBPS/images/p0027-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(11,181): Referenced resource "OEBPS/images/p0028-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(14,181): Referenced resource "OEBPS/images/p0030-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(15,214): Referenced resource "OEBPS/images/p0031-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(17,203): Referenced resource "OEBPS/images/p0032-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(21,164): Referenced resource "OEBPS/images/p0034-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(24,343): Referenced resource "OEBPS/images/p0035-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/05.xhtml(28,64): Referenced resource "OEBPS/images/p0037-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(13,163): Referenced resource "OEBPS/images/p0040-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(18,228): Referenced resource "OEBPS/images/p0042-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(19,272): Referenced resource "OEBPS/images/p0043-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(20,270): Referenced resource "OEBPS/images/p0045-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(23,172): Referenced resource "OEBPS/images/p0046-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(25,69): Referenced resource "OEBPS/images/p0047-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-cfioexpu/books/sea-girt-yezo-batchelor/sea-girt-yezo-batchelor.epub/OEBPS/text/06.xhtml(29,150): Referenced resource "OEBPS/images/p0049-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - (and 3 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (5)] contents: entries of the printed contents with no matching heading
+            - p0010: 'Prefatory remarks—Meaning of the words Yezo and Hokkaido—Bishop Fyson—'
+            - p0010: 'Salubrity of Yezo climate—Names of the Yezo missionaries—Divisions of '
+            - p0010: 'Flies—Mosquitoes and ague—Mosquitoes killing bears—Mosquitoes in churc'
+            - p0010: 'Cold—A frozen river—Charcoal fires—Personal incidents—Beauties of wint'
+            - p0010: 'Yezo a beautiful place—Yezo plants—A garden—Birds of Yezo—Fishes—Anima'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[look (10)] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+            - p0009: picture p0009-1 above '# Preface.'
+            - p0027: picture p0027-1 above '# Chapter II.'
+            - p0037: picture p0037-1 above '# Chapter III.'
+            - p0049: picture p0049-1 above '# Chapter IV.'
+            - p0065: picture p0065-1 above '# Chapter V.'
+            - p0082: picture p0082-1 above '# Chapter VII.'
+            - p0096: picture p0096-1 above '# Chapter VIII.'
+            - p0106: picture p0106-1 above '# Chapter IX.'
+            - p0119: picture p0119-1 above '# Chapter X.'
+            - p0126: picture p0126-1 above '# Chapter XI.'
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0126: opening in plain type (no small or full capitals) ('“First the blade, then the ear, after th'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[ look (1)] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+            - p0011: '# Contents.' at the page top, also a heading on p0010: a running head?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[       ok] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[look (15)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0026: “talents He” in …if man will not use the talents He has given him…
+            - p0031: “why He” in …n this land, and that is why He sent us here.…
+            - p0031: “were His” in …t us here. Our illnesses were His messages directing…
+            - p0031: “because He” in …our present work. It was because He did not need…
+            - p0031: “accept His” in …ich he or she now is. We accept His directing, and are…
+            - p0036: “blessed His” in …then, has the Lord Jesus blessed His cause in  ; ; a…
+            - p0057: “take It” in …haps a baptism or two to take It is this whic…
+            - p0089: “continue His” in …hat the Lord would still continue His peace to her an…
+            - p0089: “her His” in …s peace to her and grant her His presence, they san…
+            - p0101: “if He” in …mnipotent reigneth,” and if He permitted the churc…
+            - p0118: “bestows His” in …cknowledges them all and bestows His blessing upon them…
+            - p0118: “through His” in …ght on to the end. It is through His blessing alone tha…
+            - p0119: “is His” in …things as these; and it is His holy Word whic…
+            - p0129: “when He” in …ion of what Christ meant when He said of the se…
+            - p0132: “when He” in …monument of God’s grace when He gave her power…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: sea-girt-yezo-batchelor v1 — 189 to fix, 0 waived; to look at: hyphen-joins 1, contents 5, image-before-heading 10, openings 1, running-heads 1, missing-stop 15 — tools@6468832b3 2026-12-17
