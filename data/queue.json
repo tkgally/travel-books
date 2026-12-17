@@ -4673,9 +4673,11 @@
    "images": 420,
    "eligibility": "JATSI 71 (jatsi.json gives 1886; every scan and CiNii give 1889). Vetted 2026-12-15 (Opus subagent). Rules 1, 2 met; rule 3 NOT met — lower priority: Ganesha/Edition Synapse “Japan in English” 1880–89, 2nd series v. 36, 2004 (CiNii). Rule 2: not in pg_catalog.csv (PG 74614 is his Japan, another book); Online Books Page HathiTrust images only; sentence search nothing. Rule 4 mixed: first-person excursions (Miyanoshita, Nikko, Ikao, Kioto, Koyasan) with history and lore; a chapter on Buddhism.",
    "note": "UC scan, 400 ppi, pages 1–399 continuous; about 27 line drawings in the text (text runs round some); appendix and index. Alternative cu31924023267960 (Cornell, 300 ppi).",
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-15",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "order": 341,
@@ -4786,11 +4788,13 @@
    "place": "Calcutta; Bombay; London",
    "publisher": "Thacker, Spink & Co.; Thacker & Co.; W. Thacker & Co.",
    "images": 302,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-16",
    "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): nothing. Online Books Page: nothing. Wikisource search: nothing. Faded Page: web search only, nothing. Sentence search (“beastly unhealthy hole; better not go there”): nothing. Reprints: Kessinger 2007, BiblioBazaar 2008, CreateSpace 2013, Palala, General Books, all print on demand. No Indian reprint found. southasiacommons.net has an entry (403; probably page images only, not confirmed). WorldCat not checked.",
    "note": "Brigham Young University copy, 500 ppi, jp2 zip present. viii + 247 pp., complete to the last page and the publisher's advertisements. 75 small drawings by the author in the text (no list; frontispiece 'A Tea Garden'). Some folios missing in the OCR where cuts fill a page: check at the scan check. A planter's own account of 1880s Assam: the voyage out, Calcutta, the Brahmaputra steamers, the bungalow, servants, insects, tigers and elephants, earthquakes, clearing and manufacture, recruitment of labour, the coolie hospital, isolation. Chapter VII on labour speaks for the planters and is of its time; parts are advice to intending planters.",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "order": 348,
