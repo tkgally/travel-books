@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "gleanings-from-japan-dickson",
+ "bookdir": "wip/gleanings-from-japan-dickson",
+ "version": 1,
+ "seed": "gleanings-from-japan-dickson v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 106359,
+ "strata": {
+  "book": {
+   "words": 106359,
+   "pages": 378,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0086",
+   "words": 282,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0094",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0113",
+   "words": 311,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0116",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0142",
+   "words": 303,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0148",
+   "words": 300,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0157",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0167",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0214",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0230",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0264",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0289",
+   "words": 317,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0298",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0324",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0357",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0388",
+   "words": 388,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "gleanings-from-japan-dickson",
+   "leaf": "p0399",
+   "words": 364,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"find": "Tokungawa", "replace": "Tokungawa"}
+{"find": "who seems to have gone penetrating", "replace": "who seems to have gone penetrating"}
+
+Wait, those are no-ops. Corrected list:
+
+{"find": "Tokungawa", "replace": "Tokugawa"}
+
+Actually the scan reads "Tokungawa", so that stays. The draft matches the image everywhere I checked.
+
+NONE

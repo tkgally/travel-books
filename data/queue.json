@@ -4802,11 +4802,13 @@
    "place": "London",
    "publisher": "Sampson Low, Marston and Company",
    "images": 330,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-16",
    "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): no match. Online Books Page: none. Wikisource: web search only (API rate-limited): search again before starting. Faded Page: web search only, nothing. Quoted sentences from pp. 1 and 147: nothing. Doria (National Library of Finland): PDF page images only (does not count). Open Library: 1895 editions and Adamant Media 2004 (Elibron, print on demand). WorldCat not checked.",
    "note": "BYU scan, 400 ppi, jp2 present, 330 images. Pp. 1–301 with index. List of 14 plates; IA's page map is guessed and shows no plate leaves: count the plates at the scan check. No map. Letters from a year in Finland, 1893–94: railway and lake journeys, Saima, Ladoga, Valamo monastery, Helsingfors, peasant life, Russians in Finland. Some Finnish and Swedish words.",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "order": 349,

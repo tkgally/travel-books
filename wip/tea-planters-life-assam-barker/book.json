@@ -17,7 +17,7 @@
  "regions": [
   "India"
  ],
- "period": "",
+ "period": "1879–82",
  "source": {
   "ia_identifier": "teaplanterslifei00bark",
   "contributor": "Brigham Young University",
@@ -71,11 +71,26 @@
   {
    "at": "p0266",
    "kind": "advertisements"
+  },
+  {
+   "at": "p0268",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0269",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0290",
+   "kind": "advertisements"
   }
  ],
  "frontispiece": "p0006-1",
- "summary": "",
- "omitted_from_reading": "The half-title, the printed contents (with a summary of each chapter), and the publisher’s advertisements and catalogue are in the JSON only.",
+ "summary": "George M. Barker managed a tea garden in Assam, probably in about 1879–82 (the book gives no years), and wrote this book in 1883, after leaving, for men thinking of going out as planters. He covers the voyage out through the Suez Canal, Calcutta, the railway to Goalundo, and the river steamers up the Brahmaputra. Then come the Assamese and their customs, bungalow life and servants, the opening of a garden, and the planting, plucking, and making of tea. Later chapters deal with indentured “coolies” and their contracts, insects and wild animals, health and disease, and the tea trade, with complaints against the government. He writes of labourers and Indians in the dismissive terms of a planter of his time. The book has seventy-five of his own drawings.",
+ "omitted_from_reading": "The half-title, the printed contents, and the publisher’s advertisements and catalogue are in the JSON only.",
  "notes_on_text": [],
- "keep_hyphens": []
+ "keep_hyphens": [],
+ "toc": {
+  "subtitles": "all"
+ }
 }
