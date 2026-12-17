@@ -1,0 +1,120 @@
+{
+ "id": "vignettes-from-finland-clive-bayley",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "Vignettes from Finland; or, Twelve Months in Strawberry Land",
+ "short_title": "Vignettes from Finland",
+ "authors": [
+  {
+   "name": "A. M. C. Clive-Bayley [Annie Margaret Clive Bayley]",
+   "sort": "Clive-Bayley, A. M. C."
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston and Company, Limited",
+ "year": 1895,
+ "edition_statement": "First edition",
+ "regions": [
+  "Finland"
+ ],
+ "period": "1893–94",
+ "source": {
+  "ia_identifier": "vignettesfromfin00bayl",
+  "contributor": "Brigham Young University",
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   21,
+   22,
+   24,
+   25,
+   333,
+   334,
+   335
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0020",
+   "kind": "front",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "Half-title and epigraph",
+   "reading": true
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0321",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "summary": "A. M. C. Clive-Bayley, an Englishwoman, spent a year in Finland, then a grand duchy of the Russian Empire, from July 1893, and made this book chiefly from her letters home. She sailed from Hull to Åbo and stayed at Urdiala, the estate of an admiral’s family. With friends she travelled by train, lake steamer, cart, and open boat: north-east to Tammerfors, Ruovesi, and Virdois; east by the Saima Canal to Viborg, Imatra, and Nyslott; and to Sordavala and the monastery of Walamo on Lake Ladoga. In June 1894 she crossed Karelia to visit Paraske, a singer of the old runos. Three chapters on Finland’s history, government, and people are ones she says readers may skip; others describe dairy farming, a country rectory, church services, and Helsingfors. She takes Finland’s side against Russian rule.",
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the index are in the JSON only.",
+ "notes_on_text": [
+  "The folding map, which the list of illustrations does not name, is bound after that list and is placed there; it is shown at the width of the page, where its names cannot be read; the scan at the Internet Archive shows it in full.",
+  "Two plates printed sideways on the page (“Toriseva” and “Procession at Walamo”) are shown upright. The list of illustrations calls the first “Tauri-vesi”.",
+  "A small drawing of a hay-drying pole, printed inside a paragraph on p. 88 after the words “dried on sticks like this”, is shown there, and the rest of that paragraph follows it as a new paragraph."
+ ],
+ "keep_hyphens": [
+  "p0087",
+  "p0165",
+  "p0176"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0019",
+   "why": "The blank back of the folding map, shot folded; the map itself is p0020."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-17",
+  "pages": 17,
+  "words": 3259,
+  "differences": 1,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "vignettes-from-finland-clive-bayley v1"
+ }
+}
