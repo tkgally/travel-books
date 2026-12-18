@@ -4713,8 +4713,9 @@
    "images": 256,
    "eligibility": "JATSI 121. Vetted 2026-12-15 (Opus subagent). Rules 1, 3, 4 met; rule 2 NOT met (Project Gutenberg 62924, 2020) — lower priority. CiNii: only the 1896 edition and Kessinger. A painter's first-person account of nine months in Japan.",
    "note": "LoC scan, 500 ppi, pp. 3–225 continuous; about 118 illustrations, almost all in the text, captions among the prose; six essays, no numbered chapters; Harper advertisements. Alternatives notesinjapan00parsrich (UC), cu31924023490547 (Cornell, Kirtas 300 ppi).",
-   "status": "queued",
-   "checked": "2026-12-15"
+   "status": "in progress",
+   "checked": "2026-12-15",
+   "started": "2026-12-18"
   },
   {
    "order": 343,
@@ -4858,6 +4859,20 @@
    "started": "2026-12-16",
    "version": 1,
    "published": "2026-12-16"
+  },
+  {
+   "ia": "frombatumtobagh01harrgoog",
+   "slug": "batum-to-baghdad-harris",
+   "title": "From Batum to Baghdad viâ Tiflis, Tabriz, and Persian Kurdistan",
+   "author": "Walter B. Harris",
+   "year": 1896,
+   "place": "Edinburgh and London",
+   "publisher": "William Blackwood and Sons",
+   "images": 439,
+   "status": "queued",
+   "checked": "2026-12-18",
+   "eligibility": "Re-vetted 2026-12-18 (Opus subagent) from rejected ('reprinted (Elibron)'; Elibron/Adamant counts as print on demand, Tom 2026-12-14). pg_catalog.csv (whole): Harris's Tafilet and Yemen only. Online Books Page: page images only. Wikisource: nothing. Quoted sentence (p. 200): nothing. Excerpts on a blog (about 2,500 words; brief). Reprints: Adamant 2005, Read Books 2010, Forgotten Books, Creative Media 2018 (print on demand); no real edition after 1950 found. Not checked: Faded Page, WorldCat.",
+   "note": "Google scan of the NYPL copy, 600 ppi, jp2 (no library-scanner copy; the DLI copy has duplicated and jumbled pages; the Harvard and Michigan Google copies TIFF only). Text bilevel and clean, plates greyscale; folios pp. 1–332 and index continuous. Frontispiece and 16 plates (several sideways; NYPL stamps on the blank backs), 18 cuts in the text, a colour sketch map of Kurdistan facing p. 187 (n228); the folding route map 'at end' is not photographed in any IA copy (say so in notes_on_text). 'A Mollah…' (p. 106) on two leaves (n153, n155: a tissue?). Accents (Aghá, viâ). A first-hand ride in 1895 from Batum by Tiflis and Tabriz through Persian Kurdistan to Mosul and Baghdad; ch. IX descriptive."
   }
  ],
  "rejected": [
@@ -6198,6 +6213,21 @@
    "title": "Vetted 2026-12-12 (Opus subagents) and not queued: Kneeland, An American in Iceland (half not travel); Dobson, Russia's Railway Advance into Central Asia (half political essay); C. E. Yate, Northern Afghanistan (al-Biruni reprint 1976); A. C. Yate, England and Russia Face to Face in Asia (too long); Graham, A Vagabond in the Caucasus (Gutenberg); Ditson, Circassia (side-notes); Deasy, In Tibet and Chinese Turkestan (Martino facsimile); Abercromby, Eastern Caucasus (Google and DLI scans only); T. Young, Mosquito Shore (Kraus reprint 1971); Dunn, Guatimala (1981 edition; part history); Vicary, Residence at Rome (polemic); A Winter in the West Indies and Florida by an Invalid (no jp2 scan); C. R. Williams, Tour through Jamaica (pseudonymous, factuality doubted); Wickham, Rough Notes (Cambridge Library Collection 2014); E. R. Smith, The Araucanians (Kraus reprint 1971); Hield, Glimpses of South America (compilation for children); Price, The Two Americas (half North America, shooting); Crawford, Across the Pampas (Google scan only); Glass, A Thousand Miles in a Dug-out (too short); de Bonelli, Travels in Bolivia (two volumes); Post, Across the Andes and Bingham, Across South America (Gutenberg). Reserves: Wilberforce, Brazil Viewed through a Naval Glass; Foster, What a Woman Saw in South America; Hiestand, Travels in Germany (1837), Geale, Two Years' Residence in Italy (1849), Willan, Journeyings in the Land of Israel (1849), F. C. Trench, A Walk round Mont Blanc (1847) (not vetted).",
    "why": "reasons given with each title",
    "checked": "2026-12-12"
+  },
+  {
+   "title": "Mazuchelli, The Indian Alps and How We Crossed Them (1876)",
+   "why": "re-vetted 2026-12-18 (Elibron no bar): a full illustrated reading text at A Celebration of Women Writers (digital.library.upenn.edu/women/mazuchelli/alps/alps.html): rule 2",
+   "checked": "2026-12-18"
+  },
+  {
+   "title": "Child, The Pearl of Asia (Jacob T. Child, 1892)",
+   "why": "re-vetted 2026-12-18 (Adamant no bar): under half first-hand; chapters compiled from Alabaster, Bradley, Vincent and Mouhot, translated documents and tables: rule 4",
+   "checked": "2026-12-18"
+  },
+  {
+   "title": "White, From Sphinx to Oracle (Arthur Silva White, 1899)",
+   "why": "re-vetted 2026-12-18 (Adamant no bar): a facsimile by Darf Publishers, London, 1984 (ISBN 1850770417), a regular publisher, as for Macnab: rule 3",
+   "checked": "2026-12-18"
   }
  ]
 }

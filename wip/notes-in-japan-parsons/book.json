@@ -1,0 +1,69 @@
+{
+ "id": "notes-in-japan-parsons",
+ "version": 1,
+ "date": "2026-12-18",
+ "title": "Notes in Japan",
+ "short_title": "Notes in Japan",
+ "authors": [
+  {
+   "name": "Alfred Parsons",
+   "sort": "Parsons, Alfred"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Harper & Brothers",
+ "year": 1896,
+ "edition_statement": "First edition (copyright 1895)",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1892",
+ "source": {
+  "ia_identifier": "notesinjapan00pars",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   40,
+   41,
+   257
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-18",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0249",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0010-1"
+}
