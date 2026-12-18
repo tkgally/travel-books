@@ -1,5 +1,0 @@
-{"find": "tree trunks", "replace": "tree-trunks"}
-
-Wait — the scan shows "tree" at the end of one line and "trunks," at the start of the next, with no hyphen. I'm correcting that.
-
-{"find": "tree-trunks", "replace": "tree trunks"}

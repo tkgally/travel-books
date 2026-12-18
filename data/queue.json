@@ -4620,11 +4620,13 @@
    "place": "New York",
    "publisher": "Fleming H. Revell Company",
    "images": 354,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-14",
    "eligibility": "Checked 2026-12-14 (Opus subagent): not in pg_catalog.csv; not on the Online Books Page; quoted-sentence search found nothing. Reprints: Elibron Classics, Creative Media Partners 2022. Not checked: WorldCat, Faded Page, DP. Re-vetted from rejected: 'Elibron Classics facsimile; scan lacks the plate facing p. 88'. Elibron/Adamant counts as print on demand (Tom, 2026-12-14).",
    "note": "UC scan, 400 ppi, jp2; xiv + 248 pp.; folios continuous. 16 coloured plates by Harold Copping and drawings in the text; the plate facing p. 88 is missing in every scan seen (say so in notes_on_text). Two brothers riding and camping through Galilee to Jerusalem, Bethlehem and the Dead Sea, after Cairo.",
-   "started": "2026-12-18"
+   "started": "2026-12-18",
+   "version": 1,
+   "published": "2026-12-18"
   },
   {
    "ia": "b30497826",
@@ -4777,11 +4779,13 @@
    "place": "Philadelphia; London",
    "publisher": "J. B. Lippincott Company; Seeley, Service & Co.",
    "images": 392,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-16",
    "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): Torday only as translator of a novel. Online Books Page: HathiTrust page images only. Wikisource search: nothing. Faded Page: web search only, nothing. Sentence search (“lightning is a cat which lives in the clouds”): nothing. Reprints: Open Library lists only 1913 and Creative Media Partners 2018 and 2022 (print on demand); ISBN 9781017681246 is Legare Street (print on demand). No reprint found by Negro Universities Press, Greenwood, Johnson or Cass. WorldCat not checked.",
    "note": "Princeton Theological Seminary copy, 350 ppi, jp2 zip present (the other IA copies are Google scans). xvi + 315 pp. Frontispiece and 41 more plates listed (the title page says 45 and a map); page_numbers.json shows 32 unnumbered plate leaves (many with two plates). Nine captions missing from the OCR: confirm at the scan check. The map is not in the list: look at leaves 381–390. Dedication in Hungarian. Torday, a Hungarian ethnographer writing in English, tells of 1900–07 in the Congo: river steamers, Lake Tanganyika, trading posts, the Kwilu, palavers with chiefs, cooks and porters. Chapters IV–V, VIII, XI and XV are ethnographic; XVII–XVIII (pp. 269–312) are Bambala folk tales.",
-   "started": "2026-12-18"
+   "started": "2026-12-18",
+   "version": 1,
+   "published": "2026-12-18"
   },
   {
    "order": 347,
