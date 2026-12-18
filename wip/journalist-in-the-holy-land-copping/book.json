@@ -57,8 +57,221 @@
    "kind": "illustrations"
   },
   {
+   "at": "p0023",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
    "at": "p0343",
    "kind": "index"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "tissue guard over the frontispiece (its other side); not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0025",
+   "why": "tissue guard over the plate on p0027; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0026",
+   "why": "tissue guard over the plate on p0027; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0059",
+   "why": "tissue guard over the plate on p0061; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0060",
+   "why": "tissue guard over the plate on p0061; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0095",
+   "why": "tissue guard over the plate on p0097; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0096",
+   "why": "tissue guard over the plate on p0097; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0123",
+   "why": "tissue guard over the plate on p0125; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0124",
+   "why": "tissue guard over the plate on p0125; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0143",
+   "why": "tissue guard over the plate on p0145; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0144",
+   "why": "tissue guard over the plate on p0145; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0153",
+   "why": "tissue guard over the plate on p0155; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0154",
+   "why": "tissue guard over the plate on p0155; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0165",
+   "why": "tissue guard over the plate on p0167; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0166",
+   "why": "tissue guard over the plate on p0167; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0181",
+   "why": "tissue guard over the plate on p0183; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0182",
+   "why": "tissue guard over the plate on p0183; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0195",
+   "why": "tissue guard over the plate on p0197; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0196",
+   "why": "tissue guard over the plate on p0197; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0211",
+   "why": "tissue guard over the plate on p0213; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0212",
+   "why": "tissue guard over the plate on p0213; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0219",
+   "why": "tissue guard over the plate on p0221; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0220",
+   "why": "tissue guard over the plate on p0221; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0233",
+   "why": "tissue guard over the plate on p0235; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0234",
+   "why": "tissue guard over the plate on p0235; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0253",
+   "why": "tissue guard over the plate on p0255; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0254",
+   "why": "tissue guard over the plate on p0255; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0273",
+   "why": "tissue guard over the plate on p0275; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0274",
+   "why": "tissue guard over the plate on p0275; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0285",
+   "why": "tissue guard over the plate on p0287; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0286",
+   "why": "tissue guard over the plate on p0287; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0297",
+   "why": "tissue guard over the plate on p0299; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0298",
+   "why": "tissue guard over the plate on p0299; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0317",
+   "why": "tissue guard over the plate on p0319; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0318",
+   "why": "tissue guard over the plate on p0319; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0327",
+   "why": "tissue guard over the plate on p0329; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0328",
+   "why": "tissue guard over the plate on p0329; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0335",
+   "why": "tissue guard over the plate on p0337; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0336",
+   "why": "tissue guard over the plate on p0337; not transcribed"
   }
  ]
 }

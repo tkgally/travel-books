@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "journalist-in-the-holy-land-copping",
+ "bookdir": "wip/journalist-in-the-holy-land-copping",
+ "version": 1,
+ "seed": "journalist-in-the-holy-land-copping v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 48966,
+ "strata": {
+  "book": {
+   "words": 48966,
+   "pages": 231,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0023",
+   "words": 113,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0076",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0083",
+   "words": 232,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0090",
+   "words": 226,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0099",
+   "words": 134,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0101",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0130",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0133",
+   "words": 233,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0139",
+   "words": 234,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0152",
+   "words": 226,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0178",
+   "words": 128,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0189",
+   "words": 235,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0207",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0208",
+   "words": 231,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0301",
+   "words": 239,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0303",
+   "words": 233,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journalist-in-the-holy-land-copping",
+   "leaf": "p0340",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

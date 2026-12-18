@@ -58,8 +58,28 @@
    "kind": "illustrations"
   },
   {
+   "at": "p0023",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
    "at": "p0381",
    "kind": "index"
+  },
+  {
+   "at": "p0385",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
   }
- ]
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0010-1"
 }
