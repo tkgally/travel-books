@@ -1,7 +1,7 @@
 {
  "id": "brown-men-women-reeves",
- "version": 3,
- "date": "2026-11-29",
+ "version": 4,
+ "date": "2026-12-18",
  "title": "Brown Men and Women",
  "subtitle": "or, The South Sea Islands in 1895 and 1896",
  "short_title": "Brown Men and Women",
@@ -119,6 +119,11 @@
    "version": 3,
    "date": "2026-11-29",
    "note": "A printer’s error marked: “have have” (p. 272) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-18",
+   "note": "A sentence split in two by a picture joined again: p. 154 (“manage the / Samoans”) (the line after the picture runs on in print; found at the review after 243 books, checked on the scan)."
   }
  ],
  "keep_hyphens": [
@@ -133,7 +138,7 @@
   }
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",

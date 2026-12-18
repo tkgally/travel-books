@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0181: …heir unwilling-|ness to move; f… (hyphen removed; check)
             - hyphen join at p0529: …tements of cap-|turing some of … (hyphen removed; check)
@@ -30,7 +30,8 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0148: opening in plain type (no small or full capitals) ('Two days after our return to Melbourne w'); most chapters open in small capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (9)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -44,14 +45,11 @@
             - tan: tan (p0392, p0399, p0401); tān (p0393, p0396)
             - tu: tu (p0387, p0393, p0395); tū (p0382, p0385)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0153: “thousan” — “thousand” is common (4033; a letter dropped or transposed?)
-            - p0361: “slily” — “silly” is common (57; a letter dropped or transposed?)
-            - p0537: “mashes” — “marshes” is common (94; a letter dropped or transposed?)
-            - p0540: “caned” — “canned” is common (55; a letter dropped or transposed?)
-            - p0610: “ation” — “nation” is common (1259; a letter dropped or transposed?)
-            - p0617: “riling” — “railing” is common (101; a letter dropped or transposed?)
-            - p0640: “underling” — “underlying” is common (42; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0153: “thousan” — “thousand” is common (5423; a letter dropped or transposed?)
+            - p0540: “caned” — “canned” is common (77; a letter dropped or transposed?)
+            - p0610: “ation” — “nation” is common (1716; a letter dropped or transposed?)
+            - p0617: “riling” — “railing” is common (147; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (7)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Alice Frere and her father, who had lived in India for thirty-five years and held posts in its go…
@@ -69,7 +67,36 @@
             - p0221: “chop chop” in …alkee my one piecee man, chop chop, topside…
             - p0529: “in in” in …in the wind we might get in in nine or ten…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (25)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0021: “rewriting” (the book also has it hyphenated, 1×)
+            - p0045: “seaside” (the book also has it hyphenated, 1×)
+            - p0048: “manlike” (the book also has it hyphenated, 1×)
+            - p0063: “midday” (the book also has it hyphenated, 3×)
+            - p0070: “network” (the book also has it hyphenated, 1×)
+            - p0091: “midday” (the book also has it hyphenated, 3×)
+            - p0123: “penthouse” (the book also has it hyphenated, 1×)
+            - p0135: “woodcutter” (the book also has it hyphenated, 2×)
+            - p0144: “zigzags” (the book also has it hyphenated, 1×)
+            - p0157: “bedrooms” (the book also has it hyphenated, 2×)
+            - p0172: “bedrooms” (the book also has it hyphenated, 2×)
+            - p0191: “indoors” (the book also has it hyphenated, 1×)
+            - p0193: “hindlegs” (the book also has it hyphenated, 2×)
+            - p0277: “wheelbarrows” (the book also has it hyphenated, 1×)
+            - p0373: “courtyards” (the book also has it hyphenated, 1×)
+            - p0414: “woodwork” (the book also has it hyphenated, 4×)
+            - p0447: “headwind” (the book also has it hyphenated, 1×)
+            - p0459: “flagstaff” (the book also has it hyphenated, 1×)
+            - p0479: “woodwork” (the book also has it hyphenated, 4×)
+            - p0483: “woodwork” (the book also has it hyphenated, 4×)
+            - p0513: “seaweed” (the book also has it hyphenated, 1×)
+            - p0538: “daytime” (the book also has it hyphenated, 1×)
+            - p0579: “bonbons” (the book also has it hyphenated, 1×)
+            - p0592: “tumbledown” (the book also has it hyphenated, 2×)
+            - p0595: “hardworking” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: antipodes-round-world-frere v2 — 0 to fix, 4 waived; to look at: hyphen-joins 3, folios 2, accents 9, rare-forms 7, serial-commas 7, doubled-words 3 — tools@6bc4c6e50 2026-12-05
+preflight PASS: antipodes-round-world-frere v3 — 0 to fix, 4 waived; to look at: hyphen-joins 3, folios 2, openings 1, accents 9, rare-forms 4, serial-commas 7, doubled-words 3, closed-compounds 25 — tools@71dc286c4 2026-12-18
