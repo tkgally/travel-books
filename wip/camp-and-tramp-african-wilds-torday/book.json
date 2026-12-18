@@ -1,0 +1,65 @@
+{
+ "id": "camp-and-tramp-african-wilds-torday",
+ "version": 1,
+ "date": "2026-12-18",
+ "title": "Camp and Tramp in African Wilds",
+ "subtitle": "A Record of Adventure, Impressions, and Experiences during Many Years Spent among the Savage Tribes round Lake Tanganyika and in Central Africa, with a Description of Native Life, Character, and Customs",
+ "short_title": "Camp and Tramp in African Wilds",
+ "authors": [
+  {
+   "name": "E. Torday",
+   "sort": "Torday, E."
+  }
+ ],
+ "place": "Philadelphia; London",
+ "publisher": "J. B. Lippincott Company; Seeley, Service & Co. Ltd.",
+ "year": 1913,
+ "edition_statement": "First edition",
+ "regions": [
+  "Democratic Republic of the Congo"
+ ],
+ "period": "1900–07",
+ "source": {
+  "ia_identifier": "camptrampinafric00tord_0",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   391
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-18",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0381",
+   "kind": "index"
+  }
+ ]
+}

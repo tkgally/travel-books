@@ -1,0 +1,64 @@
+{
+ "id": "journalist-in-the-holy-land-copping",
+ "version": 1,
+ "date": "2026-12-18",
+ "title": "A Journalist in the Holy Land",
+ "subtitle": "Glimpses of Egypt and Palestine",
+ "short_title": "A Journalist in the Holy Land",
+ "authors": [
+  {
+   "name": "Arthur E. Copping",
+   "sort": "Copping, Arthur E."
+  }
+ ],
+ "place": "New York",
+ "publisher": "Fleming H. Revell Company",
+ "year": 1912,
+ "edition_statement": "New York issue of 1912",
+ "regions": [
+  "Egypt",
+  "Israel",
+  "Palestine"
+ ],
+ "period": "1910",
+ "source": {
+  "ia_identifier": "journalistinholy00copprich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-18",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0343",
+   "kind": "index"
+  }
+ ]
+}
