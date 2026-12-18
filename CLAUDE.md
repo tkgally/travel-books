@@ -15,8 +15,8 @@ the site are **public**: everything committed here can be read by anyone.
 3. The skill for the job: `digitize-book` (transcribe and publish), `select-book` (choose and vet candidates).
 4. `wip/<slug>/log.md` or `books/<slug>/log.md` if the book has been worked on before.
 
-Routine (scheduled) sessions start from `RESUME.md`. A session normally does several pieces of work, more than
-one book where possible, and stops by its context budget (`RESUME.md` §3, `tools/session_meter.py`).
+Routine (scheduled) sessions start from `RESUME.md`. A session normally publishes two or three books, never more
+than three (Tom, 2026-12-18), and stops by that cap or its context budget (`RESUME.md` §3, `tools/session_meter.py`).
 
 ## Hard rules
 

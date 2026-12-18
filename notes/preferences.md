@@ -526,6 +526,16 @@ Tom accepted Claude's draft of looser rules, except that he set the reprint cut-
   later re-vetting (named by the subagent: White, *From Sphinx to Oracle*; Harris, *From Batum to Baghdad*; Mazuchelli,
   *The Indian Alps*; Child, *The Pearl of Asia*).
 
+## 2026-12-18 (a slower pace: two or three books a session)
+
+- **Each routine session is to publish about two or three books, not five or six** (Tom: “I want to reduce the pace of
+  conversion to about two or three books per session instead … in order to devote more of my weekly token budget to
+  other projects while continuing to build this Travel Books site”). Production is to be cut about in half; the
+  method and its checks stay as they are.
+
+How this was carried out: `RESUME.md` §3 (a cap of three books a session, at most two in flight, a lower context
+limit, no extra work once the cap is reached), CLAUDE.md, the routine's prompt (given to Tom in the chat).
+
 ## Questions for Tom
 
 - **2026-12-16: Reprint Services Corp.** J. W. De Forest, *Oriental Acquaintance; or, Letters from Syria* (1856) was reprinted, probably in the 1990s, by Reprint Services Corp. (Irvine, California) as part of a 17-volume “Works of John W. De Forest” (ISBN 0781211549): a house that makes facsimiles to order for libraries. Does that count as print on demand (no bar) or as a real edition after 1950? The book waits in the queue until you say.
