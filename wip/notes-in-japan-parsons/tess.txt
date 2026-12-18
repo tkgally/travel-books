@@ -1,0 +1,17 @@
+# tess_compare: 200 pages; 10 word items; 3 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0018: pitch 35 against the book's 40 (0.88): small type typed as body text?
+p0249: pitch 25 against the book's 40 (0.62): small type typed as body text?
+p0017: 8 lines set closer from y 810 (gap under 0.96 of the book's 40): small type typed as body text?
+## Words
+p0015: print?   file “japanese”, tesseract “VAPANESE”
+p0026: print?   file “fêtes”, tesseract “fétes”
+p0069: print?   file “their”, tesseract “theit”
+p0082: print?   file “result”, tesseract “resuit”
+p0090: print?   file “not”, tesseract “zot”
+p0132: print?   file “was”, tesseract “whs”
+p0145: print?   file “cheerful”, tesseract “cheerfu”
+p0183: print?   file “full”, tesseract “tull”
+p0249: print?   file “Couch”, tesseract “Coucn.”
+p0249: print?   file “Abbey”, tesseract “Appey”

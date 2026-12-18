@@ -4873,6 +4873,20 @@
    "checked": "2026-12-18",
    "eligibility": "Re-vetted 2026-12-18 (Opus subagent) from rejected ('reprinted (Elibron)'; Elibron/Adamant counts as print on demand, Tom 2026-12-14). pg_catalog.csv (whole): Harris's Tafilet and Yemen only. Online Books Page: page images only. Wikisource: nothing. Quoted sentence (p. 200): nothing. Excerpts on a blog (about 2,500 words; brief). Reprints: Adamant 2005, Read Books 2010, Forgotten Books, Creative Media 2018 (print on demand); no real edition after 1950 found. Not checked: Faded Page, WorldCat.",
    "note": "Google scan of the NYPL copy, 600 ppi, jp2 (no library-scanner copy; the DLI copy has duplicated and jumbled pages; the Harvard and Michigan Google copies TIFF only). Text bilevel and clean, plates greyscale; folios pp. 1–332 and index continuous. Frontispiece and 16 plates (several sideways; NYPL stamps on the blank backs), 18 cuts in the text, a colour sketch map of Kurdistan facing p. 187 (n228); the folding route map 'at end' is not photographed in any IA copy (say so in notes_on_text). 'A Mollah…' (p. 106) on two leaves (n153, n155: a tissue?). Accents (Aghá, viâ). A first-hand ride in 1895 from Batum by Tiflis and Tabriz through Persian Kurdistan to Mosul and Baghdad; ch. IX descriptive."
+  },
+  {
+   "ia": "bosniaherzegovin00holb",
+   "slug": "bosnia-herzegovina-holbach",
+   "title": "Bosnia and Herzegovina: Some Wayside Wanderings",
+   "author": "Maude M. Holbach",
+   "year": 1910,
+   "place": "London; New York",
+   "publisher": "John Lane, The Bodley Head; John Lane Company",
+   "images": 362,
+   "status": "queued",
+   "checked": "2026-12-18",
+   "eligibility": "Vetted 2026-12-18 (Opus subagent). pg_catalog.csv (whole): no Holbach but d'Holbach. Online Books Page and A Celebration of Women Writers: IA and HathiTrust page images only. Wikisource: a PDF of the scan only. UMich 'Travels in Southeastern Europe': page images with OCR (does not count). Two quoted sentences: nothing. Reprints: Palala 2016, Creative Media Partners 2023 (print on demand); a Croatian translation does not count. Not checked: Faded Page, WorldCat.",
+   "note": "UC San Diego copy (University of California Libraries), 400 ppi, jp2. Text pp. 7–243 (p. 243 unnumbered, 'The End'), index to p. 248; frontispiece 'A Bit of Old Mostar', 47 photograph plates by O. Holbach with blank backs, a folding map at leaf 344. The OCR breaks up the list of illustrations: check it against the plates. Diacritics in place names. Preface dated Ragusa, 10 December 1908. Journeys through Bosnia and Herzegovina, a raft down the Drina, the annexation crisis of October 1908, a trip into the Sandjak of Novi Bazar; chapter I introductory, some local history and legend."
   }
  ],
  "rejected": [
@@ -6227,6 +6241,16 @@
   {
    "title": "White, From Sphinx to Oracle (Arthur Silva White, 1899)",
    "why": "re-vetted 2026-12-18 (Adamant no bar): a facsimile by Darf Publishers, London, 1984 (ISBN 1850770417), a regular publisher, as for Macnab: rule 3",
+   "checked": "2026-12-18"
+  },
+  {
+   "title": "Paton, Servia, the Youngest Member of the European Family (1845)",
+   "why": "on Project Gutenberg (vetted 2026-12-18)",
+   "checked": "2026-12-18"
+  },
+  {
+   "title": "Nichols, Through Hidden Shensi (1902)",
+   "why": "a new edition by City University of Hong Kong Press (ISBN 9789629377366, listed for 2026): rule 3 (vetted 2026-12-18)",
    "checked": "2026-12-18"
   }
  ]
