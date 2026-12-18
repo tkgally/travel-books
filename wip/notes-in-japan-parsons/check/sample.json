@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "notes-in-japan-parsons",
+ "bookdir": "wip/notes-in-japan-parsons",
+ "version": 1,
+ "seed": "notes-in-japan-parsons v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 33625,
+ "strata": {
+  "book": {
+   "words": 33625,
+   "pages": 135,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0024",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0068",
+   "words": 100,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0077",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0086",
+   "words": 183,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0115",
+   "words": 100,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0119",
+   "words": 152,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0120",
+   "words": 338,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0127",
+   "words": 151,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0146",
+   "words": 174,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0152",
+   "words": 204,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0154",
+   "words": 362,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0185",
+   "words": 220,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0193",
+   "words": 338,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0194",
+   "words": 347,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0219",
+   "words": 342,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0228",
+   "words": 343,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "notes-in-japan-parsons",
+   "leaf": "p0239",
+   "words": 306,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

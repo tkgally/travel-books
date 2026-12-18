@@ -1,0 +1,241 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0089: illegible mark 〓: '[[fn *]] Before I left Tennenji he wrote in one of my sketch-books the'
+[FAIL (60)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] not at the top of a page, dropped: p0056
+            - [[cont]] not at the top of a page, dropped: p0176
+            - missing image file for p0141-1 (Decorated initial letter T, and a drawing of pennants flying from bamboo poles, with the artist's monogram)
+            - missing image file for p0143-1 (two figures, one carrying a large load on his back and a staff, climbing a rocky ridge in mist, with a small hut on the skyline)
+            - missing image file for p0145-1 (Fuji half hidden by cloud above a line of pine trees, with figures walking across sand dunes and a beached boat in the foreground)
+            - missing image file for p0146-1 (Snow-capped Fuji rising above clouds behind a line of trees, with a wide river bed in the foreground and a long wooden bridge on the right)
+            - missing image file for p0148-1 (grass-cutters leading horses laden with huge bundles of grass across a flowery moorland, with mountains and clouds behind)
+            - missing image file for p0150-1 (a low hut of lava blocks on a mountain slope, with a flag on a pole and figures seated at its entrance)
+            - missing image file for p0152-1 (Fuji with a cloud cap over its summit, seen across a plain, with pine trees and figures walking on a road in the foreground)
+            - missing image file for p0153-1 (Mount Fuji, its summit half hidden in cloud, seen across a lake, with a man in a small boat in the foreground)
+            - missing image file for p0155-1 (view from the rocky summit of Fuji over clouds, with a lake and distant mountains below)
+            - missing image file for p0157-1 (a large spreading clump of palms on a flat sandy shore, figures seated on a bench at left, mountains with Fuji faintly in the distance)
+            - missing image file for p0158-1 (Three pilgrims in broad hats with staffs standing on a rocky ridge at the edge of Fuji's crater, with snow-streaked slopes and clouds beyond)
+            - missing image file for p0161-1 (A tall old pine tree with crows perched at its top, standing beside a path where travellers in wide hats walk and one sits under an umbrella, with mountains behind)
+            - missing image file for p0165-1 (Painting of a mountain peak half hidden by clouds, seen from a roadside with stone lanterns, a building and a large tree in the foreground (plate printed sideways))
+            - missing image file for p0167-1 (Painting of a grove of tall red pines on a flowery moorland slope, with the cone of Fuji faint in the mist behind)
+            - missing image file for p0168-1 (Snow-capped Mount Fuji rising beyond a level plain of rice-fields, with figures working in the fields)
+            - missing image file for p0169-1 (Landscape painting, printed sideways: a moorland covered in tall flowering plants in the foreground, with mountain ridges and a cloudy sky beyond)
+            - missing image file for p0172-1 (A saddled pack-horse drinking from a bucket, and a woman in a wide straw hat seated on a bench beside a cart wheel)
+            - missing image file for p0174-1 (pen drawing of an autumn lily flower on a long stem, with buds on a second stem, and the artist's monogram)
+            - missing image file for p0175-1 (a chrysanthemum in a tall slender vase, beside the large initial letter)
+            - missing image file for p0176-1 (Landscape of flat fields with a path, a figure in a broad hat walking, clumps of trees and a small building, tall grass in the foreground)
+            - missing image file for p0177-1 (Plate printed sideways: a landscape of gnarled, leaning pine trees and undergrowth on a bank in the foreground, flat country stretching away to a line of trees, under a cloudy sky)
+            - missing image file for p0180-1 (A beach with boats and fishing nets drawn up on the sand, pine trees on the right, sailing vessels offshore and the hills of an island across the water)
+            - missing image file for p0181-1 (Wind-bent pine-trees among tall grasses and lilies on a shore, with water and distant hills beyond)
+            - missing image file for p0182-1 (Pine trees and flowering lilies among long grass on a slope above the sea)
+            - missing image file for p0183-1 (A flat landscape with long grass in the foreground, a cluster of upright gravestones and a stone figure on the right, scattered trees, and low hills on the horizon)
+            - missing image file for p0184-1 (Rugged, eroded granite hills with scrubby grass; two coolies carrying bundles of fagots along a path on the right)
+            - missing image file for p0185-1 (A village on a hillside, with long bamboo poles stacked in the foreground among tall grass and a few figures standing by them)
+            - missing image file for p0186-1 (drawing of a flowering water-plant with heart-shaped leaves and spikes of blossom)
+            - missing image file for p0187-1 (Plate, printed sideways: a temporary theatre of matting and bamboo poles beside a village, with figures under paper umbrellas in the foreground and a misty wooded hill behind; signed Alfred Parsons)
+            - missing image file for p0190-1 (pen drawing of men pushing a long wooden boat off the shore into the water, one standing on it with a pole)
+            - missing image file for p0191-1 (Landscape plate (printed sideways) of Lake Biwa, with flooded rice-fields and trees in the foreground, sailing boats on the water and hills under a cloudy sky beyond)
+            - missing image file for p0195-1 (a festival car on wheels with a curtained stage, pavilion roofs and two tall banners, with Japanese characters above and on a hanging placard)
+            - missing image file for p0196-1 (drawing of figures in large basket-work and straw hats at a festival)
+            - missing image file for p0197-1 (Temple garden with tall trees, clipped shrubs, rocks, a small stone bridge and a stone lantern beside a tall wooden post)
+            - missing image file for p0199-1 (pen drawing of a many-tiered stone pagoda among rocks, with a small maple tree and Japanese characters at the lower left)
+            - missing image file for p0201-1 (Plate, printed sideways: Japanese visitors walking along a path between beds of chrysanthemums under a bamboo trellis and awning, beside a wooden fence)
+            - missing image file for p0205-1 (Rotated landscape plate signed "Alfred Parsons": a garden with a lake, trees in flower and dense foliage, and a stone lantern by the water)
+            - missing image file for p0207-1 (a New Year rake decorated with a smiling mask, smaller masks, a fish, a target with an arrow and lucky charms, with pine, plum blossom and bamboo below)
+            - missing image file for p0208-1 (pen drawing of a flowering lychnis plant, with open flowers and buds on long leafy stems; the artist's monogram AP is near the foot)
+            - missing image file for p0210-1 (Pen drawing of a spray of toad-lily with spotted flowers and long leaves, signed with the monogram AP)
+            - missing image file for p0211-1 (decorated initial T, with a stone statue by a roadside and a rickshaw-man seated beside his rickshaw)
+            - missing image file for p0213-1 (a flat sandy shore with low dunes and scrub, a hut and boats at the left, and a line of hills across the water)
+            - missing image file for p0214-1 (Thatched cottages with tall crops in front and a hillside behind)
+            - missing image file for p0217-1 (Landscape plate printed sideways, showing a lake bordered by trees, with mountains and clouds beyond; a figure with a parasol in the foreground)
+            - missing image file for p0221-1 (A tall waterfall falling down a rocky gorge between cliffs topped with pine trees, with three small figures in Japanese dress standing on the path at its foot; artist's monogram "AP" in the lower left corner)
+            - missing image file for p0223-1 (Drawing of a mountain village street with wooden houses, a jinrikisha and a figure carrying a pole in the foreground)
+            - missing image file for p0224-1 (a small roofed Shinto shrine standing among rocks on a grassy hillside)
+            - missing image file for p0225-1 (Plate printed sideways: a boat drawn up on a river bank, with a man working on it, a hut and trees behind, and hills beyond the river)
+            - missing image file for p0229-1 (Full-page plate printed sideways: large banana plants and palms in a garden beside a wooden fence, with figures under the trees behind and a roofed building at the top)
+            - missing image file for p0231-1 (Houses on a wooded bank above a river, with a ferry-boat carrying people near the shore and hills behind)
+            - missing image file for p0232-1 (Long flat boats with standing boatmen in broad hats on a river beneath wooded hills)
+            - missing image file for p0233-1 (Village street with thatched houses, figures, plants and a fence, trees and distant sea beyond; printed sideways on the page)
+            - missing image file for p0235-1 (a broad river flowing out from wooded mountains, with sailing boats moored along the left bank and a small boat with two figures in mid-stream)
+            - missing image file for p0237-1 (Plate, printed sideways: a hillside thick with tall plumed autumn grass in the foreground, with rolling hills and a cloudy sky beyond)
+            - missing image file for p0241-1 (Plate printed sideways: a wooden footbridge over a rocky stream with figures crossing it, a thatched house and dense trees beyond; signed Alfred Parsons)
+            - missing image file for p0243-1 (rows of torii gates beside a large tree trunk, with a robed figure standing at the left)
+            - missing image file for p0245-1 (A seated stone statue of Jizō with a round halo, set in a rock niche on a wooded hillside, with small figures and stone steps in front)
+            - missing image file for p0248-1 (pen sketch of a mountainous coastline seen from the sea, with sailing junks at the shore and clouds above)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 72131: …vedLilyFujisanCampanulasonFujiTHEgreatmountainofJapaniswellk… / …vedLilyFujisanCampanulasonFuji[Illustration:Decoratedinitial…
+[ FAIL (3)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - notes: …'ters. The reading is, “Yukuri 〓no midzu-umi no fukaki kokoro '…
+            - notes: …' wa chiyomo chigiran,” and it 〓ughly translated thus: Deep as'…
+            - notes: …'as the water of Lake Biwa, my 〓as been ever true and changele'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (58)] links: every link inside the book's web pages and EPUB has a target
+            - web 08.html: missing image 'images/p0210-1.jpg'
+            - web 08.html: missing image 'images/p0211-1.jpg'
+            - web 08.html: missing image 'images/p0213-1.jpg'
+            - web 08.html: missing image 'images/p0214-1.jpg'
+            - web 08.html: missing image 'images/p0217-1.jpg'
+            - web 08.html: missing image 'images/p0221-1.jpg'
+            - web 08.html: missing image 'images/p0223-1.jpg'
+            - web 08.html: missing image 'images/p0224-1.jpg'
+            - web 08.html: missing image 'images/p0225-1.jpg'
+            - web 08.html: missing image 'images/p0229-1.jpg'
+            - web 08.html: missing image 'images/p0231-1.jpg'
+            - web 08.html: missing image 'images/p0232-1.jpg'
+            - web 08.html: missing image 'images/p0233-1.jpg'
+            - web 08.html: missing image 'images/p0235-1.jpg'
+            - web 08.html: missing image 'images/p0237-1.jpg'
+            - web 08.html: missing image 'images/p0241-1.jpg'
+            - web 08.html: missing image 'images/p0243-1.jpg'
+            - web 08.html: missing image 'images/p0245-1.jpg'
+            - web 08.html: missing image 'images/p0248-1.jpg'
+            - web 07.html: missing image 'images/p0174-1.jpg'
+            - web 07.html: missing image 'images/p0175-1.jpg'
+            - web 07.html: missing image 'images/p0176-1.jpg'
+            - web 07.html: missing image 'images/p0177-1.jpg'
+            - web 07.html: missing image 'images/p0180-1.jpg'
+            - web 07.html: missing image 'images/p0181-1.jpg'
+            - web 07.html: missing image 'images/p0182-1.jpg'
+            - web 07.html: missing image 'images/p0183-1.jpg'
+            - web 07.html: missing image 'images/p0184-1.jpg'
+            - web 07.html: missing image 'images/p0185-1.jpg'
+            - web 07.html: missing image 'images/p0186-1.jpg'
+            - web 07.html: missing image 'images/p0187-1.jpg'
+            - web 07.html: missing image 'images/p0190-1.jpg'
+            - web 07.html: missing image 'images/p0191-1.jpg'
+            - web 07.html: missing image 'images/p0195-1.jpg'
+            - web 07.html: missing image 'images/p0196-1.jpg'
+            - web 07.html: missing image 'images/p0197-1.jpg'
+            - web 07.html: missing image 'images/p0199-1.jpg'
+            - web 07.html: missing image 'images/p0201-1.jpg'
+            - web 07.html: missing image 'images/p0205-1.jpg'
+            - web 07.html: missing image 'images/p0207-1.jpg'
+            - web 07.html: missing image 'images/p0208-1.jpg'
+            - web 06.html: missing image 'images/p0141-1.jpg'
+            - web 06.html: missing image 'images/p0143-1.jpg'
+            - web 06.html: missing image 'images/p0145-1.jpg'
+            - web 06.html: missing image 'images/p0146-1.jpg'
+            - web 06.html: missing image 'images/p0148-1.jpg'
+            - web 06.html: missing image 'images/p0150-1.jpg'
+            - web 06.html: missing image 'images/p0152-1.jpg'
+            - web 06.html: missing image 'images/p0153-1.jpg'
+            - web 06.html: missing image 'images/p0155-1.jpg'
+            - web 06.html: missing image 'images/p0157-1.jpg'
+            - web 06.html: missing image 'images/p0158-1.jpg'
+            - web 06.html: missing image 'images/p0161-1.jpg'
+            - web 06.html: missing image 'images/p0165-1.jpg'
+            - web 06.html: missing image 'images/p0167-1.jpg'
+            - web 06.html: missing image 'images/p0168-1.jpg'
+            - web 06.html: missing image 'images/p0169-1.jpg'
+            - web 06.html: missing image 'images/p0172-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(9,241): Referenced resource "OEBPS/images/p0141-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(13,177): Referenced resource "OEBPS/images/p0143-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(16,179): Referenced resource "OEBPS/images/p0145-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(18,188): Referenced resource "OEBPS/images/p0146-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(22,171): Referenced resource "OEBPS/images/p0148-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(26,152): Referenced resource "OEBPS/images/p0150-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(30,173): Referenced resource "OEBPS/images/p0152-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(32,159): Referenced resource "OEBPS/images/p0153-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(36,137): Referenced resource "OEBPS/images/p0155-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(38,184): Referenced resource "OEBPS/images/p0157-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(39,190): Referenced resource "OEBPS/images/p0158-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(43,213): Referenced resource "OEBPS/images/p0161-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(47,213): Referenced resource "OEBPS/images/p0165-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(48,163): Referenced resource "OEBPS/images/p0167-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(53,151): Referenced resource "OEBPS/images/p0168-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(54,195): Referenced resource "OEBPS/images/p0169-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/06.xhtml(55,164): Referenced resource "OEBPS/images/p0172-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(8,156): Referenced resource "OEBPS/images/p0174-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(9,206): Referenced resource "OEBPS/images/p0175-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(11,272): Referenced resource "OEBPS/images/p0176-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(13,229): Referenced resource "OEBPS/images/p0177-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(15,201): Referenced resource "OEBPS/images/p0180-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(16,148): Referenced resource "OEBPS/images/p0181-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(17,123): Referenced resource "OEBPS/images/p0182-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(18,213): Referenced resource "OEBPS/images/p0183-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(19,163): Referenced resource "OEBPS/images/p0184-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(23,175): Referenced resource "OEBPS/images/p0185-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(24,131): Referenced resource "OEBPS/images/p0186-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(25,247): Referenced resource "OEBPS/images/p0187-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-lbxsnk3s/books/notes-in-japan-parsons/notes-in-japan-parsons.epub/OEBPS/text/07.xhtml(28,156): Referenced resource "OEBPS/images/p0190-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0052: …adai”—the part-|ing tip—insiste… (hyphen removed; check)
+            - hyphen join at p0055: …at Tosa was en-|livened by two … (hyphen removed; check)
+            - hyphen join at p0134: …, trousers, tu-|nics, and forag… (hyphen removed; check)
+            - hyphen join at p0136: …ach man strain-|ing every muscl… (hyphen removed; check)
+            - hyphen join at p0143: …le a landscape-|painter’s life … (hyphen removed; check) — the book prints “landscape-painter” elsewhere: keep_hyphens?
+            - hyphen join at p0160: …of lava requir-|ing attention a… (hyphen removed; check)
+            - hyphen join at p0180: …eam-ploughs re-|place the kimon… (hyphen removed; check)
+            - hyphen join at p0190: …, at the south-|ern end. This m… (hyphen removed; check)
+            - hyphen join at p0203: …owers were tri-|umphs of hortic… (hyphen removed; check)
+            - (and 16 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0020: no [[cont]] but the page before ends …'ng Theatre at Maibara 165' and this one starts 'launching a boat 168'
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0067: page 45 after page 38 (p0060)
+            - p0103: page 81 after page 74 (p0096)
+            - p0211: page 189 after page 182 (p0204)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[ FAIL (2)] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+            - p0056: …' the gloom of the window-' | picture | 'less shrine. Behind this '
+            - p0176: …'sm in this matter was am-' | picture | 'ply justified, but no one'
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0090: after the notes: '<verse>'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0017, p0018, p0019, p0020, p0023, p0024…); à (p0090)
+            - do: do (p0037, p0047, p0081, p0089, p0090, p0096…); dō (p0017, p0034, p0035, p0055)
+            - jizo: jizó (p0159); jizō (p0020, p0245, p0247, p0248)
+            - kofu: kofu (p0215, p0216, p0219, p0223); kofŭ (p0216)
+            - sake: sake (p0090, p0091, p0120, p0131); saké (p0196, p0203)
+            - take: take (p0026, p0030, p0047, p0119, p0123, p0124…); také (p0172)
+            - tokaido: tokaido (p0019, p0146, p0176, p0177, p0179, p0180…); tōkaidō (p0146)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0017: “hase” — “base” is common (1525)
+            - p0020: “vries” — “varies” is common (220; a letter dropped or transposed?)
+            - p0033: “socked” — “stocked” is common (170; a letter dropped or transposed?)
+            - p0035: “everywhree” — “everywhere” is common (1696; a letter dropped or transposed?)
+            - p0184: “barenness” — “barrenness” is common (75; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0186: “Ya ya” in …hich sounded to me like “Ya ya yura no,” a…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (6)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0036: “jirobo” (the book also has it hyphenated, 1×)
+            - p0070: “wayside” (the book also has it hyphenated, 1×)
+            - p0085: “footpaths” (the book also has it hyphenated, 1×)
+            - p0092: “hillside” (the book also has it hyphenated, 7×)
+            - p0179: “courtyards” (the book also has it hyphenated, 1×)
+            - p0214: “countryside” (the book also has it hyphenated, 1×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0239: 'but recent events show that though his ordinary life has bec'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: notes-in-japan-parsons v1 — 158 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, folios 3, note-tail 1, accents 7, rare-forms 5, doubled-words 1, closed-compounds 6, after-block 1 — tools@395d6755e 2026-12-18
