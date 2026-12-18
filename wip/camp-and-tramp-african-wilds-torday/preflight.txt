@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -13,16 +12,14 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0150: …m with his dis-|loyalty, pointi… (hyphen removed; check)
             - (and 10 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0372: closing ” with no opening “: 'So they separated. After Badja had been some time alone, he '
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [ look (2)] contents: entries of the printed contents with no matching heading
             - p0017: 'A false alarm—Braggadocia and the result—Settling in Luano—A mission o'
@@ -40,20 +37,16 @@
             - special: special (p0053, p0078, p0099, p0103, p0113, p0120…); spécial (p0057)
             - via: via (p0031); viâ (p0182)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0073: “unhanged” — “unchanged” is common (74; a letter dropped or transposed?)
-            - p0089: “cousumed” — “consumed” is common (400)
             - p0111: “tanged” — “tangled” is common (205; a letter dropped or transposed?)
             - p0227: “zau” — “zan” is common (68)
-            - p0292: “againt” — “against” is common (6938; a letter dropped or transposed?)
-            - p0297: “slighest” — “slightest” is common (667; a letter dropped or transposed?)
-            - p0299: “brighest” — “brightest” is common (184; a letter dropped or transposed?)
             - p0351: “tearless” — “fearless” is common (112)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ade, law, warfare, and beliefs, and Chapters XVII and XVIII are folk tales…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-[ look (1)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0385: picture p0385-1 on a leaf bound inside the left-out division that starts on p0381: in no edition; give it a reading division or list it in `frontispiece`
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [look (11)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0047: “Tamba Tamba” in …ab cruelty; they and the Tamba Tamba (Arabise…
@@ -67,13 +60,11 @@
             - p0376: “Beleke Beleke” in …ple believe that but for Beleke Beleke’s bath…
             - p0376: “Beleke Beleke” in …to her husband, however, Beleke Beleke was com…
             - p0382: “Kanda Kanda” in …-terrier, 180, 195, 214 Kanda Kanda, 47 Kas…
-[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
-            - p0166: 'musical score of the chorus, marked Allegretto, three staves, with the'
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0081: “upstream” (the book also has it hyphenated, 1×)
             - p0088: “titbit” (the book also has it hyphenated, 2×)
-            - p0093: “kamakumi” (the book also has it hyphenated, 5×)
             - p0176: “waterfowl” (the book also has it hyphenated, 1×)
             - p0233: “evildoer” (the book also has it hyphenated, 1×)
             - p0240: “henpecked” (the book also has it hyphenated, 2×)
@@ -87,4 +78,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: camp-and-tramp-african-wilds-torday v1 — 2 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 1, contents 2, accents 3, rare-forms 8, omitted-edges 1, doubled-words 11, image-titles 1, closed-compounds 11 — tools@879d233c4 2026-12-18
+preflight PASS: camp-and-tramp-african-wilds-torday v1 — 0 to fix, 1 waived; to look at: hyphen-joins 2, contents 2, accents 3, rare-forms 4, serial-commas 1, doubled-words 11, closed-compounds 10 — tools@802c2602d 2026-12-18

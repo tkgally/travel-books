@@ -81,5 +81,35 @@
  "toc": {
   "subtitles": "all"
  },
- "frontispiece": "p0010-1"
+ "frontispiece": "p0010-1",
+ "summary": "E. Torday, a Hungarian member of the council of the Royal Anthropological Institute, tells of his years in the Congo Free State from 1900 to 1907. He landed at Boma in March 1900 and travelled by river steamer and on foot up the Congo by Stanleyville and Kasongo towards Lake Tanganyika. After a short time at home he returned to the Kwango and Kwilu rivers, where he lived among the Bambala, Bayaka, Bapindji, and neighbouring peoples. Much of the book describes their customs, trade, law, warfare, and beliefs, and Chapters XVII and XVIII are folk tales he collected. The book gives views of Africans held by Europeans of its time.",
+ "omitted_from_reading": "The half-title, the book’s title printed above Chapter I, the printed contents, the list of illustrations, and the index are in the JSON only.",
+ "notes_on_text": [
+  "The dedication is in Hungarian: “This book is dedicated to his dear mother by the author.”",
+  "Each printed page has a running head in capitals naming a topic of that page; running heads are left out, as in all books of this edition.",
+  "The four photographs of the plate “Types of Natives” are shown as one picture, with the numbers of the caption."
+ ],
+ "subjects": [
+  "Congo Free State",
+  "Ethnography",
+  "Folklore"
+ ],
+ "waivers": [
+  {
+   "check": "image-titles",
+   "match": "p0166",
+   "why": "the printed music; its lettering (“Chorus.”, “Allegretto.”) is in the picture, and the words of the song are typed after it"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-18",
+  "pages": 17,
+  "words": 4398,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "camp-and-tramp-african-wilds-torday v1"
+ }
 }
