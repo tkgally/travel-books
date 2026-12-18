@@ -42,9 +42,10 @@ No new book. Read `metrics.md`, `errata.md`, `lessons.md` and the last five book
 Benchmarks before changing models or pipeline: 12–16 pages of a published book whose text has been through
 the re-transcription check and errata (the best ground truth available), `tools/score.py`, results in `metrics.md`.
 
-- **Since 2026-11-22 a session may start a book up to 50% of the context (before: 40%).** At each review, compare the
-  re-transcription checks (errors per 1,000 words) and the errata of the books begun above 40% (the context share after each book is in
-  `sessions.md`) with the earlier ones; if they are worse, put `RESUME.md` §3 back to 40% and 60% and tell Tom.
+- **Since 2026-12-18 a session publishes at most three books and starts a new one only under 40% of the context**
+  (Tom asked for two or three books a session; from 2026-11-22 to 2026-12-17 the limit was 50%, and sessions published
+  four to six books). The reviews no longer need to compare books begun above 40%. If the rows in `sessions.md` show
+  sessions regularly ending with fewer than two books for want of context, say so to Tom rather than raise the limits.
 
 ## Review log
 

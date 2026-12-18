@@ -1,9 +1,9 @@
 # Routine run
 
 You are starting a fresh session in the `travel-books` repository, called by a scheduled routine (or by Tom by
-hand). Nobody may be watching. Work through the project's tasks **one after another — normally more than one
-book in a session — until the session's budget is used** (§3), and leave everything committed, merged and
-written down. This file says how to pick the work, when to stop and how to leave it; the rules are in
+hand). Nobody may be watching. Work through the project's tasks **one after another — normally two or three
+books in a session, never more than three — until the session's budget is used** (§3), and leave everything
+committed, merged and written down. This file says how to pick the work, when to stop and how to leave it; the rules are in
 `CLAUDE.md` and the procedures in `notes/` and the skills.
 
 ## 1. Orient
@@ -59,9 +59,10 @@ next piece is whatever now comes first here.
    vet more (skill `select-book`; for JATSI, `notes/jatsi.md` §"Choosing the next JATSI books"). This comes
    before a new book only when the kind of book that is due has none left to start; otherwise it is the last
    piece of work of the session, done while a model run is going or once no new book is to be started (§3).
+   Vet only as many as bring the queue back to those numbers.
 6. **Every fifth published book, or when `notes/metrics.md` shows a problem**: a review
    (`notes/improvement.md`) before the next new book. It is one piece of work like the others, and the session
-   goes on to a book after it if the budget allows — except that a book is not published in the session that
+   goes on to a book after it if the budget and the cap on books (§3) allow — except that a book is not published in the session that
    changed a check the book had failed (CLAUDE.md).
 
 The stages of a book: (a) get the scan, check it, map it, cache it in Drive, start the drafts; (b) corrections
@@ -71,23 +72,34 @@ checkpoint for the next.
 
 ## 3. How long a session runs
 
-Tom (2026-11-20): sessions are to run longer, doing more than one book where possible, up to a reasonable
-fraction of the context window. The measure is `python3 tools/session_meter.py` (tokens in the context, the
-share of the window, whether the conversation has been summarized, hours since the start). Run it **after
-every finished piece of work and every checkpoint**, and write its line in the book's log at each checkpoint.
+Tom (2026-12-18): **about two or three books a session**, to spend about half the tokens that the sessions of
+early December did (four to six books each). His earlier wish (2026-11-20) for sessions doing more than one book
+stands, within this cap.
+
+**The cap on books.** A session publishes **at most three books**. A new book is begun only while the books
+published in this session plus the books in hand (a book carried over from an earlier session counts as in
+hand) number fewer than three, and **at most two books are in flight at a time**. A book begun under the cap is
+finished or brought to a checkpoint as usual. Once the cap is reached, or no new book may be begun, do only the
+work from §2 that is due (an open erratum, confirmed audit errors, a review that is due, vetting if a queue is
+short), then close: the rest of the budget is left unspent on purpose. Errata and confirmed audit errors are
+new versions, not new books, and do not count towards the cap.
+
+The measure of context is `python3 tools/session_meter.py` (tokens in the context, the share of the window,
+whether the conversation has been summarized, hours since the start). Run it **after every finished piece of
+work and every checkpoint**, and write its line in the book's log at each checkpoint.
 
 | The meter says | Then |
 |---|---|
-| under **50%**, never summarized | take the next piece of work from §2, a new book included |
-| **50% to 65%**, never summarized | no new book. Finish the book in hand if it is at stage (c) or close to it; otherwise bring it to its next checkpoint. Small work that needs little reading may still be done (an erratum, vetting candidates by subagents) |
-| over **65%**, or summarized at any time | finish the step in hand, checkpoint, and close the session (§5) |
+| under **40%**, never summarized | take the next piece of work from §2, a new book included if the cap allows |
+| **40% to 50%**, never summarized | no new book. Finish the book in hand if it is at stage (c) or close to it; otherwise bring it to its next checkpoint. Small work that is due and needs little reading may still be done (an erratum, vetting candidates by subagents) |
+| over **50%**, or summarized at any time | finish the step in hand, checkpoint, and close the session (§5) |
 
-- The figures were 40% and 60% until 2026-11-22, when Tom asked for 50% or 60% if accuracy is in no danger. They
-  are safe because the reading that decides accuracy (drafts, corrections, judge, re-transcription checks, spot-reads) is done by
-  headless calls and subagents that start empty, not in this conversation. What a full conversation risks is the
-  session's own judgement late on (structure, contents, the checks of candidates on crops): so above 50% do not
-  skip or shorten a step of `workflow.md`, and the reviews compare the books begun above 40% with the earlier ones
-  (`notes/improvement.md`); if their re-transcription checks or errata are worse, go back to 40%.
+- The limits were 40% and 60% until 2026-11-22, then 50% and 65% until 2026-12-18, when the cap on books made
+  three books the most a session does (about 35% of the window at the rates of December). The reading that
+  decides accuracy (drafts, corrections, judge, re-transcription checks, spot-reads) is done by headless calls
+  and subagents that start empty, not in this conversation; what a full conversation risks is the session's own
+  judgement late on (structure, contents, the checks of candidates on crops), so never skip or shorten a step
+  of `workflow.md` to fit a book into a session: leave it at a checkpoint for the next one.
 - **At least one piece of work is done in every session**, whatever the meter says at the start.
 - **No meter** (it finds no transcript): at most two books published or one long book advanced, then close.
 - **After a summary** the earlier conversation is gone from view: read this file's §4 and §5 and the book's log
@@ -106,8 +118,9 @@ every finished piece of work and every checkpoint**, and write its line in the b
   - vetting candidates and other searching: subagents, three at a time (`select-book` step 6);
   - while a model run is going in the background, do work that needs no result of it (the next book's
     eligibility re-check and scan check, the summary, the contents) rather than watching the run.
-- The numbers in the table are a first setting. Every session's row in `notes/sessions.md` shows what a book
-  costs in context and in hours; a review (`notes/improvement.md`) changes the table when the rows say so.
+- The numbers in the table are a setting. Every session's row in `notes/sessions.md` shows what a book
+  costs in context and in hours; a review (`notes/improvement.md`) may change the table when the rows say so,
+  but the cap of three books is Tom's and changes only when he says.
 
 ## 4. While working
 
