@@ -132,6 +132,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A picture printed beside or above the `#` heading of a division left out of the reading editions (advertisements,
   title page) belongs after that heading in the page file; before it, it ends the previous chapter (*West Coast of
   Africa*: the royal arms of the advertisements showed at the end of the last chapter).
+- A cut at the foot of a page whose last paragraph runs on into a verse on the next page ends up between the sentence and its verse (the compiler places it after the joined paragraph): move the cut above the page’s last paragraph (*Notes in Japan* p0127, 2026-12-18: caught by the rendered look).
 - A plate bound in the middle of a sentence that goes on after a verse on the next page (the compiler cannot join prose across the verse) splits the sentence: `leaf_order` reads the page after the plate first (*The Antipodes and Round the World*, p0218, 2026-12-04: caught by the rendered look).
 - A plate bound just before the page it faces, where a letter or section begins, ends the division before; `leaf_order` reads it after that page (*A Trip to Mexico*: 3 plates; caught by the rendered look).
 - Tissue guards over plates show the plate or the facing text through: leave them out of the draft (they invite ghost text) and waive each in `leaves`.
