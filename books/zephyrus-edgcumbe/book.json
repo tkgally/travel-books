@@ -1,7 +1,7 @@
 {
  "id": "zephyrus-edgcumbe",
- "version": 3,
- "date": "2026-11-22",
+ "version": 4,
+ "date": "2026-12-18",
  "title": "Zephyrus",
  "subtitle": "A Holiday in Brazil and on the River Plate",
  "short_title": "Zephyrus",
@@ -49,6 +49,11 @@
    "version": 3,
    "date": "2026-11-22",
    "note": "Title page typed line by line as printed."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-18",
+   "note": "A sentence split in two by a picture joined again: p. 93 (“proximity of / Flores Island”) (the line after the picture runs on in print; found at the review after 243 books, checked on the scan)."
   }
  ],
  "waivers": [
@@ -127,7 +132,7 @@
   "The drawings in the text are by the author."
  ],
  "audit": {
-  "version": 3,
+  "version": 4,
   "date": "2026-11-20",
   "pages": 8,
   "recall": "29/29 (6 random pages) and 10/10 (the 2 pages from the UC scan)",

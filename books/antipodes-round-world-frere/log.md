@@ -51,6 +51,7 @@ Runs: draft opus 657 pages $45.14 (no refusals, no 〓); corrections sonnet 657 
 |---|---|---|---|---|
 | 1 | 2026-12-04 | preflight PASS: antipodes-round-world-frere v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 9, rare-forms 7, serial-commas 6, doubled-words 3 — tools@278820bd5 2026-12-04 | 6 pages, 30/30, 0 real errors | rendered look (Opus subagent): one plate moved by `leaf_order` |
 | 2 | 2026-12-05 | preflight PASS: antipodes-round-world-frere v2 — 0 to fix, 4 waived; to look at: hyphen-joins 3, folios 2, accents 9, rare-forms 7, serial-commas 7, doubled-words 3 — tools@6bc4c6e50 2026-12-05 | 6 pages, 30/30, 0 real errors | second edition; rendered look: no faults |
+| 3 | 2026-12-18 | preflight PASS: antipodes-round-world-frere v3 — 0 to fix, 4 waived; to look at: hyphen-joins 3, folios 2, openings 1, accents 9, rare-forms 4, serial-commas 7, doubled-words 3, closed-compounds 25 — tools@71dc286c4 2026-12-18 | as before (text unchanged except listed fixes) | erratum of 2026-12-17: a sentence split by a picture at p. 303 joined (`[[cont]]`; run-on line on the scan) |
 
 ## Known issues
 The brace groups of the Chinese fortune slips (p. 298) are shown as plain lines; notes of several paragraphs are run together.

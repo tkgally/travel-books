@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - (and 3 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
@@ -33,6 +33,7 @@
             - p0010: '“Our Colonials”—Rarotonga—Calling on a Queen—Maids of Honour on all fo'
             - p0010: 'Tahiti—Papeëte by sunrise—Papeëte in full sunshine—Sunday service—Cong'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
@@ -55,12 +56,14 @@
             - samoa: samoa (p0010, p0013, p0024, p0035, p0036, p0037…); sàmoa (p0036, p0100)
             - via: via (p0011, p0178, p0179); viâ (p0036, p0041, p0042, p0043, p0091, p0200…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0065: “mysel” — “myself” is common (2382; a letter dropped or transposed?)
-            - p0145: “aiment” — “raiment” is common (41; a letter dropped or transposed?)
-            - p0171: “erhaps” — “perhaps” is common (2694; a letter dropped or transposed?)
-            - p0200: “plendid” — “splendid” is common (983; a letter dropped or transposed?)
-            - p0245: “monthy” — “monthly” is common (72; a letter dropped or transposed?)
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0065: “mysel” — “myself” is common (4543; a letter dropped or transposed?)
+            - p0145: “aiment” — “raiment” is common (90; a letter dropped or transposed?)
+            - p0171: “erhaps” — “perhaps” is common (5258; a letter dropped or transposed?)
+            - p0200: “plendid” — “splendid” is common (1980; a letter dropped or transposed?)
+            - p0205: “hankers” — “bankers” is common (61)
+            - p0245: “monthy” — “monthly” is common (148; a letter dropped or transposed?)
+            - p0295: “rusts” — “trusts” is common (40; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Edward Reeves, a New Zealander and the author of “Homew…
@@ -77,6 +80,27 @@
             - p0145: “Etu etu” in …dmaster of Tahiti. ; Etu etu. (Airs Tah…
             - p0175: “Loma Loma” in …between Mango Island and Loma Loma. They sta…
             - p0263: “Bora Bora” in …een of Raiatea. Queen of Bora Bora Island. A…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (14)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0036: “mailboat” (the book also has it hyphenated, 1×)
+            - p0057: “doorposts” (the book also has it hyphenated, 1×)
+            - p0057: “knicknacks” (the book also has it hyphenated, 1×)
+            - p0060: “breadfruit” (the book also has it hyphenated, 17×)
+            - p0066: “eyeglass” (the book also has it hyphenated, 2×)
+            - p0078: “flagpole” (the book also has it hyphenated, 1×)
+            - p0087: “subdivided” (the book also has it hyphenated, 1×)
+            - p0087: “subdivisions” (the book also has it hyphenated, 1×)
+            - p0088: “beachcomber” (the book also has it hyphenated, 5×)
+            - p0174: “shipmasters” (the book also has it hyphenated, 1×)
+            - p0198: “footnote” (the book also has it hyphenated, 1×)
+            - p0244: “bandstand” (the book also has it hyphenated, 1×)
+            - p0257: “limejuice” (the book also has it hyphenated, 1×)
+            - p0262: “pineapples” (the book also has it hyphenated, 2×)
+[ look (2)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0098: 'nay, ofttimes strengthens it. Robert Browning felt this trut'
+            - p0296: 'of inordinate punishment and with greed of inordinate reward'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0237: “act The” in …onicle the extraordinary act The numerous islands o…
             - p0241: “in The” in …the congregation joining in The airs are excee…
@@ -85,4 +109,4 @@
             - p0282: “atmosphere There” in …n bred in this congenial atmosphere There are, however,…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: brown-men-women-reeves v3 — 0 to fix, 11 waived; to look at: hyphen-joins 1, quote-balance 2, contents 9, accents 14, rare-forms 5, serial-commas 5, doubled-words 5, missing-stop 5 — tools@afe8892f 2026-11-29
+preflight PASS: brown-men-women-reeves v4 — 0 to fix, 11 waived; to look at: hyphen-joins 1, quote-balance 2, contents 9, accents 14, rare-forms 7, serial-commas 5, doubled-words 5, closed-compounds 14, after-block 2, missing-stop 5 — tools@71dc286c4 2026-12-18

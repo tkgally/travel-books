@@ -1,7 +1,7 @@
 {
  "id": "antipodes-round-world-frere",
- "version": 2,
- "date": "2026-12-05",
+ "version": 3,
+ "date": "2026-12-18",
  "title": "The Antipodes and Round the World",
  "subtitle": "Or, Travels in Australia, New Zealand, Ceylon, China, Japan, and California",
  "short_title": "The Antipodes and Round the World",
@@ -73,6 +73,11 @@
    "version": 2,
    "date": "2026-12-05",
    "note": "Transcribed afresh from the “Second Edition, Corrected” of 1870 (University of California copy) in place of the first edition (Tom Gally’s decision), with pp. 234–235, missing from that copy, from the first edition; the Preface to the Second Edition added; pictures cropped from the new scan."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-18",
+   "note": "A sentence split in two by a picture joined again: p. 303 (“name of / ‘Wang.’”) (the line after the picture runs on in print; found at the review after 243 books, checked on the scan)."
   }
  ],
  "frontispiece": "p0008-1",
@@ -154,11 +159,12 @@
   }
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-12-05",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }
