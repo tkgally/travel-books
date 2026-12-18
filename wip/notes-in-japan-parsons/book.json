@@ -70,11 +70,27 @@
  "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, and the publisher’s advertisement page are in the JSON only.",
  "notes_on_text": [
   "Each essay has a half-title page; the title repeated above the essay’s first page is left out.",
-  "Many of the full-page pictures are printed sideways in the book; they are shown upright."
+  "Many of the full-page pictures are printed sideways in the book; they are shown upright.",
+  "A blot in the scanned copy covers the beginnings of three lines of the footnote on page 67; the words there (“no Omi”, “may be ro-”, “heart h-”) are taken from another copy of the same edition (University of California, notesinjapan00parsrich).",
+  "The Japanese poem on page 67 and the name of the temple Seiganji in a drawing are typed after the pictures; the Japanese lettering in the drawings of the dedication and of a badge on page 2 is shown only in the pictures."
  ],
  "subjects": [
   "Japan",
   "Gardens",
   "Painting"
- ]
+ ],
+ "keep_hyphens": [
+  "p0143"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-18",
+  "pages": 17,
+  "words": 4025,
+  "differences": 10,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "notes-in-japan-parsons v1"
+ }
 }
