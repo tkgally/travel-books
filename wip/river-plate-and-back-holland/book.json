@@ -108,5 +108,16 @@
    "match": "p0008",
    "why": "the reverse of the printed tissue guard (p0007): only show-through, not transcribed"
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-19",
+  "pages": 17,
+  "words": 5148,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "river-plate-and-back-holland v1"
+ }
 }
