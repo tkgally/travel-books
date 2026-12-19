@@ -1,0 +1,77 @@
+{
+ "id": "bosnia-herzegovina-holbach",
+ "version": 1,
+ "date": "2026-12-19",
+ "title": "Bosnia and Herzegovina: Some Wayside Wanderings",
+ "short_title": "Bosnia and Herzegovina",
+ "authors": [
+  {
+   "name": "Maude M. Holbach",
+   "sort": "Holbach, Maude M."
+  }
+ ],
+ "place": "London; New York",
+ "publisher": "John Lane, The Bodley Head; John Lane Company",
+ "year": 1910,
+ "regions": [
+  "Bosnia and Herzegovina"
+ ],
+ "period": "1908",
+ "source": {
+  "ia_identifier": "bosniaherzegovin00holb",
+  "contributor": "University of California Libraries (UC San Diego)",
+  "hidden_leaves": [
+   0,
+   360,
+   361,
+   362,
+   363
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-19",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0347",
+   "kind": "index"
+  },
+  {
+   "at": "p0353",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "summary": "",
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "subjects": [],
+ "keep_hyphens": [],
+ "edition_statement": "First edition (dated MCMX; published 1909)"
+}

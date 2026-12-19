@@ -1,0 +1,80 @@
+{
+ "id": "river-plate-and-back-holland",
+ "version": 1,
+ "date": "2026-12-19",
+ "title": "To the River Plate and Back",
+ "subtitle": "The Narrative of a Scientific Mission to South America, with Observations upon Things Seen and Suggested",
+ "short_title": "To the River Plate and Back",
+ "authors": [
+  {
+   "name": "W. J. Holland",
+   "sort": "Holland, W. J."
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "G. P. Putnam’s Sons (The Knickerbocker Press)",
+ "year": 1913,
+ "regions": [
+  "Brazil",
+  "Uruguay",
+  "Argentina",
+  "Trinidad and Tobago"
+ ],
+ "period": "1912",
+ "source": {
+  "ia_identifier": "toriverplateback00holluoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [],
+  "extra_leaves": {
+   "p0222a": {
+    "ia_identifier": "toriverplateback00hollrich",
+    "n": 224,
+    "what": "the plate “Snap-shots in Buenos Aires” (facing p. 156), missing from the Toronto copy"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-19",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0471",
+   "kind": "index"
+  },
+  {
+   "at": "p0487",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "summary": "",
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "subjects": [],
+ "keep_hyphens": []
+}
