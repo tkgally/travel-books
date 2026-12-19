@@ -1,0 +1,113 @@
+{
+ "id": "bosnia-herzegovina-holbach",
+ "version": 1,
+ "date": "2026-12-19",
+ "title": "Bosnia and Herzegovina: Some Wayside Wanderings",
+ "short_title": "Bosnia and Herzegovina",
+ "authors": [
+  {
+   "name": "Maude M. Holbach",
+   "sort": "Holbach, Maude M."
+  }
+ ],
+ "place": "London; New York",
+ "publisher": "John Lane, The Bodley Head; John Lane Company",
+ "year": 1910,
+ "regions": [
+  "Bosnia and Herzegovina",
+  "Montenegro",
+  "Croatia"
+ ],
+ "period": "1908",
+ "source": {
+  "ia_identifier": "bosniaherzegovin00holb",
+  "contributor": "University of California Libraries (UC San Diego)",
+  "hidden_leaves": [
+   0,
+   359,
+   360,
+   361,
+   362,
+   363
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-19",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "title": "Book title above Chapter I"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0347",
+   "kind": "index"
+  },
+  {
+   "at": "p0353",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "summary": "Maude M. Holbach, who had written an earlier book on Dalmatia, travelled through Bosnia and Herzegovina in the early summer and autumn of 1908, the year Austria-Hungary annexed the two provinces, with O. Holbach, whose photographs illustrate the book. From Gravosa on the Dalmatian coast the journey went by Mostar and Jablanica to Jajce and Banjaluka, then by Travnik to Sarajevo and the spa of Ilidze. Later chapters follow the Drina by raft, a visit to the castle of the Beg of Rataj, the road by the Sutjeska valley into the Sandjak of Novi Bazar, and Plevlje as the Austrian troops were leaving it, then Cajnica, Trebinje, and the railway north to Bosna Brod. She writes of towns, markets, mosques, and churches, of the dress and customs of Muslims, Orthodox, and Catholics, of local legends, and of the people she met.",
+ "omitted_from_reading": "The half-titles, the printed contents, the list of illustrations, the book’s title repeated above Chapter I, the index, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Many of the photographs are printed sideways in the book; they are shown upright.",
+  "The folding map was photographed twice in the scanned copy, once folded and once opened; only the opened map is shown."
+ ],
+ "subjects": [
+  "Bosnia and Herzegovina",
+  "Balkans",
+  "Annexation crisis of 1908"
+ ],
+ "keep_hyphens": [],
+ "edition_statement": "First edition (dated MCMX; published 1909)",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0343",
+   "why": "the folding map photographed while still folded (half of it); the map opened is p0344"
+  }
+ ],
+ "ornaments": [
+  "p0009-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-19",
+  "pages": 17,
+  "words": 3137,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "bosnia-herzegovina-holbach v1"
+ }
+}

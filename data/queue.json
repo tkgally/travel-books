@@ -4886,11 +4886,13 @@
    "place": "London; New York",
    "publisher": "John Lane, The Bodley Head; John Lane Company",
    "images": 362,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "eligibility": "Vetted 2026-12-18 (Opus subagent). pg_catalog.csv (whole): no Holbach but d'Holbach. Online Books Page and A Celebration of Women Writers: IA and HathiTrust page images only. Wikisource: a PDF of the scan only. UMich 'Travels in Southeastern Europe': page images with OCR (does not count). Two quoted sentences: nothing. Reprints: Palala 2016, Creative Media Partners 2023 (print on demand); a Croatian translation does not count. Not checked: Faded Page, WorldCat. Re-checked 2026-12-19 (one web search: no Gutenberg or other reading text, no real reprint).",
    "note": "UC San Diego copy (University of California Libraries), 400 ppi, jp2. Text pp. 7–243 (p. 243 unnumbered, 'The End'), index to p. 248; frontispiece 'A Bit of Old Mostar', 47 photograph plates by O. Holbach with blank backs, a folding map at leaf 344. The OCR breaks up the list of illustrations: check it against the plates. Diacritics in place names. Preface dated Ragusa, 10 December 1908. Journeys through Bosnia and Herzegovina, a raft down the Drina, the annexation crisis of October 1908, a trip into the Sandjak of Novi Bazar; chapter I introductory, some local history and legend.",
-   "started": "2026-12-19"
+   "started": "2026-12-19",
+   "version": 1,
+   "published": "2026-12-19"
   }
  ],
  "rejected": [
