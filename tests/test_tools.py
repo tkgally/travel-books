@@ -3259,6 +3259,15 @@ class MovePictures(unittest.TestCase):
         page = "[[page 6]]\n\n[[image: a street]]\n[[caption]] A Street\n\nThe trip was quiet.\n"
         self.assertEqual(mp.move(page), (page, 0))
 
+    def test_two_pictures_inside_a_hyphenated_word(self):
+        # *To the River Plate and Back* p0134 (2026-12-19): the corrections pass set two figures between "en-" and
+        # "[[cont]]able", and the tool, which looked for text right after one picture, left the word split
+        import move_pictures as mp
+        page = ("pruned back to en-\n\n[[image: coffee in bloom]]\n[[caption]] Fig. 8.\n\n[[image: coffee in fruit]]\n"
+                "[[caption]] Fig. 9.\n\n[[cont]]able the pickers to reach them.\n\nNext.\n")
+        self.assertEqual(mp.move(page), ("pruned back to enable the pickers to reach them.\n\n[[image: coffee in bloom]]\n"
+                                          "[[caption]] Fig. 8.\n\n[[image: coffee in fruit]]\n[[caption]] Fig. 9.\n\nNext.\n", 2))
+
     def test_left_alone(self):
         import move_pictures as mp
         for page in ("We camped.\n\n[[image: a tent]]\n[[caption]] Camp\n\nthe next day was fine.",   # closed sentence, no [[cont]]
