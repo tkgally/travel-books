@@ -42,12 +42,21 @@ def move(text):
                 out.extend(blocks[i:j])
                 i, n = j + 1, n + (j - i)
                 continue
-        if (b.startswith("[[image:") and out and i + 1 < len(blocks) and _is_text(_last_line(out[-1]))
-                and (CONT.match(blocks[i + 1])
-                     or (re.match(r"[‘“(]?[a-z]", blocks[i + 1]) and not re.search(r"[.!?:;”’)\]—]\s*$", _last_line(out[-1]))))):
-            out[-1] = out[-1].rstrip() + " " + CONT.sub("", blocks[i + 1]).lstrip()
-            out.append(b)
-            i, n = i + 2, n + 1
+        # a run of pictures (each with its caption) between the two halves of a paragraph (*To the River Plate and
+        # Back* p0134: two figures, inside a word split at a line end)
+        j = i
+        while j < len(blocks) and blocks[j].startswith("[[image:"):
+            j += 1
+        if (j > i and out and j < len(blocks) and _is_text(_last_line(out[-1]))
+                and (CONT.match(blocks[j])
+                     or (re.match(r"[‘“(]?[a-z]", blocks[j]) and not re.search(r"[.!?:;”’)\]—]\s*$", _last_line(out[-1]))))):
+            before, after = out[-1].rstrip(), CONT.sub("", blocks[j]).lstrip()
+            if re.search(r"[a-z]-$", before) and re.match(r"[a-z]", after):
+                out[-1] = before[:-1] + after          # a word split at a line end: joined, the hyphen dropped
+            else:
+                out[-1] = before + " " + after
+            out.extend(blocks[i:j])
+            i, n = j + 1, n + (j - i)
             continue
         out.append(b)
         i += 1
