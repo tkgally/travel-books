@@ -165,8 +165,28 @@
   "Japan",
   "Voyages"
  ],
- "keep_hyphens": [],
+ "keep_hyphens": [
+  "p0042",
+  "p0043",
+  "p0092",
+  "p0104",
+  "p0223",
+  "p0230",
+  "p0326",
+  "p0333"
+ ],
  "ornaments": [
   "p0011-1"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-19",
+  "pages": 17,
+  "words": 4352,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japan-and-around-the-world-spalding v1"
+ }
 }

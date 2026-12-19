@@ -16,10 +16,22 @@ Chapter headings “CHAPTER N.” only (subjects in the contents); running heads
 Draft: leaves 10–310, 313–406.
 
 ## Decisions
+- Title page typed line by line; “THE JAPAN EXPEDITION” at its head (dropped by the verifier and the judge) restored; the publisher's device cropped as an ornament (p0011-1); the LoC copyright stamp left out of the text.
+- Chapters are headed “Chapter N.” only; the printed contents gives long summaries. Contents entries: editor's short titles (places and events) as `toc_title` (“Chapter I. Madeira” …), said in `notes_on_text`; the summaries stay in the JSON (assumed; preflight `contents` lists the 15 summaries by design). The book's title above Chapter I is a `front` division; the repeated “Contents.” at the top of p0016 left out as a running head.
+- Small-type documents (the President's and Perry's letters, treaty articles, additional articles with the Dutch version, the Loo-Choo compact, a letter with “A Great Secret”) set as blockquotes consistently across page breaks (spot-read); the appendix, wholly in small type, is a division of plain paragraphs.
+- Printer's errors marked (10): aud ×3, drawiugs, artifical, mauufacture, intesected, poiut, Arrrival (contents), a stray stop “what.”. Kept as printed: embassador, Buddism, interpretors, yard's, fétê champétre, Kóóda, borro, hën, sée, Tumaï, dépôt/depot. A judge spot overturned: “checks” → “cheeks” (p0343, the print has cheeks); “great great grandson” → “great grandson” (p0120, an unapplied verifier correction, right on the scan).
+- The frontispiece caption is partly lost at the gutter: `[[supplied Japa]]nese`.
+- keep_hyphens: commander-in-chief (p0042, p0043), half-rupee, water-tank, steaming-weather, Oho-sima, eighty-seven, tea-trade.
+- Cover: the title page (the cloth cover has no title). Plates are tinted lithographs, all printed sideways: turned upright, in colour.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-19 | Opus | 395 | 27.46 | leaves 10–310, 313–406; none refused; 〓 only on the frontispiece caption |
+| corrections | 2026-12-19 | Sonnet | 395 | 13.80 | 22 changes; 14 spots |
+| judge | 2026-12-19 | Opus | 14 | 0.43 | 1 could not undo (a doubled comma) |
+| crops, spot-read, rendered look | 2026-12-19 | Opus subagents | — | — | 8 plates + cover; spot-read about 40 edits |
+| re-transcription check | 2026-12-19 | Opus | 17 | 1.79 | 4,352 words; 2 differences, both the re-reader's |
 
 ## Versions
 
