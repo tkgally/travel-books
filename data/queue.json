@@ -4538,10 +4538,11 @@
    "place": "New York and London",
    "publisher": "G. P. Putnam's Sons (The Knickerbocker Press)",
    "images": 496,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-12",
-   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no match. Online Books Page: none. Wikisource: nothing. Sentence search (“I have always heard that your people are horrid”): nothing. Biodiversity Heritage Library has page images with OCR (does not count). Reprints: print on demand only. Rule 4: first-person narrative of the author's 1912 journey. Not checked: Faded Page, WorldCat.",
-   "note": "University of Toronto scan, 500 ppi, jp2 (alternatives: toriverplateback00holl, toriverplateback00hollrich, cu31924021078161). About xviii + 387 pp.; page map continuous to p. 387. 8 colour plates from the author's sketches, about 32 halftone plates (many with two photographs) and 32 figures in the text: heavy image work. Holland, director of the Carnegie Museum, takes a replica of Diplodocus to La Plata in 1912: Bahia, Rio, Santos, Montevideo, Buenos Aires, La Plata, the Paraná delta, Tucumán, São Paulo, home by Trinidad. Chapter I a short popular account of the geological ages."
+   "eligibility": "Vetted 2026-12-12 (Opus subagent). PG catalogue (whole file): no match. Online Books Page: none. Wikisource: nothing. Sentence search (“I have always heard that your people are horrid”): nothing. Biodiversity Heritage Library has page images with OCR (does not count). Reprints: print on demand only. Rule 4: first-person narrative of the author's 1912 journey. Not checked: Faded Page, WorldCat. Re-checked 2026-12-19 (one web search: no Gutenberg or other reading text, no real reprint).",
+   "note": "University of Toronto scan, 500 ppi, jp2 (alternatives: toriverplateback00holl, toriverplateback00hollrich, cu31924021078161). About xviii + 387 pp.; page map continuous to p. 387. 8 colour plates from the author's sketches, about 32 halftone plates (many with two photographs) and 32 figures in the text: heavy image work. Holland, director of the Carnegie Museum, takes a replica of Diplodocus to La Plata in 1912: Bahia, Rio, Santos, Montevideo, Buenos Aires, La Plata, the Paraná delta, Tucumán, São Paulo, home by Trinidad. Chapter I a short popular account of the geological ages.",
+   "started": "2026-12-19"
   },
   {
    "ia": "cu31924023017704",
@@ -4885,10 +4886,11 @@
    "place": "London; New York",
    "publisher": "John Lane, The Bodley Head; John Lane Company",
    "images": 362,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-18",
-   "eligibility": "Vetted 2026-12-18 (Opus subagent). pg_catalog.csv (whole): no Holbach but d'Holbach. Online Books Page and A Celebration of Women Writers: IA and HathiTrust page images only. Wikisource: a PDF of the scan only. UMich 'Travels in Southeastern Europe': page images with OCR (does not count). Two quoted sentences: nothing. Reprints: Palala 2016, Creative Media Partners 2023 (print on demand); a Croatian translation does not count. Not checked: Faded Page, WorldCat.",
-   "note": "UC San Diego copy (University of California Libraries), 400 ppi, jp2. Text pp. 7–243 (p. 243 unnumbered, 'The End'), index to p. 248; frontispiece 'A Bit of Old Mostar', 47 photograph plates by O. Holbach with blank backs, a folding map at leaf 344. The OCR breaks up the list of illustrations: check it against the plates. Diacritics in place names. Preface dated Ragusa, 10 December 1908. Journeys through Bosnia and Herzegovina, a raft down the Drina, the annexation crisis of October 1908, a trip into the Sandjak of Novi Bazar; chapter I introductory, some local history and legend."
+   "eligibility": "Vetted 2026-12-18 (Opus subagent). pg_catalog.csv (whole): no Holbach but d'Holbach. Online Books Page and A Celebration of Women Writers: IA and HathiTrust page images only. Wikisource: a PDF of the scan only. UMich 'Travels in Southeastern Europe': page images with OCR (does not count). Two quoted sentences: nothing. Reprints: Palala 2016, Creative Media Partners 2023 (print on demand); a Croatian translation does not count. Not checked: Faded Page, WorldCat. Re-checked 2026-12-19 (one web search: no Gutenberg or other reading text, no real reprint).",
+   "note": "UC San Diego copy (University of California Libraries), 400 ppi, jp2. Text pp. 7–243 (p. 243 unnumbered, 'The End'), index to p. 248; frontispiece 'A Bit of Old Mostar', 47 photograph plates by O. Holbach with blank backs, a folding map at leaf 344. The OCR breaks up the list of illustrations: check it against the plates. Diacritics in place names. Preface dated Ragusa, 10 December 1908. Journeys through Bosnia and Herzegovina, a raft down the Drina, the annexation crisis of October 1908, a trip into the Sandjak of Novi Bazar; chapter I introductory, some local history and legend.",
+   "started": "2026-12-19"
   }
  ],
  "rejected": [
