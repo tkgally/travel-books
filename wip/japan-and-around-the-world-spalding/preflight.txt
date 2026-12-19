@@ -1,0 +1,128 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (6)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] with nothing to continue, treated as a new block: p0177
+            - [[cont]] with nothing to continue, treated as a new block: p0179
+            - [[cont]] with nothing to continue, treated as a new block: p0308
+            - [[cont]] with nothing to continue, treated as a new block: p0338
+            - [[cont]] with nothing to continue, treated as a new block: p0339
+            - [[cont]] with nothing to continue, treated as a new block: p0367
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: insert …ouwillletusknowthem.[]→[[[break]]]…
+[ FAIL (2)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'at you will let us know them. [[break]] With regard to going t'…
+            - text: …'will let us know them. [[break]] With regard to going through '…
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (2)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0396:  “ longitude'…
+            - p0396:  “ longitude'…
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0042: … the commander-|in-chief who fi… (hyphen removed; check) — the book hyphenates other “commander-” words: keep_hyphens?
+            - hyphen join at p0043: … the commander-|in-chief, who w… (hyphen removed; check) — the book hyphenates other “commander-” words: keep_hyphens?
+            - hyphen join at p0092: … muster a half-|rupee, get into… (hyphen removed; check) — the book hyphenates other “half-” words: keep_hyphens?
+            - hyphen join at p0104: …poses, a water-|tank, a spare s… (hyphen removed; check) — the book hyphenates other “water-” words: keep_hyphens?
+            - hyphen join at p0122: …tion was as un-|bounded as his … (hyphen removed; check)
+            - hyphen join at p0166: … near a breast-|work, dressed i… (hyphen removed; check)
+            - hyphen join at p0223: … fine steaming-|weather. We sto… (hyphen removed; check)
+            - hyphen join at p0230: …was <i>Oho</i>-|<i>sima</i>—the… (hyphen removed; check) — the book prints “oho-sima” elsewhere: keep_hyphens?
+            - hyphen join at p0258: …w, unintelligi-|ble voice. His … (hyphen removed; check)
+            - hyphen join at p0310: …o the reorgani-|zation of their… (hyphen removed; check)
+            - hyphen join at p0326: …ff, was eighty-|seven paces. Th… (hyphen removed; check) — the book hyphenates other “eighty-” words: keep_hyphens?
+            - hyphen join at p0333: …y on their tea-|trade by inland… (hyphen removed; check)
+            - hyphen join at p0335: …as the culmina-|ting point of t… (hyphen removed; check)
+            - (and 28 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0405: page 1 after page 377 (p0403)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0043: closing ” with no opening “: 'Stationed in the East India, China, and Japan Seas.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (15)] contents: entries of the printed contents with no matching heading
+            - p0015: 'Leave the United States—“Old Ironsides” Mississippi—A Man-of-War at Ni'
+            - p0015: 'At Sea again—The Canaries—The “Trades,” Incipient and Real—Man-of-War '
+            - p0015: 'Cape of Good Hope—Shadows—Cape Town—Sights in the Street—Drive to Cons'
+            - p0015: 'Isle of France—John Bull under a Torrid Sun—Port Louis and its Bazar—D'
+            - p0016: '“Light, Ho!”—Ceylon’s Spicy Breezes, and Sir John Mandeville—Point de '
+            - p0016: 'Macao—The Donna Maria—Cathedrals and Forts—Camoens—An English Missiona'
+            - p0016: 'Great Loo-Choo Island—General Orders—Outer Door of the Hermetic Empire'
+            - p0016: 'Cipango—Japan an “Unknown Land”—Works on Japan—Kœmpfer—Japanese Mythol'
+            - p0016: 'Sounding-Spars—Foogee Yama—Entrance to the Bay of Yedo—Precautionary M'
+            - p0017: 'China—The Rebellion—Hong Hospitality—Blenheim Reach—Torrid—Consular Co'
+            - p0017: 'Leave China for Second Visit to Japan—Formosa—Napa-Keang—A Refugee not'
+            - p0017: 'Simoda or Lower Field—Surveying—Japanese Spies—Temples—Sintooism—Anoth'
+            - p0017: 'Departure for Hakodadi—Ohosima—Printing at Sea—Straits of Sangar—Arriv'
+            - p0018: 'Foogee—Return to Simoda—Additional Regulations—Veneration for Iyeyas—T'
+            - p0018: 'Hong Kong Again—Letters—The Intestine Troubles—Triangulating between H'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0013, p0015, p0016, p0017, p0018, p0019…); à (p0245)
+            - depot: depot (p0143, p0320, p0337); dépôt (p0017)
+            - hen: hen (p0117, p0148); hën (p0110)
+            - see: see (p0026, p0038, p0047, p0048, p0050, p0059…); sée (p0111)
+            - tumai: tumai (p0133, p0134, p0135, p0137, p0140, p0190…); tumaï (p0366)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0079: “aud” in …tent to Fortress Monroe, aud was garrisoned by a nati…
+            - p0292: “aud” in …welve hundred cash each, aud not directly to the sell…
+            - p0376: “aud” in …h he ran up to Shanghae, aud after a short stay there…
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0033: “borro” — “borrow” is common (122; a letter dropped or transposed?)
+            - p0049: “drawiugs” — “drawings” is common (176)
+            - p0072: “artifical” — “artificial” is common (600; a letter dropped or transposed?)
+            - p0126: “mauufacture” — “manufacture” is common (643)
+            - p0198: “intesected” — “intersected” is common (151; a letter dropped or transposed?)
+            - p0397: “poiut” — “point” is common (5939)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …der Commander Sydney Smith Lee, on a cruise of nearly two and a half years from No…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0125: “tick tick” in …rment, and imitated its “tick tick;” when th…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (18)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0020: “midday” (the book also has it hyphenated, 4×)
+            - p0030: “roadside” (the book also has it hyphenated, 2×)
+            - p0040: “smallpox” (the book also has it hyphenated, 1×)
+            - p0045: “midday” (the book also has it hyphenated, 4×)
+            - p0046: “wedgeshaped” (the book also has it hyphenated, 2×)
+            - p0047: “particolored” (the book also has it hyphenated, 2×)
+            - p0103: “wedgelike” (the book also has it hyphenated, 1×)
+            - p0138: “roadside” (the book also has it hyphenated, 2×)
+            - p0144: “whaleships” (the book also has it hyphenated, 2×)
+            - p0160: “steamship” (the book also has it hyphenated, 1×)
+            - p0170: “flagship” (the book also has it hyphenated, 26×)
+            - p0171: “horseshoe” (the book also has it hyphenated, 1×)
+            - p0189: “midday” (the book also has it hyphenated, 4×)
+            - p0290: “pigtail” (the book also has it hyphenated, 7×)
+            - p0293: “shopdoor” (the book also has it hyphenated, 1×)
+            - p0329: “lookouts” (the book also has it hyphenated, 2×)
+            - p0352: “pigtail” (the book also has it hyphenated, 7×)
+            - p0366: “lookout” (the book also has it hyphenated, 4×)
+[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0053: 'its booming reaching the now drowsy ear which was once attun'
+            - p0230: 'so this even chilling remembrance, brought up a warmth of re'
+            - p0309: 'the contrast showed them the defectiveness of their defences'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: japan-and-around-the-world-spalding v1 — 12 to fix, 0 waived; to look at: hyphen-joins 14, folios 1, quote-balance 1, contents 15, accents 5, misprints 3, rare-forms 6, serial-commas 1, doubled-words 1, closed-compounds 18, after-block 3 — tools@e35de0775 2026-12-19

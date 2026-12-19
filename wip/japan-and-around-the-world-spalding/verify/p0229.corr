@@ -1,0 +1,12 @@
+{"find": "R. N., and", "replace": "R. N.,, and"}
+{"find": "Ohosima", "replace": "Ohosima"}
+{"find": "R. N.,, and", "replace": "R. N., and"}
+{"find": "of Ohosima.", "replace": "of Ohosima."}
+{"find": "left a few days before", "replace": "left a few days before"}
+
+Wait — the above entries are no-ops or incorrect; the only needed change is the following:
+
+{"find": "Sunday: we", "replace": "Sunday: we"}
+{"find": "Mellville,” which", "replace": "Mellville,” which"}
+{"find": "Captain Beechy, R. N., and", "replace": "Captain Beechy, R. N., and"}
+{"find": "Ohosima.", "replace": "Ohosima."}

@@ -59,18 +59,114 @@
    "kind": "contents"
   },
   {
+   "at": "p0019",
+   "kind": "front",
+   "title": "Book title above Chapter I"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter",
+   "toc_title": "Chapter I. Madeira",
+   "n": 2
+  },
+  {
+   "at": "p0037",
+   "kind": "chapter",
+   "toc_title": "Chapter II. At Sea; St. Helena"
+  },
+  {
+   "at": "p0055",
+   "kind": "chapter",
+   "toc_title": "Chapter III. The Cape of Good Hope"
+  },
+  {
+   "at": "p0068",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Mauritius"
+  },
+  {
+   "at": "p0076",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Ceylon and Singapore"
+  },
+  {
+   "at": "p0101",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. Macao, Hong Kong, and Shanghai"
+  },
+  {
+   "at": "p0115",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Loo-Choo and the Bonin Islands"
+  },
+  {
+   "at": "p0148",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Japan: Its History and the Books about It"
+  },
+  {
+   "at": "p0159",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. First Visit to Japan: The Bay of Yedo"
+  },
+  {
+   "at": "p0192",
+   "kind": "chapter",
+   "toc_title": "Chapter X. China: Canton and Hong Kong"
+  },
+  {
+   "at": "p0222",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Second Visit to Japan: The Treaty"
+  },
+  {
+   "at": "p0284",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Simoda"
+  },
+  {
+   "at": "p0316",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. Hakodadi"
+  },
+  {
+   "at": "p0336",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. Return to Simoda; Leaving Japan"
+  },
+  {
+   "at": "p0371",
+   "kind": "chapter",
+   "toc_title": "Chapter XV. Hong Kong Again; Homeward"
+  },
+  {
    "at": "p0389",
    "kind": "appendix"
   },
   {
    "at": "p0405",
    "kind": "advertisements"
+  },
+  {
+   "at": "p0406",
+   "kind": "advertisements"
   }
  ],
  "frontispiece": "p0010-1",
- "summary": "",
- "omitted_from_reading": "",
- "notes_on_text": [],
- "subjects": [],
- "keep_hyphens": []
+ "summary": "J. W. Spalding sailed with Commodore Perry’s expedition to Japan on the steam frigate Mississippi, under Commander Sydney Smith Lee, on a cruise of nearly two and a half years from November 1852. Writing from scattered notes and memory, he describes the voyage out by Madeira, St. Helena, the Cape of Good Hope, Mauritius, Ceylon, Singapore, and China; the visits to Loo-Choo; the squadron’s three visits to Japan, the landings in the Bay of Yedo, and the treaty of 1854; and stays at Simoda and Hakodadi. He writes of ports, people, and life on a man-of-war, and prints official letters, orders, and the treaty’s articles; an appendix gives sailing directions and notes on currency and distances in Japan.",
+ "omitted_from_reading": "The printed contents and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The plates are printed sideways in the book; they are shown upright.",
+  "The caption of the frontispiece is partly lost at the edge of the scanned leaf; “Japanese” is read from what remains.",
+  "The chapters are headed only by their numbers; the summaries of the printed contents are in the JSON. The short titles of the chapters in the contents of this edition (places and events) are the editor’s."
+ ],
+ "subjects": [
+  "Perry Expedition",
+  "Japan",
+  "Voyages"
+ ],
+ "keep_hyphens": [],
+ "ornaments": [
+  "p0011-1"
+ ]
 }

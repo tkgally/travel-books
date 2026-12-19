@@ -1,0 +1,144 @@
+# tess_compare: 385 pages; 110 word items; 30 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0011: pitch 40 against the book's 51 (0.78): small type typed as body text?
+p0012: pitch 33 against the book's 51 (0.65): small type typed as body text?
+p0015: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0016: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0017: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0018: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0176: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0178: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0270: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0271: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0307: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0337: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0366: pitch 41 against the book's 51 (0.80): small type typed as body text?
+p0389: pitch 34 against the book's 51 (0.67): small type typed as body text?
+p0390: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0391: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0392: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0393: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0394: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0395: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0396: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0397: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0398: pitch 35 against the book's 51 (0.69): small type typed as body text?
+p0399: pitch 34 against the book's 51 (0.67): small type typed as body text?
+p0400: pitch 34 against the book's 51 (0.67): small type typed as body text?
+p0401: pitch 34 against the book's 51 (0.67): small type typed as body text?
+p0402: pitch 34 against the book's 51 (0.67): small type typed as body text?
+p0403: pitch 34 against the book's 51 (0.67): small type typed as body text?
+p0405: pitch 38 against the book's 51 (0.75): small type typed as body text?
+p0406: pitch 38 against the book's 51 (0.75): small type typed as body text?
+## Words
+p0018: print?   file “Intercourse”, tesseract “tercourse”
+p0018: print?   file “Inexorable”, tesseract “exorable”
+p0024: print?   file “ever”, tesseract “eyer”
+p0024: print?   file “being”, tesseract “veing”
+p0031: print?   file “scarcely”, tesseract “searcely”
+p0037: print?   file “the”, tesseract “tlie”
+p0042: print?   file “Order”, tesseract “Orpver,”
+p0051: misread? file “l’universe”, tesseract “universe.””
+p0059: print?   file “English”, tesseract “Knglish”
+p0061: print?   file “about”, tesseract “abeut”
+p0062: print?   file “sustain”, tesseract “sustafn”
+p0070: print?   file “roads”, tesseract “xoads,”
+p0076: print?   file “About”, tesseract “Axout”
+p0082: print?   file “temple”, tesseract “tempie.”
+p0082: print?   file “our”, tesseract “owr”
+p0091: print?   file “Earl”, tesseract “Harl”
+p0092: print?   file “vehicles”, tesseract “hicles”
+p0096: print?   file “course”, tesseract “gourse”
+p0098: print?   file “Flowery”, tesseract “““Wlowery”
+p0099: print?   file “English”, tesseract “Hnglish”
+p0109: print?   file “seen”, tesseract “secn”
+p0111: print?   file “Ladies”, tesseract “Lapises’”
+p0129: print?   file “rid”, tesseract “sid”
+p0137: print?   file “arms”, tesseract “atms”
+p0138: print?   file “characters”, tesseract “chargcters”
+p0140: print?   file “saki”, tesseract “saxt”
+p0142: print?   file “surveyed”, tesseract “surveyéd”
+p0149: print?   file “East”, tesseract “Kast”
+p0155: print?   file “hundred”, tesseract “hunured”
+p0158: print?   file “Eve”, tesseract “Hve”
+p0159: print?   file “Before”, tesseract “Berore”
+p0170: print?   file “Each”, tesseract “Hach”
+p0171: print?   file “salute”, tesseract “salnte”
+p0172: print?   file “were”, tesseract “weré”
+p0172: print?   file “reached”, tesseract “véached”
+p0172: print?   file “court”, tesseract “coprt,”
+p0175: print?   file “President”, tesseract “Presipent”
+p0175: print?   file “United”, tesseract “Unitep”
+p0175: print?   file “his”, tesseract “uis”
+p0175: print?   file “Imperial”, tesseract “{mperial”
+p0178: print?   file “feelings”, tesseract “feclings”
+p0179: print?   file “enemies”, tesseract “enemics.”
+p0180: print?   file “president”, tesseract “président,”
+p0180: print?   file “meanwhile”, tesseract “raeanwhile”
+p0181: print?   file “try”, tesseract “iry.”
+p0182: misread? file “yard’s”, tesseract “yards”
+p0205: print?   file “growth”, tesseract “erowth”
+p0210: print?   file “three”, tesseract “¢hree”
+p0222: print?   file “the”, tesseract “thie”
+p0234: print?   file “anchorage”, tesseract “chorage”
+p0235: print?   file “crescent”, tesseract “erescent”
+p0235: print?   file “sail”, tesseract “sajl,”
+p0235: print?   file “from”, tesseract “frem”
+p0242: print?   file “men”, tesseract “meni”
+p0243: print?   file “our”, tesseract “orf,”
+p0254: print?   file “good”, tesseract “gqod”
+p0258: print?   file “English”, tesseract “Knglish,”
+p0264: print?   file “emperor”, tesseract “empéror”
+p0264: print?   file “disappointment”, tesseract “disappoinment”
+p0266: print?   file “rubbed”, tesseract “rabbed”
+p0268: print?   file “country”, tesseract “comitry,”
+p0269: print?   file “last”, tesseract “iast”
+p0270: print?   file “Note”, tesseract “[JVote.—”
+p0285: print?   file “deep”, tesseract “decp”
+p0293: print?   file “Chinese”, tesseract “Chinesé.”
+p0293: print?   file “screens”, tesseract “sereens”
+p0301: print?   file “rested”, tesseract “résted”
+p0318: print?   file “had”, tesseract “Wehad”
+p0324: print?   file “our”, tesseract “onr”
+p0337: print?   file “from”, tesseract “frem”
+p0337: print?   file “Article”, tesseract “Arricte”
+p0337: print?   file “very”, tesseract “yery”
+p0338: print?   file “Simoda”, tesseract “Sumopa,”
+p0338: print?   file “paper”, tesseract “pape”
+p0340: print?   file “Bent”, tesseract “Benv,”
+p0343: print?   file “treaty”, tesseract “ttéaty”
+p0344: print?   file “kingdom”, tesseract ““kinedom”
+p0345: print?   file “tael”, tesseract “taed”
+p0353: print?   file “each”, tesseract “cach”
+p0353: print?   file “Each”, tesseract “Hach”
+p0355: print?   file “the”, tesseract “Cthe”
+p0362: print?   file “successor”, tesseract “suecessor”
+p0367: print?   file “Sho”, tesseract “Sao”
+p0378: print?   file “Perry”, tesseract “Prrry.”
+p0382: print?   file “only”, tesseract “ouly”
+p0384: print?   file “Foogee”, tesseract “oogee”
+p0386: print?   file “two”, tesseract “fwo”
+p0389: print?   file “This”, tesseract “Tus”
+p0390: print?   file “vessel”, tesseract “vessél”
+p0391: print?   file “heave”, tesseract “heaye”
+p0391: print?   file “Lieutenant”, tesseract “Lizurenant”
+p0392: print?   file “Reports”, tesseract “Rerorts”
+p0392: print?   file “and”, tesseract “anp”
+p0392: print?   file “Saratoga”, tesseract “Sararoca”
+p0392: print?   file “feet”, tesseract “fect”
+p0393: print?   file “Lieutenant”, tesseract “Lizurenant”
+p0394: print?   file “beaches”, tesseract “heaches,”
+p0395: print?   file “however”, tesseract “howeyer,”
+p0396: print?   file “strictly”, tesseract “strictiy”
+p0399: print?   file “Lieutenant”, tesseract “Linutrenant”
+p0399: print?   file “United”, tesseract “Unirep”
+p0401: print?   file “Powhatan”, tesseract “PowHatTan,”
+p0401: print?   file “Simoda”, tesseract “Srimopa,”
+p0401: print?   file “profit”, tesseract “proiit”
+p0403: print?   file “conclusion”, tesseract “conelusion,”
+p0403: print?   file “William”, tesseract “Wiriiam”
+p0405: print?   file “John”, tesseract “Joun”
+p0405: print?   file “William”, tesseract “Witiiam”
+p0406: print?   file “John”, tesseract “Joun”
+p0406: print?   file “Life”, tesseract “Lite,”

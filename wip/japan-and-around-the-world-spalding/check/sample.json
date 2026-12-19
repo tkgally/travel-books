@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "japan-and-around-the-world-spalding",
+ "bookdir": "wip/japan-and-around-the-world-spalding",
+ "version": 1,
+ "seed": "japan-and-around-the-world-spalding v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 95294,
+ "strata": {
+  "book": {
+   "words": 95294,
+   "pages": 369,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0013",
+   "words": 165,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0072",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0109",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0110",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0134",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0224",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0235",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0247",
+   "words": 311,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0249",
+   "words": 239,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0266",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0325",
+   "words": 240,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0355",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0360",
+   "words": 251,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0373",
+   "words": 227,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0377",
+   "words": 236,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0389",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-and-around-the-world-spalding",
+   "leaf": "p0398",
+   "words": 406,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
