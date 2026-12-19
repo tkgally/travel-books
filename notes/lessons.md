@@ -373,6 +373,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - The year of the journey is often not printed: work it out from weekdays given with dates and from what the
   traveller could use (railways), and say in the summary that it is inferred.
 
+- Official documents in smaller type running over page breaks (letters, treaty articles) were typed as body text on one page and `<blockquote>` on the next, so the compiler's `[[cont]]` had nothing to continue (*The Japan Expedition*, 2026-12-19: six places): the spot-read sets every page of each document alike, by its type size.
+
 ## Trigger: Chinese or Japanese script in the text
 
 - Chinese printed right to left (proverbs at chapter heads, *A Yankee on the Yangtze*, 2026-11-22): stored in reading order. The draft reversed most, the verifier "corrected" some back, and the judge sided both ways: 6 of 24 were left in printed order. Have the spot-read check every line's characters and direction on enlarged crops (it also found 天 typed 大, and a printed 宗 for 崇 to mark `[[corr]]`); say the rule in `notes_on_text`.
