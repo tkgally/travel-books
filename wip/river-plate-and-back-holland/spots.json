@@ -1,0 +1,347 @@
+{
+ "p0011": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>the many charming men and women whose acquaintance i had the honor of making in south america</sc>",
+   "replace": "THE MANY CHARMING MEN AND WOMEN WHOSE ACQUAINTANCE I HAD THE HONOR OF MAKING IN SOUTH AMERICA",
+   "draft": "<sc>the many charming men and women whose acquaintance i had the honor of making in south america</sc>",
+   "verified": "THE MANY CHARMING MEN AND WOMEN WHOSE ACQUAINTANCE I HAD THE HONOR OF MAKING IN SOUTH AMERICA",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] To ⏎  ⏎ [[center]] <sc>the many charming men and women whose acquaintance i had the honor of making in south america</sc> ⏎  ⏎ [[center]] <sc>I Dedicate This Book</sc> ⏎ "
+  }
+ ],
+ "p0020": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Eudæmonia semiramis</i>",
+   "replace": "<i>Eudœmonia semiramis</i>",
+   "draft": "<i>Eudæmonia semira",
+   "verified": "<i>Eudœmonia semira",
+   "context": "readfruit <pref>47</pref> ⏎  ⏎ 4. Jackfruit <pref>47</pref> ⏎  ⏎ 5. <i>Eudæmonia semiramis</i> <pref>74</pref> ⏎  ⏎ 6. <i>Macropus longimanus</i> <pref>75</pr"
+  }
+ ],
+ "p0061": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Vellellidæ</i>",
+   "replace": "<i>Vellellidœ</i>",
+   "draft": "<i>Vellellidæ</i>",
+   "verified": "<i>Vellellidœ</i>",
+   "context": "e was incapacitated for duty. Now and then we saw masses of <i>Vellellidæ</i>, which are closely related to the Portuguese men-of-war. Th"
+  }
+ ],
+ "p0067": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Ward–Coonley",
+   "replace": "Ward-Coonley",
+   "draft": "Ward–Coonley",
+   "verified": "Ward-Coonley",
+   "context": "lse who cuts open his magazines with a piece of a star. The Ward–Coonley collection, which was the result of a great expenditure of "
+  }
+ ],
+ "p0079": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "various growths about me",
+   "replace": "various growths\n\n[[image: a breadfruit hanging from a leafy branch]]\n[[caption]] Fig. 3.—Breadfruit (1/10 nat. size).\n\n[[image: a large jack fruit hanging from a tree trunk]]\n[[caption]] Fig. 4.—Jack fruit (1/20 nat. size).\n\n[[cont]]about me",
+   "draft": "ious growths about me",
+   "verified": "ious growths\n\n[[image: a breadfruit hanging from a leafy branch]]\n[[caption]] Fig. 3.—Breadfruit (1/10 nat. size).\n\n[[image: a large jack fruit hanging from a tree trunk]]\n[[caption]] Fig. 4.—Jack fruit (1/20 nat. size).\n\n[[cont]]about me",
+   "context": "eyes upon the prospect, I turned to more nearly examine the various growths about me and to observe what I could discover of tropical life. At t"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "entrance\n\n[[image: a breadfruit hanging from a leafy branch]]\n[[caption]] Fig. 3.—Breadfruit (1/10 nat. size).\n\n[[image: a large jack fruit hanging from a tree trunk]]\n[[caption]] Fig. 4.—Jack fruit (1/20 nat. size).",
+   "replace": "entrance",
+   "draft": "entrance\n\n[[image: a breadfruit hanging from a leafy branch]]\n[[caption]] Fig. 3.—Breadfruit (1/10 nat. size).\n\n[[image: a large jack fruit hanging from a tree trunk]]\n[[caption]] Fig. 4.—Jack fruit (1/20 nat. size).",
+   "verified": "entrance",
+   "context": "ely, even in Pennsylvania. Among the trees which shaded the entrance ⏎  ⏎ [[image: a breadfruit hanging from a leafy branch]] ⏎ [[caption]] Fig. 3.—Breadfruit (1/10 nat. size). ⏎  ⏎ [[image: a large jack fruit hanging from a tree trunk]] ⏎ [[caption]] Fig. 4.—Jack fruit (1/20 nat. size). ⏎ "
+  }
+ ],
+ "p0118": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "constitute a mighty host. It is",
+   "replace": "constitute a mighty\n\n[[image: engraving of a large moth with spread wings and long tails on the hind wings]]\n[[caption]] Fig. 5.—<i>Eudæmonia semiramis.</i>\n[[caption]] ½ natural size.\n\n[[cont]]host. It is",
+   "draft": "ute a mighty host. It is",
+   "verified": "ute a mighty\n\n[[image: engraving of a large moth with spread wings and long tails on the hind wings]]\n[[caption]] Fig. 5.—<i>Eudæmonia semiramis.</i>\n[[caption]] ½ natural size.\n\n[[cont]]host. It is",
+   "context": "ecially those the larvæ of which feed upon wood and leaves, constitute a mighty host. It is probable that only a small part of them have as yet been na"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "the greater\n\n[[image: engraving of a large moth with spread wings and long tails on the hind wings]]\n[[caption]] Fig. 5.—<i>Eudæmonia semiramis.</i>\n[[caption]] ½ natural size.",
+   "replace": "the greater",
+   "draft": "the greater\n\n[[image: engraving of a large moth with spread wings and long tails on the hind wings]]\n[[caption]] Fig. 5.—<i>Eudæmonia semiramis.</i>\n[[caption]] ½ natural size.",
+   "verified": "the greater",
+   "context": "ssistants that there are certainly twelve thousand species, the greater ⏎  ⏎ [[image: engraving of a large moth with spread wings and long tails on the hind wings]] ⏎ [[caption]] Fig. 5.—<i>Eudæmonia semiramis.</i> ⏎ [[caption]] ½ natural size. ⏎ "
+  }
+ ],
+ "p0134": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "restricting\n\n[[image: a sprig of the coffee plant in bloom, with leaves and clusters of flowers along the stem]]\n[[caption]] Fig. 8.—Coffee in bloom.\n\n[[image: a sprig of the coffee plant in fruit, with leaves and clusters of berries along the stem]]\n[[caption]] Fig. 9.—Coffee in fruit.\n[[caption]] From drawings made by the mother of the writer in Jamaica, West Indies, 1846.",
+   "replace": "restricting",
+   "draft": "restricting\n\n[[image: a sprig of the coffee plant in bloom, with leaves and clusters of flowers along the stem]]\n[[caption]] Fig. 8.—Coffee in bloom.\n\n[[image: a sprig of the coffee plant in fruit, with leaves and clusters of berries along the stem]]\n[[caption]] Fig. 9.—Coffee in fruit.\n[[caption]] From drawings made by the mother of the writer in Jamaica, West Indies, 1846.",
+   "verified": "restricting",
+   "context": "es, which the Brazilians have sought in part to overcome by restricting ⏎  ⏎ [[image: a sprig of the coffee plant in bloom, with leaves and clusters of flowers along the stem]] ⏎ [[caption]] Fig. 8.—Coffee in bloom. ⏎  ⏎ [[image: a sprig of the coffee plant in fruit, with leaves and clusters of berries along the stem]] ⏎ [[caption]] Fig. 9.—Coffee in fruit. ⏎ [[caption]] From drawings made by the mother of the writer in Jamaica, West Indies, 1846. ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "to enable the pickers",
+   "replace": "to en-\n\n[[image: a sprig of the coffee plant in bloom, with leaves and clusters of flowers along the stem]]\n[[caption]] Fig. 8.—Coffee in bloom.\n\n[[image: a sprig of the coffee plant in fruit, with leaves and clusters of berries along the stem]]\n[[caption]] Fig. 9.—Coffee in fruit.\n[[caption]] From drawings made by the mother of the writer in Jamaica, West Indies, 1846.\n\n[[cont]]able the pickers",
+   "draft": "to enable the pic",
+   "verified": "to en-\n\n[[image: a sprig of the coffee plant in bloom, with leaves and clusters of flowers along the stem]]\n[[caption]] Fig. 8.—Coffee in bloom.\n\n[[image: a sprig of the coffee plant in fruit, with leaves and clusters of berries along the stem]]\n[[caption]] Fig. 9.—Coffee in fruit.\n[[caption]] From drawings made by the mother of the writer in Jamaica, West Indies, 1846.\n\n[[cont]]able the pic",
+   "context": "ple in the season. The trees are pruned back, or pollarded, to enable the pickers to reach the branches. Little cultivation is required, exce"
+  }
+ ],
+ "p0164": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE city of La Plata",
+   "replace": "T<sc>he</sc> city of La Plata",
+   "draft": "THE city of La ",
+   "verified": "T<sc>he</sc> city of La ",
+   "context": "le.” ⏎ </verse> ⏎  ⏎ [[right]] <i>Francesca Turina Bufalini.</i> ⏎  ⏎ THE city of La Plata was called into being in the year 1882 as the result of pol"
+  }
+ ],
+ "p0224": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "known by the natives",
+   "replace": "known\n\n[[image: mounted skeletons of three small camels, one standing upright, one with its head lowered to the ground, and a smaller young one]]\n[[caption]] Fig. 12.—Group of skeletons of Pigmy Camels (<i>Stenomylus hitchcocki</i> Loomis) mounted in the Carnegie Museum. 1/14 natural size.\n\n[[cont]]by the natives",
+   "draft": "known by the nativ",
+   "verified": "known\n\n[[image: mounted skeletons of three small camels, one standing upright, one with its head lowered to the ground, and a smaller young one]]\n[[caption]] Fig. 12.—Group of skeletons of Pigmy Camels (<i>Stenomylus hitchcocki</i> Loomis) mounted in the Carnegie Museum. 1/14 natural size.\n\n[[cont]]by the nativ",
+   "context": " cousin, the llama. The latter was the only beast of burden known by the natives in all South America at the time of the Conquest, and is st"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "warm\n\n[[image: mounted skeletons of three small camels, one standing upright, one with its head lowered to the ground, and a smaller young one]]\n[[caption]] Fig. 12.—Group of skeletons of Pigmy Camels (<i>Stenomylus hitchcocki</i> Loomis) mounted in the Carnegie Museum. 1/14 natural size.",
+   "replace": "warm",
+   "draft": "warm\n\n[[image: mounted skeletons of three small camels, one standing upright, one with its head lowered to the ground, and a smaller young one]]\n[[caption]] Fig. 12.—Group of skeletons of Pigmy Camels (<i>Stenomylus hitchcocki</i> Loomis) mounted in the Carnegie Museum. 1/14 natural size.",
+   "verified": "warm",
+   "context": "domestication? Robes made of guanaco-skin are very soft and warm ⏎  ⏎ [[image: mounted skeletons of three small camels, one standing upright, one with its head lowered to the ground, and a smaller young one]] ⏎ [[caption]] Fig. 12.—Group of skeletons of Pigmy Camels (<i>Stenomylus hitchcocki</i> Loomis) mounted in the Carnegie Museum. 1/14 natural size. ⏎ "
+  }
+ ],
+ "p0245": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Agelæus",
+   "replace": "Agelœus",
+   "draft": "Agelæus",
+   "verified": "Agelœus",
+   "context": "e. ⏎  ⏎ I saw a number of the Yellow-shouldered Marsh-birds (<i>Agelæus thilius</i>), resembling our Red-winged Blackbirds, from wh"
+  }
+ ],
+ "p0251": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "quarter of a ton,",
+   "replace": "quarter of a tou,",
+   "draft": "rter of a ton,",
+   "verified": "rter of a tou,",
+   "context": "cessive nests are added, until some of them come to weigh a quarter of a ton, and contain enough material to fill a large cart. Thorny tw"
+  }
+ ],
+ "p0252": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "nocturnal in its habits.",
+   "replace": "nocturnal in\n\n[[image: two capybaras among reeds at the water's edge, one standing and one sitting]]\n[[caption]] Fig. 13—Carpinchos (<i>Hydrochœrus capybara</i>). 1/35 nat. size.\n\n[[cont]] its habits.",
+   "draft": "nocturnal in its habits.",
+   "verified": "nocturnal in\n\n[[image: two capybaras among reeds at the water's edge, one standing and one sitting]]\n[[caption]] Fig. 13—Carpinchos (<i>Hydrochœrus capybara</i>). 1/35 nat. size.\n\n[[cont]] its habits.",
+   "context": "elonging to the Rodentia as large as oxen. The carpincho is nocturnal in its habits. The good Doctor told us that when engaged in surveying the "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "we came\n\n[[image: two capybaras among reeds at the water's edge, one standing and one sitting]]\n[[caption]] Fig. 13—Carpinchos (<i>Hydrochœrus capybara</i>). 1/35 nat. size.",
+   "replace": "we came",
+   "draft": "we came\n\n[[image: two capybaras among reeds at the water's edge, one standing and one sitting]]\n[[caption]] Fig. 13—Carpinchos (<i>Hydrochœrus capybara</i>). 1/35 nat. size.",
+   "verified": "we came",
+   "context": " of the beasts, but within a hundred yards of the farmhouse we came ⏎  ⏎ [[image: two capybaras among reeds at the water's edge, one standing and one sitting]] ⏎ [[caption]] Fig. 13—Carpinchos (<i>Hydrochœrus capybara</i>). 1/35 nat. size. ⏎ "
+  }
+ ],
+ "p0253": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "calla-lillies",
+   "replace": "calla-lilies",
+   "draft": "calla-lillies",
+   "verified": "calla-lilies",
+   "context": "ing plants and shrubs. Pansies and mignonette, verbenas and calla-lillies, roses and heliotropes, geraniums, fuchsias, and almond bus"
+  }
+ ],
+ "p0277": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "has gloated, because",
+   "replace": "has gloated,\n\n[[image: Drawing of an extinct armoured mammal with a large domed shell and a spiked club-like tail]]\n[[caption]] Fig. 18.—<i>Dœdicurus clavicaudatus</i> Owen. 1/48 nat. size.\n\n[[cont]]because",
+   "draft": "has gloated, because",
+   "verified": "has gloated,\n\n[[image: Drawing of an extinct armoured mammal with a large domed shell and a spiked club-like tail]]\n[[caption]] Fig. 18.—<i>Dœdicurus clavicaudatus</i> Owen. 1/48 nat. size.\n\n[[cont]]because",
+   "context": "id beetles, over which since my return one of my assistants has gloated, because they represent a species hitherto unknown to him, and said "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "now\n\n[[image: Drawing of an extinct armoured mammal with a large domed shell and a spiked club-like tail]]\n[[caption]] Fig. 18.—<i>Dœdicurus clavicaudatus</i> Owen. 1/48 nat. size.\n",
+   "replace": "now\n",
+   "draft": "now\n\n[[image: Drawing of an extinct armoured mammal with a large domed shell and a spiked club-like tail]]\n[[caption]] Fig. 18.—<i>Dœdicurus clavicaudatus</i> Owen. 1/48 nat. size.\n",
+   "verified": "now\n",
+   "context": "longed, like the Glyptodon, to that great group of animals, now ⏎  ⏎ [[image: Drawing of an extinct armoured mammal with a large domed shell and a spiked club-like tail]] ⏎ [[caption]] Fig. 18.—<i>Dœdicurus clavicaudatus</i> Owen. 1/48 nat. size. ⏎ "
+  }
+ ],
+ "p0282": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "deserves the very highest",
+   "replace": "deserves the\n\n[[image: drawing of a Macrauchenia, a long-necked hoofed animal with a short trunk, standing on open ground with plants]]\n[[caption]] Fig. 19.—<i>Macrauchenia patachonica</i> Owen. 1/28 nat. size.\n\n[[cont]]very highest",
+   "draft": "deserves the very highest",
+   "verified": "deserves the\n\n[[image: drawing of a Macrauchenia, a long-necked hoofed animal with a short trunk, standing on open ground with plants]]\n[[caption]] Fig. 19.—<i>Macrauchenia patachonica</i> Owen. 1/28 nat. size.\n\n[[cont]]very highest",
+   "context": " not always quite correct in his interpretations, though he deserves the very highest praise for his diligence and for many noble discoveries. I "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "collections\n\n[[image: drawing of a Macrauchenia, a long-necked hoofed animal with a short trunk, standing on open ground with plants]]\n[[caption]] Fig. 19.—<i>Macrauchenia patachonica</i> Owen. 1/28 nat. size.\n",
+   "replace": "collections\n",
+   "draft": "collections\n\n[[image: drawing of a Macrauchenia, a long-necked hoofed animal with a short trunk, standing on open ground with plants]]\n[[caption]] Fig. 19.—<i>Macrauchenia patachonica</i> Owen. 1/28 nat. size.\n",
+   "verified": "collections\n",
+   "context": "t La Plata, or in the Museum in Buenos Aires, where are the collections ⏎  ⏎ [[image: drawing of a Macrauchenia, a long-necked hoofed animal with a short trunk, standing on open ground with plants]] ⏎ [[caption]] Fig. 19.—<i>Macrauchenia patachonica</i> Owen. 1/28 nat. size. ⏎ "
+  }
+ ],
+ "p0303": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "carduncułus",
+   "replace": "cardunculus",
+   "draft": "carduncułus",
+   "verified": "cardunculus",
+   "context": "called attention to the abundance of the cardoon (<i>Cynara carduncułus</i>) and ⏎ "
+  }
+ ],
+ "p0368": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "liked to have given",
+   "replace": "liked\n\n[[image: engraving of a caracara standing on the ground, head lowered, in profile]]\n[[caption]] Fig. 27—Carancho. ⅛ nat. size.\n\n[[cont]]to have given",
+   "draft": "liked to have give",
+   "verified": "liked\n\n[[image: engraving of a caracara standing on the ground, head lowered, in profile]]\n[[caption]] Fig. 27—Carancho. ⅛ nat. size.\n\n[[cont]]to have give",
+   "context": "med to occupy almost the entire surface. I should much have liked to have given them a near inspection. The ants of the tropics have had an"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "earth-worms.\n\n[[image: engraving of a caracara standing on the ground, head lowered, in profile]]\n[[caption]] Fig. 27—Carancho. ⅛ nat. size.\n\nEverywhere",
+   "replace": "earth-worms.\n\nEverywhere",
+   "draft": "rth-worms.\n\n[[image: engraving of a caracara standing on the ground, head lowered, in profile]]\n[[caption]] Fig. 27—Carancho. ⅛ nat. size.\n\nEverywhere",
+   "verified": "rth-worms.\n\nEverywhere",
+   "context": " been rendered in the temperate regions of the north by the earth-worms. ⏎  ⏎ [[image: engraving of a caracara standing on the ground, head lowered, in profile]] ⏎ [[caption]] Fig. 27—Carancho. ⅛ nat. size. ⏎  ⏎ Everywhere during the long ride I took notice of the fact that birds s"
+  }
+ ],
+ "p0370": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE few days",
+   "replace": "T<sc>he</sc> few days",
+   "draft": "THE few days",
+   "verified": "T<sc>he</sc> few days",
+   "context": "and happy havens.” ⏎ </verse> ⏎  ⏎ [[right]] <i>Shakespeare.</i> ⏎  ⏎ THE few days which remained before beginning my voyage to the north were"
+  }
+ ],
+ "p0400": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "v〓olent",
+   "replace": "violent",
+   "draft": "v〓olent",
+   "verified": "violent",
+   "context": " of Brazil,” on September 7, 1822, hearing of still further v〓olent measures which had been adopted by the Cortes, drew his swo"
+  }
+ ],
+ "p0421": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "jatrophæ",
+   "replace": "jatrophœ",
+   "draft": "jatrophæ",
+   "verified": "jatrophœ",
+   "context": "mong the bushes and in half-shaded places, while <i>Anartia jatrophæ</i> and <i>Anartia amalthea</i> literally swarmed in the lo"
+  }
+ ],
+ "p0426": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "at Caripé a nut of",
+   "replace": "at Caripé a\n\n[[image: A guacharo perched on a branch]]\n[[caption]] Fig. 31 Guacharo (<i>Steatornis steatornis</i>) ½ nat. size.\n\n[[cont]]nut of",
+   "draft": "at Caripé a nut of",
+   "verified": "at Caripé a\n\n[[image: A guacharo perched on a branch]]\n[[caption]] Fig. 31 Guacharo (<i>Steatornis steatornis</i>) ½ nat. size.\n\n[[cont]]nut of",
+   "context": "hat he found in the stomach of a specimen which he obtained at Caripé a nut of a tree which he was quite sure does not grow nearer the cav"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "This fat is said not to\n\n[[image: A guacharo perched on a branch]]\n[[caption]] Fig. 31 Guacharo (<i>Steatornis steatornis</i>) ½ nat. size.",
+   "replace": "This fat is said not to",
+   "draft": " said not to\n\n[[image: A guacharo perched on a branch]]\n[[caption]] Fig. 31 Guacharo (<i>Steatornis steatornis</i>) ½ nat. size.",
+   "verified": " said not to",
+   "context": " preserve it for use both in cooking and in lighting lamps. This fat is said not to ⏎  ⏎ [[image: A guacharo perched on a branch]] ⏎ [[caption]] Fig. 31 Guacharo (<i>Steatornis steatornis</i>) ½ nat. size. ⏎ "
+  }
+ ],
+ "p0450": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "THE discovery",
+   "replace": "T<sc>he</sc> discovery",
+   "draft": "THE discovery",
+   "verified": "T<sc>he</sc> discovery",
+   "context": "e se llama Pueblo Soberano.”—<i>Felipe Pardo.</i> ⏎ </verse> ⏎  ⏎ THE discovery of the New World added to the resources of mankind a number"
+  }
+ ],
+ "p0473": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "carduncatus",
+   "replace": "cardunculus",
+   "draft": "carduncatus",
+   "verified": "cardunculus",
+   "context": "pref> ⏎  ⏎ Cardinal Finch, <pref>173</pref> ⏎  ⏎ Cardoon (<i>Cynara carduncatus</i>), <pref>225</pref> ⏎  ⏎ Caribbean Sea, <pref>334</pref> ⏎  ⏎ Ca"
+  }
+ ],
+ "p0474": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "carduncculus",
+   "replace": "cardunculus",
+   "draft": "carduncculus",
+   "verified": "cardunculus",
+   "context": "ustoms officer at Buenos Aires, <pref>102</pref> ⏎  ⏎ <i>Cynara carduncculus</i>, <pref>225</pref> ⏎  ⏎ ## D ⏎  ⏎ <i>Daily Express</i>, of Londo"
+  }
+ ]
+}

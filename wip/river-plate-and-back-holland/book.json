@@ -63,6 +63,11 @@
    "kind": "illustrations"
   },
   {
+   "at": "p0025",
+   "kind": "front",
+   "title": "Book title above Chapter I"
+  },
+  {
    "at": "p0471",
    "kind": "index"
   },
@@ -71,10 +76,37 @@
    "kind": "advertisements"
   }
  ],
- "frontispiece": "p0006-1",
- "summary": "",
- "omitted_from_reading": "",
- "notes_on_text": [],
- "subjects": [],
- "keep_hyphens": []
+ "summary": "W. J. Holland, director of the Carnegie Museum in Pittsburgh and author of “The Butterfly Book,” sailed to Argentina in 1912 to set up in the museum at La Plata a cast of the museum’s skeleton of Diplodocus, the seventh such reproduction. The book follows the voyage south by Bahia, Rio de Janeiro, Santos, and Montevideo; his stay at La Plata and Buenos Aires, with trips to the delta of the Paraná, Mar del Plata, and Tucumán; and the return by São Paulo, Trinidad, and the Lesser Antilles. He writes of the cities, museums, and people he met, of farming and trade, and above all of the animals, plants, and fossils he saw, with chapters on sea life, the southern stars, and the extinct mammals of the pampas. His own sketches and paintings, photographs, and drawings illustrate the book.",
+ "omitted_from_reading": "The printed contents, the list of illustrations, the book’s title repeated above Chapter I, the index, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The frontispiece and the printed key to it on its tissue guard are placed after the title page.",
+  "The plate of the Diplodocus, bound facing page 1, is placed after the first page of Chapter I.",
+  "The scanned copy (University of Toronto) lacks the plate “Snap-shots in Buenos Aires” (facing page 156); it is taken from another copy of the same edition (University of California, toriverplateback00hollrich).",
+  "Many of the plates are printed sideways in the book; they are shown upright."
+ ],
+ "subjects": [
+  "South America",
+  "Natural history",
+  "Paleontology"
+ ],
+ "keep_hyphens": [],
+ "leaf_order": [
+  [
+   "p0009",
+   "p0010",
+   "p0006",
+   "p0007"
+  ],
+  [
+   "p0025",
+   "p0024"
+  ]
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "the reverse of the printed tissue guard (p0007): only show-through, not transcribed"
+  }
+ ]
 }
