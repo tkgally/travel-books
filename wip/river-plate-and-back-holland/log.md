@@ -16,6 +16,7 @@ Printed page = leaf − 24 at p. 1, + 2 at every plate, − 98 from p. 352 to th
 Every chapter opens with a verse epigraph (ch. XIII Goethe in German with a translation; XXIII Spanish). Footnotes; a French joke menu (p. 256, p0338) with a side column; a voting table (p0414); many Latin names in italics; Spanish and Portuguese accents; æ, œ, ö (Zoölogical).
 
 ## Decisions
+- Draft 〓 on p0400 and p0402: letters missing in the print (“v olent”, “immen e”, seen on crops): to mark `[[corr v olent|violent]]`, `[[corr immen e|immense]]` in pages/.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
