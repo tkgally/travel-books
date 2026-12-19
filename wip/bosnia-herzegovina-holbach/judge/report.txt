@@ -1,0 +1,9 @@
+judge opus: 8 spots on 7 pages: {'verified': 2, 'neither': 1, 'draft': 4, 'draft (could not undo: edit by hand)': 1}; cost $0.31
+p0009 #1 [verified, sure: high] draft 'ND A MAP</i>' | verified 'ND A MAP</i> [[image: four small floral ornaments]]' | judge reads 'ND A MAP</i> [[image: four small floral ornaments]]'
+p0017 #1 [neither, sure: low] draft '[[page 11]]' | verified '[[page xi]]\n\n# Illustrations.' | judge reads '[[page 11]]\n\n# Illustrations'
+p0017 #2 [verified, sure: medium] draft 'levlje from the North</sc' | verified 'levlje from The North</sc' | judge reads 'levlje from The North</sc'
+p0122 #1 [draft, sure: low] draft 'the playtime of' | verified 'the play-time of' | judge reads 'the play-time of'
+p0194 #1 [draft, sure: high] draft 'who took away his treasur' | verified 'who took his treasur' | judge reads 'who took away his treasur'
+p0218 #1 [draft, sure: medium] draft 'THE Sutjeska ri' | verified 'T<sc>he</sc> Sutjeska ri' | judge reads 'THE Sutjeska ri'
+p0239 #1 [draft, sure: medium] draft 'THE Sandjak of ' | verified 'T<sc>he</sc> Sandjak of ' | judge reads 'THE Sandjak of '
+p0256 #1 [draft (could not undo: edit by hand), sure: medium] draft '# <i>XV—In Plevlje</i>\n\n' | verified '' | judge reads '# <i>XV—IN PLEVLJE</i>\n\n'

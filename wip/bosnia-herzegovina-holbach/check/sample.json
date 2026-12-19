@@ -1,0 +1,156 @@
+{
+ "kind": "book",
+ "book": "bosnia-herzegovina-holbach",
+ "bookdir": "wip/bosnia-herzegovina-holbach",
+ "version": 1,
+ "seed": "bosnia-herzegovina-holbach v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 44592,
+ "strata": {
+  "book": {
+   "words": 44592,
+   "pages": 234,
+   "sampled": 17
+  }
+ },
+ "pages": [
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0029",
+   "words": 156,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0043",
+   "words": 203,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0062",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0078",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0094",
+   "words": 195,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0104",
+   "words": 186,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0162",
+   "words": 204,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0175",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0202",
+   "words": 158,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0209",
+   "words": 178,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0212",
+   "words": 199,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0250",
+   "words": 191,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0254",
+   "words": 183,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0255",
+   "words": 145,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0273",
+   "words": 188,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0283",
+   "words": 155,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "bosnia-herzegovina-holbach",
+   "leaf": "p0350",
+   "words": 171,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
