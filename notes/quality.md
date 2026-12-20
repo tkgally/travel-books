@@ -120,9 +120,37 @@ two readers showed, the time and cost per run, the book checks' finds against th
 in every session's final message until Tom answers**; his answer goes in `preferences.md` under a heading containing
 "answer on the quality assessment", which silences the reminder.
 
+**The assessment (written 2026-12-20, after the third weekly run; brought up to date by each later run until Tom answers):**
+
+- **Rates.** Three runs of 240 pages: 0.31 (95% interval 0.04–0.76), 0.53 (0.05–1.15) and 0.17 (0.03–0.32) errors per
+  1,000 words; together 67 errors in 187,540 words, about 0.36. Most of them sit on a few pages of publishers'
+  catalogues at the ends of books (13, 31 and 4 errors on one or two such pages a run). In the books' own text the rate
+  is about 0.1 per 1,000 words in every run (7, 5 and 7 errors): roughly one error in 10,000 words, or ten in a long book.
+- **Kinds.** 59 of the 67 are italics or small capitals (upright figures put inside the italics of “8vo”, “15th”;
+  catalogue titles in small capitals typed as full capitals; a roman line typed italic); then 4 paragraph breaks,
+  2 accents, 1 point, 1 quotation mark. In three runs no wrong word and no misread letter was found in the text.
+- **What changed because of it.** Two reading rules added to the transcription prompt (italic figures; run-over small
+  capitals in catalogues); four fixes to the comparison (table rows, “nothing printed”, two forms of small capitals);
+  54 errors corrected in the published books, 11 waiting to be applied, 2 found wrong on a second look.
+- **Two readers.** In the first run Sonnet, reading every page as well, found 6 of the 20 errors and none that Opus
+  missed: the run stays with one reader. What the method cannot see is an error that the draft and the re-reader
+  both make in the same way.
+- **Time and cost.** $27–41 a run in API-equivalent terms (Opus reading about $25), 35–60 minutes, and about an
+  eighth of a session's context; the session does nothing else.
+- **The checks before publishing.** 66 books, 1,388 pages, 367,000 words: 72 errors found and fixed before
+  publication (0.20 per 1,000 words), at $157 (about $2.40 a book). 46 books had none; a few had many of one kind
+  (22 paragraph breaks in *The Japs at Home*, 14 italics and capitals in *Through Norway with a Knapsack*), which the
+  check then fixed throughout the book.
+- **Recommendation.** Keep the method, with Opus as the one reader and 240 pages. Run it **every two weeks** instead of
+  weekly: the rate has been low and steady, the interval of one run is wide anyway, and each run costs a whole
+  session. Keep the check of each book before publishing: it finds about one error a book for a small cost and has
+  caught the books with a systematic fault. Report on `quality.html` the rate both with and without publishers'
+  catalogue pages, so that one such page does not decide the week's figure.
+
 ## Log
 
 | Run | Pages (books) | Words | Readers | Spots | Errors of the text | Rate per 1,000 words (95%) | Kinds | Cost $ | Notes |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-06 | 240 (126) | 59,924 | Opus, Sonnet | 228 (116 settled by the blind decision, 112 on crops by five Opus subagents; 1 ambiguous) | 20 | 0.31 (0.04–0.76) | italics 18 (figures put inside the italics of “8vo”, “27th”), punctuation 1, diacritics 1 | 41.0 (Opus reading 24.96, Sonnet 12.31, decisions 3.78) | 13 of the 20 on one page, a publisher's catalogue at the end of *Wanderings and Wonderings* (Aubertin, p0531: 8 upright in “8vo”); without it 7 errors, about 0.12. Italic figures added to `_rules.md`. Sonnet found no error alone: the weekly run stays with Opus. Readings took 6 minutes; the whole run about 1 hour |
 | 2026-12-13 | 240 (143; 238 compared, 2 re-readings under 80% alike) | 63,157 | Opus | 106 (49 settled by the blind decision, 57 on crops by three Opus subagents; 4 ambiguous) | 36 | 0.53 (0.05–1.15) | italics or small capitals 34, diacritics 1, quotation mark 1 | 27.35 (Opus reading 25.29, decisions 2.07) | 31 of the 36 on two publishers' catalogue pages: *Wanderings and Wonderings* p0499 (16: upright figures put inside the italics of “8vo”, “12mo”, the same fault as p0531 in the last run) and *Our Home in Cyprus* p0389 (15: run-over lines of titles in small capitals typed as full capitals). Without them 5 errors, about 0.08. Both books' other catalogue pages probably have the same faults: the session that applies the errors looks at all of them. Run-over small capitals added to `_rules.md`. `confirm` now takes `--printed ''` (nothing printed); `compare` skips a table's separator row (it was counted as printed dashes). Whole run about 40 minutes |
+| 2026-12-20 | 240 (150; all compared) | 64,459 | Opus | 82 (61 settled by the blind decision, 21 on crops by one Opus subagent; 3 ambiguous) | 11 | 0.17 (0.03–0.32) | italics or small capitals 7 (figures put inside the italics of “15th”, “2nd”; a roman Latin motto typed italic, 3; a roman word between italics; a small-capital word typed plain), paragraph break 4 | 27.95 (Opus reading 25.57, decisions 2.38) | First run with no catalogue page dominating; 4 of the 11 on one catalogue page (*A Voyage to Japan* p0480: “By …” put on a line of its own). `compare` first counted 27 spots where `J<sc>ohn</sc>` stood against `<sc>John</sc>` or `<sc>A</sc>` against `A` (the same print typed two ways): it now treats them as the same (test), and the pages were compared and decided again. Two silent corrections of misprints found (“cach”, a stray point): `errata.md`. Whole run about 35 minutes |
