@@ -77,6 +77,9 @@ def plain_lines(page_text):
         s = re.sub(r"^#{1,3} ", "", s)
         s = re.sub(r"</?pref[^>]*>", "", s)
         s = re.sub(r"</?(sup|sub)>", "", s)
+        # small capitals are typed in lower case, so a capital inside them is a full capital: J<sc>ohn</sc> and
+        # <sc>John</sc> are the same print typed two ways (the weekly run of 2026-12-20 counted 21 such spots)
+        s = re.sub(r"(?<![^\W_])([^\W\d_a-zß-ÿ]+)<sc>(?=[a-zß-ÿ])", r"<sc>\1", s)
         if s.startswith("|"):
             if re.fullmatch(r"[|:\- ]+", s):                  # a table's separator row is markup, not print
                 continue
@@ -104,7 +107,10 @@ def tokens(page_text):
             style = "+".join(sorted(set(open_)))
             for t in TOK.findall(part):
                 word = re.match(r"[^\W_]", t) is not None
-                out.append((t.replace("'", "’") if word else t, style if word else ""))
+                st = style
+                if "sc" in open_ and word and not re.search(r"[a-zß-ÿ]", t):   # full capitals: <sc>A</sc> = A
+                    st = "+".join(sorted(set(open_) - {"sc"}))
+                out.append((t.replace("'", "’") if word else t, st if word else ""))
     return out
 
 

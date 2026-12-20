@@ -131,7 +131,7 @@
   "words": 393,
   "stratum": "P1 (2026-11-19–) / black-white",
   "similarity": {
-   "opus": 0.924
+   "opus": 0.999
   }
  },
  {
@@ -446,11 +446,8 @@
   "words": 119,
   "stratum": "P1 (2026-11-19–) / grey",
   "similarity": {
-   "opus": 0.432
-  },
-  "not_comparable": [
-   "opus"
-  ]
+   "opus": 0.989
+  }
  },
  {
   "book": "japan-as-we-saw-it-bickersteth",
@@ -800,7 +797,7 @@
   "words": 542,
   "stratum": "P1 (2026-11-19–) / grey",
   "similarity": {
-   "opus": 0.996
+   "opus": 0.997
   }
  },
  {
@@ -989,7 +986,7 @@
   "words": 190,
   "stratum": "P2 (2026-11-27–) / dark",
   "similarity": {
-   "opus": 0.991
+   "opus": 0.998
   }
  },
  {
@@ -1151,7 +1148,7 @@
   "words": 583,
   "stratum": "P2 (2026-11-27–) / grey",
   "similarity": {
-   "opus": 0.996
+   "opus": 0.999
   }
  },
  {
@@ -1367,7 +1364,7 @@
   "words": 371,
   "stratum": "P2 (2026-11-27–) / grey",
   "similarity": {
-   "opus": 0.992
+   "opus": 1.0
   }
  },
  {
@@ -1403,7 +1400,7 @@
   "words": 179,
   "stratum": "P2 (2026-11-27–) / grey",
   "similarity": {
-   "opus": 0.993
+   "opus": 0.995
   }
  },
  {
@@ -1772,7 +1769,7 @@
   "words": 821,
   "stratum": "P3 (2026-12-04–) / dark",
   "similarity": {
-   "opus": 0.98
+   "opus": 0.998
   }
  },
  {

@@ -3325,6 +3325,12 @@ class QualityAudit(unittest.TestCase):
         table = "[[page 1]]\n| Name | Height |\n|---|:---:|\n| Oak | 30 feet |"
         self.assertEqual(self.qa.page_spots(table, {"opus": "[[page 1]]\n| Name | Height |\n| Oak | 30 feet |"}), [])
         self.assertEqual(self.qa.classify([("’", "")], [("‘", "")]), "apostrophe or quotation mark")
+        # a capital before small capitals is the same print typed two ways: J<sc>ohn</sc> = <sc>John</sc>
+        sc = "[[page 1]]\nBy J<sc>ohn</sc> S<sc>mith</sc> and O’<sc>Hara</sc>."
+        self.assertEqual(self.qa.page_spots(sc, {"opus": "[[page 1]]\nBy <sc>John Smith</sc> and O’<sc>Hara</sc>."}), [])
+        self.assertEqual(self.qa.page_spots("[[page 1]]\nA <sc>merchant</sc> 12", {"opus": "[[page 1]]\n<sc>A merchant</sc> 12"}), [])
+        # but a capital typed outside small capitals where the print has them all small is still a difference
+        self.assertEqual(len(self.qa.page_spots("[[page 1]]\nBy <sc>j</sc>. Smith.", {"opus": "[[page 1]]\nBy J. Smith."})), 1)
 
     def test_every_planted_error_is_a_spot(self):
         """The old audit's planted errors, kept as a fixture: each one planted into a page must come out as a difference."""
