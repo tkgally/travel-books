@@ -539,3 +539,6 @@ limit, no extra work once the cap is reached), CLAUDE.md, the routine's prompt (
 ## Questions for Tom
 
 - **2026-12-16: Reprint Services Corp.** J. W. De Forest, *Oriental Acquaintance; or, Letters from Syria* (1856) was reprinted, probably in the 1990s, by Reprint Services Corp. (Irvine, California) as part of a 17-volume “Works of John W. De Forest” (ISBN 0781211549): a house that makes facsimiles to order for libraries. Does that count as print on demand (no bar) or as a real edition after 1950? The book waits in the queue until you say.
+- **2026-12-20: the assessment of the quality check** (`notes/quality.md` §"Assessment for Tom"): keep the method with
+  one reader (Opus) and 240 pages, but run it every two weeks instead of weekly, keep the check of each book, and show
+  the rate with and without publishers' catalogue pages. Keep, change, or stop? Until you answer, the weekly run goes on.

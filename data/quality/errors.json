@@ -956,5 +956,181 @@
   "run": "2026-12-13",
   "status": "not applied",
   "reason": "style.md: a missing opening mark at the start of an inner paragraph of a quotation of several paragraphs is supplied (modern practice, no [[corr]]); the paragraph before opens with “ and does not close"
+ },
+ {
+  "spot": "around-the-kremlin-lowth:p0365:1",
+  "book": "around-the-kremlin-lowth",
+  "leaf": "p0365",
+  "text": "Moscow",
+  "printed": "<sc>Moscow</sc>",
+  "before": "<sc>or</sc>, <sc>Pictures of Life in</sc>",
+  "after": ". By G. T.",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "my-last-cruise-habersham:p0293:1",
+  "book": "my-last-cruise-habersham",
+  "leaf": "p0293",
+  "text": "<i>into</i>",
+  "printed": "into",
+  "before": "in distress to <i>fly for refuge</i>",
+  "after": "<i>any port of Japan</i>, and",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "rough-notes-journeys-anonymous:p0207:1",
+  "book": "rough-notes-journeys-anonymous",
+  "leaf": "p0207",
+  "text": "<i>15th</i>",
+  "printed": "15<i>th</i>",
+  "before": "Francisco and New York. ¶",
+  "after": ".—Under the guidance of",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "voyage-to-japan-tronson:p0480:2",
+  "book": "voyage-to-japan-tronson",
+  "leaf": "p0480",
+  "text": "¶",
+  "printed": "",
+  "before": "<i>G</i>. <i>C</i>. <i>B</i>.",
+  "after": "By <sc>John William Kaye</sc>. ¶",
+  "kind": "paragraph break",
+  "found_by": [
+   "opus"
+  ],
+  "note": "By … printed on the same line as the title",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "voyage-to-japan-tronson:p0480:3",
+  "book": "voyage-to-japan-tronson",
+  "leaf": "p0480",
+  "text": "¶",
+  "printed": "",
+  "before": ", <i>Manners</i>, <i>and Customs</i>.",
+  "after": "By <sc>Dosabhoy Framjee</sc>. ¶ <i>Post</i>",
+  "kind": "paragraph break",
+  "found_by": [
+   "opus"
+  ],
+  "note": "By … printed on the same line as the title",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "voyage-to-japan-tronson:p0480:4",
+  "book": "voyage-to-japan-tronson",
+  "leaf": "p0480",
+  "text": "¶",
+  "printed": "",
+  "before": "<i>the Future Government of India</i>.",
+  "after": "By <sc>Harriet Martineau</sc>. ¶ <i>Second</i>",
+  "kind": "paragraph break",
+  "found_by": [
+   "opus"
+  ],
+  "note": "By … printed on the same line as the title",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "voyage-to-japan-tronson:p0480:5",
+  "book": "voyage-to-japan-tronson",
+  "leaf": "p0480",
+  "text": "¶",
+  "printed": "",
+  "before": "¶ <i>British Rule in India</i>.",
+  "after": "By <sc>Harriet Martineau</sc>. ¶ <i>Sixth</i>",
+  "kind": "paragraph break",
+  "found_by": [
+   "opus"
+  ],
+  "note": "By … printed on the same line as the title",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "letters-egypt-syria-bromfield:p0056:2",
+  "book": "letters-egypt-syria-bromfield",
+  "leaf": "p0056",
+  "text": "<i>2nd</i>",
+  "printed": "2<i>nd</i>",
+  "before": ". ¶ To day, <i>November</i>",
+  "after": ", the heavens are quite overspread",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "our-life-in-japan-jephson:p0048:1",
+  "book": "our-life-in-japan-jephson",
+  "leaf": "p0048",
+  "text": "<i>Illi robur et æs triplex</i>",
+  "printed": "Illi robur et æs triplex",
+  "before": "of a Criminal. ¶ “",
+  "after": ",” <i>etc</i>., <i>etc</i>",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "our-life-in-japan-jephson:p0048:2",
+  "book": "our-life-in-japan-jephson",
+  "leaf": "p0048",
+  "text": "<i>etc</i>",
+  "printed": "etc",
+  "before": "<i>robur et æs triplex</i>,”",
+  "after": "., <i>etc</i>. ¶ <sc>We</sc>",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
+ },
+ {
+  "spot": "our-life-in-japan-jephson:p0048:3",
+  "book": "our-life-in-japan-jephson",
+  "leaf": "p0048",
+  "text": "<i>etc</i>",
+  "printed": "etc",
+  "before": "<i>triplex</i>,” <i>etc</i>.,",
+  "after": ". ¶ <sc>We</sc> have always noticed",
+  "kind": "italics or small capitals",
+  "found_by": [
+   "opus"
+  ],
+  "note": "",
+  "run": "2026-12-20",
+  "status": "to apply"
  }
 ]
