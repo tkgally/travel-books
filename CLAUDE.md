@@ -56,11 +56,11 @@ than three (Tom, 2026-12-18), and stops by that cap or its context budget (`RESU
   browser build, the re-transcription check (`tools/quality_audit.py`, `notes/quality.md`) with every spot
   confirmed on the scan and every error found fixed, and the stamp and check result written in the book's `log.md` and a row added to `notes/metrics.md`.
   `tools/publish.py` refuses without the PASS.
-- **The weekly quality audit** (Tom, 2026-12-06): 240 published pages, chosen at random by strata, transcribed again
-  from the scans and compared word by word; errors per 1,000 words on the site (`quality.html`). When `ledger.py`
-  says it is due or in progress, **that session does proofreading only** (`notes/quality.md`, RESUME.md §2). The
-  errors it confirms go in `data/quality/errors.json` and later sessions apply them. After three runs (or on
-  2027-01-03) an assessment for Tom is repeated in every final message until he answers.
+- **The quality audit, every two weeks** (Tom, 2026-12-06; every two weeks since 2026-12-21): 240 published pages,
+  chosen at random by strata, transcribed again by Opus from the scans and compared word by word; errors per 1,000
+  words on the site (`quality.html`), also without publishers' catalogue pages. When `ledger.py` says it is due or in
+  progress, **that session does proofreading only** (`notes/quality.md`, RESUME.md §2). The errors it confirms go in
+  `data/quality/errors.json` and later sessions apply them.
 - **Checks are not edited by the work they judge.** A session never publishes a book after changing a check
   or a test that the book failed. When a check fails, in this order: (1) the book is wrong → fix the page
   files; (2) the check is wrong about one item → waive that item in `book.json` with a reason; (3) the check

@@ -33,7 +33,7 @@ Before changing who does what for all books: 12–16 pages, both pipelines, `too
 |---|---|---|
 | Tests — seconds, no model calls | the tools; every published book still compiles | `tools/run_tests.sh` |
 | Preflight — one command, every mechanical check | the book: nothing lost between page files, JSON, HTML, EPUB and ODT; markup, spacing, quotes, notes, links, epubcheck, LibreOffice | `tools/preflight.py` |
-| Re-transcription check of each book before publishing; weekly audit of 240 published pages | the errors left in the text: a new reading from the scan, compared word by word, every difference decided on the scan | `tools/quality_audit.py`, `notes/quality.md` |
+| Re-transcription check of each book before publishing; audit of 240 published pages every two weeks | the errors left in the text: a new reading from the scan, compared word by word, every difference decided on the scan | `tools/quality_audit.py`, `notes/quality.md` |
 | Source of truth in git | corrections and rebuilds need no model calls | `books/<slug>/pages/` |
 | Records | the method itself, over time | `errata.md`, `metrics.md`, `lessons.md` |
 
