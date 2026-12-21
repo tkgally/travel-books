@@ -434,6 +434,7 @@
 | Japan & the Japanese v1 | 2026-12-21 | 394 | Opus draft, Sonnet corrections, Opus judge | 10 | 8 / 2 / 0 | 0 | 41.91 | 0 | PASS | 1 / 21 / 4,330 (a chapter title in small capitals, fixed) | |
 | From Batum to Baghdad (Harris) v1 | 2026-12-21 | 439 (421 drafted; 11 repeat shots left out) | Opus draft, Sonnet corrections, Opus judge; spot-read (accents on full-resolution crops) and advertisement proofreading by Opus subagents; one picture from the Harvard copy | 17 | 0 / 17 / 0 | 0 | 46.80 | 0 | PASS, 11 waived | 0 / 21 / 5,259 (1 difference, the re-reader’s) | |
 | Everyday Life among the Head-Hunters (Cator) v1 | 2026-12-21 | 328 (313 drafted; one plate from another copy) | Opus draft, Sonnet corrections, Opus judge; spot-read and catalogue proofreading by Opus subagents | 16 | 14 / 2 / 0 | 0 | 36.34 | 0 | PASS, 0 waived | 0 / 21 / 4,769 (18 differences first: the catalogue proofreader's wrong small capitals, undone) | |
+| Fourteen Years of Diplomatic Life in Japan (d’Anethan) v1 | 2026-12-21 | 536 (521 drafted) | Opus draft, Sonnet corrections, Opus judge; plate, text, and catalogue spot-reads by Opus subagents | 4 | 2 / 2 / 0 | 0 | 57.3 | 0 | PASS, 2 waived | 0 / 21 / 7,024 | |
 
 ## Calibrations
 

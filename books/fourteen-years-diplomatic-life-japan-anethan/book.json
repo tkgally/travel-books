@@ -1,0 +1,117 @@
+{
+ "id": "fourteen-years-diplomatic-life-japan-anethan",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Fourteen Years of Diplomatic Life in Japan: Leaves from the Diary of Baroness Albert d’Anethan",
+ "short_title": "Fourteen Years of Diplomatic Life in Japan",
+ "authors": [
+  {
+   "name": "Baroness Albert d’Anethan",
+   "sort": "Anethan, Baroness Albert d’"
+  }
+ ],
+ "place": "London",
+ "publisher": "Stanley Paul & Co.",
+ "year": 1912,
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "fourteenyearsofd00anetuoft",
+  "contributor": "University of Toronto"
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "title": "Fourteen Years of Diplomatic Life in Japan"
+  },
+  {
+   "at": "p0027",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0480",
+   "kind": "back",
+   "title": "Printer’s Imprint"
+  },
+  {
+   "at": "p0481",
+   "kind": "advertisements",
+   "title": "Publisher’s Announcements"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "regions": [
+  "Japan"
+ ],
+ "period": "1893–1906",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "tissue guard over the frontispiece"
+  },
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "the back of the tissue guard"
+  }
+ ],
+ "summary": "Baroness Albert d’Anethan, the English wife of the Belgian Minister to Japan, kept a diary in Tokyo from her arrival in October 1893 until June 1906, with a break when she and her husband were in Europe. She records audiences and parties at the Imperial Court, diplomatic dinners, and summers at Chuzenji and other places, with journeys to Kyoto, Nara, and elsewhere. The diary also follows the war with China, the siege of the legations in Peking in 1900, and the war with Russia as they were seen from Tokyo, along with earthquakes, typhoons, and the illnesses and deaths of people she knew. The book has many photographs of Japanese statesmen and court figures, of diplomats, and of places.",
+ "omitted_from_reading": "The printed contents, the list of illustrations, the book’s title printed above Chapter I, the printer’s imprint, and the publisher’s catalogue are in the JSON only.",
+ "notes_on_text": [
+  "The plates are placed where they were bound into the book, sometimes in the middle of an entry of another date."
+ ],
+ "keep_hyphens": [
+  "p0158",
+  "p0192",
+  "p0216",
+  "p0406"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-21",
+  "pages": 21,
+  "words": 7024,
+  "differences": 10,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "fourteen-years-diplomatic-life-japan-anethan v1"
+ }
+}

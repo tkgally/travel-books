@@ -4967,12 +4967,14 @@
    "place": "London",
    "publisher": "Stanley Paul & Co.",
    "images": 536,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-21",
    "eligibility": "JATSI 243. Vetted 2026-12-21 (Opus subagent). Rule 1 met (Toronto scan, 500 ppi, jp2). Rule 2 met: pg_catalog.csv (whole) has only her novel It Happened in Japan (#58930); Online Books Page lists HathiTrust page images only (London 1912; New York, McBride, Nast, 1912); Wikisource search for 'Anethan' finds nothing by her; exact-sentence web searches (pp. 268, 269) found nothing. Rule 3 met: only Elibron Classics (print on demand); a web search with Ganesha, Edition Synapse, Kegan Paul and Routledge found nothing. Lensen's D'Anethan Dispatches (1967) is another work. Rule 4 met: her own diary of residence, Oct. 1893 – Mar. 1906, with an introduction by Baron Kato. Not checked: Open Library (did not answer), Faded Page, WorldCat. Also checked the same day and passed over for now (Project Gutenberg texts, lower priority): JATSI 211 Penfield (#27260), 223 Ladd (#72341), 199 Hart Bennett (#54591), 242 Poe (#29546).",
    "note": "Toronto colour scan; UC copy fourteenyearsofd00anetiala (400 ppi) as a reserve. Pp. 7–471 on leaves 15–479, complete; then 46 pp. of the publisher's catalogue (proofread it). No index. 18 chapters, one or two years each, with dated diary entries. Plates are counted in the page numbers with blank backs: photogravure frontispiece and 116 half-tones on 64 plate pages, often 2–4 to a plate, with captions and photo credits; 8 are after Conder's Floral Art of Japan. List p. 63 'Peerless Fujiyama' is not on p. 63 (a text page): find it at the scan check. Some verses of hers and French phrases; footnotes at the page foot. About 490 pp. in all: long.",
    "order": 352,
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "ia": "everydaylifeamon00cato",
