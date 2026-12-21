@@ -21,6 +21,9 @@ n397–398 blank (map guard?) · n399–401 index · n402 imprint · n403–404 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-22 | Opus | 421 | 29.68 | none refused; no 〓 |
+| corrections | 2026-12-22 | Sonnet | 421 | 14.59 | 21 changes; 17 spots |
+| judge | 2026-12-22 | Opus | 17 | 0.25 | verified 17 |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

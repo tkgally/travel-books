@@ -1,0 +1,16 @@
+# tess_compare: 241 pages; 6 word items; 6 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0019: pitch 31 against the book's 52 (0.60): small type typed as body text?
+p0020: pitch 29 against the book's 52 (0.56): small type typed as body text?
+p0021: pitch 29 against the book's 52 (0.56): small type typed as body text?
+p0022: pitch 29 against the book's 52 (0.56): small type typed as body text?
+p0023: pitch 35 against the book's 52 (0.67): small type typed as body text?
+p0024: pitch 41 against the book's 52 (0.79): small type typed as body text?
+## Words
+p0028: print?   file “table”, tesseract “éadble”
+p0066: print?   file “enormous”, tesseract “enofmous”
+p0119: print?   file “AFTER”, tesseract “FTER”
+p0126: print?   file “describing”, tesseract “desoribing”
+p0191: print?   file “thankful”, tesseract “thankfui”
+p0270: print?   file “SINCE”, tesseract “INCE”

@@ -23,6 +23,9 @@ Draft: leaves 7–10, 13–141, 144–322, p0266a.
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
 | draft | 2026-12-22 | Opus | 313 | 22.96 | none refused; 〓 once (p0289, catalogue: a figure) |
+| corrections | 2026-12-22 | Sonnet | 313 | 10.97 | 19 changes; 16 spots (all in the catalogue) |
+| judge | 2026-12-22 | Opus | 16 | 0.17 | draft 14, verified 2 |
+| spot-read | 2026-12-22 | Opus subagent | front matter, openings, plates, lists | — | 13 edits; 2 misprints marked (Sandakau ×2, a doubled dash) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

@@ -15,7 +15,8 @@
  "year": 1896,
  "source": {
   "ia_identifier": "frombatumtobagh01harrgoog",
-  "contributor": "New York Public Library"
+  "contributor": "New York Public Library",
+  "hidden_leaves": []
  },
  "history": [
   {
@@ -24,5 +25,161 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0055",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0115",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0128",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0161",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0182",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0202",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0214",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0229",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0288",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0321",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0352",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0382",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0399",
+   "kind": "index"
+  },
+  {
+   "at": "p0402",
+   "kind": "back",
+   "title": "Imprint"
+  },
+  {
+   "at": "p0403",
+   "kind": "advertisements",
+   "title": "Publisher’s Advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "a tissue guard over the frontispiece, showing the title page through it"
+  },
+  {
+   "check": "leaves",
+   "match": "p0152",
+   "why": "a blurred, tilted second shot of p. 118 (the good one is p0154)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0155",
+   "why": "a second shot of the “Mollah” plate (p0153)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0258",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0259",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0260",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0261",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0262",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0263",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0264",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0265",
+   "why": "one of four repeat shots of pp. 210–211 (the transcribed leaves are p0256–p0257)"
+  }
+ ]
 }
