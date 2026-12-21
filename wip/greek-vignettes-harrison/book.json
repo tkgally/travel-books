@@ -19,7 +19,7 @@
   "Italy"
  ],
  "period": "1877",
- "summary": "",
+ "summary": "James Albert Harrison, an American scholar who taught at Washington and Lee University in Lexington, Virginia, describes a few weeks’ journey to Greece in the summer of 1877. He goes from Milan by way of Venice and Trieste, then by Austrian Lloyd steamer down the Adriatic and through the Ionian Islands to Syra and Athens. Most of the book is about Athens: the antiquities and museums, the university, the streets, food, speech, customs, and the people he met, with his dragoman as guide. The last chapter is the return by sea to Corfu. The book is written in the present tense, as notes made along the way, and quotes Greek words and verse in Greek script.",
  "source": {
   "ia_identifier": "greekvignettessa00harr",
   "contributor": "The Library of Congress",
@@ -30,7 +30,9 @@
  },
  "omitted_from_reading": "The printed contents and the book’s title printed above Chapter I are in the JSON only.",
  "notes_on_text": [
-  "The chapters are headed by their numbers only; the contents entries give the titles printed in the book’s contents."
+  "The chapters are headed by their numbers only; the contents entries give the titles printed in the book’s contents.",
+  "Greek words and verse are given in Greek script with their accents and breathings as printed; seven printer’s errors in the Greek (a wrong or dropped letter) are marked and listed below.",
+  "Two indented lines of the Greek verse on printed pp. 166 and 230 are set flush in this edition."
  ],
  "history": [
   {
@@ -97,5 +99,20 @@
  ],
  "ornaments": [
   "p0009-1"
- ]
+ ],
+ "keep_hyphens": [
+  "p0050",
+  "p0176"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-21",
+  "pages": 21,
+  "words": 4806,
+  "differences": 3,
+  "errors": 2,
+  "fixed": 2,
+  "seed": "greek-vignettes-harrison v1"
+ }
 }
