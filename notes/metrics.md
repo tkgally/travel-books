@@ -428,6 +428,7 @@
 | Wanderings & Wonderings v5 | 2026-12-21 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as before | erratum of 2026-12-20: a printed stray point marked `[[corr]]` |
 | Bermuda v1 | 2026-12-21 | 155 | Opus draft, Sonnet corrections, Opus judge | 3 | 3 / 0 / 0 | 0 | 18.03 | 0 | PASS | 0 / 21 / 4,465 | |
 | Greek Vignettes v1 | 2026-12-21 | 266 | Opus draft, Sonnet corrections, Opus judge; Greek proofread by an Opus subagent on full-resolution crops | 7 | 4 / 2 / 1 | 3 (Greek accents) | 31.64 | 0 | PASS | 2 / 21 / 4,806 (Greek in italics, fixed) | |
+| Japan & the Japanese v1 | 2026-12-21 | 394 | Opus draft, Sonnet corrections, Opus judge | 10 | 8 / 2 / 0 | 0 | 41.91 | 0 | PASS | 1 / 21 / 4,330 (a chapter title in small capitals, fixed) | |
 
 ## Calibrations
 

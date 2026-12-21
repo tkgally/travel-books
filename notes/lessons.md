@@ -355,6 +355,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Trigger: a book about Japan (the JATSI books)
 
+- A scan check by a subagent said chapter openings were “a drop capital and a word in small capitals”; measured on crops they were full capitals (*Japan & the Japanese*, 2026-12-21). An `openings` decision is made on the spot-read’s crops, not on the scan check’s description. The same book’s “(continued)” chapter titles were typed in `<sc>` on four pages (the check found one): grep `[[subtitle]] .*<sc>` after the judge.
+
 - First one (*Rambles through Japan*, 1892, 2026-11-20): Kioto, Ozaka, Ko-ya-san, jinrikisha, *saké* all kept as
   printed; the only judge spot on such a word (*saké* vs *sakè*) the verifier had right on the crop; audit 30/30, 0
   candidates. Keep cropping every judge spot and audit candidate on a romanized word; Japanese script: none in it
