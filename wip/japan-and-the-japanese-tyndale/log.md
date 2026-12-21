@@ -1,0 +1,28 @@
+# Japan & the Japanese — Walter Tyndale (1910)
+
+IA: japanjapanese00tyndiala (University of California; 414 images, 400 ppi, colour, jp2). Others: japanjapanese00tynd (Princeton Theological Seminary), japanjapanese00tyndgoog. JATSI 228.
+Eligibility: vetted 2026-12-19 (queue row); re-checked 2026-12-21 by a web search: print-on-demand copies only (Kessinger 2007).
+
+## Status
+Stage reached: (a) scan checked, Drive cache complete (21 parts), draft running (2026-12-21). Next: normalize; Sonnet corrections; review; judge; plates.
+
+## Page map
+Scan check (Opus subagent, 2026-12-21): all 11 sheets, ~25 leaves at full size, every text_widths leaf (plates, half-title, short pages, pastedowns): PASS. All 32 plates present, each with its caption printed on the plate (most sideways); only the frontispiece has a tissue guard.
+p0001 cover (gilt title worn) · p0002 pastedown (bookplate) · p0003 flyleaf · p0004 IA leaf · p0005 half-title · p0006–07 blank · p0008 frontispiece (plate 1) · p0009–10 tissue guard (not drafted; waive) · p0011 title · p0012 verso · p0013–15 preface v–vii (W. T.) · p0016 blank · p0017 contents ix · p0018 blank · p0019–20 list of illustrations xi–xii.
+Chapters (leaf/page): I p0021/1 (under the book’s title) · II p0037/15 · III p0058/32 · IV p0075/45 · V p0090/58 · VI p0107/73 · VII p0119/83 · VIII p0128/92 · IX p0148/108 · X p0170/126 · XI p0190/142 · XII p0209/157 · XIII p0220/166 · XIV p0243/185 · XV p0252/192 · XVI p0266/204 · XVII p0289/223 · XVIII p0311/241 · XIX p0333/259 · XX p0350/274 · XXI p0373/293 · end p0393/311 · p0394 blank · index p0395–99 (313–317, two columns) · p0400 printer’s imprint · p0401–10 blanks, pastedown, cover.
+Printed page = leaf − 20 at the start, +2 after each plate (plate + blank verso).
+Plates: p0008, 0029, 0041, 0051, 0063, 0071, 0085, 0105, 0117, 0129, 0141, 0151, 0163, 0173, 0183, 0195, 0207, 0217, 0229, 0239, 0249, 0259, 0271, 0283, 0293, 0305, 0317, 0329, 0339, 0351, 0363, 0375.
+Notes: drop capitals with small capitals at chapter openings; romanized Japanese in italics with macrons (Kōbe, Shōji, Jizō; “Rokūdo” in the list); verse p0291 (a proverb), p0368 (Measure for Measure, small type); a few * footnotes.
+Draft: leaves 5–8, 11–400. Book picture: the title page p0011.
+
+## Decisions
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues

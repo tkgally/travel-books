@@ -1,8 +1,0 @@
-judge opus: 7 spots on 7 pages: {'draft': 4, 'verified': 2, 'neither': 1}; cost $0.33
-p0017 #1 [draft, sure: medium] draft '[[page 1]]' | verified '[[page ?]]' | judge reads '[[page 1]]'
-p0044 #1 [verified, sure: low] draft '<i>Arces Phæacum</i>' | verified '<i>Arces Phœacum</i>' | judge reads '<i>Arces Phœacum</i>'
-p0095 #1 [draft, sure: medium] draft 'ἁμαξὴ' | verified 'ἁμαξῇ' | judge reads 'ἁμαξὴ'
-p0134 #1 [draft, sure: high] draft 'Côtés de Parnè' | verified 'Cotés de Parnè' | judge reads 'Côtés de Parnè'
-p0182 #1 [verified, sure: medium] draft 'Ἔξω τίτλοι' | verified 'Ἕξω τίτλοι' | judge reads 'Ἕξω τίτλοι'
-p0207 #1 [neither, sure: medium] draft 'the Ὧρα (the Hour' | verified 'the Ὡρα (the Hour' | judge reads 'the Ὥρα (the Hour'
-p0221 #1 [draft, sure: high] draft 'Κῆπος' | verified 'Κῆποϛ' | judge reads 'Κῆπος'
