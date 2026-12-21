@@ -17,6 +17,7 @@ Cuts in the text: n52, n73, n75, n79, n93, n108 (bilevel), n114 (very pale), n17
 n397–398 blank (map guard?) · n399–401 index · n402 imprint · n403–404 Works by Walter B. Harris · n405–436 Blackwood catalogue (32 pp.) · n437 endpaper (pencil note) · n438 back board.
 
 ## Decisions
+- Picture p0108-1 (“Armenian Village and Mount Ararat”) cropped from the Harvard copy frombatumtobagh00harrgoog n110 (greyscale; ours bilevel). The other copies' caravanserai plate and the Tigris and p. 84 cuts are no better (Opus subagent, 2026-12-22). Crops: 36 pictures + map, each looked at; book picture: the cover (title readable; a library barcode label at top left).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
