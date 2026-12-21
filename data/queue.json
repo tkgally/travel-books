@@ -5034,11 +5034,12 @@
    "place": "London",
    "publisher": "Richard Bentley",
    "images": 362,
-   "status": "queued",
+   "status": "waiting",
    "checked": "2026-12-21",
-   "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv for D’Ewes and title words: none; Online Books Page: nothing; Wikisource: 0 hits; a quoted-sentence web search: nothing; no Project Gutenberg Australia text found; an excerpt of two pages on surfresearch.com.au and page images at the State Library of New South Wales do not count. Rule 3: only Elibron Classics (print on demand). Rule 4: first-hand: the author went to the Victorian gold rush in 1852, was Police Magistrate at Ballarat in 1854, lived in Sydney, and travelled to Tonga, Samoa, New Zealand, Shanghai and the Tai-hu country, and Java. Not checked: Faded Page, WorldCat.",
+   "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv for D’Ewes and title words: none; Online Books Page: nothing; Wikisource: 0 hits; a quoted-sentence web search: nothing; no Project Gutenberg Australia text found; an excerpt of two pages on surfresearch.com.au and page images at the State Library of New South Wales do not count. Rule 3: only Elibron Classics (print on demand). Rule 4: first-hand: the author went to the Victorian gold rush in 1852, was Police Magistrate at Ballarat in 1854, lived in Sydney, and travelled to Tonga, Samoa, New Zealand, Shanghai and the Tai-hu country, and Java. Not checked: Faded Page, WorldCat. Re-checked 2026-12-22: the State Library of New South Wales offers a free EPUB of the whole book (files02.sl.nsw.gov.au/fotoweb/epub/3823/38232450.epub; chapters, pictures, about 62,000 words, text evidently from OCR with errors left such as “torifb” for “tomb”). Whether it counts under rule 2 is put to Tom.",
    "note": "University of California scan, 400 ppi, jp2. Folios 2–339 continuous (p. 212, the chapter VII opening, present though unnumbered); text ends p. 340. Tinted frontispiece and a tinted plate before p. 213; woodcuts in the text. No contents or list of illustrations in this or the Cornell copy (printed without them): contents titles of the editor's from the ten running heads. Other copies: cu31924023510559 (Cornell), chinaaustraliaa00dewgoog.",
-   "order": 356
+   "order": 356,
+   "waiting_for": "Tom: does the State Library of New South Wales EPUB of this book count as a digital reading edition?"
   },
   {
    "ia": "sportingadventur00kenn",
@@ -5049,11 +5050,12 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 374,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-21",
    "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv for the author and title: none; Online Books Page: no items; Wikisource: 0 hits; a quoted-sentence web search: nothing; BHL, UBC and distantreader.org have scans or raw OCR only. Darwin Online not confirmed (look again before starting: the book visits the Galápagos). Rule 3: only print on demand (Kessinger 2008, Hansebooks 2024). Rule 4: first-hand: the commander's narrative of HMS Reindeer's commission on the Pacific station, 1871–74. Not checked: Faded Page, WorldCat.",
    "note": "Boston Public Library scan, 500 ppi, jp2 in orig_jp2.tar. Folios 2–303 continuous; plate ‘Duck-shooting among the Alligators’ inserted after p. 236; ‘Charge of the Black Bull’ (listed at p. 99) bound sideways as frontispiece; 15 sketches by the author, mostly in the text (check ‘Crossing the Line’ at the scan check); 40 pp. of advertisements. Madeira, Rio, the Falklands, Magellan Straits, Peru, the Galápagos, Mexico, San Salvador, Panama, Vancouver Island and San Francisco; much shooting and fishing.",
-   "order": 357
+   "order": 357,
+   "started": "2026-12-22"
   }
  ],
  "rejected": [
