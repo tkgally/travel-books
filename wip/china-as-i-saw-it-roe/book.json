@@ -188,5 +188,57 @@
    "title": "Shanghai, February, 1909",
    "editor": false
   }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0011",
+   "why": "an IA view of the title opening"
+  },
+  {
+   "check": "leaves",
+   "match": "p0012",
+   "why": "an IA view of the title opening"
+  },
+  {
+   "check": "leaves",
+   "match": "p0016",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0018",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0417",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0418",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0419",
+   "why": "blank"
+  }
+ ],
+ "keep_hyphens": [
+  "p0078",
+  "p0153",
+  "p0161"
  ]
 }

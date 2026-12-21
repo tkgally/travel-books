@@ -1,22 +1,8 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0380: illegible mark 〓: 'The Grand Canal, Yangcheo’s link with the outer world, has been in exi'
-[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - note reference '†' (occurrence 5) has no note in division d006 (p0021…)
-            - note reference '‡' (occurrence 4) has no note in division d006 (p0021…)
-            - note reference '*' (occurrence 28) has no note in division d006 (p0021…)
-[ FAIL (9)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON text: texts differ from character 288235: …theAzureDragonandtheWhiteTiger"uniteharmoniously,"andwhereth… / …theAzureDragonandtheWhiteTiger†"uniteharmoniously,"andwheret…
-            - JSON→web notes: insert …perstitions,byJ.Vale[]→[.Recommendsthemandguaranteestheirgoodbehaviour.Literally"win]."Goodornotgood?"Att…
-            - JSON→web notes: delete …ord.Abouteightpence.[Recommendsthemandguaranteestheirgoodbehaviour.]→[]TheChineseequivalent…
-            - JSON→web notes: insert …ee"li"oneEnglishmile[]→[.Negativecurrent].Cook."Squeeze"—make…
-            - JSON→web notes: delete …adas.Positivecurrent[.Negativecurrent.Literally"windandwater.""Itsbasicprinciplei]→[]."Won'tyouhaveadonke…
-            - JSON→EPUB notes: insert …perstitions,byJ.Vale[]→[.Recommendsthemandguaranteestheirgoodbehaviour.Literally"win]."Goodornotgood?"Att…
-            - JSON→EPUB notes: delete …ord.Abouteightpence.[Recommendsthemandguaranteestheirgoodbehaviour.]→[]TheChineseequivalent…
-            - JSON→EPUB notes: insert …ee"li"oneEnglishmile[]→[.Negativecurrent].Cook."Squeeze"—make…
-            - JSON→EPUB notes: delete …adas.Positivecurrent[.Negativecurrent.Literally"windandwater.""Itsbasicprinciplei]→[]."Won'tyouhaveadonke…
-[ FAIL (1)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'easants showed up against the 〓ky, towing a haystack floating'…
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -28,14 +14,11 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0032: …the shadows ap-|pealing for alm… (hyphen removed; check)
-            - hyphen join at p0078: …he now heavily-|weighted “kenne… (hyphen removed; check)
             - hyphen join at p0092: …he Manchu head-|dress of spread… (hyphen removed; check)
             - hyphen join at p0130: …o thrive on in-|sufficient and … (hyphen removed; check)
-            - hyphen join at p0153: …ound a jutting-|out rock. He wh… (hyphen removed; check) — the book prints “jutting-out” elsewhere: keep_hyphens?
             - hyphen join at p0159: … a scanty foot-|hold. Meanwhile… (hyphen removed; check) — the book hyphenates other “foot-” words: keep_hyphens?
-            - hyphen join at p0161: …ater. The “lao-|pan” (captain) … (hyphen removed; check) — the book prints “lao-pan” elsewhere: keep_hyphens?
             - hyphen join at p0202: … they are down-|trodden and opp… (hyphen removed; check) — the book hyphenates other “down-” words: keep_hyphens?
             - hyphen join at p0290: …he kind contem-|plated in China… (hyphen removed; check)
             - hyphen join at p0310: …ess to counter-|act the evil in… (hyphen removed; check)
@@ -43,16 +26,7 @@
             - (and 10 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
-[ FAIL (9)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0008: no page file
-            - p0009: no page file
-            - p0011: no page file
-            - p0012: no page file
-            - p0016: no page file
-            - p0018: no page file
-            - p0417: no page file
-            - p0418: no page file
-            - p0419: no page file
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [ look (1)] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
@@ -151,13 +125,10 @@ We lingered for…
             - p0400: “Tai Tai” in …country, England.” The “Tai Tai” quite bri…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0049: “kerbstones” (the book also has it hyphenated, 1×)
-            - p0058: “gatekeeper” (the book also has it hyphenated, 3×)
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0066: “ladybirds” (the book also has it hyphenated, 1×)
             - p0078: “seasick” (the book also has it hyphenated, 1×)
             - p0082: “pigsty” (the book also has it hyphenated, 1×)
-            - p0175: “passageway” (the book also has it hyphenated, 1×)
             - p0207: “cowsheds” (the book also has it hyphenated, 1×)
             - p0212: “oilskin” (the book also has it hyphenated, 1×)
             - p0234: “doorposts” (the book also has it hyphenated, 1×)
@@ -165,10 +136,9 @@ We lingered for…
             - p0323: “textbooks” (the book also has it hyphenated, 1×)
             - p0367: “signboards” (the book also has it hyphenated, 1×)
             - p0406: “tinfoil” (the book also has it hyphenated, 3×)
-[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0189: 'and they tell me the sorcerer’s shops are in almost every ot'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: china-as-i-saw-it-roe v1 — 24 to fix, 0 waived; to look at: hyphen-joins 12, image-splits-open 1, contents 19, accents 7, misprints 2, rare-forms 2, serial-commas 2, doubled-words 40, closed-compounds 13, after-block 1 — tools@1fe6ad937 2026-12-21
+preflight FAIL: china-as-i-saw-it-roe v1 — 1 to fix, 9 waived; to look at: hyphen-joins 9, image-splits-open 1, contents 19, accents 7, misprints 2, rare-forms 2, serial-commas 2, doubled-words 40, closed-compounds 10 — tools@0cf6976ed 2026-12-21

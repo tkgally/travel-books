@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "china-as-i-saw-it-roe",
+ "bookdir": "wip/china-as-i-saw-it-roe",
+ "version": 1,
+ "seed": "china-as-i-saw-it-roe v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 80993,
+ "strata": {
+  "book": {
+   "words": 80993,
+   "pages": 327,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0040",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0048",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0055",
+   "words": 232,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0076",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0081",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0139",
+   "words": 254,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0144",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0157",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0174",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0200",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0213",
+   "words": 241,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0256",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0277",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0308",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0359",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0371",
+   "words": 229,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0376",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0381",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0383",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0393",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "china-as-i-saw-it-roe",
+   "leaf": "p0406",
+   "words": 196,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
