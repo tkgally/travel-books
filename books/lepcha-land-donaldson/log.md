@@ -35,5 +35,6 @@ Scan check: 2026-12-12 (Opus subagent): all 8 sheets, folios of every leaf read 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-12 | preflight PASS: lepcha-land-donaldson v1 — 0 to fix, 0 waived — tools@6cbcd3588 2026-12-12 | re-transcription 0 errors / 24 pages / 6,173 words (8 differences) | rendered look: no problems |
+| 2 | 2026-12-22 | preflight PASS: lepcha-land-donaldson v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 2, accents 5, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@71e0c8a7e 2026-12-21 | as before (text unchanged except the listed fixes) | erratum of 2026-12-21 (`image-splits-open`): a sentence split by the picture “Our Hill tent” joined (`[[cont]]`, p0168) |
 
 ## Known issues

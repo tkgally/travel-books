@@ -34,6 +34,7 @@ To watch: long chapter summaries; romanized Japanese hymn p. 609; litany p0510; 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-22 | preflight PASS: our-journey-around-the-world-clark v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 3, contents 12, caption-tail 1, openings 1, accents 1, rare-forms 3, serial-commas 3, doubled-words 2, image-titles 5, closed-compounds 33, missing-stop 13 — tools@71e0c8a7e 2026-12-21 | as before (text unchanged except the listed fixes) | erratum of 2026-12-21 (`image-splits-open`): the description under “A Native Egyptian School” joined into its caption (p0390), as on the book’s other full-page plates |
 
 ## Known issues
 - The engraved heading of “Glimpses of Life in Far-off Lands” (p0603) is text only, not shown as a picture.
