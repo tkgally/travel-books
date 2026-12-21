@@ -14,10 +14,10 @@ One tool does it all: `tools/quality_audit.py` (its docstring has every command)
 
 | Use | When | Pages | Run directory | Result |
 |---|---|---|---|---|
-| Weekly audit of published books | the routine session after 7 days (`ledger.py` says "QUALITY AUDIT DUE") | 240, stratified | `data/quality/runs/<date>/` | `data/quality/audits.jsonl`, `errors.json`, the site's `quality.html` |
+| Audit of published books, every two weeks (weekly until 2026-12-20) | the routine session after 14 days (`ledger.py` says "QUALITY AUDIT DUE") | 240, stratified | `data/quality/runs/<date>/` | `data/quality/audits.jsonl`, `errors.json`, the site's `quality.html` |
 | Check of a book before publishing | every book, workflow §7 | `config.json` `book_check_pages` | `wip/<slug>/check/` | `book.json` `audit` (preflight enforces), `data/quality/book_checks.jsonl` |
 
-## The weekly audit: a proofreading-only session
+## The audit every two weeks: a proofreading-only session
 
 When `ledger.py` says **QUALITY AUDIT DUE** or **QUALITY AUDIT IN PROGRESS**, the session does this and nothing else:
 no new book, no stages of a book in progress, no vetting of candidates, no errata, and the confirmed errors are not
@@ -60,7 +60,8 @@ python3 $R/tools/quality_audit.py report $RUN --final
   spot a subagent doubts, and at a few others per batch (RESUME.md §3 "Spare the context"). As with judge spots:
   the printed reading wins, a misprint in the print is not an error of the text (it may need a `[[corr]]` mark: say
   so in `--note`). Never type out more of a page than the few words of a spot.
-- **Report.** `report.md` in the run: the rate per 1,000 words weighted by the strata's share of the words, with a 95%
+- **Report.** `report.md` in the run: the rate per 1,000 words weighted by the strata's share of the words (and the same
+  without pages of publishers' catalogues, Tom 2026-12-21: one such page can decide a run's figure), with a 95%
   interval (the wider of a bootstrap over pages within strata, since errors cluster, and the exact Poisson interval on
   the count); by stratum, by book (wide intervals: a book has only a few pages in one run), by kind; the re-readings'
   own errors by kind; with two readers the capture–recapture estimate. `--final` refuses while any spot is
@@ -120,7 +121,7 @@ two readers showed, the time and cost per run, the book checks' finds against th
 in every session's final message until Tom answers**; his answer goes in `preferences.md` under a heading containing
 "answer on the quality assessment", which silences the reminder.
 
-**The assessment (written 2026-12-20, after the third weekly run; brought up to date by each later run until Tom answers):**
+**The assessment (written 2026-12-20, after the third weekly run). Tom accepted the recommendation on 2026-12-21 (`preferences.md`): the audit runs every two weeks, with Opus alone and 240 pages; the book checks stay; `quality.html` gives the rate with and without publishers' catalogue pages (`book.json` divisions of kind `advertisements`; `audits.jsonl` `rate_text`, `low_text`, `high_text`, filled in for the first three runs too). The reminder is silenced.**
 
 - **Rates.** Three runs of 240 pages: 0.31 (95% interval 0.04–0.76), 0.53 (0.05–1.15) and 0.17 (0.03–0.32) errors per
   1,000 words; together 67 errors in 187,540 words, about 0.36. Most of them sit on a few pages of publishers'

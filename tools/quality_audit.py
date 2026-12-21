@@ -7,7 +7,8 @@ re-reading is wrong, or the print cannot settle it). The text's confirmed errors
 It replaced the planted-error audit (tools/audit_sample.py), which measured the proofreader, not the text.
 
 Two uses, one procedure:
-  weekly audit of published books   RUN = data/quality/runs/<date>     (240 pages, stratified; proofreading-only session)
+  audit of published books (every two weeks; the sample kind is still called "weekly")
+                                    RUN = data/quality/runs/<date>     (240 pages, stratified; proofreading-only session)
   check of one book before publishing RUN = wip/<slug>/check            (data/quality/config.json book_check_pages)
 
   quality_audit.py scans  [--images SCRATCH]               scan kind of every published book -> data/quality/scans.json (Drive, once a book)
@@ -825,6 +826,26 @@ def poisson_ci(k, conf=0.95):
     return lower, upper
 
 
+def catalogue_leaves(book, repo=REPO):
+    """Leaves of a published book that are publishers' catalogues or advertisements (book.json divisions of kind
+    "advertisements", to the next division). The rate is also given without them (Tom, 2026-12-21): one such page
+    full of small capitals and italic figures can decide a run's figure."""
+    for base in ("books", "wip"):
+        f = os.path.join(repo, base, book, "book.json")
+        if os.path.exists(f):
+            divs = sorted(json.load(open(f, encoding="utf-8")).get("divisions", []), key=lambda d: d.get("at", ""))
+            break
+    else:
+        return lambda leaf: False
+    def inside(leaf):
+        kind = None
+        for d in divs:
+            if d.get("at", "") <= leaf:
+                kind = d.get("kind")
+        return kind == "advertisements"
+    return inside
+
+
 def estimate(pages, strata=None, reps=2000, seed=1):
     """pages: [{stratum, words, errors}]; strata: {h: {"words": corpus words}} (None: one stratum, unweighted).
     Rate per 1,000 words weighted by the strata's share of the corpus; 95% interval: the wider of a bootstrap of
@@ -884,15 +905,18 @@ def summarize(run):
                            "found_by": sorted(sp["by"]), "note": v.get("note", "")})
         elif v["state"] == "reread":
             kinds_reread[v["kind"]] += 1
-    used = []
+    used, cats = [], {}
     for p in s["pages"]:
         info = pages_info.get((p["book"], p["leaf"]), {})
         if main in info.get("not_read", []) or main in info.get("not_comparable", []):
             continue
+        cat = cats.setdefault(p["book"], catalogue_leaves(p["book"]))
         used.append({"book": p["book"], "leaf": p["leaf"], "stratum": p.get("stratum", ""), "words": p["words"],
-                     "errors": errs_main[(p["book"], p["leaf"])], "errors_any": errs[(p["book"], p["leaf"])]})
+                     "errors": errs_main[(p["book"], p["leaf"])], "errors_any": errs[(p["book"], p["leaf"])],
+                     "catalogue": cat(p["leaf"])})
     strata = s["strata"] if s["kind"] == "weekly" else None
     overall = estimate(used, strata)
+    text_only = estimate([p for p in used if not p["catalogue"]], strata)   # without publishers' catalogue pages
     union = estimate([dict(p, errors=p["errors_any"]) for p in used], strata)
     perbook = {}
     for p in used:
@@ -915,7 +939,8 @@ def summarize(run):
               "only_second": n2 - m}
     pending = sum(1 for v in st.values() if v["state"] == "to confirm")
     states = collections.Counter(v["state"] for v in st.values())
-    return {"sample": s, "pages_used": used, "overall": overall, "union": union, "perbook": perbook, "bystratum": bystratum,
+    return {"sample": s, "pages_used": used, "overall": overall, "text_only": text_only,
+            "catalogue_pages": sum(1 for p in used if p["catalogue"]), "union": union, "perbook": perbook, "bystratum": bystratum,
             "kinds": dict(kinds), "kinds_reread": dict(kinds_reread), "errors": errors, "capture": cr,
             "pending": pending, "states": dict(states), "spots": len(spots), "cost": run_cost(run)}
 
@@ -945,6 +970,8 @@ def report_md(r):
     if r["pending"]:
         L.append(f"**{r['pending']} spots still to confirm on the scan: the figures below are not final.**")
     L += ["", f"**Errors of the text: {fmt_rate(r['overall'])}.**"]
+    if r["catalogue_pages"]:
+        L.append(f"Without the {r['catalogue_pages']} pages of publishers' catalogues: {fmt_rate(r['text_only'])}.")
     if len(s["readers"]) > 1:
         L.append(f"Found by any reader: {fmt_rate(r['union'])}.")
     if r["capture"]:
@@ -1004,6 +1031,7 @@ def cmd_report(a):
              "readers": s["readers"], "pages": len(r["pages_used"]), "books": len({p["book"] for p in r["pages_used"]}),
              "words": r["overall"]["words"], "spots": r["spots"], "errors": r["overall"]["errors"],
              "rate": r["overall"]["rate"], "low": r["overall"]["low"], "high": r["overall"]["high"],
+             **text_only_fields(r),
              "kinds": r["kinds"], "errors_any_reader": r["union"]["errors"], "capture": r["capture"], "cost": r["cost"],
              "corpus_books": s.get("books"), "corpus_words": s.get("corpus_words")}
     with open(log, "a", encoding="utf-8") as f:
@@ -1024,6 +1052,13 @@ def cmd_report(a):
                              f"(last {pooled['runs']} weekly runs) and {wpp:.0f} words a page; kept between {BOOK_PAGES_RANGE[0]} and {BOOK_PAGES_RANGE[1]}")
     save_json(cfgf, cfg)
     print(f"\nlogged in {log}; {len(r['errors'])} errors added to {ef}; book checks now {cfg['book_check_pages']} pages")
+
+
+def text_only_fields(r):
+    """The audits.jsonl fields of the rate without publishers' catalogue pages."""
+    t = r["text_only"]
+    return {"catalogue_pages": r["catalogue_pages"], "words_text": t["words"], "errors_text": t["errors"],
+            "rate_text": t["rate"], "low_text": t["low"], "high_text": t["high"]}
 
 
 def pooled_rate(entries):

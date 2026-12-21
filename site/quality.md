@@ -1,6 +1,6 @@
 ## How the check is done
 
-Once a week, pages are chosen at random from all the books published on this site, about 240 pages each time. The choice is spread across books transcribed at different times and across the different kinds of scan (grey, black and white, and dark or faded), so that no one kind of book decides the result. The random choices can be repeated exactly: each check records the number that started them and the list of pages.
+Every two weeks, pages are chosen at random from all the books published on this site, about 240 pages each time. The choice is spread across books transcribed at different times and across the different kinds of scan (grey, black and white, and dark or faded), so that no one kind of book decides the result. Some books end with pages of the publisher’s catalogue, lists of titles set in small capitals and italics; errors gather on such pages, so the figure is also given without them. The random choices can be repeated exactly: each check records the number that started them and the list of pages.
 
 Each chosen page is transcribed again by a Claude model, working only from the image of the page; it is not shown the published text. The new transcription is then compared with the published one word by word. Every difference is checked again against the image of the page, to decide whether the published text is wrong, the new transcription is wrong, or the print itself is too unclear to settle it. Only differences found to be errors in the published text are counted.
 

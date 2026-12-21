@@ -29,8 +29,8 @@ committed, merged and written down. This file says how to pick the work, when to
 This list is gone through again each time a piece of work is finished (§3): after a book is published, the
 next piece is whatever now comes first here.
 
-0. **The weekly quality audit** (Tom, 2026-12-06): if `ledger.py` says **QUALITY AUDIT DUE** or **QUALITY AUDIT IN
-   PROGRESS**, this session is a **proofreading-only session**: it does the weekly re-transcription audit
+0. **The quality audit, every two weeks** (Tom, 2026-12-06; every two weeks since 2026-12-21): if `ledger.py` says **QUALITY AUDIT DUE** or **QUALITY AUDIT IN
+   PROGRESS**, this session is a **proofreading-only session**: it does the re-transcription audit
    (`notes/quality.md`) and nothing else from this list — no new book, no stage of a book in progress, no vetting
    of candidates, no errata. It checkpoints after every step (the run directory is committed and pushed), and closes
    as §5 says when the audit is finished or the budget (§3) is used; the next session continues an unfinished run.
@@ -41,7 +41,7 @@ next piece is whatever now comes first here.
    **Title pages** (from Tom's change of 2026-11-22): all retyped line by line as printed (done 2026-11-22).
    **Title pages typed line by line:** read the other 32 title pages in the build once against their scans when a session has the
    leaf at hand for another reason; they were typed line by line but were never looked at as pages of the editions.
-   **Confirmed errors from the weekly audit** (`data/quality/errors.json`, `ledger.py` counts them): applied book by
+   **Confirmed errors from the quality audit** (`data/quality/errors.json`, `ledger.py` counts them): applied book by
    book as new versions, as `notes/quality.md` §"Confirmed errors" says; like errata, they can share a session with
    other work.
 3. **A `waiting` book** whose question Tom has answered (`notes/preferences.md`, the queue row, the book log).

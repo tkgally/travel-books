@@ -3479,10 +3479,11 @@ class QualityAudit(unittest.TestCase):
             f.write(json.dumps({"run": "2026-12-07", "date": "2026-12-07"}) + "\n")
         json.dump([{"book": "b", "status": "to apply"}, {"book": "b", "status": "applied"}], open(os.path.join(q, "errors.json"), "w"))
         lines = ledger.quality_lines(repo, "2026-12-10")
-        self.assertIn("next due 2026-12-14", lines[0])
+        self.assertIn("next due 2026-12-21", lines[0])     # every two weeks (Tom, 2026-12-21)
         self.assertTrue(any(l.startswith("1 confirmed errors") for l in lines))
         self.assertFalse(any("ASSESSMENT" in l for l in lines))
-        self.assertIn("QUALITY AUDIT DUE", ledger.quality_lines(repo, "2026-12-14")[0])
+        self.assertNotIn("QUALITY AUDIT DUE", ledger.quality_lines(repo, "2026-12-20")[0])
+        self.assertIn("QUALITY AUDIT DUE", ledger.quality_lines(repo, "2026-12-21")[0])
         self.assertTrue(any("ASSESSMENT" in l for l in ledger.quality_lines(repo, "2027-01-03")))
         open(os.path.join(repo, "notes", "preferences.md"), "a").write("## 2027-01-04 (answer on the quality assessment)\n")
         self.assertFalse(any("ASSESSMENT" in l for l in ledger.quality_lines(repo, "2027-01-05")))
@@ -3494,12 +3495,17 @@ class QualityAudit(unittest.TestCase):
         self.assertIn("has not yet been finished", page)
         es = [{"date": "2026-12-07", "pages": 240, "books": 120, "words": 61000, "errors": 12, "rate": 0.2, "low": 0.1, "high": 0.34,
                "kinds": {"punctuation": 5, "italics or small capitals": 7}},
-              {"date": "2026-12-14", "pages": 240, "books": 118, "words": 60500, "errors": 9, "rate": 0.15, "low": 0.07, "high": 0.28, "kinds": {}}]
+              {"date": "2026-12-14", "pages": 240, "books": 118, "words": 60500, "errors": 9, "rate": 0.15, "low": 0.07, "high": 0.28, "kinds": {},
+               "catalogue_pages": 2, "words_text": 60000, "errors_text": 3, "rate_text": 0.05, "low_text": 0.01, "high_text": 0.15}]
         build_site.build_quality(out, es, "## How\n\nPlain text.")
         page = open(os.path.join(out, "quality.html"), encoding="utf-8").read()
         self.assertIn("0.15 per 1,000 words", page)
         self.assertIn("<svg", page)
         self.assertIn('role="img"', page)
         self.assertIn("21 errors in 121,500 words", page)
+        # the rate without publishers' catalogue pages (Tom, 2026-12-21): in the text, the table and the chart
+        self.assertIn("Without the 2 such pages in this sample, 3 errors in 60,000 words", page)
+        self.assertIn("0.05 (0.01–0.15)", page)
+        self.assertIn('class="open"', page)
         self.assertNotRegex(page, r'(src|href)="https?://(?!github\.com|creativecommons\.org)')
         self.assertNotIn("<script>", page)

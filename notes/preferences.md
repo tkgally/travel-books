@@ -536,14 +536,13 @@ Tom accepted Claude's draft of looser rules, except that he set the reprint cut-
 How this was carried out: `RESUME.md` §3 (a cap of three books a session, at most two in flight, a lower context
 limit, no extra work once the cap is reached), CLAUDE.md, the routine's prompt (given to Tom in the chat).
 
-## Questions for Tom
-
-- **2026-12-16: Reprint Services Corp.** J. W. De Forest, *Oriental Acquaintance; or, Letters from Syria* (1856) was reprinted, probably in the 1990s, by Reprint Services Corp. (Irvine, California) as part of a 17-volume “Works of John W. De Forest” (ISBN 0781211549): a house that makes facsimiles to order for libraries. Does that count as print on demand (no bar) or as a real edition after 1950? The book waits in the queue until you say.
-
-
 ## 2026-12-21 (answer on the quality assessment)
 
 Tom accepts the recommendation of the assessment (`notes/quality.md` §"Assessment for Tom", 2026-12-20): keep the
 re-transcription audit with Opus as the one reader and 240 pages, but run it **every two weeks** instead of weekly;
 keep the check of each book before publishing; show on `quality.html` the rate both with and without publishers'
 catalogue pages. "Please implement it as you suggest."
+
+## Questions for Tom
+
+- **2026-12-16: Reprint Services Corp.** J. W. De Forest, *Oriental Acquaintance; or, Letters from Syria* (1856) was reprinted, probably in the 1990s, by Reprint Services Corp. (Irvine, California) as part of a 17-volume “Works of John W. De Forest” (ISBN 0781211549): a house that makes facsimiles to order for libraries. Does that count as print on demand (no bar) or as a real edition after 1950? The book waits in the queue until you say.

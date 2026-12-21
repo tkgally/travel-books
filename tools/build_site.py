@@ -407,7 +407,8 @@ def num(x, d=2):
 
 
 def trend_svg(entries):
-    """The rate of each weekly check with its 95% interval, as a plain SVG chart (no script; the table has the data)."""
+    """The rate of each check with its 95% interval, as a plain SVG chart (no script; the table has the data); an open
+    circle beside it: the rate without pages of publishers' catalogues (Tom, 2026-12-21), where a run has it."""
     W, H, L, R, T, B = 640, 240, 56, 16, 16, 44
     top = max([e["high"] for e in entries] + [0.1])
     step = next(s for s in (0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 50) if top / s <= 6)
@@ -424,38 +425,50 @@ def trend_svg(entries):
     for i, e in enumerate(entries):
         g.append(f'<line x1="{x(i):.1f}" x2="{x(i):.1f}" y1="{y(e["low"]):.1f}" y2="{y(e["high"]):.1f}" class="ci"/>'
                  f'<circle cx="{x(i):.1f}" cy="{y(e["rate"]):.1f}" r="4"/>'
-                 f'<text x="{x(i):.1f}" y="{H - B + 18}" text-anchor="middle">{esc(e["date"][5:])}</text>')
+                 + (f'<circle cx="{x(i) + 12:.1f}" cy="{y(e["rate_text"]):.1f}" r="4" class="open"/>' if "rate_text" in e else "")
+                 + f'<text x="{x(i):.1f}" y="{H - B + 18}" text-anchor="middle">{esc(e["date"][5:])}</text>')
     if n > 1:
         pts = " ".join(f'{x(i):.1f},{y(e["rate"]):.1f}' for i, e in enumerate(entries))
         g.insert(0, f'<polyline points="{pts}" class="line"/>')
-    label = ("Errors per 1,000 words found in each weekly check, with 95% intervals: "
-             + "; ".join(f'{e["date"]}: {num(e["rate"])} ({num(e["low"])}–{num(e["high"])})' for e in entries))
+    label = ("Errors per 1,000 words found in each check, with 95% intervals (open circles: without publishers’ catalogues): "
+             + "; ".join(f'{e["date"]}: {num(e["rate"])} ({num(e["low"])}–{num(e["high"])})'
+                         + (f', without catalogues {num(e["rate_text"])}' if "rate_text" in e else "") for e in entries))
     return (f'<svg class="trend" viewBox="0 0 {W} {H}" role="img" aria-label="{attr(label)}" xmlns="http://www.w3.org/2000/svg">'
             f'<style>.trend text{{font-size:12px;fill:currentColor}}.trend .grid{{stroke:currentColor;opacity:.15}}'
             f'.trend .ci,.trend .line{{stroke:currentColor;fill:none;stroke-width:1.5}}.trend .line{{opacity:.4}}'
-            f'.trend circle{{fill:currentColor}}</style>'
+            f'.trend circle{{fill:currentColor}}.trend circle.open{{fill:none;stroke:currentColor;stroke-width:1.5}}</style>'
             + "".join(g)
-            + f'<text x="{L}" y="{H - 6}">week of the check (month-day)</text></svg>')
+            + f'<text x="{L}" y="{H - 6}">date of the check (month-day); open circles: without publishers’ catalogues</text></svg>')
 
 
 def build_quality(out, entries=None, method_md=None):
-    """How accurate the texts are: the latest weekly re-transcription check, the trend, and how it is done
+    """How accurate the texts are: the latest re-transcription check (every two weeks since 2026-12-21), the trend, and how it is done
     (Tom, 2026-12-06; notes/quality.md). Figures from data/quality/audits.jsonl, the method from site/quality.md."""
     entries = load_audits() if entries is None else entries
     method_md = method_md if method_md is not None else open(os.path.join(REPO, "site", "quality.md"), encoding="utf-8").read()
     parts = ["<h1>How accurate the texts are</h1>"]
     if not entries:
-        parts.append("<p>The first weekly check of the published texts has not yet been finished. Its results will be shown here.</p>")
+        parts.append("<p>The first check of the published texts has not yet been finished. Its results will be shown here.</p>")
     else:
         e = entries[-1]
         parts.append(f'<p>In the latest check ({esc(e["date"])}), {e["pages"]} pages from {e["books"]} books ({e["words"]:,} words) '
                      f'were transcribed again from the scans and compared with the published text. '
                      f'<strong>{e["errors"]} error{"s" if e["errors"] != 1 else ""} {"were" if e["errors"] != 1 else "was"} found in the published text: '
                      f'{num(e["rate"])} per 1,000 words</strong> (95% interval {num(e["low"])} to {num(e["high"])}).</p>')
+        if e.get("catalogue_pages"):
+            n = e["catalogue_pages"]
+            parts.append(f'<p>Some books end with pages of the publisher’s catalogue, full of titles in small capitals and '
+                         f'italics, where errors gather. Without the {n} such page{"s" if n != 1 else ""} in this sample, '
+                         f'{e["errors_text"]} error{"s" if e["errors_text"] != 1 else ""} in {e["words_text"]:,} words: '
+                         f'<strong>{num(e["rate_text"])} per 1,000 words</strong> (95% interval {num(e["low_text"])} to {num(e["high_text"])}).</p>')
         last = entries[-4:]
         if len(last) > 1:
             w, k = sum(x["words"] for x in last), sum(x["errors"] for x in last)
-            parts.append(f'<p>The last {len(last)} checks together: {k} errors in {w:,} words, {num(1000 * k / w)} per 1,000 words.</p>')
+            line = f'The last {len(last)} checks together: {k} errors in {w:,} words, {num(1000 * k / w)} per 1,000 words'
+            if all("rate_text" in x for x in last):
+                wt, kt = sum(x["words_text"] for x in last), sum(x["errors_text"] for x in last)
+                line += f'; without publishers’ catalogues, {kt} errors in {wt:,} words, {num(1000 * kt / wt)} per 1,000 words'
+            parts.append(f'<p>{line}.</p>')
         parts.append(trend_svg(entries))
         kinds = collections.Counter()
         for x in last:
@@ -464,10 +477,13 @@ def build_quality(out, entries=None, method_md=None):
             parts.append("<h2>Kinds of error found</h2><p>In the last " + (f"{len(last)} checks" if len(last) > 1 else "check") + ": "
                          + "; ".join(f"{esc(k)} {n}" for k, n in sorted(kinds.items(), key=lambda kv: (-kv[1], kv[0]))) + ".</p>")
         rows = "".join(f'<tr><td>{esc(x["date"])}</td><td>{x["pages"]}</td><td>{x["books"]}</td><td>{x["words"]:,}</td>'
-                       f'<td>{x["errors"]}</td><td>{num(x["rate"])}</td><td>{num(x["low"])}–{num(x["high"])}</td></tr>' for x in reversed(entries))
+                       f'<td>{x["errors"]}</td><td>{num(x["rate"])}</td><td>{num(x["low"])}–{num(x["high"])}</td>'
+                       + (f'<td>{x["errors_text"]}</td><td>{num(x["rate_text"])} ({num(x["low_text"])}–{num(x["high_text"])})</td>'
+                          if "rate_text" in x else "<td>—</td><td>—</td>") + '</tr>' for x in reversed(entries))
         parts.append('<h2>All checks</h2><div class="tablewrap"><table class="doc"><thead><tr><th scope="col">Date</th>'
                      '<th scope="col">Pages</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Errors</th>'
-                     '<th scope="col">Per 1,000 words</th><th scope="col">95% interval</th></tr></thead><tbody>' + rows + "</tbody></table></div>")
+                     '<th scope="col">Per 1,000 words</th><th scope="col">95% interval</th>'
+                     '<th scope="col">Errors without catalogues</th><th scope="col">Per 1,000 words (95% interval)</th></tr></thead><tbody>' + rows + "</tbody></table></div>")
     parts.append(md_html(method_md))
     open(os.path.join(out, QUALITY_PAGE), "w", encoding="utf-8").write(page("How accurate the texts are", "\n".join(parts), ""))
 
