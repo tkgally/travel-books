@@ -543,6 +543,11 @@ re-transcription audit with Opus as the one reader and 240 pages, but run it **e
 keep the check of each book before publishing; show on `quality.html` the rate both with and without publishers'
 catalogue pages. "Please implement it as you suggest."
 
+## 2026-12-21 (answer on *Oriental Acquaintance*, De Forest)
+
+Tom: he cannot tell whether the recent editions of *Oriental Acquaintance* (De Forest, 1856) listed on Amazon are
+facsimiles (then the book could be included) or resettings (then it should not), so **leave this book out of the
+queue for the time being**. Its row stays `waiting` (not to be taken up by any session) until Tom says otherwise.
+
 ## Questions for Tom
 
-- **2026-12-16: Reprint Services Corp.** J. W. De Forest, *Oriental Acquaintance; or, Letters from Syria* (1856) was reprinted, probably in the 1990s, by Reprint Services Corp. (Irvine, California) as part of a 17-volume “Works of John W. De Forest” (ISBN 0781211549): a house that makes facsimiles to order for libraries. Does that count as print on demand (no bar) or as a real edition after 1950? The book waits in the queue until you say.

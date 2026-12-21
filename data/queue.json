@@ -4775,7 +4775,7 @@
    "status": "waiting",
    "checked": "2026-12-16",
    "eligibility": "Searched 2026-12-16 (Opus subagent). pg_catalog.csv (whole): De Forest's fiction only, not this book. Online Books Page (de forest + oriental): nothing. Wikisource search: only encyclopedia entries that mention it. Faded Page: web search only, nothing. Sentence search (“it would be delightful to retire into a turban”): nothing. Reprints: Kessinger 2008 (print on demand); Reprint Services Corp (Irvine, Calif.), ISBN 0781211549, part of a 17-volume 'Works of John W. De Forest', 285 pp., undated (probably 1990s): a library facsimile-to-order house, not named in selection.md (question for Tom, 2026-12-16). Open Library: no other edition. WorldCat not checked.",
-   "waiting_for": "Tom: does a Reprint Services Corp facsimile (1990s, made to order for libraries) count as print on demand?",
+   "waiting_for": "Tom (2026-12-21): left out of the queue for the time being — he cannot tell whether the recent editions on Amazon are facsimiles or resettings. Not to be taken up until Tom says so.",
    "note": "University of California copy (rich8 scanner, 500 ppi), jp2 zip present; page_numbers.json gives pp. 9–285 continuous, with front matter (title, contents) on leaves before p. 9. No plates or maps. Fourteen letters from a young American (the later novelist) living with his missionary brother in Syria about 1850–51: Smyrna and Rhodes, Beirut society, Jerusalem and the Jordan with pilgrims, a summer in Bhamdun on Mount Lebanon, Druse sheikhs, the Cedars, Damascus, Syrian talk and manners, ruins. Running heads change with the letter's subject; contents give long summaries for each letter."
   },
   {
