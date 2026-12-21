@@ -5058,6 +5058,40 @@
    "note": "Boston Public Library scan, 500 ppi, jp2 in orig_jp2.tar. Folios 2–303 continuous; plate ‘Duck-shooting among the Alligators’ inserted after p. 236; ‘Charge of the Black Bull’ (listed at p. 99) bound sideways as frontispiece; 15 sketches by the author, mostly in the text (check ‘Crossing the Line’ at the scan check); 40 pp. of advertisements. Madeira, Rio, the Falklands, Magellan Straits, Peru, the Galápagos, Mexico, San Salvador, Panama, Vancouver Island and San Francisco; much shooting and fishing.",
    "order": 357,
    "started": "2026-12-22"
+  },
+  {
+   "order": 358,
+   "from": "jatsi",
+   "jatsi": 104,
+   "ia": "seaslandsarnold00arnoiala",
+   "slug": "seas-and-lands-arnold",
+   "title": "Seas and Lands",
+   "author": "Sir Edwin Arnold",
+   "year": 1891,
+   "place": "New York",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 638,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 104. Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole): none; Online Books Page: HathiTrust page images only; Wikisource: an index, not transcribed. Only 1890s printings and print on demand found. Letters to the Daily Telegraph, 1889–91. Not checked: Faded Page, WorldCat.",
+   "note": "University of California scan, 400 ppi, colour. About 40 full-page plates and 27 text pictures; long (about 530 pp.). Reserves seaslands00arnouoft, seasandlands00arnoiala."
+  },
+  {
+   "order": 359,
+   "from": "jatsi",
+   "jatsi": 63,
+   "ia": "highwaysandbyew00crowgoog",
+   "slug": "highways-and-byeways-in-japan-crow",
+   "title": "Highways and Byeways in Japan: The Experiences of Two Pedestrian Tourists",
+   "author": "Arthur H. Crow",
+   "year": 1883,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, and Rivington",
+   "images": 337,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 63. Vetted 2026-12-22 (Opus subagent). pg_catalog.csv: none; a sentence search: no text; only print on demand (Creative Media 2022) and a Japanese translation (1984). Diary, May–September 1881. Not checked: Wikisource (rate-limited; look before starting), Online Books Page, Faded Page, WorldCat.",
+   "note": "Google/Bodleian scan, bilevel, _tif.zip (check the tools take it). Leaves 204–205 smeared repeats of 202–203. Folding map scanned folded (leave out or show in part; say so)."
   }
  ],
  "rejected": [

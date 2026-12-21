@@ -24,8 +24,8 @@
    }
   },
   "hidden_leaves": [
-   "p0257",
-   "p0258"
+   257,
+   258
   ]
  },
  "divisions": [
@@ -83,5 +83,22 @@
  "regions": [
   "Pacific"
  ],
- "period": "1871–1874"
+ "period": "1871–1874",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0012",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0014",
+   "why": "blank"
+  }
+ ]
 }
