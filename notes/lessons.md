@@ -396,6 +396,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Often bilevel, with folded maps unopened and occasional pages with a hand over the text: the scan check
   must look at every sheet at a size where that would show.
 
+- A page’s asterism in a catalogue is usually *⁎* (two up, one low), not ⁂: look at its shape (*Sporting Adventures*, 2026-12-22).
+
 ## Trigger: output filter
 
 - "Output blocked by content filtering policy" on a draft page: the refusal follows the page, not the model or

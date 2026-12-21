@@ -1,0 +1,134 @@
+{
+ "id": "sporting-adventures-in-the-pacific-kennedy",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Sporting Adventures in the Pacific, Whilst in Command of the “Reindeer”",
+ "short_title": "Sporting Adventures in the Pacific",
+ "authors": [
+  {
+   "name": "Captain W. R. Kennedy, R.N.",
+   "sort": "Kennedy, W. R."
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston, Searle, & Rivington",
+ "year": 1876,
+ "source": {
+  "ia_identifier": "sportingadventur00kenn",
+  "contributor": "Boston Public Library",
+  "extra_leaves": {
+   "p0018a": {
+    "ia_identifier": "sportingadventur00kennrich",
+    "n": 13,
+    "what": "the plate “Crossing the Line”, missing from this copy"
+   }
+  },
+  "hidden_leaves": [
+   257,
+   258
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "title": "Sporting Adventures in the Pacific"
+  },
+  {
+   "at": "p0017",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0326",
+   "kind": "back",
+   "title": "Printer’s Imprint"
+  },
+  {
+   "at": "p0327",
+   "kind": "advertisements",
+   "title": "Publisher’s Catalogue"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "regions": [
+  "Chile",
+  "Peru",
+  "Mexico",
+  "Panama",
+  "Ecuador",
+  "El Salvador",
+  "Falkland Islands",
+  "Brazil",
+  "Madeira",
+  "Canada",
+  "United States"
+ ],
+ "period": "1871–1874",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0012",
+   "why": "blank"
+  },
+  {
+   "check": "leaves",
+   "match": "p0014",
+   "why": "blank"
+  }
+ ],
+ "summary": "Captain W. R. Kennedy commanded H.M.S. Reindeer on the Pacific station from 1871 to 1874. The ship sailed from Plymouth by way of Madeira, Rio de Janeiro, the Falklands, and the Straits of Magellan, and served off Chile and Peru, where he saw the revolution of 1872. She went on to the Galápagos, Mexico, San Salvador after the earthquake of 1873, Panama, Vancouver’s Island, San Francisco, and the Gulf of California. Much of the book is about shooting and fishing ashore; it also describes ports, people, and events. Kennedy came home in 1874 by mail steamer and across the United States by rail. The book has engravings from his sketches.",
+ "keep_hyphens": [
+  "p0227",
+  "p0322"
+ ],
+ "omitted_from_reading": "The half-title, the list of illustrations, the book’s title printed above Chapter I, the printer’s imprint, and the publisher’s catalogue are in the JSON only.",
+ "notes_on_text": [
+  "The plate “Crossing the Line”, missing from the scanned copy, is taken from the University of California copy of the same edition (Internet Archive sportingadventur00kennrich)."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-21",
+  "pages": 20,
+  "words": 4011,
+  "differences": 34,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "sporting-adventures-in-the-pacific-kennedy v1"
+ }
+}

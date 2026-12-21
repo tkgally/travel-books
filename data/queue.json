@@ -5052,12 +5052,93 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 374,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-21",
    "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv for the author and title: none; Online Books Page: no items; Wikisource: 0 hits; a quoted-sentence web search: nothing; BHL, UBC and distantreader.org have scans or raw OCR only. Darwin Online not confirmed (look again before starting: the book visits the Galápagos). Rule 3: only print on demand (Kessinger 2008, Hansebooks 2024). Rule 4: first-hand: the commander's narrative of HMS Reindeer's commission on the Pacific station, 1871–74. Not checked: Faded Page, WorldCat.",
    "note": "Boston Public Library scan, 500 ppi, jp2 in orig_jp2.tar. Folios 2–303 continuous; plate ‘Duck-shooting among the Alligators’ inserted after p. 236; ‘Charge of the Black Bull’ (listed at p. 99) bound sideways as frontispiece; 15 sketches by the author, mostly in the text (check ‘Crossing the Line’ at the scan check); 40 pp. of advertisements. Madeira, Rio, the Falklands, Magellan Straits, Peru, the Galápagos, Mexico, San Salvador, Panama, Vancouver Island and San Francisco; much shooting and fishing.",
    "order": 357,
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
+  },
+  {
+   "order": 358,
+   "from": "jatsi",
+   "jatsi": 104,
+   "ia": "seaslandsarnold00arnoiala",
+   "slug": "seas-and-lands-arnold",
+   "title": "Seas and Lands",
+   "author": "Sir Edwin Arnold",
+   "year": 1891,
+   "place": "New York",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 638,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 104. Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole): none; Online Books Page: HathiTrust page images only; Wikisource: an index, not transcribed. Only 1890s printings and print on demand found. Letters to the Daily Telegraph, 1889–91. Not checked: Faded Page, WorldCat.",
+   "note": "University of California scan, 400 ppi, colour. About 40 full-page plates and 27 text pictures; long (about 530 pp.). Reserves seaslands00arnouoft, seasandlands00arnoiala."
+  },
+  {
+   "order": 359,
+   "from": "jatsi",
+   "jatsi": 63,
+   "ia": "highwaysandbyew00crowgoog",
+   "slug": "highways-and-byeways-in-japan-crow",
+   "title": "Highways and Byeways in Japan: The Experiences of Two Pedestrian Tourists",
+   "author": "Arthur H. Crow",
+   "year": 1883,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, and Rivington",
+   "images": 337,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 63. Vetted 2026-12-22 (Opus subagent). pg_catalog.csv: none; a sentence search: no text; only print on demand (Creative Media 2022) and a Japanese translation (1984). Diary, May–September 1881. Not checked: Wikisource (rate-limited; look before starting), Online Books Page, Faded Page, WorldCat.",
+   "note": "Google/Bodleian scan, bilevel, _tif.zip (check the tools take it). Leaves 204–205 smeared repeats of 202–203. Folding map scanned folded (leave out or show in part; say so)."
+  },
+  {
+   "order": 360,
+   "ia": "cruiseofryseva0000kava",
+   "slug": "cruise-of-the-eva-kavanagh",
+   "title": "The Cruise of the R.Y.S. Eva",
+   "author": "Arthur Kavanagh [Arthur MacMorrough Kavanagh]",
+   "year": 1865,
+   "place": "Dublin",
+   "publisher": "Hodges, Smith and Co.",
+   "images": 274,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole file): no match; The Online Books Page: no listing; Wikisource: no text; a quoted-sentence web search: nothing. Not checked: WorldCat, Celebration of Women Writers, Distributed Proofreaders, Faded Page’s own search. Only print on demand found. First-hand: a winter yacht cruise, 1862–63, Gibraltar to the Albanian coast.",
+   "note": "Trent University colour scan, 300 ppi. Frontispiece and 16 tinted lithographs, mostly sideways. Second scan cruiseryseva00kavagoog."
+  },
+  {
+   "order": 361,
+   "ia": "ourcruiseinundin00unse",
+   "slug": "our-cruise-in-the-undine-harvey",
+   "title": "Our Cruise in the Undine",
+   "author": "“The Captain” [attributed to Edmund George Harvey]",
+   "year": 1854,
+   "place": "London",
+   "publisher": "John W. Parker and Son",
+   "images": 200,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole file): no match; The Online Books Page: no listing; Wikisource: no text; a quoted-sentence web search: nothing. Not checked: WorldCat, Celebration of Women Writers, Distributed Proofreaders, Faded Page’s own search. Only print on demand found (Creative Media 2018). First-hand: a rowing-boat journey through France, Germany, and Belgium.",
+   "note": "Library of Congress scan, 300 ppi, uneven light. 11 plates with a route map (check it is whole)."
+  },
+  {
+   "order": 362,
+   "ia": "lettershomefrom00clarrich",
+   "slug": "letters-home-from-spain-algeria-and-brazil-clark",
+   "title": "Letters Home from Spain, Algeria, and Brazil, during Past Entomological Rambles",
+   "author": "Rev. Hamlet Clark",
+   "year": 1867,
+   "place": "London",
+   "publisher": "John Van Voorst",
+   "images": 214,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole file): no match; The Online Books Page: no listing; Wikisource: no text; a quoted-sentence web search: nothing. Not checked: WorldCat, Celebration of Women Writers, Distributed Proofreaders, Faded Page’s own search. Raw OCR at distantreader.org only (does not count). Reprints facsimile and print on demand (2010, Salzwasser 2018, 2022). First-hand letters, 1856–57. Darwin Online not searched.",
+   "note": "University of California scan, 500 ppi; 5 colour lithographs; Latin insect names."
   }
  ],
  "rejected": [
@@ -6463,6 +6544,41 @@
    "title": "A. M. Birkbeck, Rural and Historical Gleanings from Eastern Europe (1854), ruralhistoricalg00birkuoft",
    "why": "not first-hand: drawn from a friend who lived in Hungary and from the 1848 exiles; partly history",
    "checked": "2026-12-21"
+  },
+  {
+   "title": "Manby, Journal of a Voyage to Greenland (1822), journalofvoyaget00manb_0",
+   "why": "full validated text on Wikisource",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Kisch, Letters & Sketches from Northern Nigeria (1910), letterssketchesf00kisc",
+   "why": "Ashgate reprint 1993",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Bridgman, Winters in Algeria (1890), wintersinalgeria00briduoft",
+   "why": "Gorgias Press reprint 2007",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Dachsel, Eight Years among the Malays (1899), eightyearsamongm00dach",
+   "why": "not first-hand (written from another’s oral account)",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Worth, Adventures and Narrow Escapes in Nicaragua (1872), adventuresnarrow00wortrich",
+   "why": "under 100 pages of text",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Beaton, Creoles and Coolies (1859), creolescooliesor00beatuoft",
+   "why": "parts sampled mainly statistics and policy",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Blaney, The Golden Caribbean (1900), goldencaribbeanw1900blan",
+   "why": "part sampled is guidebook matter",
+   "checked": "2026-12-22"
   }
  ]
 }
