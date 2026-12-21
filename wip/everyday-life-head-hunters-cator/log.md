@@ -17,10 +17,12 @@ p0275–322 Longmans catalogue (pp. 1–48) · p0323 blank · p0324–25 endpape
 Draft: leaves 7–10, 13–141, 144–322, p0266a.
 
 ## Decisions
+- Crops (Opus subagent, 2026-12-22): 34 photographs on 20 plate leaves, each looked at; sideways plates turned with `--rotate 270`; files pNNNN-1/-2 in the order of the printed captions. Book picture: the title page (the cover cloth has no lettering).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-22 | Opus | 313 | 22.96 | none refused; 〓 once (p0289, catalogue: a figure) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
