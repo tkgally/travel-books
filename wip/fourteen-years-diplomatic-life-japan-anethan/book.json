@@ -25,5 +25,71 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "title": "Fourteen Years of Diplomatic Life in Japan"
+  },
+  {
+   "at": "p0027",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0480",
+   "kind": "back",
+   "title": "Printer’s Imprint"
+  },
+  {
+   "at": "p0481",
+   "kind": "advertisements",
+   "title": "Publisher’s Announcements"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "regions": [
+  "Japan"
+ ],
+ "period": "1893–1906",
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "tissue guard over the frontispiece"
+  },
+  {
+   "check": "leaves",
+   "match": "p0008",
+   "why": "the back of the tissue guard"
+  }
+ ]
 }

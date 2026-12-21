@@ -1,0 +1,130 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0025: …, broad-minded-|ness, and sympa… (hyphen removed; check)
+            - hyphen join at p0158: … summit of Nan-|tai-San. Later … (hyphen removed; check)
+            - hyphen join at p0192: …pagne; the Sub-|Governor, the A… (hyphen removed; check)
+            - hyphen join at p0216: …the banqueting-|hall, where we … (hyphen removed; check) — the book prints “banqueting-hall” elsewhere: keep_hyphens?
+            - hyphen join at p0406: …wever, as sure-|footed as mules… (hyphen removed; check)
+            - hyphen join at p0421: …t Count Becken-|dorff, the Russ… (hyphen removed; check)
+            - (and 15 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0482: page 2 after page 471 (p0479)
+            - p0512: page 32 after page 35 (p0511)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0251: verse continued from p0250: stanzas before [] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0269: verse continued from p0268: stanzas before [] | here [16] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (29)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0010, p0011, p0012, p0013, p0014…); à (p0030, p0045, p0204, p0223, p0294, p0312…)
+            - aged: aged (p0050, p0155, p0287, p0312, p0331, p0347); agèd (p0167)
+            - ai: ai (p0312, p0319, p0365); aï (p0084)
+            - benediction: benediction (p0306, p0311); bénédiction (p0306)
+            - blessed: blessed (p0028, p0211, p0306, p0313); blessèd (p0017, p0115, p0258, p0259, p0265, p0269…)
+            - causes: causes (p0519); causés (p0423)
+            - charge: charge (p0187, p0240, p0306, p0368, p0390); chargé (p0057, p0134, p0137, p0188, p0198, p0234…)
+            - charges: charges (p0390, p0464); chargés (p0365)
+            - comedie: comedie (p0493); comédie (p0275)
+            - cortege: cortège (p0020, p0044, p0045, p0057, p0081, p0124…); cortêge (p0456)
+            - emotion: emotion (p0185, p0263, p0311, p0323, p0479, p0518…); émotion (p0366, p0423)
+            - epergnes: epergnes (p0067); épergnes (p0416)
+            - etat: etat (p0366, p0423); état (p0318)
+            - evidence: evidence (p0481, p0488, p0490, p0515); évidence (p0069, p0187)
+            - extreme: extreme (p0228); extrême (p0423)
+            - invites: invites (p0491); invités (p0317)
+            - junker: junker (p0293); jünker (p0379)
+            - leopold: leopold (p0484); léopold (p0006, p0016, p0193, p0198, p0323)
+            - lutte: lutte (p0423); lutté (p0423)
+            - orleans: orleans (p0486); orléans (p0487)
+            - piece: piece (p0089, p0114, p0138, p0139, p0157, p0210…); pièce (p0294, p0379)
+            - presence: presence (p0049, p0121, p0169, p0288, p0305, p0306…); présence (p0423)
+            - president: president (p0013, p0014, p0044, p0050, p0070, p0089…); président (p0306, p0307)
+            - sake: sake (p0086, p0259, p0479, p0492, p0507); saké (p0015, p0022, p0041, p0042, p0084, p0134…)
+            - sanno: sanno (p0079); sannō (p0021, p0077)
+            - scene: scene (p0013, p0021, p0022, p0027, p0037, p0069…); scène (p0118)
+            - touches: touches (p0501, p0513); touchés (p0423)
+            - verse: verse (p0497, p0528); versé (p0423)
+            - watanabe: watanabe (p0365); watanabé (p0022, p0243)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0312: “combien” — “combine” is common (170; a letter dropped or transposed?)
+            - p0312: “augmente” — “augmented” is common (76; a letter dropped or transposed?)
+            - p0366: “profond” — “profound” is common (358; a letter dropped or transposed?)
+            - p0423: “admis” — “admits” is common (98; a letter dropped or transposed?)
+            - p0507: “lames” — “flames” is common (360; a letter dropped or transposed?)
+            - p0511: “lovey” — “lovely” is common (2415; a letter dropped or transposed?)
+            - p0515: “banding” — “handing” is common (93)
+            - p0521: “carn” — “earn” is common (209)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0312: “très très” in …mer la Belgique; je suis très très satisfait…
+            - p0517: “Wilson Wilson” in …A Modern Ahab. Theodora Wilson Wilson Author…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (5)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0076: “sightseers” (the book also has it hyphenated, 2×)
+            - p0107: “breakneck” (the book also has it hyphenated, 1×)
+            - p0145: “sightseers” (the book also has it hyphenated, 2×)
+            - p0152: “fairyland” (the book also has it hyphenated, 1×)
+            - p0302: “sangfroid” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[look (10)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0093: “all Our” in …eby make proclamation to all Our loyal and brave…
+            - p0093: “and We” in …clare war against China, and We command each and…
+            - p0093: “of Our” in …We command each and all of Our competent authoriti…
+            - p0093: “to Our” in …uthorities, in obedience to Our wish, with a v…
+            - p0094: “as Our” in …“Ardent as Our wish is to pro…
+            - p0094: “is Our” in …of war against China. It is Our earnest wish that…
+            - p0094: “of Our” in …y the loyalty and valour of Our faithful subjects…
+            - p0422: “of Our” in …tored in the realisation of Our desire. We propo…
+            - p0422: “and We” in …rthily represented here, and We earnestly desire th…
+            - p0470: “is Our” in …represented here, and it is Our earnest desire th…
+[FAIL (14)] images: image files not used by any page
+            - images/p0135-2.jpg is not used
+            - images/p0135-3.jpg is not used
+            - images/p0201-2.jpg is not used
+            - images/p0201-3.jpg is not used
+            - images/p0219-2.jpg is not used
+            - images/p0219-3.jpg is not used
+            - images/p0219-4.jpg is not used
+            - images/p0249-2.jpg is not used
+            - images/p0249-3.jpg is not used
+            - images/p0351-2.jpg is not used
+            - images/p0459-2.jpg is not used
+            - images/p0459-3.jpg is not used
+            - images/p0459-4.jpg is not used
+            - images/p0465-2.jpg is not used
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: fourteen-years-diplomatic-life-japan-anethan v1 — 16 to fix, 2 waived; to look at: hyphen-joins 7, folios 2, verse-joins 2, accents 29, rare-forms 8, doubled-words 2, closed-compounds 5, missing-stop 10 — tools@9ba7004f0 2026-12-21
