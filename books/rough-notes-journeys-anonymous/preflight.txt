@@ -50,8 +50,9 @@
             - ravee: ravee (p0419); râvee (p0486)
             - via: via (p0333); viâ (p0389)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0453: “earing” — “caring” is common (76)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0453: “earing” — “caring” is common (100)
+            - p0558: “hawing” — “hawking” is common (43; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …India, Burma, China, and Japan, then overland across Mongolia and Siberia to St. Peter…
@@ -72,6 +73,39 @@
             - p0399: “to to” in …and 58° 57′ E. long. Up to to-day we have…
             - p0625: “down down” in …ts journey? or did it go down down to hell,…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (21)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0055: “lookout” (the book also has it hyphenated, 3×)
+            - p0057: “lookout” (the book also has it hyphenated, 3×)
+            - p0079: “shortsighted” (the book also has it hyphenated, 2×)
+            - p0088: “quarterdeck” (the book also has it hyphenated, 5×)
+            - p0089: “poopdeck” (the book also has it hyphenated, 1×)
+            - p0102: “midday” (the book also has it hyphenated, 4×)
+            - p0124: “midday” (the book also has it hyphenated, 4×)
+            - p0128: “breakdown” (the book also has it hyphenated, 1×)
+            - p0276: “farmhouses” (the book also has it hyphenated, 1×)
+            - p0292: “storeroom” (the book also has it hyphenated, 1×)
+            - p0342: “sunburnt” (the book also has it hyphenated, 2×)
+            - p0362: “jackboots” (the book also has it hyphenated, 1×)
+            - p0363: “waterproof” (the book also has it hyphenated, 1×)
+            - p0481: “tumbledown” (the book also has it hyphenated, 1×)
+            - p0526: “teashop” (the book also has it hyphenated, 1×)
+            - p0540: “seashore” (the book also has it hyphenated, 6×)
+            - p0552: “shuttlecock” (the book also has it hyphenated, 1×)
+            - p0602: “sawmill” (the book also has it hyphenated, 1×)
+            - p0618: “crayfish” (the book also has it hyphenated, 1×)
+            - p0624: “quarterdeck” (the book also has it hyphenated, 5×)
+            - p0624: “quarterdeck” (the book also has it hyphenated, 5×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[ look (8)] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+            - p0409: “7th” in …[[page 387]] <i>7th</i>.—We hauled alo…
+            - p0409: “8th” in …with but little cultivation. <i>8th</i>.—Did not reach…
+            - p0409: “9th” in …ain. 10 <sc>a.m.</sc>, 102°. <i>9th</i>.—From noon yes…
+            - p0433: “6th” in …to the Maharajah Golab Sing. <i>6th</i>.—Here I found…
+            - p0479: “27th” in …the value of our sovereigns. <i>27th</i>, <i>Rampore.</…
+            - p0491: “12th” in …les, sixty by the cart-road. <i>12th</i>, <i>Simlah.</i…
+            - p0572: “2d” in …ties may not be so pressing. <i>2d</i>, <i>Hong-Kong.…
+            - p0593: “14th” in …the zealous Catholic priest. <i>14th</i>, <i>Galle.</i>…
 [ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0032: “after His” in …on which Christ was laid after His crucifixion is now he…
             - p0058: “all His” in …has endowed us alone of all His creatures, and thus…
@@ -80,4 +114,4 @@
             - p0345: “now He” in …o, they disregarded; and now He had sent the…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: rough-notes-journeys-anonymous v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 2, accents 14, rare-forms 1, serial-commas 5, doubled-words 8, missing-stop 5 — tools@60271a8d8 2026-12-06
+preflight PASS: rough-notes-journeys-anonymous v3 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 2, accents 14, rare-forms 2, serial-commas 5, doubled-words 8, closed-compounds 21, italic-figures 8, missing-stop 5 — tools@42f51b92c 2026-12-21

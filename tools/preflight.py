@@ -50,6 +50,7 @@ CHECKS = collections.OrderedDict([
     ("leaves",          ("enforce", "no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count")),
     ("quote-balance",   ("observe", "paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end")),
     ("image-splits",    ("enforce", "a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)")),
+    ("image-splits-open", ("observe", "a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)")),
     ("contents",        ("observe", "entries of the printed contents with no matching heading")),
     ("site-text",       ("enforce", "book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or \"")),
     ("site-tags",       ("observe", "book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed")),
@@ -1053,6 +1054,34 @@ def check_image_splits(book):
     return items
 
 
+def check_image_splits_open(book):
+    """Review after 250 books: sentences split by a picture where the second half starts with a capital, a dash or a
+    quotation mark (*To the River Plate and Back* p0283 “Argentina”, *A Tea Planter’s Life* “Buddha”, *By Fell and
+    Fjord* “Easterlings”), which `image-splits` (lower case only) passes. Not listed: text ending in a stop, colon or
+    bracket (a figure “like this:” or a subtitle), a chapter opening in capitals after the picture, and what
+    `image-splits` already lists."""
+    items = []
+    for d in book["divisions"]:
+        if not d.get("reading") or d.get("kind") == "titlepage":
+            continue
+        last, pic = None, False
+        for b in d["blocks"]:
+            if b["type"] == "paragraph":
+                t = inline.plain(b["text"]).strip()
+                prev = re.sub(r"\d+$", "", last or "")
+                if (pic and last is not None and t
+                        and not re.search(r"[.?!—…:)][”’\")\]]*$", prev)
+                        and not (t[:1].islower() and not prev.endswith(";"))
+                        and not re.match(r"([A-Z][A-Z’'-]+|[AI] [A-Z]{2,})\b", t)):
+                    items.append(f"{b['leaf']}: …{last[-30:]!r} | picture | {t[:25]!r}")
+                last, pic = t, False
+            elif b["type"] == "image":
+                pic = True
+            else:
+                last, pic = None, False
+    return items
+
+
 def norm_title(s):
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
@@ -1364,6 +1393,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["spacing"] = spacing_items(book)
         res["quote-balance"] = check_quote_balance(book)
         res["image-splits"] = check_image_splits(book)
+        res["image-splits-open"] = check_image_splits_open(book)
         res["contents"] = check_contents(book)
         res["title-page"] = check_title_page(book)
         res["links"] = check_links(tmp, slug, epub_path)

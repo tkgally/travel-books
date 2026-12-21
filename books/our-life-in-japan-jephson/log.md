@@ -35,5 +35,6 @@ Scan check: 2026-12-12 (Opus subagent): all 13 sheets, folios of every leaf by O
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-12 | preflight PASS: our-life-in-japan-jephson v1 — 0 to fix, 0 waived — tools@e8e63f1ec 2026-12-12 | re-transcription 0 errors / 24 pages / 6,760 words (1 difference) | |
+| 2 | 2026-12-21 | preflight PASS: our-life-in-japan-jephson v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 2, contents 24, openings 2, accents 5, rare-forms 12, serial-commas 3, doubled-words 4, closed-compounds 11 — tools@42f51b92c 2026-12-21 | as before (text unchanged except the listed fixes) | 3 audit errors corrected (italics, p0048) |
 
 ## Known issues

@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0058: …e harness stud-|ded with silver… (hyphen removed; check)
             - hyphen join at p0111: … effect was en-|hanced. This is… (hyphen removed; check)
@@ -57,7 +57,21 @@
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0057: “bareheaded” (the book also has it hyphenated, 2×)
+            - p0084: “outhouses” (the book also has it hyphenated, 2×)
+            - p0101: “bedroom” (the book also has it hyphenated, 3×)
+            - p0163: “outhouses” (the book also has it hyphenated, 2×)
+            - p0261: “armchairs” (the book also has it hyphenated, 2×)
+            - p0261: “anteroom” (the book also has it hyphenated, 2×)
+            - p0298: “needlework” (the book also has it hyphenated, 2×)
+            - p0301: “needlework” (the book also has it hyphenated, 2×)
+            - p0345: “bedroom” (the book also has it hyphenated, 3×)
+            - p0345: “bedrooms” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: around-the-kremlin-lowth v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, caption-tail 1, accents 5, serial-commas 4 — tools@64439113d 2026-12-03
+preflight PASS: around-the-kremlin-lowth v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, caption-tail 1, accents 5, serial-commas 4, closed-compounds 10 — tools@42f51b92c 2026-12-21

@@ -52,6 +52,7 @@ p0180–p0292.
 | 2 | 2026-11-22 | PASS, 0 to fix, 4 waived; to look at: hyphen-joins 4, joins 1, folios 1, caption-tail 1, accents 5, rare-forms 1, serial-commas 1 — tools@ed86e62f 2026-11-22 | as v1 | A printer’s error of a dropped or transposed letter marked and corrected: “hving” for “having”. Found by the review after fifty-five books (`rare-forms` extended), each checked on the scan by an Opus subagent. |
 | 3 | 2026-11-22 | PASS: zephyrus-edgcumbe v3 — 0 to fix, 4 waived; to look at: hyphen-joins 4, joins 1, folios 1, caption-tail 1, accents 5, rare-forms 1, serial-commas 1 — tools@528b2324 2026-11-22 | as before (text unchanged except the title page) | Title page typed line by line as printed (checked on the scan by an Opus subagent; 01.html looked at for two) |
 | 4 | 2026-12-18 | preflight PASS: zephyrus-edgcumbe v4 — 0 to fix, 4 waived; to look at: hyphen-joins 4, joins 1, folios 1, caption-tail 1, accents 5, rare-forms 2, serial-commas 1, omitted-edges 1, closed-compounds 2 — tools@71dc286c4 2026-12-18 | as before (text unchanged except listed fixes) | erratum of 2026-12-17: a sentence split by a picture at p. 93 joined (`[[cont]]`; run-on line on the scan) |
+| 5 | 2026-12-21 | preflight PASS: zephyrus-edgcumbe v5 — 0 to fix, 4 waived; to look at: hyphen-joins 4, joins 1, folios 1, caption-tail 1, accents 5, rare-forms 2, serial-commas 1, omitted-edges 1, closed-compounds 2 — tools@42f51b92c 2026-12-21 | as before (text unchanged except the listed fixes) | erratum of 2026-12-20: “cach” marked [[corr]] (p0271) |
 
 ## Known issues
 

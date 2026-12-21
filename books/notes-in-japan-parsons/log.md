@@ -30,7 +30,6 @@ Scan check (Opus subagent, 2026-12-18): all sheets, every folio, margins of ever
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-18 | preflight PASS: notes-in-japan-parsons v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, joins 3, folios 3, caption-tail 1, accents 7, rare-forms 3, serial-commas 2, doubled-words 1, closed-compounds 4 — tools@882d3187e 2026-12-18 | re-transcription 0 errors / 17 pages / 4,025 words (10 differences, none an error) | first publication |
 | draft | 2026-12-18 | Opus | 241 | 15.80 | leaves 7–39, 42–249; none refused; 〓 on p0089 (a blot) |
 | corrections | 2026-12-18 | Sonnet | 241 | 7.97 | 89 changes; 83 spots (most the list of illustrations' case and pictures moved mid-sentence) |
 | judge | 2026-12-18 | Opus | 83 | 1.37 | |
@@ -40,6 +39,7 @@ Scan check (Opus subagent, 2026-12-18): all sheets, every folio, margins of ever
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-18 | preflight PASS: notes-in-japan-parsons v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, joins 3, folios 3, caption-tail 1, accents 7, rare-forms 3, serial-commas 2, doubled-words 1, closed-compounds 4 — tools@882d3187e 2026-12-18 | re-transcription 0 errors / 17 pages / 4,025 words (10 differences, none an error) | first publication |
 
 ## Known issues
 - The Japanese lettering of the dedication drawing and of the badge on p. 2 is not typed (readings uncertain).

@@ -1,7 +1,7 @@
 {
  "id": "wanderings-and-wonderings-aubertin",
- "version": 4,
- "date": "2026-12-14",
+ "version": 5,
+ "date": "2026-12-21",
  "title": "Wanderings & Wonderings",
  "subtitle": "India, Burma, Kashmir, Ceylon, Singapore, Java, Siam, Japan, Manila, Formosa, Korea, China, Cambodia, Australia, New Zealand, Alaska, the States",
  "short_title": "Wanderings & Wonderings",
@@ -77,6 +77,11 @@
    "version": 4,
    "date": "2026-12-14",
    "note": "The publisher’s catalogue proofread again against the scan: 1,412 corrections (leaves p0480–p0559): 1,307 figures printed upright moved out of the italics (in 901 runs such as “Crown 8vo”, where only “Crown” and “vo” are italic, prices and volume numbers), 97 straight apostrophes made curly, and 8 corrections of small capitals (“Cox” six times, “Laws”, and “Etc.” in the contents)."
+  },
+  {
+   "version": 5,
+   "date": "2026-12-21",
+   "note": "Printer’s error marked in the publisher’s catalogue: a stray point in “10s. .6d.” (p0539; found by the re-transcription audit of 2026-12-20)."
   }
  ],
  "divisions": [
@@ -308,7 +313,7 @@
   "p0173"
  ],
  "audit": {
-  "version": 4,
+  "version": 5,
   "date": "2026-11-23",
   "pages": 6,
   "recall": "30/30",

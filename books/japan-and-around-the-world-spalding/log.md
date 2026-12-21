@@ -34,6 +34,8 @@ Draft: leaves 10–310, 313–406.
 | re-transcription check | 2026-12-19 | Opus | 17 | 1.79 | 4,352 words; 2 differences, both the re-reader's |
 
 ## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
 | 1 | 2026-12-19 | preflight PASS: japan-and-around-the-world-spalding v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, folios 1, contents 15, accents 5, rare-forms 1, serial-commas 1, doubled-words 1, closed-compounds 18 — tools@55aff7d53 2026-12-19 | re-transcription 0 errors / 17 pages / 4,352 words (2 differences) | first publication |
 
 ## Known issues

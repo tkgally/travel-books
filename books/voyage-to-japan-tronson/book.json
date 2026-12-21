@@ -1,7 +1,7 @@
 {
  "id": "voyage-to-japan-tronson",
- "version": 1,
- "date": "2026-12-14",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "Personal Narrative of a Voyage to Japan, Kamtschatka, Siberia, Tartary, and Various Parts of Coast of China; in H.M.S. Barracouta",
  "short_title": "A Voyage to Japan, Kamtschatka, Siberia, Tartary, and China",
  "authors": [
@@ -36,6 +36,11 @@
    "version": 1,
    "date": "2026-12-14",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Four lines of the publisher’s catalogue joined as printed (author after title on the same line, p0480; found by the re-transcription audit of 2026-12-20)."
   }
  ],
  "divisions": [
@@ -136,7 +141,7 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-14",
   "pages": 17,
   "words": 4962,
@@ -144,6 +149,6 @@
   "errors": 6,
   "fixed": 6,
   "seed": "voyage-to-japan-tronson v1",
-  "note": "20 more pages checked (seed “voyage-to-japan-tronson v1 more”): 13 differences, 0 errors"
+  "note": "text unchanged except listed fixes (20 more pages checked (seed “voyage-to-japan-tronson v1 more”): 13 differences, 0 errors)"
  }
 }

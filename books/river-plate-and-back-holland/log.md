@@ -36,6 +36,8 @@ Every chapter opens with a verse epigraph (ch. XIII Goethe in German with a tran
 | re-transcription check | 2026-12-19 | Opus | 17 | 1.86 | 5,148 words; 2 differences, none an error |
 
 ## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
 | 1 | 2026-12-19 | preflight PASS: river-plate-and-back-holland v1 — 0 to fix, 1 waived; to look at: hyphen-joins 5, joins 1, openings 1, accents 7, rare-forms 8, serial-commas 2, doubled-words 1, image-titles 1, closed-compounds 12 — tools@c5950cd00 2026-12-19 | re-transcription 0 errors / 17 pages / 5,148 words (2 differences) | first publication |
 
 ## Known issues

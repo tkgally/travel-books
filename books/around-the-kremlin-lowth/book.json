@@ -1,7 +1,7 @@
 {
  "id": "around-the-kremlin-lowth",
- "version": 1,
- "date": "2026-12-03",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "Around the Kremlin",
  "subtitle": "or, Pictures of Life in Moscow",
  "short_title": "Around the Kremlin",
@@ -41,6 +41,11 @@
    "version": 1,
    "date": "2026-12-03",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Small capitals corrected in the publisher’s catalogue (“Moscow”, p0365; found by the re-transcription audit of 2026-12-20)."
   }
  ],
  "divisions": [
@@ -169,11 +174,12 @@
   "p0057"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-12-03",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }
