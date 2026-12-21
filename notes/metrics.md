@@ -436,6 +436,7 @@
 | Everyday Life among the Head-Hunters (Cator) v1 | 2026-12-21 | 328 (313 drafted; one plate from another copy) | Opus draft, Sonnet corrections, Opus judge; spot-read and catalogue proofreading by Opus subagents | 16 | 14 / 2 / 0 | 0 | 36.34 | 0 | PASS, 0 waived | 0 / 21 / 4,769 (18 differences first: the catalogue proofreader's wrong small capitals, undone) | |
 | Fourteen Years of Diplomatic Life in Japan (d’Anethan) v1 | 2026-12-21 | 536 (521 drafted) | Opus draft, Sonnet corrections, Opus judge; plate, text, and catalogue spot-reads by Opus subagents | 4 | 2 / 2 / 0 | 0 | 57.3 | 0 | PASS, 2 waived | 0 / 21 / 7,024 | |
 | China as I Saw It (Roe) v1 | 2026-12-22 | 422 (407 drafted) | Opus draft, Sonnet corrections, Opus judge; scan check, crops, spot-read, and rendered look by Opus subagents | 1 | 0 / 0 / 1 | 0 | 42.8 | 0 | PASS, 9 waived | 0 / 21 / 5,227 | |
+| Sporting Adventures in the Pacific (Kennedy) v1 | 2026-12-22 | 374 (359 drafted; one plate from another copy) | Opus draft, Sonnet corrections, Opus judge; scan check, crops, spot-read, catalogue proofreading, and rendered look by Opus subagents | 2 | 0 / 2 / 0 | 0 | 38.1 | 0 | PASS, 3 waived | 1 / 20 / 4,011 (an asterism, fixed) | |
 
 ## Calibrations
 

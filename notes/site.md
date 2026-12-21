@@ -201,3 +201,6 @@ What Tom decided is in `preferences.md` (2026-11-20, "display settings"). How it
   pagination, scrolling settings.
 - **Checked in Chromium only** (desktop and phone widths, scripts off, dark device). Not checked: Safari, Firefox,
   and real screen readers (VoiceOver, NVDA, TalkBack) — Tom or a reader must try those.
+
+- To do at a review: the book page’s table of printer’s errors gives catalogue page numbers without saying they are the
+  catalogue’s own (*Sporting Adventures in the Pacific*: pages 2, 11, 16, and 25 after 266).
