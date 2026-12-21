@@ -59,7 +59,7 @@
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0159: “peddles” — “peddlers” is common (45; a letter dropped or transposed?)
-            - p0488: “thees” — “these” is common (28493; a letter dropped or transposed?)
+            - p0488: “thees” — “these” is common (28687; a letter dropped or transposed?)
             - p0539: “versin” — “version” is common (104; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
@@ -131,4 +131,4 @@
             - p0511: “future His” in …ce in working out in the future His great design.…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: our-journey-around-the-world-clark v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 3, contents 12, caption-tail 1, openings 1, accents 1, rare-forms 3, serial-commas 3, doubled-words 2, image-titles 5, closed-compounds 33, missing-stop 13 — tools@71e0c8a7e 2026-12-21
+preflight PASS: our-journey-around-the-world-clark v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 3, contents 12, caption-tail 1, openings 1, accents 1, rare-forms 3, serial-commas 3, doubled-words 2, image-titles 5, closed-compounds 33, missing-stop 13 — tools@c17fc424e 2026-12-21

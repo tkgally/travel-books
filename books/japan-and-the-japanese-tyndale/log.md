@@ -27,7 +27,6 @@ Draft: leaves 5–8, 11–400. Book picture: the title page p0011.
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-21 | preflight PASS: japan-and-the-japanese-tyndale v1 — 0 to fix, 2 waived; to look at: hyphen-joins 2, joins 1, openings 2, accents 13, misprints 1, rare-forms 1, serial-commas 3, doubled-words 2, closed-compounds 3 — tools@ee926c749 2026-12-21 | re-transcription 1 error / 21 pages / 4,330 words (a chapter title typed in small capitals; fixed) | first publication |
 | draft | 2026-12-21 | Opus | 394 | 26.28 | leaves 5–8, 11–400; none refused; no 〓 |
 | corrections | 2026-12-21 | Sonnet | 394 | 13.10 | 14 changes; 10 spots |
 | judge | 2026-12-21 | Opus | 10 | 0.31 | draft 8, verifier 2 |
@@ -38,6 +37,7 @@ Draft: leaves 5–8, 11–400. Book picture: the title page p0011.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-21 | preflight PASS: japan-and-the-japanese-tyndale v1 — 0 to fix, 2 waived; to look at: hyphen-joins 2, joins 1, openings 2, accents 13, misprints 1, rare-forms 1, serial-commas 3, doubled-words 2, closed-compounds 3 — tools@ee926c749 2026-12-21 | re-transcription 1 error / 21 pages / 4,330 words (a chapter title typed in small capitals; fixed) | first publication |
 
 ## Known issues
 - The index (JSON only) keeps its page references; one printed misprint there (a missing comma) is marked.

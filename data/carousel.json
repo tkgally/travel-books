@@ -106,11 +106,23 @@
    "sha256": "c445fae3be643479aef6a54306af0d8cbc589cf29b926586f5ea493bfa4bf5ce",
    "note": "the cover has only Persian lettering; on the title page library tape covers the first letter of the title"
   },
+  "batum-to-baghdad-harris": {
+   "image": "cover",
+   "width": 300,
+   "height": 440,
+   "sha256": "dcbd9d825a295cdce17348f0d2f350d69f590148110ae4e0f0c391b32584d2ee"
+  },
   "behind-the-screens-adam": {
    "image": "cover",
    "width": 284,
    "height": 450,
    "sha256": "606fe69f8e8dd1ecc07415be571ee127db507bc87ecfa1866f0e9f6ee60abad1"
+  },
+  "bermuda-dorr": {
+   "image": "title page",
+   "width": 255,
+   "height": 450,
+   "sha256": "49f7a3c41f840cb76b7c7578ae0b6c1b69ba2a71596df2637c5975cd60d4b38e"
   },
   "between-two-oceans-hardy": {
    "image": "title page",
@@ -300,6 +312,12 @@
    "height": 450,
    "sha256": "5b9171c14d49e6863a7f81379f279c098df87295bc451f5861d2889e91113092"
   },
+  "everyday-life-head-hunters-cator": {
+   "image": "title page",
+   "width": 272,
+   "height": 450,
+   "sha256": "c6ab5b922cae288fd3165e5868f9fbdd86175966c32e46e7d1201d48060a51b1"
+  },
   "fair-lusitania-jackson": {
    "image": "title page",
    "width": 287,
@@ -409,6 +427,12 @@
    "height": 414,
    "sha256": "5469f4822c80f0284d8c7d89d0c8d65e3758befef0286fe853fdc0cbbd26b8e3"
   },
+  "greek-vignettes-harrison": {
+   "image": "cover",
+   "width": 300,
+   "height": 442,
+   "sha256": "1fd42454e59eef69233737e0d57f9cacf4fa3517c7d293018cd4932fec7b1cb0"
+  },
   "hawaii-and-a-revolution-krout": {
    "image": "cover",
    "width": 296,
@@ -506,6 +530,12 @@
    "width": 260,
    "height": 450,
    "sha256": "98720e0d5a94715a7482961b35333e1a5c8808e0b84f2fb7dafd9c530c7c14fc"
+  },
+  "japan-and-the-japanese-tyndale": {
+   "image": "title page",
+   "width": 300,
+   "height": 450,
+   "sha256": "218170becaae9978e4752ddde26a9189fcdf18c28b2e9bb8712830028cc4e949"
   },
   "japan-as-we-saw-it-bickersteth": {
    "image": "title page",

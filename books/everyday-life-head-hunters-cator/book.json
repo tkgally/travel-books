@@ -1,0 +1,200 @@
+{
+ "id": "everyday-life-head-hunters-cator",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Everyday Life among the Head-Hunters, and Other Experiences from East to West",
+ "short_title": "Everyday Life among the Head-Hunters",
+ "authors": [
+  {
+   "name": "Dorothy Cator",
+   "sort": "Cator, Dorothy"
+  }
+ ],
+ "place": "London, New York and Bombay",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1905,
+ "source": {
+  "ia_identifier": "everydaylifeamon00cato",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   142,
+   143,
+   327,
+   328,
+   329,
+   330,
+   331
+  ],
+  "extra_leaves": {
+   "p0266a": {
+    "ia_identifier": "everydaylifeamon0000doro",
+    "n": 259,
+    "what": "the plate “Madam Yoko’s Dancing Girls” (facing p. 205), missing from the California copy"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "part"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0033",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0047",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0056",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0070",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0077",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0097",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0113",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0119",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. A Murder Case in the Head-Hunting Country"
+  },
+  {
+   "at": "p0131",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0144",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Among the Head-Hunters—continued"
+  },
+  {
+   "at": "p0164",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0187",
+   "kind": "part"
+  },
+  {
+   "at": "p0187",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0208",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0218",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0230",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0244",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0257",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0270",
+   "kind": "appendix",
+   "title": "Epilogue"
+  },
+  {
+   "at": "p0275",
+   "kind": "advertisements",
+   "title": "Publisher’s Catalogue"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "regions": [
+  "Malaysia",
+  "Sierra Leone",
+  "Hong Kong",
+  "China",
+  "Japan",
+  "Canada"
+ ],
+ "period": "late 1890s–1904",
+ "summary": "Dorothy Cator left London on the day of her marriage to go with her husband, Dick, to British North Borneo, where he served the government and sat as a magistrate. The first part of the book describes their rather more than two years there, in the later 1890s (the book does not give the years): life in Sandakan, a visit to the Gomanton birds’ nest caves, a stay on Taganak island, journeys by dug-out canoe up the Kinabatangan River, and stays among Murut head-hunters. One chapter covers the return through Hong Kong, Canton, Japan, and Canada. The second part describes the interior of the Sierra Leone Protectorate, where Dick was a district commissioner from 1900: travel on patrol, secret societies, native life and industries, fetish worship, and a chief’s coronation. She writes of the peoples she met in the terms of her time, including the view that Africans were “meant to serve, not to rule,” and she also criticizes English officials and some missionary work.",
+ "omitted_from_reading": "The half-title, the printed contents (with chapter summaries), the list of illustrations, and the publisher’s catalogue are in the JSON only.",
+ "notes_on_text": [
+  "The plate “Madam Yoko’s Dancing Girls” (facing p. 205) is missing from the University of California copy that was transcribed; it is taken from the Internet Archive’s other copy (everydaylifeamon0000doro).",
+  "The book’s two halves are headed “Everyday Life among the Head-Hunters” (above Chapter I) and “Other Experiences” (above Chapter XIII); the printed contents does not list them, and the contents of this edition give them as parts."
+ ],
+ "keep_hyphens": [
+  "p0169",
+  "p0259"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-21",
+  "pages": 21,
+  "words": 4769,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "everyday-life-head-hunters-cator v1"
+ }
+}

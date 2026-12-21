@@ -25,7 +25,6 @@ Draft: leaves 9–274.
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-21 | preflight PASS: greek-vignettes-harrison v1 — 0 to fix, 0 waived; to look at: hyphen-joins 16, quote-balance 1, contents 6, accents 19, rare-forms 3, serial-commas 3, doubled-words 1, closed-compounds 2 — tools@bb01a44a3 2026-12-21 | re-transcription 2 errors / 21 pages / 4,806 words (Greek words typed in italics; fixed) | first publication |
 | draft | 2026-12-21 | Opus | 266 | 19.40 | leaves 9–274; none refused; one 〓 (p0195, Greek) |
 | corrections | 2026-12-21 | Sonnet | 266 | 9.58 | 25 changes; 7 spots |
 | judge | 2026-12-21 | Opus | 7 | 0.33 | draft 4, verifier 2, neither 1 (Greek accents; settled by the Greek proofreading) |
@@ -35,6 +34,7 @@ Draft: leaves 9–274.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-21 | preflight PASS: greek-vignettes-harrison v1 — 0 to fix, 0 waived; to look at: hyphen-joins 16, quote-balance 1, contents 6, accents 19, rare-forms 3, serial-commas 3, doubled-words 1, closed-compounds 2 — tools@bb01a44a3 2026-12-21 | re-transcription 2 errors / 21 pages / 4,806 words (Greek words typed in italics; fixed) | first publication |
 
 ## Known issues
 - Two indented lines of Greek verse (pp. 166, 230) set flush (no verse indent in the markup).
