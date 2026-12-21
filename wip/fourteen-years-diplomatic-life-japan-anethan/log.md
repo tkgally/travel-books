@@ -16,6 +16,8 @@ Plates (counted in the pagination, blank back on the next leaf): p0031 p0039 p00
 p0481–528 Stanley Paul catalogue (pp. 1–48, January 1912) · p0529–30 endpapers · p0531 pastedown · p0532 back cover · p0534–37 IA cards (no leaf 533).
 
 ## Decisions
+- Crops (Opus subagent, 2026-12-21): 117 pictures on 65 leaves + cover, each looked at; sideways plates `--rotate 270`; files pNNNN-k in reading order (sideways: as read upright, the picture nearest the leaf's foot first). Book picture: the title page p0009 (the cover has only a gilt coat of arms). Box list and plan: session scratchpad (lost); re-crop from the Drive cache's full-size leaves only if needed.
+- For the spot-read of the plates: a caption shared by all pictures of a plate (p0087, p0135, p0201, p0219, p0249, p0345, p0351, p0417, p0459, p0465); photo credits under the captions; month headings above the Conder plates (p0047 NOVEMBER, p0119 APRIL, p0141 FEBRUARY, p0165 OCTOBER, p0237 MAY, p0303 JUNE, p0309 MAY, p0339 MAY); p0477 labels above the photograph (“Signed portraits of …”). Kept inside the crops: inscriptions and signatures across portraits (p0006, p0055, p0111-1 Japanese, p0171-1/-2, p0285, p0297-1, p0425 names and signatures). Left out of the crops: facsimile signatures on separate lines (p0231, p0243, p0385) and Okuma's Japanese inscription above his sideways photograph (p0177; leaf box about x 0.10–0.80, y 0.05–0.47 if wanted). Printed readings to settle: p0119 “Professor's Conder's”, p0207 “Comtess de Segonzac”, p0409 “KAMAMURA” (Kamimura), p0477 a mark after “T.I.M.”.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
