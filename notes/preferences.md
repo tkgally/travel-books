@@ -551,3 +551,9 @@ queue for the time being**. Its row stays `waiting` (not to be taken up by any s
 
 ## Questions for Tom
 
+- **2026-12-22, *China, Australia and the Pacific Islands* (D’Ewes, 1857), left `waiting`:** the State Library of New
+  South Wales offers a free EPUB of the whole book, with chapters and pictures. Its text looks like OCR with light or no
+  correction (“torifb” for “tomb”, “Saved” for “Savaii”). Does such a library EPUB count as a digital reading edition
+  elsewhere (so the book is rejected), or as an unproofread text (so it may be done)? Claude’s suggestion: count it as
+  unproofread and do the book.
+

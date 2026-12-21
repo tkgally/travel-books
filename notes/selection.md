@@ -18,6 +18,8 @@
      Evans-TCP, even where they are free.
    - a partial or unproofread text (Tom, 2026-12-14).
    Record such a text in the queue row's `eligibility` when one is found; it is not a reason to reject the book.
+   For Australia and the Pacific, search the State Library of New South Wales too: it offers EPUBs of many such books
+   (*D’Ewes*, 2026-12-22, missed by the first vetting).
 3. **Not reprinted after 1950** (Tom, 2026-12-14; the cut-off was 1914 until then). No real edition after 1950,
    other than brief excerpts. **A reprint or new edition published before 1950 does not count** (so a later
    printing such as Harper's of 1919 of *Going Down from Jerusalem* is no bar). Print-on-demand reprints of the
