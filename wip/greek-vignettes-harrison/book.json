@@ -1,0 +1,101 @@
+{
+ "id": "greek-vignettes-harrison",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Greek Vignettes: A Sail in the Greek Seas, Summer of 1877",
+ "short_title": "Greek Vignettes",
+ "authors": [
+  {
+   "name": "James Albert Harrison",
+   "sort": "Harrison, James Albert"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Houghton, Osgood and Company",
+ "year": 1878,
+ "edition_statement": "First edition",
+ "regions": [
+  "Greece",
+  "Italy"
+ ],
+ "period": "1877",
+ "summary": "",
+ "source": {
+  "ia_identifier": "greekvignettessa00harr",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   283
+  ]
+ },
+ "omitted_from_reading": "The printed contents and the book’s title printed above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The chapters are headed by their numbers only; the contents entries give the titles printed in the book’s contents."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "title": "Greek Vignettes"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "toc_title": "I. Through the Ionian",
+   "n": 2
+  },
+  {
+   "at": "p0093",
+   "kind": "chapter",
+   "toc_title": "II. Summer Days in Athens"
+  },
+  {
+   "at": "p0162",
+   "kind": "chapter",
+   "toc_title": "III. Attic Experiences"
+  },
+  {
+   "at": "p0187",
+   "kind": "chapter",
+   "toc_title": "IV. Glimpses of Old and New Athens"
+  },
+  {
+   "at": "p0222",
+   "kind": "chapter",
+   "toc_title": "V. Odds and Ends of Greek Life"
+  },
+  {
+   "at": "p0261",
+   "kind": "chapter",
+   "toc_title": "VI. Through the Islands of the Blest"
+  }
+ ],
+ "ornaments": [
+  "p0009-1"
+ ]
+}

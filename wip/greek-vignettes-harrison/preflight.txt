@@ -1,0 +1,117 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0195: illegible mark 〓: '[[cont]]a ride, if there were anywhere to go, or take a horse, at eigh'
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0009-1 (publisher's device, a shield bearing an ornamental monogram)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: insert …ssadness."Shakspere.[]→[[Illustration:publisher'sdevice,ashieldbearinganornamentalmo]…
+[ FAIL (1)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'plored the recesses of the πέδ〓ν Ἀττικόν to my heart’s conten'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[ FAIL (1)] links: every link inside the book's web pages and EPUB has a target
+            - web 01.html: missing image 'images/p0009-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-frj_jeaj/books/greek-vignettes-harrison/greek-vignettes-harrison.epub/OEBPS/text/01.xhtml(16,109): Referenced resource "OEBPS/images/p0009-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0035: …. Such compila-|tions as even t… (hyphen removed; check)
+            - hyphen join at p0039: …licate irritat-|ing gauze, that… (hyphen removed; check)
+            - hyphen join at p0048: …unapproachable-|ness which does… (hyphen removed; check)
+            - hyphen join at p0050: …g veil of down-|drifting sea-bl… (hyphen removed; check) — the book hyphenates other “down-” words: keep_hyphens?
+            - hyphen join at p0055: …ttle rock with-|drew into obscu… (hyphen removed; check)
+            - hyphen join at p0118: …Syrian English-|men. I cannot s… (hyphen removed; check)
+            - hyphen join at p0121: …al forms, gram-|matical gender,… (hyphen removed; check)
+            - hyphen join at p0123: …han this small-|ness of their n… (hyphen removed; check)
+            - hyphen join at p0143: …lenty as black-|berries. Everyb… (hyphen removed; check) — the book hyphenates other “black-” words: keep_hyphens?
+            - hyphen join at p0145: …ders and defin-|ing walks. Begg… (hyphen removed; check)
+            - hyphen join at p0176: …s wear our old-|fashioned South… (hyphen removed; check) — the book prints “old-fashioned” elsewhere: keep_hyphens?
+            - hyphen join at p0185: …eek spirit vol-|atilized into a… (hyphen removed; check)
+            - hyphen join at p0190: …eir blue-stock-|inged and red-v… (hyphen removed; check)
+            - hyphen join at p0201: …arii et ex</i>-|<i>traordinarii… (hyphen removed; check)
+            - hyphen join at p0219: …ckless English-|men (who no dou… (hyphen removed; check)
+            - hyphen join at p0243: …ek (with “pony-|ing” from ancie… (hyphen removed; check)
+            - hyphen join at p0255: …ζούρτζ; Blooms-|bury Museum, in… (hyphen removed; check)
+            - (and 29 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0054: closing ” with no opening “: 'Bowen is right in saying that there is perhaps not a place i'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (6)] contents: entries of the printed contents with no matching heading
+            - p0015: 'Through the Ionian 1'
+            - p0015: 'Summer Days in Athens 77'
+            - p0015: 'Attic Experiences 146'
+            - p0015: 'Glimpses of Old and New Athens 171'
+            - p0015: 'Odds and Ends of Greek Life 206'
+            - p0015: 'Through the Islands of the Blest 245'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[look (22)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0010, p0011, p0013, p0014, p0017…); à (p0028, p0102, p0118, p0133, p0137, p0139…)
+            - athene: athene (p0169); athené (p0083)
+            - attaches: attaches (p0143); attachés (p0261)
+            - e: e (p0119, p0122, p0227, p0259, p0261); è (p0227)
+            - hotel: hotel (p0017, p0030, p0031, p0044, p0045, p0054…); hôtel (p0029, p0037, p0103, p0119, p0269, p0272)
+            - nike: nike (p0158); niké (p0112)
+            - pale: pale (p0018, p0041, p0068, p0076, p0221, p0266); palè (p0050)
+            - parnes: parnes (p0101, p0124, p0155, p0158); parnès (p0124, p0134, p0174)
+            - peloponnese: peloponnese (p0190, p0268); péloponnèse (p0048)
+            - rot: rot (p0230); rôt (p0133)
+            - scene: scene (p0018, p0020, p0029, p0038, p0049, p0069…); scène (p0127)
+            - αθηναι: αθῆναι (p0125); ἀθῆναι (p0148)
+            - αθηνας: αθήνας (p0125); ἀθήνας (p0246)
+            - αμαλιας: αμαλίας (p0104); ἀμαλίας (p0176)
+            - αντροντων: αντρόντων (p0221); ἀντρόντων (p0147)
+            - δεν: δέν (p0209); δὲν (p0059, p0182)
+            - ελληνες: ἑλληνες (p0060); ἕλληνες (p0051)
+            - εν: ἐν (p0171, p0182); ἕν (p0156)
+            - εφημερις: εφημερίς (p0082); ἐφημερίς (p0207)
+            - θεος: θεός (p0081); θεὸς (p0182)
+            - κρασι: κρασί (p0175, p0182, p0232); κρασὶ (p0180)
+            - ξενοδοχεια: ξενοδοχεῖα (p0244); ξενοδόχεια (p0044)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0087: “rimming” — “brimming” is common (43; a letter dropped or transposed?)
+            - p0101: “colums” — “columns” is common (869; a letter dropped or transposed?)
+            - p0205: “littel” — “little” is common (29865; a letter dropped or transposed?)
+            - p0269: “inned” — “tinned” is common (120; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0040: “is is” in …. What little wind there is is behind us.…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0076: “lookout” (the book also has it hyphenated, 1×)
+            - p0170: “gadfly” (the book also has it hyphenated, 1×)
+            - p0252: “lifetime” (the book also has it hyphenated, 2×)
+            - p0268: “sunlit” (the book also has it hyphenated, 1×)
+[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0226: 'can scarcely be said of the Greeks. They see deep significan'
+            - p0227: 'says the poet. These sad and unutterable solitudes of unpeop'
+            - p0241: 'cries the friar in “Romeo and Juliet.”'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: greek-vignettes-harrison v1 — 9 to fix, 0 waived; to look at: hyphen-joins 18, quote-balance 1, contents 6, accents 22, rare-forms 4, doubled-words 1, closed-compounds 4, after-block 3 — tools@ffaec9e32 2026-12-21

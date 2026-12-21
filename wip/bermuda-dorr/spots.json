@@ -1,0 +1,35 @@
+{
+ "p0029": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "gayly",
+   "replace": "gaily",
+   "draft": "gayly",
+   "verified": "gaily",
+   "context": "; they ran “three-legged races;” they rode obstinate though gayly caparisoned donkeys, amid cheers and laughter; they vaulted"
+  }
+ ],
+ "p0117": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "hither-only",
+   "replace": "hither—only",
+   "draft": "hither-only",
+   "verified": "hither—only",
+   "context": "a fair young English wife, who followed her soldier husband hither-only to give birth to a little child and die on these far-off sh"
+  }
+ ],
+ "p0165": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[image: Folding map of the Bermudas, showing the parishes, Great Sound, Castle Harbor, St. George's, Hamilton and the route of the New York, Bermuda and West India steamship line]]",
+   "replace": "[[image: Map of the Bermudas, showing the parishes, Great Sound, Castle Harbor, St. George's, Hamilton and the route of the New York, Bermuda and West India steamship line]]",
+   "draft": "[[image: Folding map of the Be",
+   "verified": "[[image: Map of the Be",
+   "context": "[[page ?]] ⏎ [[image: Folding map of the Bermudas, showing the parishes, Great Sound, Castle Harbor, St. George's, Hamilton and the route of the New York, Bermuda and West India steamship line]] ⏎ "
+  }
+ ]
+}
