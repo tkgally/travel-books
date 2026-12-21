@@ -5001,6 +5001,51 @@
    "eligibility": "Vetted 2026-12-21 (Opus subagent). pg_catalog.csv (whole file): no match. The Online Books Page: no items. Wikisource: no results. Quoted-sentence web search: nothing. A HathiTrust raw-OCR text on Distant Reader (does not count). Reprints all print on demand (Nabu 2010, Cornell University Library 2009, HardPress 2013, Facsimile Publisher 2015, Pranava 2022); a 2025 Chinese translation does not count. Not checked: Open Library, WorldCat, Faded Page. The author is not identified (letters signed 'V.').",
    "note": "Princeton Theological Seminary colour scan at 350 ppi. vii + 330 pp. with index; other scan chinaasisawitwom00roearich (UC, Hutchinson issue, 500 ppi). 32 plates plus frontispiece, 39 illustrations, some two to a plate; plates with blank versos. Nineteen dated letters, Shanghai May 1907 to February 1909: Chefoo, Teng-cheo-fu, Peking, Hankow, the Yangtze gorges by houseboat, Ch'ong King, by sedan chair to Chentu, the River Min, Shansi, Nanking, Hangcheo; often stays with China Inland Mission people.",
    "order": 354
+  },
+  {
+   "ia": "partsofpacific00periiala",
+   "slug": "parts-of-the-pacific-peripatetic-parson",
+   "title": "Parts of the Pacific",
+   "author": "A Peripatetic Parson [attributed to Thomas Eykyn]",
+   "year": 1896,
+   "place": "London",
+   "publisher": "Swan Sonnenschein & Co.",
+   "images": 412,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) for ‘Peripatetic’, the title and ‘Eykyn’: none; Online Books Page: HathiTrust page images only; Wikisource: no such work; a quoted-sentence web search: nothing (raw OCR at distantreader.org does not count). Rule 3: antiquarian copies of 1896 and an 1897 review only; no edition after 1950 found. Rule 4: first-hand: an Anglican clergyman's years in North Queensland, then Fiji, New Zealand briefly, Hawaii, and a chapter on the North American coast; some Hawaiian chapters are background history. Not checked: Faded Page, WorldCat.",
+   "note": "University of California colour scan, 400 ppi, jp2. Folios 1–388 continuous (leaves 17–404). Frontispiece (Chasm in Waipio Valley) and 22 pictures on numbered text pages; a map of the Pacific (not in the list) at leaf 16. Part I North Queensland (26 short chapters), II Fiji (15), III New Zealand, Hawaii, North America. Humorous voice; the period's views of Aboriginal and Pacific peoples. Other copies: partspacific00parsgoog, partspacific01parsgoog.",
+   "order": 355
+  },
+  {
+   "ia": "chinaaustraliapa00deweiala",
+   "slug": "china-australia-pacific-islands-dewes",
+   "title": "China, Australia and the Pacific Islands, in the Years 1853–56",
+   "author": "J. D’Ewes [John D’Ewes]",
+   "year": 1857,
+   "place": "London",
+   "publisher": "Richard Bentley",
+   "images": 362,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv for D’Ewes and title words: none; Online Books Page: nothing; Wikisource: 0 hits; a quoted-sentence web search: nothing; no Project Gutenberg Australia text found; an excerpt of two pages on surfresearch.com.au and page images at the State Library of New South Wales do not count. Rule 3: only Elibron Classics (print on demand). Rule 4: first-hand: the author went to the Victorian gold rush in 1852, was Police Magistrate at Ballarat in 1854, lived in Sydney, and travelled to Tonga, Samoa, New Zealand, Shanghai and the Tai-hu country, and Java. Not checked: Faded Page, WorldCat.",
+   "note": "University of California scan, 400 ppi, jp2. Folios 2–339 continuous (p. 212, the chapter VII opening, present though unnumbered); text ends p. 340. Tinted frontispiece and a tinted plate before p. 213; woodcuts in the text. No contents or list of illustrations in this or the Cornell copy (printed without them): contents titles of the editor's from the ten running heads. Other copies: cu31924023510559 (Cornell), chinaaustraliaa00dewgoog.",
+   "order": 356
+  },
+  {
+   "ia": "sportingadventur00kenn",
+   "slug": "sporting-adventures-in-the-pacific-kennedy",
+   "title": "Sporting Adventures in the Pacific, Whilst in Command of the “Reindeer”",
+   "author": "Captain W. R. Kennedy, R.N. [William Robert Kennedy]",
+   "year": 1876,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, & Rivington",
+   "images": 374,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv for the author and title: none; Online Books Page: no items; Wikisource: 0 hits; a quoted-sentence web search: nothing; BHL, UBC and distantreader.org have scans or raw OCR only. Darwin Online not confirmed (look again before starting: the book visits the Galápagos). Rule 3: only print on demand (Kessinger 2008, Hansebooks 2024). Rule 4: first-hand: the commander's narrative of HMS Reindeer's commission on the Pacific station, 1871–74. Not checked: Faded Page, WorldCat.",
+   "note": "Boston Public Library scan, 500 ppi, jp2 in orig_jp2.tar. Folios 2–303 continuous; plate ‘Duck-shooting among the Alligators’ inserted after p. 236; ‘Charge of the Black Bull’ (listed at p. 99) bound sideways as frontispiece; 15 sketches by the author, mostly in the text (check ‘Crossing the Line’ at the scan check); 40 pp. of advertisements. Madeira, Rio, the Falklands, Magellan Straits, Peru, the Galápagos, Mexico, San Salvador, Panama, Vancouver Island and San Francisco; much shooting and fishing.",
+   "order": 357
   }
  ],
  "rejected": [
@@ -6401,6 +6446,11 @@
    "title": "T. H. Reid, Across the Equator: A Holiday Trip in Java (1908), torholacrossequa00reidrich",
    "why": "on Project Gutenberg (#27556)",
    "checked": "2026-12-21"
+  },
+  {
+   "title": "A. M. Birkbeck, Rural and Historical Gleanings from Eastern Europe (1854), ruralhistoricalg00birkuoft",
+   "why": "not first-hand: drawn from a friend who lived in Hungary and from the 1848 exiles; partly history",
+   "checked": "2026-12-22"
   }
  ]
 }

@@ -1,0 +1,57 @@
+# tess_compare: 349 pages; 52 word items; 1 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0225: 6 lines set closer from y 700 (gap under 0.96 of the book's 50): small type typed as body text?
+## Words
+p0045: print?   file “reflected”, tesseract “flected”
+p0055: print?   file “Tiflis”, tesseract “Tirtis,”
+p0068: print?   file “Northern”, tesseract “Northem”
+p0068: misread? file “oue”, tesseract “one”
+p0115: misread? file “passeugers”, tesseract “passengers”
+p0151: misread? file “shopkeeper’s”, tesseract “shopkeepers”
+p0157: print?   file “more”, tesseract “inore”
+p0166: print?   file “obtained”, tesseract “obtaized”
+p0167: print?   file “see”, tesseract “sce.”
+p0175: print?   file “volcanoes”, tesseract “voleanoes,”
+p0196: print?   file “East”, tesseract “Kast.”
+p0197: print?   file “suffice”, tesseract “suftice”
+p0199: print?   file “fled”, tesseract “fied”
+p0199: print?   file “ruffianly”, tesseract “ruftianly”
+p0200: print?   file “appearance”, tesseract “pearance,”
+p0208: print?   file “Banished”, tesseract “SBanished”
+p0214: print?   file “Kurdistan”, tesseract “KurpistaN”
+p0221: print?   file “difficult”, tesseract “diffigult”
+p0237: print?   file “Aghá”, tesseract “Aghé,”
+p0237: print?   file “Aghá”, tesseract “Aghé”
+p0237: print?   file “Aghá”, tesseract “Aghd”
+p0238: print?   file “Aghá”, tesseract “Aghé”
+p0238: print?   file “Aghá”, tesseract “Aghé,”
+p0239: print?   file “Aghá”, tesseract “Aghé,”
+p0240: print?   file “Aghá”, tesseract “Aghd”
+p0240: print?   file “Aghá”, tesseract “Aghé”
+p0244: print?   file “viâ”, tesseract “vid”
+p0248: print?   file “Aghá”, tesseract “Aghd,”
+p0248: print?   file “Aghá”, tesseract “Aghd”
+p0248: print?   file “Aghá”, tesseract “Aghd.”
+p0249: print?   file “Aghá”, tesseract “Aghd,”
+p0251: print?   file “Aghá”, tesseract “Aghdé,”
+p0251: print?   file “Aghá”, tesseract “Aghé”
+p0255: print?   file “these”, tesseract “thesé”
+p0256: print?   file “Aghá”, tesseract “Aghd”
+p0266: print?   file “Aghá”, tesseract “Aghdé,”
+p0266: print?   file “Aghá”, tesseract “Aghd,”
+p0277: print?   file “embroidered”, tesseract “embroideretl”
+p0291: print?   file “cavalcade”, tesseract “cavaleade,”
+p0291: print?   file “cañons”, tesseract “cafions,”
+p0292: print?   file “Aghá”, tesseract “Aghd,”
+p0292: print?   file “Aghá”, tesseract “Aghé,”
+p0292: print?   file “Aghá”, tesseract “Aghd,”
+p0293: print?   file “Aghá”, tesseract “Aghd,”
+p0305: print?   file “cry”, tesseract “ery”
+p0309: print?   file “viâ”, tesseract “vid”
+p0326: print?   file “Aghá”, tesseract “Aghé”
+p0362: print?   file “manœuvring”, tesseract “manwuvring”
+p0362: print?   file “find”, tesseract “fjnd”
+p0367: print?   file “Heartily”, tesseract “MHeartily”
+p0391: print?   file “ride”, tesseract “zide”
+p0396: print?   file “round”, tesseract “.tound,”
