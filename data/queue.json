@@ -5036,12 +5036,11 @@
    "place": "London",
    "publisher": "Richard Bentley",
    "images": 362,
-   "status": "waiting",
+   "status": "queued",
    "checked": "2026-12-21",
-   "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv for D’Ewes and title words: none; Online Books Page: nothing; Wikisource: 0 hits; a quoted-sentence web search: nothing; no Project Gutenberg Australia text found; an excerpt of two pages on surfresearch.com.au and page images at the State Library of New South Wales do not count. Rule 3: only Elibron Classics (print on demand). Rule 4: first-hand: the author went to the Victorian gold rush in 1852, was Police Magistrate at Ballarat in 1854, lived in Sydney, and travelled to Tonga, Samoa, New Zealand, Shanghai and the Tai-hu country, and Java. Not checked: Faded Page, WorldCat. Re-checked 2026-12-22: the State Library of New South Wales offers a free EPUB of the whole book (files02.sl.nsw.gov.au/fotoweb/epub/3823/38232450.epub; chapters, pictures, about 62,000 words, text evidently from OCR with errors left such as “torifb” for “tomb”). Whether it counts under rule 2 is put to Tom.",
+   "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv for D’Ewes and title words: none; Online Books Page: nothing; Wikisource: 0 hits; a quoted-sentence web search: nothing; no Project Gutenberg Australia text found; an excerpt of two pages on surfresearch.com.au and page images at the State Library of New South Wales do not count. Rule 3: only Elibron Classics (print on demand). Rule 4: first-hand: the author went to the Victorian gold rush in 1852, was Police Magistrate at Ballarat in 1854, lived in Sydney, and travelled to Tonga, Samoa, New Zealand, Shanghai and the Tai-hu country, and Java. Not checked: Faded Page, WorldCat. Re-checked 2026-12-22: the State Library of New South Wales offers a free EPUB of the whole book (files02.sl.nsw.gov.au/fotoweb/epub/3823/38232450.epub; chapters, pictures, about 62,000 words, text evidently from OCR with errors left such as “torifb” for “tomb”). Whether it counts under rule 2 is put to Tom. Tom, 2026-12-22: do the book (the EPUB counts as unproofread text).",
    "note": "University of California scan, 400 ppi, jp2. Folios 2–339 continuous (p. 212, the chapter VII opening, present though unnumbered); text ends p. 340. Tinted frontispiece and a tinted plate before p. 213; woodcuts in the text. No contents or list of illustrations in this or the Cornell copy (printed without them): contents titles of the editor's from the ten running heads. Other copies: cu31924023510559 (Cornell), chinaaustraliaa00dewgoog.",
-   "order": 356,
-   "waiting_for": "Tom: does the State Library of New South Wales EPUB of this book count as a digital reading edition?"
+   "order": 356
   },
   {
    "ia": "sportingadventur00kenn",
