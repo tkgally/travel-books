@@ -1976,6 +1976,40 @@ class ImageSplits(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["image-splits"][0], "enforce")
 
 
+class ImageSplitsOpen(unittest.TestCase):
+    """Review after 250 books: a sentence split by a picture before a capital (*To the River Plate and Back* p0283,
+    “which once inhabited | picture | Argentina, constitute”) passed `image-splits`, which looks for lower case only."""
+
+    def book(self, *blocks):
+        return {"divisions": [{"reading": True, "blocks": [dict(b, leaf="p0001") for b in blocks]}]}
+
+    def test_capital_after_open_text_listed(self):
+        b = self.book({"type": "paragraph", "text": "the tribes which once inhabited"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "Argentina, constitute the"})
+        self.assertEqual(len(preflight.check_image_splits_open(b)), 1)
+        self.assertEqual(preflight.CHECKS["image-splits-open"][0], "observe")
+
+    def test_dash_and_quote_after_comma_listed(self):
+        b = self.book({"type": "paragraph", "text": "we found it impossible to sleep,"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "—we were so cold"},
+                      {"type": "paragraph", "text": "is to blame;"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "“The beast lays"})
+        self.assertEqual(len(preflight.check_image_splits_open(b)), 2)
+
+    def test_by_design_not_listed(self):
+        b = self.book({"type": "paragraph", "text": "He went home."}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "The next day"},
+                      {"type": "paragraph", "text": "shaped like this:"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "a small cylinder"},
+                      {"type": "paragraph", "text": "Home Life of Missionaries"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "I HAVE been asked"},
+                      {"type": "paragraph", "text": "four cups, but no"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "saucers; and we"},
+                      {"type": "paragraph", "text": "as much as is offered us.18"}, {"type": "image", "src": "x"},
+                      {"type": "paragraph", "text": "August 2."})
+        self.assertEqual(preflight.check_image_splits_open(b), [])
+
+
 class CorrectionPage(unittest.TestCase):
     """A correction on an unnumbered page was listed on the book page by its leaf name ("p0013"), which means
     nothing to a reader (*Cruise*, *West Coast*, *From West Africa to Palestine*; open since the review of 2026-11-19)."""

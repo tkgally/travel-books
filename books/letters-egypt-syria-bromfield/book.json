@@ -1,7 +1,7 @@
 {
  "id": "letters-egypt-syria-bromfield",
- "version": 1,
- "date": "2026-12-12",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "Letters from Egypt and Syria",
  "short_title": "Letters from Egypt and Syria",
  "authors": [
@@ -40,6 +40,11 @@
    "version": 1,
    "date": "2026-12-12",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Italics corrected: the figure of “2nd” is upright in the print (p0056; found by the re-transcription audit of 2026-12-20)."
   }
  ],
  "divisions": [
@@ -205,13 +210,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-12",
   "pages": 24,
   "words": 6915,
   "differences": 9,
   "errors": 3,
   "fixed": 3,
-  "seed": "letters-egypt-syria-bromfield v1"
+  "seed": "letters-egypt-syria-bromfield v1",
+  "note": "text unchanged except listed fixes"
  }
 }

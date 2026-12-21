@@ -1,7 +1,7 @@
 {
  "id": "my-last-cruise-habersham",
- "version": 1,
- "date": "2026-11-28",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "My Last Cruise",
  "subtitle": "Where We Went and What We Saw: Being an Account of Visits to the Malay and Loo-Choo Islands, the Coasts of China, Formosa, Japan, Kamtschatka, Siberia, and the Mouth of the Amoor River",
  "short_title": "My Last Cruise",
@@ -47,6 +47,11 @@
    "version": 1,
    "date": "2026-11-28",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Italics corrected: “into” is roman in the print (p0293; found by the re-transcription audit of 2026-12-20)."
   }
  ],
  "period": "1853–56",
@@ -107,11 +112,12 @@
   "p0446"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-28",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

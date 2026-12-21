@@ -32,5 +32,6 @@ Scan check: 2026-12-12, all 8 contact sheets and the front matter, every content
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-21 | preflight PASS: letters-egypt-syria-bromfield v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, contents 290, note-tail 2, accents 5, serial-commas 5, closed-compounds 29, italic-figures 1 — tools@42f51b92c 2026-12-21 | as before (text unchanged except the listed fixes) | 1 audit error corrected (italic figure, p0056) |
 
 ## Known issues

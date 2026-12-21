@@ -883,8 +883,8 @@
    "eligibility": "Checked 2026-11-20 (Opus subagent): not in pg_catalog.csv (full file, pglaf mirror); The Online Books Page: HathiTrust scans only; Wikisource: none; Open Library: 1887 and Read Books 2010 (print on demand); web searches of the title and of a sentence from ch. XI: no text. Author and illustrator Sir Edward Robert Pearce Edgcumbe 1851–1929 (Online Books Page authority). Not checked: Faded Page.",
    "note": "University of Toronto scan, 500 ppi; a second copy zephyrusholidayi00edgc (UC, 400 ppi) as a fallback. A map and the author's text illustrations; a Chatto catalogue at the end. A banker and his wife by Royal Mail steamer to Rio, Santos and São Paulo, then the River Plate, Uruguay and Buenos Aires; a week of quarantine on the Isla de Flores. Some chapters on railways and loans. Scan check 2026-11-20 (Opus subagent, full): the Toronto copy lacks the leaf pp. 160–161 and has pp. 162–163 twice (p0178–p0179); the UC scan has the leaf (its n178–n179): take those two pages as extra leaves. Map p0008 and Uruguay map p0138 clear; 41 text cuts, all clear. Re-checked 2026-11-20: web search finds no text edition or reprint; Faded Page search: none.",
    "started": "2026-11-20",
-   "version": 4,
-   "published": "2026-12-18"
+   "version": 5,
+   "published": "2026-12-21"
   },
   {
    "order": 47,
@@ -1563,8 +1563,8 @@
    "eligibility": "JATSI 89. Rules 1–4 met, rule 1 with the map left out (Tom, 2026-11-22: a book missing only a map may be published). Rule 1: only two IA scans, both Google (University of California wanderingswonde01aubegoog, with the portrait frontispiece; Harvard wanderingswonde00aubegoog); text pages clean greyscale; the folding map at the end is scanned folded in both, so it is missing (say so in notes_on_text); the 6 plates not yet checked one by one. Rule 2: no text elsewhere (Gutenberg catalogue from the pglaf mirror, to 2025-06; The Online Books Page; Wikisource author page; web search of a sentence). Rule 3: only print-on-demand (Forgotten Books); not found in the NDL catalogue under Ganesha. Rule 4: first-person narrative of a journey round the world 1888–91, addressed to four friends; ch. XXVI (pp. 262–301) on Japan. Rule 5 (for the record): John James Aubertin 1818–1900. Searched 2026-11-22 (Opus subagent). Not checked: WorldCat, DP. Re-checked 2026-11-23: web search finds only the Forgotten Books print-on-demand reprint.",
    "note": "448 pp. plus 80 pp. of publisher's list (leave out of the reading editions). Portrait frontispiece, 6 plates, folding map missing. A strong, eccentric voice: Ming tombs, camel trains at the Nankou pass, an evening at Sir Robert Hart's. Long (562 images).",
    "started": "2026-11-23",
-   "version": 4,
-   "published": "2026-12-14"
+   "version": 5,
+   "published": "2026-12-21"
   },
   {
    "order": 84,
@@ -1865,8 +1865,8 @@
    "eligibility": "JATSI 11. Rules 1, 2, 4 met; rule 3 NOT met (lower priority). Rule 1: Harold B. Lee Library scan, colour 400 ppi, clean; voyagetojapankam00tron (University of California, 476 images, 400 ppi) has the 5 charts fully opened but a variant title page and no frontispiece. Rule 2: no text elsewhere (Gutenberg catalogue from the pglaf mirror, to 2026-11-08; The Online Books Page: IA and HathiTrust images only; Wikisource; web search of a sentence). Rule 3: Elibron Classics facsimile (ISBN 9781402179594); a Russian translation (Rubezh, 2019) does not count; not found under Ganesha in the NDL catalogue. Rule 4: first-person narrative of three seasons in H.M.S. Barracouta, 1854–56; about a third on Japan (Nagasaki, Hakodadi). Rule 5 (for the record): probably John Mortlock Tronson, RN surgeon, d. 1863 aged 33 (memorial record; inferred from the name); chart makers Bush, Freeman, May (no dates); Siebold 1796–1866. Searched 2026-11-23 (Opus subagent). Not checked: WorldCat, DP. Re-checked 2026-12-14 (session): web search of the title finds no text; reprints: Edition Synapse facsimile 2007 (ISBN 9784861660436) besides Elibron (rule 3 not met, as before).",
    "note": "About 414 pp. plus 24 pp. of publisher's advertisements. Tinted frontispiece, about 8 tinted views and 5 folding charts. In the Lee Library scan the charts are partly folded (leaves 26, 32, 151, 305, 408); take the charts from voyagetojapankam00tron, where they are opened (leaves 26, 32, 150, 302, 404). Chapters IV–VI are compiled history. Many romanized place names (Hakodadi, Nangasaki, Seghalien).",
    "started": "2026-12-14",
-   "version": 1,
-   "published": "2026-12-14"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "order": 100,
@@ -2416,8 +2416,8 @@
    "eligibility": "JATSI 7. Vetted 2026-11-27 (Opus subagent). Rule 1 met: University of California scan, 400 ppi, colour, jp2.zip; frontispiece, engraved title and plates looked at. Other IA scans: LoC mylastcruiseorwh01habe (584 leaves); UC northpacificsurv00haberich (the issue retitled ‘The North Pacific Surveying and Exploring Expedition’); Google and DLI scans. Rule 2 met: pg_catalog.csv, Online Books Page and Wikisource nothing; Cornell page images only. Rule 3 met: only the printings of 1857–1878 found. Rule 4 met: first-person narrative by a naval officer. Re-checked 2026-11-28: web search finds catalogue records only. Scan check: the UC copy lacks pp. 125–126, taken from the LoC copy.",
    "note": "Clean colour scan. Frontispiece ‘Women admiring a Watch, in Japan’, an engraved vignette title and about 27 wood-engraved plates, each with a blank verso, some sideways; no printed list of illustrations: count them at the scan check. 24 chapters and a Conclusion, 507 pp. (about 148,000 words): long. Japan chapters XI–XVI (pp. 180–316): Shimoda, Hakodate, the Ainu. Lively and humorous.",
    "started": "2026-11-28",
-   "version": 1,
-   "published": "2026-11-28"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "order": 200,
@@ -2766,8 +2766,8 @@
    "eligibility": "JATSI 39. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; only a 2016 print-on-demand copy; first-person diary with dated entries, Japan about 80–90 pp. (ch. IV, 1869; chs. XX–XXI, 1872–73), about 14%. 2026-11-29 (session, before starting): web search for the title: a British Museum catalogue record only; no reprint or text.",
    "note": "Library of Congress scan, 500 ppi, colour, excellent; 605 printed pages (long: plan two sessions). No illustrations, maps or index; long chapter summaries in the contents; occasional footnotes. The author is unnamed: give Anonymous. Also roughnotesjourn00syrigoog (worse).",
    "started": "2026-11-29",
-   "version": 2,
-   "published": "2026-12-06"
+   "version": 3,
+   "published": "2026-12-21"
   },
   {
    "order": 282,
@@ -3562,8 +3562,8 @@
    "status": "published",
    "started": "2026-12-03",
    "checked": "2026-12-03",
-   "version": 1,
-   "published": "2026-12-03"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "ia": "impressionsofame00port_0",
@@ -4242,8 +4242,8 @@
    "eligibility": "JATSI 27. Rules 1, 2 met; rule 3 NOT met (Ganesha / Edition Synapse reprint, 2002, 'Japan in English' 1st ser. v. 14, per CiNii) — lower priority. Rule 4 met with a reservation: a first-person plural, comic account of the authors' own garrison life at Yokohama in 1866–67, with messmates under nicknames; JATSI calls it semifictional humour. Rule 1: University of California scan, 500 ppi; IA's page-number map runs 3–427, every unnumbered run of leaves a plate. Rule 2: Project Gutenberg catalogue, Online Books Page, Wikisource, a sentence search: no text. Searched 2026-12-10 (Opus subagent). Not checked: WorldCat.",
    "note": "xv + 427 pp. Frontispiece and 21 plates (photographs by Beato, Lord Walter Kerr and Frederick Sutton; two facsimiles of Japanese paintings). They include an execution and a severed head (Beato).",
    "started": "2026-12-12",
-   "version": 1,
-   "published": "2026-12-12"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "order": 334,
@@ -4356,8 +4356,8 @@
    "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue (whole pg_catalog.csv): nothing. Online Books Page: HathiTrust page images only. Wikisource: a web search found nothing (its API refused). Sentence search (“killed at least three of these monsters on the sand-banks”): nothing. Reprints: print on demand only (Legare Street 2023; a Forgotten Books PDF). Rule 4: 26 first-person letters to his sister, 1850–51. Not checked: WorldCat, Faded Page. Re-checked 2026-12-12: PG catalogue (whole file) nothing new; one web search found no free text or post-1914 edition.",
    "note": "Library of Congress scan, 500 ppi, 308 images, jp2. About 280 pp., running heads continuous pp. 1–256; no plates or maps seen. Gibraltar, Malta, Alexandria, Cairo, up the Nile through Nubia to Berber, Khartoum and the White Nile, the Delta, Jaffa, Jerusalem, Bethlehem, Beirut; his notes on Jericho, the Dead Sea, Mar Saba and Hebron. An English physician and botanist (Flora Vectensis) who died of fever at Damascus; a prefatory note by the family and a closing memorial with his epitaph by others (decide at the start what the editions include). Latin plant names; a detailed contents list.",
    "started": "2026-12-12",
-   "version": 1,
-   "published": "2026-12-12"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "ia": "nilejournal00hornuoft",
@@ -4925,10 +4925,11 @@
    "place": "Boston",
    "publisher": "Houghton, Osgood and Company",
    "images": 284,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-19",
-   "eligibility": "Re-vetted 2026-12-19 (Opus subagent) from rejected ('more essay than journey', 2026-11-21; sketches of places seen count since 2026-12-14). pg_catalog.csv (whole): only Harrison's Beowulf. Online Books Page: nothing. Wikisource: nothing (only biographical-dictionary mentions). Quoted sentence (p. 129, 'It was a sky of Rhine-wine …'): nothing. Raw HathiTrust OCR on distantreader.org (does not count). Reprints: Kessinger 2007 (ISBN 9781432520854, and 9781163235898), Forgotten Books (print on demand); Open Library lists only Houghton, Osgood 1878 and Kessinger; no real edition after 1950 found. Not checked: Faded Page, WorldCat, DP in progress.",
-   "note": "Library of Congress scan, 600 ppi, jp2; scandata folios 1–258 continuous (sampled leaf n150 = p. 135); no plates or illustrations. An American professor's first-hand journal of a few weeks in 1877: Milan and Venice, by steamer through the Ionian Islands to Athens and Attica, then the islands and Corfu; present tense, lively impressions. Occasional words and phrases in Greek script and some Italian; a few footnotes."
+   "eligibility": "Re-vetted 2026-12-19 (Opus subagent) from rejected ('more essay than journey', 2026-11-21; sketches of places seen count since 2026-12-14). pg_catalog.csv (whole): only Harrison's Beowulf. Online Books Page: nothing. Wikisource: nothing (only biographical-dictionary mentions). Quoted sentence (p. 129, 'It was a sky of Rhine-wine …'): nothing. Raw HathiTrust OCR on distantreader.org (does not count). Reprints: Kessinger 2007 (ISBN 9781432520854, and 9781163235898), Forgotten Books (print on demand); Open Library lists only Houghton, Osgood 1878 and Kessinger; no real edition after 1950 found. Not checked: Faded Page, WorldCat, DP in progress. Re-checked 2026-12-21 (session): a web search of the title finds only catalogue records and print-on-demand reprints.",
+   "note": "Library of Congress scan, 600 ppi, jp2; scandata folios 1–258 continuous (sampled leaf n150 = p. 135); no plates or illustrations. An American professor's first-hand journal of a few weeks in 1877: Milan and Venice, by steamer through the Ionian Islands to Athens and Attica, then the islands and Corfu; present tense, lively impressions. Occasional words and phrases in Greek script and some Italian; a few footnotes.",
+   "started": "2026-12-21"
   },
   {
    "ia": "bermudaidylofsum01dorr",
@@ -4939,10 +4940,11 @@
    "place": "New York",
    "publisher": "Charles Scribner's Sons",
    "images": 180,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-19",
-   "eligibility": "Re-vetted 2026-12-19 (Opus subagent) from rejected ('a reserve: slight (148 pp.)', 2026-11-26; the length rule is 100–550 pages since 2026-12-14). pg_catalog.csv (whole): Dorr's Poems and Afterglow only; nothing on Bermuda by her. Online Books Page: HathiTrust page images only (1884, 1885, 1892, 1893). A Celebration of Women Writers: Dorr listed with no works. Wikisource: only a review in Popular Science Monthly. Quoted sentence (p. 69, 'Civil service means something in Bermuda'): nothing. Reprints: Forgotten Books 'Classic Reprint', Leopold Classic Library (print on demand); Open Library lists only Scribner's 1884, 1892, 1893; no real edition after 1950 found. Not checked: Faded Page, WorldCat, DP in progress.",
-   "note": "Library of Congress scan, 500 ppi, jp2; folios 2–148 continuous in scandata (p. 1 unnumbered, n14); sampled n80 = p. 69, clean. A coloured folding map 'The Bermudas' photographed open at n164 (n165 is its folded back); a Princess Hotel advertisement leaf after the text (leave out). Other scans: bermudaidylofsum00dorr_0 (Boston College, 650 ppi), bermudaidylofsum00dorr (Pittsburgh). An American poet's spring of 1883 in Bermuda with a companion: the crossing, Hamilton, St. George's, boating, caves, lighthouse, people met; some verse of her own at the end. Grew from her Atlantic Monthly article 'Bermudian Days' (said on the half-title)."
+   "eligibility": "Re-vetted 2026-12-19 (Opus subagent) from rejected ('a reserve: slight (148 pp.)', 2026-11-26; the length rule is 100–550 pages since 2026-12-14). pg_catalog.csv (whole): Dorr's Poems and Afterglow only; nothing on Bermuda by her. Online Books Page: HathiTrust page images only (1884, 1885, 1892, 1893). A Celebration of Women Writers: Dorr listed with no works. Wikisource: only a review in Popular Science Monthly. Quoted sentence (p. 69, 'Civil service means something in Bermuda'): nothing. Reprints: Forgotten Books 'Classic Reprint', Leopold Classic Library (print on demand); Open Library lists only Scribner's 1884, 1892, 1893; no real edition after 1950 found. Not checked: Faded Page, WorldCat, DP in progress. Re-checked 2026-12-21 (session): a web search of the title finds only catalogue records and print-on-demand reprints.",
+   "note": "Library of Congress scan, 500 ppi, jp2; folios 2–148 continuous in scandata (p. 1 unnumbered, n14); sampled n80 = p. 69, clean. A coloured folding map 'The Bermudas' photographed open at n164 (n165 is its folded back); a Princess Hotel advertisement leaf after the text (leave out). Other scans: bermudaidylofsum00dorr_0 (Boston College, 650 ppi), bermudaidylofsum00dorr (Pittsburgh). An American poet's spring of 1883 in Bermuda with a companion: the crossing, Hamilton, St. George's, boating, caves, lighthouse, people met; some verse of her own at the end. Grew from her Atlantic Monthly article 'Bermudian Days' (said on the half-title).",
+   "started": "2026-12-21"
   }
  ],
  "rejected": [

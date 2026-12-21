@@ -27,7 +27,6 @@ Scan check (Opus subagent, 2026-12-18): all sheets; every folio p0023–p0383 (2
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-18 | preflight PASS: camp-and-tramp-african-wilds-torday v1 — 0 to fix, 1 waived; to look at: hyphen-joins 2, contents 2, accents 3, rare-forms 4, serial-commas 1, doubled-words 11, closed-compounds 10 — tools@e44cfa64a 2026-12-18 | re-transcription 0 errors / 17 pages / 4,398 words (1 difference, the re-reader's) | first publication |
 | draft | 2026-12-18 | Opus | 379 | 25.91 | leaves 7–385; none refused, no 〓 |
 | corrections | 2026-12-18 | Sonnet | 379 | 12.82 | 30 changes; 15 spots |
 | judge | 2026-12-18 | Opus | 15 | 0.66 | contents running heads, section heads (running heads), word joins |
@@ -37,5 +36,6 @@ Scan check (Opus subagent, 2026-12-18): all sheets; every folio p0023–p0383 (2
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-18 | preflight PASS: camp-and-tramp-african-wilds-torday v1 — 0 to fix, 1 waived; to look at: hyphen-joins 2, contents 2, accents 3, rare-forms 4, serial-commas 1, doubled-words 11, closed-compounds 10 — tools@e44cfa64a 2026-12-18 | re-transcription 0 errors / 17 pages / 4,398 words (1 difference, the re-reader's) | first publication |
 
 ## Known issues

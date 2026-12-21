@@ -43,6 +43,7 @@ Total Claude cost (API-equivalent, headless runs): $55.07.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-14 | preflight PASS: voyage-to-japan-tronson v1 — 0 to fix, 5 waived; to look at: hyphen-joins 1, folios 1, accents 15, rare-forms 8, closed-compounds 24 — tools@d5ba54118 2026-12-14 | re-transcription 6 errors / 17 pages / 4,962 words, fixed (catalogue display lines); 20 more pages 0 errors / 5,694 words | spot-reads 3 Opus subagents; crops 22; rendered look: “absosolutely” marked |
+| 2 | 2026-12-21 | preflight PASS: voyage-to-japan-tronson v2 — 0 to fix, 5 waived; to look at: hyphen-joins 1, folios 1, accents 15, rare-forms 8, closed-compounds 24 — tools@42f51b92c 2026-12-21 | as before (text unchanged except the listed fixes) | 4 audit errors corrected (catalogue lines, p0480) |
 
 ## Known issues
 - The book page's list of printer's corrections includes seven from the publisher's catalogue (left out of the reading editions) under the catalogue's own page numbers (2–21), which a reader may take for pages of the book. A candidate for the builder: label or leave out corrections in divisions that are not read.

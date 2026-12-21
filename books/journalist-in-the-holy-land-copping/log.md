@@ -28,7 +28,6 @@ Scan check (Opus subagent, 2026-12-18): all sheets; every folio; 12 pages at ful
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-18 | preflight PASS: journalist-in-the-holy-land-copping v1 — 0 to fix, 40 waived; to look at: hyphen-joins 4, contents 1, openings 1, rare-forms 1, serial-commas 1, image-titles 1, closed-compounds 3, missing-stop 2 — tools@e44cfa64a 2026-12-18 | re-transcription 0 errors / 17 pages / 3,574 words (1 difference, the re-reader's) | first publication |
 | draft | 2026-12-18 | Opus | 300 | 19.94 | leaves 7–346 without tissues; none refused, no 〓 |
 | corrections | 2026-12-18 | Sonnet | 300 | 9.96 | 21 changes; 18 spots |
 | judge | 2026-12-18 | Opus | 18 | 0.56 | openings in capitals (draft right), pictures moved mid-sentence by the verifier |
@@ -38,5 +37,6 @@ Scan check (Opus subagent, 2026-12-18): all sheets; every folio; 12 pages at ful
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-18 | preflight PASS: journalist-in-the-holy-land-copping v1 — 0 to fix, 40 waived; to look at: hyphen-joins 4, contents 1, openings 1, rare-forms 1, serial-commas 1, image-titles 1, closed-compounds 3, missing-stop 2 — tools@e44cfa64a 2026-12-18 | re-transcription 0 errors / 17 pages / 3,574 words (1 difference, the re-reader's) | first publication |
 
 ## Known issues

@@ -36,6 +36,8 @@ Draft: leaves 5–354.
 | re-transcription check | 2026-12-19 | Opus | 17 | 1.76 | 3,137 words; 0 differences |
 
 ## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
 | 1 | 2026-12-19 | preflight PASS: bosnia-herzegovina-holbach v1 — 0 to fix, 1 waived; to look at: hyphen-joins 5, contents 1, openings 1, accents 3, serial-commas 4, closed-compounds 4 — tools@2bbbef036 2026-12-19 | re-transcription 0 errors / 17 pages / 3,137 words (0 differences) | first publication |
 
 ## Known issues

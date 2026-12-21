@@ -1,7 +1,7 @@
 {
  "id": "our-life-in-japan-jephson",
- "version": 1,
- "date": "2026-12-12",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "Our Life in Japan",
  "short_title": "Our Life in Japan",
  "authors": [
@@ -33,6 +33,11 @@
    "version": 1,
    "date": "2026-12-12",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Italics corrected: the Latin quotation and “etc., etc.” are roman in the print (p0048; found by the re-transcription audit of 2026-12-20)."
   }
  ],
  "divisions": [
@@ -85,13 +90,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-12",
   "pages": 24,
   "words": 6760,
   "differences": 1,
   "errors": 0,
   "fixed": 0,
-  "seed": "our-life-in-japan-jephson v1"
+  "seed": "our-life-in-japan-jephson v1",
+  "note": "text unchanged except listed fixes"
  }
 }

@@ -48,14 +48,14 @@
             - ye: ye (p0066, p0067, p0124, p0232, p0432); yé (p0367)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0027: “tez” — “fez” is common (97)
-            - p0044: “writs” — “writes” is common (231; a letter dropped or transposed?)
-            - p0060: “cuningly” — “cunningly” is common (52; a letter dropped or transposed?)
-            - p0064: “arived” — “arrived” is common (4355; a letter dropped or transposed?)
-            - p0064: “speake” — “speaker” is common (149; a letter dropped or transposed?)
-            - p0065: “perpetuall” — “perpetually” is common (170; a letter dropped or transposed?)
-            - p0076: “hereof” — “thereof” is common (186; a letter dropped or transposed?)
-            - p0270: “comrad” — “comrade” is common (100; a letter dropped or transposed?)
+            - p0027: “tez” — “fez” is common (107)
+            - p0044: “writs” — “writes” is common (250; a letter dropped or transposed?)
+            - p0060: “cuningly” — “cunningly” is common (54; a letter dropped or transposed?)
+            - p0064: “arived” — “arrived” is common (4826; a letter dropped or transposed?)
+            - p0064: “speake” — “speaker” is common (160; a letter dropped or transposed?)
+            - p0065: “perpetuall” — “perpetually” is common (188; a letter dropped or transposed?)
+            - p0076: “hereof” — “thereof” is common (204; a letter dropped or transposed?)
+            - p0270: “comrad” — “comrade” is common (110; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
@@ -94,4 +94,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: voyage-to-japan-tronson v1 — 0 to fix, 5 waived; to look at: hyphen-joins 1, folios 1, accents 15, rare-forms 8, closed-compounds 24 — tools@d5ba54118 2026-12-14
+preflight PASS: voyage-to-japan-tronson v2 — 0 to fix, 5 waived; to look at: hyphen-joins 1, folios 1, accents 15, rare-forms 8, closed-compounds 24 — tools@42f51b92c 2026-12-21

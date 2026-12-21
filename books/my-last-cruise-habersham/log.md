@@ -33,5 +33,6 @@ Notes: chapter summaries in small capitals; first word in small capitals; journa
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-28 | preflight PASS: my-last-cruise-habersham v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 4, accents 1, rare-forms 11, serial-commas 2 — tools@cbbc9368 2026-11-28 | 30/30; 0 real errors / 6 pages | pp. 125–126 from the LoC copy. Spot-read: 32 edits, 7 printed errors marked; rendered look: none. Total model cost $57.19 |
+| 2 | 2026-12-21 | preflight PASS: my-last-cruise-habersham v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 4, accents 1, rare-forms 9, serial-commas 2, doubled-words 5, closed-compounds 8 — tools@42f51b92c 2026-12-21 | as before (text unchanged except the listed fixes) | 1 audit error corrected (italics, p0293) |
 
 ## Known issues
