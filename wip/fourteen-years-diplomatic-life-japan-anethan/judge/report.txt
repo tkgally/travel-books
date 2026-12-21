@@ -1,0 +1,5 @@
+judge opus: 4 spots on 4 pages: {'draft': 2, 'verified': 2}; cost $0.18
+p0022 #1 [draft, sure: medium] draft 'October 1905</sc> <pref>' | verified 'October 1905.</sc> <pref>' | judge reads 'October 1905</sc> <pref>'
+p0047 #1 [verified, sure: low] draft 'a woman, children and two men looking at ' | verified 'women, a child, an elderly person and a man with swords looking at ' | judge reads 'women, a child, an elderly person and a man with swords looking at [no text is printed here; this is an editorial description of the picture, and A fits the picture better]'
+p0119 #1 [draft, sure: high] draft '[[center]] APRIL.' | verified '# April.' | judge reads '[[center]] APRIL.'
+p0503 #1 [verified, sure: low] draft 'Anthea,’ etc.' | verified 'Anthea,” etc.' | judge reads 'Anthea,” etc.'

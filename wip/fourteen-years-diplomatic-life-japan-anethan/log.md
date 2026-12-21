@@ -4,9 +4,14 @@ IA: fourteenyearsofd00anetuoft (University of Toronto; 536 images, 500 ppi, colo
 Eligibility: vetted 2026-12-21 (queue row, Opus subagent); re-checked 2026-12-21: pg_catalog.csv has only her novel *It Happened in Japan* (#58930).
 
 ## Status
-Stage (a) done 2026-12-21: scan checked (PASS), Drive cache (45 parts). Opus draft started (leaves 6, 9–528) at 21:21 UTC.
-Next: check draft/log.jsonl (refusals → `ocr_fallback.py`), normalize; Sonnet corrections (`--pages 6,9-528`); review; judge; pages; crops of 117 pictures on 64 plates (full-size leaves from IA's jp2 zip or the Drive cache); structure; spot-read; catalogue proofreading (48 pp.; small capitals judged against the body type: lessons); summary; check; rendered look.
-Meter at the start: 39% of the window, 1.7 h.
+Checkpoint 2026-12-21 21:40 UTC: stage (b) begun — draft, corrections, judge done; `pages/` made from the judge (`move_pictures.py`: 0 moved); crops of all 117 pictures in `images/`.
+Next session, in order:
+1. `[[image:]]` lines: the page files have 103, the crops are 117 (14 short). Plates with two to four pictures under one shared caption (p0087, p0135, p0201, p0219, p0249, p0345, p0351, p0417, p0459, p0465) were probably typed as one picture: give each crop its own `[[image:]]` line (one `[[caption]]` after the last), and check every plate page against the crop list in Decisions.
+2. Judge spots to look at on the scan: p0022 (“October 1905” with or without a stop, in the list), p0503 (‘Anthea,’ vs ”, catalogue); review.py's unapplied p0509 “insignificent” (a misprint in print?). p0047's spot is only the picture description.
+3. Structure: book title above Chapter I (p0027) as a `front` line or part (as other books); chapter summaries as `[[subtitle]]` (each chapter opens with a summary paragraph — compare with the contents p0013–20); `divisions` (frontispiece p0006-1 → `frontispiece`; tissue p0007–08 waivers `leaves`; dedication p0010, foreword p0011, contents p0013, illustrations p0021, introduction p0023, chapters as in the page map, imprint p0480 `back`, catalogue p0481 `advertisements`); the Conder month headings (`[[center]] NOVEMBER.` etc.) are part of the plates.
+4. Preflight, `tess_compare.py`, spot-read (front matter, chapter openings, plate captions and credits, poem p0368, the lists), catalogue proofreading (48 pp.; small capitals against the body type), summary, metadata (`regions`: Japan; `period`: 1893–1906; a JATSI book: the author died in 1935, before 1955), check, rendered look, publish.
+Commands: `python3 tools/drive_cache.py fetch wip/fourteen-years-diplomatic-life-japan-anethan/source.json $S/anethan/pages` (page images); full-size leaves for crops/spot-reads: IA's jp2 zip is not cached — use `prep_pages.py` only if fetched again (allowed for missed plates), otherwise the 1800 px pages.
+Meter at this checkpoint: 42% of the window, 1.9 h.
 
 ## Page map
 Scan check (Opus subagent, 2026-12-21): all 14 sheets; folios followed (184 tesseract matches, none against); 17 leaves at full size; the narrow leaves of `text_widths` are plates, their blank backs, a poem in narrow setting (p0368) and the imprint: PASS. Leaf = page + 8 throughout (p0009 = p. [1] … p0480 = p. [472]).
@@ -22,6 +27,10 @@ p0481–528 Stanley Paul catalogue (pp. 1–48, January 1912) · p0529–30 endp
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-21 | Opus | 521 | 36.61 | none refused; no 〓 |
+| corrections | 2026-12-21 | Sonnet | 521 | 17.87 | 23 changes (19 markup); 4 spots; 1 not applied (p0509) |
+| judge | 2026-12-21 | Opus | 4 | 0.18 | draft 2, verified 2 |
+| crops | 2026-12-21 | Opus subagent | 117 + cover | — | all looked at |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
