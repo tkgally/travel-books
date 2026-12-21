@@ -16,6 +16,13 @@ Notes: drop capitals with small capitals at chapter openings; romanized Japanese
 Draft: leaves 5–8, 11–400. Book picture: the title page p0011.
 
 ## Decisions
+- Title page line by line; the book’s title above Chapter I a `front` division; the frontispiece (plate 1) via `frontispiece`; the tissue guard p0009–10 not drafted (waived).
+- Chapter openings: the print sets the word after the drop capital in full capitals (measured on crops), so all 21 are typed so (the scan check had said small capitals).
+- Chapter titles printed in capitals: four “(continued)” titles were typed in `<sc>`, one of them found by the re-transcription check; all made plain upper and lower case.
+- Plate captions as printed on the plates (they differ in small ways from the list: “Cherry Trees at Arima”, “Irises at Kitano”, no macron on Kobe, Nikko, Fudo, Rokudo); said in `notes_on_text`.
+- Lost or covered line ends on p0078, p0079, p0270 (printed pp. 48, 49, 206): the words compared with the OCR text of the Princeton copy (japanjapanese00tynd): one word changed, “Judge” → “Judges” (p. 206); said in `notes_on_text`.
+- Printer’s errors marked: aquaintance (p. 72), a missing comma in the index (p. 316). “Butso” (p. 87) and “à la Japanaise” (p. 63) as printed.
+- `keep_hyphens` p0038 (ill-harmonized), p0219 (oiled-paper), p0256 (hunting-camp). Period “1900s”: the year is not printed (shortly before 1910).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
@@ -23,6 +30,8 @@ Draft: leaves 5–8, 11–400. Book picture: the title page p0011.
 | draft | 2026-12-21 | Opus | 394 | 26.28 | leaves 5–8, 11–400; none refused; no 〓 |
 | corrections | 2026-12-21 | Sonnet | 394 | 13.10 | 14 changes; 10 spots |
 | judge | 2026-12-21 | Opus | 10 | 0.31 | draft 8, verifier 2 |
+| spot-read, summary, rendered look | 2026-12-21 | Opus, Sonnet subagents | — | — | spot-read: ~15 edits, 2 corr |
+| re-transcription check | 2026-12-21 | Opus | 21 | 2.22 | 4,330 words; 1 difference, 1 error (a chapter title in small capitals), fixed |
 | plate crops (32 + title page) | 2026-12-21 | Opus subagent | — | — | 17 sideways (rotate 270); captions read on the plates |
 
 ## Versions

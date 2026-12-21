@@ -17,17 +17,20 @@
  "regions": [
   "Japan"
  ],
- "period": "",
+ "period": "1900s",
  "collection": "jatsi",
- "summary": "",
+ "summary": "Walter Tyndale, an English painter, spent about ten months in Japan, from early May until the following February, to paint gardens and flowers; the book does not give the year, which was shortly before 1910. He landed at Moji, went by the Inland Sea to Kōbe, and stayed some months in Kyōto, then went with a Japanese guide to the Fuji lakes at Shōji, Kōfu, Hakone, Nikkō, Tōkyō, and Atami, by train, rickshaw, and on foot, staying in hotels and Japanese inns. The chapters follow the flowering seasons and describe temples, gardens, inns, the theatre, geishas, and the people he met, along with his painting. The book has 32 colour plates of his paintings.",
  "source": {
   "ia_identifier": "japanjapanese00tyndiala",
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
  "frontispiece": "p0008-1",
- "omitted_from_reading": "The half-title, the printed contents and list of illustrations, the book’s title printed above Chapter I, the index and the printer’s imprint are in the JSON only.",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the book’s title printed above Chapter I, the index, and the printer’s imprint are in the JSON only.",
+ "notes_on_text": [
+  "Each plate has its caption printed under the picture; the captions are given as printed on the plates, which differ in a few words from the list of illustrations.",
+  "The ends or beginnings of some lines on printed pp. 48, 49, and 206 are hidden or cut off in the scan used; they were read against the OCR text of another copy of the same edition (Princeton Theological Seminary, Internet Archive japanjapanese00tynd)."
+ ],
  "history": [
   {
    "version": 1,
@@ -84,5 +87,21 @@
    "match": "p0010",
    "why": "the back of the tissue guard"
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0038",
+  "p0219",
+  "p0256"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-21",
+  "pages": 21,
+  "words": 4330,
+  "differences": 1,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "japan-and-the-japanese-tyndale v1"
+ }
 }
