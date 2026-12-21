@@ -4877,11 +4877,13 @@
    "place": "Edinburgh and London",
    "publisher": "William Blackwood and Sons",
    "images": 439,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-18",
    "eligibility": "Re-vetted 2026-12-18 (Opus subagent) from rejected ('reprinted (Elibron)'; Elibron/Adamant counts as print on demand, Tom 2026-12-14). pg_catalog.csv (whole): Harris's Tafilet and Yemen only. Online Books Page: page images only. Wikisource: nothing. Quoted sentence (p. 200): nothing. Excerpts on a blog (about 2,500 words; brief). Reprints: Adamant 2005, Read Books 2010, Forgotten Books, Creative Media 2018 (print on demand); no real edition after 1950 found. Not checked: Faded Page, WorldCat.",
    "note": "Google scan of the NYPL copy, 600 ppi, jp2 (no library-scanner copy; the DLI copy has duplicated and jumbled pages; the Harvard and Michigan Google copies TIFF only). Text bilevel and clean, plates greyscale; folios pp. 1–332 and index continuous. Frontispiece and 16 plates (several sideways; NYPL stamps on the blank backs), 18 cuts in the text, a colour sketch map of Kurdistan facing p. 187 (n228); the folding route map 'at end' is not photographed in any IA copy (say so in notes_on_text). 'A Mollah…' (p. 106) on two leaves (n153, n155: a tissue?). Accents (Aghá, viâ). A first-hand ride in 1895 from Batum by Tiflis and Tabriz through Persian Kurdistan to Mosul and Baghdad; ch. IX descriptive.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "ia": "bosniaherzegovin00holb",
