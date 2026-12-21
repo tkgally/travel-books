@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "sporting-adventures-in-the-pacific-kennedy",
+ "bookdir": "wip/sporting-adventures-in-the-pacific-kennedy",
+ "version": 1,
+ "seed": "sporting-adventures-in-the-pacific-kennedy v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 64594,
+ "strata": {
+  "book": {
+   "words": 64594,
+   "pages": 329,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0016",
+   "words": 117,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0049",
+   "words": 175,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0052",
+   "words": 165,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0064",
+   "words": 178,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0065",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0070",
+   "words": 160,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0121",
+   "words": 189,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0163",
+   "words": 171,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0164",
+   "words": 177,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0165",
+   "words": 139,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0186",
+   "words": 179,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0194",
+   "words": 182,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0195",
+   "words": 106,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0208",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0245",
+   "words": 104,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0249",
+   "words": 191,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0285",
+   "words": 185,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0329",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0331",
+   "words": 365,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0332",
+   "words": 371,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "sporting-adventures-in-the-pacific-kennedy",
+   "leaf": "p0334",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
