@@ -4911,11 +4911,13 @@
    "place": "New York",
    "publisher": "The Macmillan Company",
    "images": 414,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-19",
    "eligibility": "JATSI 228. Rules 1–4 met. Rule 1: University of California scan (iala9, 400 ppi, colour, jp2, 414 images) of the New York Macmillan edition of 1910; JATSI links the Princeton Theological Seminary scan (japanjapanese00tynd, 350 ppi, 408 images), and a Google scan exists (japanjapanese00tyndgoog); the British edition is Methuen, 1910. In the UC scan's OCR text every folio from 1 to 317 is present or accounted for (the missing running heads fall at chapter openings and plate pages, and the text runs on across them); the 32 colour plates of the list of illustrations all counted on thumbnails of every leaf. Rule 2: not in pg_catalog.csv (2026-12-19; Gutenberg has Tyndale's An Artist in Egypt only); The Online Books Page lists only HathiTrust page images (Macmillan and Methuen 1910); Wikisource: a red link on Author:Walter Tyndale, no text; a quoted sentence from p. 1 found nothing; Faded Page could not be queried by script. Rule 3: Open Library shows only print-on-demand copies (Kessinger 2007; Creative Media Partners and Franklin Classics 2018); no Ganesha, Kegan Paul or other publisher's reprint found. Rule 4: a painter's first-person account of most of a year in Japan (Moji and the Inland Sea in May, Kobe, Kyoto, the Fuji lakes, Kofu, Hakone, Nikko, Tokyo, Atami in February); chapters VII–IX are on flowers and geishas but still from his own days in Kyoto. Rule 5: Tyndale (1855–1943) not in died_after_1955. Searched 2026-12-19 (Opus subagent). Not checked: WorldCat; Faded Page. Re-checked 2026-12-21 (session): a web search finds only print-on-demand copies (Kessinger 2007).",
    "note": "About 320 pp.: 21 chapters, pp. 1–312, index pp. 313–317. 32 colour plates by the author, each on its own leaf with no caption printed on the plate in the OCR (the captions are in the list of illustrations, pp. xi–xii): crop each from the colour scan. Preface signed W. T. Plain layout, single volume, few footnotes seen. Romanized names without macrons in the OCR except an occasional Shōji: check on the scan. Some French phrases (tant bien que mal). Readable: a light, humorous voice (the tramway to Yoshida, the inn at Funatsu).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "ia": "greekvignettessa00harr",
