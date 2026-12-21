@@ -6,7 +6,7 @@
 Runs tools/preflight.py on wip/<slug> (or on books/<slug> for a new version of a published book) and stops
 unless it ends PASS. Then, for a first publication, moves book.json, source.json, log.md, pages/ and images/
 to books/<slug>/ (model runs and everything else in wip/<slug>/ stay in git history only), writes the
-preflight report to books/<slug>/preflight.txt, and sets the book's row in data/queue.json to "published".
+preflight report to books/<slug>/preflight.txt, adds the version's row to the Versions table of log.md, and sets the book's row in data/queue.json to "published".
 The site is rebuilt and deployed by GitHub Actions when the change reaches main.
 """
 import argparse, datetime, json, os, shutil, sys
@@ -36,6 +36,39 @@ def record_first_publication(path, slug, version, when):
         open(path, "a").write("\n")
 
 
+VERSIONS_HEAD = "| Version | Date | Preflight stamp | Audit | Notes |\n|---|---|---|---|---|"
+
+
+def add_version_row(log_path, cfg, stamp):
+    """The log's Versions row for this version, under the Versions table's header (review after 255 books: six
+    books in a week had their row in the Runs table or no header). Leaves the log alone if the row is there."""
+    t = open(log_path, encoding="utf-8").read() if os.path.exists(log_path) else ""
+    v = cfg["version"]
+    a = cfg.get("audit") or {}
+    if a.get("note"):
+        audit = "as before (" + a["note"] + ")"
+    elif a.get("method") == "retranscription":
+        audit = f"re-transcription {a.get('errors')} errors / {a.get('pages')} pages / {a.get('words'):,} words ({a.get('differences')} differences, {a.get('fixed')} fixed)"
+    else:
+        audit = ""
+    note = next((h.get("note", "") for h in cfg.get("history", []) if h.get("version") == v), "")
+    row = f"| {v} | {cfg.get('date', '')} | {stamp} | {audit} | {note} |"
+    if "## Versions" not in t:
+        t = t.rstrip("\n") + "\n\n## Versions\n" + VERSIONS_HEAD + "\n"
+    head, rest = t.split("## Versions", 1)
+    lines = rest.split("\n")
+    if not any(l.startswith(f"| {v} |") for l in lines):
+        if VERSIONS_HEAD.split("\n")[0] not in rest:
+            lines[1:1] = VERSIONS_HEAD.split("\n")
+        j = 1
+        while j < len(lines) and not lines[j].startswith("|"):
+            j += 1
+        while j < len(lines) and lines[j].startswith("|"):
+            j += 1
+        lines.insert(j, row)
+    open(log_path, "w", encoding="utf-8").write(head + "## Versions" + "\n".join(lines))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug"); ap.add_argument("--epubcheck")
@@ -61,6 +94,8 @@ def main():
         shutil.rmtree(wip)
     open(os.path.join(pub, "preflight.txt"), "w", encoding="utf-8").write(report + "\n")
     cfg = json.load(open(os.path.join(pub, "book.json"), encoding="utf-8"))
+    stamp = next((l for l in report.splitlines() if l.startswith("preflight PASS")), "")
+    add_version_row(os.path.join(pub, "log.md"), cfg, stamp)
     qf = os.path.join(REPO, "data", "queue.json")
     q = json.load(open(qf, encoding="utf-8"))
     for b in q["books"]:

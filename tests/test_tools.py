@@ -1325,6 +1325,27 @@ class SiteLists(unittest.TestCase):
         want = [b["id"] for b in sorted(books, key=lambda b: times[b["id"]], reverse=True)][:build_site.HOME_NEWEST]
         self.assertEqual(["book-%02d" % int(n) for n in listed], want)
 
+    def test_publish_writes_the_versions_row_under_its_header(self):
+        """Review after 255 books: the v1 row went into the Runs table (three books) or under no header."""
+        import publish
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+        f = os.path.join(d, "log.md")
+        open(f, "w").write("# A Book\n\n## Runs\n| Stage | Date |\n|---|---|\n| draft | x |\n\n## Versions\n"
+                           + publish.VERSIONS_HEAD + "\n\n## Known issues\n")
+        cfg = {"version": 1, "date": "2026-12-21", "history": [{"version": 1, "note": "First publication."}],
+               "audit": {"method": "retranscription", "errors": 0, "pages": 21, "words": 4769, "differences": 0, "fixed": 0}}
+        publish.add_version_row(f, cfg, "preflight PASS: a-book v1")
+        publish.add_version_row(f, cfg, "preflight PASS: a-book v1")          # run again: no second row
+        t = open(f).read()
+        runs, versions = t.split("## Versions")
+        self.assertNotIn("preflight PASS", runs)
+        self.assertEqual(versions.count("| 1 | 2026-12-21 | preflight PASS: a-book v1 | re-transcription 0 errors / 21 pages / 4,769 words"), 1)
+        self.assertLess(versions.index(publish.VERSIONS_HEAD), versions.index("| 1 |"))
+        self.assertIn("## Known issues", versions.split("| 1 |")[1])
+        g = os.path.join(d, "old.md"); open(g, "w").write("# Old\n\n## Versions\n")       # header missing
+        publish.add_version_row(g, dict(cfg, version=2, audit={"note": "text unchanged except listed fixes"}), "preflight PASS: b v2")
+        self.assertIn(publish.VERSIONS_HEAD + "\n| 2 |", open(g).read())
+
     def test_publish_records_the_first_publication_time_once(self):
         import publish
         d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)

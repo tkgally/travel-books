@@ -29,7 +29,6 @@ Book picture: the title page p0009 (the cover has no lettering).
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
-| 1 | 2026-12-21 | preflight PASS: bermuda-dorr v1 — 0 to fix, 1 waived; to look at: hyphen-joins 6, quote-balance 2, openings 2, verse-joins 2, accents 3, rare-forms 5, serial-commas 2, closed-compounds 4 — tools@90c21986b 2026-12-21 | re-transcription 0 errors / 21 pages / 4,465 words (3 differences, all the re-reader’s) | first publication |
 | draft | 2026-12-21 | Opus | 155 | 10.52 | leaves 7–160, 165; none refused; no 〓 |
 | corrections | 2026-12-21 | Sonnet | 155 | 5.22 | 8 changes; 3 spots |
 | judge | 2026-12-21 | Opus | 3 | 0.14 | draft 3 |
@@ -39,5 +38,6 @@ Book picture: the title page p0009 (the cover has no lettering).
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-21 | preflight PASS: bermuda-dorr v1 — 0 to fix, 1 waived; to look at: hyphen-joins 6, quote-balance 2, openings 2, verse-joins 2, accents 3, rare-forms 5, serial-commas 2, closed-compounds 4 — tools@90c21986b 2026-12-21 | re-transcription 0 errors / 21 pages / 4,465 words (3 differences, all the re-reader’s) | first publication |
 
 ## Known issues
