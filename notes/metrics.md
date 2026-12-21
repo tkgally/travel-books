@@ -426,6 +426,7 @@
 | Our Life in Japan v2 | 2026-12-21 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as before | 3 errors found by the re-transcription audit of 2026-12-20, corrected |
 | Zephyrus v5 | 2026-12-21 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as before | erratum of 2026-12-20: a printed misprint “cach” marked `[[corr]]` |
 | Wanderings & Wonderings v5 | 2026-12-21 | – | (no new model calls) | – | – | – | 0 | 0 | PASS | as before | erratum of 2026-12-20: a printed stray point marked `[[corr]]` |
+| Bermuda v1 | 2026-12-21 | 155 | Opus draft, Sonnet corrections, Opus judge | 3 | 3 / 0 / 0 | 0 | 18.03 | 0 | PASS | 0 / 21 / 4,465 | |
 
 ## Calibrations
 

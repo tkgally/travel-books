@@ -1,0 +1,54 @@
+# tess_compare: 264 pages; 49 word items; 1 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0009: pitch 44 against the book's 51 (0.86): small type typed as body text?
+## Words
+p0009: print?   file “GREEK”, tesseract “PeReEK”
+p0009: print?   file “Riverside”, tesseract “Riversive”
+p0013: print?   file “archæology”, tesseract “archzeology”
+p0015: print?   file “Attic”, tesseract “Atric”
+p0032: print?   file “few”, tesseract “afew”
+p0035: print?   file “scoriæ”, tesseract “scorize”
+p0043: print?   file “manœuvre”, tesseract “manceuvre”
+p0052: print?   file “archæological”, tesseract “archzological”
+p0071: print?   file “mediæval”, tesseract “medizeval”
+p0084: print?   file “Greece”, tesseract “Grece”
+p0091: print?   file “above”, tesseract “abeve”
+p0096: print?   file “some”, tesseract “somé”
+p0096: print?   file “his”, tesseract “zs”
+p0097: print?   file “Yonder”, tesseract ““Vonder”
+p0101: print?   file “æsthetic”, tesseract “zesthetic”
+p0107: print?   file “façades”, tesseract “fagades,”
+p0125: print?   file “National”, tesseract “WVational”
+p0133: misread? file “rôt”, tesseract “rot”
+p0142: print?   file “meagre”, tesseract “ineagre”
+p0159: print?   file “From”, tesseract “rom”
+p0161: print?   file “Nymphs”, tesseract “Nymplis,”
+p0161: print?   file “Travels”, tesseract “Zravels”
+p0162: print?   file “What”, tesseract “Wuat”
+p0162: print?   file “emperor”, tesseract “peror,”
+p0176: print?   file “æsthetic”, tesseract “zsthetic”
+p0181: print?   file “broad”, tesseract “—pbroad,”
+p0185: print?   file “noticed”, tesseract “ticed”
+p0188: print?   file “genius”, tesseract “genéus”
+p0201: print?   file “archæologist”, tesseract “archzologist”
+p0201: print?   file “archæological”, tesseract “archzological”
+p0211: print?   file “profuse”, tesseract “profusé”
+p0215: print?   file “There”, tesseract “dhere”
+p0215: print?   file “Mediæval”, tesseract “Medizeval”
+p0223: print?   file “mediæval”, tesseract “medizeval”
+p0234: print?   file “almonds”, tesseract “monds”
+p0236: print?   file “response”, tesseract “sponse”
+p0242: print?   file “señoritas”, tesseract “seforctas”
+p0244: print?   file “impedimenta”, tesseract “zmpedimenta”
+p0248: print?   file “must”, tesseract “mzst”
+p0250: print?   file “twenty”, tesseract “twen-”
+p0251: print?   file “manœuvring”, tesseract “manceuvring.”
+p0252: print?   file “imitations”, tesseract “itations”
+p0257: print?   file “mediæval”, tesseract “medizeval”
+p0257: print?   file “exotic”, tesseract “exoféc,”
+p0258: print?   file “lame”, tesseract “Jame”
+p0263: print?   file “Conquest”, tesseract “@onguest”
+p0263: print?   file “Traveling”, tesseract ““Vraveling”
+p0268: print?   file “terra”, tesseract “¢erra”
+p0269: print?   file “Islands”, tesseract “Isiands”

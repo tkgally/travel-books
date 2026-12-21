@@ -1,0 +1,79 @@
+{
+ "p0017": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 1]]",
+   "replace": "[[page ?]]",
+   "draft": "[[page 1]]",
+   "verified": "[[page ?]]",
+   "context": "[[page 1]] ⏎  ⏎ # Greek Vignettes. ⏎  ⏎ # I. ⏎  ⏎ <sc>We</sc> left Milan at 1.10 <"
+  }
+ ],
+ "p0044": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Arces Phæacum</i>",
+   "replace": "<i>Arces Phœacum</i>",
+   "draft": "<i>Arces Phæacum</i>",
+   "verified": "<i>Arces Phœacum</i>",
+   "context": "ecca on one side and the Middle Ages on the other. Then the <i>Arces Phæacum</i> of Vergil, the split and splendid peaks on which rise the t"
+  }
+ ],
+ "p0095": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "ἁμαξὴ",
+   "replace": "ἁμαξῇ",
+   "draft": "ἁμαξὴ",
+   "verified": "ἁμαξῇ",
+   "context": "onveying me, like the precious Argosy he had captured, to a ἁμαξὴ that stood waiting for us on shore. One felt as poor Isaac "
+  }
+ ],
+ "p0134": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Côtés de Parnès which",
+   "replace": "Cotés de Parnès which",
+   "draft": "Côtés de Parnè",
+   "verified": "Cotés de Parnè",
+   "context": "nts of the dingy confectionery shops. A quart bottle of red Côtés de Parnès which seems to be the wine preferred at our table d’hôte, costs o"
+  }
+ ],
+ "p0182": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Ἔξω τίτλοι",
+   "replace": "Ἕξω τίτλοι",
+   "draft": "Ἔξω τίτλοι",
+   "verified": "Ἕξω τίτλοι",
+   "context": ", παιδιά, ⏎ γεμάτα γυαλιά· ⏎ μὲ τσίτσα χρυσή, ⏎ ῥετσινάτο κρασί· ⏎  ⏎ Ἔξω τίτλοι, σοφία καὶ φήμη ⏎ φεῦ! μωρὸς ὁ αὐτὰ ἐκζητῶν. ⏎ Εἶν’ τὸ πίνειν, "
+  }
+ ],
+ "p0207": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "the Ὧρα (the Hour)",
+   "replace": "the Ὡρα (the Hour)",
+   "draft": "the Ὧρα (the Hour",
+   "verified": "the Ὡρα (the Hour",
+   "context": "any one takes up a newspaper casually—the Στοά (the Porch), the Ὧρα (the Hour), or the Ἐφημερίς (the Daily News), for example—and compares"
+  }
+ ],
+ "p0221": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Κῆπος",
+   "replace": "Κῆποϛ",
+   "draft": "Κῆπος",
+   "verified": "Κῆποϛ",
+   "context": "ghing at the jokes of a funny little comedy in Greek at the Κῆπος τῶν ’Αντρόντων Νυμφῶν (Garden of the Nymphs). ⏎ "
+  }
+ ]
+}

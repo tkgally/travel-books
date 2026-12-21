@@ -14,10 +14,22 @@ Greek script throughout (accents, breathings): verse p0059, p0182 (12 lines), p0
 Draft: leaves 9–274.
 
 ## Decisions
+- Title page typed line by line (two epigraphs: verse from Aristophanes in Jebb’s version, and the Shakspere quotation in small type as a blockquote); the publisher’s device cropped as an ornament (p0009-1). The book’s title above Chapter I is a `front` division (left out).
+- Chapters are headed by their numerals only: each gets the printed contents’ title as `toc_title` (said in `notes_on_text`); the printed contents is left out of the reading editions.
+- Greek script as printed (an Opus subagent read all ~410 Greek words on full-resolution crops: 21 edits; breathings before capitals made precomposed letters; 7 printer’s errors marked: Θεόυ, Ζενοδοχεῖα, πανωτά, Μυσεῖον, ῥεεσινάτο, τόθος, ξυλc-). Left as printed (not certain): ξαχαρησπλαστεῖον, καμπτηε, Σίδηρο δρόμος, τέρψω, κολπους, πατρις, νυμφᾶν (p0147), ὡς (p0182), Κλαίυ (p0255).
+- Greek words have no italic in this face: 8 typed in `<i>` by the drafts made plain (2 found by the re-transcription check).
+- Printer’s errors marked in the English: ananswered (p. 37), Theophastus (p. 43), Grece (p. 68), colums (p. 85), a missing closing quote after “Femmes Savantes” (p. 117), polygot (p. 232). The closing ” on p. 39 with no opening (a Schliemann quotation left unclosed) left as printed.
+- Two indented lines of the Greek verse (pp. 166, 230) are flush: the verse markup has no indent (said in `notes_on_text`).
+- `keep_hyphens` p0050 (down-drifting), p0176 (old-fashioned). Book picture: the front cover (title readable).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-21 | Opus | 266 | 19.40 | leaves 9–274; none refused; one 〓 (p0195, Greek) |
+| corrections | 2026-12-21 | Sonnet | 266 | 9.58 | 25 changes; 7 spots |
+| judge | 2026-12-21 | Opus | 7 | 0.33 | draft 4, verifier 2, neither 1 (Greek accents; settled by the Greek proofreading) |
+| spot-read (English), Greek proofreading, summary, rendered look | 2026-12-21 | Opus, Sonnet subagents | — | — | English: ~20 edits, 6 corr; Greek: 21 edits, 7 corr |
+| re-transcription check | 2026-12-21 | Opus | 21 | 2.33 | 4,806 words; 3 differences, 2 errors (Greek in italics), fixed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

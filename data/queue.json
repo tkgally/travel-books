@@ -4940,11 +4940,13 @@
    "place": "New York",
    "publisher": "Charles Scribner's Sons",
    "images": 180,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-19",
    "eligibility": "Re-vetted 2026-12-19 (Opus subagent) from rejected ('a reserve: slight (148 pp.)', 2026-11-26; the length rule is 100–550 pages since 2026-12-14). pg_catalog.csv (whole): Dorr's Poems and Afterglow only; nothing on Bermuda by her. Online Books Page: HathiTrust page images only (1884, 1885, 1892, 1893). A Celebration of Women Writers: Dorr listed with no works. Wikisource: only a review in Popular Science Monthly. Quoted sentence (p. 69, 'Civil service means something in Bermuda'): nothing. Reprints: Forgotten Books 'Classic Reprint', Leopold Classic Library (print on demand); Open Library lists only Scribner's 1884, 1892, 1893; no real edition after 1950 found. Not checked: Faded Page, WorldCat, DP in progress. Re-checked 2026-12-21 (session): a web search of the title finds only catalogue records and print-on-demand reprints.",
    "note": "Library of Congress scan, 500 ppi, jp2; folios 2–148 continuous in scandata (p. 1 unnumbered, n14); sampled n80 = p. 69, clean. A coloured folding map 'The Bermudas' photographed open at n164 (n165 is its folded back); a Princess Hotel advertisement leaf after the text (leave out). Other scans: bermudaidylofsum00dorr_0 (Boston College, 650 ppi), bermudaidylofsum00dorr (Pittsburgh). An American poet's spring of 1883 in Bermuda with a companion: the crossing, Hamilton, St. George's, boating, caves, lighthouse, people met; some verse of her own at the end. Grew from her Atlantic Monthly article 'Bermudian Days' (said on the half-title).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   }
  ],
  "rejected": [
