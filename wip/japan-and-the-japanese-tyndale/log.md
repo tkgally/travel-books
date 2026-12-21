@@ -4,7 +4,7 @@ IA: japanjapanese00tyndiala (University of California; 414 images, 400 ppi, colo
 Eligibility: vetted 2026-12-19 (queue row); re-checked 2026-12-21 by a web search: print-on-demand copies only (Kessinger 2007).
 
 ## Status
-Stage reached: (a) scan checked, Drive cache complete (21 parts), draft running (2026-12-21). Next: normalize; Sonnet corrections; review; judge; plates.
+Stage reached: (b) pages made from the judge, book.json, plates cropped; spot-read and summary by subagents and the re-transcription check running (2026-12-21). Next: settle the spot-read, check compare/decide/todo, preflight, rendered look, publish.
 
 ## Page map
 Scan check (Opus subagent, 2026-12-21): all 11 sheets, ~25 leaves at full size, every text_widths leaf (plates, half-title, short pages, pastedowns): PASS. All 32 plates present, each with its caption printed on the plate (most sideways); only the frontispiece has a tissue guard.
@@ -20,6 +20,10 @@ Draft: leaves 5–8, 11–400. Book picture: the title page p0011.
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
 |---|---|---|---|---|---|
+| draft | 2026-12-21 | Opus | 394 | 26.28 | leaves 5–8, 11–400; none refused; no 〓 |
+| corrections | 2026-12-21 | Sonnet | 394 | 13.10 | 14 changes; 10 spots |
+| judge | 2026-12-21 | Opus | 10 | 0.31 | draft 8, verifier 2 |
+| plate crops (32 + title page) | 2026-12-21 | Opus subagent | — | — | 17 sideways (rotate 270); captions read on the plates |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

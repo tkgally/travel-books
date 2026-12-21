@@ -1,0 +1,11 @@
+judge opus: 10 spots on 7 pages: {'draft': 8, 'verified': 2}; cost $0.31
+p0124 #1 [draft, sure: high] draft 'u amida Butso.”' | verified 'u amida Butsu.”' | judge reads 'u amida Butso.”'
+p0124 #2 [draft, sure: high] draft 'e word “Butso” at' | verified 'e word “Butsu” at' | judge reads 'e word “Butso” at'
+p0148 #1 [verified, sure: medium] draft 'AN excessively' | verified 'A<sc>n</sc> excessively' | judge reads 'A<sc>n</sc> excessively'
+p0160 #1 [verified, sure: medium] draft 'reverential. and with' | verified 'reverential, and with' | judge reads 'reverential, and with'
+p0209 #1 [draft, sure: medium] draft 'I WAS fortunate' | verified 'I <sc>Was</sc> fortunate' | judge reads 'I WAS fortunate'
+p0264 #1 [draft, sure: high] draft 'must of a necessity' | verified 'must of necessity' | judge reads 'must of a necessity'
+p0351 #1 [draft, sure: high] draft ' and steps]]\n[[caption]] Maples' | verified ' and steps]]' | judge reads ' and steps]]\n[[caption]] MAPLES'
+p0400 #1 [draft, sure: medium] draft '<sc>printed by</s' | verified '<sc>Printed by</s' | judge reads '<sc>printed by</s'
+p0400 #2 [draft, sure: medium] draft '<sc>billing and sons, ltd.,</sc>' | verified '<sc>Billing and Sons, Ltd.,</sc>' | judge reads '<sc>billing and sons, ltd.,</sc>'
+p0400 #3 [draft, sure: medium] draft '<sc>guildford</sc' | verified '<sc>Guildford</sc' | judge reads '<sc>guildford</sc'

@@ -1,0 +1,106 @@
+{
+ "p0124": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "formula “Namu amida Butso.”",
+   "replace": "formula “Namu amida Butsu.”",
+   "draft": "u amida Butso.”",
+   "verified": "u amida Butsu.”",
+   "context": "e the little temple, and was repeating a thousand times the formula “Namu amida Butso.” If repeated that often, great blessings are attached to thi"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "the word “Butso” at",
+   "replace": "the word “Butsu” at",
+   "draft": "e word “Butso” at",
+   "verified": "e word “Butsu” at",
+   "context": "s are attached to this prayer. Time is saved by only saying the word “Butso” at intervals, and the <i>u</i> of the first word is eliminated"
+  }
+ ],
+ "p0148": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "AN excessively",
+   "replace": "A<sc>n</sc> excessively",
+   "draft": "AN excessively",
+   "verified": "A<sc>n</sc> excessively",
+   "context": "[[page 108]] ⏎ # Chapter IX ⏎ [[subtitle]] The Lotus ⏎  ⏎ AN excessively hot summer followed on the rains, and, had it not been for "
+  }
+ ],
+ "p0160": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "reverential. and with",
+   "replace": "reverential, and with",
+   "draft": "reverential. and with",
+   "verified": "reverential, and with",
+   "context": "ance; they bid us good-bye now with bows more familiar than reverential. and with that low laugh which is as natural to them as breathing the"
+  }
+ ],
+ "p0209": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "I WAS fortunate",
+   "replace": "I <sc>Was</sc> fortunate",
+   "draft": "I WAS fortunate",
+   "verified": "I <sc>Was</sc> fortunate",
+   "context": "[[page 157]] ⏎  ⏎ # Chapter XII ⏎  ⏎ [[subtitle]] Journey to Kōfu ⏎  ⏎ I WAS fortunate enough to make the acquaintance of a German officer and his"
+  }
+ ],
+ "p0264": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "must of a necessity",
+   "replace": "must of necessity",
+   "draft": "must of a necessity",
+   "verified": "must of necessity",
+   "context": "s not exist, and where most people fight shy of pork, there must of a necessity be a sameness in the Western menu, and a native meal now an"
+  }
+ ],
+ "p0351": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[image: Plate printed sideways: a painting of maple trees with overhanging branches beside a path and steps]]\n[[caption]] Maples",
+   "replace": "[[image: Plate printed sideways: a painting of maple trees with overhanging branches beside a path and steps]]",
+   "draft": " and steps]]\n[[caption]] Maples",
+   "verified": " and steps]]",
+   "context": "[[page ?]] ⏎ [[image: Plate printed sideways: a painting of maple trees with overhanging branches beside a path and steps]] ⏎ [[caption]] Maples ⏎ "
+  }
+ ],
+ "p0400": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>printed by</sc>",
+   "replace": "<sc>Printed by</sc>",
+   "draft": "<sc>printed by</s",
+   "verified": "<sc>Printed by</s",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <sc>printed by</sc> ⏎  ⏎ [[center]] <sc>billing and sons, ltd.,</sc> ⏎  ⏎ [[center]] <s"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<sc>billing and sons, ltd.,</sc>",
+   "replace": "<sc>Billing and Sons, Ltd.,</sc>",
+   "draft": "<sc>billing and sons, ltd.,</sc>",
+   "verified": "<sc>Billing and Sons, Ltd.,</sc>",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <sc>Printed by</sc> ⏎  ⏎ [[center]] <sc>billing and sons, ltd.,</sc> ⏎  ⏎ [[center]] <sc>guildford</sc> ⏎ "
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "<sc>guildford</sc>",
+   "replace": "<sc>Guildford</sc>",
+   "draft": "<sc>guildford</sc",
+   "verified": "<sc>Guildford</sc",
+   "context": "c> ⏎  ⏎ [[center]] <sc>Billing and Sons, Ltd.,</sc> ⏎  ⏎ [[center]] <sc>guildford</sc> ⏎ "
+  }
+ ]
+}

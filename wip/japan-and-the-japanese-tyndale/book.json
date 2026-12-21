@@ -1,0 +1,88 @@
+{
+ "id": "japan-and-the-japanese-tyndale",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Japan & the Japanese",
+ "short_title": "Japan & the Japanese",
+ "authors": [
+  {
+   "name": "Walter Tyndale",
+   "sort": "Tyndale, Walter"
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Macmillan Company",
+ "year": 1910,
+ "edition_statement": "First American edition",
+ "regions": [
+  "Japan"
+ ],
+ "period": "",
+ "collection": "jatsi",
+ "summary": "",
+ "source": {
+  "ia_identifier": "japanjapanese00tyndiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title, the printed contents and list of illustrations, the book’s title printed above Chapter I, the index and the printer’s imprint are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "title": "Japan and the Japanese"
+  },
+  {
+   "at": "p0021",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0395",
+   "kind": "index"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece (the title page shows through)"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "the back of the tissue guard"
+  }
+ ]
+}
