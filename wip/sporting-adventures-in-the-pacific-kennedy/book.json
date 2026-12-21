@@ -1,0 +1,35 @@
+{
+ "id": "sporting-adventures-in-the-pacific-kennedy",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Sporting Adventures in the Pacific, Whilst in Command of the “Reindeer”",
+ "short_title": "Sporting Adventures in the Pacific",
+ "authors": [
+  {
+   "name": "Captain W. R. Kennedy, R.N.",
+   "sort": "Kennedy, W. R."
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston, Searle, & Rivington",
+ "year": 1876,
+ "source": {
+  "ia_identifier": "sportingadventur00kenn",
+  "contributor": "",
+  "extra_leaves": {
+   "p0018a": {
+    "ia_identifier": "sportingadventur00kennrich",
+    "n": 13,
+    "what": "the plate “Crossing the Line”, missing from this copy"
+   }
+  }
+ },
+ "divisions": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
