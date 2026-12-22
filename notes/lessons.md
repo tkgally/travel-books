@@ -228,6 +228,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Faint print (hairlines lost on many rectos, *Seas and Lands*, 2026-12-22): spot-readers mark misprints where a letter is only broken. Have every new `[[corr]]` checked on a full-resolution leaf by a second reader (37 of 37 stood); a full stop before a lower-case word in such a book is usually a comma whose tail did not print.
 
+- Worn stereotype plates (*From Egypt to Japan*, 19th printing, 2026-12-22): a full stop with no trace on the page is text lost in the print, not a printer's error: `[[supplied .]]`, not `[[corr]]` (49 such; a spot-reader first marked them `[[corr]]`, which would have listed them all as misprints). The models silently supply many; a broken letter still recognizable is transcribed as set.
+
 ## Trigger: accented names and foreign words (many diacritics)
 - The judge sided with the verifier's small capitals at seven chapter openings printed as a drop capital and full capitals (*Motoring in the Balkans*, 2026-12-10); preflight `openings` listed them and the spot-read settled them. It also took ž for a printed ź and č for ć (Croatian names): every diacritic group on crops.
 - Grave and acute read as circumflex: in *A Journey to Guatemala* (2026-12-08) the Opus draft typed “â Kempis”, “rêveille”, “Bogotâ” where the 1839 print has à, é, à; the Sonnet pass had them right and the judge sided with the draft all three times; the same day “Khayyâm” for Khayyám in *Adventures beyond the Zambesi*. Every judge spot on an accent is read on a full-size crop (`prep_pages.py --full`), not the 1800 px page.
