@@ -1,0 +1,213 @@
+{
+ "id": "sketches-of-buenos-ayres-chile-and-peru-haigh",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Sketches of Buenos Ayres, Chile, and Peru",
+ "subtitle": "",
+ "short_title": "Sketches of Buenos Ayres, Chile, and Peru",
+ "authors": [
+  {
+   "name": "Samuel Haigh",
+   "sort": "Haigh, Samuel"
+  }
+ ],
+ "place": "London",
+ "publisher": "Effingham Wilson",
+ "year": 1831,
+ "edition_statement": "The author’s enlarged edition, with the voyage to Peru added to his Sketches of 1829",
+ "source": {
+  "ia_identifier": "sketchesofbueno00haig",
+  "contributor": "University of Toronto",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "Argentina",
+  "Chile",
+  "Peru"
+ ],
+ "period": "1817–1827",
+ "summary": "Samuel Haigh, an English merchant’s agent, made three journeys to South America between 1817 and 1827. On the first he landed at Buenos Ayres, rode across the Pampas, and crossed the Andes in snow to Santiago, where he sold a cargo of goods. He was with General San Martin’s staff at the battle of Maypo in April 1818. He returned to Chile round Cape Horn in 1820. On the third journey, begun in December 1824, he crossed the Pampas and the Andes again, lived at Arequipa in Peru until February 1827, and went home by Lima, Panama, and Carthagena, where he met Bolivar. He describes towns, travel by post horses, trade, mining companies, the clergy, and the wars of independence, in which he sided with the patriots. Some remarks about Indians and Black people are contemptuous.",
+ "omitted_from_reading": "The printed contents and the list of errata are in the JSON only.",
+ "notes_on_text": [
+  "The author’s six printed errata are applied, and “Guachos” is corrected to “Gauchos” in three further places by the same rule.",
+  "Quotation marks repeated at the start of every line of verse are left out.",
+  "Page 296 is misnumbered 266 in the print.",
+  "The last part, “Voyage to Peru,” has no chapters in the book. Its sections and their titles are the editor’s.",
+  "Spanish names and words are given as printed, and their spelling and accents vary."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0030",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0053",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0082",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0100",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0123",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0148",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0177",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0202",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0225",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0252",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0275",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0314",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0329",
+   "kind": "chapter",
+   "title": "Voyage to Peru"
+  },
+  {
+   "at": "p0447",
+   "kind": "errata",
+   "title": "Errata"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "toc_entries": [
+  {
+   "at": "p0329",
+   "starts": "Towards",
+   "title": "The Voyage Out, Buenos Ayres, and Dr. Francia of Paraguay"
+  },
+  {
+   "at": "p0338",
+   "starts": "According to my intention",
+   "title": "Across the Pampas to Cordova"
+  },
+  {
+   "at": "p0345",
+   "starts": "The Alemeda, or public walk",
+   "title": "From Cordova to Mendoza"
+  },
+  {
+   "at": "p0354",
+   "starts": "Mendoza had at this time",
+   "title": "Mendoza, the Cordilleras, and Santiago"
+  },
+  {
+   "at": "p0362",
+   "starts": "I took my departure from Valparaiso",
+   "title": "Arica, Quilca, and the Road to Arequipa"
+  },
+  {
+   "at": "p0375",
+   "starts": "The revolutionary war was over",
+   "title": "Bolivar and La Fuente at Arequipa"
+  },
+  {
+   "at": "p0382",
+   "starts": "A gentleman who was agent",
+   "title": "The Mining Companies"
+  },
+  {
+   "at": "p0386",
+   "starts": "I shall now leave these digressions",
+   "title": "Arequipa: The Clergy, the People, and Trade"
+  },
+  {
+   "at": "p0395",
+   "starts": "Bolivar’s birth-day",
+   "title": "Two Executions, and the Mutiny of the Colombian Troops at Lima"
+  },
+  {
+   "at": "p0405",
+   "starts": "The immediate neighbourhood of Arequipa",
+   "title": "The Country round Arequipa, and Earthquakes"
+  },
+  {
+   "at": "p0412",
+   "starts": "About a dozen friends",
+   "title": "Callao and Lima"
+  },
+  {
+   "at": "p0422",
+   "starts": "It was on the 26th May",
+   "title": "Panama and Cruzes"
+  },
+  {
+   "at": "p0430",
+   "starts": "Some of the canoes",
+   "title": "The River and Village of Chagre"
+  },
+  {
+   "at": "p0436",
+   "starts": "It was with a fine",
+   "title": "The Coast of Darien, Carthagena, and Bolivar"
+  }
+ ],
+ "keep_hyphens": [
+  "p0334"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 3754,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "sketches-of-buenos-ayres-chile-and-peru-haigh v1"
+ }
+}
