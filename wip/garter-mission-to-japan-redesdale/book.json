@@ -1,0 +1,22 @@
+{
+ "id": "garter-mission-to-japan-redesdale",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "The Garter Mission to Japan",
+ "subtitle": "",
+ "short_title": "The Garter Mission to Japan",
+ "authors": [{"name": "Lord Redesdale", "sort": "Redesdale, Lord", "born": 1837, "died": 1916}],
+ "place": "London",
+ "publisher": "Macmillan and Co., Limited",
+ "year": 1906,
+ "edition_statement": "First edition",
+ "regions": ["Japan"],
+ "period": "1906",
+ "collection": "jatsi",
+ "summary": "",
+ "source": {"ia_identifier": "gartermissiontoj00redeiala", "contributor": "University of California Libraries", "hidden_leaves": [0, 234, 235, 303, 304, 305, 306, 307]},
+ "omitted_from_reading": "The half-title and the index are in the JSON only.",
+ "notes_on_text": [],
+ "history": [{"version": 1, "date": "2026-12-22", "note": "First publication."}],
+ "divisions": []
+}
