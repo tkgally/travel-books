@@ -1,0 +1,89 @@
+{
+ "id": "womans-trek-hall",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "A Woman’s Trek from the Cape to Cairo",
+ "short_title": "A Woman’s Trek from the Cape to Cairo",
+ "authors": [
+  {
+   "name": "Mary Hall",
+   "sort": "Hall, Mary"
+  }
+ ],
+ "place": "London",
+ "publisher": "Methuen & Co.",
+ "year": 1907,
+ "source": {
+  "ia_identifier": "womanstrekfromc00hall",
+  "contributor": "Smithsonian Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   563
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0024",
+   "kind": "illustrations",
+   "title": "List of Maps"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "title": "A Woman’s Trek"
+  },
+  {
+   "at": "p0509",
+   "kind": "index"
+  },
+  {
+   "at": "p0517",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0519",
+   "kind": "advertisements",
+   "title": "Publisher’s Catalogue"
+  }
+ ],
+ "regions": [],
+ "period": "",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "summary": "",
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "waivers": []
+}
