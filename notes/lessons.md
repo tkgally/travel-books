@@ -120,6 +120,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A catalogue whose first page prints title lines above its `# Contents` heading: a reading division just before it (a folding map after the index) takes those lines in (*A Woman’s Trek* p0519, 2026-12-22: caught by the rendered look). Type the heading first on that page.
 
+- Printed misprints that are not words (“ol”, “wth”, “Yokohoma”: *Highways and Byeways*, 2026-12-22) can pass draft, verifier, spot-read, and check, all of which copy them faithfully without marking: ask the spot-reader to list the words of the book that occur in no other book’s page files and look at each. A candidate for a preflight list.
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.

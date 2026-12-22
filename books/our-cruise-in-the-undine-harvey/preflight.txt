@@ -1,0 +1,106 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0021: …funds, the pro-|curing of provi… (hyphen removed; check)
+            - hyphen join at p0039: … picture repre-|senting the Emp… (hyphen removed; check)
+            - hyphen join at p0164: …ure of his com-|pact. And they … (hyphen removed; check)
+            - hyphen join at p0186: …er au roi, pen-|dant que Mons. … (hyphen removed; check)
+            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0192: page 2 after page 156 (p0190)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (13)] contents: entries of the printed contents with no matching heading
+            - p0009: 'Noms de voyage—A mistake—‘Off she goes’—The baggage—Rouen—We arrive at'
+            - p0009: 'Arrival of the Undine—The Paris boat club—Its constitution and rules—C'
+            - p0010: 'The Yonne—Disappearance of the Professor—Sens—St. Florentin—Canal insp'
+            - p0010: 'Our reception—Dangerous position of the boat—Imagination of the native'
+            - p0010: 'The Canal du Rhône au Rhin—Dôle—A sanguinary bargee—The river Doubs—A '
+            - p0010: 'Locks and weirs—The Captain turns washerwoman—The scenery of the Doubs'
+            - p0011: 'The Vosges Mountains—An attack—The boat is smashed—repairs necessary—T'
+            - p0011: 'Neumburg—The bridge at Alt Breysach—The Cornishman’s drive—Great speed'
+            - p0011: 'Heidelberg—A Schläger-Fecht.'
+            - p0011: 'Gentlemen—The Neckar—The Captain chucks pebbles—The Professor outwitte'
+            - p0011: 'The retreat—Guntersblum and its inhabitants—Mayence—Frankfort—The Brit'
+            - p0012: 'Lorch—An echo—Louis-Philippe at the Lurlei-felsen—Boppard—Kilkenny cat'
+            - p0012: 'Belgium—The Custom House—The rail—More newspapers—Ghent—The Béguinage—'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (19)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0010, p0011, p0013, p0017, p0018…); à (p0045, p0059, p0155, p0167, p0182, p0183…)
+            - attire: attire (p0111); attiré (p0183)
+            - causes: causes (p0193); causés (p0185)
+            - chateau: chateau (p0047); château (p0037, p0143)
+            - details: details (p0175); détails (p0175)
+            - difference: difference (p0100); différence (p0185)
+            - donne: donne (p0182, p0183); donné (p0184)
+            - equipage: equipage (p0059); équipage (p0167)
+            - hotel: hotel (p0021, p0052, p0077, p0078, p0093, p0094…); hôtel (p0052, p0114, p0116, p0157, p0187)
+            - la: la (p0167, p0175, p0182, p0183, p0184, p0185…); là (p0059, p0167, p0182)
+            - mere: mere (p0025, p0047, p0149); mère (p0183)
+            - ou: ou (p0185); où (p0184)
+            - passe: passe (p0184); passé (p0182)
+            - place: place (p0024, p0025, p0027, p0068, p0070, p0076…); placé (p0182, p0183, p0184)
+            - precaution: precaution (p0102); précaution (p0183, p0184)
+            - schlager: schlager (p0116); schläger (p0011, p0116, p0124, p0126)
+            - tres: tres (p0185); très (p0057, p0183, p0184, p0185)
+            - voila: voila (p0184); voilà (p0057, p0059, p0181)
+            - ω: ω (p0134); ὦ (p0134)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (15)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0013: “doubs” — “doubts” is common (195; a letter dropped or transposed?)
+            - p0033: “spirts” — “spirits” is common (1336; a letter dropped or transposed?)
+            - p0051: “polis” — “polish” is common (130; a letter dropped or transposed?)
+            - p0061: “continet” — “continent” is common (613; a letter dropped or transposed?)
+            - p0076: “canot” — “cannot” is common (5300; a letter dropped or transposed?)
+            - p0154: “huters” — “hunters” is common (382; a letter dropped or transposed?)
+            - p0183: “tendre” — “tender” is common (758; a letter dropped or transposed?)
+            - p0183: “unies” — “unites” is common (57; a letter dropped or transposed?)
+            - p0184: “reste” — “rested” is common (621; a letter dropped or transposed?)
+            - p0184: “couvert” — “convert” is common (265)
+            - p0184: “toile” — “toilet” is common (173; a letter dropped or transposed?)
+            - p0184: “coton” — “cotton” is common (1792; a letter dropped or transposed?)
+            - p0185: “nager” — “anger” is common (235; a letter dropped or transposed?)
+            - p0185: “ponts” — “points” is common (1700; a letter dropped or transposed?)
+            - p0185: “travers” — “traverse” is common (228; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ew pair-oared boat, the Undine, to Paris by steamer and rail. The Captain, w…
+            - book.json summary: …wed up the Seine and the Yonne, crossed eastern France by canal and the river Doubs, and…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0190: 'tailpiece vignette of an hourglass, a candlestick, a clay pipe and flo'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (1)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0166: “steamboat” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: our-cruise-in-the-undine-harvey v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, folios 1, contents 13, accents 19, rare-forms 15, serial-commas 2, image-titles 1, closed-compounds 1 — tools@94c4f79e2 2026-12-22
