@@ -5225,11 +5225,13 @@
    "place": "London",
    "publisher": "Macmillan and Co., Limited",
    "images": 304,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "JATSI 201. Vetted 2026-12-22 (Opus subagent). Rules 1, 2 and 4 met; rule 3 not settled. Rule 2: pg_catalog.csv (whole) has other books by Redesdale but not this one; The Online Books Page: none; Wikisource’s author page has only a link to the scan (its search refused the script); a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the whole book reprinted only by print on demand (Adamant 2001, Creative Media, Forgotten Books). But Cortazzi’s Mitford’s Japan (Athlone 1985; Japan Library/Routledge 2002–03) has a chapter ‘The Garter Mission, 1906’; how much of this book it reprints was not found, so do not say on the site that there is no modern edition. Rule 4: a dated journal of February–March 1906, kept for his wife, by a member of Prince Arthur of Connaught’s mission who had been in Japan in the 1860s. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of California (Los Angeles) scan, 400 ppi, colour, clear on the two pages looked at (pp. 45, 215); folios 1–280 continuous in the scandata, two leaves after p. 217 marked Delete (not looked at). No chapters: the text is divided by dated entries (run-in italic headings), so it needs titled sections. No list of illustrations and no plates seen in the OCR text. Appendix (from p. 269) on dakyu, Japanese polo, whose text refers to a diagram: look for it. Index. Macrons as printed (Kyōtō, Nikkō) and seventeenth-century spelling in a quoted letter (p. 45). Other scans: cu31924023492659 (Cornell), gartermissionto00redegoog and gartermissionto01redegoog (Google)."
+   "note": "University of California (Los Angeles) scan, 400 ppi, colour, clear on the two pages looked at (pp. 45, 215); folios 1–280 continuous in the scandata, two leaves after p. 217 marked Delete (not looked at). No chapters: the text is divided by dated entries (run-in italic headings), so it needs titled sections. No list of illustrations and no plates seen in the OCR text. Appendix (from p. 269) on dakyu, Japanese polo, whose text refers to a diagram: look for it. Index. Macrons as printed (Kyōtō, Nikkō) and seventeenth-century spelling in a quoted letter (p. 45). Other scans: cu31924023492659 (Cornell), gartermissionto00redegoog and gartermissionto01redegoog (Google).",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 367,
@@ -5241,10 +5243,13 @@
    "place": "London",
    "publisher": "Wm. H. Allen and Co.",
    "images": 390,
-   "status": "queued",
+   "status": "published",
+   "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Creative Media 2023; Alpha Editions 2021, described by the seller as a facsimile). Rule 4: first-hand: shooting trips from Corfu, where the author was an aide-de-camp, and a journey by Janina, Meteora, and Thessalonica to Constantinople and up the Danube to Pest. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Pittsburgh scan, 500 ppi, colour, clear on the page looked at (p. 130); some foxing. Folios 2–359 continuous in the scandata. Folding map (leaf 7), present but not checked at full size; one plate, ‘Vale of Tempe’, to face p. 163 (leaves 183–184). Corrigenda and directions to the binder at the end. The appendix, from about p. 343, includes a letter by another officer (signed A.A.T.C.) on the island of Paxo. Running heads change from page to page; long summaries at chapter heads. Much of the route is in what is now Greece. Plain, good-humoured narrative with some pages of opinion on Turkish rule (pp. 139–144). Another scan: 10469621bsb (Bavarian State Library)."
+   "note": "University of Pittsburgh scan, 500 ppi, colour, clear on the page looked at (p. 130); some foxing. Folios 2–359 continuous in the scandata. Folding map (leaf 7), present but not checked at full size; one plate, ‘Vale of Tempe’, to face p. 163 (leaves 183–184). Corrigenda and directions to the binder at the end. The appendix, from about p. 343, includes a letter by another officer (signed A.A.T.C.) on the island of Paxo. Running heads change from page to page; long summaries at chapter heads. Much of the route is in what is now Greece. Plain, good-humoured narrative with some pages of opinion on Turkish rule (pp. 139–144). Another scan: 10469621bsb (Bavarian State Library).",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 368,
@@ -5260,6 +5265,38 @@
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library lists only the edition of 1879, and a web search showed no later one. Rule 4: first-hand: a walk in the winter of 1876–77 with a gun and a dog, from San Sebastian by Pamplona, Tudela, Zaragoza, and Lerida to Barcelona. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan of the second edition (1879, the same year as the first), 500 ppi, clear on the page looked at (p. 254). Folios 1–395 continuous in the scandata. Six plates in the printed list, and six plate leaves (6, 123, 195, 233, 303, 361; two looked at). The library’s perforated stamp ‘Univ. of California’ goes through the pictures: look for a cleaner copy of the plates (onfootinspainaw00campgoog, Oxford; Euskal Memoria Digitala has another). Many Spanish words in italics. Talkative and full of inns and people met; some remarks on women and foreigners are of their time. About 110,000 words."
+  },
+  {
+   "order": 369,
+   "from": "jatsi",
+   "jatsi": 95,
+   "ia": "japaneseinterior00bacorich",
+   "slug": "a-japanese-interior-bacon",
+   "title": "A Japanese Interior",
+   "author": "Alice Mabel Bacon",
+   "year": 1893,
+   "place": "Boston and New York",
+   "publisher": "Houghton, Mifflin and Company",
+   "images": 306,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 95. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met, rule 3 not: lower priority. Rule 2: pg_catalog.csv (whole) and The Online Books Page: no text (the latter lists HathiTrust page images); Wikisource has an index page for this edition with none of its 306 pages transcribed (look again before starting); a web search of the chapter headings: only scans (IA, Oregon Digital’s e-Asia; the format of the latter could not be seen). Rule 3: Open Library lists a Ganesha edition of 2003 (Japan in English); the rest are Adamant and other print on demand. Rule 4: first-hand: letters home from a teacher at the Peeresses’ School in Tokyo, 1888–89. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, clear on the page looked at (p. 123). Text complete by the OCR text, pp. 1–267 at a constant offset (leaf = page + 27), front matter before it; the item has no separate scandata file (scandata.zip only). No plates noticed in the OCR text. Macrons in Japanese words (Tōkyō), which the OCR drops: read them on the scan. Dated letters in chapters with a summary at the head of each. Other copies: japaneseinterior00baco (Brigham Young), japaneseinterior00bacoiala (both 1893). Easy to read: servants, horses, the school, the promulgation of the constitution, a seaside stay in Japanese dress. About 55,000 words."
+  },
+  {
+   "order": 370,
+   "ia": "mywinterincuba01jayw",
+   "slug": "my-winter-in-cuba-jay",
+   "title": "My Winter in Cuba",
+   "author": "W. M. L. Jay [Julia Louisa Matilda Woodruff]",
+   "year": 1871,
+   "place": "New York; Hartford",
+   "publisher": "E. P. Dutton & Co.; Church Press",
+   "images": 310,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only a mention on the author’s page; a web search of the title and of a phrase from the book: no text. Rule 3: Open Library and a web search show only print on demand (Creative Media 2023, and an unnamed replica). Rule 4: first-hand: an invalid’s winter in Havana, Matanzas, and on a sugar plantation, as a guest of Cuban families; the preface says that the names of her hosts are fictitious and the narrative otherwise ‘strictly true’. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 500 ppi, toned paper but clear on the page looked at (p. 137). Folios 10–296 continuous in the scandata (leaf = page + 4), then publisher’s advertisements. No list of illustrations. A second scan: mywinterincuba00jayw. Many Spanish words, some in italics, with accents. Lively and full of talk, with long descriptions of scenery: the voyage, markets, processions, caves, daily life in a Cuban house, a fire in the cane. Slavery is seen at close hand, and some of the language about Black people is offensive now. About 80,000 words."
   }
  ],
  "rejected": [

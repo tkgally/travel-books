@@ -122,6 +122,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Printed misprints that are not words (“ol”, “wth”, “Yokohoma”: *Highways and Byeways*, 2026-12-22) can pass draft, verifier, spot-read, and check, all of which copy them faithfully without marking; tell the rendered-look reader and the summary writer to report oddities, and add a recurring form to preflight `MISPRINTS` with a test. A list of words found in no other book would have missed all three (each stands unmarked somewhere else): measured, not built.
 
+- A chapter that prints an epigraph verse between its heading and its summary (*Excursions in Albania* ch. VIII, 2026-12-22): the summary drops out of the contents entry; give the division a `toc_title` (caught by the rendered look).
+- Preflight `missing-stop` also lists stops already marked `[[supplied .]]`: check the page file before the scan (*From Egypt to Japan*, 2026-12-22).
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.

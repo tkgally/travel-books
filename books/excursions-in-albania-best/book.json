@@ -1,0 +1,116 @@
+{
+ "id": "excursions-in-albania-best",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Excursions in Albania",
+ "subtitle": "",
+ "short_title": "Excursions in Albania",
+ "authors": [
+  {
+   "name": "J. J. Best",
+   "sort": "Best, J. J."
+  }
+ ],
+ "place": "London",
+ "publisher": "Wm. H. Allen and Co.",
+ "year": 1842,
+ "edition_statement": "First edition",
+ "regions": [
+  "Albania",
+  "Greece",
+  "Turkey",
+  "Bulgaria",
+  "Romania",
+  "Serbia",
+  "Hungary"
+ ],
+ "period": "1838–39",
+ "summary": "Captain J. J. Best spent nearly six years at Corfu on the staff of Lieutenant-General Sir Howard Douglas, as his aide-de-camp. In November 1838 he made a tour from the coast of Albania to Janina, once the capital of Ali Pasha. In May 1839 he set out again with Captain Spence, on horseback by Janina, the monasteries of Meteora, Larissa, and the Vale of Tempe to Salonica, then by sea to Constantinople, up the Danube, and overland to Pest. He describes shooting wild boar, deer, and woodcock, Turkish officials and prisons, and the slave market at Constantinople, and gives his opinions of the peoples he met. Tables of distances and a letter from another officer are at the end.",
+ "source": {
+  "ia_identifier": "excursionsinalba00best",
+  "contributor": "University of Pittsburgh Library System",
+  "hidden_leaves": [
+   0,
+   387,
+   388,
+   389,
+   390,
+   391
+  ]
+ },
+ "omitted_from_reading": "The printed contents, corrigenda, and directions to the binder are in the JSON only.",
+ "notes_on_text": [
+  "The two corrections in the printed list of corrigenda (pages 29 and 74) have been made in the text.",
+  "Much of what the author calls Albania, including Janina, Arta, and Prevesa, is now in Greece; Salonica is Thessaloniki, and Constantinople is Istanbul.",
+  "A footnote on page 113 has a footnote of its own; the two are given here as one note."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0185",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Tempe—Anecdotes of Surrigee—Ambelakia—Plurality of Wives—Turk’s Idea of Education—Platamona—Turk Selling Wine—Inconvenience of Superfluous Articles of Dress"
+  },
+  {
+   "at": "p0365",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0382",
+   "kind": "errata",
+   "title": "Corrigenda"
+  },
+  {
+   "at": "p0382",
+   "n": 2,
+   "kind": "back",
+   "title": "Directions to Binder"
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "keep_hyphens": [
+  "p0076"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 4283,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "excursions-in-albania-best v1"
+ }
+}
