@@ -439,6 +439,7 @@
 | Sporting Adventures in the Pacific (Kennedy) v1 | 2026-12-22 | 374 (359 drafted; one plate from another copy) | Opus draft, Sonnet corrections, Opus judge; scan check, crops, spot-read, catalogue proofreading, and rendered look by Opus subagents | 2 | 0 / 2 / 0 | 0 | 38.1 | 0 | PASS, 3 waived | 1 / 20 / 4,011 (an asterism, fixed) | |
 | China, Australia and the Pacific Islands (D’Ewes) v1 | 2026-12-22 | 342 drafted (362 images) | Opus draft → Sonnet corrections (4 spots) → Opus judge; scan check, pictures, spot-read, and rendered look by Opus subagents | 4 | 2 / 2 / 0 | 0 | 36.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 3,811 (1 difference) | |
 | Seas and Lands (Arnold, JATSI) v1 | 2026-12-22 | 577 drafted (638 images) | Opus draft → Sonnet corrections (5 spots) → Opus judge; scan check, 70 crops, two spot-reads, check of the marks, rendered look by Opus subagents | 5 | 2 / 3 / 0 | 0 | 61.2 | 0 | PASS, 0 waived | re-transcription 1 / 21 / 5,316 (an accent, fixed) | faint print; 39 misprints marked |
+| The Cruise of the R.Y.S. Eva (Kavanagh) v1 | 2026-12-22 | 240 drafted (274 images) | Opus draft → Sonnet corrections (9 spots) → Opus judge; scan check, 17 plates, spot-read with metadata, rendered look by Opus subagents | 9 | 2 / 7 / 0 | 0 | 26.2 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,018 (1 difference) | three captions from another copy |
 
 ## Calibrations
 
