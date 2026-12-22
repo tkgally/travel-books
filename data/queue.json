@@ -5284,11 +5284,13 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company",
    "images": 306,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "JATSI 95. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met, rule 3 not: lower priority. Rule 2: pg_catalog.csv (whole) and The Online Books Page: no text (the latter lists HathiTrust page images); Wikisource has an index page for this edition with none of its 306 pages transcribed (look again before starting); a web search of the chapter headings: only scans (IA, Oregon Digital’s e-Asia; the format of the latter could not be seen). Rule 3: Open Library lists a Ganesha edition of 2003 (Japan in English); the rest are Adamant and other print on demand. Rule 4: first-hand: letters home from a teacher at the Peeresses’ School in Tokyo, 1888–89. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders. Re-checked 2026-12-22 by web search: no new edition or text found. (Oregon Digital e-Asia has a PDF; format not seen; a JATSI book, so no bar.)",
    "note": "University of California scan, 500 ppi, clear on the page looked at (p. 123). Text complete by the OCR text, pp. 1–267 at a constant offset (leaf = page + 27), front matter before it; the item has no separate scandata file (scandata.zip only). No plates noticed in the OCR text. Macrons in Japanese words (Tōkyō), which the OCR drops: read them on the scan. Dated letters in chapters with a summary at the head of each. Other copies: japaneseinterior00baco (Brigham Young), japaneseinterior00bacoiala (both 1893). Easy to read: servants, horses, the school, the promulgation of the constitution, a seaside stay in Japanese dress. About 55,000 words.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 370,
