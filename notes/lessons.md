@@ -175,6 +175,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A plan's key printed on a leaf bound inside a paragraph (*Meeting the Sun*, 2026-11-30: two plans) splits that paragraph and the next page join: move the key's text into the page file after the end of the interrupted paragraph (`leaf_order` only moves the fault to the next join). Caught by the rendered look.
 - Leaves scanned all black (blank pages masked by the scanner, Digital Library of India): the Opus draft writes a note to the reader instead of `[[blank]]`; review.py lists them as length outliers; set them `[[blank]]` after the scan check confirms they fall where blanks belong (*A Residence at Nagasaki*, 2026-11-23); by script where the leaf's mean brightness is 0 (*Meeting the Sun*, 67 leaves, 2026-11-30).
 
+- Tinted or lithographed plates carry the publisher’s and printer’s lines in small type under the picture: the drafts type them as `[[caption]]` lines beside the title, in varying order (*The Cruise of the R.Y.S. Eva*, 2026-12-22): leave them out and write each plate page as one picture and one caption, and say so in `notes_on_text`.
+- Plate blanks left out of the model runs need a page file (`[[page ?]]`, `[[blank]]`), or preflight `leaves` fails.
+
 ## Trigger: eighteenth-century printing
 
 - Quotations with “ repeated at every line start: models keep the repeats, which then stand mid-sentence once lines
@@ -222,6 +225,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A worn or broken letter (an *n* whose stroke has gone, so it looks like *r*) is read by judges as the letter it looks like (*Asia Minor* p0119 "rame"). Look for the same break elsewhere on the page before calling it a misprint; a broken letter is transcribed as the letter set, not marked `[[corr]]`.
 
 - An opening quotation mark left out in print (a reply set as “guns, They’re dreaming, Sir,”): preflight `quote-balance` lists it; look on the scan and mark `[[corr They’re|“They’re]]` (*Letters from China & Japan*, 2 places).
+
+- Faint print (hairlines lost on many rectos, *Seas and Lands*, 2026-12-22): spot-readers mark misprints where a letter is only broken. Have every new `[[corr]]` checked on a full-resolution leaf by a second reader (37 of 37 stood); a full stop before a lower-case word in such a book is usually a comma whose tail did not print.
 
 ## Trigger: accented names and foreign words (many diacritics)
 - The judge sided with the verifier's small capitals at seven chapter openings printed as a drop capital and full capitals (*Motoring in the Balkans*, 2026-12-10); preflight `openings` listed them and the spot-read settled them. It also took ž for a printed ź and č for ć (Croatian names): every diacritic group on crops.
