@@ -5190,11 +5190,13 @@
    "place": "London",
    "publisher": "Rivingtons",
    "images": 270,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole): none; The Online Books Page: HathiTrust page images only; Wikisource: only citations of the title in reference works; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only facsimiles (Creative Media 2022; one with ISBN 9781104081614, publisher not named in the listing); no edition by a regular publisher after 1950 found. Rule 4: first-hand: a hunting journey from Kashmir over the Karakoram to Yarkand, Aksu, the Tian Shan, and Kuldja. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, clean; 207 pp., the leaf and folio numbers show no gap. Frontispiece and 24 other pictures on plates, often two to a plate. The map listed ‘at end’ was not seen after p. 207 in this scan or in Boston Public Library’s (chineseturkestan00chur, 500 ppi): look in Cornell’s (cu31924023499068, 300 ppi) or leave it out and say so. Short tables of marches at chapter heads. Dry humour about guides and officials; much shooting, and the period’s contempt for Chinese and local people in places. The first chapter is a list of outfit and the last is notes on game.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 365,

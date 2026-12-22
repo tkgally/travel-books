@@ -1,0 +1,96 @@
+{
+ "id": "chinese-turkestan-church",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Chinese Turkestan with Caravan and Rifle",
+ "short_title": "Chinese Turkestan with Caravan and Rifle",
+ "authors": [
+  {
+   "name": "Percy W. Church",
+   "sort": "Church, Percy W."
+  }
+ ],
+ "place": "London",
+ "publisher": "Rivingtons",
+ "year": 1901,
+ "source": {
+  "ia_identifier": "chineseturkestan00churrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "India",
+  "China",
+  "Kazakhstan",
+  "Uzbekistan"
+ ],
+ "period": "1899–1900",
+ "summary": "Percy W. Church, a sportsman who had travelled before in the Yarkand country, the Pamirs, and western Tibet, left Srinagar in June 1899 with his friend J. V. Phelps to shoot wapiti in the Tian Shan. Their pony caravan crossed the Karakoram to Yarkand, Aksu, and the Tekkes valley, where they hunted wapiti, ibex, and roe deer. They wintered at Kuldja, from which Church made a sledge journey to Tashkent and back, and returned by Urumtsi, Kucha, and Khotan, reaching Srinagar in August 1900. The book gives advice on outfit, ponies, servants, and costs, tables of marches, and notes on game, with photographs. Much of it is about shooting animals. Church writes of the Chinese, Tungans, Kirghiz, and Kazaks in demeaning terms, and reports beatings given as punishment, some at the travellers’ request.",
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "contents"
+  },
+  {
+   "at": "p0020",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "title": "Chinese Turkestan with Caravan and Rifle"
+  },
+  {
+   "at": "p0021",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0062",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Yarkand to Maralbashi and Maralbashi to Aksu"
+  }
+ ],
+ "waivers": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0195",
+  "p0211",
+  "p0227"
+ ],
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the book’s title repeated above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The folding map that the list of illustrations places at the end of the book is missing from the scanned copy, and so from this edition.",
+  "Place names and other local words are spelled as printed, including those the book spells in more than one way (Khardong, Kardong; Karashahr, Karashar; Takla Makán, Takkla Makhan).",
+  "The dashes in place of names in the tables of marches are the book’s own.",
+  "The table of values in Chapter I is printed in two columns; here the second column follows the first.",
+  "The engraver’s name and the page references printed under the plates are left out."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5448,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "chinese-turkestan-church v1"
+ }
+}
