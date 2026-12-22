@@ -1,163 +1,75 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[FAIL (21)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0006-1 (a large bare-branched Homra tree with a thick trunk and hanging pod-like fruit)
-            - missing image file for p0007-1 (the title in ornamental Arabic calligraphy)
-            - missing image file for p0323-1 (musical score in three systems for solo and chorus, with the Arabic words of the song in European characters)
-            - missing image file for p0324-1 (two staves of music with Arabic words in roman letters, marked Moderato e tutti)
-            - missing image file for p0325-1 (musical notation, the end of the first verse of the song, with the words printed under the staves)
-            - missing image file for p0325-2 (musical notation, three staves, with the words of the second verse printed under them)
-            - missing image file for p0325-3 (musical notation, two staves, with the words of the third verse printed under them)
-            - missing image file for p0327-1 (two staves of music with the words of the song, marked Maestoso e con expressione, tutti)
-            - missing image file for p0328-1 (six staves of music, with the words of an Arabic song printed beneath the notes)
-            - missing image file for p0329-1 (musical score of a rowing song for solo and chorus, five staves with Arabic words in roman letters)
-            - missing image file for p0331-1 (four staves of music in 3/4 time, marked Andante, for solo and chorus, with the Arabic words of the song printed beneath the notes)
-            - missing image file for p0333-1 (three staves of printed music with the words of the song beneath the notes)
-            - missing image file for p0334-1 (three staves of music with the words of the sailors' song, for solo and chorus)
-            - missing image file for p0335-1 (musical score of a boatmen's rowing song for solo and chorus, five staves in the bass clef, with the words printed beneath the notes)
-            - missing image file for p0336-1 (a line of music in the bass clef, marked Moderato, Solo, with the words of the song printed beneath)
-            - missing image file for p0337-1 (four lines of music in the bass clef, for solo and chorus, with Arabic words in roman letters)
-            - missing image file for p0338-1 (four staves of music with words, the sailors' song for freeing a boat from a sandbank, for solo and chorus)
-            - missing image file for p0340-1 (two staves of music for solo and chorus, with the words of the boatmen's shout beneath the notes)
-            - missing image file for p0341-1 (a line of printed music in 6/8 time, the Nubian air for solo and chorus, with the words set under the notes)
-            - missing image file for p0342-1 (musical score, five staves of melody with the words of the song beneath, marked Maestoso con expressione, tutti)
-            - missing image file for p0343-1 (two staves of printed music with the words of an Arabic song beneath, ending “Da Capo”)
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT text: texts differ from character 0: …SEANILE,THEDESERT,ANDNIGRITIA:… / …[Illustration:thetitleinorname…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[FAIL (21)] links: every link inside the book's web pages and EPUB has a target
-            - web 01.html: missing image 'images/p0007-1.jpg'
-            - web 01.html: missing image 'images/p0006-1.jpg'
-            - web 45.html: missing image 'images/p0323-1.jpg'
-            - web 45.html: missing image 'images/p0324-1.jpg'
-            - web 45.html: missing image 'images/p0325-1.jpg'
-            - web 45.html: missing image 'images/p0325-2.jpg'
-            - web 45.html: missing image 'images/p0325-3.jpg'
-            - web 45.html: missing image 'images/p0327-1.jpg'
-            - web 45.html: missing image 'images/p0328-1.jpg'
-            - web 45.html: missing image 'images/p0329-1.jpg'
-            - web 45.html: missing image 'images/p0331-1.jpg'
-            - web 45.html: missing image 'images/p0333-1.jpg'
-            - web 45.html: missing image 'images/p0334-1.jpg'
-            - web 45.html: missing image 'images/p0335-1.jpg'
-            - web 45.html: missing image 'images/p0336-1.jpg'
-            - web 45.html: missing image 'images/p0337-1.jpg'
-            - web 45.html: missing image 'images/p0338-1.jpg'
-            - web 45.html: missing image 'images/p0340-1.jpg'
-            - web 45.html: missing image 'images/p0341-1.jpg'
-            - web 45.html: missing image 'images/p0342-1.jpg'
-            - web 45.html: missing image 'images/p0343-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[FAIL (21)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/01.xhtml(8,92): Referenced resource "OEBPS/images/p0007-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/01.xhtml(21,128): Referenced resource "OEBPS/images/p0006-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(13,158): Referenced resource "OEBPS/images/p0323-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(22,129): Referenced resource "OEBPS/images/p0324-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(23,232): Referenced resource "OEBPS/images/p0325-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(25,135): Referenced resource "OEBPS/images/p0325-2.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(27,132): Referenced resource "OEBPS/images/p0325-3.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(38,138): Referenced resource "OEBPS/images/p0327-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(39,214): Referenced resource "OEBPS/images/p0328-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(47,148): Referenced resource "OEBPS/images/p0329-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(62,265): Referenced resource "OEBPS/images/p0331-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(70,124): Referenced resource "OEBPS/images/p0333-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(79,128): Referenced resource "OEBPS/images/p0334-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(86,182): Referenced resource "OEBPS/images/p0335-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(94,149): Referenced resource "OEBPS/images/p0336-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(95,228): Referenced resource "OEBPS/images/p0337-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(102,156): Referenced resource "OEBPS/images/p0338-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(110,146): Referenced resource "OEBPS/images/p0340-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(118,157): Referenced resource "OEBPS/images/p0341-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(125,161): Referenced resource "OEBPS/images/p0342-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-j9idgq4g/books/sea-nile-desert-nigritia-churi/sea-nile-desert-nigritia-churi.epub/OEBPS/text/45.xhtml(126,221): Referenced resource "OEBPS/images/p0343-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0020: … Captain P. up-|braiding them f… (hyphen removed; check)
             - hyphen join at p0071: … kabir, and re-|proached him wi… (hyphen removed; check)
-            - hyphen join at p0173: …ptain the half-|effected traged… (hyphen removed; check) — the book hyphenates other “half-” words: keep_hyphens?
-            - hyphen join at p0236: …he had the pre-|eminence. After… (hyphen removed; check) — the book prints “pre-eminence” elsewhere: keep_hyphens?
             - hyphen join at p0248: …tuum in Do</i>-|<i>mino, et ips… (hyphen removed; check)
             - hyphen join at p0259: …After this pre-|scription, whic… (hyphen removed; check)
             - (and 24 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[look (14)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[ look (8)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0032: closing ” with no opening “: 'Having crossed over, we rested a short time to enjoy the bre'
             - p0045: 2 quotations left open: 'In the meantime the sun became more ardent and the heat more'
-            - p0088: closing ” with no opening “: 'I then directed my steps towards one somewhat apart. I asked'
-            - p0096: closing ” with no opening “: 'The road lay amongst thick trees of dom, whose shade protect'
             - p0100: closing ” with no opening “: 'Stretched under the shade of the palms, we enjoyed the fresh'
             - p0106: closing ” with no opening “: 'After resting a little we enquired for the Meder or Governor'
-            - p0144: closing ” with no opening “: 'After this, I went to the saloon very sad, where I found P. '
-            - p0157: closing ” with no opening “: 'He went and came back. I said to him, “Do you know how to ki'
             - p0166: closing ” with no opening “: 'Thank heaven we have arrived at Abucrat, and shall not be ma'
             - p0171: closing ” with no opening “: 'When I inquired how long this Holla had existed, here confus'
             - p0181: closing ” with no opening “: 'On the morning of the fifth we quitted our lodging under the'
-            - p0212: closing ” with no opening “: 'With fever still on me, the morning of the sixteenth broke; '
             - p0221: closing ” with no opening “: 'The captain came and asked me how I was, and departed withou'
-            - p0300: closing ” with no opening “: '“Italian,” said he. I then began—“Buon giorno come stai, don'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
-[ look (7)] contents: entries of the printed contents with no matching heading
+[ look (6)] contents: entries of the printed contents with no matching heading
             - p0014: 'Departure from Abuhamed, 7th of October—Visit on the 8th to the Tomb o'
             - p0014: 'Departure on the 18th to Kartum 105'
             - p0015: 'Convalescence from the 22nd to the 27th, when we left Lobaied 202'
             - p0015: 'Departure from Omcanatir on the 30th—My staying there that Night, and '
             - p0016: 'Departure from Hollat-Elsheik Fadl, on the 3rd of December, for Kartum'
             - p0016: 'Stay at Om-Dorman, and Departure next Day for Barbar 255'
-            - p0016: 'Departure from Wadi Iddom to Corosco 284'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0095: after the notes: '<verse>'
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0335: verse continued from p0334: stanzas before [7] | here [7] (a stanza ending at the page foot needs no [[cont]])
             - p0339: verse continued from p0338: stanzas before [16] | here [4] (a stanza ending at the page foot needs no [[cont]])
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
-[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0009, p0010, p0011, p0012, p0013, p0014…); à (p0280, p0283, p0339)
-            - wadi: wadi (p0016, p0050, p0286, p0297, p0299, p0305…); wàdi (p0300)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (15)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0018: “increas” — “increase” is common (908; a letter dropped or transposed?)
             - p0030: “backsheeh” — “backsheesh” is common (123; a letter dropped or transposed?)
             - p0041: “echos” — “echoes” is common (149; a letter dropped or transposed?)
             - p0106: “balad” — “ballad” is common (42; a letter dropped or transposed?)
-            - p0115: “montain” — “mountain” is common (7333; a letter dropped or transposed?)
-            - p0117: “bullt” — “bullet” is common (231; a letter dropped or transposed?)
-            - p0117: “becanse” — “because” is common (4588)
-            - p0118: “surfaee” — “surface” is common (2687)
-            - p0146: “succeeed” — “succeeded” is common (1523; a letter dropped or transposed?)
-            - p0163: “encampent” — “encampment” is common (362; a letter dropped or transposed?)
-            - p0170: “pieccs” — “pieces” is common (2144)
-            - p0207: “coutry” — “country” is common (19614; a letter dropped or transposed?)
-            - p0269: “othewise” — “otherwise” is common (1614; a letter dropped or transposed?)
-            - p0274: “onger” — “longer” is common (2383; a letter dropped or transposed?)
             - p0308: “gange” — “gauge” is common (139)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json notes_on_text: …re kept so (Kartum and Khartum, Shiek and Sheik, Darfor and Da…
+            - book.json notes_on_text: …m and Khartum, Shiek and Sheik, Darfor and Darfour).…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [ look (2)] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
             - p0342: '### Commentary.' at the page top, also a heading on p0341: a running head?
             - p0346: '### No. 5.' at the page top, also a heading on p0345: a running head?
-[ look (4)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0059: “the the” in …but happily we were near the the station, w…
-            - p0115: “were were” in …ut after an hour’s sail, were were obliged t…
-            - p0219: “was was” in …if the corporeal machine was was rusty. Nig…
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0336: “Illeh Illeh” in …g, they often sing this—“Illeh Illeh, Illeli,…
 [look (13)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
             - p0325: 'musical notation, the end of the first verse of the song, with the wor'
@@ -180,9 +92,7 @@
             - p0290: “courtyard” (the book also has it hyphenated, 5×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0119: “skins The” in …lds and corbage of their skins The largest crocodile…
-            - p0148: “contents He” in …I read and explained its contents He was much plea…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: sea-nile-desert-nigritia-churi v1 — 67 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 14, contents 7, note-tail 1, verse-joins 2, accents 2, rare-forms 15, running-heads 2, doubled-words 4, image-titles 13, closed-compounds 3, missing-stop 2 — tools@7ad37481e 2026-12-22
+preflight FAIL: sea-nile-desert-nigritia-churi v1 — 1 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 8, contents 6, verse-joins 2, accents 1, rare-forms 5, serial-commas 2, running-heads 2, doubled-words 1, image-titles 13, closed-compounds 3 — tools@d192be941 2026-12-22
