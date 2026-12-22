@@ -1,0 +1,87 @@
+{
+ "id": "eight-years-in-japan-holtham",
+ "version": 1,
+ "date": "2026-12-22",
+ "collection": "jatsi",
+ "title": "Eight Years in Japan, 1873–1881",
+ "subtitle": "Work, Travel, and Recreation",
+ "short_title": "Eight Years in Japan",
+ "authors": [
+  {
+   "name": "E. G. Holtham [Edmund Gregory Holtham]",
+   "sort": "Holtham, Edmund Gregory"
+  }
+ ],
+ "place": "London",
+ "publisher": "Kegan Paul, Trench & Co.",
+ "year": 1883,
+ "edition_statement": "First edition (1883)",
+ "source": {
+  "ia_identifier": "eightyearsinjap01holtgoog",
+  "contributor": "Oxford University (scanned by Google)",
+  "extra_leaves": {
+   "p0279a": {
+    "ia_identifier": "eightyearsinjap00holtgoog",
+    "n": 279,
+    "what": "p. 266, from another scan: in the first scan the beginnings of sixteen lines are blank"
+   }
+  }
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface"
+  },
+  {
+   "at": "p0012",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter"
+  }
+ ],
+ "keep_hyphens": [
+  "p0026",
+  "p0036",
+  "p0049",
+  "p0062",
+  "p0111",
+  "p0215",
+  "p0219"
+ ],
+ "regions": [
+  "Japan"
+ ],
+ "period": "1873–1882",
+ "summary": "E. G. Holtham, an English civil engineer, worked for Japan’s Department of Public Works on its new railways. His book runs from his arrival in November 1873 to a journey from Nagasaki to Kobe in March 1882. He surveyed lines near Lake Biwa and toward Nagoya, built part of the line between Osaka and Kyoto, and took charge of rebuilding the line between Tokyo and Yokohama. He also describes holiday journeys to Nikko, along the Nakasendo to Ise, up Mount Fuji, through the north, and to Hakone, as well as the Satsuma Rebellion of 1877, earthquakes, floods, and a fire that destroyed his house. He often writes of Japanese officials and workers in a mocking or condescending way, though he also praises their progress, and he criticizes the management of the railway department.",
+ "omitted_from_reading": "The half-title, printed contents, and publisher’s catalogue are not in the reading editions.",
+ "notes_on_text": [
+  "The three folding maps are left out: they could not be used as scanned.",
+  "The beginnings of sixteen lines on p. 266 are blank in the scan used; that page is read from another scan of the same edition.",
+  "Accents on Japanese names are given as printed, though the book is not consistent in them."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5996,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "eight-years-in-japan-holtham v1"
+ }
+}
