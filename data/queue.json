@@ -5211,11 +5211,13 @@
    "place": "London",
    "publisher": "Effingham Wilson",
    "images": 454,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource (‘Sketches of Buenos Ayres’): none; Darwin Online: nothing by Haigh in its Beagle Library catalogue or a web search; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show only facsimiles of the 1829 edition (Read Books 2010 and an unnamed one); no edition in English by a regular publisher after 1950 found. Spanish translations (1918, 1988) do not count. Rule 4: first-hand: a merchant’s agent sent out in 1817, with later stays. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto (Robarts) scan, 500 ppi; folios run without a gap to p. 433; some show-through and browning. Another Toronto copy: sketchesofbuenos00haiguoft. This is the author’s enlarged edition, with Peru added; the first (1829, Sketches of Buenos Ayres and Chile, sketchesofbuenos00haig, Library of Congress) has a longer, livelier preface that this one replaces. No plates noticed. Errata at the end (leaf 446). The Pampas, the Andes crossed in winter, Santiago, the battle of Maypo, Valparaiso, Arequipa; some chapters are partly political history."
+   "note": "University of Toronto (Robarts) scan, 500 ppi; folios run without a gap to p. 433; some show-through and browning. Another Toronto copy: sketchesofbuenos00haiguoft. This is the author’s enlarged edition, with Peru added; the first (1829, Sketches of Buenos Ayres and Chile, sketchesofbuenos00haig, Library of Congress) has a longer, livelier preface that this one replaces. No plates noticed. Errata at the end (leaf 446). The Pampas, the Andes crossed in winter, Santiago, the battle of Maypo, Valparaiso, Arequipa; some chapters are partly political history.",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 366,
