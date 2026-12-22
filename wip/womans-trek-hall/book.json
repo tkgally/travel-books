@@ -26,6 +26,11 @@
  "frontispiece": "p0008-1",
  "divisions": [
   {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
    "at": "p0011",
    "kind": "titlepage",
    "title": "Title Page"
@@ -66,10 +71,32 @@
    "at": "p0519",
    "kind": "advertisements",
    "title": "Publisher’s Catalogue"
+  },
+  {
+   "at": "p0520",
+   "kind": "advertisements",
+   "title": "A Catalogue of Messrs. Methuen’s Publications"
+  },
+  {
+   "at": "p0550",
+   "kind": "advertisements",
+   "title": "Part II.—Fiction"
   }
  ],
- "regions": [],
- "period": "",
+ "regions": [
+  "South Africa",
+  "Zimbabwe",
+  "Mozambique",
+  "Malawi",
+  "Zambia",
+  "Tanzania",
+  "Burundi",
+  "Kenya",
+  "Uganda",
+  "South Sudan",
+  "Sudan"
+ ],
+ "period": "1904–06",
  "history": [
   {
    "version": 1,
@@ -77,8 +104,21 @@
    "note": "First publication."
   }
  ],
- "summary": "",
- "omitted_from_reading": "",
- "notes_on_text": [],
- "waivers": []
+ "summary": "Mary Hall, an English traveller, spent a year in South Africa from 1904 and returned in 1905 to go on from the Zambezi to Cairo, without a European companion; she says that she was the first woman to make the whole journey. She went by river and lake steamer, in a hammock carried by porters, on foot, by rail, and by rowing boat, through what are now Mozambique, Malawi, Zambia, Tanzania, Burundi, Kenya, Uganda, and the Sudan. The book describes mission stations, German and British government posts, her hired servants and porters, camps, food, and the dress and customs of the people. South Africa takes one chapter, and the last stage, from Khartoum to Cairo, a few lines. She writes of Africans in the demeaning terms common among Europeans of the time, calling them savages and childish, and once uses a racial slur.",
+ "omitted_from_reading": "The half-title, printed contents, lists of illustrations and maps, running title above Chapter I, index, printer’s imprint, and publisher’s catalogue are in the JSON only.",
+ "notes_on_text": [
+  "Place names are spelled as in the book: Udjidji is now Ujiji, Usumbora is Bujumbura, Nimuli is Nimule, Port Florence is Kisumu, and the Soudan is the Sudan. The parts of the book are named after the territories of the time.",
+  "The map “Through ‘The Great Lakes’”, bound at the end of Chapter I, is placed in Chapter II, which it faces. The folding map of Africa at the end of the volume is at the end of the text. Both are too small here for all their names to be read; the scan shows them larger."
+ ],
+ "waivers": [],
+ "keep_hyphens": [
+  "p0382",
+  "p0494"
+ ],
+ "leaf_order": [
+  [
+   "p0051",
+   "p0048"
+  ]
+ ]
 }
