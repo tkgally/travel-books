@@ -475,3 +475,5 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - `prep_pages.py` on 270 leaves: about a minute on 4 cores; 52 MB at the default size (19 Drive parts).
 
 - A Google scan whose page images show the photographs blank can have them in IA's PDF (*Kapurthala*, 2026-12-22: all but two plates): rendering the PDF page keeps the grey picture and the black-and-white layer together.
+
+- A real-word misprint (“auburn air” for hair, *The Great Silver River*, 2026-12-22) passes every stage and list: tell the summary writer and the rendered-look reader to report anything that reads oddly.
