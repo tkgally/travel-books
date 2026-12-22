@@ -125,6 +125,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A chapter that prints an epigraph verse between its heading and its summary (*Excursions in Albania* ch. VIII, 2026-12-22): the summary drops out of the contents entry; give the division a `toc_title` (caught by the rendered look).
 - Preflight `missing-stop` also lists stops already marked `[[supplied .]]`: check the page file before the scan (*From Egypt to Japan*, 2026-12-22).
 
+- A head-title for the whole narrative above “Chapter I” (*Sea Nile*, “Travels.”): a `front` division of its own at that page (`"n": 2` on the chapter), not a centred line after the subtitle (caught by the rendered look).
+- Characters that the markup cannot hold inline (old picture-forms, *In Togo’s Country* p. 94): “[old form]” in the sentence and a picture of the printed lines after the paragraph.
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
