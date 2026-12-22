@@ -1,0 +1,68 @@
+{
+ "id": "kennedy-at-the-cape-kennedy",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Kennedy at the Cape",
+ "subtitle": "A Professional Tour through Cape Colony, the Orange Free State, the Diamond Fields, & Natal",
+ "short_title": "Kennedy at the Cape",
+ "authors": [
+  {
+   "name": "David Kennedy, Junior",
+   "sort": "Kennedy, David, Junior"
+  }
+ ],
+ "place": "Edinburgh and London",
+ "publisher": "Edinburgh Publishing Company; Simpkin, Marshall, & Co.",
+ "year": 1879,
+ "edition_statement": "First edition (1879)",
+ "regions": [
+  "South Africa"
+ ],
+ "period": "1879",
+ "summary": "David Kennedy, Junior, belonged to a family of singers who gave concerts of the songs of Scotland. In 1879, during the Zulu War, he toured South Africa with his father and two sisters. They sailed to Cape Town, went on by steamer to Port Elizabeth, bought a Cape cart and four horses at Grahamstown, and drove through the eastern Cape Colony and the Orange Free State to the diamond mines at Kimberley. They then returned to the coast and went by sea to Natal, where they sang in Durban and Pietermaritzburg. He describes roads, inns, audiences, the Lovedale mission school, Dutch farms, and the Kimberley mine, and gives a short history of Natal. The book uses the word “Kafir” and expresses racial attitudes of its time. Some conversation is in Scots.",
+ "source": {
+  "ia_identifier": "kennedyatcapepro00kenn_0",
+  "contributor": "Boston Public Library"
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The printed contents and the running title above Chapter I are in the JSON only.",
+ "keep_hyphens": [
+  "p0023",
+  "p0134"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5318,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "kennedy-at-the-cape-kennedy v1"
+ }
+}
