@@ -5175,11 +5175,13 @@
    "place": "Cincinnati and New York",
    "publisher": "Jennings and Graham; Eaton and Mains",
    "images": 276,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "JATSI 212. Vetted 2026-12-22 (Opus subagent). Rules 1–3 met, rule 4 partly. Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Creative Media 2022, and an unnamed facsimile); a Japanese translation is reported. Rule 4: essays by a missionary living in Japan from 1893, some first-hand (Loo Choo, a pilgrimage to Zenkoji, a winter tramp, an inn), some history and explanation (Satsuma, the writing system, Townsend Harris). Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
-   "note": "University of California (Los Angeles) scan, 400 ppi, complete by folios to p. 233, but the type is pale and overexposed on the pages looked at. Google scans of the same edition (intogoscountrys01schwgoog, New York Public Library, crisp black type; intogoscountrys00schwgoog, Michigan) are better for reading the text: compare before choosing the scan. Fifteen full-page plates and about 30 photographs in the text, some with type set round them. The chapter ‘Writing With Bird Tracks’ (pp. 91–104) has Japanese characters and kana in the lines and in tables. Index and glossary. JATSI’s list gives the author as Henry R.; the title page has Henry B."
+   "note": "University of California (Los Angeles) scan, 400 ppi, complete by folios to p. 233, but the type is pale and overexposed on the pages looked at. Google scans of the same edition (intogoscountrys01schwgoog, New York Public Library, crisp black type; intogoscountrys00schwgoog, Michigan) are better for reading the text: compare before choosing the scan. Fifteen full-page plates and about 30 photographs in the text, some with type set round them. The chapter ‘Writing With Bird Tracks’ (pp. 91–104) has Japanese characters and kana in the lines and in tables. Index and glossary. JATSI’s list gives the author as Henry R.; the title page has Henry B.",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 364,
@@ -5209,7 +5211,8 @@
    "place": "London",
    "publisher": "Effingham Wilson",
    "images": 454,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource (‘Sketches of Buenos Ayres’): none; Darwin Online: nothing by Haigh in its Beagle Library catalogue or a web search; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show only facsimiles of the 1829 edition (Read Books 2010 and an unnamed one); no edition in English by a regular publisher after 1950 found. Spanish translations (1918, 1988) do not count. Rule 4: first-hand: a merchant’s agent sent out in 1817, with later stays. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto (Robarts) scan, 500 ppi; folios run without a gap to p. 433; some show-through and browning. Another Toronto copy: sketchesofbuenos00haiguoft. This is the author’s enlarged edition, with Peru added; the first (1829, Sketches of Buenos Ayres and Chile, sketchesofbuenos00haig, Library of Congress) has a longer, livelier preface that this one replaces. No plates noticed. Errata at the end (leaf 446). The Pampas, the Andes crossed in winter, Santiago, the battle of Maypo, Valparaiso, Arequipa; some chapters are partly political history."
