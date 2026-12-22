@@ -5,7 +5,10 @@
  "title": "Observations Made on a Tour from Hamburg, through Berlin, Gorlitz, and Breslau, to Silberberg; and Thence to Gottenburg",
  "short_title": "A Tour from Hamburg",
  "authors": [
-  {"name": "Robert Semple", "sort": "Semple, Robert"}
+  {
+   "name": "Robert Semple",
+   "sort": "Semple, Robert"
+  }
  ],
  "place": "London",
  "publisher": "Robert Baldwin; J. Murray",
@@ -16,14 +19,72 @@
   "contributor": "University of California Libraries"
  },
  "divisions": [
-  {"at": "p0007", "kind": "titlepage", "title": "Title Page"},
-  {"at": "p0009", "kind": "preface"},
-  {"at": "p0013", "kind": "contents"},
-  {"at": "p0015", "kind": "chapter"},
-  {"at": "p0277", "kind": "appendix"},
-  {"at": "p0282", "kind": "advertisements", "title": "Advertisements"}
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0277",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0282",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  },
+  {
+   "at": "p0283",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  },
+  {
+   "at": "p0284",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
  ],
  "history": [
-  {"version": 1, "date": "2026-12-22", "note": "First publication."}
- ]
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "regions": [
+  "Germany",
+  "Poland",
+  "Sweden"
+ ],
+ "period": "1813",
+ "summary": "Robert Semple, a British subject born in America and the author of earlier travel books, left London in April 1813, during the war with Napoleon, and crossed by Heligoland to Hamburg. He went on by post waggon to Berlin and toward Dresden, which the French had occupied. At the Russian Emperor’s headquarters he called on Lord Cathcart, and was soon arrested, at Cathcart’s instigation as Semple understood it. Suspected of spying, he was held chiefly in the Prussian mountain fortress of Silberberg. Released at the end of July, he returned through Berlin, Stralsund, and Sweden, reaching England on 31 August. The book describes Heligoland, the towns on his route, Cossacks and other troops, his imprisonment, and fellow prisoners, one of whom told him of the retreat from Moscow. An appendix prints five letters about the case, three of them in French.",
+ "omitted_from_reading": "The printed contents and the publisher’s advertisements at the end are in the JSON only.",
+ "notes_on_text": [
+  "The scan of the University of California copy is very faint on many pages: pages 11–267 were read from a Google scan of the University of Michigan copy of the same printing, and doubtful marks were checked against both.",
+  "In the appendix, p. 263 reads “Ministre d’Etat” in the California copy and “Minister” in the Michigan copy; the former is given.",
+  "The contents print “Laubau,” “Leignitz,” and “Engenholm,” where the chapter headings have “Lauban,” “Liegnitz,” and “Engelholm.”"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 3384,
+  "differences": 5,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "tour-from-hamburg-semple v1"
+ }
 }
