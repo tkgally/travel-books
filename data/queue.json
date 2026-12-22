@@ -5144,11 +5144,13 @@
    "place": "London",
    "publisher": "John Van Voorst",
    "images": 214,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole file): no match; The Online Books Page: no listing; Wikisource: no text; a quoted-sentence web search: nothing. Not checked: WorldCat, Celebration of Women Writers, Distributed Proofreaders, Faded Page’s own search. Raw OCR at distantreader.org only (does not count). Reprints facsimile and print on demand (2010, Salzwasser 2018, 2022). First-hand letters, 1856–57. Darwin Online not searched.",
    "note": "University of California scan, 500 ppi; 5 colour lithographs; Latin insect names.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   }
  ],
  "rejected": [
