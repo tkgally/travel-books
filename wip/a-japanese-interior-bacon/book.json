@@ -1,0 +1,64 @@
+{
+ "id": "a-japanese-interior-bacon",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "A Japanese Interior",
+ "short_title": "A Japanese Interior",
+ "authors": [
+  {
+   "name": "Alice Mabel Bacon",
+   "sort": "Bacon, Alice Mabel",
+   "born": 1858,
+   "died": 1918
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1893,
+ "edition_statement": "First edition (1893)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1888–89",
+ "collection": "jatsi",
+ "summary": "",
+ "source": {
+  "ia_identifier": "japaneseinterior00bacorich",
+  "contributor": "University of California Libraries"
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0029",
+   "kind": "front"
+  }
+ ],
+ "ornaments": [
+  "p0009-1"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The printed contents and the running title above Chapter I are in the JSON only."
+}
