@@ -20,10 +20,37 @@
   "ia_identifier": "eightyearsinjap01holtgoog",
   "contributor": "Oxford University (scanned by Google)",
   "extra_leaves": {
-   "p0279a": {"ia_identifier": "eightyearsinjap00holtgoog", "n": 279, "what": "p. 266, from another scan: in the first scan the beginnings of sixteen lines are blank"}
+   "p0279a": {
+    "ia_identifier": "eightyearsinjap00holtgoog",
+    "n": 279,
+    "what": "p. 266, from another scan: in the first scan the beginnings of sixteen lines are blank"
+   }
   }
  },
  "history": [
-  {"version": 1, "date": "2026-12-22", "note": "First publication."}
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface"
+  },
+  {
+   "at": "p0012",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter"
+  }
  ]
 }
