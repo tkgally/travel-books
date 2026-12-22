@@ -1,0 +1,76 @@
+{
+ "id": "on-foot-in-spain-campion",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "On Foot in Spain",
+ "subtitle": "A Walk from the Bay of Biscay to the Mediterranean",
+ "short_title": "On Foot in Spain",
+ "authors": [
+  {
+   "name": "J. S. Campion",
+   "sort": "Campion, J. S."
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman & Hall",
+ "year": 1879,
+ "edition_statement": "Second edition (1879)",
+ "regions": [
+  "Spain"
+ ],
+ "period": "1876–77",
+ "summary": "",
+ "source": {
+  "ia_identifier": "onfootinspainwal00camprich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   431,
+   432,
+   433,
+   434,
+   435
+  ]
+ },
+ "frontispiece": "p0006-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  }
+ ],
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
