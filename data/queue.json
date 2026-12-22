@@ -5521,11 +5521,13 @@
    "place": "London",
    "publisher": "Hutchinson & Co.",
    "images": 355,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "JATSI 193. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met; rule 3 NOT met (Kegan Paul, 2006, now sold by Routledge), so lower priority. Rule 1: Google scan (New York Public Library), text bilevel and sharp on the pages looked at; the running heads of pp. 2–224 looked at in small images of the whole PDF: no missing page seen. P. 168 is smeared there and is clear in the other scan, in.ernet.dli.2015.82990 (leaf n250). Rule 2: pg_catalog.csv (whole) and The Online Books Page: nothing; a web search by title and author: no free reading text. Rule 4: first-person record of a journey of October 1903 to February 1904. Not checked: Wikisource (its API refused, rate limit), a sentence search, WorldCat, every page for legibility.",
    "note": "226 pp., about 45,000 words, five parts; no index seen. An Indian ruler’s tour: Colombo, Saigon, Shanghai, Pekin, Port Arthur, Japan (pp. 57–159: receptions, troops, an audience with the Emperor), Johore, and the courts of Java. PLATES: the page image looked at for the plate facing p. 68 (IA’s page viewer) is blank but for its caption, while IA’s PDF of the same item shows the halftones: take the plates from the PDF (4.4 MB, low resolution; quality to be judged at the scan check) and count them against the printed list (about 50). The DLI scan has them in plain black and white. The map (facing p. 226) is folded in the Google scan. One plate is an invitation printed in Japanese; a small table on p. 131 or near it. Passages of the OCR text read: plain diary style, short on description of ordinary people, good on ceremonies and hosts; opinions of the period on the Chinese and Javanese.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 383,
