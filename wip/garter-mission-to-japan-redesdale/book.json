@@ -22,7 +22,7 @@
  ],
  "period": "1906",
  "collection": "jatsi",
- "summary": "",
+ "summary": "Lord Redesdale, who had served at the British Legation in Japan in the 1860s, went back in 1906 with the mission, led by Prince Arthur of Connaught, that brought King Edward VII’s Order of the Garter to the Emperor. The book is the journal that he kept for his wife from the arrival at Yokohama on 19 February to the departure in March. It describes the investiture, the dinners and entertainments in Tokyo, and a tour that took in Kyoto, Kagoshima, Miyajima, Hiroshima, Kobe, Nara, and Nagoya. He compares what he sees with the Japan that he knew before and during the revolution of 1868. Programmes of plays and concerts are included, and an appendix is a short Japanese treatise on dakyū, or Japanese polo.",
  "source": {
   "ia_identifier": "gartermissiontoj00redeiala",
   "contributor": "University of California Libraries",
@@ -38,7 +38,11 @@
   ]
  },
  "omitted_from_reading": "The half-title and the index are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The last two entries of the journal are headed “Thursday, March 16” and “Friday, March 17” in the book; in 1906 those days of the week fell on 15 and 16 March. The dates are left as printed.",
+  "The appendix refers to a diagram (page 270); there is no diagram in the scanned copy.",
+  "The journal has no chapters; the section titles in the contents were added for this edition. Japanese names are spelled as printed, with accents that vary (Kōbe and Kôbé, Nikkō and Nikkô)."
+ ],
  "history": [
   {
    "version": 1,
@@ -77,5 +81,143 @@
    "at": "p0293",
    "kind": "index"
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0189",
+  "p0283",
+  "p0296"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0017",
+   "starts": "Never did the winter sun",
+   "title": "19 February: Arrival at Yokohama; the Emperor’s welcome in Tokyo"
+  },
+  {
+   "at": "p0030",
+   "starts": "Tuesday, February 20",
+   "title": "20 February: The investiture and the state dinner in Tokyo"
+  },
+  {
+   "at": "p0046",
+   "starts": "Wednesday, February 21",
+   "title": "21 February: The ex-Shogun, the Order of Merit, and the Arsenal Garden"
+  },
+  {
+   "at": "p0057",
+   "starts": "Thursday, February 22",
+   "title": "22 February: Yokosuka dockyard and the story of Will Adams"
+  },
+  {
+   "at": "p0068",
+   "starts": "Friday, February 23",
+   "title": "23 February: Duck netting at Shinhama and jujutsu at the Embassy"
+  },
+  {
+   "at": "p0082",
+   "starts": "Saturday, February 24",
+   "title": "24 February: Earthquakes, a game of dakyū, and a concert"
+  },
+  {
+   "at": "p0090",
+   "starts": "Thanks to the false prophet",
+   "title": "24 February, evening: Plays and dances at the Kabukiza"
+  },
+  {
+   "at": "p0104",
+   "starts": "Sunday, February 25",
+   "title": "25 February: The graves of the forty-seven Ronins"
+  },
+  {
+   "at": "p0111",
+   "starts": "Monday, February 26",
+   "title": "26 February: A Daimyo’s procession and the attack in Kyoto in 1868"
+  },
+  {
+   "at": "p0125",
+   "starts": "Tuesday, February 27",
+   "title": "27–28 February: Shizuoka, and by rail to Kyoto"
+  },
+  {
+   "at": "p0136",
+   "starts": "Thursday, March 1",
+   "title": "1–2 March: Graves of friends in Kyoto, Shimonoseki, and Sasebo"
+  },
+  {
+   "at": "p0145",
+   "starts": "Saturday, March 3",
+   "title": "3 March: Kagoshima and the villa of Prince Shimadzu"
+  },
+  {
+   "at": "p0158",
+   "starts": "Sunday, March 4",
+   "title": "4 March: Saigo’s tomb and Admiral Togo’s birthplace"
+  },
+  {
+   "at": "p0165",
+   "starts": "Monday, March 5",
+   "title": "5–6 March: Miyajima, the Naval College at Etajima, and Kure"
+  },
+  {
+   "at": "p0174",
+   "starts": "Wednesday, March 7",
+   "title": "7 March: A sham fight and the Asano garden at Hiroshima"
+  },
+  {
+   "at": "p0182",
+   "starts": "Thursday, March 8",
+   "title": "8 March: Kobe, and the old Court of Kyoto"
+  },
+  {
+   "at": "p0194",
+   "starts": "Friday, March 9",
+   "title": "9 March: The Imperial Palace, the shops, and the theatre in Kyoto"
+  },
+  {
+   "at": "p0207",
+   "starts": "Saturday, March 10",
+   "title": "10 March: The Temple of the Silver Pavilion and the tea and incense ceremonies"
+  },
+  {
+   "at": "p0219",
+   "starts": "Sunday, March 11",
+   "title": "11 March: Nara, and the Mayor’s dinner in Kyoto"
+  },
+  {
+   "at": "p0231",
+   "starts": "Monday, March 12",
+   "title": "12 March: Nagoya: the castle, cloisonné, and the theatre"
+  },
+  {
+   "at": "p0246",
+   "starts": "Tuesday, March 13",
+   "title": "13 March: Return to Tokyo and dinner with the Prime Minister"
+  },
+  {
+   "at": "p0260",
+   "starts": "Wednesday, March 14",
+   "title": "14 March: Graves in Tokyo, and the spirit of Bushido"
+  },
+  {
+   "at": "p0270",
+   "starts": "Thursday, March 16",
+   "title": "16 March: Yokohama and the Cambridge Society’s luncheon"
+  },
+  {
+   "at": "p0277",
+   "starts": "Friday, March 17",
+   "title": "17 March: Farewell to Tokyo and departure from Yokohama"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 4663,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "garter-mission-to-japan-redesdale v1"
+ }
 }
