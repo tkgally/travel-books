@@ -1,0 +1,4 @@
+{"find": "cinco-centimo | = 1 real. |", "replace": "cinco-centimo | |"}
+{"find": "(old coinage) | = 1 real. |", "replace": "(old coinage) | = 1 real. |"}
+{"find": "(Isabella coinage) | = 1 real. |", "replace": "(Isabella coinage) | |"}
+{"find": "| 17 ochavos | = 1 real. |", "replace": "| 17 ochavos | |"}
