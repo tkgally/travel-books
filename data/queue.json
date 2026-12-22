@@ -5101,11 +5101,13 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, and Rivington",
    "images": 337,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "JATSI 63. Vetted 2026-12-22 (Opus subagent). pg_catalog.csv: none; a sentence search: no text; only print on demand (Creative Media 2022) and a Japanese translation (1984). Diary, May–September 1881. Not checked: Wikisource (rate-limited; look before starting), Online Books Page, Faded Page, WorldCat.",
    "note": "Google/Bodleian scan, bilevel, _tif.zip (check the tools take it). Leaves 204–205 smeared repeats of 202–203. Folding map scanned folded (leave out or show in part; say so).",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 360,
@@ -5135,11 +5137,13 @@
    "place": "London",
    "publisher": "John W. Parker and Son",
    "images": 200,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole file): no match; The Online Books Page: no listing; Wikisource: no text; a quoted-sentence web search: nothing. Not checked: WorldCat, Celebration of Women Writers, Distributed Proofreaders, Faded Page’s own search. Only print on demand found (Creative Media 2018). First-hand: a rowing-boat journey through France, Germany, and Belgium.",
    "note": "Library of Congress scan, 300 ppi, uneven light. 11 plates with a route map (check it is whole).",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 362,
@@ -5205,6 +5209,53 @@
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource (‘Sketches of Buenos Ayres’): none; Darwin Online: nothing by Haigh in its Beagle Library catalogue or a web search; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show only facsimiles of the 1829 edition (Read Books 2010 and an unnamed one); no edition in English by a regular publisher after 1950 found. Spanish translations (1918, 1988) do not count. Rule 4: first-hand: a merchant’s agent sent out in 1817, with later stays. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto (Robarts) scan, 500 ppi; folios run without a gap to p. 433; some show-through and browning. Another Toronto copy: sketchesofbuenos00haiguoft. This is the author’s enlarged edition, with Peru added; the first (1829, Sketches of Buenos Ayres and Chile, sketchesofbuenos00haig, Library of Congress) has a longer, livelier preface that this one replaces. No plates noticed. Errata at the end (leaf 446). The Pampas, the Andes crossed in winter, Santiago, the battle of Maypo, Valparaiso, Arequipa; some chapters are partly political history."
+  },
+  {
+   "order": 366,
+   "from": "jatsi",
+   "jatsi": 201,
+   "ia": "gartermissiontoj00redeiala",
+   "slug": "garter-mission-to-japan-redesdale",
+   "title": "The Garter Mission to Japan",
+   "author": "Lord Redesdale [Algernon Bertram Freeman-Mitford]",
+   "year": 1906,
+   "place": "London",
+   "publisher": "Macmillan and Co., Limited",
+   "images": 304,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 201. Vetted 2026-12-22 (Opus subagent). Rules 1, 2 and 4 met; rule 3 not settled. Rule 2: pg_catalog.csv (whole) has other books by Redesdale but not this one; The Online Books Page: none; Wikisource’s author page has only a link to the scan (its search refused the script); a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the whole book reprinted only by print on demand (Adamant 2001, Creative Media, Forgotten Books). But Cortazzi’s Mitford’s Japan (Athlone 1985; Japan Library/Routledge 2002–03) has a chapter ‘The Garter Mission, 1906’; how much of this book it reprints was not found, so do not say on the site that there is no modern edition. Rule 4: a dated journal of February–March 1906, kept for his wife, by a member of Prince Arthur of Connaught’s mission who had been in Japan in the 1860s. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California (Los Angeles) scan, 400 ppi, colour, clear on the two pages looked at (pp. 45, 215); folios 1–280 continuous in the scandata, two leaves after p. 217 marked Delete (not looked at). No chapters: the text is divided by dated entries (run-in italic headings), so it needs titled sections. No list of illustrations and no plates seen in the OCR text. Appendix (from p. 269) on dakyu, Japanese polo, whose text refers to a diagram: look for it. Index. Macrons as printed (Kyōtō, Nikkō) and seventeenth-century spelling in a quoted letter (p. 45). Other scans: cu31924023492659 (Cornell), gartermissionto00redegoog and gartermissionto01redegoog (Google)."
+  },
+  {
+   "order": 367,
+   "ia": "excursionsinalba00best",
+   "slug": "excursions-in-albania-best",
+   "title": "Excursions in Albania",
+   "author": "Captain J. J. Best [James John Best]",
+   "year": 1842,
+   "place": "London",
+   "publisher": "Wm. H. Allen and Co.",
+   "images": 390,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Creative Media 2023; Alpha Editions 2021, described by the seller as a facsimile). Rule 4: first-hand: shooting trips from Corfu, where the author was an aide-de-camp, and a journey by Janina, Meteora, and Thessalonica to Constantinople and up the Danube to Pest. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Pittsburgh scan, 500 ppi, colour, clear on the page looked at (p. 130); some foxing. Folios 2–359 continuous in the scandata. Folding map (leaf 7), present but not checked at full size; one plate, ‘Vale of Tempe’, to face p. 163 (leaves 183–184). Corrigenda and directions to the binder at the end. The appendix, from about p. 343, includes a letter by another officer (signed A.A.T.C.) on the island of Paxo. Running heads change from page to page; long summaries at chapter heads. Much of the route is in what is now Greece. Plain, good-humoured narrative with some pages of opinion on Turkish rule (pp. 139–144). Another scan: 10469621bsb (Bavarian State Library)."
+  },
+  {
+   "order": 368,
+   "ia": "onfootinspainwal00camprich",
+   "slug": "on-foot-in-spain-campion",
+   "title": "On Foot in Spain: A Walk from the Bay of Biscay to the Mediterranean",
+   "author": "J. S. Campion",
+   "year": 1879,
+   "place": "London",
+   "publisher": "Chapman & Hall",
+   "images": 434,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library lists only the edition of 1879, and a web search showed no later one. Rule 4: first-hand: a walk in the winter of 1876–77 with a gun and a dog, from San Sebastian by Pamplona, Tudela, Zaragoza, and Lerida to Barcelona. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan of the second edition (1879, the same year as the first), 500 ppi, clear on the page looked at (p. 254). Folios 1–395 continuous in the scandata. Six plates in the printed list, and six plate leaves (6, 123, 195, 233, 303, 361; two looked at). The library’s perforated stamp ‘Univ. of California’ goes through the pictures: look for a cleaner copy of the plates (onfootinspainaw00campgoog, Oxford; Euskal Memoria Digitala has another). Many Spanish words in italics. Talkative and full of inns and people met; some remarks on women and foreigners are of their time. About 110,000 words."
   }
  ],
  "rejected": [
@@ -6644,6 +6695,11 @@
   {
    "title": "Blaney, The Golden Caribbean (1900), goldencaribbeanw1900blan",
    "why": "part sampled is guidebook matter",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Tobin, Journal of a Tour … through Styria, Carniola, and Italy (1832), journaloftourma00tobi",
+   "why": "Project Gutenberg (#55920)",
    "checked": "2026-12-22"
   }
  ]

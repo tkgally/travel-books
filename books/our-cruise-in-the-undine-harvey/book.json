@@ -1,0 +1,101 @@
+{
+ "id": "our-cruise-in-the-undine-harvey",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Our Cruise in the Undine",
+ "subtitle": "The Journal of an English Pair-Oar Expedition through France, Baden, Rhenish Bavaria, Prussia, and Belgium",
+ "short_title": "Our Cruise in the Undine",
+ "authors": [
+  {
+   "name": "“The Captain” [attributed to Edmund George Harvey]",
+   "sort": "Harvey, Edmund George"
+  }
+ ],
+ "place": "London",
+ "publisher": "John W. Parker and Son",
+ "year": 1854,
+ "source": {
+  "ia_identifier": "ourcruiseinundin00unse",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   199
+  ]
+ },
+ "regions": [
+  "France",
+  "Germany",
+  "Belgium"
+ ],
+ "period": "1853",
+ "summary": "In June 1853 three young Englishmen, who call themselves the Captain, the Professor, and the Doctor, took a new pair-oared boat, the Undine, to Paris by steamer and rail. The Captain, who had rowed at Cambridge, tells the story, mostly in the third person. They rowed up the Seine and the Yonne, crossed eastern France by canal and the river Doubs, and went down the Rhine to Cologne, with a detour up the Neckar to Heidelberg. The boat then went by rail to Ghent, and they followed the canals to Bruges. The book describes locks, rapids, repairs, inns, crowds, customs officers, and a students’ duel at Heidelberg, and gives the cost of the journey. It makes jokes about local people and their English. Newspaper reports and some conversation are in French, not all translated.",
+ "frontispiece": "p0006-1",
+ "ornaments": [
+  "p0190-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0016",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0017",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0191",
+   "kind": "advertisements",
+   "title": "Publisher’s Advertisements"
+  }
+ ],
+ "keep_hyphens": [
+  "p0126",
+  "p0185"
+ ],
+ "waivers": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "omitted_from_reading": "The printed contents, list of illustrations, book’s title above Chapter I, and publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The title page gives the author only as “The Captain”; the attribution to Edmund George Harvey is not from the book itself. The text does not give the year of the journey; 1853 is inferred from the date of publication and from events it mentions.",
+  "Chapters II to XIII open with small pictorial initials; their letters are given as text and the little pictures are left out.",
+  "The publisher’s line engraved under each etching (“London: John W. Parker & Son, West Strand, 1854.”) is left out."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 4183,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "our-cruise-in-the-undine-harvey v1"
+ }
+}
