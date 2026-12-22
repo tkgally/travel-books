@@ -215,10 +215,11 @@
    "place": "London",
    "publisher": "Methuen & Co.",
    "images": 564,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-19",
    "eligibility": "Checked 2026-11-19: not in the Project Gutenberg catalogue, The Online Books Page (page images only, if listed), Wikisource or Faded Page; only print-on-demand reprints found. Not checked: WorldCat, Distributed Proofreaders in progress. No reprint found.",
-   "note": "Smithsonian scan (1908 printing: womanstrekfromca00hall). Long, many plates."
+   "note": "Smithsonian scan (1908 printing: womanstrekfromca00hall). Long, many plates.",
+   "started": "2026-12-22"
   },
   {
    "order": 12,
@@ -4759,9 +4760,11 @@
    "images": 446,
    "eligibility": "JATSI 187 (19th edition, 1905, as JATSI lists; first edition 1877). Vetted 2026-12-15 (Opus subagent). Rules 1, 3 met; rule 2 NOT met (Project Gutenberg 39474) — lower priority; rule 4 met with a caveat (several chapters history or argument: Cawnpore, Lucknow, English rule in India, missions). Japan in chapter XXV only.",
    "note": "LoC scan, 400 ppi, pp. 3–421 continuous; no illustrations; worn stereotype plates (OCR poor): check letters on the images. Dedication and a note before the title page. Alternatives fromegypttojapan00fiel_0 (Princeton, 13th ed., two duplicated leaves), fromegypttojapan0000fiel (15th ed., 1889).",
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-15",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 345,
