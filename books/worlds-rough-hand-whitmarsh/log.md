@@ -33,5 +33,6 @@ Scan check: all seven contact sheets looked at 2026-12-08; printed page numbers 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 | 1 | 2026-12-08 | PASS, 0 to fix, 0 waived — tools@fc2d2b086 | re-transcription 0 / 24 pages / 5,671 words | first publication |
+| 2 | 2026-12-22 | preflight PASS: worlds-rough-hand-whitmarsh v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, rare-forms 6, serial-commas 4, closed-compounds 1 — tools@34e5fc452 2026-12-22 | as before (text unchanged except listed fixes) | An error of the transcription corrected: “of”, printed with a broken f, had been read as “ol”. |
 
 ## Known issues

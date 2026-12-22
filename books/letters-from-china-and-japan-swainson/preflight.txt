@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0087: … these solemni-|ties, and have … (hyphen removed; check)
             - hyphen join at p0123: …very devout be-|liever in his f… (hyphen removed; check)
@@ -24,11 +24,15 @@
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0292: opening in full capitals ('LETTERS FROM CHINA AND JAPAN. By L. D. S'); most chapters open in small capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [look (13)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -45,9 +49,11 @@
             - sun: sun (p0017, p0024, p0033, p0051, p0055, p0070…); sûn (p0085, p0087, p0109)
             - yamun: yamun (p0062); yamûn (p0037, p0038, p0079, p0080, p0085, p0110); yamūn (p0128, p0129)
             - yung: yûng (p0154, p0157, p0158); yūng (p0159)
-[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0158: “lauded” — “landed” is common (309)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0274: “Th” in …## Ribot (Professor Th.)
+
+CONTEMPORARY ENGLISH…
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …lone to join her husband, “H.”, a teacher of English and navigation to Chines…
@@ -55,8 +61,21 @@
             - book.json summary: …escribe her house and servants, the French and English staff, the p…
             - book.json summary: …e pupils, festivals, a typhoon, the news of the Tientsin massacre and the Franco-Prussian …
             - book.json omitted_from_reading: …The half-title, the publisher’s advertisements and catalogue are in the…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0226: “to to” in …the inscription referred to to be carved o…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (3)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0107: “bathroom” (the book also has it hyphenated, 1×)
+            - p0129: “teapot” (the book also has it hyphenated, 1×)
+            - p0202: “daylight” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0249: “relief His” in …e bringing out into full relief His mission, characte…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: letters-from-china-and-japan-swainson v3 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, accents 13, rare-forms 1, serial-commas 5, missing-stop 1 — tools@ed86e62f 2026-11-22
+preflight PASS: letters-from-china-and-japan-swainson v4 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, openings 1, accents 13, misprints 1, serial-commas 5, doubled-words 1, closed-compounds 3, missing-stop 1 — tools@34e5fc452 2026-12-22

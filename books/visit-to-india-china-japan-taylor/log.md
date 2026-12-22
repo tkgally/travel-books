@@ -36,6 +36,7 @@ Total Claude cost (API-equivalent, headless runs): $60.88.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-14 | preflight PASS: visit-to-india-china-japan-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, caption-tail 1, openings 4, accents 9, misprints 1, rare-forms 3, serial-commas 2, doubled-words 1, closed-compounds 13, missing-stop 1 — tools@a3f81f378 2026-12-14 | re-transcription 0 errors / 17 pages / 5,146 words (2 differences) | spot-reads as above |
+| 2 | 2026-12-22 | preflight PASS: visit-to-india-china-japan-taylor v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, caption-tail 1, openings 4, accents 9, misprints 1, rare-forms 4, serial-commas 2, doubled-words 1, closed-compounds 13, missing-stop 1 — tools@34e5fc452 2026-12-22 | as before (text unchanged except listed fixes) | A printer’s error marked and corrected: “wth” for “with”. |
 
 ## Known issues
 - “of the ——th” (p0275–p0276): the page join is compiled without the space before the dash (the compiler closes up a dash at a page start).
