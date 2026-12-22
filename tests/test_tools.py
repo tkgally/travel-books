@@ -2283,6 +2283,30 @@ class ImageTitles(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["image-titles"][0], "observe")
 
 
+class TocTitles(unittest.TestCase):
+    """*Sea Nile* and *Sketches of Buenos Ayres* (2026-12-22): a chapter `title` in book.json kept the printed summary
+    out of the contents entry. Invented text."""
+
+    DIVS = [{"kind": "chapter", "first_leaf": "p0011", "title": "Chapter I",
+             "blocks": [{"type": "paragraph", "role": "subtitle", "text": "The Harbour."}]},
+            {"kind": "chapter", "first_leaf": "p0020", "title": "Chapter II", "toc_title": "Chapter II. The Hills",
+             "blocks": [{"type": "paragraph", "role": "subtitle", "text": "The Hills."}]}]
+
+    def cfg(self, **toc):
+        return {"toc": toc, "divisions": [{"at": "p0011", "kind": "chapter", "title": "Chapter I"}]}
+
+    def test_listed(self):
+        items = preflight.check_toc_titles(self.cfg(subtitles="all"), self.DIVS)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0011"])
+
+    def test_without_summaries_or_title(self):
+        self.assertEqual(preflight.check_toc_titles(self.cfg(), self.DIVS), [])
+        self.assertEqual(preflight.check_toc_titles({"toc": {"subtitles": "all"}}, self.DIVS), [])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["toc-titles"][0], "observe")
+
+
 class LineBreaks(unittest.TestCase):
     """*Five Months in Labrador* p0029 (2026-11-27): “had a glimpse of two or” / “three half naked beings” on two lines
     with no blank line between, so the compiler made two paragraphs; only the rendered look saw it. Invented text."""

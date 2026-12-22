@@ -128,6 +128,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A head-title for the whole narrative above “Chapter I” (*Sea Nile*, “Travels.”): a `front` division of its own at that page (`"n": 2` on the chapter), not a centred line after the subtitle (caught by the rendered look).
 - Characters that the markup cannot hold inline (old picture-forms, *In Togo’s Country* p. 94): “[old form]” in the sentence and a picture of the printed lines after the paragraph.
 
+- A scan can be complete and still unusable: *In Togo's Country*'s University of California copy was overexposed, thin strokes lost (“e” as “c”, commas as periods); the Google scan of the same edition was better. Ask the scan check whether the type is safely readable, and compare another copy if not (2026-12-22).
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.

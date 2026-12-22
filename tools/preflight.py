@@ -75,6 +75,7 @@ CHECKS = collections.OrderedDict([
     ("after-block",     ("observe", "a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?")),
     ("italic-figures",  ("observe", "an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
+    ("toc-titles",      ("observe", "a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries (\"toc\": {\"subtitles\": \"all\"}): its entry has no summary; drop the title or give a toc_title")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
 ])
@@ -851,6 +852,22 @@ def check_image_titles(pages):
     return out
 
 
+def check_toc_titles(cfg, divisions):
+    """With "toc": {"subtitles": "all"} the compiler adds a chapter's summary to its contents entry only when it takes
+    the title from the heading; a `title` given in book.json leaves that entry without its summary, unlike the others
+    (*Sea Nile*, Chapter I, and Haigh, all thirteen chapters, 2026-12-22: both caught by the rendered look)."""
+    if (cfg.get("toc") or {}).get("subtitles") != "all":
+        return []
+    given = {(d.get("at"), d.get("n", 1)) for d in cfg.get("divisions") or [] if d.get("title") and not d.get("toc_title")}
+    firsts = {leaf for leaf, _ in given}
+    out = []
+    for d in divisions:
+        if (d.get("kind") == "chapter" and not d.get("toc_title") and d.get("first_leaf") in firsts
+                and any(b.get("role") == "subtitle" for b in d.get("blocks") or [])):
+            out.append(f"{d['first_leaf']}: {d.get('title')!r} has a summary that its contents entry does not show")
+    return out
+
+
 def check_line_breaks(pages):
     """Two text lines in a row (no blank line between) outside verse, quotations and tables, the first ending without a
     stop and the second starting in lower case: the compiler makes each line a paragraph, so a stray line break splits
@@ -1353,6 +1370,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["caption-tail"] = check_caption_tail(pages)
         res["image-titles"] = check_image_titles(pages)
         res["line-breaks"] = check_line_breaks(pages)
+        res["toc-titles"] = check_toc_titles(cfg, book["divisions"])
         res["image-before-heading"] = check_image_before_heading(pages, set(cfg.get("ornaments") or []))
         # conservation
         pc, jc = [], []          # image captions apart: the compiler moves some images (see page_streams)
