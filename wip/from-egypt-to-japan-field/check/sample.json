@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "from-egypt-to-japan-field",
+ "bookdir": "wip/from-egypt-to-japan-field",
+ "version": 1,
+ "seed": "from-egypt-to-japan-field v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 146489,
+ "strata": {
+  "book": {
+   "words": 146489,
+   "pages": 420,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0023",
+   "words": 363,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0029",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0041",
+   "words": 178,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0067",
+   "words": 325,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0084",
+   "words": 362,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0096",
+   "words": 364,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0116",
+   "words": 381,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0117",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0122",
+   "words": 345,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0154",
+   "words": 365,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0206",
+   "words": 350,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0207",
+   "words": 368,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0280",
+   "words": 373,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0313",
+   "words": 362,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0318",
+   "words": 368,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0344",
+   "words": 366,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0366",
+   "words": 360,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0379",
+   "words": 298,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0404",
+   "words": 356,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0418",
+   "words": 367,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "from-egypt-to-japan-field",
+   "leaf": "p0426",
+   "words": 353,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0020: …otel and “Shep-|heard’s” seem l… (hyphen removed; check)
             - hyphen join at p0082: …nd is in a con-|tinual conflict… (hyphen removed; check)
@@ -102,4 +101,4 @@
             - p0435: “glory We” in …us once more in all his glory  We were to embark…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: from-egypt-to-japan-field v1 — 1 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 2, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@73fbf5869 2026-12-22
+preflight PASS: from-egypt-to-japan-field v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 2, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@3d0ced542 2026-12-22

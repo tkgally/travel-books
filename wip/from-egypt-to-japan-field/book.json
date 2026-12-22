@@ -85,5 +85,16 @@
  "waivers": [],
  "keep_hyphens": [
   "p0420"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 7227,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "from-egypt-to-japan-field v1"
+ }
 }
