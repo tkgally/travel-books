@@ -1,0 +1,11 @@
+judge opus: 10 spots on 9 pages: {'draft': 7, 'verified': 3}; cost $0.37
+p0008 #1 [draft, sure: medium] draft '<sc>john edward taylor, printer,</sc>' | verified 'JOHN EDWARD TAYLOR, PRINTER,' | judge reads '<sc>john edward taylor, printer,</sc>'
+p0008 #2 [draft, sure: medium] draft '<sc>little queen street, lincoln’s inn fields.</sc>' | verified 'LITTLE QUEEN STREET, LINCOLN’S INN FIELDS.' | judge reads '<sc>little queen street, lincoln’s inn fields.</sc>'
+p0028 #1 [draft, sure: medium] draft '<i>sóne</i>' | verified '<i>sône</i>' | judge reads '<i>sóne</i>'
+p0038 #1 [draft, sure: low] draft 'ith ‘Hôtel de France’ pai' | verified 'ith ‘Hôtel do France’ pai' | judge reads 'ith ‘Hôtel de France’ pai'
+p0067 #1 [verified, sure: medium] draft 'but I wonder' | verified 'but 1 wonder' | judge reads 'but 1 wonder'
+p0113 #1 [draft, sure: medium] draft 'déjeúner' | verified 'déjeûner' | judge reads 'déjeúner'
+p0126 #1 [draft, sure: medium] draft '<i>sóne,</i>' | verified '<i>sône,</i>' | judge reads '<i>sóne,</i>'
+p0130 #1 [verified, sure: medium] draft 'in Léon are top-heavy' | verified 'in Léon arc top-heavy' | judge reads 'in Léon arc top-heavy'
+p0303 #1 [draft, sure: medium] draft 'préche' | verified 'prêche' | judge reads 'préche'
+p0349 #1 [verified, sure: medium] draft 'ousket a welez,' | verified 'ousket a welcz,' | judge reads 'ousket a welcz,'

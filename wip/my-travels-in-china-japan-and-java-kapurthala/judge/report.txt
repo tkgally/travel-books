@@ -1,0 +1,5 @@
+judge opus: 6 spots on 5 pages: {'draft': 4, 'verified': 2}; cost $0.18
+p0016 #1 [draft, sure: medium] draft 'signature, Jagatjit Singh, R.R.]]' | verified 'signature]]' | judge reads 'signature, Jagatjit Singh, R.R.]]'
+p0100 #1 [draft, sure: medium] draft 'whole surroundings.' | verified 'whole surrouadings.' | judge reads 'whole surroundings.'
+p0213 #1 [draft, sure: medium] draft 'Sir C. MacDonald' | verified 'Sir C, MacDonald' | judge reads 'Sir C. MacDonald'
+p0301 #1 [draft, sure: low] draft 'ng the whole, there' | verified 'ng the whole. there' | judge reads 'ng the whole, there'

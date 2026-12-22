@@ -53,5 +53,62 @@
     "what": "the plate facing p. 202"
    }
   }
+ },
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front"
+  },
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "contents"
+  },
+  {
+   "at": "p0020",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0024",
+   "kind": "front"
+  }
+ ],
+ "frontispiece": "p0011-1",
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The scan lacks p. 184 and two plates, and p. 168 is smeared: these leaves are taken from a second scan of the same edition (Digital Library of India). Its two plates, the Botanical Gardens at Buitenzorg and the Sultan of Solokarta, are in black and white only and are poor.",
+  "The folded map at the end of the book is not open in either scan and is left out.",
+  "The photographs are taken from the Internet Archive’s PDF of the scan and are small.",
+  "The plate facing p. 1 is placed at the start of the first chapter."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0142",
+  "p0284"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 4271,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "my-travels-in-china-japan-and-java-kapurthala v1"
  }
 }

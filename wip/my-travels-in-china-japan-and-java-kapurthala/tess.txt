@@ -1,0 +1,58 @@
+# tess_compare: 286 pages; 49 word items; 5 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0018: pitch 22 against the book's 38 (0.58): small type typed as body text?
+p0019: pitch 22 against the book's 38 (0.58): small type typed as body text?
+p0020: pitch 22 against the book's 38 (0.58): small type typed as body text?
+p0021: pitch 22 against the book's 38 (0.58): small type typed as body text?
+p0212: pitch 32 against the book's 38 (0.84): small type typed as body text?
+## Words
+p0020: print?   file “Japanese”, tesseract “Capanese”
+p0021: print?   file “Family”, tesseract “Famiyi”
+p0028: print?   file “Hôtel”, tesseract “Hétel”
+p0029: print?   file “Hôtel”, tesseract “Hétel”
+p0038: print?   file “Hôtel”, tesseract “Hétel”
+p0051: print?   file “viz”, tesseract “vz.”
+p0053: print?   file “Hôtel”, tesseract “Hétel”
+p0058: print?   file “The”, tesseract “THR”
+p0091: print?   file “manœuvres”, tesseract “manceuvres,”
+p0098: print?   file “Consul”, tesseract “Corisul”
+p0118: print?   file “fête”, tesseract “féte”
+p0119: print?   file “fête”, tesseract “fée”
+p0128: print?   file “the”, tesseract “THR”
+p0130: print?   file “manœuvres”, tesseract “manceuvres,”
+p0135: print?   file “façade”, tesseract “fagade”
+p0143: print?   file “geishas”, tesseract “getshas”
+p0143: print?   file “geishas”, tesseract “getskas’”
+p0143: print?   file “geishas”, tesseract “gezshas”
+p0143: print?   file “geishas”, tesseract “getshas,”
+p0146: print?   file “fêtes”, tesseract “/étes”
+p0147: print?   file “geisha”, tesseract “getska”
+p0150: print?   file “Highness”, tesseract “HIGHINESS”
+p0162: print?   file “manœuvres”, tesseract “manceuvres”
+p0163: print?   file “manœuvres”, tesseract “manceuvres”
+p0166: print?   file “manœuvres”, tesseract “manceuvres”
+p0167: print?   file “manœuvres”, tesseract “mancuvres”
+p0194: print?   file “presented”, tesseract “prescuted”
+p0222: print?   file “The”, tesseract “THR”
+p0228: print?   file “The”, tesseract “THR”
+p0237: print?   file “geisha”, tesseract “getsha”
+p0240: print?   file “geishas”, tesseract “getshas”
+p0240: print?   file “corps”, tesseract “conps”
+p0241: print?   file “geishas”, tesseract “geztshas”
+p0241: print?   file “geishas”, tesseract “gezshas”
+p0269: print?   file “horses”, tesseract “horsés,”
+p0273: print?   file “Hôtel”, tesseract “Hétel”
+p0282: print?   file “Hôtel”, tesseract “Hétel”
+p0282b: print?   file “the”, tesseract “THD”
+p0282b: print?   file “Botanical”, tesseract “BOJANICAI”
+p0287: print?   file “Hôtel”, tesseract “Hétel”
+p0291: print?   file “Hôtel”, tesseract “Hétel”
+p0306: print?   file “Hôtel”, tesseract “Hétel”
+p0307a: print?   file “Highness”, tesseract “HIGIHNESS”
+p0307a: print?   file “Sultan”, tesseract “SULIAN”
+p0307a: print?   file “photograph”, tesseract “pholograph”
+p0313: print?   file “daïs”, tesseract “dafs,”
+p0323: print?   file “ballet”, tesseract “dallet,”
+p0334: print?   file “fête”, tesseract “féte,”
+p0336: print?   file “archæologist”, tesseract “archeologist.”
