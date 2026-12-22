@@ -5338,10 +5338,11 @@
    "place": "Edinburgh; London",
    "publisher": "Edinburgh Publishing Company; Simpkin, Marshall, & Co.",
    "images": 172,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
-   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only a mention; web searches of the title and of phrases from pp. 70 and 88: no text. Rule 3: only print on demand (Hansebooks 2023); the Cambridge Library Collection reprint of 2011 is of a different book by the same author. Rule 4: first-hand: a concert tour of about six months in 1879 by a family of Scottish singers, told by the son. Not checked: Open Library, Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Boston Public Library scan, 500 ppi, sharp on the leaves looked at. 153 pp., 13 chapters, about 38,000 words, no illustrations. Leaf = page + 10. Full leaf-by-leaf scan check still to do. Language about Africans and Boers offensive now."
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only a mention; web searches of the title and of phrases from pp. 70 and 88: no text. Rule 3: only print on demand (Hansebooks 2023); the Cambridge Library Collection reprint of 2011 is of a different book by the same author. Rule 4: first-hand: a concert tour of about six months in 1879 by a family of Scottish singers, told by the son. Not checked: Open Library, Faded Page, WorldCat, Distributed Proofreaders. Re-checked 2026-12-22.",
+   "note": "Boston Public Library scan, 500 ppi, sharp on the leaves looked at. 153 pp., 13 chapters, about 38,000 words, no illustrations. Leaf = page + 10. Full leaf-by-leaf scan check still to do. Language about Africans and Boers offensive now.",
+   "started": "2026-12-22"
   },
   {
    "order": 374,
