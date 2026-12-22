@@ -5409,11 +5409,13 @@
    "place": "London",
    "publisher": "T. Cautley Newby",
    "images": 260,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rules 2–4: no text found (pg_catalog, Online Books Page, Wikisource, web searches); only print-on-demand reprints; first-hand (a British consul's wife in Nicaragua, Salvador, and Lagos). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; leaf = page + 11; errata list of three items; no illustrations found; catalogue after the text; about 40,000 words. Full scan check still to do.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 377,
