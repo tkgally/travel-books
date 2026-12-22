@@ -1,0 +1,210 @@
+# tess_compare: 366 pages; 186 word items; 18 pitch items; 2 empty items
+## Pages tesseract finds empty
+p0309: the file has 60 words, tesseract reads 0: a blank page with show-through typed as text?
+p0333: the file has 159 words, tesseract reads 0: a blank page with show-through typed as text?
+## Line pitch
+p0012: pitch 39 against the book's 45 (0.87): small type typed as body text?
+p0307: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0311: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0315: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0325: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0329: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0331: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0337: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0341: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0343: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0345: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0347: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0349: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0353: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0355: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0361: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0369: pitch 28 against the book's 45 (0.62): small type typed as body text?
+p0371: pitch 28 against the book's 45 (0.62): small type typed as body text?
+## Words
+p0016: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0019: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0026: print?   file “always”, tesseract “alwdys”
+p0026: print?   file “Kiyōto”, tesseract “Kiydto,.”
+p0028: print?   file “ourselves”, tesseract “ourselvés”
+p0029: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0029: print?   file “Tōkiyō”, tesseract “Tdkiyd.”
+p0034: print?   file “also”, tesseract “alsq”
+p0036: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0036: print?   file “Kiyōto”, tesseract “Kiyoto,”
+p0036: print?   file “Kiyōto”, tesseract “Kiydto”
+p0036: print?   file “Kiyōto”, tesseract “Kiydto”
+p0037: print?   file “coolies”, tesseract “covlies”
+p0037: print?   file “Kiyōto”, tesseract “Kiyoto.”
+p0037: print?   file “Kiyōto”, tesseract “Kiydto”
+p0037: print?   file “streets”, tesseract “strects,”
+p0037: print?   file “Kiyōto”, tesseract “Kiydto.”
+p0038: print?   file “Kiyōto”, tesseract “Kiydto”
+p0039: print?   file “Kiyōto”, tesseract “Kiydto”
+p0043: print?   file “sallied”, tesseract “satlied”
+p0044: print?   file “Kiyōto”, tesseract “Kiydto”
+p0049: print?   file “Shiōtsŭ”, tesseract “Shidtsi.”
+p0051: print?   file “Kiyōto”, tesseract “Kiydto.”
+p0052: print?   file “Shiōtsŭ”, tesseract “SHIOTSU,”
+p0055: print?   file “manœuvre”, tesseract “manceuvre”
+p0058: print?   file “Shiōtsŭ”, tesseract “Shidtst,”
+p0059: print?   file “Tōkiyō”, tesseract “Tokiyé,”
+p0065: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0065: print?   file “anxiety”, tesseract “artxiety”
+p0067: print?   file “Tōkiyō”, tesseract “Tdkiys,”
+p0069: print?   file “Shiōtsŭ”, tesseract “Shidtsi,”
+p0069: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0070: print?   file “Shiōtsŭ”, tesseract “Shidtsi,”
+p0073: print?   file “Kiyōto”, tesseract “Kiydto”
+p0075: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0076: print?   file “Tōkiyō”, tesseract “Tokiyé,”
+p0077: print?   file “Shiōtsŭ”, tesseract “Shidtsi”
+p0077: print?   file “Shiōtsŭ”, tesseract “Shidtsi,”
+p0085: print?   file “Shiōtsŭ”, tesseract “Shidtsi”
+p0085: print?   file “transfixed”, tesseract “transfizred”
+p0086: print?   file “Kiyōto”, tesseract “Kiydto”
+p0087: print?   file “registered”, tesseract “regiseered”
+p0088: print?   file “Kiyōto”, tesseract “Kiydto”
+p0090: print?   file “Kiyōto”, tesseract “Kiydto”
+p0090: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0091: print?   file “Kiyōto”, tesseract “Kiydto.”
+p0091: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0092: print?   file “Shiōtsŭ”, tesseract “Shidtst,”
+p0093: print?   file “Shiōtsŭ”, tesseract “Shidtsi,”
+p0110: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0113: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0113: print?   file “Kiyōto”, tesseract “Kiydto”
+p0113: print?   file “Kiyōto”, tesseract “Kiydto”
+p0114: print?   file “Kiyōto”, tesseract “Kiydto”
+p0115: print?   file “Kiyōto”, tesseract “Kiydto”
+p0115: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0115: print?   file “Kiyōto”, tesseract “Kiyéto”
+p0116: print?   file “Kiyōto”, tesseract “KiySdto,”
+p0117: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0121: print?   file “Kiyōto”, tesseract “Kiydto”
+p0126: print?   file “Kiyōto”, tesseract “Kiydto”
+p0127: print?   file “Kiyōto”, tesseract “Kiydto”
+p0128: print?   file “Kiyōto”, tesseract “Kiysto,”
+p0129: print?   file “Kiyōto”, tesseract “Kiydto”
+p0133: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0136: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0136: print?   file “Kiyōto”, tesseract “Kiydto”
+p0137: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0137: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0138: print?   file “Kiyōto”, tesseract “Kiyoto”
+p0138: print?   file “genius”, tesseract “gentws,”
+p0138: print?   file “upon”, tesseract “wpon”
+p0139: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0139: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0140: print?   file “Kiyōto”, tesseract “Kiydto”
+p0140: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0141: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0141: print?   file “Kiyōto”, tesseract “Kiydto”
+p0141: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0142: print?   file “Kiyōto”, tesseract “Kiyoto;”
+p0142: print?   file “Kiyōto”, tesseract “Kiyoto,”
+p0142: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0144: print?   file “are”, tesseract “dre”
+p0144: print?   file “Kiyōto”, tesseract “Kiydto”
+p0146: print?   file “depôts”, tesseract “depéts”
+p0149: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0151: print?   file “left”, tesseract “tert”
+p0152: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0152: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0152: print?   file “Kiyōto”, tesseract “Kiysto,”
+p0152: print?   file “Tōkiyō”, tesseract “Tokiys”
+p0162: print?   file “almost”, tesseract “almest”
+p0164: print?   file “Kiyōto”, tesseract “Kiyéto.”
+p0165: print?   file “scoriæ”, tesseract “scoriz”
+p0171: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0171: print?   file “Kiyōto”, tesseract “Kiydto”
+p0171: print?   file “Tōkiyō”, tesseract “Tokiyé”
+p0171: print?   file “Tōkiyō”, tesseract “Tokiys”
+p0172: print?   file “mediæval”, tesseract “medizval”
+p0173: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0177: print?   file “scoriæ”, tesseract “scoriz.”
+p0178: print?   file “scoriæ”, tesseract “scoriz”
+p0195: print?   file “Kiyōto”, tesseract “Kiyéto.”
+p0197: print?   file “fell”, tesseract “feli”
+p0201: print?   file “Tōkiyō”, tesseract “Tdkiyd),”
+p0202: print?   file “Kiyōto”, tesseract “Kiysto,”
+p0203: print?   file “Kiyōto”, tesseract “Kiydto”
+p0203: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0203: print?   file “Kiyōto”, tesseract “Kiydto”
+p0203: print?   file “Tōkiyō”, tesseract “Tékiyd,”
+p0204: print?   file “Kiyōto”, tesseract “Kiydto”
+p0204: print?   file “Kiyōto”, tesseract “Kiydto”
+p0204: print?   file “Kiyōto”, tesseract “Kiydto”
+p0204: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0206: print?   file “fêtes”, tesseract “fétes”
+p0206: print?   file “depôts”, tesseract “depéts,”
+p0207: print?   file “Kiyōto”, tesseract “Kiydto”
+p0207: print?   file “Kiyōto”, tesseract “Kiydto”
+p0207: print?   file “Kiyōto”, tesseract “Kiydto”
+p0207: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0208: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0209: print?   file “Kiyōto”, tesseract “Kiydto.”
+p0215: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0216: print?   file “Tōkiyō”, tesseract “Tokiyo,”
+p0217: print?   file “festivities”, tesseract “festivitics,”
+p0222: print?   file “engine”, tesseract “engjne,”
+p0224: print?   file “Tōkiyō”, tesseract “Tokiys,”
+p0228: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0230: print?   file “Tōkiyō”, tesseract “Tékiyd”
+p0230: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0231: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0233: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0234: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0236: print?   file “Tōkiyō”, tesseract “Tokiyo,”
+p0242: print?   file “scoriæ”, tesseract “scoriz,”
+p0250: print?   file “Tōkiyō”, tesseract “Tokiyé,”
+p0251: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0256: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0256: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0259: print?   file “last”, tesseract “iast”
+p0260: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0260: print?   file “carriage”, tesseract “catriage”
+p0262: print?   file “Tōkiyō”, tesseract “TokiyS”
+p0266: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0267: print?   file “Tōkiyō”, tesseract “Tokiys.”
+p0269: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0271: print?   file “fête”, tesseract “/éte”
+p0271: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0271: print?   file “fête”, tesseract “/éte”
+p0275: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0279a: print?   file “otherwise”, tesseract “otherwist”
+p0279a: print?   file “over”, tesseract “ove”
+p0284: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0286: print?   file “the”, tesseract “thie”
+p0287: print?   file “Tōkiyō”, tesseract “Tokiys:”
+p0288: print?   file “Tōkiyō”, tesseract “Tokiys.”
+p0289: print?   file “Tōkiyō”, tesseract “Tokiyé,”
+p0289: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0290: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0291: print?   file “Tōkiyō”, tesseract “Tokiyé,”
+p0304: print?   file “Tōkiyō”, tesseract “Tokiy”
+p0310: print?   file “Tōkiyō”, tesseract “TOKIYO”
+p0310: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0310: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0311: print?   file “Kiyōto”, tesseract “Kiyoto,”
+p0318: print?   file “point”, tesseract “peint”
+p0322: print?   file “Tōkiyō”, tesseract “Tokiyd,”
+p0325: print?   file “the”, tesseract “jthe”
+p0325: print?   file “classes”, tesseract “élasses,”
+p0327: print?   file “possible”, tesseract “ssible.”
+p0330: print?   file “pavements”, tesseract “favements,”
+p0331: print?   file “Tōkiyō”, tesseract “Tokiyd;”
+p0331: print?   file “Tōkiyō”, tesseract “Tokiyd.”
+p0332: print?   file “Tōkiyō”, tesseract “Tokiyd”
+p0337: print?   file “depôt”, tesseract “depét”
+p0339: print?   file “tortoiseshell”, tesseract “tortviseshell”
+p0341: print?   file “several”, tesseract “severat”
+p0344: print?   file “Tōkiyō”, tesseract “Tokiyo”
+p0347: print?   file “soon”, tesseract “seon”
+p0349: print?   file “Kiyōto”, tesseract “Kiydto”
+p0350: print?   file “Tōkiyō”, tesseract “Tokiys,”
+p0350: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0353: print?   file “river”, tesseract “ariver”
+p0358: print?   file “Kiyōto”, tesseract “Kiydto,”
+p0365: print?   file “upon”, tesseract “upoa”
+p0367: print?   file “channel”, tesseract “channed”
