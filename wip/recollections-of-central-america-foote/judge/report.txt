@@ -1,0 +1,4 @@
+judge opus: 3 spots on 3 pages: {'draft': 2, 'verified': 1}; cost $0.13
+p0042 #1 [draft, sure: medium] draft 'iguing route; but' | verified 'iguing route, but' | judge reads 'iguing route; but'
+p0099 #1 [verified, sure: medium] draft 'anner in which the' | verified 'anner in whieh the' | judge reads 'anner in whieh the'
+p0240 #1 [draft, sure: medium] draft '<i>Athenœum.</i>' | verified '<i>Athenæum.</i>' | judge reads '<i>Athenœum.</i>'

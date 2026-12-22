@@ -1,0 +1,65 @@
+# tess_compare: 240 pages; 39 word items; 22 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0160: pitch 35 against the book's 69 (0.51): small type typed as body text?
+p0161: pitch 35 against the book's 69 (0.51): small type typed as body text?
+p0162: pitch 35 against the book's 69 (0.51): small type typed as body text?
+p0163: pitch 35 against the book's 69 (0.51): small type typed as body text?
+p0164: pitch 35 against the book's 69 (0.51): small type typed as body text?
+p0235: pitch 32 against the book's 69 (0.46): small type typed as body text?
+p0236: pitch 31 against the book's 69 (0.45): small type typed as body text?
+p0237: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0238: pitch 30 against the book's 69 (0.43): small type typed as body text?
+p0239: pitch 34 against the book's 69 (0.49): small type typed as body text?
+p0240: pitch 59 against the book's 69 (0.86): small type typed as body text?
+p0241: pitch 48 against the book's 69 (0.70): small type typed as body text?
+p0242: pitch 31 against the book's 69 (0.45): small type typed as body text?
+p0243: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0244: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0245: pitch 50 against the book's 69 (0.72): small type typed as body text?
+p0246: pitch 33 against the book's 69 (0.48): small type typed as body text?
+p0247: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0248: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0249: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0250: pitch 28 against the book's 69 (0.41): small type typed as body text?
+p0251: pitch 49 against the book's 69 (0.71): small type typed as body text?
+## Words
+p0009: print?   file “read”, tesseract “vead”
+p0018: print?   file “glittering”, tesseract “glitterimg”
+p0027: print?   file “terra”, tesseract “¢erra”
+p0027: print?   file “firma”, tesseract “jirma,”
+p0054: print?   file “languidly”, tesseract “Janguidly,”
+p0055: print?   file “Señor”, tesseract “Sefior”
+p0055: print?   file “Señor”, tesseract “Sefior”
+p0058: print?   file “succession”, tesseract “suzcession”
+p0061: print?   file “her”, tesseract “ler”
+p0062: print?   file “volcano”, tesseract “voleano,”
+p0090: print?   file “completely”, tesseract “eompletely”
+p0091: print?   file “señoritas”, tesseract “sefioritas”
+p0092: print?   file “horsemanship”, tesseract “horsemansbip,”
+p0102: print?   file “señoritas”, tesseract “sefioritas,”
+p0107: print?   file “Hacienda”, tesseract “Haczenda.”
+p0112: print?   file “craters”, tesseract “eraters”
+p0122: print?   file “Señor”, tesseract “Sefior”
+p0136: print?   file “During”, tesseract “Dvrine”
+p0148: print?   file “balconied”, tesseract “baleonied”
+p0155: print?   file “the”, tesseract “tlie”
+p0162: print?   file “dwelt”, tesseract “dweit?”
+p0170: print?   file “Señora”, tesseract “Sefiora”
+p0177: print?   file “Señora”, tesseract “Sefiora”
+p0182: print?   file “Señora”, tesseract “Sefiora”
+p0235: print?   file “New”, tesseract “Netw”
+p0237: print?   file “The”, tesseract “‘Tbe”
+p0238: print?   file “experienced”, tesseract “experienccd”
+p0242: print?   file “Morning”, tesseract “Mornine”
+p0242: print?   file “find”, tesseract “fimd”
+p0243: print?   file “Evening”, tesseract “Evenine”
+p0243: print?   file “Mail”, tesseract “Matn.”
+p0243: print?   file “health”, tesseract “ealth”
+p0247: print?   file “Savage”, tesseract “Savace”
+p0248: print?   file “Royal”, tesseract “Roya”
+p0249: print?   file “professed”, tesseract “rofessed”
+p0249: print?   file “archæologist”, tesseract “archeologist.”
+p0249: print?   file “let”, tesseract “Tet”
+p0249: print?   file “Earl”, tesseract “EArt”
+p0251: print?   file “Morning”, tesseract “Mornine”

@@ -19,6 +19,45 @@
   "contributor": "University of California Libraries"
  },
  "history": [
-  {"version": 1, "date": "2026-12-22", "note": "First publication."}
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "errata",
+   "title": "Errata"
+  },
+  {
+   "at": "p0011",
+   "kind": "part",
+   "title": "Part I. Recollections of Central America"
+  },
+  {
+   "at": "p0160",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0163",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0165",
+   "kind": "part",
+   "title": "Part II. A Glimpse at Madeira and the West Coast of Africa"
+  },
+  {
+   "at": "p0235",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
  ]
 }
