@@ -118,6 +118,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A leaf fetched from IA's `page/n<N>.jpg` can be one leaf off from our `pNNNN` (*In Bamboo Lands*, 2026-12-16: n385 was p0386); confirm each by its folio before reading it.
 - A scan bound with another book (*Bush Life in Australia*, 2026-12-04, with *Western Barbary*): move the other book's page images out of the pages directory before `drive_cache.py pack`, and give the runs `--pages` (leaf numbers, `7-174`, not `p0007`); preflight `leaves` counts only leaves between the first and the last page file.
 
+- A catalogue whose first page prints title lines above its `# Contents` heading: a reading division just before it (a folding map after the index) takes those lines in (*A Woman’s Trek* p0519, 2026-12-22: caught by the rendered look). Type the heading first on that page.
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
