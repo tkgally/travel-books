@@ -1,0 +1,80 @@
+{
+ "id": "from-egypt-to-japan-field",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "From Egypt to Japan",
+ "short_title": "From Egypt to Japan",
+ "authors": [
+  {
+   "name": "Henry M. Field, D.D.",
+   "sort": "Field, Henry M."
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1905,
+ "edition_statement": "Nineteenth edition",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "fromegypttojapan00fiel",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   445
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Note"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "title": "From Egypt to Japan"
+  },
+  {
+   "at": "p0015",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "regions": [
+  "Egypt",
+  "India",
+  "Myanmar",
+  "Indonesia",
+  "Hong Kong",
+  "China",
+  "Japan"
+ ],
+ "period": "1875–1876",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "summary": "",
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "waivers": []
+}
