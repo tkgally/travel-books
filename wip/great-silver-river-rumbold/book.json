@@ -1,0 +1,68 @@
+{
+ "id": "great-silver-river-rumbold",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "The Great Silver River",
+ "subtitle": "Notes of a Residence in Buenos Ayres in 1880 and 1881",
+ "short_title": "The Great Silver River",
+ "authors": [
+  {
+   "name": "Sir Horace Rumbold",
+   "sort": "Rumbold, Horace",
+   "born": 1829,
+   "died": 1913
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1887,
+ "edition_statement": "First edition",
+ "regions": [
+  "Argentina",
+  "Uruguay",
+  "Brazil"
+ ],
+ "period": "1880–81",
+ "summary": "",
+ "source": {
+  "ia_identifier": "greatsilverriver00rumbrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  }
+ ],
+ "omitted_from_reading": "The half-title, printed contents, list of illustrations, and the title repeated above Chapter I are in the JSON only.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}

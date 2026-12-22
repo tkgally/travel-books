@@ -1,0 +1,6 @@
+judge opus: 8 spots on 4 pages: {'verified': 4, 'draft': 4}; cost $0.17
+p0206 #1 [draft, sure: medium] draft '<i>cannœ</i>' | verified '<i>cannæ</i>' | judge reads '<i>cannœ</i>'
+p0337 #1 [verified, sure: medium] draft 'birthplace' | verified 'birth-place' | judge reads 'birth-place'
+p0364 #1 [draft, sure: medium] draft '<sc>printed by</sc>' | verified 'PRINTED BY' | judge reads '<sc>printed by</sc>'
+p0364 #2 [draft, sure: medium] draft '<sc>spottiswoode and co., new-street square</sc>' | verified 'SPOTTISWOODE AND CO., NEW-STREET SQUARE' | judge reads '<sc>spottiswoode and co., new-street square</sc>'
+p0364 #3 [draft, sure: medium] draft '<sc>london</sc>' | verified 'LONDON' | judge reads '<sc>london</sc>'
