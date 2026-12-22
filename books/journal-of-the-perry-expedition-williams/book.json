@@ -1,0 +1,199 @@
+{
+ "id": "journal-of-the-perry-expedition-williams",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "A Journal of the Perry Expedition to Japan (1853–1854)",
+ "short_title": "A Journal of the Perry Expedition to Japan",
+ "authors": [
+  {
+   "name": "S. Wells Williams",
+   "sort": "Williams, S. Wells",
+   "born": 1812,
+   "died": 1884
+  },
+  {
+   "name": "F. W. Williams",
+   "sort": "Williams, F. W.",
+   "role": "editor"
+  }
+ ],
+ "place": "Yokohama",
+ "publisher": "Kelly & Walsh",
+ "year": 1910,
+ "edition_statement": "First edition (Transactions of the Asiatic Society of Japan, vol. XXXVII, part II, 1910)",
+ "regions": [
+  "Japan",
+  "China",
+  "Okinawa"
+ ],
+ "period": "1853–54",
+ "collection": "jatsi",
+ "summary": "S. Wells Williams, an American missionary printer at Canton, went with Commodore Perry’s squadron in 1853 and 1854 as interpreter; he had learned some Japanese from shipwrecked sailors. His diary covers both voyages, with stops in Lew Chew (Okinawa) and the Bonin Islands, the landing near Uraga, the treaty talks at Yokohama, and visits to Simoda and Hakodadi. It records meetings with officials, walks to collect plants, life on board, two Japanese who tried to get passage to the United States, and criticisms of Perry. Williams writes as a Christian missionary, calling the Japanese heathen. His son F. W. Williams edited the diary, printed in 1910.",
+ "source": {
+  "ia_identifier": "journalofperryex00swel",
+  "contributor": "Brown University Library",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   100,
+   101,
+   303,
+   304,
+   305,
+   306,
+   307
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0291",
+   "kind": "back"
+  },
+  {
+   "at": "p0295",
+   "kind": "back"
+  },
+  {
+   "at": "p0296",
+   "kind": "back"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0289-1"
+ ],
+ "omitted_from_reading": "The minutes of the Asiatic Society of Japan bound before and after the journal, its list of books received, and its list of officers are in the JSON only.",
+ "keep_hyphens": [
+  "p0097"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0025",
+   "starts": "On the 9th of April",
+   "title": "Canton and Macao to Lew Chew, April–May 1853"
+  },
+  {
+   "at": "p0031",
+   "starts": "Thursday, May 26th",
+   "title": "Lew Chew, May–June 1853"
+  },
+  {
+   "at": "p0051",
+   "starts": "Saturday, June 11th",
+   "title": "The Bonin Islands, June 1853"
+  },
+  {
+   "at": "p0060",
+   "starts": "Thursday, June 23rd",
+   "title": "Napa again, June–July 1853"
+  },
+  {
+   "at": "p0071",
+   "starts": "Friday, July 8th",
+   "title": "The squadron at Uraga, July 1853"
+  },
+  {
+   "at": "p0084",
+   "starts": "Tuesday, July 14th",
+   "title": "The landing at Kurihama, July 1853"
+  },
+  {
+   "at": "p0097",
+   "starts": "Tuesday, July 26th",
+   "title": "Napa and Hongkong, July–August 1853"
+  },
+  {
+   "at": "p0111",
+   "starts": "Wednesday, January 11th",
+   "title": "Back to Lew Chew, January–February 1854"
+  },
+  {
+   "at": "p0127",
+   "starts": "Saturday, February 11th",
+   "title": "Up the Bay of Yedo, February 1854"
+  },
+  {
+   "at": "p0140",
+   "starts": "Saturday, February 25th",
+   "title": "At Kanagawa, February–March 1854"
+  },
+  {
+   "at": "p0181",
+   "starts": "Friday, March 31st",
+   "title": "The treaty and after, March–April 1854"
+  },
+  {
+   "at": "p0194",
+   "starts": "Tuesday, April 18th",
+   "title": "Simoda, April–May 1854"
+  },
+  {
+   "at": "p0215",
+   "starts": "Wednesday, May 17th",
+   "title": "Hakodade, May–June 1854"
+  },
+  {
+   "at": "p0233",
+   "starts": "Wednesday, June 7th",
+   "title": "Simoda again, June 1854"
+  },
+  {
+   "at": "p0257",
+   "starts": "Saturday, July 1st",
+   "title": "Lew Chew and the return to China, July–August 1854"
+  }
+ ],
+ "notes_on_text": [
+  "The journal is printed without chapters; the division into dated sections and their titles were added for this edition.",
+  "The two small flags drawn in a line on p. 49 are shown by the characters ⊟ and ⌗.",
+  "Chinese and Japanese characters are typed as printed; a few rare ones may not show in every font."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "a blank leaf or endpaper before the title page, not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "a blank leaf or endpaper before the title page, not transcribed"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 7764,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "journal-of-the-perry-expedition-williams v1"
+ }
+}

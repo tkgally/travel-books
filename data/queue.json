@@ -5376,11 +5376,13 @@
    "place": "Yokohama",
    "publisher": "Kelly & Walsh, Ltd. (Transactions of the Asiatic Society of Japan, vol. XXXVII, part II)",
    "images": 304,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "JATSI 224. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met, rule 3 not (Scholarly Resources reprint, 1973): lower priority. Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; a quoted-sentence web search: nothing; Wikisource not fully checked. Rule 4: a dated diary by the expedition’s first interpreter, April 1853 to August 1854, edited by his son.",
    "note": "Brown University scan, 400 ppi, colour, clear on the pages looked at. Text pp. 1–259, prefatory note pp. i–ix, four plates (two sideways). Chinese and Japanese characters in the lines: type from full-size crops. No chapters: dated entries, needs titled sections. Minutes of the Asiatic Society after p. 259 are not part of the journal. About 105,000 words.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 375,
@@ -5480,11 +5482,13 @@
    "place": "London",
    "publisher": "Sampson Low, Son, and Marston",
    "images": 382,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only citations of it; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Hansebooks, Kessinger, HardPress, Franklin Classics, Creative Media Partners); a Spanish translation (Buenos Aires, 1870) does not count. Rule 4: first-hand: an English military apothecary at Asuncion in the 1860s, a journey inland, the war, his imprisonment and torture under Lopez, and his release; some chapters are on the country and the war, and ch. XIX (Taylor’s and Saguier’s narratives) and the appendix are partly by others. Not checked: Faded Page, Darwin Online, WorldCat, Distributed Proofreaders.",
    "note": "University of Connecticut colour scan of the second edition (1870, revised by the author; first edition 1869), 500 ppi, sharp on the pages looked at. Folios 1–332 continuous in the scandata, then the publisher’s catalogue. The title page promises a map and illustrations, but the scandata shows no plate leaves: look for them, and in the Toronto copy (seveneventfulye00mast, a foldout at leaf 30). A list of errata stands after the preface. Footnotes; many Spanish and some Guarani words. Scenes of cruelty; views on race of their time. About 125,000 words. Full scan check still to do.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 381,
@@ -5500,6 +5504,23 @@
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only citations of it; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the editions of 1889–1900 and print on demand only (the Ashford Press facsimile of 1985 is of his other book, Our Wherry in Wendish Lands). Rule 4: first-hand: two summers’ cruises (the first in 1887) by the author’s family in their own sailing barge through the lakes and canals of Friesland and round the Netherlands. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Google scan (Harvard) of the third edition, revised and enlarged (1890; first edition 1889), the only copy found on IA; bilevel but clean and sharp on three text pages looked at. Folios 7–457 run on in the scandata apart from the plates and pp. 446–448, which are unnumbered there: check them. About 50 pictures from pen-and-ink sketches, most on text pages and about nine on plates; folded maps may be cut (a map at leaf 195). Small pages, about 90,000 words; many Dutch and Frisian names and words. Full scan check still to do."
+  },
+  {
+   "order": 382,
+   "from": "jatsi",
+   "jatsi": 193,
+   "ia": "mytravelsinchin00singgoog",
+   "slug": "my-travels-in-china-japan-and-java-kapurthala",
+   "title": "My Travels in China, Japan and Java, 1903",
+   "author": "H. H. the Raja-i-Rajgan Jagatjit Singh of Kapurthala",
+   "year": 1905,
+   "place": "London",
+   "publisher": "Hutchinson & Co.",
+   "images": 355,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 193. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met; rule 3 NOT met (Kegan Paul, 2006, now sold by Routledge), so lower priority. Rule 1: Google scan (New York Public Library), text bilevel and sharp on the pages looked at; the running heads of pp. 2–224 looked at in small images of the whole PDF: no missing page seen. P. 168 is smeared there and is clear in the other scan, in.ernet.dli.2015.82990 (leaf n250). Rule 2: pg_catalog.csv (whole) and The Online Books Page: nothing; a web search by title and author: no free reading text. Rule 4: first-person record of a journey of October 1903 to February 1904. Not checked: Wikisource (its API refused, rate limit), a sentence search, WorldCat, every page for legibility.",
+   "note": "226 pp., about 45,000 words, five parts; no index seen. An Indian ruler’s tour: Colombo, Saigon, Shanghai, Pekin, Port Arthur, Japan (pp. 57–159: receptions, troops, an audience with the Emperor), Johore, and the courts of Java. PLATES: the page image looked at for the plate facing p. 68 (IA’s page viewer) is blank but for its caption, while IA’s PDF of the same item shows the halftones: take the plates from the PDF (4.4 MB, low resolution; quality to be judged at the scan check) and count them against the printed list (about 50). The DLI scan has them in plain black and white. The map (facing p. 226) is folded in the Google scan. One plate is an invitation printed in Japanese; a small table on p. 131 or near it. Passages of the OCR text read: plain diary style, short on description of ordinary people, good on ceremonies and hosts; opinions of the period on the Chinese and Javanese."
   }
  ],
  "rejected": [
