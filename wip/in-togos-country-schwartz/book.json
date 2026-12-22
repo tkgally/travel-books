@@ -1,0 +1,126 @@
+{
+ "id": "in-togos-country-schwartz",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "In Togo’s Country",
+ "subtitle": "Some Studies in Satsuma and Other Little Known Parts of Japan",
+ "short_title": "In Togo’s Country",
+ "authors": [
+  {
+   "name": "Henry B. Schwartz",
+   "sort": "Schwartz, Henry B."
+  }
+ ],
+ "place": "Cincinnati and New York",
+ "publisher": "Jennings and Graham; Eaton and Mains",
+ "year": 1908,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "intogoscountrys01schwgoog",
+  "contributor": "New York Public Library",
+  "hidden_leaves": []
+ },
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1893–1907",
+ "summary": "",
+ "frontispiece": "p0006-1",
+ "omitted_from_reading": "The printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations",
+   "title": "List of Illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter",
+   "title": "In Togo’s Country"
+  },
+  {
+   "at": "p0075",
+   "kind": "chapter",
+   "title": "A Pilgrimage to Zenkoji, the Mecca of Japan"
+  },
+  {
+   "at": "p0095",
+   "kind": "chapter",
+   "title": "In a Japanese Inn"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "title": "Writing with Bird Tracks"
+  },
+  {
+   "at": "p0121",
+   "kind": "chapter",
+   "title": "A Visit to the Scene of an Earthquake"
+  },
+  {
+   "at": "p0133",
+   "kind": "chapter",
+   "title": "Loo Choo—A Forgotten Kingdom"
+  },
+  {
+   "at": "p0183",
+   "kind": "chapter",
+   "title": "A Tramp through Snow-clad Japan"
+  },
+  {
+   "at": "p0197",
+   "kind": "chapter",
+   "title": "The First Consulate in Japan"
+  },
+  {
+   "at": "p0211",
+   "kind": "chapter",
+   "title": "Nagasaki—The City by the Jeweled Shore"
+  },
+  {
+   "at": "p0237",
+   "kind": "chapter",
+   "title": "After the War"
+  },
+  {
+   "at": "p0261",
+   "kind": "index",
+   "title": "Alphabetical Index of Contents"
+  },
+  {
+   "at": "p0265",
+   "kind": "glossary",
+   "title": "Glossary of Japanese Terms"
+  }
+ ]
+}

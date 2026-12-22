@@ -1,0 +1,74 @@
+{
+ "id": "sea-nile-desert-nigritia-churi",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Sea Nile, the Desert, and Nigritia",
+ "subtitle": "Travels in Company with Captain Peel, R.N., 1851–1852",
+ "short_title": "Sea Nile, the Desert, and Nigritia",
+ "authors": [
+  {
+   "name": "Joseph H. Churi",
+   "sort": "Churi, Joseph H."
+  }
+ ],
+ "place": "London",
+ "publisher": "Published by the Author",
+ "year": 1853,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "seaniledesertnig00churrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "Egypt",
+  "Sudan"
+ ],
+ "period": "1851–1852",
+ "summary": "",
+ "frontispiece": "p0006-1",
+ "omitted_from_reading": "The printed contents and the list of errata are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0323",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p0348",
+   "kind": "errata",
+   "title": "Errata"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ }
+}

@@ -1,0 +1,225 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0195: illegible mark 〓: 'Another letter was from the publisher of an American newspaper, sugges'
+[FAIL (54)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] not at the top of a page, dropped: p0115
+            - [[cont]] with nothing to continue, treated as a new block: p0181
+            - missing image file for p0006-1 (portrait of Admiral Togo in full dress uniform with sash and medals, his hand on the hilt of his sword)
+            - missing image file for p0023-1 (a long, low Japanese villa with tiled roofs, clipped shrubs before it and a wooded hillside behind, in a bamboo-pattern frame)
+            - missing image file for p0026-1 (Two potters at work in a workshop, with rows of small wares on boards, in an ornamental scrolled frame)
+            - missing image file for p0033-1 (photograph of a Japanese garden with a pond, rocks and bare trees, in a drawn bamboo frame)
+            - missing image file for p0043-1 (photograph of a large group of men in overcoats and uniforms standing on stone steps before gravestones and stone lanterns, in a bamboo-pattern frame)
+            - missing image file for p0047-1 (photograph of the volcano Sakurajima seen beyond dark trees and undergrowth, in an ornamental shaped frame)
+            - missing image file for p0051-1 (a huge camphor tree in a forest, with a person seated at the base of its trunk)
+            - missing image file for p0053-1 (oxen drawing carts loaded with long timbers, in an ornamental frame)
+            - missing image file for p0057-1 (Stone statue of the rice-field god in a wide hat, set above a fringe of straw, with a small tree beside it)
+            - missing image file for p0059-1 (Shore with dark pine trees, a stone wall and a beached boat, a hill behind, in a drawn bamboo frame)
+            - missing image file for p0062-1 (a Japanese house among trees and shrubs, with a path leading up to it)
+            - missing image file for p0066-1 (photograph of men in samurai armour standing before a crowd of students beside a tiled-roof building, with a flag at the right)
+            - missing image file for p0067-1 (a procession of students in old-time costume and tall headgear walking along a road, with onlookers at the side)
+            - missing image file for p0068-1 (photograph in two overlapping circles of stone lanterns and gravestones among trees)
+            - missing image file for p0079-1 (Mount Asama smoking behind farmhouses, trees and fields, in a bamboo frame)
+            - missing image file for p0087-1 (a horse-drawn covered omnibus standing beside stacked timber and a wooden building, with trees behind)
+            - missing image file for p0090-1 (diagram of two square dinner trays, numbered II and I, with circles showing the places of the numbered dishes)
+            - missing image file for p0099-1 (photograph of a two-storied Japanese inn with a signboard on the roof, a balcony, and people standing in front)
+            - missing image file for p0101-1 (Photograph, printed sideways in a drawn bamboo frame, of a group of people seated on the matted floor of a Japanese inn, with paper screens and a framed calligraphy panel above)
+            - missing image file for p0105-1 (photograph of a Japanese woman in a dark kimono standing in a garden with trees, a rock and a bamboo fence)
+            - missing image file for p0106-1 (oval photograph of a man standing in a stone-edged hot bath, a large jar at the left)
+            - missing image file for p0117-1 (the hiragana syllabary written with a brush in eight vertical columns, in the order of the Iroha poem)
+            - missing image file for p0119-1 (the name Kagoshima in Chinese characters, brush-written in three styles, one above another)
+            - missing image file for p0124-1 (patients and nurses in a makeshift hospital ward in a school-house)
+            - missing image file for p0129-1 (people clearing wreckage beside a collapsed thatched house, with a ladder against the roof)
+            - missing image file for p0130-1 (photograph of collapsed wooden houses, with a heap of broken timbers in the foreground and a large fallen roof behind)
+            - missing image file for p0132-1 (interior of a Japanese house wrecked by an earthquake, with tilted walls and debris on the matted floor)
+            - missing image file for p0137-1 (a tiled, two-roofed wooden city gate with trees behind it and a figure standing beneath)
+            - missing image file for p0138-1 (a large banyan tree with hanging aerial roots beside a tiled-roof building, a stone lantern in front)
+            - missing image file for p0142-1 (oval photograph of a sugar-making scene in a field, with thatched conical roofs, a horse and a standing figure)
+            - missing image file for p0143-1 (a woman seated at a low loom, weaving, with a large spinning wheel at the left)
+            - missing image file for p0145-1 (photograph of workers weaving Panama hats in a workshop, with finished hats and bundles of fibre, in a drawn bamboo frame)
+            - missing image file for p0152-1 (a tree beside a road and an inlet of water, in a circular vignette)
+            - missing image file for p0161-1 (Photograph of stone graves among pine trees beside a wall and tiled roof, in a drawn bamboo frame)
+            - missing image file for p0165-1 (a street market in Naha, with people, carts and a large sunshade, in a shaped vignette)
+            - missing image file for p0166-1 (photograph of two robed figures standing on a path before a hedge and trees)
+            - missing image file for p0168-1 (two women standing side by side, each carrying a large basket on her head)
+            - missing image file for p0169-1 (circular photograph of a woman's two tattooed hands and forearms)
+            - missing image file for p0172-1 (photograph of a hillside covered with tombs, the sea beyond)
+            - missing image file for p0175-1 (women in dark robes standing before a stone-walled shrine overhung by trees)
+            - missing image file for p0176-1 (Low school buildings with tiled roofs around a wide open yard, in an arched frame)
+            - missing image file for p0178-1 (a tile-roofed temple among shrubs, with a path and stone steps leading up to it)
+            - missing image file for p0182-1 (a missionary in a dark coat standing with an umbrella beside a seated porter with baggage on a carrying pole, before a stone wall, in a circular frame)
+            - missing image file for p0199-1 (engraved portrait of Townsend Harris, an elderly man with a long white beard, with his facsimile signature below)
+            - missing image file for p0207-1 (a temple building with a large, steep thatched roof, photographed in a vignette)
+            - missing image file for p0213-1 (a Japanese junk under sail on calm water, with low hills on the horizon, in a drawn bamboo frame)
+            - missing image file for p0219-1 (photograph of a waterside building with a water-wheel among blossoming trees, with a stony bank, a jet of water falling into the stream and hills beyond, in a drawn bamboo frame)
+            - missing image file for p0222-1 (a festival float in the form of a giant oil lamp, carried through a street among onlookers)
+            - missing image file for p0223-1 (photograph of a Japanese shrine with stone steps, lanterns and trees behind, in a bamboo-pole frame)
+            - missing image file for p0227-1 (Photograph in a drawn bamboo frame of stone grave monuments in the foreground, with temple buildings and a wooded hillside behind)
+            - missing image file for p0233-1 (photograph of a wooded hillside with large houses above a road, in a drawn bamboo frame)
+            - missing image file for p0236-1 (stone monuments behind a low chain railing beneath large trees, beside a path in a park)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 173: …andGrahamNewYork:EatonandMainsAdmiralHeihachiroTogo.Copyrigh… / …andGrahamNewYork:EatonandMains[Illustration:portraitofAdmira…
+[FAIL (23)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …' pictures. Thus, 山 used to be [[image: old form of the charact'…
+            - text: …'cter for mountain, three peaks]], a picture of a mountain. 日 w'…
+            - text: …'ure of a mountain. 日 was once [[image: old form of the charact'…
+            - text: …'ircle with a dot in the centre]], the sun. 子 was [[image: old '…
+            - text: …' the centre]], the sun. 子 was [[image: old form of the charact'…
+            - text: …'d a single stroke for the legs]], a rude picture of a child, t'…
+            - text: …'gs seem to be bound together. [[image: old form of the charact'…
+            - text: …'ving up and roots curving down]], now written 木, evidently dep'…
+            - text: …' to America, any orders for du〓 〓f them would only have e〓 〓o'…
+            - text: …'o America, any orders for du〓 〓f them would only have e〓 〓oul'…
+            - text: …' du〓 〓f them would only have e〓 〓ould he, with a house o〓 〓 w'…
+            - text: …'u〓 〓f them would only have e〓 〓ould he, with a house o〓 〓 whi'…
+            - text: …'ve e〓 〓ould he, with a house o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓'…
+            - text: …' e〓 〓ould he, with a house o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓'…
+            - text: …'d he, with a house o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓'…
+            - text: …'with a house o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himse'…
+            - text: …'th a house o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself'…
+            - text: …'ouse o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself to bu'…
+            - text: …'se o〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself to buil'…
+            - text: …'〓 〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself to build up'…
+            - text: …'〓 which 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself to build up a'…
+            - text: …'h 〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself to build up a big t'…
+            - text: …'〓 a li〓 〓 ever〓 〓e m〓 〓 in J〓 〓 himself to build up a big tra'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (52)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0213-1.jpg'
+            - web 12.html: missing image 'images/p0219-1.jpg'
+            - web 12.html: missing image 'images/p0222-1.jpg'
+            - web 12.html: missing image 'images/p0223-1.jpg'
+            - web 12.html: missing image 'images/p0227-1.jpg'
+            - web 12.html: missing image 'images/p0233-1.jpg'
+            - web 12.html: missing image 'images/p0236-1.jpg'
+            - web 01.html: missing image 'images/p0006-1.jpg'
+            - web 05.html: missing image 'images/p0079-1.jpg'
+            - web 05.html: missing image 'images/p0087-1.jpg'
+            - web 05.html: missing image 'images/p0090-1.jpg'
+            - web 08.html: missing image 'images/p0124-1.jpg'
+            - web 08.html: missing image 'images/p0129-1.jpg'
+            - web 08.html: missing image 'images/p0130-1.jpg'
+            - web 08.html: missing image 'images/p0132-1.jpg'
+            - web 09.html: missing image 'images/p0137-1.jpg'
+            - web 09.html: missing image 'images/p0138-1.jpg'
+            - web 09.html: missing image 'images/p0142-1.jpg'
+            - web 09.html: missing image 'images/p0143-1.jpg'
+            - web 09.html: missing image 'images/p0145-1.jpg'
+            - web 09.html: missing image 'images/p0152-1.jpg'
+            - web 09.html: missing image 'images/p0161-1.jpg'
+            - web 09.html: missing image 'images/p0165-1.jpg'
+            - web 09.html: missing image 'images/p0166-1.jpg'
+            - web 09.html: missing image 'images/p0168-1.jpg'
+            - web 09.html: missing image 'images/p0169-1.jpg'
+            - web 09.html: missing image 'images/p0172-1.jpg'
+            - web 09.html: missing image 'images/p0175-1.jpg'
+            - web 09.html: missing image 'images/p0176-1.jpg'
+            - web 09.html: missing image 'images/p0178-1.jpg'
+            - web 09.html: missing image 'images/p0182-1.jpg'
+            - web 04.html: missing image 'images/p0023-1.jpg'
+            - web 04.html: missing image 'images/p0026-1.jpg'
+            - web 04.html: missing image 'images/p0033-1.jpg'
+            - web 04.html: missing image 'images/p0043-1.jpg'
+            - web 04.html: missing image 'images/p0047-1.jpg'
+            - web 04.html: missing image 'images/p0051-1.jpg'
+            - web 04.html: missing image 'images/p0053-1.jpg'
+            - web 04.html: missing image 'images/p0057-1.jpg'
+            - web 04.html: missing image 'images/p0059-1.jpg'
+            - web 04.html: missing image 'images/p0062-1.jpg'
+            - web 04.html: missing image 'images/p0066-1.jpg'
+            - web 04.html: missing image 'images/p0067-1.jpg'
+            - web 04.html: missing image 'images/p0068-1.jpg'
+            - web 07.html: missing image 'images/p0117-1.jpg'
+            - web 07.html: missing image 'images/p0119-1.jpg'
+            - web 11.html: missing image 'images/p0199-1.jpg'
+            - web 11.html: missing image 'images/p0207-1.jpg'
+            - web 06.html: missing image 'images/p0099-1.jpg'
+            - web 06.html: missing image 'images/p0101-1.jpg'
+            - web 06.html: missing image 'images/p0105-1.jpg'
+            - web 06.html: missing image 'images/p0106-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/01.xhtml(15,152): Referenced resource "OEBPS/images/p0006-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(12,175): Referenced resource "OEBPS/images/p0023-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(14,152): Referenced resource "OEBPS/images/p0026-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(22,140): Referenced resource "OEBPS/images/p0033-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(33,199): Referenced resource "OEBPS/images/p0043-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(38,156): Referenced resource "OEBPS/images/p0047-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(43,128): Referenced resource "OEBPS/images/p0051-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(46,117): Referenced resource "OEBPS/images/p0053-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(53,156): Referenced resource "OEBPS/images/p0057-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(57,149): Referenced resource "OEBPS/images/p0059-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(59,119): Referenced resource "OEBPS/images/p0062-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(67,176): Referenced resource "OEBPS/images/p0066-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(69,161): Referenced resource "OEBPS/images/p0067-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/04.xhtml(71,133): Referenced resource "OEBPS/images/p0068-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/05.xhtml(13,124): Referenced resource "OEBPS/images/p0079-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/05.xhtml(28,151): Referenced resource "OEBPS/images/p0087-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/05.xhtml(34,159): Referenced resource "OEBPS/images/p0090-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/06.xhtml(13,160): Referenced resource "OEBPS/images/p0099-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/06.xhtml(16,226): Referenced resource "OEBPS/images/p0101-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/06.xhtml(21,156): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/06.xhtml(26,134): Referenced resource "OEBPS/images/p0106-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/07.xhtml(23,234): Referenced resource "OEBPS/images/p0117-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/07.xhtml(29,140): Referenced resource "OEBPS/images/p0119-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/08.xhtml(13,116): Referenced resource "OEBPS/images/p0124-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/08.xhtml(23,140): Referenced resource "OEBPS/images/p0129-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/08.xhtml(26,167): Referenced resource "OEBPS/images/p0130-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/08.xhtml(29,153): Referenced resource "OEBPS/images/p0132-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/09.xhtml(11,137): Referenced resource "OEBPS/images/p0137-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/09.xhtml(13,150): Referenced resource "OEBPS/images/p0138-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-yj0cyiag/books/in-togos-country-schwartz/in-togos-country-schwartz.epub/OEBPS/text/09.xhtml(17,160): Referenced resource "OEBPS/images/p0142-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0046: … trying to per-|petuate feudal … (hyphen removed; check)
+            - hyphen join at p0061: …to be well pat-|ronized, there … (hyphen removed; check)
+            - hyphen join at p0090: …tty little tea-|house perched o… (hyphen removed; check)
+            - hyphen join at p0112: …iginally hiero-|glyphics, or pi… (hyphen removed; check)
+            - hyphen join at p0203: … a sharp whist-|ling was heard,… (hyphen removed; check)
+            - (and 17 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - osaka: osaka (p0029, p0142, p0263); ōsaka (p0073)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0097: “digust” — “disgust” is common (368; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0028: “RO RO” in …t, Will naught avail.— RO RO no uye mo…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0055: “playground” (the book also has it hyphenated, 1×)
+            - p0103: “horseradish” (the book also has it hyphenated, 1×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0193: 'and I prepared to follow the advice. I was just bargaining f'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: in-togos-country-schwartz v1 — 164 to fix, 0 waived; to look at: hyphen-joins 6, accents 1, rare-forms 1, doubled-words 1, closed-compounds 2, after-block 1 — tools@7ad37481e 2026-12-22

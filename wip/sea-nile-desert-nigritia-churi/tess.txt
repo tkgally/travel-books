@@ -1,0 +1,190 @@
+# tess_compare: 342 pages; 135 word items; 51 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 40 against the book's 48 (0.83): small type typed as body text?
+p0016: pitch 42 against the book's 48 (0.88): small type typed as body text?
+p0061: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0064: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0066: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0087: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0095: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0098: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0106: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0114: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0116: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0117: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0118: pitch 35 against the book's 48 (0.73): small type typed as body text?
+p0119: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0122: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0146: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0157: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0169: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0170: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0181: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0199: pitch 35 against the book's 48 (0.73): small type typed as body text?
+p0200: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0201: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0202: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0323: pitch 41 against the book's 48 (0.85): small type typed as body text?
+p0324: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0325: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0326: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0327: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0328: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0329: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0330: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0331: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0332: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0333: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0334: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0335: pitch 39 against the book's 48 (0.81): small type typed as body text?
+p0336: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0337: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0338: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0339: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0340: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0341: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0342: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0343: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0344: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0345: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0346: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0348: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0092: 6 lines set closer from y 950 (gap under 0.96 of the book's 48): small type typed as body text?
+p0093: 5 lines set closer from y 264 (gap under 0.96 of the book's 48): small type typed as body text?
+## Words
+p0006: print?   file “Tropical”, tesseract “Tropieal”
+p0007: print?   file “Sailors”, tesseract “Suilors”
+p0009: print?   file “hope”, tesseract “nops,”
+p0009: print?   file “Arabic”, tesseract “Arabie”
+p0009: print?   file “use”, tesseract “useof”
+p0011: print?   file “very”, tesseract “yery”
+p0011: print?   file “Corosco”, tesseract “Coroseo,”
+p0017: print?   file “After”, tesseract “Arver”
+p0027: print?   file “point”, tesseract “pomt”
+p0038: print?   file “greetings”, tesseract “ereetings”
+p0040: misread? file “wlthout”, tesseract “without”
+p0040: print?   file “travel”, tesseract “trayel”
+p0042: print?   file “near”, tesseract “uear”
+p0042: print?   file “sound”, tesseract “sowad,”
+p0044: print?   file “Hardly”, tesseract “Harpty”
+p0053: print?   file “Iakauagia”, tesseract “Jakauagia”
+p0060: print?   file “During”, tesseract “Durine”
+p0061: print?   file “when”, tesseract “wher”
+p0063: print?   file “morrat”, tesseract “morras’””
+p0064: print?   file “before”, tesseract “hefore”
+p0064: print?   file “voice”, tesseract “yoice,”
+p0072: print?   file “buff”, tesseract “buf””
+p0087: print?   file “refreshed”, tesseract “refreshod”
+p0087: print?   file “sell”, tesseract “scll,”
+p0087: print?   file “Arabic”, tesseract “Arabie”
+p0090: print?   file “not”, tesseract “noi”
+p0094: print?   file “return”, tesseract “retum”
+p0095: print?   file “enquired”, tesseract “enquived”
+p0095: print?   file “must”, tesseract “inust”
+p0095: print?   file “gentleman”, tesseract “gentleinan”
+p0098: print?   file “carry”, tesseract “earry”
+p0118: misread? file “surfaee”, tesseract “surface,”
+p0125: print?   file “irrigated”, tesseract “wrigated”
+p0126: print?   file “giraffes”, tesseract “(girafjes).”
+p0128: print?   file “Whilst”, tesseract “Wuitst”
+p0138: print?   file “laughingly”, tesseract “laughingl”
+p0138: print?   file “under”, tesseract “unde”
+p0142: print?   file “Iakauagia”, tesseract ““Takauagia”
+p0142: print?   file “replied”, tesseract “Ireplied,”
+p0150: print?   file “camel”, tesseract “eamel,”
+p0155: print?   file “Arabic”, tesseract “Arabie”
+p0155: print?   file “Cordofan”, tesseract “Cordofun.”
+p0155: print?   file “unknown”, tesseract “wnknown,”
+p0157: print?   file “houses”, tesseract “honses”
+p0157: print?   file “cruelty”, tesseract “eruelty”
+p0160: print?   file “Iakauagia”, tesseract “Takauagia”
+p0170: misread? file “pieccs”, tesseract “pieces”
+p0170: print?   file “Kartum”, tesseract “Kartu.”
+p0172: print?   file “lady”, tesseract “Indy”
+p0177: print?   file “The”, tesseract “Tux”
+p0178: print?   file “once”, tesseract “onee”
+p0180: print?   file “movement”, tesseract “moyement”
+p0183: print?   file “against”, tesseract “agairist”
+p0183: print?   file “Lobaied”, tesseract “Lobiied”
+p0183: print?   file “thought”, tesseract “thouglit”
+p0183: print?   file “Desert”, tesseract “Desért”
+p0183: print?   file “colour”, tesseract “eolour,”
+p0185: print?   file “Being”, tesseract “Berne”
+p0186: print?   file “Shiek”, tesseract “Shick”
+p0186: print?   file “etc”, tesseract “ete,”
+p0188: print?   file “Shiek”, tesseract “Shick,”
+p0199: print?   file “Shiek”, tesseract “Shick”
+p0199: print?   file “Arabic”, tesseract “Arabie”
+p0203: print?   file “fever”, tesseract “feyer”
+p0222: print?   file “Medir”, tesseract “Mediz,”
+p0222: print?   file “medicine”, tesseract “dicine,”
+p0225: print?   file “called”, tesseract “ealled”
+p0228: print?   file “hope”, tesseract ““Ihope”
+p0229: print?   file “stopped”, tesseract “siopped”
+p0231: print?   file “Iakauagia”, tesseract “Jakauagia,”
+p0236: print?   file “very”, tesseract “yery”
+p0236: print?   file “Iakauagia”, tesseract “Takauagia,””
+p0238: print?   file “copy”, tesseract “eopy”
+p0238: print?   file “Iakauagia”, tesseract ““Jakauagia”
+p0238: print?   file “Iakauagia”, tesseract “akauagia”
+p0242: print?   file “travellers”, tesseract “trayellers”
+p0244: print?   file “Thanks”, tesseract “Tuanks”
+p0247: print?   file “ancarib”, tesseract “anearib,”
+p0248: print?   file “gave”, tesseract “gaye”
+p0251: print?   file “Iakauagia”, tesseract ““Takauagia!”
+p0251: print?   file “wife”, tesseract “wifé”
+p0253: print?   file “arose”, tesseract “arosz”
+p0253: print?   file “Iakauagia”, tesseract ““Takauagia;”
+p0254: print?   file “magic”, tesseract “magie”
+p0255: print?   file “four”, tesseract “fowr”
+p0259: print?   file “themselves”, tesseract “themselyes.”
+p0259: print?   file “called”, tesseract “ealled,”
+p0260: print?   file “Iakauagia”, tesseract “Takauagia;”
+p0261: print?   file “excite”, tesseract “exvite”
+p0261: print?   file “gave”, tesseract “gaye”
+p0262: print?   file “Ismael”, tesseract ““Tsmael,””
+p0265: print?   file “travelled”, tesseract “trayelled”
+p0266: print?   file “distinct”, tesseract “distinet”
+p0267: print?   file “Cucco”, tesseract “Cueco”
+p0268: print?   file “the”, tesseract “Ifthe”
+p0270: print?   file “mercy”, tesseract “merey”
+p0271: print?   file “land”, tesseract “Jand”
+p0271: print?   file “very”, tesseract “yery”
+p0273: print?   file “discussion”, tesseract “diseussion”
+p0273: print?   file “Corosco”, tesseract “Coroseo”
+p0277: print?   file “asked”, tesseract “askep”
+p0277: print?   file “ever”, tesseract “eyer,”
+p0280: print?   file “invite”, tesseract “inyite”
+p0280: print?   file “gave”, tesseract “gaye”
+p0281: print?   file “never”, tesseract “neyer”
+p0281: print?   file “excuse”, tesseract “exeuse”
+p0283: print?   file “Leaving”, tesseract “Lavine”
+p0291: print?   file “Iakauagia”, tesseract “Takauagia”
+p0294: print?   file “carry”, tesseract “earry”
+p0295: print?   file “Leaving”, tesseract “Lzavinc”
+p0296: print?   file “Corosco”, tesseract “Coroseo”
+p0298: print?   file “Corosco”, tesseract “Coroseo.”
+p0304: print?   file “Tandem”, tesseract “Zandem”
+p0305: print?   file “biscuits”, tesseract “biseuits”
+p0306: print?   file “Corosco”, tesseract “Coroseo,”
+p0306: print?   file “vegetable”, tesseract “yegetable.”
+p0307: print?   file “came”, tesseract “eame,”
+p0309: print?   file “morning”, tesseract “morniig”
+p0311: print?   file “and”, tesseract “ahd”
+p0311: print?   file “place”, tesseract “plaee”
+p0311: print?   file “buff”, tesseract “buf?”
+p0311: print?   file “cried”, tesseract “eried”
+p0317: print?   file “land”, tesseract “Jand.”
+p0318: print?   file “ourselves”, tesseract “ourselyes”
+p0319: print?   file “called”, tesseract “ealled”
+p0327: print?   file “very”, tesseract “yery”
+p0330: print?   file “conclude”, tesseract “concludé”
+p0330: print?   file “bachshish”, tesseract “dachshish,”
+p0331: print?   file “loves”, tesseract “loyes”
+p0334: print?   file “Coro”, tesseract “Ooro,”
+p0337: print?   file “thou”, tesseract “Othou,””
+p0339: print?   file “Coro”, tesseract “Ooro.”
+p0341: print?   file “province”, tesseract “proyince”
+p0346: print?   file “Every”, tesseract “Eyery”
+p0347: print?   file “travel”, tesseract “trayel”

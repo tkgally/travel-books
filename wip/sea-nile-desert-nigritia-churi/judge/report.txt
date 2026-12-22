@@ -1,0 +1,7 @@
+judge opus: 6 spots on 6 pages: {'draft': 2, 'verified': 4}; cost $0.26
+p0103 #1 [draft, sure: low] draft 'dominandœ' | verified 'dominandæ' | judge reads 'dominandœ'
+p0127 #1 [verified, sure: medium] draft 're Piedmonti, after' | verified 're Piedmonti. after' | judge reads 're Piedmonti. after'
+p0146 #1 [verified, sure: medium] draft 'To succeed in his' | verified 'To succeeed in his' | judge reads 'To succeeed in his'
+p0160 #1 [draft, sure: low] draft 'They laughed, and' | verified 'They laughed. and' | judge reads 'They laughed, and'
+p0170 #1 [verified, sure: medium] draft 'aker in pieces is' | verified 'aker in pieccs is' | judge reads 'aker in pieccs is'
+p0333 #1 [verified, sure: medium] draft 'taltalliro haltaro.' | verified 'tallalliro hallaro.' | judge reads 'tallalliro hallaro.'
