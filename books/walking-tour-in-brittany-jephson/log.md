@@ -4,7 +4,7 @@ IA: narrativeofwalki00jeph
 Eligibility: re-checked 2026-12-22 (queue row, vetted the same day).
 
 ## Status
-Stage reached: scan checked, Drive cache (by subagent), pictures cropped, Opus draft running. Next step: corrections, review, judge. Half-finished: metadata.
+Stage reached: published (v1, 2026-12-22).
 
 ## Page map
 p0001 cover (title not readable: cover.jpg is the title page) · p0006 frontispiece (stereo half) · p0007 title · p0009–p0012 preface · p0013–p0018 contents · p0019–p0022 list of stereographs · p0025 folding map (p0026 second shot, left panel) · p0027–p0131 = pp. 1–105 · p0132–p0133 second shots (hidden) · p0134–p0377 = pp. 106–349 · p0378–p0380 index.
