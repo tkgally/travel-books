@@ -1,0 +1,11 @@
+judge opus: 10 spots on 8 pages: {'neither': 4, 'verified': 3, 'draft': 3}; cost $0.35
+p0071 #1 [neither, sure: medium] draft 'ipoindite' | verified 'ipoinäite' | judge reads 'ipoinàite'
+p0206 #1 [verified, sure: low] draft '‘conformé’' | verified '‘conformè’' | judge reads '‘conformè’'
+p0206 #2 [verified, sure: medium] draft 'Paso Pucú' | verified 'Paso Pucù' | judge reads 'Paso Pucù'
+p0297 #1 [verified, sure: low] draft 'Asúncion' | verified 'Asuncion' | judge reads 'Asuncion'
+p0304 #1 [neither, sure: medium] draft 'Bolivar' | verified 'Bolívar' | judge reads 'Bolìvar'
+p0321 #1 [draft, sure: medium] draft 'posite shore, but' | verified 'posite shore. but' | judge reads 'posite shore, but'
+p0378 #1 [neither, sure: medium] draft '*** The Annual' | verified '⁂ The Annual' | judge reads '*⁎* The Annual'
+p0378 #2 [neither, sure: medium] draft '*** Volume II.' | verified '⁂ Volume II.' | judge reads '*⁎* Volume II.'
+p0383 #1 [draft, sure: low] draft ' Bracebridge; or,' | verified ' Bracebridge: or,' | judge reads ' Bracebridge; or,'
+p0386 #1 [draft, sure: low] draft 'am and Wilkins' | verified 'am and Wilkius' | judge reads 'am and Wilkins'
