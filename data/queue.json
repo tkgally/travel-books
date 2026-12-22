@@ -5393,10 +5393,11 @@
    "place": "London",
    "publisher": "Kegan Paul, Trench & Co.",
    "images": 444,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "JATSI 66. Vetted 2026-12-22 (Opus subagent; first looked at 2026-11-20 and held for its maps, which no longer hold a book back). Rules 1, 2, and 4 met, rule 3 not: lower priority. Rule 2: pg_catalog.csv (whole): none; The Online Books Page: only HathiTrust page images; Wikisource: author page only; a quoted-sentence web search: no text. Rule 3: reprinted by Ganesha / Edition Synapse (Japan in English, 2004 or 2005). Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
-   "note": "Google scan of the Oxford copy, near-bilevel, about 2790 × 4440 px; type sharp on pages looked at. Text pp. 1–361 (leaf = page + 12); title leaf 7, preface 9–10, contents 11; catalogue from leaf 393. Three folding maps after the text (leaves 375–392), not usable as scanned: leave out and say so unless the scan check finds them. No other illustrations. Other copy eightyearsinjap00holtgoog only to settle single spots. Macrons in Japanese names. Fifteen chapters. A civil engineer's work on the railways and journeys; about 105,000 words."
+   "note": "Google scan of the Oxford copy, near-bilevel, about 2790 × 4440 px; type sharp on pages looked at. Text pp. 1–361 (leaf = page + 12); title leaf 7, preface 9–10, contents 11; catalogue from leaf 393. Three folding maps after the text (leaves 375–392), not usable as scanned: leave out and say so unless the scan check finds them. No other illustrations. Other copy eightyearsinjap00holtgoog only to settle single spots. Macrons in Japanese names. Fifteen chapters. A civil engineer's work on the railways and journeys; about 105,000 words.",
+   "started": "2026-12-22"
   },
   {
    "order": 376,
@@ -5408,10 +5409,11 @@
    "place": "London",
    "publisher": "T. Cautley Newby",
    "images": 260,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rules 2–4: no text found (pg_catalog, Online Books Page, Wikisource, web searches); only print-on-demand reprints; first-hand (a British consul's wife in Nicaragua, Salvador, and Lagos). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of California scan, 400 ppi; leaf = page + 11; errata list of three items; no illustrations found; catalogue after the text; about 40,000 words. Full scan check still to do."
+   "note": "University of California scan, 400 ppi; leaf = page + 11; errata list of three items; no illustrations found; catalogue after the text; about 40,000 words. Full scan check still to do.",
+   "started": "2026-12-22"
   },
   {
    "order": 377,
