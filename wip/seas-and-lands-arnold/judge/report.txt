@@ -1,6 +1,0 @@
-judge opus: 5 spots on 5 pages: {'draft': 3, 'verified': 2}; cost $0.21
-p0059 #1 [draft, sure: medium] draft 'or mountains; but' | verified 'or mountains: but' | judge reads 'or mountains; but'
-p0061 #1 [draft, sure: low] draft 'ed the horseshoe' | verified 'ed the horse-shoe' | judge reads 'ed the horse-⏎shoe (hyphen falls at the line end, so the scan cannot settle horseshoe vs horse-shoe)'
-p0133 #1 [verified, sure: medium] draft 'libraries and museums' | verified 'libraries aud museums' | judge reads 'libraries aud museums'
-p0561 #1 [verified, sure: low] draft 'Yokogawa, whence' | verified 'Yokogawa. whence' | judge reads 'Yokogawa. whence'
-p0621 #1 [draft, sure: low] draft 'Hiakuninshiu, volume' | verified 'Hiakuninshiu. volume' | judge reads 'Hiakuninshiu, volume'
