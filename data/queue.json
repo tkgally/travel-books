@@ -5548,6 +5548,53 @@
    "started": "2026-12-22",
    "version": 1,
    "published": "2026-12-22"
+  },
+  {
+   "order": 384,
+   "from": "jatsi",
+   "jatsi": 23,
+   "ia": "yedopekingnarrat00fort_1",
+   "slug": "yedo-and-peking-fortune",
+   "title": "Yedo and Peking: A Narrative of a Journey to the Capitals of Japan and China",
+   "author": "Robert Fortune",
+   "year": 1863,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 476,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 23. Vetted 2026-12-22 (Sonnet subagent). Rules 1 and 4 met; rules 2 and 3 NOT met, so lower priority. Rule 1: Princeton Theological Seminary scan, colour, first edition; folios continuous by the OCR running heads. Rule 2: a web edition at kellscraft.com/YedoandPeking/ (never use it, even as a check); pg_catalog.csv: not in it; The Online Books Page: HathiTrust page images only. Rule 3: reprinted by Cambridge University Press (2012) and Ganesha/Edition Synapse (2003). Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Text pp. 1–388, index 389–395, Murray's list of January 1863 from about leaf 439. Frontispiece folding and tinted (leaf 9), plates facing pp. 42, 47, 57, 81, 125 (sideways), 161, 165, 378, wood engravings, a map at the end (leaf 437). 23 chapters with summary heads; Latin plant names in italics. About 100,000 words."
+  },
+  {
+   "order": 385,
+   "ia": "lostamidfogssket00mccr",
+   "slug": "lost-amid-the-fogs-mccrea",
+   "title": "Lost Amid the Fogs: Sketches of Life in Newfoundland",
+   "author": "R. B. McCrea [Robert Barlow McCrea]",
+   "year": 1869,
+   "place": "London",
+   "publisher": "Sampson Low, Son, & Marston",
+   "images": 340,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv: none; The Online Books Page: HathiTrust page images only; Wikisource and a quoted-sentence search: no text. Rule 3: print on demand and microform only. Rule 4: first-hand: about three years at St John's. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource only by an ordinary search.",
+   "note": "Library of Congress colour scan, 500 ppi. Folios 2–299 without a gap by the scandata. Colour frontispiece mounted sideways. About 85,000 words with a publisher's catalogue. Full scan check still to do."
+  },
+  {
+   "order": 386,
+   "ia": "onhorsebackthrou00falc",
+   "slug": "on-horseback-through-nigeria-falconer",
+   "title": "On Horseback through Nigeria; or, Life and Travel in the Central Sudan",
+   "author": "J. D. Falconer [John Downie Falconer]",
+   "year": 1911,
+   "place": "London",
+   "publisher": "T. Fisher Unwin",
+   "images": 398,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv: only the author's geology of Northern Nigeria; no text of this book found. Rule 3: print on demand only. Rule 4: first-hand: the Mineral Survey's principal officer's journeys to Lake Chad, Kano and Sokoto. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource only by an ordinary search.",
+   "note": "University of California colour scan, 400 ppi. Folios to 312 (pp. 307–308 unnumbered but present). Frontispiece and 31 plates (not yet looked at), folded sketch map, index, advertisements. About 80,000 words. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7007,6 +7054,11 @@
   {
    "title": "Mayo, Sport in Abyssinia (1876), sportinabyssinia00mayo",
    "why": "Project Gutenberg (#43606)",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Hayes, The Land of Desolation (1871), landofdesolation00hayeiala",
+   "why": "Project Gutenberg (#59217)",
    "checked": "2026-12-22"
   }
  ]

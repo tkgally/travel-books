@@ -556,3 +556,10 @@ New South Wales, whose text looks like OCR with little or no correction, counts 
 and suggested counting it as unproofread and doing the book. Tom: “Yes, we can do that book.”
 
 ## Questions for Tom
+
+1. **The corrections pass (2026-12-22).** The Sonnet pass over every page is about 30% of the model cost ($31 for
+   today's three books) and gave them 24 places to judge, of which the judge took Sonnet’s reading in 9; in
+   *Brittany* the three of those that changed words were all overturned on the scan. May a session test on a sample
+   whether the pass can be dropped or replaced by something cheaper, and act on the result? It is the only second
+   reading of most pages, and your rule is that no text has a single model as writer and checker. Until you answer,
+   the pipeline stays as it is.
