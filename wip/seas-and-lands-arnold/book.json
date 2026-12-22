@@ -82,5 +82,16 @@
   "Chapter XL begins with a sailing from Kobe planned for “to-morrow, February 13”. The later dates in the chapter (Nagasaki on 14 January, Hong Kong left on 22 January, Aden on 13 February 1891) show that January is meant. The text is left as printed.",
   "The printed contents gives page 359 for Chapter XXVI, which is not where the chapter begins."
  ],
- "omitted_from_reading": "The printed contents, the list of illustrations, and the index are in the JSON only."
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the index are in the JSON only.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5316,
+  "differences": 3,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "seas-and-lands-arnold v1"
+ }
 }
