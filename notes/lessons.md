@@ -118,6 +118,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A leaf fetched from IA's `page/n<N>.jpg` can be one leaf off from our `pNNNN` (*In Bamboo Lands*, 2026-12-16: n385 was p0386); confirm each by its folio before reading it.
 - A scan bound with another book (*Bush Life in Australia*, 2026-12-04, with *Western Barbary*): move the other book's page images out of the pages directory before `drive_cache.py pack`, and give the runs `--pages` (leaf numbers, `7-174`, not `p0007`); preflight `leaves` counts only leaves between the first and the last page file.
 
+- A catalogue whose first page prints title lines above its `# Contents` heading: a reading division just before it (a folding map after the index) takes those lines in (*A Woman’s Trek* p0519, 2026-12-22: caught by the rendered look). Type the heading first on that page.
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
@@ -227,6 +229,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - An opening quotation mark left out in print (a reply set as “guns, They’re dreaming, Sir,”): preflight `quote-balance` lists it; look on the scan and mark `[[corr They’re|“They’re]]` (*Letters from China & Japan*, 2 places).
 
 - Faint print (hairlines lost on many rectos, *Seas and Lands*, 2026-12-22): spot-readers mark misprints where a letter is only broken. Have every new `[[corr]]` checked on a full-resolution leaf by a second reader (37 of 37 stood); a full stop before a lower-case word in such a book is usually a comma whose tail did not print.
+
+- Worn stereotype plates (*From Egypt to Japan*, 19th printing, 2026-12-22): a full stop with no trace on the page is text lost in the print, not a printer's error: `[[supplied .]]`, not `[[corr]]` (49 such; a spot-reader first marked them `[[corr]]`, which would have listed them all as misprints). The models silently supply many; a broken letter still recognizable is transcribed as set.
 
 ## Trigger: accented names and foreign words (many diacritics)
 - The judge sided with the verifier's small capitals at seven chapter openings printed as a drop capital and full capitals (*Motoring in the Balkans*, 2026-12-10); preflight `openings` listed them and the spot-read settled them. It also took ž for a printed ź and č for ć (Croatian names): every diacritic group on crops.
