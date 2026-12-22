@@ -2383,6 +2383,11 @@ class Misprints(unittest.TestCase):
                  ("p0041", "on the 4<sup>th</sup> of May, the 21th day; 5 th. Wi’ th’ lads")]
         self.assertEqual([i.split(":")[0] for i in preflight.check_misprints(pages)], ["p0017", "p0097"])
 
+    def test_non_words_of_highways(self):
+        """*Highways and Byeways in Japan* (2026-12-22): “wth” and “Yokohoma” printed, not marked by any stage."""
+        pages = [("p0315", "eaten wth rice"), ("p0054", "we sailed from Yokohoma")]
+        self.assertEqual([i.split(":")[0] for i in preflight.check_misprints(pages)], ["p0315", "p0054"])
+
     def test_observe(self):
         self.assertEqual(preflight.CHECKS["misprints"][0], "observe")
 

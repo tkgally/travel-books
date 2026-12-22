@@ -589,6 +589,7 @@ MISPRINTS = {
     "aaid", "beeu", "tbem", "tliem", "ouly", "anv", "bave",
     "iustead", "wc", "ofl",                 # *The Bridal and the Bridle* (2026-11-22): found by the spot-read only
     "th",                                   # “depôt of th Pacific” (*Cordillera and Pampa*, a reader, issue #169)
+    "wth", "yokohoma",                      # *Highways and Byeways* (2026-12-22): copied faithfully by every stage
 }
 
 

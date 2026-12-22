@@ -63,9 +63,8 @@
             - mela: mela (p0013, p0145); méla (p0150, p0152, p0154, p0155, p0159, p0267)
             - seemed: seemed (p0053, p0076, p0087, p0099, p0109, p0116…); seemèd (p0117)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0105: “elongate” — “elongated” is common (67; a letter dropped or transposed?)
-            - p0231: “meting” — “meeting” is common (1749; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0105: “elongate” — “elongated” is common (69; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …. Field, an American clergyman, left Constantinople with his niece late in 1875 and travelled east until…
@@ -101,4 +100,4 @@
             - p0435: “glory We” in …us once more in all his glory  We were to embark…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: from-egypt-to-japan-field v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 2, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@247ca460f 2026-12-22
+preflight PASS: from-egypt-to-japan-field v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 1, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@34e5fc452 2026-12-22

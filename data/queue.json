@@ -570,8 +570,8 @@
    "eligibility": "JATSI 38. Rules 1–4 met. Rule 1: Cornell scan (Kirtas, greyscale), clean. Rules 2, 3: no text elsewhere; print-on-demand only. Rule 4: forty-three first-person letters home by the wife of an instructor at the Foochow Arsenal; about 20% on Japan. People: the title page has 'L. D. S.'; the name is the attribution of the Cornell and HathiTrust catalogues, and the letters mention a separate 'Mr and Mrs S.': confirm the attribution before putting the name on the book's page, or give it as attributed. Dates not found. Searched 2026-11-20 (Opus subagent): Project Gutenberg catalogue, The Online Books Page, Wikisource, a web search of a sentence from the book, Open Library and web searches for reprints incl. Ganesha / Edition Synapse. Not checked: WorldCat, Distributed Proofreaders in progress. Rule 5 does not apply to JATSI books (Tom, 2026-11-20).",
    "note": "About 208 pp. of text, notes at the end, no illustrations; about 70 pages of the publisher's catalogue at the end of the scan are not part of the book.",
    "started": "2026-11-21",
-   "version": 3,
-   "published": "2026-11-22"
+   "version": 4,
+   "published": "2026-12-22"
   },
   {
    "order": 30,
@@ -3940,8 +3940,8 @@
    "eligibility": "Vetted 2026-12-07 (Opus subagent). Rule 1: Boston University scan, jp2 500 ppi; folios and running heads run without a gap to 233 (not the Google scans). Rule 2: not in pg_catalog.csv (checked again by the session). Online Books Page: HathiTrust only. Wikisource: only an encyclopedia entry on the author. Web search for gutenberg.net.au, Wikisource or Faded Page: nothing. Exact-sentence search ('it was the fashion in Cossack to have one's hair cut'): nothing. Faded Page direct search not checked. Rule 3: Open Library 1898 plus Kessinger 2007 (print-on-demand); nothing else found. Rule 4: the author's own years in Australia after leaving the sea: sundowning, silver-fields, Port Adelaide, coasting, beach-combing at Cossack and Roebourne, pearl-diving, a cyclone. Re-checked 2026-12-08 by the session: IA metadata (Boston University, 258 images, 500 ppi); one web search for the title: nothing.",
    "note": "12 chapters, pp. 1–233; no illustrations. A few footnotes on sailors' and bush slang. Strongest in the pearling chapters (IX–XI); Western Australia.",
    "started": "2026-12-08",
-   "version": 1,
-   "published": "2026-12-08"
+   "version": 2,
+   "published": "2026-12-22"
   },
   {
    "ia": "storyofscandinav00tyle",
@@ -4322,8 +4322,8 @@
    "eligibility": "JATSI 1. Rules 1, 2, 4 met; rule 3 NOT met — lower priority (facsimile in Ganesha/Edition Synapse 'Japan in English', 1850–59 first series v. 2, 2002, CiNii BA55624836). Rule 1: Library of Congress scan of the 1855 first edition, 500 ppi, folios continuous to p. 539 (JATSI links a Cornell copy of the 16th edition, 1860, cu31924031232360; other 1855 scans: cu31924023517836, visittoindiachin00taylrich). Rule 2: not in pg_catalog.csv; Online Books Page HathiTrust page images only; no Wikisource page; sentence search found nothing. Rule 4: first-person narrative of the author's year of travel: India, China, Perry's squadron to Loo-Choo, the Bonins and Japan (1853). Searched 2026-12-10 (Opus subagent). Not checked: Open Library (unreachable); Faded Page. Re-checked 2026-12-14 (session): web search found no free text (no Gutenberg or Wikisource edition).",
    "note": "539 pp., 40 chapters. Frontispiece and engraved title before the printed title (leaves 12, 14); no other illustrations. The Japan portion is short.",
    "started": "2026-12-14",
-   "version": 1,
-   "published": "2026-12-14"
+   "version": 2,
+   "published": "2026-12-22"
   },
   {
    "order": 338,
@@ -4765,7 +4765,7 @@
    "status": "published",
    "checked": "2026-12-15",
    "started": "2026-12-22",
-   "version": 1,
+   "version": 2,
    "published": "2026-12-22"
   },
   {

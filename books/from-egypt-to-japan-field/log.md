@@ -55,3 +55,4 @@ Leave out of the draft: p0000-p0007, p0439-p0445 (p0012 and p0014 are blank). Co
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-22 | preflight PASS: from-egypt-to-japan-field v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 2, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@247ca460f 2026-12-22 | re-transcription 0 errors / 21 pages / 7,227 words (1 differences, 0 fixed) | First publication. |
+| 2 | 2026-12-22 | preflight PASS: from-egypt-to-japan-field v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 1, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@34e5fc452 2026-12-22 | as before (text unchanged except listed fixes) | A printer’s error marked and corrected: “hyprocrite” for “hypocrite”. |

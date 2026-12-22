@@ -31,6 +31,7 @@
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
@@ -57,10 +58,11 @@
             - uraga: uraga (p0027, p0428); urága (p0431, p0432, p0434, p0435, p0436, p0437…)
 [ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0276: “th” in …——th, and asked me to visit h…
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0157: “shekh” — “sheikh” is common (141; a letter dropped or transposed?)
-            - p0548: “washin” — “washing” is common (602; a letter dropped or transposed?)
-            - p0550: “drinkin” — “drinking” is common (914; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0157: “shekh” — “sheikh” is common (172; a letter dropped or transposed?)
+            - p0202: “phelgmatic” — “phlegmatic” is common (44; a letter dropped or transposed?)
+            - p0548: “washin” — “washing” is common (723; a letter dropped or transposed?)
+            - p0550: “drinkin” — “drinking” is common (1082; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Bayard Taylor, an American journalist and travel writer, made …
@@ -92,4 +94,4 @@
             - p0069: “when He” in …inclined to do the same, when He and I were al…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: visit-to-india-china-japan-taylor v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, caption-tail 1, openings 4, accents 9, misprints 1, rare-forms 3, serial-commas 2, doubled-words 1, closed-compounds 13, missing-stop 1 — tools@a3f81f378 2026-12-14
+preflight PASS: visit-to-india-china-japan-taylor v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, caption-tail 1, openings 4, accents 9, misprints 1, rare-forms 4, serial-commas 2, doubled-words 1, closed-compounds 13, missing-stop 1 — tools@34e5fc452 2026-12-22
