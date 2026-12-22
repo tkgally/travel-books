@@ -5353,11 +5353,13 @@
    "place": "London",
    "publisher": "Chapman and Hall",
    "images": 338,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole): other books of his, not this one; The Online Books Page: none; Wikisource: mentions only; web searches: no text. Rule 3: only print on demand (Kessinger 2007; British Library 2011); a second edition of 1863 does not count. Rule 4: first-hand: a walking holiday. Not checked: Faded Page, WorldCat, Distributed Proofreaders. Re-checked 2026-12-22 by web search: no new edition or text found.",
    "note": "Library of Congress scan, 500 ppi, clear on the leaves looked at; leaf = page + 14 to p. 316. About 85,000 words, index, no illustrations. German and Italian words in italics. Full leaf-by-leaf scan check still to do.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 372,

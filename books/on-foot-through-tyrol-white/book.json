@@ -1,0 +1,75 @@
+{
+ "id": "on-foot-through-tyrol-white",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "On Foot through Tyrol, in the Summer of 1855",
+ "short_title": "On Foot through Tyrol",
+ "authors": [
+  {
+   "name": "Walter White",
+   "sort": "White, Walter",
+   "born": 1811,
+   "died": 1893
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1856,
+ "edition_statement": "First edition (1856)",
+ "regions": [
+  "Austria",
+  "Italy",
+  "Germany"
+ ],
+ "period": "1855",
+ "summary": "Walter White tells of a holiday journey of 1855 from London to Tyrol and back, made mostly on foot once he reached the mountains. He went by Harwich, Antwerp, the Rhine, and Ulm to Lake Constance, walked through the Vorarlberg and over the Adlerberg to Landeck, crossed the Stelvio and the Gavia to Trent, and went on by Meran and the Passeyr valley to Innsbruck. He returned through Bavaria, the Black Forest, Strasburg, and Paris. By his count he travelled more than two thousand miles, four hundred and twenty of them on foot, for less than fourteen pounds. He describes inns, prices, passports, farm work, and inscriptions on houses, and tells the story of Andreas Hofer and the rising of 1809. His remarks on Catholic customs are often critical.",
+ "source": {
+  "ia_identifier": "onfootthroughtyr00whit",
+  "contributor": "The Library of Congress"
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front"
+  },
+  {
+   "at": "p0327",
+   "kind": "index"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The printed contents, the running title above Chapter I, and the index are in the JSON only.",
+ "keep_hyphens": [
+  "p0292",
+  "p0302"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5585,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "on-foot-through-tyrol-white v1"
+ }
+}
