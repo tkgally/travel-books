@@ -1,0 +1,29 @@
+{
+ "id": "tour-from-hamburg-semple",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Observations Made on a Tour from Hamburg, through Berlin, Gorlitz, and Breslau, to Silberberg; and Thence to Gottenburg",
+ "short_title": "A Tour from Hamburg",
+ "authors": [
+  {"name": "Robert Semple", "sort": "Semple, Robert"}
+ ],
+ "place": "London",
+ "publisher": "Robert Baldwin; J. Murray",
+ "year": 1814,
+ "edition_statement": "First edition (1814)",
+ "source": {
+  "ia_identifier": "observationsmade00sempiala",
+  "contributor": "University of California Libraries"
+ },
+ "divisions": [
+  {"at": "p0007", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0009", "kind": "preface"},
+  {"at": "p0013", "kind": "contents"},
+  {"at": "p0015", "kind": "chapter"},
+  {"at": "p0277", "kind": "appendix"},
+  {"at": "p0282", "kind": "advertisements", "title": "Advertisements"}
+ ],
+ "history": [
+  {"version": 1, "date": "2026-12-22", "note": "First publication."}
+ ]
+}
