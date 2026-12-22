@@ -70,6 +70,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Always
 
+- A picture bound inside a left-out division (a map after the contents, a portrait after the preface): move its `[[image:]]` and `[[caption]]` lines after the next chapter's heading and rename the file to that page's id (*Paraguay*, *Perry journal*, 2026-12-22).
+- A subagent can send a first report and go on editing page files: wait for its completion notice before editing the same pages (two proofreaders nested `[[corr]]` marks, 2026-12-22).
+- A background Bash command cannot see other commands' processes (`pgrep` finds nothing): wait for model runs by counting output files or with a foreground Python loop (2026-12-22).
 - A scan fetched from IA is cached in Drive at once, even if the book then goes to `waiting` or is rejected: *Niphon* was fetched twice (2026-11-23 and 2026-11-25).
 - **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
   passages [p2e]. Two differently biased readings, differences judged.

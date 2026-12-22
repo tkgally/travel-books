@@ -1,0 +1,115 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0074: …led fearful nu-|merals with the… (hyphen removed; check)
+            - hyphen join at p0211: …Gould, who con-|tinues: “I bega… (hyphen removed; check)
+            - hyphen join at p0256: …x, made of hur-|dles covered wi… (hyphen removed; check)
+            - hyphen join at p0264: …rtunate coinci-|dence, said the… (hyphen removed; check)
+            - hyphen join at p0307: …y cada per</i>-|<i>sona conoce … (hyphen removed; check)
+            - hyphen join at p0326: … been his play-|fellow when a c… (hyphen removed; check)
+            - (and 19 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0332: page 94 after page 293 (p0331)
+            - p0333: page 295 after page 94 (p0332)
+            - p0372: page 2 after page 332 (p0370)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (2)] contents: entries of the printed contents with no matching heading
+            - p0023: 'Battles of Paso la Patria, Bellaco, and Curupaity—Negotiations and Dip'
+            - p0031: 'SEVEN EVENTFUL YEARS IN PARAGUAY.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0153: opening in plain type (no small or full capitals) ('As a relief to these painful narratives,'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (74)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0014…); à (p0122, p0214, p0230, p0234, p0320, p0376)
+            - ana: ana (p0347); aña (p0347, p0348)
+            - apa: apa (p0032, p0133, p0343); apà (p0356)
+            - bae: bae (p0347); baè (p0347)
+            - caacupe: caäcupè (p0109); cāācupè (p0014, p0235, p0331, p0335, p0355, p0360…)
+            - caaguazu: caàguazù (p0059, p0150); caáguazu (p0346); cāāguazù (p0356)
+            - caapucu: caäpucù (p0325); cāāpucù (p0356)
+            - camba: camba (p0347, p0348); cambà (p0092); càmba (p0124)
+            - cambas: cambas (p0142); cambàs (p0171, p0230, p0280, p0286, p0323)
+            - capital: capital (p0034, p0037, p0056, p0062, p0069, p0072…); capitàl (p0235)
+            - carai: carai (p0099, p0348, p0357); caraì (p0348)
+            - cati: cati (p0243); catì (p0347)
+            - charge: charge (p0084, p0090, p0176, p0177, p0204, p0212…); chargé (p0085, p0157, p0178, p0207, p0294, p0360)
+            - chipa: chipa (p0258, p0263); chìpa (p0154, p0164); chīpa (p0112)
+            - conforme: conforme (p0290); conformè (p0206)
+            - curupaity: curupaity (p0023, p0166); curupaitỳ (p0139, p0169, p0172, p0173, p0218, p0220…)
+            - curuzu: curuzu (p0347); curuzù (p0356); curùzù (p0139, p0169, p0171, p0218, p0220, p0221)
+            - doctor: doctor (p0077, p0163, p0195, p0226, p0265, p0358); doctòr (p0204)
+            - dolores: dolores (p0105, p0302); dolòres (p0309, p0312, p0316)
+            - e: e (p0020, p0247, p0264, p0265, p0297, p0339…); é (p0356)
+            - esta: esta (p0290); està (p0290); está (p0165, p0189)
+            - eta: eta (p0348); etá (p0348)
+            - ete: ete (p0347, p0348); etè (p0348); eté (p0195)
+            - eu: eu (p0015, p0332, p0335); eù (p0020, p0021, p0356)
+            - fetes: fetes (p0022, p0086); fêtes (p0155)
+            - fiscales: fiscales (p0263); fiscàles (p0244, p0257, p0264, p0265, p0277, p0279…)
+            - general: general (p0007, p0015, p0019, p0023, p0036, p0046…); generàl (p0087)
+            - guarani: guarani (p0020, p0021, p0142, p0356); guaranì (p0057, p0058, p0070, p0074, p0093, p0095…)
+            - guazu: guazu (p0347); guazù (p0059, p0356)
+            - gui: gui (p0347); güi (p0347, p0348)
+            - heta: heta (p0347); hétá (p0348)
+            - humaita: humaita (p0023, p0024, p0153, p0224); humaità (p0031, p0035, p0037, p0056, p0088, p0135…)
+            - ita: ita (p0024, p0321); ità (p0125, p0323, p0324, p0326, p0328, p0357…)
+            - itagua: itagua (p0013); itaguà (p0109)
+            - jose: josè (p0334); josé (p0015, p0076, p0226, p0236, p0237, p0267…)
+            - levalle: levalle (p0217, p0264, p0279); levallè (p0290, p0291)
+            - masterman: masterman (p0007, p0197, p0201, p0245, p0254, p0296…); mastermàn (p0256, p0276)
+            - mate: mate (p0022, p0094); matè (p0081, p0082, p0095, p0098, p0112, p0124…)
+            - mire: mire (p0020, p0118, p0229, p0311); mirè (p0191)
+            - miserables: miserables (p0255); misérables (p0185)
+            … 34 more (-v)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0073: “cedra” — “cedar” is common (265; a letter dropped or transposed?)
+            - p0122: “oficial” — “official” is common (1879; a letter dropped or transposed?)
+            - p0214: “outre” — “outer” is common (1175; a letter dropped or transposed?)
+            - p0269: “wested” — “wrested” is common (52; a letter dropped or transposed?)
+            - p0347: “huy” — “buy” is common (1302)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …es the river journey, Asuncion, the people and their customs, the c…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[ look (1)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+            - p0013: 3 line(s) above '# Corrigenda.' end the reading division before: '[[cont]]have been saved, and I should have been sp'
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0292: “for for” in …er my arrest, I was sent for for the last t…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (3)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0073: “whitewashed” (the book also has it hyphenated, 1×)
+            - p0256: “bedclothes” (the book also has it hyphenated, 1×)
+            - p0329: “midday” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: seven-years-in-paraguay-masterman v1 — 0 to fix, 4 waived; to look at: hyphen-joins 7, folios 3, contents 2, openings 1, accents 74, rare-forms 5, serial-commas 1, omitted-edges 1, doubled-words 1, closed-compounds 3 — tools@cef7841bd 2026-12-22
