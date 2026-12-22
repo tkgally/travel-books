@@ -442,6 +442,7 @@
 | The Cruise of the R.Y.S. Eva (Kavanagh) v1 | 2026-12-22 | 240 drafted (274 images) | Opus draft → Sonnet corrections (9 spots) → Opus judge; scan check, 17 plates, spot-read with metadata, rendered look by Opus subagents | 9 | 2 / 7 / 0 | 0 | 26.2 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,018 (1 difference) | three captions from another copy |
 | A Journal of the Perry Expedition to Japan (Williams, JATSI) v1 | 2026-12-22 | 286 drafted (308 images) | Opus draft → Sonnet corrections (4 spots) → Opus judge; scan check, spot-read (Chinese and Japanese characters on full-size crops), rendered look by Opus subagents | 4 | 1 / 3 / 0 | 0 | 33.6 | 0 | PASS, 2 waived | re-transcription 0 / 21 / 7,764 | |
 | Seven Eventful Years in Paraguay (Masterman) v1 | 2026-12-22 | 372 drafted (394 images; pp. 78–79 from leaves IA hides) | Opus draft → Sonnet corrections (10 spots) → Opus judge; corrigenda applied; scan check, spot-read, rendered look by Opus subagents | 10 | 3 / 3 / 4 | 0 | 43.0 | 0 | PASS, 4 waived | re-transcription 0 / 21 / 7,307 | |
+| On Foot in Spain (Campion) v1 | 2026-12-22 | 420 drafted (436 images) | Opus draft → Sonnet corrections (7 spots) → Opus judge; scan check, spot-read, rendered look by Opus subagents | 7 | 3 / 3 / 1 | 0 | 46.1 | 0 | PASS, 3 waived | re-transcription 0 / 21 / 5,703 | |
 
 ## Calibrations
 

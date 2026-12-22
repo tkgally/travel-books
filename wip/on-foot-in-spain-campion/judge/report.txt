@@ -1,6 +1,0 @@
-judge opus: 7 spots on 5 pages: {'verified': 3, 'draft': 3, 'draft (could not undo: edit by hand)': 1}; cost $0.22
-p0060 #2 [verified, sure: medium] draft ' coinage) | = 1 real. |' | verified ' coinage) | |' | judge reads ' coinage) | |'
-p0096 #1 [draft, sure: high] draft 'ala jaincoa!' | verified 'ala Jaincoa!' | judge reads 'ala jaincoa!'
-p0148 #1 [draft, sure: high] draft '<i>j ay de me!</i' | verified '<i>¡ay de me!</i' | judge reads '<i>j ay de me!</i'
-p0177 #1 [draft (could not undo: edit by hand), sure: high] draft 'Septémber' | verified 'September' | judge reads 'Septémber'
-p0265 #1 [draft, sure: low] draft '<i>jicara</i>' | verified '<i>iicara</i>' | judge reads '<i>jicara</i>'
