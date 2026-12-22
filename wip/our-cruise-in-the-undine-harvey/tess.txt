@@ -1,0 +1,67 @@
+# tess_compare: 178 pages; 55 word items; 8 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0010: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0011: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0012: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0040: pitch 44 against the book's 52 (0.85): small type typed as body text?
+p0191: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0192: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0193: pitch 43 against the book's 52 (0.83): small type typed as body text?
+p0194: pitch 41 against the book's 52 (0.79): small type typed as body text?
+## Words
+p0007: print?   file “Ourselves”, tesseract “Ourselbes.”
+p0010: print?   file “Chapter”, tesseract “Cuapter”
+p0010: print?   file “Chapter”, tesseract “Cuaprer”
+p0012: print?   file “The”, tesseract “—tThe”
+p0031: print?   file “great”, tesseract “preat”
+p0034: print?   file “decked”, tesseract “deckea”
+p0034: print?   file “However”, tesseract “Howeyer,”
+p0037: print?   file “château”, tesseract “chdteaw).”
+p0037: print?   file “well”, tesseract “weil”
+p0045: print?   file “endeavour”, tesseract “endéayour”
+p0050: print?   file “afflicted”, tesseract “afilicted”
+p0055: print?   file “jabber”, tesseract “gabber”
+p0059: print?   file “manœuvre”, tesseract “manceuvre,”
+p0061: misread? file “ripæ”, tesseract “ripe”
+p0071: print?   file “occupy”, tesseract “oceupy”
+p0072: print?   file “occasion”, tesseract “cccasion”
+p0074: print?   file “cool”, tesseract “sool”
+p0080: print?   file “fêtes”, tesseract “fétes”
+p0081: print?   file “gradually”, tesseract “gtadually”
+p0083: print?   file “discovered”, tesseract “discoyered”
+p0086: print?   file “VIII”, tesseract “VIL”
+p0092: print?   file “village”, tesseract “yillage”
+p0092: print?   file “francs”, tesseract “frances”
+p0095: print?   file “mediæval”, tesseract “medizval”
+p0100: print?   file “DESPITE”, tesseract “ESPITE”
+p0102: print?   file “seeing”, tesseract “seemg”
+p0111: print?   file “power”, tesseract “DOWEE”
+p0111: print?   file “very”, tesseract “yery”
+p0111: print?   file “leave”, tesseract “leaye”
+p0118: print?   file “filling”, tesseract “fillmg”
+p0120: print?   file “descried”, tesseract “deseried”
+p0122: print?   file “joined”, tesseract “jomed”
+p0124: print?   file “much”, tesseract “mueh”
+p0124: print?   file “induce”, tesseract “mduce”
+p0140: print?   file “the”, tesseract “tlie”
+p0148: print?   file “XII”, tesseract “XIL”
+p0154: print?   file “rural”, tesseract “rwral/)”
+p0156: print?   file “floated”, tesseract “fioated”
+p0170: print?   file “francs”, tesseract “franes”
+p0173: print?   file “vale”, tesseract “yale”
+p0180: print?   file “francs”, tesseract “frances”
+p0182: print?   file “Monsieur”, tesseract “Monstevr”
+p0182: print?   file “suicide”, tesseract “swicide,”
+p0182: misread? file “l’inauguration”, tesseract “inauguration”
+p0184: print?   file “suicide”, tesseract “swicide”
+p0184: print?   file “très”, tesseract “trés”
+p0191: print?   file “John”, tesseract “Joun”
+p0191: print?   file “and”, tesseract “anp”
+p0191: print?   file “West”, tesseract “Wust”
+p0191: print?   file “Strand”, tesseract “Srranp.”
+p0192: print?   file “Clergyman”, tesseract “Crereyman.”
+p0194: print?   file “Hind”, tesseract “Hinp,”
+p0194: print?   file “Professor”, tesseract “Prorrssor”
+p0194: print?   file “Part”, tesseract “Parr”
+p0194: print?   file “First”, tesseract “Frrst,”

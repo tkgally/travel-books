@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "our-cruise-in-the-undine-harvey",
+ "bookdir": "wip/our-cruise-in-the-undine-harvey",
+ "version": 1,
+ "seed": "our-cruise-in-the-undine-harvey v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 32007,
+ "strata": {
+  "book": {
+   "words": 32007,
+   "pages": 155,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0011",
+   "words": 131,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0019",
+   "words": 137,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0024",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0030",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0040",
+   "words": 121,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0041",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0063",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0068",
+   "words": 215,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0081",
+   "words": 226,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0083",
+   "words": 231,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0096",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0104",
+   "words": 226,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0114",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0115",
+   "words": 163,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0118",
+   "words": 201,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0125",
+   "words": 227,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0135",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0146",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0165",
+   "words": 166,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0172",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "our-cruise-in-the-undine-harvey",
+   "leaf": "p0179",
+   "words": 173,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

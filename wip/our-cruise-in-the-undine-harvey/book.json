@@ -1,0 +1,70 @@
+{
+ "id": "our-cruise-in-the-undine-harvey",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Our Cruise in the Undine",
+ "subtitle": "The Journal of an English Pair-Oar Expedition through France, Baden, Rhenish Bavaria, Prussia, and Belgium",
+ "short_title": "Our Cruise in the Undine",
+ "authors": [
+  {
+   "name": "“The Captain” [attributed to Edmund George Harvey]",
+   "sort": "Harvey, Edmund George"
+  }
+ ],
+ "place": "London",
+ "publisher": "John W. Parker and Son",
+ "year": 1854,
+ "source": {
+  "ia_identifier": "ourcruiseinundin00unse",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   199
+  ]
+ },
+ "regions": [
+  "France",
+  "Germany",
+  "Belgium"
+ ],
+ "period": "1853",
+ "summary": "TODO",
+ "frontispiece": "p0006-1",
+ "ornaments": [
+  "p0190-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0016",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0191",
+   "kind": "advertisements",
+   "title": "Publisher’s Advertisements"
+  }
+ ],
+ "waivers": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
