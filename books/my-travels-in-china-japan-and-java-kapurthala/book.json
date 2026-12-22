@@ -1,0 +1,114 @@
+{
+ "id": "my-travels-in-china-japan-and-java-kapurthala",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "My Travels in China, Japan and Java, 1903",
+ "short_title": "My Travels in China, Japan and Java",
+ "authors": [
+  {
+   "name": "Jagatjit Singh, Raja of Kapurthala",
+   "sort": "Jagatjit Singh, Raja of Kapurthala",
+   "born": 1872,
+   "died": 1949
+  }
+ ],
+ "place": "London",
+ "publisher": "Hutchinson & Co.",
+ "year": 1905,
+ "edition_statement": "First edition",
+ "regions": [
+  "Sri Lanka",
+  "Singapore",
+  "Vietnam",
+  "China",
+  "Japan",
+  "Malaysia",
+  "Indonesia"
+ ],
+ "period": "1903–04",
+ "collection": "jatsi",
+ "summary": "Jagatjit Singh, ruler of the Indian state of Kapurthala, travelled from India by steamer and train in 1903 and early 1904 through Ceylon, Singapore, Saigon, Hong Kong, China, Japan, and Java. He describes Peking, the Great Wall, and Russian-held Dalny and Port Arthur shortly before the war between Russia and Japan; in Japan, official receptions, a duck hunt, an audience with the Emperor, an arsenal, and temples; and in Java, the gardens at Buitenzorg, Boroboedoer, and the courts of two sultans. He admires Japan, has little to say in praise of the people of China and Java, and compares French and Dutch colonial government with British rule in India.",
+ "source": {
+  "ia_identifier": "mytravelsinchin00singgoog",
+  "contributor": "New York Public Library",
+  "extra_leaves": {
+   "p0263a": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 250,
+    "what": "p. 168, smeared in the Google scan"
+   },
+   "p0282a": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 270,
+    "what": "p. 184, missing from the Google scan"
+   },
+   "p0282b": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 271,
+    "what": "the plate facing p. 184"
+   },
+   "p0307a": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 297,
+    "what": "the plate facing p. 202"
+   }
+  }
+ },
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front"
+  },
+  {
+   "at": "p0012",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0014",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "contents"
+  },
+  {
+   "at": "p0020",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0024",
+   "kind": "front"
+  }
+ ],
+ "frontispiece": "p0011-1",
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The scan lacks p. 184 and two plates, and p. 168 is smeared: these leaves are taken from a second scan of the same edition (Digital Library of India). Its two plates, the Botanical Gardens at Buitenzorg and the Sultan of Solokarta, are in black and white only and are poor.",
+  "The folded map at the end of the book is not open in either scan and is left out.",
+  "The photographs are taken from the Internet Archive’s PDF of the scan and are small.",
+  "The plate facing p. 1 is placed at the start of the first chapter."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0142",
+  "p0284"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 4271,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "my-travels-in-china-japan-and-java-kapurthala v1"
+ }
+}

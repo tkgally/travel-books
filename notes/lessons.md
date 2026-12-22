@@ -472,3 +472,5 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - www.gutenberg.org answers 503 to scripts; use the catalogue file. The Wikisource API rate-limits.
 - IA: one download at a time; a 126 MB page-image zip took 14 seconds.
 - `prep_pages.py` on 270 leaves: about a minute on 4 cores; 52 MB at the default size (19 Drive parts).
+
+- A Google scan whose page images show the photographs blank can have them in IA's PDF (*Kapurthala*, 2026-12-22: all but two plates): rendering the PDF page keeps the grey picture and the black-and-white layer together.
