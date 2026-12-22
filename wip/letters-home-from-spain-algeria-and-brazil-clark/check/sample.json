@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "letters-home-from-spain-algeria-and-brazil-clark",
+ "bookdir": "wip/letters-home-from-spain-algeria-and-brazil-clark",
+ "version": 1,
+ "seed": "letters-home-from-spain-algeria-and-brazil-clark v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 52390,
+ "strata": {
+  "book": {
+   "words": 52390,
+   "pages": 179,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0015",
+   "words": 313,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0016",
+   "words": 311,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0020",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0032",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0034",
+   "words": 317,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0039",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0060",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0080",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0083",
+   "words": 317,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0087",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0089",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0113",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0122",
+   "words": 310,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0126",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0133",
+   "words": 319,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0141",
+   "words": 323,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0166",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0185",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0199",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0201",
+   "words": 177,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-home-from-spain-algeria-and-brazil-clark",
+   "leaf": "p0206",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

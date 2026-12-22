@@ -31,19 +31,32 @@
   },
   {
    "at": "p0013",
-   "kind": "chapter"
+   "kind": "chapter",
+   "title": "Letters, &c.",
+   "split": true
+  },
+  {
+   "at": "p0191",
+   "kind": "chapter",
+   "toc_title": "To the Editor of the ‘Zoologist’: Petropolis, 18 February 1857"
+  },
+  {
+   "at": "p0202",
+   "kind": "chapter",
+   "toc_title": "To the Editor of the ‘Zoologist’: Rio de Janeiro, 14 March 1857"
   }
  ],
  "regions": [
   "Spain",
+  "Gibraltar",
   "Algeria",
   "Morocco",
   "Portugal",
+  "Madeira",
   "Cape Verde",
-  "Gibraltar",
   "Brazil"
  ],
- "period": "1856–1857",
+ "period": "1856–57",
  "history": [
   {
    "version": 1,
@@ -51,8 +64,103 @@
    "note": "First publication."
   }
  ],
- "summary": "",
- "omitted_from_reading": "",
- "notes_on_text": [],
- "waivers": []
+ "summary": "Hamlet Clark was an English clergyman and entomologist. This book prints letters he wrote, mostly to his father, on two journeys with his friend John Gray. In April to July 1856 they sailed in Gray’s yacht, the ‘Miranda,’ to Barquero, Corunna, Gibraltar, Malaga, Algiers, and Tangiers, with journeys inland to Granada, Blidah, and Medeah. In November 1856 they took the steamer ‘Tyne’ for Rio de Janeiro, calling at Lisbon, Madeira, St. Vincent, Pernambuco, and Bahia, and stayed in the province, at Botofogo, Tijuca, Petropolis, and in the Organ Mountains, until 1857. Clark writes about the weather, inns, fellow passengers, and churches, and about collecting beetles. One letter argues that slavery in Brazil cannot be judged by theory alone, and describes black people in demeaning terms. The last two letters, on collecting insects near Rio, first appeared in the ‘Zoologist.’",
+ "omitted_from_reading": "Only blank leaves are left out.",
+ "notes_on_text": [
+  "The book has no table of contents and no chapters. The divisions of the letters, and their titles giving dates and places, were made for this edition.",
+  "The introduction says that some letters from Malaga and Brazil are missing, and that passages of only personal or family interest were left out. Rows of asterisks in the print, which mark omissions, are shown as breaks.",
+  "The five lithographs are shown with their printed titles; the names of the artists and the printer (H. Melling for the frontispiece, J. Gray for the other four, and Day & Son, lithographers) are left out of the captions.",
+  "The letter to Dr. Power, dated Christmas Day 1856, stands after letters of January 1857, as in the print."
+ ],
+ "waivers": [],
+ "keep_hyphens": [
+  "p0028"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0013",
+   "starts": "R.Y.S. ‘Miranda,’",
+   "title": "24–26 April 1856: On board the yacht ‘Miranda,’ off Hythe and Cowes"
+  },
+  {
+   "at": "p0022",
+   "starts": "R.Y.S. ‘Miranda,’",
+   "title": "30 April–3 May 1856: Barquero and Corunna"
+  },
+  {
+   "at": "p0036",
+   "starts": "Corunna Harbour",
+   "title": "3–9 May 1856: Corunna, the voyage south, and Gibraltar"
+  },
+  {
+   "at": "p0044",
+   "starts": "Granada",
+   "title": "26–30 May 1856: Granada and Malaga"
+  },
+  {
+   "at": "p0057",
+   "starts": "R.Y.S. ‘Miranda,’",
+   "title": "7–10 June 1856: Algiers"
+  },
+  {
+   "at": "p0065",
+   "starts": "R.Y.S. ‘Miranda,’",
+   "title": "11–22 June 1856: Blidah, Medeah, and the voyage to Gibraltar"
+  },
+  {
+   "at": "p0077",
+   "starts": "R.Y.S. ‘Miranda.’",
+   "title": "June–8 July 1856: Tangiers and the voyage home"
+  },
+  {
+   "at": "p0085",
+   "starts": "Roy. Steam",
+   "title": "12–14 November 1856: The steamer ‘Tyne,’ to Lisbon"
+  },
+  {
+   "at": "p0092",
+   "starts": "‘The Tyne,’",
+   "title": "15–17 November 1856: Lisbon and Madeira"
+  },
+  {
+   "at": "p0097",
+   "starts": "Tuesday, Nov. 18",
+   "title": "18–19 November 1856: Teneriffe, and life on board"
+  },
+  {
+   "at": "p0109",
+   "starts": "‘The Tyne,’",
+   "title": "November–5 December 1856: St. Vincent, Pernambuco, and Bahia"
+  },
+  {
+   "at": "p0120",
+   "starts": "December 8",
+   "title": "8–9 December 1856: Rio de Janeiro"
+  },
+  {
+   "at": "p0126",
+   "starts": "Constancia",
+   "title": "18–23 December 1856: To Constancia, in the Organ Mountains"
+  },
+  {
+   "at": "p0138",
+   "starts": "Dec. 24",
+   "title": "24 December 1856–12 January 1857: Constancia, Botofogo, and Tijuca"
+  },
+  {
+   "at": "p0158",
+   "starts": "Constancia",
+   "title": "25 December 1856: To Dr. Power, on the insects of Constancia"
+  },
+  {
+   "at": "p0165",
+   "starts": "Tijuca",
+   "title": "20 January–9 February 1857: Tijuca and Presidencia"
+  },
+  {
+   "at": "p0179",
+   "starts": "Feb. 13",
+   "title": "13–21 February 1857: Paraihyba and Petropolis"
+  }
+ ]
 }

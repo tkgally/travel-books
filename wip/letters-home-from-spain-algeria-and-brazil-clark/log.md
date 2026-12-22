@@ -23,3 +23,10 @@ IA lettershomefrom00clarrich, 214 images: p0001–p0210, p0212–p0215 (p0211 is
 - Tables: p0206 (two small accounts in milreis). A footnote runs over from p0099 to p0100. Rows of asterisks are the author's omissions.
 
 Scan check: PASS (2026-12-22). All six sheets seen, every text page seen again at reading size and 14 at near full size; folios iii–iv and 1–178 complete and in order, page joins run on; no lost line starts or ends, no obstruction, no fold. The leaves text_widths.py listed are the five plates, the title page and the imprint, none cropped. Even pages are printed or scanned paler than odd ones but are legible. Cover picture: title page p0009 (the front cover has no title).
+
+## Structure pass and spot-read (2026-12-22)
+- Read on crops: the judge's spot (p0071 “wind”), all preflight and tesseract items, the front matter, every letter head, signature, and row of asterisks, every page with a note or a table, the Latin and Portuguese names.
+- Printer's errors marked: p0019 yatch, p0037 againt, p0038 propititous, p0122 milires, p0140 the the, p0186 many | many (over the page join). Left as printed: “having no head-dress all” (p. 24), “a great part my body” (p. 133), “dont” (p. 129), “farhino” (p. 177), “Corcovardo”.
+- Plates: only the printed titles kept; the yacht is 93 tons on the scan. Leaves p0007–p0008 and the guards and backs of the other plates have blank page files.
+- Contents: the book prints none; 17 entries of the editor's in the letters (dates and places, each from a letter head or dated part) and the two ‘Zoologist’ letters as divisions of their own.
+- Breaks kept only where the print has asterisks.
