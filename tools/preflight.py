@@ -1269,6 +1269,9 @@ def check_meta(cfg, bookdir):
     for a in cfg.get("authors", []):
         if not a.get("name") or not a.get("sort"):
             items.append("book.json: each author needs name and sort")
+    if not isinstance(cfg.get("notes_on_text", []), list):
+        # the book page makes one bullet of each entry: a string shows one letter a bullet
+        items.append("book.json: notes_on_text must be a list of strings")
     s = cfg.get("summary", "")
     s = " ".join(s) if isinstance(s, list) else s
     if s and not (30 <= len(s.split()) <= 220):

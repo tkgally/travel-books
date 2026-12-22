@@ -130,6 +130,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A scan can be complete and still unusable: *In Togo's Country*'s University of California copy was overexposed, thin strokes lost (“e” as “c”, commas as periods); the Google scan of the same edition was better. Ask the scan check whether the type is safely readable, and compare another copy if not (2026-12-22).
 
+- A preflight `verse-joins` item with equal stanza lengths on both sides is usually a fault, not a note: a stanza ending at the page foot takes no `[[cont]]` (*Recollections of Central America*, 2026-12-22, three poems’ stanzas run together: caught by the rendered look though the check had listed them).
+- A heading that ends in a comma, followed by a `[[subtitle]]`, shows “,.” in the contents: give the division a `title` (same book).
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
@@ -418,6 +421,10 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   must look at every sheet at a size where that would show.
 
 - A page’s asterism in a catalogue is usually *⁎* (two up, one low), not ⁂: look at its shape (*Sporting Adventures*, 2026-12-22).
+
+- Google “image cleaning” can blank the beginnings of the lines on one leaf (*Eight Years in Japan* p. 266, 2026-12-22): the scan check found it; the other Google copy of the printing had them, as a leaf `pNNNNa`.
+
+- A faint colour scan replaced page for page by a bold bilevel Google copy of the same printing (*Semple*, 2026-12-22): specks in the Google copy turn commas into semicolons and full stops into commas, and every stage reads them faithfully. Have the spot-read compare the punctuation with the colour leaves (tesseract on both, differences looked at): 11 changed. Name the substituted pages `pNNNNg.jpg` for `drive_cache.py pack --append` (it takes only `p…` names).
 
 ## Trigger: output filter
 

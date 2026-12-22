@@ -5429,11 +5429,13 @@
    "place": "London",
    "publisher": "Robert Baldwin; J. Murray",
    "images": 294,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rules 2–4: no text found; only a print-on-demand reprint; first-hand (Germany and Sweden in 1813, the author's imprisonment in Silesia). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "UCLA scan, 400 ppi, overexposed: thin pale print, check the whole scan carefully; IA's only copy. Ten chapters and an appendix; under 47,000 words.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 378,
@@ -5449,6 +5451,53 @@
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rules 2–4: no text found; a reissue of 1866 and print-on-demand only; first-hand (a five-week walk round Brittany). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brigham Young University colour scan, 400 ppi, sharp; folded map at leaf 25; printed music and Breton ballads in ch. XX; long footnotes; about 139,000 words. Full scan check still to do."
+  },
+  {
+   "order": 379,
+   "from": "jatsi",
+   "jatsi": 227,
+   "ia": "inlotuslandjapan00pontrich",
+   "slug": "in-lotus-land-japan-ponting",
+   "title": "In Lotus-Land Japan",
+   "author": "Herbert G. Ponting [Herbert George Ponting]",
+   "year": 1910,
+   "place": "London",
+   "publisher": "Macmillan and Co., Limited",
+   "images": 654,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 227. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met; rule 3 not strictly: a facsimile limited to 1,500 copies (Isao Masamune, Japan, 1985, reproducing the 1911 reprint, with a Japanese introduction; from a bookseller’s description), so lower priority. Otherwise only print on demand found (Kessinger; Alpha Editions 2019) and a revised edition of 1922 (Dent). Rule 1: UC scan, 500 ppi, colour, clear on the 12 leaves looked at; pp. 1–395, no missing page seen in the running heads of the OCR text (not every leaf looked at). Rule 2: pg_catalog.csv (whole) no Ponting; The Online Books Page: HathiTrust page images only; a web search for phrases of p. 395: no text. Not checked: Wikisource (its API refused, rate limit), WorldCat, Ganesha’s series lists. Rule 4: three years of travel in Japan by a photographer, in the first person, arranged by place, with some chapters of description (women, the house, swordsmiths).",
+   "note": "Title page: 8 illustrations in colour and 96 in monochrome, on plates with blank backs: heavy crop work; count the plates against the printed list at the scan check. Some colour plates have a printed guard sheet with a caption and lines of text. The images are 554 MB; the item has scandata.zip but no _scandata.xml. Other scans: cu31924023222312 (JATSI’s link, Cornell, 642 images), inlotuslandjapan00pont_0. About 125,000 words, 20 chapters; no index. Ascents of Fuji, Aso, and Asama, the Katsura rapids, the Fuji lakes, Matsushima, Yezo, Miyajima. Romanized words in italics; acutes as printed (Hikoné, Isé)."
+  },
+  {
+   "order": 380,
+   "ia": "seveneventfulyea00mast",
+   "slug": "seven-years-in-paraguay-masterman",
+   "title": "Seven Eventful Years in Paraguay: A Narrative of Personal Experience amongst the Paraguayans",
+   "author": "George Frederick Masterman",
+   "year": 1870,
+   "place": "London",
+   "publisher": "Sampson Low, Son, and Marston",
+   "images": 382,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only citations of it; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Hansebooks, Kessinger, HardPress, Franklin Classics, Creative Media Partners); a Spanish translation (Buenos Aires, 1870) does not count. Rule 4: first-hand: an English military apothecary at Asuncion in the 1860s, a journey inland, the war, his imprisonment and torture under Lopez, and his release; some chapters are on the country and the war, and ch. XIX (Taylor’s and Saguier’s narratives) and the appendix are partly by others. Not checked: Faded Page, Darwin Online, WorldCat, Distributed Proofreaders.",
+   "note": "University of Connecticut colour scan of the second edition (1870, revised by the author; first edition 1869), 500 ppi, sharp on the pages looked at. Folios 1–332 continuous in the scandata, then the publisher’s catalogue. The title page promises a map and illustrations, but the scandata shows no plate leaves: look for them, and in the Toronto copy (seveneventfulye00mast, a foldout at leaf 30). A list of errata stands after the preface. Footnotes; many Spanish and some Guarani words. Scenes of cruelty; views on race of their time. About 125,000 words. Full scan check still to do."
+  },
+  {
+   "order": 381,
+   "ia": "frieslandmeresa00douggoog",
+   "slug": "friesland-meres-doughty",
+   "title": "Friesland Meres and through the Netherlands: The Voyage of a Family in a Norfolk Wherry",
+   "author": "Henry Montagu Doughty",
+   "year": 1890,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, & Rivington",
+   "images": 519,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only citations of it; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the editions of 1889–1900 and print on demand only (the Ashford Press facsimile of 1985 is of his other book, Our Wherry in Wendish Lands). Rule 4: first-hand: two summers’ cruises (the first in 1887) by the author’s family in their own sailing barge through the lakes and canals of Friesland and round the Netherlands. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Google scan (Harvard) of the third edition, revised and enlarged (1890; first edition 1889), the only copy found on IA; bilevel but clean and sharp on three text pages looked at. Folios 7–457 run on in the scandata apart from the plates and pp. 446–448, which are unnumbered there: check them. About 50 pictures from pen-and-ink sketches, most on text pages and about nine on plates; folded maps may be cut (a map at leaf 195). Small pages, about 90,000 words; many Dutch and Frisian names and words. Full scan check still to do."
   }
  ],
  "rejected": [

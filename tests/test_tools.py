@@ -2325,6 +2325,17 @@ class LineBreaks(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["line-breaks"][0], "observe")
 
 
+class NotesOnTextIsAList(unittest.TestCase):
+    """A string there showed on the book's page as one letter a bullet."""
+
+    def test_a_string_fails_and_a_list_passes(self):
+        cfg = {"id": "x", "notes_on_text": "An invented note."}
+        bad = preflight.check_meta(cfg, "x")
+        self.assertIn("book.json: notes_on_text must be a list of strings", bad)
+        cfg["notes_on_text"] = ["An invented note."]
+        self.assertNotIn("book.json: notes_on_text must be a list of strings", preflight.check_meta(cfg, "x"))
+
+
 class SiteText(unittest.TestCase):
     """*West Coast of Africa* (2026-11-20): contents titles written by hand in book.json kept straight apostrophes,
     which reached the site and the EPUB nav; the text checks read only the page files."""
