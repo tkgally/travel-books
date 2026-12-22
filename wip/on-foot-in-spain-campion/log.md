@@ -1,0 +1,21 @@
+# On Foot in Spain — J. S. Campion (1879)
+
+IA: onfootinspainwal00camprich (University of California Libraries).
+Eligibility: re-checked 2026-12-22 (vetted the same day; queue row).
+
+## Status
+Stage reached: fetched, cached in Drive; scan check.   Next step: page map, then draft.
+
+## Page map
+
+## Decisions
+
+## Runs
+| Stage | Date | Model | Pages | Cost $ | Notes |
+|---|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+
+## Known issues
