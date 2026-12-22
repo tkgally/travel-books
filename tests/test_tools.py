@@ -2416,6 +2416,13 @@ class MissingStop(unittest.TestCase):
                  ("p0003", "| a field | The house |\n# Chapter the First The end\n[[image: a field The house]]")]
         self.assertEqual(preflight.check_missing_stop(pages), [])
 
+    def test_royal_plural_not_listed(self):
+        # an invented proclamation: Our and We are capitals all through it; a lone one is still listed
+        pages = [("p0001", "and We command all of Our officers and to Our people as Our wish is, the fleet sailed There it lay."),
+                 ("p0002", "We waited for the boat Our guide came.")]
+        self.assertEqual([i.split(":")[0] for i in preflight.check_missing_stop(pages)], ["p0001", "p0002"])
+        self.assertIn("sailed There", preflight.check_missing_stop(pages)[0])
+
     def test_observe(self):
         self.assertEqual(preflight.CHECKS["missing-stop"][0], "observe")
 

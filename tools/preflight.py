@@ -624,6 +624,8 @@ def check_missing_stop(pages):
     for leaf, t in pages:
         t = re.sub(r"<verse>.*?</verse>", "\n", t, flags=re.S)
         t = re.sub(r"<i>.*?</i>", " ; ", t, flags=re.S)
+        # a proclamation writes Our and We with capitals throughout: three on a page are the royal plural, not stops
+        royal = sum(m.group(2) in ("Our", "We") for m in MISSING_STOP.finditer(t)) >= 3
         for line in t.splitlines():
             if line.lstrip().startswith(("|", "#")):
                 continue
@@ -633,6 +635,8 @@ def check_missing_stop(pages):
             line = re.sub(r"<[^>]+>", "", line)
             for m in MISSING_STOP.finditer(line):
                 if m.group(2) in ("He", "His") and m.group(1) in DIVINE_AFTER:
+                    continue
+                if royal and m.group(2) in ("Our", "We"):
                     continue
                 out.append(f"{leaf}: “{m.group(1)} {m.group(2)}” in …{line[max(0, m.start() - 25):m.end() + 10].strip()}…")
     return out
