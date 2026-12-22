@@ -5453,11 +5453,13 @@
    "place": "London",
    "publisher": "Lovell Reeve",
    "images": 384,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rules 2–4: no text found; a reissue of 1866 and print-on-demand only; first-hand (a five-week walk round Brittany). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brigham Young University colour scan, 400 ppi, sharp; folded map at leaf 25; printed music and Breton ballads in ch. XX; long footnotes; about 139,000 words. Full scan check still to do.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 379,
@@ -5539,10 +5541,11 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 374,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole): none; The Online Books Page: only HathiTrust page images (1887 and 1890); Wikisource search: only mentions of it; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show the Murray printings of 1887 and 1890, print on demand (Kessinger, Creative Media Partners and the like; the publisher of a facsimile of 2009, ISBN 9781104492458, was not named) and a Spanish translation. Rule 4: first-hand: the author’s months at Buenos Ayres, excursions, and a journey up the Uruguay to the old Jesuit settlements; some chapters on politics and prospects for settlers. Not checked: Faded Page (its search gave no usable result), WorldCat, Distributed Proofreaders.",
-   "note": "University of California colour scan, 500 ppi, clean and sharp on three pages looked at. By IA’s OCR the folios 2–330 run on without a gap. Ten pictures listed, partly from sketches by R. S. Wilkinson; blank-text leaves fit five of the six listed as facing pages, but there is none for “Fishing on Horseback” (to face p. 146), nor in Cornell’s copy (cu31924009630181, 300 ppi): look for it elsewhere in the book, or leave it out. The pictures themselves not looked at. Footnotes at the page foot; about 78,000 words; French, Spanish and German phrases. IA has no scandata file listed. Full scan check still to do."
+   "note": "University of California colour scan, 500 ppi, clean and sharp on three pages looked at. By IA’s OCR the folios 2–330 run on without a gap. Ten pictures listed, partly from sketches by R. S. Wilkinson; blank-text leaves fit five of the six listed as facing pages, but there is none for “Fishing on Horseback” (to face p. 146), nor in Cornell’s copy (cu31924009630181, 300 ppi): look for it elsewhere in the book, or leave it out. The pictures themselves not looked at. Footnotes at the page foot; about 78,000 words; French, Spanish and German phrases. IA has no scandata file listed. Full scan check still to do.",
+   "started": "2026-12-22"
   }
  ],
  "rejected": [

@@ -1,0 +1,118 @@
+{
+ "id": "walking-tour-in-brittany-jephson",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Narrative of a Walking Tour in Brittany",
+ "short_title": "A Walking Tour in Brittany",
+ "subtitle": "Accompanied by Notes of a Photographic Expedition by Lovell Reeve",
+ "authors": [
+  {
+   "name": "John Mounteney Jephson",
+   "sort": "Jephson, John Mounteney",
+   "born": 1819,
+   "died": 1865
+  },
+  {
+   "name": "Lovell Reeve",
+   "sort": "Reeve, Lovell",
+   "born": 1814,
+   "died": 1865
+  }
+ ],
+ "place": "London",
+ "publisher": "Lovell Reeve",
+ "year": 1859,
+ "edition_statement": "First edition",
+ "regions": [
+  "France"
+ ],
+ "period": "1858",
+ "summary": "John Mounteney Jephson, an English clergyman, spent five weeks in August and September 1858 walking through Brittany with a knapsack. Lovell Reeve, the book’s publisher, travelled much the same route by carriage with a photographer to take stereoscopic views, and added notes on them. Jephson describes towns, churches, calvaries, ancient stones, inns, religious festivals, wedding customs, and a wolf hunt, tells the history, legends, and ballads of the places he passes, and often compares the Bretons and the French with the English. The last chapter prints Breton songs with music and English translations. The ninety stereographs listed in the book were issued separately in a box.",
+ "source": {
+  "ia_identifier": "narrativeofwalki00jeph",
+  "contributor": "Harold B. Lee Library, Brigham Young University",
+  "hidden_leaves": [
+   0,
+   132,
+   133,
+   385,
+   386,
+   387
+  ]
+ },
+ "frontispiece": [
+  "p0006-1",
+  "p0025-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations",
+   "title": "List of Stereographs"
+  },
+  {
+   "at": "p0378",
+   "kind": "index"
+  }
+ ],
+ "keep_hyphens": [
+  "p0138",
+  "p0265"
+ ],
+ "ornaments": [
+  "p0007-1",
+  "p0033-1",
+  "p0091-1",
+  "p0127-1",
+  "p0160-1",
+  "p0242-1",
+  "p0252-1",
+  "p0266-1",
+  "p0280-1",
+  "p0313-1",
+  "p0330-1",
+  "p0377-1"
+ ],
+ "omitted_from_reading": "The printed contents, the list of stereographs, the title repeated above Chapter I, and the index are in the JSON only.",
+ "notes_on_text": [
+  "The ninety stereographs listed in the book (and often referred to in the text by number) were sold separately in a box and are not in this volume.",
+  "The frontispiece is one half of a stereograph, mounted in the scanned copy without a caption.",
+  "A crease in the folding map hides a narrow strip of it.",
+  "The printed music in the last chapter is shown as pictures of the pages."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 8302,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "walking-tour-in-brittany-jephson v1"
+ }
+}
