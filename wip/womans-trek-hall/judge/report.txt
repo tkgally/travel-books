@@ -1,5 +1,0 @@
-judge opus: 5 spots on 5 pages: {'verified': 4, 'draft': 1}; cost $0.20
-p0523 #1 [verified, sure: medium] draft 'Brown (S. E.)' | verified 'Brown (S, E.)' | judge reads 'Brown (S, E.)'
-p0536 #1 [verified, sure: medium] draft ' Edition. Cr</i> 8<i>vo.' | verified ' Edition. Cr.</i> 8<i>vo.' | judge reads ' Edition. Cr .</i>8<i>vo.'
-p0539 #1 [draft, sure: medium] draft ' Two Gentlemen of Verona.' | verified ' Two Gentleman of Verona.' | judge reads ' Two Gentlemen of Verona.'
-p0552 #1 [verified, sure: low] draft 'HANGE OF AIR.' | verified 'HANGE OF AIR,' | judge reads 'HANGE OF AIR,'

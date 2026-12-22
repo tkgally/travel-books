@@ -215,11 +215,13 @@
    "place": "London",
    "publisher": "Methuen & Co.",
    "images": 564,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-19",
    "eligibility": "Checked 2026-11-19: not in the Project Gutenberg catalogue, The Online Books Page (page images only, if listed), Wikisource or Faded Page; only print-on-demand reprints found. Not checked: WorldCat, Distributed Proofreaders in progress. No reprint found.",
    "note": "Smithsonian scan (1908 printing: womanstrekfromca00hall). Long, many plates.",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 12,
@@ -5154,6 +5156,53 @@
    "started": "2026-12-22",
    "version": 1,
    "published": "2026-12-22"
+  },
+  {
+   "order": 363,
+   "from": "jatsi",
+   "jatsi": 212,
+   "ia": "intogoscountryso00schwiala",
+   "slug": "in-togos-country-schwartz",
+   "title": "In Togo’s Country: Some Studies in Satsuma and Other Little Known Parts of Japan",
+   "author": "Henry B. Schwartz",
+   "year": 1908,
+   "place": "Cincinnati and New York",
+   "publisher": "Jennings and Graham; Eaton and Mains",
+   "images": 276,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 212. Vetted 2026-12-22 (Opus subagent). Rules 1–3 met, rule 4 partly. Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Creative Media 2022, and an unnamed facsimile); a Japanese translation is reported. Rule 4: essays by a missionary living in Japan from 1893, some first-hand (Loo Choo, a pilgrimage to Zenkoji, a winter tramp, an inn), some history and explanation (Satsuma, the writing system, Townsend Harris). Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
+   "note": "University of California (Los Angeles) scan, 400 ppi, complete by folios to p. 233, but the type is pale and overexposed on the pages looked at. Google scans of the same edition (intogoscountrys01schwgoog, New York Public Library, crisp black type; intogoscountrys00schwgoog, Michigan) are better for reading the text: compare before choosing the scan. Fifteen full-page plates and about 30 photographs in the text, some with type set round them. The chapter ‘Writing With Bird Tracks’ (pp. 91–104) has Japanese characters and kana in the lines and in tables. Index and glossary. JATSI’s list gives the author as Henry R.; the title page has Henry B."
+  },
+  {
+   "order": 364,
+   "ia": "chineseturkestan00churrich",
+   "slug": "chinese-turkestan-church",
+   "title": "Chinese Turkestan with Caravan and Rifle",
+   "author": "Percy W. Church [Percy William Palmer Church]",
+   "year": 1901,
+   "place": "London",
+   "publisher": "Rivingtons",
+   "images": 270,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole): none; The Online Books Page: HathiTrust page images only; Wikisource: only citations of the title in reference works; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only facsimiles (Creative Media 2022; one with ISBN 9781104081614, publisher not named in the listing); no edition by a regular publisher after 1950 found. Rule 4: first-hand: a hunting journey from Kashmir over the Karakoram to Yarkand, Aksu, the Tian Shan, and Kuldja. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, clean; 207 pp., the leaf and folio numbers show no gap. Frontispiece and 24 other pictures on plates, often two to a plate. The map listed ‘at end’ was not seen after p. 207 in this scan or in Boston Public Library’s (chineseturkestan00chur, 500 ppi): look in Cornell’s (cu31924023499068, 300 ppi) or leave it out and say so. Short tables of marches at chapter heads. Dry humour about guides and officials; much shooting, and the period’s contempt for Chinese and local people in places. The first chapter is a list of outfit and the last is notes on game."
+  },
+  {
+   "order": 365,
+   "ia": "sketchesofbueno00haig",
+   "slug": "sketches-of-buenos-ayres-chile-and-peru-haigh",
+   "title": "Sketches of Buenos Ayres, Chile, and Peru",
+   "author": "Samuel Haigh",
+   "year": 1831,
+   "place": "London",
+   "publisher": "Effingham Wilson",
+   "images": 454,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource (‘Sketches of Buenos Ayres’): none; Darwin Online: nothing by Haigh in its Beagle Library catalogue or a web search; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show only facsimiles of the 1829 edition (Read Books 2010 and an unnamed one); no edition in English by a regular publisher after 1950 found. Spanish translations (1918, 1988) do not count. Rule 4: first-hand: a merchant’s agent sent out in 1817, with later stays. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
+   "note": "University of Toronto (Robarts) scan, 500 ppi; folios run without a gap to p. 433; some show-through and browning. Another Toronto copy: sketchesofbuenos00haiguoft. This is the author’s enlarged edition, with Peru added; the first (1829, Sketches of Buenos Ayres and Chile, sketchesofbuenos00haig, Library of Congress) has a longer, livelier preface that this one replaces. No plates noticed. Errata at the end (leaf 446). The Pampas, the Andes crossed in winter, Santiago, the battle of Maypo, Valparaiso, Arequipa; some chapters are partly political history."
   }
  ],
  "rejected": [
