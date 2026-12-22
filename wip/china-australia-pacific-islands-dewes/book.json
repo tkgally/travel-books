@@ -55,6 +55,9 @@
   }
  ],
  "frontispiece": "p0008-1",
+ "keep_hyphens": [
+  "p0015"
+ ],
  "summary": "J. D’Ewes, short of money and in poor health, left England with his wife for the Australian gold fields in the winter of 1852–53, in a schooner of 120 tons. He was police magistrate at Ballarat in 1853 and 1854, and describes the diggings, the courts, the mining licences, the burning of Bentley’s Hotel, and the fight at the diggers’ stockade; he sat on the bench that discharged Bentley, and lost his post in November 1854. He then lived near Sydney, sailed in a trading schooner to Tonga and Samoa in 1855, and visited Auckland. In 1856 he and his family went to Shanghai, from which they made a ten-day trip by canal to the great lake Tai-hou, and came home by Java and St. Helena. The book also has accounts of the missions in the islands and of trade and customs in China.",
  "subjects": [
   "Ballarat",
@@ -175,10 +178,22 @@
   "The account of Ballarat is by one of the officials whose conduct was questioned at the time. The stockade he describes is the one now called the Eureka Stockade.",
   "The chapters on New Zealand and China include long quotations from other writers, among them Robert Fortune. The author’s remarks on Chinese people and Pacific Islanders are those of his time.",
   "The engraved title under the frontispiece is cut off in the copy scanned, and also in the other copy looked at, so it is not given.",
-  "The head-title printed above Chapter I (“Four Years’ Wanderings in the South Sea Islands, the North of China, etc.”) is left out of the reading editions."
+  "The head-title printed above Chapter I (“Four Years’ Wanderings in the South Sea Islands, the North of China, etc.”) is left out of the reading editions.",
+  "The book prints page 373 for page 273."
  ],
  "omitted_from_reading": "The head-title above Chapter I is in the JSON only.",
  "ornaments": [
   "p0011-1"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 3811,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "china-australia-pacific-islands-dewes v1"
+ }
 }

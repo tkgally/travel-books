@@ -1,11 +1,6 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (4)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0009: first line is not [[page N]]
-            - p0010: first line is not [[page N]]
-            - p0012: first line is not [[page N]]
-            - p0226: first line is not [[page N]]
-[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0298
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -17,10 +12,8 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0015: …able for a sea-|voyage (Novembe… (hyphen removed; check)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0027: …he former bend-|ing down with f… (hyphen removed; check)
             - hyphen join at p0049: …her with assis-|tants, workmen,… (hyphen removed; check)
             - hyphen join at p0050: …iarities atten-|dant upon my po… (hyphen removed; check)
@@ -51,15 +44,9 @@
 [ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0013, p0014, p0015, p0016, p0017, p0018…); à (p0260)
             - attaches: attaches (p0229); attachés (p0258)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0108: “aud” in …ad behaved with firmness aud judgment, this catastrop…
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0063: “teel” — “feel” is common (2806)
-            - p0108: “aud” — “and” is common (704780)
-            - p0118: “deficiences” — “deficiencies” is common (47; a letter dropped or transposed?)
-            - p0202: “dreadfnl” — “dreadful” is common (469)
-            - p0245: “nnder” — “under” is common (15507)
-            - p0299: “infinitesmal” — “infinitesimal” is common (43; a letter dropped or transposed?)
             - p0329: “praws” — “prawns” is common (41; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
@@ -76,9 +63,8 @@
             - p0308: “very very” in …obtained; and there are very very few in th…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (7)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0126: “sunrise” (the book also has it hyphenated, 2×)
-            - p0138: “sunrise” (the book also has it hyphenated, 2×)
+[ look (6)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0126: “sunrise” (the book also has it hyphenated, 3×)
             - p0153: “twopence” (the book also has it hyphenated, 1×)
             - p0169: “firewood” (the book also has it hyphenated, 1×)
             - p0175: “midday” (the book also has it hyphenated, 2×)
@@ -89,4 +75,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: china-australia-pacific-islands-dewes v1 — 6 to fix, 0 waived; to look at: hyphen-joins 10, folios 2, caption-tail 1, accents 2, misprints 1, rare-forms 7, serial-commas 4, doubled-words 3, closed-compounds 7 — tools@aa4f2204a 2026-12-22
+preflight PASS: china-australia-pacific-islands-dewes v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 2, caption-tail 1, accents 2, rare-forms 2, serial-commas 4, doubled-words 3, closed-compounds 6 — tools@5704b1694 2026-12-22

@@ -1,0 +1,182 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] with nothing to continue, treated as a new block: p0131
+            - [[cont]] with nothing to continue, treated as a new block: p0321
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0026: … great deliver-|ance. The wall … (hyphen removed; check)
+            - hyphen join at p0120: …tailless sheep-|dog, which nest… (hyphen removed; check)
+            - hyphen join at p0181: …ns. Every well-|disposed Chinam… (hyphen removed; check) — the book hyphenates other “well-” words: keep_hyphens?
+            - hyphen join at p0256: …armyards, rice-|mills, and bath… (hyphen removed; check) — the book hyphenates other “rice-” words: keep_hyphens?
+            - hyphen join at p0311: …verybody is to-|day aware, glit… (hyphen removed; check) — the book prints “to-day” elsewhere: keep_hyphens?
+            - hyphen join at p0398: … era of tawdri-|ness and vulgar… (hyphen removed; check)
+            - hyphen join at p0409: … and every tea-|house or hotel … (hyphen removed; check) — the book prints “tea-house” elsewhere: keep_hyphens?
+            - hyphen join at p0460: …hought of deny-|ing, however, t… (hyphen removed; check)
+            - hyphen join at p0607: …ing in the mid-|path of all the… (hyphen removed; check)
+            - (and 23 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0015: no [[cont]] but the page before ends …'acdougal Street, New York' and this one starts 'to my daughter,'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (3)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0036: opening in plain type (no small or full capitals) ('“Ice on the starboard bow!” The watch on'); most chapters open in small capitals
+            - p0048: opening in plain type (no small or full capitals) ('It was impressive to watch the excitemen'); most chapters open in small capitals
+            - p0061: opening in plain type (no small or full capitals) ('Before the balcony in which this is writ'); most chapters open in small capitals
+[look (14)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0066: verse continued from p0065: stanzas before [5] | here [6, 5] (a stanza ending at the page foot needs no [[cont]])
+            - p0067: verse continued from p0066: stanzas before [2] | here [2, 2, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0068: verse continued from p0067: stanzas before [15] | here [2, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0070: verse continued from p0069: stanzas before [10] | here [15] (a stanza ending at the page foot needs no [[cont]])
+            - p0074: verse continued from p0073: stanzas before [8, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0078: verse continued from p0077: stanzas before [2] | here [2, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0266: verse continued from p0265: stanzas before [4, 4, 2] | here [2, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0281: verse continued from p0280: stanzas before [] | here [9] (a stanza ending at the page foot needs no [[cont]])
+            - p0317: verse continued from p0316: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0368: verse continued from p0367: stanzas before [2] | here [3] (a stanza ending at the page foot needs no [[cont]])
+            - p0414: verse continued from p0413: stanzas before [10, 7] | here [6, 16, 12] (a stanza ending at the page foot needs no [[cont]])
+            - p0415: verse continued from p0414: stanzas before [6, 16, 12] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0547: verse continued from p0546: stanzas before [26, 4] | here [16, 21] (a stanza ending at the page foot needs no [[cont]])
+            - p0548: verse continued from p0547: stanzas before [16, 21] | here [16, 10] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (37)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0013, p0017, p0018, p0019, p0020, p0021…); à (p0075, p0076, p0187, p0452, p0477, p0483)
+            - belle: belle (p0076, p0212); bellë (p0076)
+            - cho: cho (p0384, p0497, p0566, p0586); chô (p0347, p0390, p0572, p0621)
+            - claire: claire (p0075, p0076); clairë (p0076)
+            - complete: complete (p0038, p0050, p0067, p0094, p0095, p0165…); completé (p0469)
+            - dai: dai (p0286, p0514, p0571, p0577, p0582, p0584…); dái (p0382)
+            - daidokoro: daidokoro (p0410); daidokorô (p0430)
+            - do: do (p0032, p0034, p0040, p0060, p0069, p0070…); dô (p0240, p0256, p0260)
+            - fontaine: fontaine (p0075, p0076); fontainë (p0076)
+            - francoise: françoise (p0076); françoisë (p0076)
+            - futons: futons (p0360, p0432, p0539, p0553); futôns (p0407, p0412, p0438)
+            - hi: hi (p0346, p0543); hî (p0259)
+            - hideyoshi: hideyoshi (p0621); hidéyoshi (p0334, p0338, p0342)
+            - jigoku: jigoku (p0508, p0625); jigôku (p0511)
+            - jizo: jizo (p0499, p0512); jizô (p0524)
+            - kanzashis: kanzashis (p0354, p0357); kanzâshis (p0403)
+            - kioto: kioto (p0208, p0376, p0451); kiôto (p0297, p0299, p0374, p0585, p0624)
+            - kobe: kobe (p0452, p0453); kobë (p0597)
+            - kyoto: kyoto (p0452, p0580); kyôto (p0475)
+            - la: la (p0075, p0076, p0078, p0187, p0366, p0452…); là (p0077)
+            - mahabharata: mahábhárata (p0519, p0625); mahâbhârata (p0137)
+            - moderation: moderation (p0136); modèration (p0366)
+            - mukojima: mukojima (p0329, p0332); mukôjima (p0501, p0625)
+            - musume: musumè (p0020, p0211, p0405); musumë (p0019, p0226, p0238, p0293, p0294, p0295…)
+            - nippon: nippon (p0383, p0408, p0419, p0426, p0478, p0497…); nippôn (p0550)
+            - piece: piece (p0086, p0122, p0167, p0274, p0298, p0381…); pièce (p0295)
+            - regime: règime (p0131); régime (p0394, p0596)
+            - sake: sake (p0017, p0019, p0046, p0262, p0263, p0278…); sakè (p0231, p0321, p0330, p0331, p0337, p0382…)
+            - sanetomo: sanetomo (p0626); sanétomo (p0285)
+            - sayonaras: sayonaras (p0240); sayonâras (p0300)
+            - scene: scene (p0074, p0122, p0123, p0144, p0156, p0190…); scène (p0277, p0446)
+            - shogun: shogun (p0252, p0253, p0382, p0394, p0475, p0476…); shôgun (p0285)
+            - shoji: shoji (p0212, p0225, p0239, p0269, p0290, p0296…); shôji (p0407, p0411)
+            - shonin: shónin (p0512); shônin (p0249)
+            - tansu: tansu (p0370, p0430, p0480); tansû (p0423)
+            - utsunomiya: utsunomiya (p0627); utsunomîya (p0234, p0236, p0242, p0259, p0264)
+            - yo: yo (p0278, p0427); yô (p0366)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0030: “aud” in …abin berths like ladies, aud have beef-tea brought to…
+            - p0273: “aud” in …his boat, he rowed off, aud at last landed on the sh…
+            - p0427: “iu” in …, hoka no kuni wa nai to iu koto nareba—go chumon-do…
+[look (27)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0026: “justfy” — “justify” is common (122; a letter dropped or transposed?)
+            - p0046: “virtus” — “virtues” is common (302; a letter dropped or transposed?)
+            - p0046: “historia” — “historian” is common (120; a letter dropped or transposed?)
+            - p0048: “quare” — “square” is common (3371; a letter dropped or transposed?)
+            - p0076: “allant” — “gallant” is common (392; a letter dropped or transposed?)
+            - p0078: “riche” — “richer” is common (215; a letter dropped or transposed?)
+            - p0111: “shootin” — “shooting” is common (973; a letter dropped or transposed?)
+            - p0119: “neeessary” — “necessary” is common (3585)
+            - p0194: “soone” — “sooner” is common (744; a letter dropped or transposed?)
+            - p0194: “fiue” — “fine” is common (8665)
+            - p0194: “tunnes” — “tunnels” is common (148; a letter dropped or transposed?)
+            - p0194: “iust” — “inst” is common (41)
+            - p0197: “necke” — “necked” is common (69; a letter dropped or transposed?)
+            - p0208: “growin” — “growing” is common (1860; a letter dropped or transposed?)
+            - p0216: “strati” — “strait” is common (263; a letter dropped or transposed?)
+            - p0228: “diety” — “deity” is common (307; a letter dropped or transposed?)
+            - p0255: “spendidly” — “splendidly” is common (172; a letter dropped or transposed?)
+            - p0264: “eonducted” — “conducted” is common (1066)
+            - p0278: “wite” — “wife” is common (3853)
+            - p0306: “civilitie” — “civilities” is common (60; a letter dropped or transposed?)
+            - p0350: “tranlation” — “translation” is common (407; a letter dropped or transposed?)
+            - p0367: “giri” — “girl” is common (1957)
+            - p0428: “embarassing” — “embarrassing” is common (101; a letter dropped or transposed?)
+            - p0516: “themometer” — “thermometer” is common (639; a letter dropped or transposed?)
+            - p0524: “effiges” — “effigies” is common (51; a letter dropped or transposed?)
+            - p0574: “cotto” — “cotton” is common (1763; a letter dropped or transposed?)
+            - p0627: “vilage” — “village” is common (7578; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …he 40 chapters are about Japan, where they rented a house in the Azabu district of Tokyo and stayed until January…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0194: “north north” in …o well—“Then wee steered north north-west, an…
+            - p0393: “her her” in …pean fashion—having near her her little son…
+            - p0427: “Iro iro” in …tte iru te shite mireba. Iro iro nani-ka no…
+            - p0519: “and and” in …the ; She says parents and and ancestors…
+            - p0561: “frou frou” in …outh, would glisten and “frou frou” in Paris…
+            - p0569: “Nichi Nichi” in …s chair and reading the “Nichi Nichi Shimbun”…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (17)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0043: “sawmills” (the book also has it hyphenated, 1×)
+            - p0093: “semicircular” (the book also has it hyphenated, 1×)
+            - p0253: “headdress” (the book also has it hyphenated, 3×)
+            - p0290: “footgear” (the book also has it hyphenated, 1×)
+            - p0354: “doorstep” (the book also has it hyphenated, 1×)
+            - p0407: “teacups” (the book also has it hyphenated, 2×)
+            - p0414: “gohan” (the book also has it hyphenated, 1×)
+            - p0424: “byways” (the book also has it hyphenated, 1×)
+            - p0489: “underlinen” (the book also has it hyphenated, 1×)
+            - p0542: “zigzag” (the book also has it hyphenated, 1×)
+            - p0546: “halfway” (the book also has it hyphenated, 3×)
+            - p0555: “uphill” (the book also has it hyphenated, 1×)
+            - p0589: “kurumaya” (the book also has it hyphenated, 2×)
+            - p0606: “pigtailed” (the book also has it hyphenated, 7×)
+            - p0622: “bathman” (the book also has it hyphenated, 1×)
+            - p0622: “bathrooms” (the book also has it hyphenated, 2×)
+            - p0622: “bedtime” (the book also has it hyphenated, 1×)
+[ look (2)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0179: 'was to be thankfully reconciled to our own lot. The <i>Belgi'
+            - p0363: 'which may be closely interpreted—'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (9)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0225: “when He” in …, the Creator’s own mark when He made this wond…
+            - p0565: “will He” in …the effect that “Whom He will He slayeth, and whom…
+            - p0594: “since Our” in …during the twenty years since Our ascension to the Th…
+            - p0594: “from Our” in …ounder of Our House, and from Our other Imperial…
+            - p0594: “of Our” in …yal, and brave character of Our subjects both at h…
+            - p0594: “been Our” in …m an early period it has been Our aim to promot…
+            - p0594: “of Our” in …ions, to widen the range of Our foreign commerce,…
+            - p0594: “that Our” in …has fortunately happened that Our intercourse and intim…
+            - p0594: “is Our” in …to the Army and Navy, it is Our aim, with the…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: seas-and-lands-arnold v1 — 3 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, openings 3, verse-joins 14, accents 37, misprints 3, rare-forms 27, serial-commas 1, doubled-words 6, closed-compounds 17, after-block 2, missing-stop 9 — tools@5704b1694 2026-12-22
