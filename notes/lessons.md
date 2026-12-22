@@ -424,6 +424,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Google “image cleaning” can blank the beginnings of the lines on one leaf (*Eight Years in Japan* p. 266, 2026-12-22): the scan check found it; the other Google copy of the printing had them, as a leaf `pNNNNa`.
 
+- A faint colour scan replaced page for page by a bold bilevel Google copy of the same printing (*Semple*, 2026-12-22): specks in the Google copy turn commas into semicolons and full stops into commas, and every stage reads them faithfully. Have the spot-read compare the punctuation with the colour leaves (tesseract on both, differences looked at): 11 changed. Name the substituted pages `pNNNNg.jpg` for `drive_cache.py pack --append` (it takes only `p…` names).
+
 ## Trigger: output filter
 
 - "Output blocked by content filtering policy" on a draft page: the refusal follows the page, not the model or
