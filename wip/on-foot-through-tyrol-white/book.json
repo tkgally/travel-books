@@ -4,15 +4,53 @@
  "date": "2026-12-22",
  "title": "On Foot through Tyrol, in the Summer of 1855",
  "short_title": "On Foot through Tyrol",
- "authors": [{"name": "Walter White", "sort": "White, Walter", "born": 1811, "died": 1893}],
+ "authors": [
+  {
+   "name": "Walter White",
+   "sort": "White, Walter",
+   "born": 1811,
+   "died": 1893
+  }
+ ],
  "place": "London",
  "publisher": "Chapman and Hall",
  "year": 1856,
  "edition_statement": "First edition (1856)",
- "regions": ["Austria", "Italy", "Germany"],
+ "regions": [
+  "Austria",
+  "Italy",
+  "Germany"
+ ],
  "period": "1855",
  "summary": "",
- "source": {"ia_identifier": "onfootthroughtyr00whit", "contributor": "The Library of Congress"},
- "divisions": [],
- "history": [{"version": 1, "date": "2026-12-22", "note": "First publication."}]
+ "source": {
+  "ia_identifier": "onfootthroughtyr00whit",
+  "contributor": "The Library of Congress"
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0327",
+   "kind": "index"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The printed contents and the index are in the JSON only."
 }
