@@ -1,0 +1,101 @@
+{
+ "id": "sea-nile-desert-nigritia-churi",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Sea Nile, the Desert, and Nigritia",
+ "subtitle": "Travels in Company with Captain Peel, R.N., 1851–1852",
+ "short_title": "Sea Nile, the Desert, and Nigritia",
+ "authors": [
+  {
+   "name": "Joseph H. Churi",
+   "sort": "Churi, Joseph H."
+  }
+ ],
+ "place": "London",
+ "publisher": "Published by the Author",
+ "year": 1853,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "seaniledesertnig00churrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "keep_hyphens": [
+  "p0173",
+  "p0236"
+ ],
+ "regions": [
+  "Egypt",
+  "Sudan"
+ ],
+ "period": "1851–1852",
+ "summary": "Joseph H. Churi, a Maronite from Mount Lebanon who had studied in Rome, taught Arabic in London, where Captain W. Peel of the Royal Navy was his pupil. In August 1851 the two left England, hoping to reach Darfur, Bornu, and the Niger. Churi describes the voyage up the Nile, the crossing of the Nubian Desert by dromedary, Kartum (Khartoum) and its Catholic mission, and the road through Kordofan to Lobaied (El Obeid), where fever made them turn back. He returned ill to Cairo, part of the way without Peel, and reached England in February 1852. Footnotes explain Arabic words, customs, plants, and animals. An appendix gives thirteen songs of the Nile boatmen with music, translations, and comments, and other songs without music. Churi condemns the slave trade but makes disparaging remarks about Africans, Arabs, Turks, and Islam.",
+ "frontispiece": "p0006-1",
+ "omitted_from_reading": "The printed contents and the list of errata are in the JSON only.",
+ "notes_on_text": [
+  "The author’s printed list of errata is applied, and the same misprints are corrected where the list does not name them. In one place (page 203) the list gives “we” where the sense needs “he”, which is given.",
+  "Three footnotes stand where the author’s notice in the preface says they belong, not on the pages where they were printed (pages 140, 141, and 185).",
+  "Names are spelled in several ways in the book and are kept so (Kartum and Khartum, Shiek and Sheik, Darfor and Darfour).",
+  "The songs are pictures of the printed music; the Arabic words under the notes are not typed out. The second set of songs goes from No. 3 to No. 5 and has two numbered 5, as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "title": "Travels"
+  },
+  {
+   "at": "p0017",
+   "n": 2,
+   "kind": "chapter",
+   "title": "Chapter I",
+   "toc_title": "Chapter I. Departure from Cairo and Journey to Keneh"
+  },
+  {
+   "at": "p0323",
+   "kind": "appendix",
+   "title": "Appendix"
+  },
+  {
+   "at": "p0348",
+   "kind": "errata",
+   "title": "Errata"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5077,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "sea-nile-desert-nigritia-churi v1"
+ }
+}

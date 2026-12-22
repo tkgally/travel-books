@@ -5167,7 +5167,7 @@
    "order": 363,
    "from": "jatsi",
    "jatsi": 212,
-   "ia": "intogoscountryso00schwiala",
+   "ia": "intogoscountrys01schwgoog",
    "slug": "in-togos-country-schwartz",
    "title": "In Togo’s Country: Some Studies in Satsuma and Other Little Known Parts of Japan",
    "author": "Henry B. Schwartz",
@@ -5175,11 +5175,13 @@
    "place": "Cincinnati and New York",
    "publisher": "Jennings and Graham; Eaton and Mains",
    "images": 276,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "JATSI 212. Vetted 2026-12-22 (Opus subagent). Rules 1–3 met, rule 4 partly. Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only print on demand (Creative Media 2022, and an unnamed facsimile); a Japanese translation is reported. Rule 4: essays by a missionary living in Japan from 1893, some first-hand (Loo Choo, a pilgrimage to Zenkoji, a winter tramp, an inn), some history and explanation (Satsuma, the writing system, Townsend Harris). Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
-   "note": "University of California (Los Angeles) scan, 400 ppi, complete by folios to p. 233, but the type is pale and overexposed on the pages looked at. Google scans of the same edition (intogoscountrys01schwgoog, New York Public Library, crisp black type; intogoscountrys00schwgoog, Michigan) are better for reading the text: compare before choosing the scan. Fifteen full-page plates and about 30 photographs in the text, some with type set round them. The chapter ‘Writing With Bird Tracks’ (pp. 91–104) has Japanese characters and kana in the lines and in tables. Index and glossary. JATSI’s list gives the author as Henry R.; the title page has Henry B."
+   "note": "University of California (Los Angeles) scan, 400 ppi, complete by folios to p. 233, but the type is pale and overexposed on the pages looked at. Google scans of the same edition (intogoscountrys01schwgoog, New York Public Library, crisp black type; intogoscountrys00schwgoog, Michigan) are better for reading the text: compare before choosing the scan. Fifteen full-page plates and about 30 photographs in the text, some with type set round them. The chapter ‘Writing With Bird Tracks’ (pp. 91–104) has Japanese characters and kana in the lines and in tables. Index and glossary. JATSI’s list gives the author as Henry R.; the title page has Henry B.",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "order": 364,
@@ -5209,7 +5211,8 @@
    "place": "London",
    "publisher": "Effingham Wilson",
    "images": 454,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource (‘Sketches of Buenos Ayres’): none; Darwin Online: nothing by Haigh in its Beagle Library catalogue or a web search; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show only facsimiles of the 1829 edition (Read Books 2010 and an unnamed one); no edition in English by a regular publisher after 1950 found. Spanish translations (1918, 1988) do not count. Rule 4: first-hand: a merchant’s agent sent out in 1817, with later stays. Not checked: Faded Page (its search gives no readable answer to a script), WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto (Robarts) scan, 500 ppi; folios run without a gap to p. 433; some show-through and browning. Another Toronto copy: sketchesofbuenos00haiguoft. This is the author’s enlarged edition, with Peru added; the first (1829, Sketches of Buenos Ayres and Chile, sketchesofbuenos00haig, Library of Congress) has a longer, livelier preface that this one replaces. No plates noticed. Errata at the end (leaf 446). The Pampas, the Andes crossed in winter, Santiago, the battle of Maypo, Valparaiso, Arequipa; some chapters are partly political history."
@@ -5317,6 +5320,53 @@
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and Wikisource: none; The Online Books Page: page images only (HathiTrust); raw OCR of the HathiTrust copy at distantreader.org (search result, not opened) does not count; a web search of a sentence from p. 116: nothing. Rule 3: Open Library and web searches show only print-on-demand reprints (Elibron, Kessinger, Creative Media Partners, Franklin Classics, Legare Street). Rule 4: first-hand, and written in English by the author, a Maronite of Mount Lebanon who taught Arabic in London; no translator is named, and the preface thanks a friend for help with the publication. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, clear on the eight leaves looked at (some foxing). Folios agree with the leaves from p. 3 (leaf 19) to p. 331 (leaf 347) by IA’s page numbers and the folios in the OCR text; not every leaf was looked at. The scandata is inside scandata.zip (not opened). Another copy: seaniledesertan00churgoog (Google). One plate noticed, the frontispiece (a tree; the library’s perforated stamp is beside it). Arabic lettering on the title page. The last chapters are followed by thirteen boatmen’s songs with printed music (to p. 327; the music as pictures) and other songs without music. A long errata list after p. 331, and a notice in the preface that three notes stand on the wrong pages (pp. 140, 141, 185). Many footnotes, some long; Arabic words in the author’s own spelling. By the Nile to Korosko, the Nubian desert, Khartoum, and El Obeid in Kordofan, where fever turned them back; much conversation, in an unusual foreigner’s English. About 90,000 words."
+  },
+  {
+   "order": 373,
+   "ia": "kennedyatcapepro00kenn_0",
+   "slug": "kennedy-at-the-cape-kennedy",
+   "title": "Kennedy at the Cape: A Professional Tour through Cape Colony, the Orange Free State, the Diamond Fields, & Natal",
+   "author": "David Kennedy, Junior",
+   "year": 1879,
+   "place": "Edinburgh; London",
+   "publisher": "Edinburgh Publishing Company; Simpkin, Marshall, & Co.",
+   "images": 172,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only a mention; web searches of the title and of phrases from pp. 70 and 88: no text. Rule 3: only print on demand (Hansebooks 2023); the Cambridge Library Collection reprint of 2011 is of a different book by the same author. Rule 4: first-hand: a concert tour of about six months in 1879 by a family of Scottish singers, told by the son. Not checked: Open Library, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Boston Public Library scan, 500 ppi, sharp on the leaves looked at. 153 pp., 13 chapters, about 38,000 words, no illustrations. Leaf = page + 10. Full leaf-by-leaf scan check still to do. Language about Africans and Boers offensive now."
+  },
+  {
+   "order": 374,
+   "ia": "onfootthroughtyr00whit",
+   "slug": "on-foot-through-tyrol-white",
+   "title": "On Foot through Tyrol, in the Summer of 1855",
+   "author": "Walter White",
+   "year": 1856,
+   "place": "London",
+   "publisher": "Chapman and Hall",
+   "images": 338,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole): other books of his, not this one; The Online Books Page: none; Wikisource: mentions only; web searches: no text. Rule 3: only print on demand (Kessinger 2007; British Library 2011); a second edition of 1863 does not count. Rule 4: first-hand: a walking holiday. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 500 ppi, clear on the leaves looked at; leaf = page + 14 to p. 316. About 85,000 words, index, no illustrations. German and Italian words in italics. Full leaf-by-leaf scan check still to do."
+  },
+  {
+   "order": 372,
+   "from": "jatsi",
+   "jatsi": 224,
+   "ia": "journalofperryex00swel",
+   "slug": "journal-of-the-perry-expedition-williams",
+   "title": "A Journal of the Perry Expedition to Japan (1853–1854)",
+   "author": "S. Wells Williams [Samuel Wells Williams]",
+   "year": 1910,
+   "place": "Yokohama",
+   "publisher": "Kelly & Walsh, Ltd. (Transactions of the Asiatic Society of Japan, vol. XXXVII, part II)",
+   "images": 304,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "JATSI 224. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met, rule 3 not (Scholarly Resources reprint, 1973): lower priority. Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; a quoted-sentence web search: nothing; Wikisource not fully checked. Rule 4: a dated diary by the expedition’s first interpreter, April 1853 to August 1854, edited by his son.",
+   "note": "Brown University scan, 400 ppi, colour, clear on the pages looked at. Text pp. 1–259, prefatory note pp. i–ix, four plates (two sideways). Chinese and Japanese characters in the lines: type from full-size crops. No chapters: dated entries, needs titled sections. Minutes of the Asiatic Society after p. 259 are not part of the journal. About 105,000 words."
   }
  ],
  "rejected": [
@@ -6761,6 +6811,21 @@
   {
    "title": "Tobin, Journal of a Tour … through Styria, Carniola, and Italy (1832), journaloftourma00tobi",
    "why": "Project Gutenberg (#55920)",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Hallé, To Menelek in a Motor-car (1913), tomenelekinmotor00hallrich",
+   "why": "not first-hand: told of another’s party",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Hodgson, Wanderings through Unknown Austria (1896), wanderingsthroug00hodgiala",
+   "why": "Project Gutenberg (#44461)",
+   "checked": "2026-12-22"
+  },
+  {
+   "title": "Mayo, Sport in Abyssinia (1876), sportinabyssinia00mayo",
+   "why": "Project Gutenberg (#43606)",
    "checked": "2026-12-22"
   }
  ]

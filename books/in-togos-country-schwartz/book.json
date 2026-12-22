@@ -1,0 +1,145 @@
+{
+ "id": "in-togos-country-schwartz",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "In Togo’s Country",
+ "subtitle": "Some Studies in Satsuma and Other Little Known Parts of Japan",
+ "short_title": "In Togo’s Country",
+ "authors": [
+  {
+   "name": "Henry B. Schwartz",
+   "sort": "Schwartz, Henry B."
+  }
+ ],
+ "place": "Cincinnati and New York",
+ "publisher": "Jennings and Graham; Eaton and Mains",
+ "year": 1908,
+ "edition_statement": "First edition",
+ "source": {
+  "ia_identifier": "intogoscountrys01schwgoog",
+  "contributor": "New York Public Library",
+  "hidden_leaves": []
+ },
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1893–1907",
+ "summary": "Henry B. Schwartz had lived in Japan since 1893 when he wrote the preface to this book at Kagoshima in 1907. Its ten chapters were written at different times during those years. The first is on the history, customs, and dialect of Satsuma, the home province of Admiral Togo. Others describe a walk from Karuizawa to the temple of Zenkoji at Nagano, a journey by jinrikisha to the scene of the Akita earthquake of 1895, a winter walk from Hirosaki toward Akita, and a visit in January 1894 to Shimoda, where Townsend Harris had the first American consulate. There are also chapters on Japanese inns, the writing system, the Loo Choo (Ryukyu) Islands and their missions, and Nagasaki. The last chapter, reprinted from the “Methodist Review,” argues for Japan’s side after the war with Russia and uses the racial terms of its time.",
+ "frontispiece": "p0006-1",
+ "omitted_from_reading": "The printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [
+  "The book is transcribed from Google’s scan of the New York Public Library copy, which is clearer than the other scan at the Internet Archive; a few words at the foot of page 173 were read from the University of California copy.",
+  "Chinese and Japanese characters, drawn with a brush in the print, are typed here in reading order. On page 94 the sentences that contain old picture-forms of characters have “[old form]” where each stands, and a picture of the printed lines follows the paragraph.",
+  "Each chapter’s heading is taken from the leaf that introduces it; the words “the Mecca of Japan” are from the second heading of Chapter II.",
+  "The author’s Loo Choo is the Ryukyu Islands, now part of Okinawa Prefecture."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations",
+   "title": "List of Illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter",
+   "title": "In Togo’s Country"
+  },
+  {
+   "at": "p0075",
+   "kind": "chapter",
+   "title": "A Pilgrimage to Zenkoji, the Mecca of Japan"
+  },
+  {
+   "at": "p0095",
+   "kind": "chapter",
+   "title": "In a Japanese Inn"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "title": "Writing with Bird Tracks"
+  },
+  {
+   "at": "p0121",
+   "kind": "chapter",
+   "title": "A Visit to the Scene of an Earthquake"
+  },
+  {
+   "at": "p0133",
+   "kind": "chapter",
+   "title": "Loo Choo—A Forgotten Kingdom"
+  },
+  {
+   "at": "p0183",
+   "kind": "chapter",
+   "title": "A Tramp through Snow-clad Japan"
+  },
+  {
+   "at": "p0197",
+   "kind": "chapter",
+   "title": "The First Consulate in Japan"
+  },
+  {
+   "at": "p0211",
+   "kind": "chapter",
+   "title": "Nagasaki—The City by the Jeweled Shore"
+  },
+  {
+   "at": "p0237",
+   "kind": "chapter",
+   "title": "After the War"
+  },
+  {
+   "at": "p0261",
+   "kind": "index",
+   "title": "Alphabetical Index of Contents"
+  },
+  {
+   "at": "p0265",
+   "kind": "glossary",
+   "title": "Glossary of Japanese Terms"
+  }
+ ],
+ "keep_hyphens": [
+  "p0090"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5704,
+  "differences": 8,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "in-togos-country-schwartz v1"
+ }
+}
