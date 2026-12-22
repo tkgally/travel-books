@@ -15,7 +15,15 @@
  "publisher": "Wm. H. Allen and Co.",
  "year": 1842,
  "edition_statement": "First edition",
- "regions": [],
+ "regions": [
+  "Albania",
+  "Greece",
+  "Turkey",
+  "Bulgaria",
+  "Romania",
+  "Serbia",
+  "Hungary"
+ ],
  "period": "",
  "summary": "",
  "source": {
@@ -39,5 +47,47 @@
    "note": "First publication."
   }
  ],
- "divisions": []
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0365",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0382",
+   "kind": "errata",
+   "title": "Corrigenda"
+  },
+  {
+   "at": "p0382",
+   "n": 2,
+   "kind": "back",
+   "title": "Directions to Binder"
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "toc": {
+  "subtitles": "all"
+ }
 }

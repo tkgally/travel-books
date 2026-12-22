@@ -1,0 +1,67 @@
+# tess_compare: 373 pages; 36 word items; 27 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0017: pitch 40 against the book's 61 (0.66): small type typed as body text?
+p0018: pitch 40 against the book's 61 (0.66): small type typed as body text?
+p0019: pitch 40 against the book's 61 (0.66): small type typed as body text?
+p0020: pitch 40 against the book's 61 (0.66): small type typed as body text?
+p0069: pitch 44 against the book's 61 (0.72): small type typed as body text?
+p0070: pitch 43 against the book's 61 (0.70): small type typed as body text?
+p0185: pitch 53 against the book's 61 (0.87): small type typed as body text?
+p0363: pitch 52 against the book's 61 (0.85): small type typed as body text?
+p0364: pitch 50 against the book's 61 (0.82): small type typed as body text?
+p0366: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0367: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0368: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0369: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0370: pitch 50 against the book's 61 (0.82): small type typed as body text?
+p0371: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0372: pitch 50 against the book's 61 (0.82): small type typed as body text?
+p0373: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0374: pitch 50 against the book's 61 (0.82): small type typed as body text?
+p0375: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0376: pitch 50 against the book's 61 (0.82): small type typed as body text?
+p0377: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0378: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0379: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0380: pitch 50 against the book's 61 (0.82): small type typed as body text?
+p0381: pitch 51 against the book's 61 (0.84): small type typed as body text?
+p0021: 7 lines set closer from y 914 (gap under 0.96 of the book's 61): small type typed as body text?
+p0348: 6 lines set closer from y 1515 (gap under 0.96 of the book's 61): small type typed as body text?
+## Words
+p0018: print?   file “superfluous”, tesseract “superfiuous”
+p0020: print?   file “Works”, tesseract “orks”
+p0031: print?   file “like”, tesseract “hike”
+p0033: print?   file “instant”, tesseract “mstant”
+p0069: print?   file “insolent”, tesseract “msolent”
+p0069: print?   file “Weasel”, tesseract “Wease/”
+p0078: print?   file “qui”, tesseract “quz”
+p0084: print?   file “Hardly”, tesseract “Tlardly”
+p0091: print?   file “six”, tesseract “siz”
+p0098: print?   file “will”, tesseract “wili”
+p0100: print?   file “occasion”, tesseract “oceasion.”
+p0134: print?   file “Ionian”, tesseract “Tonian”
+p0141: print?   file “coffee”, tesseract “ceffee.”
+p0146: print?   file “tea”, tesseract “tle,”
+p0159: print?   file “great”, tesseract “ereat”
+p0161: print?   file “gravity”, tesseract “eravity,”
+p0163: print?   file “influence”, tesseract “imfluence”
+p0185: print?   file “Both”, tesseract “Boru”
+p0189: print?   file “joined”, tesseract “joied,”
+p0196: print?   file “shudder”, tesseract “Weshudder”
+p0220: print?   file “scarcely”, tesseract “searcely”
+p0230: print?   file “years”, tesseract “vears”
+p0250: print?   file “Ionian”, tesseract “Jonian”
+p0250: print?   file “Ionian”, tesseract “Jonian”
+p0253: print?   file “baffles”, tesseract “bafiles”
+p0261: print?   file “myself”, tesseract “mnyself”
+p0270: print?   file “viâ”, tesseract “vid”
+p0273: print?   file “about”, tesseract “abont”
+p0286: print?   file “Lord”, tesseract “Lorp”
+p0288: print?   file “glimpse”, tesseract “elimpse”
+p0289: print?   file “horses”, tesseract “norses;”
+p0291: print?   file “move”, tesseract “moye”
+p0319: print?   file “remarkable”, tesseract “markable”
+p0328: print?   file “manœuvring”, tesseract “manceuvring,”
+p0346: print?   file “viâ”, tesseract “vid”
+p0367: print?   file “government”, tesseract “goyernment”
