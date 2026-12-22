@@ -1,0 +1,56 @@
+{
+ "id": "journal-of-the-perry-expedition-williams",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "A Journal of the Perry Expedition to Japan (1853–1854)",
+ "short_title": "A Journal of the Perry Expedition to Japan",
+ "authors": [
+  {
+   "name": "S. Wells Williams",
+   "sort": "Williams, S. Wells",
+   "born": 1812,
+   "died": 1884
+  },
+  {
+   "name": "F. W. Williams",
+   "sort": "Williams, F. W.",
+   "role": "editor"
+  }
+ ],
+ "place": "Yokohama",
+ "publisher": "Kelly & Walsh",
+ "year": 1910,
+ "edition_statement": "First edition (Transactions of the Asiatic Society of Japan, vol. XXXVII, part II, 1910)",
+ "regions": [
+  "Japan",
+  "China",
+  "Okinawa"
+ ],
+ "period": "1853–54",
+ "collection": "jatsi",
+ "summary": "",
+ "source": {
+  "ia_identifier": "journalofperryex00swel",
+  "contributor": "Brown University Library",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   100,
+   101,
+   303,
+   304,
+   305,
+   306,
+   307
+  ]
+ },
+ "divisions": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
