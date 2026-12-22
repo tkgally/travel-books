@@ -1,0 +1,4 @@
+judge opus: 4 spots on 4 pages: {'verified': 2, 'draft': 2}; cost $0.17
+p0035 #1 [draft, sure: medium] draft '<i>vís a vís</i>' | verified '<i>vis a vis</i>' | judge reads '<i>vís a vís</i>'
+p0207 #1 [draft, sure: low] draft 'to Savaïi,' | verified 'to Savaii,' | judge reads 'to Savaïi,'
+p0326 #1 [verified, sure: medium] draft ' the entrance of' | verified ' the entrancc of' | judge reads ' the entrancc of'
