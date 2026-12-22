@@ -23,7 +23,7 @@
   "Brazil"
  ],
  "period": "1880–81",
- "summary": "",
+ "summary": "Sir Horace Rumbold, a British diplomat, lived in and near Buenos Ayres in 1880 and 1881, soon after a civil war. He describes the city and its society, the inauguration of General Roca as president, the immigrant communities, his house and garden at Belgrano, a trial trip on the Great Southern Railway, a stay on an estancia in the Pampa, and the Carnival. Nine of the twenty-one chapters tell of a journey in November 1880 by steamer and rail up the Uruguay with a party of Englishmen, with visits to the sites of the old Jesuit missions and a short history of them. He calls the Indians savages, approves of the campaigns against them, and uses offensive words for black people.",
  "source": {
   "ia_identifier": "greatsilverriver00rumbrich",
   "contributor": "University of California Libraries",
@@ -64,5 +64,22 @@
    "date": "2026-12-22",
    "note": "First publication."
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0076",
+  "p0102",
+  "p0157",
+  "p0306"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 4705,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "great-silver-river-rumbold v1"
+ }
 }
