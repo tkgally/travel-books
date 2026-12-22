@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "my-winter-in-cuba-jay",
+ "bookdir": "wip/my-winter-in-cuba-jay",
+ "version": 1,
+ "seed": "my-winter-in-cuba-jay v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 75895,
+ "strata": {
+  "book": {
+   "words": 75895,
+   "pages": 288,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0014",
+   "words": 247,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0017",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0042",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0048",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0065",
+   "words": 189,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0070",
+   "words": 219,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0081",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0091",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0111",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0113",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0117",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0123",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0133",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0193",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0218",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0228",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0233",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0271",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0277",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0286",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "my-winter-in-cuba-jay",
+   "leaf": "p0294",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
