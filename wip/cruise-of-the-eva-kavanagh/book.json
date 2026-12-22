@@ -1,0 +1,165 @@
+{
+ "id": "cruise-of-the-eva-kavanagh",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "The Cruise of the R. Y. S. Eva",
+ "short_title": "The Cruise of the R. Y. S. Eva",
+ "authors": [
+  {
+   "name": "Arthur Kavanagh",
+   "sort": "Kavanagh, Arthur",
+   "born": 1831,
+   "died": 1889
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "Hodges, Smith and Co.",
+ "year": 1865,
+ "edition_statement": "First edition",
+ "regions": [
+  "Gibraltar",
+  "Italy",
+  "Greece",
+  "Albania",
+  "Portugal"
+ ],
+ "period": "1862–1863",
+ "subjects": [
+  "Yachting",
+  "Shooting",
+  "Corfu"
+ ],
+ "summary": "Arthur Kavanagh, of Borris House, County Carlow, took his schooner yacht Eva, of 130 tons, to Corfu and the Albanian coast for a winter of shooting in 1862–1863. He left the Waterford river with a friend, a crew, and five dogs, and sailed by Gibraltar and Palermo to Naples, where his wife and the rest of the party joined them. They reached Corfu in December. From there he describes shooting wild pigs, woodcock, and wildfowl at Butrinto, Gomenitza, Trescogli, Petala, and Avalona, with visits to Zante and Ithaca. He also writes on handling a yacht, winds and currents, Greek pirates, smallpox at Avalona, photographing Albanians, and the proposed union of the Ionian Islands, then under British protection, with Greece. The voyage home, by Naples, Gibraltar, and Lisbon, ended in April 1863. The book has a frontispiece and 16 plates, and closes with a list of the game shot. In places he is contemptuous of the Ionians.",
+ "source": {
+  "ia_identifier": "cruiseofryseva0000kava",
+  "contributor": "Trent University",
+  "hidden_leaves": [
+   0,
+   273
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0267",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0010-1",
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the book’s title repeated above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The captions of three plates (“Gibraltar”, “H.M.S. Trafalgar”, and “Albanian Group, Trescogli”) are cut off in the scan and were read from another copy at the Internet Archive (india.history.resource.72766). The names of the publisher and the lithographer printed under the plates are left out.",
+  "The printed page numbers of the front matter go from vi to ix. No text is missing.",
+  "Some dates in the book do not agree with the calendar or with the dates around them, such as “Sunday, February 18th” on page 159, which is followed on page 161 by “Monday, 2nd”. They are left as printed.",
+  "Chapters VI and VII are long and are divided here into sections. The titles of the sections are the editor’s; the book prints only the summary at the head of each chapter."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0100",
+   "starts": "Friday 12th.",
+   "title": "12–14 December 1862: Guns and ammunition; Corfu Roads"
+  },
+  {
+   "at": "p0106",
+   "starts": "Monday 15th.",
+   "title": "15–18 December: Punt shooting at Livitazza and Gomenitza"
+  },
+  {
+   "at": "p0118",
+   "starts": "On the 19th we started",
+   "title": "19–20 December: Pig shooting in the Pagagna coverts"
+  },
+  {
+   "at": "p0130",
+   "starts": "The 25th came in",
+   "title": "Christmas at Corfu; the Ionian Islands and Greece"
+  },
+  {
+   "at": "p0146",
+   "starts": "THE morning of Friday",
+   "title": "26–31 December: Trescogli and Butrinto"
+  },
+  {
+   "at": "p0159",
+   "starts": "Thursday, 1st January",
+   "title": "1–6 January 1863: Gomenitza Bay and Corfu"
+  },
+  {
+   "at": "p0168",
+   "starts": "Wednesday 7th.",
+   "title": "7–13 January: Shooting at Trescogli"
+  },
+  {
+   "at": "p0175",
+   "starts": "Wednesday 14th.",
+   "title": "14–24 January: Corfu to Petala"
+  },
+  {
+   "at": "p0184",
+   "starts": "The question that disturbed",
+   "title": "24–31 January: Zante; Carlo lost and found"
+  },
+  {
+   "at": "p0191",
+   "starts": "By 9 a. m. we were under weigh",
+   "title": "31 January–6 February: Ithaca and Corfu"
+  },
+  {
+   "at": "p0202",
+   "starts": "Avalona, a port",
+   "title": "7 February: Avalona"
+  },
+  {
+   "at": "p0217",
+   "starts": "It was nearly a flat calm",
+   "title": "Fettilia, the Bacchante Flat, and Corfu, to 21 February"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-22",
+  "pages": 21,
+  "words": 5018,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "cruise-of-the-eva-kavanagh v1"
+ }
+}

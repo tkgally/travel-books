@@ -1,0 +1,4 @@
+judge opus: 9 spots on 5 pages: {'draft': 2, 'verified': 7}; cost $0.21
+p0031 #1 [draft, sure: medium] draft 'utward Bound' | verified 'utward Bound.' | judge reads 'UTWARD BOUND'
+p0165 #1 [verified, sure: medium] draft 'H.M.S. Edgar, <i>' | verified 'H.M.S. Edgar. <i>' | judge reads 'H.M.S. EDGAR. <i>'
+p0165 #2 [draft, sure: medium] draft 'R.Y.S Eva' | verified 'R.Y.S Eva.' | judge reads 'R.Y.S EVA'

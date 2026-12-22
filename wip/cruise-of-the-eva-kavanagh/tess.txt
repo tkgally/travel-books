@@ -1,0 +1,44 @@
+# tess_compare: 240 pages; 34 word items; 6 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 34 against the book's 50 (0.68): small type typed as body text?
+p0016: pitch 30 against the book's 50 (0.60): small type typed as body text?
+p0017: 17 lines set closer from y 609 (gap under 0.96 of the book's 50): small type typed as body text?
+p0100: 7 lines set closer from y 630 (gap under 0.96 of the book's 50): small type typed as body text?
+p0146: 12 lines set closer from y 605 (gap under 0.96 of the book's 50): small type typed as body text?
+p0228: 5 lines set closer from y 645 (gap under 0.96 of the book's 50): small type typed as body text?
+## Words
+p0014: print?   file “House”, tesseract “Housz,”
+p0017: print?   file “Corfu”, tesseract “Corru”
+p0017: print?   file “Corfu”, tesseract “Corru”
+p0028: print?   file “being”, tesseract “bemg”
+p0030: print?   file “save”, tesseract “saye”
+p0037: print?   file “true”, tesseract “trué”
+p0050: print?   file “guarding”, tesseract “euarding”
+p0051: print?   file “medium”, tesseract “meditim”
+p0068: print?   file “baffled”, tesseract “bafiled”
+p0069: print?   file “manœuvre”, tesseract “manceuvre”
+p0090: print?   file “English”, tesseract ““Enelish”
+p0091: print?   file “ourselves”, tesseract “ourselyes”
+p0096: print?   file “being”, tesseract “bemg”
+p0108: print?   file “woodcock”, tesseract “woodecock”
+p0111: print?   file “lbs”, tesseract “Ibs.”
+p0129: print?   file “Trescogli”, tesseract “Trescogl”
+p0134: print?   file “think”, tesseract “thik”
+p0136: print?   file “etc”, tesseract “ete.”
+p0144: print?   file “politics”, tesseract “polities;”
+p0152: print?   file “Alpine”, tesseract “Alpe”
+p0159: print?   file “woodcock”, tesseract “woodecock”
+p0169: print?   file “however”, tesseract “Lowever”
+p0191: print?   file “firing”, tesseract “firmg”
+p0194: print?   file “foreign”, tesseract “foreion”
+p0197: print?   file “came”, tesseract “eame”
+p0202: print?   file “obtain”, tesseract “obtam”
+p0204: print?   file “summit”, tesseract “stmmit,”
+p0208: print?   file “offering”, tesseract “offermg”
+p0218: print?   file “Trescogli”, tesseract “Trescogeli”
+p0243: print?   file “whom”, tesseract “gvhom”
+p0244: print?   file “died”, tesseract “dieg.”
+p0249: print?   file “peaceful”, tesseract ““Heaceful””
+p0254: print?   file “photographic”, tesseract “photographie”
+p0262: print?   file “scudding”, tesseract “seudding”
