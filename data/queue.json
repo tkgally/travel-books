@@ -5293,11 +5293,28 @@
    "place": "New York; Hartford",
    "publisher": "E. P. Dutton & Co.; Church Press",
    "images": 310,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-22",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only a mention on the author’s page; a web search of the title and of a phrase from the book: no text. Rule 3: Open Library and a web search show only print on demand (Creative Media 2023, and an unnamed replica). Rule 4: first-hand: an invalid’s winter in Havana, Matanzas, and on a sugar plantation, as a guest of Cuban families; the preface says that the names of her hosts are fictitious and the narrative otherwise ‘strictly true’. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
-   "note": "Library of Congress scan, 500 ppi, toned paper but clear on the page looked at (p. 137). Folios 10–296 continuous in the scandata (leaf = page + 4), then publisher’s advertisements. No list of illustrations. A second scan: mywinterincuba00jayw. Many Spanish words, some in italics, with accents. Lively and full of talk, with long descriptions of scenery: the voyage, markets, processions, caves, daily life in a Cuban house, a fire in the cane. Slavery is seen at close hand, and some of the language about Black people is offensive now. About 80,000 words."
+   "note": "Library of Congress scan, 500 ppi, toned paper but clear on the page looked at (p. 137). Folios 10–296 continuous in the scandata (leaf = page + 4), then publisher’s advertisements. No list of illustrations. A second scan: mywinterincuba00jayw. Many Spanish words, some in italics, with accents. Lively and full of talk, with long descriptions of scenery: the voyage, markets, processions, caves, daily life in a Cuban house, a fire in the cane. Slavery is seen at close hand, and some of the language about Black people is offensive now. About 80,000 words.",
+   "version": 1,
+   "published": "2026-12-22"
+  },
+  {
+   "order": 371,
+   "ia": "seaniledesertnig00churrich",
+   "slug": "sea-nile-desert-nigritia-churi",
+   "title": "Sea Nile, the Desert, and Nigritia: Travels in Company with Captain Peel, R.N., 1851–1852",
+   "author": "Joseph H. Churi",
+   "year": 1853,
+   "place": "London",
+   "publisher": "Published by the Author",
+   "images": 356,
+   "status": "queued",
+   "checked": "2026-12-22",
+   "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and Wikisource: none; The Online Books Page: page images only (HathiTrust); raw OCR of the HathiTrust copy at distantreader.org (search result, not opened) does not count; a web search of a sentence from p. 116: nothing. Rule 3: Open Library and web searches show only print-on-demand reprints (Elibron, Kessinger, Creative Media Partners, Franklin Classics, Legare Street). Rule 4: first-hand, and written in English by the author, a Maronite of Mount Lebanon who taught Arabic in London; no translator is named, and the preface thanks a friend for help with the publication. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, clear on the eight leaves looked at (some foxing). Folios agree with the leaves from p. 3 (leaf 19) to p. 331 (leaf 347) by IA’s page numbers and the folios in the OCR text; not every leaf was looked at. The scandata is inside scandata.zip (not opened). Another copy: seaniledesertan00churgoog (Google). One plate noticed, the frontispiece (a tree; the library’s perforated stamp is beside it). Arabic lettering on the title page. The last chapters are followed by thirteen boatmen’s songs with printed music (to p. 327; the music as pictures) and other songs without music. A long errata list after p. 331, and a notice in the preface that three notes stand on the wrong pages (pp. 140, 141, 185). Many footnotes, some long; Arabic words in the author’s own spelling. By the Nile to Korosko, the Nubian desert, Khartoum, and El Obeid in Kordofan, where fever turned them back; much conversation, in an unusual foreigner’s English. About 90,000 words."
   }
  ],
  "rejected": [
