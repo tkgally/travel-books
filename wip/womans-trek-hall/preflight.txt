@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - (and 18 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
@@ -73,4 +72,4 @@
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: womans-trek-hall v1 — 1 to fix, 0 waived; to look at: hyphen-joins 1, folios 1, contents 1, openings 2, accents 8, serial-commas 6, closed-compounds 7 — tools@9053eab17 2026-12-22
+preflight PASS: womans-trek-hall v1 — 0 to fix, 0 waived; to look at: hyphen-joins 1, folios 1, contents 1, openings 2, accents 8, serial-commas 6, closed-compounds 7 — tools@981b98a8b 2026-12-22

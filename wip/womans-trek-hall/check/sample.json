@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "womans-trek-hall",
+ "bookdir": "wip/womans-trek-hall",
+ "version": 1,
+ "seed": "womans-trek-hall v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 132787,
+ "strata": {
+  "book": {
+   "words": 132787,
+   "pages": 459,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0045",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0064",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0136",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0224",
+   "words": 164,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0248",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0256",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0258",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0260",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0272",
+   "words": 194,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0273",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0295",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0317",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0322",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0344",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0351",
+   "words": 238,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0376",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0384",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0406",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0434",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0468",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "womans-trek-hall",
+   "leaf": "p0555",
+   "words": 539,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
