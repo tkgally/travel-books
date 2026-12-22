@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "seas-and-lands-arnold",
+ "bookdir": "wip/seas-and-lands-arnold",
+ "version": 1,
+ "seed": "seas-and-lands-arnold v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 128668,
+ "strata": {
+  "book": {
+   "words": 128668,
+   "pages": 497,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0156",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0161",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0162",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0165",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0222",
+   "words": 248,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0269",
+   "words": 185,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0272",
+   "words": 350,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0330",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0345",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0382",
+   "words": 247,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0402",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0413",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0420",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0432",
+   "words": 298,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0468",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0491",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0494",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0550",
+   "words": 196,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0572",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0590",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seas-and-lands-arnold",
+   "leaf": "p0606",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
