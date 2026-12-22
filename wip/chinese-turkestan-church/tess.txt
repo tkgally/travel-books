@@ -1,0 +1,36 @@
+# tess_compare: 232 pages; 20 word items; 12 pitch items; 0 empty items
+## Pages tesseract finds empty
+## Line pitch
+p0018: pitch 39 against the book's 49 (0.80): small type typed as body text?
+p0019: pitch 31 against the book's 49 (0.63): small type typed as body text?
+p0020: pitch 42 against the book's 49 (0.86): small type typed as body text?
+p0040: pitch 37 against the book's 49 (0.76): small type typed as body text?
+p0062: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0186: pitch 40 against the book's 49 (0.82): small type typed as body text?
+p0219: pitch 32 against the book's 49 (0.65): small type typed as body text?
+p0074: 10 lines set closer from y 620 (gap under 0.96 of the book's 49): small type typed as body text?
+p0180: 6 lines set closer from y 1357 (gap under 0.96 of the book's 49): small type typed as body text?
+p0209: 10 lines set closer from y 600 (gap under 0.96 of the book's 49): small type typed as body text?
+p0214: 9 lines set closer from y 865 (gap under 0.96 of the book's 49): small type typed as body text?
+p0231: 11 lines set closer from y 648 (gap under 0.96 of the book's 49): small type typed as body text?
+## Words
+p0017: print?   file “with”, tesseract “ewith”
+p0033: print?   file “This”, tesseract “Tuis”
+p0036: print?   file “bashi”, tesseract “basht)”
+p0037: print?   file “servants”, tesseract “seryants”
+p0056: print?   file “examination”, tesseract “éxamination”
+p0056: print?   file “nest”, tesseract “nést”
+p0064: print?   file “impossible”, tesseract “impossiblé”
+p0126: print?   file “combat”, tesseract “coméat,”
+p0140: print?   file “Chapter”, tesseract “GHAPTER”
+p0153: print?   file “will”, tesseract “wili”
+p0181: print?   file “mentioned”, tesseract “mentiored”
+p0185: print?   file “archæologist”, tesseract “archeologist,”
+p0187: print?   file “viâ”, tesseract “vz@”
+p0193: print?   file “can”, tesseract “cax”
+p0198: print?   file “kiang”, tesseract “£zang);”
+p0201: print?   file “East”, tesseract “Zast.”
+p0202: print?   file “Through”, tesseract “~Fhrough”
+p0203: print?   file “year”, tesseract “yéar,”
+p0230: print?   file “Through”, tesseract “Zhrough”
+p0245: print?   file “other”, tesseract “othér”

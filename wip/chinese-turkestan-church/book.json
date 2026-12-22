@@ -1,0 +1,55 @@
+{
+ "id": "chinese-turkestan-church",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Chinese Turkestan with Caravan and Rifle",
+ "short_title": "Chinese Turkestan with Caravan and Rifle",
+ "authors": [
+  {
+   "name": "Percy W. Church",
+   "sort": "Church, Percy W."
+  }
+ ],
+ "place": "London",
+ "publisher": "Rivingtons",
+ "year": 1901,
+ "source": {
+  "ia_identifier": "chineseturkestan00churrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "regions": [
+  "India",
+  "China"
+ ],
+ "period": "1899",
+ "summary": "TODO",
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "contents"
+  },
+  {
+   "at": "p0020",
+   "kind": "illustrations"
+  }
+ ],
+ "waivers": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ]
+}
