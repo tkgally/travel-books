@@ -5101,10 +5101,11 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, and Rivington",
    "images": 337,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "JATSI 63. Vetted 2026-12-22 (Opus subagent). pg_catalog.csv: none; a sentence search: no text; only print on demand (Creative Media 2022) and a Japanese translation (1984). Diary, May–September 1881. Not checked: Wikisource (rate-limited; look before starting), Online Books Page, Faded Page, WorldCat.",
-   "note": "Google/Bodleian scan, bilevel, _tif.zip (check the tools take it). Leaves 204–205 smeared repeats of 202–203. Folding map scanned folded (leave out or show in part; say so)."
+   "note": "Google/Bodleian scan, bilevel, _tif.zip (check the tools take it). Leaves 204–205 smeared repeats of 202–203. Folding map scanned folded (leave out or show in part; say so).",
+   "started": "2026-12-22"
   },
   {
    "order": 360,
@@ -5134,10 +5135,11 @@
    "place": "London",
    "publisher": "John W. Parker and Son",
    "images": 200,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). pg_catalog.csv (whole file): no match; The Online Books Page: no listing; Wikisource: no text; a quoted-sentence web search: nothing. Not checked: WorldCat, Celebration of Women Writers, Distributed Proofreaders, Faded Page’s own search. Only print on demand found (Creative Media 2018). First-hand: a rowing-boat journey through France, Germany, and Belgium.",
-   "note": "Library of Congress scan, 300 ppi, uneven light. 11 plates with a route map (check it is whole)."
+   "note": "Library of Congress scan, 300 ppi, uneven light. 11 plates with a route map (check it is whole).",
+   "started": "2026-12-22"
   },
   {
    "order": 362,
