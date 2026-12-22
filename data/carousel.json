@@ -1,5 +1,11 @@
 {
  "books": {
+  "a-japanese-interior-bacon": {
+   "image": "cover",
+   "width": 291,
+   "height": 450,
+   "sha256": "6306bb51c02c97a157eae1eba843d097eb16585093f47b8be5ebba4a3e0489a4"
+  },
   "accursed-land-colvile": {
    "image": "cover",
    "width": 293,
@@ -323,6 +329,12 @@
    "width": 300,
    "height": 445,
    "sha256": "e87ad1a1a3e68625fe198e863bee80ad383f3fb8721d9f97a4ada01a6ca4dc6a"
+  },
+  "eight-years-in-japan-holtham": {
+   "image": "title page",
+   "width": 283,
+   "height": 450,
+   "sha256": "4001fde2c3d17f18cb73fa6944d7d6224cb99d8b8fe52eb42725c1e0fed70cf1"
   },
   "embassy-to-china-staunton": {
    "image": "title page",
@@ -709,6 +721,12 @@
    "height": 446,
    "sha256": "16ed1151e40c31561687be3286560c33d5dd7ac81e93cb467c83dd763376f37b"
   },
+  "kennedy-at-the-cape-kennedy": {
+   "image": "title page",
+   "width": 269,
+   "height": 450,
+   "sha256": "e1edb92c98c30fb4d55ad9d70f83ac95d540a9f289e08a2f0141c8a56f6f461f"
+  },
   "ladys-visit-manilla-japan-dalmeida": {
    "image": "title page",
    "width": 246,
@@ -935,6 +953,12 @@
    "height": 450,
    "sha256": "4dea855974dbefe77765dc3a3effe1a0061a32f321e7f16cdb76c8aa4f68d1a8"
   },
+  "on-foot-through-tyrol-white": {
+   "image": "title page",
+   "width": 261,
+   "height": 450,
+   "sha256": "1bea2996e2da67d2d8a16c5cef8e87ed678b6bdea538d710a1ee0744c1473ca2"
+  },
   "on-short-leave-to-japan-younghusband": {
    "image": "title page",
    "width": 269,
@@ -1084,6 +1108,12 @@
    "width": 272,
    "height": 450,
    "sha256": "5a66af841ec08f4f324dbf9ba6fff07e79b4cfd3ee94c22c2d4e10f4528fc859"
+  },
+  "recollections-of-central-america-foote": {
+   "image": "cover",
+   "width": 300,
+   "height": 437,
+   "sha256": "e24e5e361d0b59b245941803d2a0c4c1ed876f26089026a2ecb96c479d5bfc87"
   },
   "recollections-venezuela-dance": {
    "image": "title page",
