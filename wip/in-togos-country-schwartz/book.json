@@ -25,10 +25,15 @@
   "Japan"
  ],
  "period": "1893–1907",
- "summary": "",
+ "summary": "Henry B. Schwartz had lived in Japan since 1893 when he wrote the preface to this book at Kagoshima in 1907. Its ten chapters were written at different times during those years. The first is on the history, customs, and dialect of Satsuma, the home province of Admiral Togo. Others describe a walk from Karuizawa to the temple of Zenkoji at Nagano, a journey by jinrikisha to the scene of the Akita earthquake of 1895, a winter walk from Hirosaki toward Akita, and a visit in January 1894 to Shimoda, where Townsend Harris had the first American consulate. There are also chapters on Japanese inns, the writing system, the Loo Choo (Ryukyu) Islands and their missions, and Nagasaki. The last chapter, reprinted from the “Methodist Review,” argues for Japan’s side after the war with Russia and uses the racial terms of its time.",
  "frontispiece": "p0006-1",
  "omitted_from_reading": "The printed contents, list of illustrations, and index are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The book is transcribed from Google’s scan of the New York Public Library copy, which is clearer than the other scan at the Internet Archive; a few words at the foot of page 173 were read from the University of California copy.",
+  "Chinese and Japanese characters, drawn with a brush in the print, are typed here in reading order. On page 94 the sentences that contain old picture-forms of characters have “[old form]” where each stands, and a picture of the printed lines follows the paragraph.",
+  "Each chapter’s heading is taken from the leaf that introduces it; the words “the Mecca of Japan” are from the second heading of Chapter II.",
+  "The author’s Loo Choo is the Ryukyu Islands, now part of Okinawa Prefecture."
+ ],
  "history": [
   {
    "version": 1,
@@ -122,5 +127,8 @@
    "kind": "glossary",
    "title": "Glossary of Japanese Terms"
   }
+ ],
+ "keep_hyphens": [
+  "p0090"
  ]
 }
