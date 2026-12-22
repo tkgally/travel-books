@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0020: …iet and delibe-|rative, solemnl… (hyphen removed; check)
             - hyphen join at p0050: …al. All the ex-|cellencies ther… (hyphen removed; check)
@@ -66,4 +65,4 @@
             - p0141: “all His” in …love of the Creator for all His works; the sati…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: letters-home-from-spain-algeria-and-brazil-clark v1 — 1 to fix, 0 waived; to look at: hyphen-joins 5, accents 2, rare-forms 1, serial-commas 2, doubled-words 2, closed-compounds 5, missing-stop 2 — tools@4f92554ed 2026-12-22
+preflight PASS: letters-home-from-spain-algeria-and-brazil-clark v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, accents 2, rare-forms 1, serial-commas 2, doubled-words 2, closed-compounds 5, missing-stop 2 — tools@73fbf5869 2026-12-22

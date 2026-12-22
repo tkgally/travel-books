@@ -1,11 +1,8 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
-[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0332: illegible mark 〓: 'Burmah is a country which needs all good influences〓'
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-[ FAIL (1)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'hich needs all good influences〓 moral and religious. It needs'…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -20,19 +17,11 @@
 [ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0020: …otel and “Shep-|heard’s” seem l… (hyphen removed; check)
             - hyphen join at p0082: …nd is in a con-|tinual conflict… (hyphen removed; check)
+            - hyphen join at p0300: …ntellectual in-|structors, as p… (hyphen removed; check)
             - hyphen join at p0376: …arth itself re-|spires through … (hyphen removed; check)
-            - hyphen join at p0420: …riage, the tea-|house is like a… (hyphen removed; check) — the book prints “tea-house” elsewhere: keep_hyphens?
-            - (and 32 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 35 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (8)] folios: printed page numbers that break the sequence
-            - p0038: page 24 after page 25 (p0037)
-            - p0181: page 165 after page 166 (p0180)
-            - p0243: page 223 after page 228 (p0242)
-            - p0244: page 230 after page 223 (p0243)
-            - p0278: page 264 after page 265 (p0277)
-            - p0308: page 294 after page 295 (p0307)
-            - p0349: page 333 after page 334 (p0348)
-            - p0409: page 393 after page 394 (p0408)
+[       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
@@ -75,14 +64,14 @@
             - mela: mela (p0013, p0145); méla (p0150, p0152, p0154, p0155, p0159, p0267)
             - seemed: seemed (p0053, p0076, p0087, p0099, p0109, p0116…); seemèd (p0117)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0105: “elongate” — “elongated” is common (67; a letter dropped or transposed?)
-            - p0183: “amusment” — “amusement” is common (947; a letter dropped or transposed?)
             - p0231: “meting” — “meeting” is common (1746; a letter dropped or transposed?)
-            - p0309: “alogether” — “altogether” is common (1453; a letter dropped or transposed?)
-            - p0362: “beween” — “between” is common (11958; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …. Field, an American clergyman, left Constantinople with his niece late in 1875 and travelled east until…
+            - book.json summary: …cient Egyptian religion, Islam, the Mutiny at Cawnpore and Lucknow, English rul…
+            - book.json notes_on_text: …and at the head of the chapter, and the titles of Chapters XX and XXII also differ the…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
@@ -99,22 +88,18 @@
             - p0339: “hillsides” (the book also has it hyphenated, 1×)
             - p0346: “flagship” (the book also has it hyphenated, 3×)
             - p0412: “flagship” (the book also has it hyphenated, 3×)
-[ look (6)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0117: 'found that'
-            - p0147: 'while on the broad open plain the birds most seen are crows!'
-            - p0262: 'and the only hope of India is from England. So whatever cont'
-            - p0332: 'and for them it seems better “not to be.” Their heaven—their'
-            - p0368: 'was piled with mountains, which here, as in Middle Java, sho'
-            - p0422: 'till at nightfall we halted in the village of Hakoné, a moun'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (7)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0039: “monotony The” in …e pyramids, is a sublime monotony The landscapes are all t…
-            - p0153: “us The” in …creature was waiting for us The mahout who stood…
-            - p0333: “amputated They” in …the leg, which had been amputated They had found tha…
-            - p0386: “behind The” in …e carries only a pigtail behind The women whom we m…
-            - p0408: “wonder The” in …na, he should go mad. No wonder The free English s…
-            - p0422: “companions We” in …k, I started off with my companions We all soon reco…
-            - p0435: “glory We” in …us once more in all his glory We were to embark…
+[ look (9)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0039: “monotony The” in …e pyramids, is a sublime monotony  The landscapes are all t…
+            - p0153: “us The” in …creature was waiting for us  The mahout who stood…
+            - p0314: “primogeniture He” in …as there is no order of primogeniture  He has the right…
+            - p0333: “amputated They” in …the leg, which had been amputated  They had found tha…
+            - p0383: “by There” in …ull sight of the passers-by  There was…
+            - p0386: “behind The” in …e carries only a pigtail behind  The women whom we m…
+            - p0408: “wonder The” in …na, he should go mad. No wonder  The free English s…
+            - p0422: “companions We” in …k, I started off with my companions  We all soon reco…
+            - p0435: “glory We” in …us once more in all his glory  We were to embark…
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: from-egypt-to-japan-field v1 — 4 to fix, 0 waived; to look at: hyphen-joins 5, folios 8, contents 25, accents 2, rare-forms 5, doubled-words 1, closed-compounds 8, after-block 6, missing-stop 7 — tools@1fd74938a 2026-12-22
+preflight FAIL: from-egypt-to-japan-field v1 — 1 to fix, 0 waived; to look at: hyphen-joins 5, contents 25, accents 2, rare-forms 2, serial-commas 3, doubled-words 1, closed-compounds 8, missing-stop 9 — tools@73fbf5869 2026-12-22

@@ -59,7 +59,10 @@
  "regions": [
   "Egypt",
   "India",
+  "Pakistan",
   "Myanmar",
+  "Malaysia",
+  "Singapore",
   "Indonesia",
   "Hong Kong",
   "China",
@@ -73,8 +76,14 @@
    "note": "First publication."
   }
  ],
- "summary": "",
- "omitted_from_reading": "",
- "notes_on_text": [],
- "waivers": []
+ "summary": "In this second volume of a journey round the world, Henry M. Field, an American clergyman, left Constantinople with his niece late in 1875 and travelled east until they crossed the Pacific in June 1876. From Cairo they went up the Nile by steamer, then by the Red Sea to Bombay, across India by rail to Allahabad, Agra, Delhi, and Lahore, and into the Himalayas, and by Benares to Calcutta. They went on to Burma, Penang, Singapore, Java, Hong Kong, and Canton. Japan is only in the last chapter: three weeks around Yokohama, Yedo, and the Tokaido. Much of the book is history and argument rather than travel, with chapters on ancient Egyptian religion, Islam, the Mutiny at Cawnpore and Lucknow, English rule in India, and Christian missions.",
+ "omitted_from_reading": "The note facing the title page, the printed contents, and the book’s title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The book was first copyrighted in 1877; this nineteenth edition of 1905 is printed from worn plates. Letters that are broken but can be recognized are given as the letters that were set. Where a full stop has left no mark on the page it is supplied (the JSON marks which); a few places where it is not clear which mark was lost are left without one.",
+  "The title of Chapter XI in the printed contents lacks the words “Leaving Bombay,” which stand at the head of the chapter, and the titles of Chapters XX and XXII also differ there. The titles given here are those at the head of the chapters."
+ ],
+ "waivers": [],
+ "keep_hyphens": [
+  "p0420"
+ ]
 }
