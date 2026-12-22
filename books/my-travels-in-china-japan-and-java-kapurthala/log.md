@@ -4,7 +4,7 @@ IA: mytravelsinchin00singgoog
 Eligibility: re-checked 2026-12-22 (queue row, vetted the same day).
 
 ## Status
-Stage reached: started. Next step: fetch scan, scan check, Drive cache. Half-finished: nothing.
+Stage reached: published (v1, 2026-12-22).
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
