@@ -1,0 +1,54 @@
+{
+ "id": "my-travels-in-china-japan-and-java-kapurthala",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "My Travels in China, Japan and Java, 1903",
+ "short_title": "My Travels in China, Japan and Java",
+ "authors": [
+  {
+   "name": "Jagatjit Singh, Raja of Kapurthala",
+   "sort": "Jagatjit Singh, Raja of Kapurthala"
+  }
+ ],
+ "place": "London",
+ "publisher": "Hutchinson & Co.",
+ "year": 1905,
+ "edition_statement": "First edition",
+ "regions": [
+  "Sri Lanka",
+  "Vietnam",
+  "China",
+  "Japan",
+  "Malaysia",
+  "Indonesia"
+ ],
+ "period": "1903–04",
+ "collection": "jatsi",
+ "summary": "",
+ "source": {
+  "ia_identifier": "mytravelsinchin00singgoog",
+  "contributor": "New York Public Library",
+  "extra_leaves": {
+   "p0263a": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 250,
+    "what": "p. 168, smeared in the Google scan"
+   },
+   "p0282a": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 270,
+    "what": "p. 184, missing from the Google scan"
+   },
+   "p0282b": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 271,
+    "what": "the plate facing p. 184"
+   },
+   "p0307a": {
+    "ia_identifier": "in.ernet.dli.2015.82990",
+    "n": 297,
+    "what": "the plate facing p. 202"
+   }
+  }
+ }
+}
