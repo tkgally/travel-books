@@ -561,4 +561,7 @@ Asked whether a session may test on a sample whether the Sonnet corrections pass
 something cheaper, and act on the result (the question noted that it is the only second reading of most pages, against
 the rule that no text has a single model as writer and checker): **"Yes, a session may do as you suggest."**
 
+Done the same day: the pass and the judge are dropped for ordinary books and kept for hard ones; every page is
+compared with Tesseract, with a new check for lost or doubled passages (`workflow.md` §"Choosing the pipeline").
+
 ## Questions for Tom

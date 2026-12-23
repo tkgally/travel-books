@@ -3271,6 +3271,22 @@ class TessCompare(unittest.TestCase):
         self.assertEqual(tc.line_pitch(lines), 40)
         self.assertIsNone(tc.line_pitch(lines[:3]))
 
+    def test_passage_items(self):
+        import collections, tess_compare as tc
+        a = "the boat left the quay at dawn with all our baggage aboard".split()
+        b = "and we reached the little town before the rain began again".split()
+        c = "nobody there had heard of the road over the northern pass".split()
+        counts = collections.Counter({w: 5 for w in a + b + c})
+        self.assertEqual(tc.passage_items("p1", a + b + c, a + b + c, counts), [])
+        lost = tc.passage_items("p1", a + c, a + b + c, counts)
+        self.assertEqual(len(lost), 1, lost)
+        self.assertIn("lost?", lost[0])
+        twice = tc.passage_items("p1", a + b + b + c, a + b + c, counts)
+        self.assertEqual(len(twice), 1, twice)
+        self.assertIn("twice?", twice[0])
+        # the same passages in another order (a caption or a note read elsewhere) are not lost
+        self.assertEqual(tc.passage_items("p1", a + b + c, b + a + c, counts), [])
+
     def test_word_items(self):
         import collections, tess_compare as tc
         counts = collections.Counter({"scientific": 50, "the": 900, "upon": 400, "uqon": 0, "men": 80, "if": 300})

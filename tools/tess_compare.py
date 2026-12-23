@@ -26,6 +26,10 @@
    the show-through on a blank verso, and the corrections pass and the judge kept it): listed when the file has over 30
    words and tesseract reads fewer than a quarter as many.
 
+5. **Passages** (2026-12-23, when the Sonnet corrections pass was dropped: its most serious catches were lost and
+   doubled lines): six or more words that tesseract reads and the file lacks (`lost?`), or the file has and tesseract
+   does not read (`twice?`). Every item is looked at on the scan.
+
 No model calls. Tesseract runs one page per worker with OMP_THREAD_LIMIT=1; hOCR is cached in `--cache` (default:
 `<images>/../hocr`).
 """
@@ -103,6 +107,27 @@ def word_items(leaf, fwords, twords, counts, common=20, rare=1):
                 out.append(f"{leaf}: print?   file “{fwords[i1 + k]}”, tesseract “{twords[j1 + k]}”")
             elif fwords[i1 + k].islower() and counts[f] <= rare and counts[t] >= common:
                 out.append(f"{leaf}: misread? file “{fwords[i1 + k]}”, tesseract “{twords[j1 + k]}”")
+    return out
+
+
+def passage_items(leaf, fwords, twords, counts, least=6):
+    """Passages of at least `least` words that one reading has and the other lacks: a line or paragraph the draft lost,
+    or one it typed twice (docstring, 5). Words that stand in the other reading in another place (a caption, a note, a
+    table read across) are not counted."""
+    fl = [w.lower() for w in fwords if len(w) > 1]
+    tl = [w.lower() for w in (re.sub(r"^[^\w]+|[^\w]+$", "", x) for x in twords) if len(w) > 1 and w.isalpha()]
+    sm = difflib.SequenceMatcher(None, fl, tl, autojunk=False)
+    ops = [o for o in sm.get_opcodes() if o[0] != "equal"]
+    spare_f = collections.Counter(w for _, i1, i2, _, _ in ops for w in fl[i1:i2])
+    spare_t = collections.Counter(w for _, _, _, j1, j2 in ops for w in tl[j1:j2])
+    out = []
+    for _, i1, i2, j1, j2 in ops:
+        for mine, other, label in ((tl[j1:j2], spare_f, "lost?    tesseract reads words the file lacks"),
+                                   (fl[i1:i2], spare_t, "twice?   the file has words tesseract does not read")):
+            real = [w for w in mine if counts[w] >= 3]
+            alone = list((collections.Counter(real) - other).elements())
+            if len(real) >= least and len(alone) >= least and len(alone) >= 0.6 * len(mine):
+                out.append(f"{leaf}: {label}: “{' '.join(mine[:8])} …” ({len(mine)} words)")
     return out
 
 
@@ -229,23 +254,25 @@ def main():
         hocrs = dict(zip(texts, ex.map(lambda l: hocr(os.path.join(a.images, l + ".jpg"), cache), texts)))
     counts = preflight.corpus_counts()
     counts.update(w.lower() for t in texts.values() for w in file_words(t))
-    words, pitches, bases, empty = [], {}, {}, []
+    words, pitches, bases, empty, passages = [], {}, {}, [], []
     for leaf, t in texts.items():
         lines, tw = parse_hocr(hocrs[leaf])
         pitches[leaf] = line_pitch(lines)
         bases[leaf] = baselines(hocrs[leaf])
         words += word_items(leaf, file_words(t), tw, counts)
         empty += empty_items(leaf, file_words(t), tw)
+        passages += passage_items(leaf, file_words(t), tw, counts)
     pitch = pitch_items(pitches, texts, a.pitch)
     pitch += [i for i in run_items(bases, texts, ratio=a.run_ratio, min_gaps=a.run) if i.split(":")[0] not in
               {j.split(":")[0] for j in pitch}]
     with open(a.out, "w", encoding="utf-8") as f:
         f.write(f"# tess_compare: {len(texts)} pages; {len(words)} word items; {len(pitch)} pitch items; "
-                f"{len(empty)} empty items\n")
+                f"{len(empty)} empty items; {len(passages)} passage items\n")
+        f.write("## Passages\n" + "".join(i + "\n" for i in passages))
         f.write("## Pages tesseract finds empty\n" + "".join(i + "\n" for i in empty))
         f.write("## Line pitch\n" + "".join(i + "\n" for i in pitch))
         f.write("## Words\n" + "".join(i + "\n" for i in words))
-    print(f"{len(texts)} pages; {len(words)} word items; {len(pitch)} pitch items → {a.out}")
+    print(f"{len(texts)} pages; {len(words)} word items; {len(pitch)} pitch items; {len(passages)} passage items → {a.out}")
 
 
 if __name__ == "__main__":

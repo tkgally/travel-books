@@ -65,8 +65,8 @@ next piece is whatever now comes first here.
    goes on to a book after it if the budget and the cap on books (§3) allow — except that a book is not published in the session that
    changed a check the book had failed (CLAUDE.md).
 
-The stages of a book: (a) get the scan, check it, map it, cache it in Drive, start the drafts; (b) corrections
-pass, review, judge, structure, illustrations; (c) build, preflight, re-transcription check, publish. A book of ordinary length
+The stages of a book: (a) get the scan, check it, map it, cache it in Drive, start the drafts; (b) tesseract
+comparison, spot-read (corrections pass and judge for hard books), structure, illustrations; (c) build, preflight, re-transcription check, publish. A book of ordinary length
 is normally begun and published in the same session; a long one, or one begun late in a session, is left at a
 checkpoint for the next.
 
@@ -124,7 +124,7 @@ work and every checkpoint**, and write its line in the book's log at each checkp
 
 ## 4. While working
 
-- **Models:** Opus for drafts, judging and the re-transcription checks (Sonnet as a second re-reader when `notes/quality.md` says so); Sonnet for the corrections pass; never Fable, whatever
+- **Models:** Opus for drafts, judging and the re-transcription checks (Sonnet as a second re-reader when `notes/quality.md` says so); Sonnet for the corrections pass (hard books only); never Fable, whatever
   model this session itself runs on. Subagents may do well-bounded jobs (vetting a candidate, cropping a batch
   of illustrations, checking a list of judge spots against crops); give them the rules they need, and check
   what they return.

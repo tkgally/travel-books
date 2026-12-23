@@ -443,6 +443,7 @@
 | A Journal of the Perry Expedition to Japan (Williams, JATSI) v1 | 2026-12-22 | 286 drafted (308 images) | Opus draft → Sonnet corrections (4 spots) → Opus judge; scan check, spot-read (Chinese and Japanese characters on full-size crops), rendered look by Opus subagents | 4 | 1 / 3 / 0 | 0 | 33.6 | 0 | PASS, 2 waived | re-transcription 0 / 21 / 7,764 | |
 | Seven Eventful Years in Paraguay (Masterman) v1 | 2026-12-22 | 372 drafted (394 images; pp. 78–79 from leaves IA hides) | Opus draft → Sonnet corrections (10 spots) → Opus judge; corrigenda applied; scan check, spot-read, rendered look by Opus subagents | 10 | 3 / 3 / 4 | 0 | 43.0 | 0 | PASS, 4 waived | re-transcription 0 / 21 / 7,307 | |
 | On Foot in Spain (Campion) v1 | 2026-12-22 | 420 drafted (436 images) | Opus draft → Sonnet corrections (7 spots) → Opus judge; scan check, spot-read, rendered look by Opus subagents | 7 | 3 / 3 / 1 | 0 | 46.1 | 0 | PASS, 3 waived | re-transcription 0 / 21 / 5,703 | |
+| Our Neighbourhood (Purcell) v3 | 2026-12-23 | – | one erratum (inked quotation marks on the title page) | – | – | – | – | 0 | PASS, 40 waived | text unchanged except the fix | |
 
 ## Calibrations
 
@@ -452,6 +453,16 @@
 | 2026-11-19 | same | audit with 30 planted errors, Opus reader | 30/30 found; 0 other differences |
 | 2026-11-19 | same | audit with 30 planted errors, Sonnet reader | 27/30 (missed 2 dropped words, 1 punctuation); 1 other difference (a spacing convention, not an error) |
 | 2026-11-19 | same | cost per page | draft 0.070, corrections 0.035, audit 0.058 (Opus) / 0.028 (Sonnet) |
+
+## Calibration 2026-12-23: the corrections pass
+
+206 published books, 71,647 pages; draft against judge output, checked against the published page (git history).
+Cost: draft $4,928, corrections $2,424, judge $96. Survived/undone: words 290/575, punctuation 390/25 (316 of all
+survivors are quote shapes a script settles). Blind reading of 60 survivors: pass right 37, draft right 7 (1 a real
+published error), undecidable or placement 13, black leaf 3. Of 67 confirmed audit errors, 30 traceable: none caused
+by the pass, 16 not fixed by it. Tesseract flags 89/104 word and 23/25 punctuation survivors, but 3 spots on a median
+ordinary page. Passage check (`tess_compare.py`, new): 3/8 added and 18/32 removed large changes (the rest captions,
+picture lettering, running heads); items on 11 of 200 ordinary pages. Decision: `workflow.md` §"Choosing the pipeline".
 
 ## Preflight checks: false alarms and promotions
 

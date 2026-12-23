@@ -74,8 +74,11 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A subagent can send a first report before it has finished, and that report can be wrong or invented (a page map with plates and titles that do not exist; a queue row "written" that was not), or it can go on editing page files (nested `[[corr]]` marks). Wait for its completion, check its claims against the files, and have a long job told to finish before replying (2026-12-22).
 - A background Bash command cannot see other commands' processes (`pgrep` finds nothing): wait for model runs by counting output files or with a foreground Python loop (2026-12-22).
 - A scan fetched from IA is cached in Drive at once, even if the book then goes to `waiting` or is rejected: *Niphon* was fetched twice (2026-11-23 and 2026-11-25).
-- **Never publish a single-model transcription.** Drafts run away, truncate, drop first lines, duplicate
-  passages [p2e]. Two differently biased readings, differences judged.
+- **Never publish an unchecked transcription.** Drafts run away, truncate, drop first lines, duplicate passages
+  [p2e]: every page is compared with Tesseract (`tess_compare.py`) and every passage item is settled on the scan;
+  hard books also get the two-reading pipeline (`workflow.md` §"Choosing the pipeline").
+- Without the corrections pass (2026-12-23): handwriting on a title page or in a margin (inked quotation marks, *Our
+  Neighbourhood*) can be typed as print: the spot-read looks for it.
 - **Models silently restore what they think the text should be**: modern spellings, familiar place-names,
   regular grammar. A familiar title too: “Ta-ra-ra-ra-boom-de-ay” typed with three “ra” by every stage (*A Woman Alone*, 2026-11-22; found by the spot-read's tesseract comparison). The check is a second reading with a different bias, never the same model again [p2e].
 - A spot-reader's own `[[corr]]` marks are read by the session before they stand: in *West African Islands* (2026-12-03) it marked a comma after the year on the
