@@ -17,14 +17,15 @@
  "edition_statement": "First edition",
  "regions": [
   "Australia",
+  "New Caledonia",
   "Fiji",
   "New Zealand",
   "Hawaii",
   "United States",
   "Canada"
  ],
- "period": "",
- "summary": "",
+ "period": "about 1891",
+ "summary": "An Anglican clergyman, who does not give his name, describes several years in North Queensland and the journey that followed. He lived first with his brother’s family at Bowen and was then vicar of Cooktown, visiting settlers, plantations, gold and tin fields, and the islands of Torres Strait on horseback and by boat. He left on a British gunboat, stopped at Nouméa in New Caledonia, and stayed in Fiji, where he travelled for some weeks through Viti Levu. Shorter parts cover New Zealand, the Hawaiian Islands, where he lived at Kohala and visited the volcanoes, and the coast from San Francisco to Vancouver. The book also has chapters on Polynesian traditions and Hawaiian history, and gives the author’s opinions on missions, immigration, and Pacific Island labour. It uses the language and racial attitudes of its time about Aboriginal, Chinese, and Pacific peoples.",
  "source": {
   "ia_identifier": "partsofpacific00periiala",
   "contributor": "University of California Libraries",
@@ -33,7 +34,13 @@
   ]
  },
  "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The title page names the author only as “A Peripatetic Parson”.",
+  "The book gives few dates. The period shown is taken from the author’s drawings of Hawaii, which are dated 1891; his years in Queensland and his stay in Fiji came before.",
+  "Two pictures have no printed caption: the crossing of a river (p. 232) is “Negotiating the Sigatoka” in the printed list of illustrations, and the gathering of villagers (p. 239) is “Fijian Funeral”. The picture captioned “A Fig Tree” (p. 142) is “A Big Tree” in that list.",
+  "Part III (C) has no title where it begins; the printed contents call it “The Coast of North America”, which is also the title of its one chapter.",
+  "The map of the Pacific, which has no title and is not in the list of illustrations, follows that list in the printed book; here it stands at the beginning of Part I."
+ ],
  "history": [
   {
    "version": 1,
@@ -63,6 +70,61 @@
   {
    "at": "p0015",
    "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0017",
+   "kind": "part",
+   "n": 2
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "n": 3
+  },
+  {
+   "at": "p0187",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0187",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0278",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0278",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0303",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0303",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0397",
+   "kind": "part",
+   "n": 1
+  },
+  {
+   "at": "p0397",
+   "kind": "chapter",
+   "n": 2
   }
  ],
  "frontispiece": [
@@ -72,5 +134,10 @@
  "ornaments": [
   "p0007-1"
  ],
- "waivers": []
+ "waivers": [],
+ "keep_hyphens": [
+  "p0033",
+  "p0173",
+  "p0348"
+ ]
 }

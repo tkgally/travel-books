@@ -8,9 +8,9 @@ Eligibility: re-checked 2026-12-23 (queue row).
 
 ## Status
 
-Stage reached: workflow §1 steps 2–6 and the crops of §5 done 2026-12-23 (nothing committed by the set-up subagent; no transcription yet).
-Next: draft, `--pages 6-9,11,13-82,84-156,158-246,248-274,276-331,333-356,358-361,363-381,383-404` (389 leaves).
-Half-finished: `book.json` has no summary or period, and no divisions for the parts and chapters.
+Stage reached: structure pass, spot-read, metadata (§4–§6) and rendered look (§7) done 2026-12-23; preflight fails only on `audit`.
+Next: the re-transcription check (`tools/quality_audit.py sample wip/parts-of-the-pacific-peripatetic-parson/check --book …`), then publish.
+Half-finished: nothing.
 
 ## Page map
 
@@ -52,6 +52,10 @@ Cover: `cover.jpg` is the front cover (title clear; a library label at the lower
 
 - (assumed) `authors` gives the pseudonym only. The attribution to Thomas Eykyn comes from the queue row and was not verified; the dedication “to … my mother” is followed by the initials S. K. S.
 - (assumed) `frontispiece` lists both p0006-1 and the map p0016-1; otherwise the map falls in the list of illustrations and is left out of the reading editions. Look at where it goes.
+- Attribution (2026-12-23): only a bookseller’s listing and a surfing-history site name Rev. Thomas Eykyn; IA’s and Open Library’s records give the pseudonym alone. No library record found, so it is not mentioned on the page.
+- Map: `frontispiece` puts it at the top of the page of Part I (said in `notes_on_text`).
+- Contents: five parts (III (A), (B) and (C) side by side, as printed) with the chapters nested; “Parts of the Pacific.” above Part I is a `front` division. `period` “about 1891”, from the dated drawings; New Caledonia added to `data/places.json` and to `regions`.
+- Spot-read (2026-12-23, crops): tess.txt: all 25 passage items false (leaders on the contents pages, four short last pages and a sideways plate that tesseract did not read), two of the 64 word items real misprints. p0147’s ink hides no word. Corrections marked on p0046, p0107, p0115, p0119, p0122, p0185, p0196, p0298, p0323, p0341, p0350, p0359. Compounds printed both ways in mid-line are kept as printed; `keep_hyphens` p0033, p0173, p0348. Left as printed: “mimisa”, “versicals”, “protegé”, the comma after the caption “Hale Pohaku,”.
 - `period`: the book gives few dates. Drawings are dated 1891 (p0358; December 1891 on p0381); p. 118 mentions the wreck of the *Quetta* and p. 170 a great labour strike as he left Queensland (probably the strike of 1890, not named with a year).
 - New Caledonia (a short visit, pp. 171–173) is not in `data/places.json`, so it is not in `regions`.
 
