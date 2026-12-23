@@ -24,7 +24,7 @@
   "Jamaica"
  ],
  "period": "1887–91",
- "summary": "",
+ "summary": "Albert Millican, a plant collector, made five journeys in four years to the orchid districts of northern South America. His account begins with a voyage from Liverpool in 1887, by way of Barbados, Trinidad, Venezuela, and Curaçao, to Barranquilla in Colombia. He travels by steamboat on the Magdalena, by canoe on the Lebrija and other rivers, and on foot and by mule through the forests and over the Andes to Bucaramanga, Bogota, and the emerald mines of Muzo. He describes towns, inns, hunting, and animals, and the felling of some four thousand trees to collect about ten thousand orchids. On the river Opon his party exchanges fire with Indians, and one of his men is killed. The book ends with the return by way of Cartagena, Colon, Jamaica, and Haiti. He writes of Indians and Black people in the disparaging terms of his time.",
  "source": {
   "ia_identifier": "travelsadventure00mill",
   "contributor": "Brown University",
@@ -45,7 +45,10 @@
   ]
  },
  "notes_on_text": [
-  "The plate “A Critical Moment” is missing from the scanned copy and is taken from another scan of the same edition."
+  "The plate “A Critical Moment” is missing from the scanned copy and is taken from another scan of the same edition.",
+  "Plant, animal, and place names are kept as printed, including forms that differ from present ones.",
+  "One full stop missing at the end of a line on page 217 is supplied.",
+  "The book has no map and no index."
  ],
  "history": [
   {
@@ -80,7 +83,13 @@
  "toc": {
   "subtitles": "all"
  },
- "ornaments": [],
- "keep_hyphens": [],
+ "ornaments": [
+  "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0146",
+  "p0238",
+  "p0239"
+ ],
  "waivers": []
 }
