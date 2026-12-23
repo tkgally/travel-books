@@ -5617,10 +5617,11 @@
    "place": "New York",
    "publisher": "Dodd, Mead",
    "images": 412,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-23",
    "eligibility": "JATSI 223. Vetted 2026-12-23. Rules 1, 3 and 4 met; rule 2 NOT met (Project Gutenberg #72341, found in pg_catalog.csv; never use it, even as a check), so lower priority. Rule 1: University of California scan, 500 ppi (Cornell's cu31924023222197, 300 ppi, the one whose OCR was read). Rule 3: Open Library and a web search show only print-on-demand reprints and recent e-books. Rule 4: the author's own visits to Japan (lecturing), told in the first person. The Online Books Page: nothing. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Twelve chapters of episodes: the Diet, the Katsura rapids, climbing Asama-yama, summer school, audiences, gardens, theatre and No, Ikegami, Hikone, Hiro-mura, court audiences. Text ends p. 341; no index seen in the OCR. Frontispiece and photographic plates (about two dozen listed). Scan images not looked at: check pages and plates against the list at the scan check. Longmans also issued it in 1910."
+   "note": "Twelve chapters of episodes: the Diet, the Katsura rapids, climbing Asama-yama, summer school, audiences, gardens, theatre and No, Ikegami, Hikone, Hiro-mura, court audiences. Text ends p. 341; no index seen in the OCR. Frontispiece and photographic plates (about two dozen listed). Scan images not looked at: check pages and plates against the list at the scan check. Longmans also issued it in 1910.",
+   "started": "2026-12-23"
   },
   {
    "order": 388,
@@ -5647,10 +5648,11 @@
    "place": "London",
    "publisher": "Longmans, Green, and Co.",
    "images": 482,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page (page images only): none; a quoted-sentence web search: nothing. Rule 3: a web search (which quoted Open Library) shows only the edition of 1887 and print on demand (Kessinger 2007). Rule 4: first-hand: a journey by way of Constantinople and six weeks among the monasteries of Mount Athos in 1883. Not checked: Wikisource (search refused, rate limit), WorldCat, Distributed Proofreaders.",
-   "note": "Princeton Theological Seminary scan, 360 ppi; one text page looked at: clean, though the type is a little faint. Another copy: athosormountaino00rileiala. Pages 2–415 run on in the scandata apart from the plates; publishers’ catalogue after. About 125,000 words; 8 full-page plates listed (count them), about 20 woodcuts in the text, and a map at the end. The narrative is broken by lists of churches, relics, and measurements; footnotes; some short Greek (accented) and two or three pages of music in the second appendix. Full scan check still to do."
+   "note": "Princeton Theological Seminary scan, 360 ppi; one text page looked at: clean, though the type is a little faint. Another copy: athosormountaino00rileiala. Pages 2–415 run on in the scandata apart from the plates; publishers’ catalogue after. About 125,000 words; 8 full-page plates listed (count them), about 20 woodcuts in the text, and a map at the end. The narrative is broken by lists of churches, relics, and measurements; footnotes; some short Greek (accented) and two or three pages of music in the second appendix. Full scan check still to do.",
+   "started": "2026-12-23"
   }
  ],
  "rejected": [
