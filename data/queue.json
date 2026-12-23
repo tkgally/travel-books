@@ -5651,11 +5651,13 @@
    "place": "London",
    "publisher": "Longmans, Green, and Co.",
    "images": 482,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page (page images only): none; a quoted-sentence web search: nothing. Rule 3: a web search (which quoted Open Library) shows only the edition of 1887 and print on demand (Kessinger 2007). Rule 4: first-hand: a journey by way of Constantinople and six weeks among the monasteries of Mount Athos in 1883. Not checked: Wikisource (search refused, rate limit), WorldCat, Distributed Proofreaders.",
    "note": "Princeton Theological Seminary scan, 360 ppi; one text page looked at: clean, though the type is a little faint. Another copy: athosormountaino00rileiala. Pages 2–415 run on in the scandata apart from the plates; publishers’ catalogue after. About 125,000 words; 8 full-page plates listed (count them), about 20 woodcuts in the text, and a map at the end. The narrative is broken by lists of churches, relics, and measurements; footnotes; some short Greek (accented) and two or three pages of music in the second appendix. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 390,
