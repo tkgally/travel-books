@@ -5506,11 +5506,13 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 519,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only citations of it; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the editions of 1889–1900 and print on demand only (the Ashford Press facsimile of 1985 is of his other book, Our Wherry in Wendish Lands). Rule 4: first-hand: two summers’ cruises (the first in 1887) by the author’s family in their own sailing barge through the lakes and canals of Friesland and round the Netherlands. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Google scan (Harvard) of the third edition, revised and enlarged (1890; first edition 1889), the only copy found on IA; bilevel but clean and sharp on three text pages looked at. Folios 7–457 run on in the scandata apart from the plates and pp. 446–448, which are unnumbered there: check them. About 50 pictures from pen-and-ink sketches, most on text pages and about nine on plates; folded maps may be cut (a map at leaf 195). Small pages, about 90,000 words; many Dutch and Frisian names and words. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 382,
