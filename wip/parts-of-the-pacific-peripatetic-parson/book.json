@@ -1,0 +1,76 @@
+{
+ "id": "parts-of-the-pacific-peripatetic-parson",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Parts of the Pacific",
+ "subtitle": "",
+ "short_title": "Parts of the Pacific",
+ "authors": [
+  {
+   "name": "A Peripatetic Parson",
+   "sort": "Peripatetic Parson, A"
+  }
+ ],
+ "place": "London",
+ "publisher": "Swan Sonnenschein & Co., Limited",
+ "year": 1896,
+ "edition_statement": "First edition",
+ "regions": [
+  "Australia",
+  "Fiji",
+  "New Zealand",
+  "Hawaii",
+  "United States",
+  "Canada"
+ ],
+ "period": "",
+ "summary": "",
+ "source": {
+  "ia_identifier": "partsofpacific00periiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0
+  ]
+ },
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  }
+ ],
+ "frontispiece": [
+  "p0006-1",
+  "p0016-1"
+ ],
+ "ornaments": [
+  "p0007-1"
+ ],
+ "waivers": []
+}
