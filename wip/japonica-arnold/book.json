@@ -202,5 +202,16 @@
    "match": "p0010",
    "why": "tissue guard over the frontispiece (other side): show-through only"
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 6175,
+  "differences": 5,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "japonica-arnold v1"
+ }
 }

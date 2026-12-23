@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0039: …, with the con-|trast of the bl… (hyphen removed; check)
             - hyphen join at p0047: … salute and in-|spect in the ma… (hyphen removed; check)
@@ -86,4 +85,4 @@
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: japonica-arnold v1 — 1 to fix, 4 waived; to look at: hyphen-joins 8, quote-balance 1, image-splits-open 2, verse-joins 1, accents 14, rare-forms 4, serial-commas 5, closed-compounds 3 — tools@bc04f991e 2026-12-23
+preflight PASS: japonica-arnold v1 — 0 to fix, 4 waived; to look at: hyphen-joins 8, quote-balance 1, image-splits-open 2, verse-joins 1, accents 14, rare-forms 4, serial-commas 5, closed-compounds 3 — tools@7a088242a 2026-12-23
