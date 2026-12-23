@@ -1,0 +1,77 @@
+{
+ "id": "england-from-a-back-window-bailey",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "England from a Back-Window",
+ "subtitle": "With Views of Scotland and Ireland",
+ "short_title": "England from a Back-Window",
+ "authors": [
+  {
+   "name": "J. M. Bailey",
+   "sort": "Bailey, J. M.",
+   "born": 1841,
+   "died": 1894
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Lee and Shepard",
+ "year": 1879,
+ "edition_statement": "First edition",
+ "regions": [
+  "England",
+  "Scotland",
+  "Ireland"
+ ],
+ "period": "1874",
+ "summary": "James Montgomery Bailey (1841–1894), an American newspaper humorist known as “the Danbury News man”, sailed from Jersey City in April 1874. In fifty-six short chapters he describes London, its streets, bars, railways, and amusements; a stay on an English farm; Bedford and Stratford; the English winter; Edinburgh and the Highlands; and Ireland from the Giant’s Causeway to Limerick and Dublin. The tone is comic. Irish and other speakers are given in dialect, with the attitudes of an American humorist of the time.",
+ "source": {
+  "ia_identifier": "englandfrombackw00bailrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "title": "By the Same Author"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0481",
+   "kind": "advertisements"
+  }
+ ],
+ "omitted_from_reading": "The cover, the list of the author’s other books, the printed contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0041",
+  "p0064",
+  "p0261"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 6827,
+  "differences": 3,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "england-from-a-back-window-bailey v1"
+ }
+}
