@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0073: … a curious pic-|turesqueness to… (hyphen removed; check)
             - hyphen join in a note at p0126: …’un champ d’ex-|ploitation, son… (hyphen removed; check)
@@ -148,4 +147,4 @@
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: athos-mountain-of-the-monks-riley v1 — 1 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, contents 53, caption-tail 1, verse-joins 5, accents 21, misprints 1, rare-forms 18, serial-commas 2, doubled-words 2, closed-compounds 1, missing-stop 3 — tools@9ac7b34f1 2026-12-23
+preflight PASS: athos-mountain-of-the-monks-riley v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, contents 53, caption-tail 1, verse-joins 5, accents 21, misprints 1, rare-forms 18, serial-commas 2, doubled-words 2, closed-compounds 1, missing-stop 3 — tools@376011b04 2026-12-23

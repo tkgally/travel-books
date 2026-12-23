@@ -221,5 +221,16 @@
  "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the key to the description of the monasteries, and the publisher’s catalogue (dated July 1890) are in the JSON only.",
  "keep_hyphens": [
   "p0051"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 6254,
+  "differences": 4,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "athos-mountain-of-the-monks-riley v1"
+ }
 }
