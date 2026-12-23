@@ -1,0 +1,65 @@
+# tess_compare: 349 pages; 34 word items; 16 pitch items; 0 empty items; 10 passage items
+## Passages
+p0015: twice?   the file has words tesseract does not read: “lokoja the tork careless navigators the …” (6 words)
+p0016: twice?   the file has words tesseract does not read: “camp trader’s zungo deserter christmas eve market …” (7 words)
+p0016: twice?   the file has words tesseract does not read: “the natives chilly nights striking scenery …” (6 words)
+p0016: twice?   the file has words tesseract does not read: “furnaces smelting the ore bush fulani …” (6 words)
+p0049: twice?   the file has words tesseract does not read: “lokoja the tork careless navigators the …” (6 words)
+p0056: twice?   the file has words tesseract does not read: “shallow draught flat bottomed sheet iron steam canoe …” (8 words)
+p0057: twice?   the file has words tesseract does not read: “dressing room dining room and sitting room …” (7 words)
+p0072: twice?   the file has words tesseract does not read: “mama ah ah owdu lafia lafia lafia …” (7 words)
+p0078: twice?   the file has words tesseract does not read: “the natives chilly nights striking scenery …” (6 words)
+p0164: twice?   the file has words tesseract does not read: “march native iron furnaces smelting the ore bush …” (9 words)
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 37 against the book's 46 (0.80): small type typed as body text?
+p0016: pitch 37 against the book's 46 (0.80): small type typed as body text?
+p0017: pitch 37 against the book's 46 (0.80): small type typed as body text?
+p0018: pitch 37 against the book's 46 (0.80): small type typed as body text?
+p0078: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0379: pitch 34 against the book's 46 (0.74): small type typed as body text?
+p0380: pitch 23 against the book's 46 (0.50): small type typed as body text?
+p0381: pitch 29 against the book's 46 (0.63): small type typed as body text?
+p0384: pitch 33 against the book's 46 (0.72): small type typed as body text?
+p0385: pitch 33 against the book's 46 (0.72): small type typed as body text?
+p0386: pitch 31 against the book's 46 (0.67): small type typed as body text?
+p0049: 9 lines set closer from y 725 (gap under 0.96 of the book's 46): small type typed as body text?
+p0190: 8 lines set closer from y 725 (gap under 0.96 of the book's 46): small type typed as body text?
+p0383: 5 lines set closer from y 1238 (gap under 0.96 of the book's 46): small type typed as body text?
+p0387: 7 lines set closer from y 1341 (gap under 0.96 of the book's 46): small type typed as body text?
+p0388: 19 lines set closer from y 541 (gap under 0.96 of the book's 46): small type typed as body text?
+## Words
+p0009: print?   file “NORTHERN”, tesseract “IRTHERN”
+p0013: print?   file “mediæval”, tesseract “medizval”
+p0017: print?   file “The”, tesseract “—tThe”
+p0020: print?   file “Kudu”, tesseract “Kupu”
+p0020: print?   file “Tying”, tesseract “TyiInG”
+p0042: print?   file “shone”, tesseract “shene”
+p0052: print?   file “porter”, tesseract “jporter”
+p0062: print?   file “fifteen”, tesseract “fifteefi”
+p0073: print?   file “receipt”, tesseract “recelpt”
+p0074: print?   file “left”, tesseract “ieft”
+p0087: print?   file “Day”, tesseract “"dane”
+p0094: print?   file “the”, tesseract “tthe”
+p0185: print?   file “cañon”, tesseract “cafion”
+p0185: print?   file “flying”, tesseract “fiying”
+p0185: print?   file “myself”, tesseract “myseli”
+p0185: print?   file “morning”, tesseract “morming,”
+p0185: print?   file “instead”, tesseract “mstead”
+p0207: print?   file “sariki”, tesseract “saviki”
+p0241: print?   file “hyæna”, tesseract “hyzna”
+p0271: print?   file “cañon”, tesseract “cafion”
+p0272: print?   file “fringed”, tesseract “frmged”
+p0278: print?   file “sariki”, tesseract “sarviki,”
+p0283: print?   file “mediæval”, tesseract “medizval”
+p0298: print?   file “had”, tesseract “thad”
+p0301: print?   file “depression”, tesseract “pression”
+p0303: print?   file “mediæval”, tesseract “medizval”
+p0308: print?   file “separated”, tesseract “sevarated”
+p0331: print?   file “From”, tesseract “FErom”
+p0345: misread? file “river’s”, tesseract “rivers”
+p0352: print?   file “undulating”, tesseract “dulating”
+p0366: print?   file “What”, tesseract “Wuat,”
+p0367: print?   file “mediæval”, tesseract “medizeval”
+p0368: print?   file “mediæval”, tesseract “medizval”
+p0387: print?   file “Journal”, tesseract “Fournal.”
