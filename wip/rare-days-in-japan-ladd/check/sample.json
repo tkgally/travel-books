@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "rare-days-in-japan-ladd",
+ "bookdir": "wip/rare-days-in-japan-ladd",
+ "version": 1,
+ "seed": "rare-days-in-japan-ladd v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 73827,
+ "strata": {
+  "book": {
+   "words": 73827,
+   "pages": 341,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0103",
+   "words": 227,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0117",
+   "words": 228,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0125",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0126",
+   "words": 228,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0128",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0131",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0162",
+   "words": 206,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0178",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0182",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0203",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0206",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0217",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0234",
+   "words": 215,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0266",
+   "words": 204,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0279",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0286",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0303",
+   "words": 229,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0325",
+   "words": 220,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0342",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0378",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "rare-days-in-japan-ladd",
+   "leaf": "p0400",
+   "words": 219,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

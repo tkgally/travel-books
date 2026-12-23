@@ -1,0 +1,62 @@
+# tess_compare: 374 pages; 34 word items; 2 pitch items; 0 empty items; 21 passage items
+## Passages
+p0010: twice?   the file has words tesseract does not read: “copyright by dodd mead and company published september …” (8 words)
+p0035: twice?   the file has words tesseract does not read: “the picturesque moat and ancient wall …” (6 words)
+p0051: twice?   the file has words tesseract does not read: “the charm of the scenery along the banks …” (8 words)
+p0059: twice?   the file has words tesseract does not read: “to tend these trees became privilege …” (6 words)
+p0079: twice?   the file has words tesseract does not read: “the villages have never been rebuilt …” (6 words)
+p0097: twice?   the file has words tesseract does not read: “for centuries lovers have met about the old …” (9 words)
+p0105: twice?   the file has words tesseract does not read: “dark and solemn and stately cryptomerias …” (6 words)
+p0113: twice?   the file has words tesseract does not read: “ashi no umi which is being interpreted the …” (11 words)
+p0139: twice?   the file has words tesseract does not read: “class and teacher always had to be photographed …” (8 words)
+p0151: twice?   the file has words tesseract does not read: “the bearing of the boys and girls is …” (12 words)
+p0179: twice?   the file has words tesseract does not read: “winding paths over rude moss covered stepping stones …” (8 words)
+p0191: twice?   the file has words tesseract does not read: “the worship of nature in the open air …” (8 words)
+p0235: twice?   the file has words tesseract does not read: “in one corner of the stage sits the …” (9 words)
+p0240: twice?   the file has words tesseract does not read: “like yo hé yo hé yo hé …” (7 words)
+p0251: twice?   the file has words tesseract does not read: “leading actors in the dramas of that day …” (8 words)
+p0257: twice?   the file has words tesseract does not read: “leading actors in the dramas of that day …” (8 words)
+p0283: twice?   the file has words tesseract does not read: “where nichiren spent his last days …” (6 words)
+p0285: twice?   the file has words tesseract does not read: “saku ya san kō ren gaku …” (6 words)
+p0359: twice?   the file has words tesseract does not read: “you cannot mock the conviction of millions …” (7 words)
+p0367: twice?   the file has words tesseract does not read: “the beautiful grounds in full sight of the …” (9 words)
+p0381: twice?   the file has words tesseract does not read: “they took part in outdoor sports …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 44 against the book's 51 (0.86): small type typed as body text?
+p0016: 9 lines set closer from y 206 (gap under 0.96 of the book's 51): small type typed as body text?
+## Words
+p0009: print?   file “Author”, tesseract “Autuor”
+p0013: print?   file “Visiting”, tesseract “VisitINc”
+p0013: print?   file “Gardens”, tesseract “GarpENs”
+p0013: print?   file “Hikoné”, tesseract “Hixoné”
+p0013: print?   file “and”, tesseract “anv”
+p0013: print?   file “Patriot”, tesseract “Patrior”
+p0015: print?   file “Lovers”, tesseract “Loyers”
+p0015: print?   file “the”, tesseract “oe”
+p0045: print?   file “indulge”, tesseract “dulge”
+p0061: print?   file “them”, tesseract “thém.”
+p0077: print?   file “scoriæ”, tesseract “scorie;”
+p0088: print?   file “scoriæ”, tesseract “scoriz”
+p0090: print?   file “bettos”, tesseract “betitos”
+p0091: print?   file “scoriæ”, tesseract “scoriz”
+p0091: print?   file “loose”, tesseract “loosé”
+p0099: print?   file “unfrequented”, tesseract “unfrequerited”
+p0110: print?   file “Hakoné”, tesseract “koné”
+p0131: print?   file “difficult”, tesseract “dificult”
+p0150: print?   file “unfavourable”, tesseract “unfayourable”
+p0157: print?   file “manœuvre”, tesseract “manceuvre”
+p0170: print?   file “objects”, tesseract “jects”
+p0175: print?   file “lakes”, tesseract “Iakes”
+p0256: print?   file “Soon”, tesseract “Scon”
+p0260: print?   file “descended”, tesseract “scended”
+p0298: print?   file “Among”, tesseract “Amonc”
+p0304: print?   file “land”, tesseract “Iand.””
+p0326: print?   file “ancient”, tesseract “cient”
+p0335: print?   file “Among”, tesseract “Amonc”
+p0348: print?   file “Here”, tesseract “Hera”
+p0359: print?   file “the”, tesseract “AHL”
+p0376: print?   file “much”, tesseract “miuch”
+p0386: print?   file “Audiences”, tesseract “Aludiences.”
+p0396: print?   file “gave”, tesseract “gaye”
+p0400: print?   file “front”, tesseract “frorit”
