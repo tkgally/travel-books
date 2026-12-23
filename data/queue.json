@@ -5689,11 +5689,13 @@
    "place": "London",
    "publisher": "J. M. Dent & Sons",
    "images": 306,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: none. Rule 3: only the edition of 1910 and print on demand. Rule 4: first-hand: a summer journey by canoe from Belfast to the Shannon. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Boston College scan, 500 ppi; folios to p. 264 without a gap; nine photographs and a map; about 66,000 words, 27 chapters, plain layout. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 392,

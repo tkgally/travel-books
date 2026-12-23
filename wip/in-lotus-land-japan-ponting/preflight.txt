@@ -1,0 +1,111 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0234: …, the guardian-|ship of the gat… (hyphen removed; check)
+            - (and 5 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (36)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0015, p0017, p0018, p0019, p0025, p0026…); à (p0558)
+            - byobu: byobu (p0282); byōbu (p0234)
+            - dais: dais (p0327); daïs (p0046)
+            - dake: dake (p0234); daké (p0192, p0504)
+            - dare: dare (p0175, p0299); daré (p0221)
+            - do: do (p0018, p0045, p0049, p0052, p0061, p0066…); dō (p0158, p0497, p0635)
+            - go: go (p0015, p0038, p0044, p0049, p0058, p0073…); gō (p0308, p0309, p0310, p0315, p0317)
+            - hideyoshi: hideyoshi (p0087); hidéyoshi (p0071)
+            - hiroshige: hiroshige (p0105, p0169); hiroshigé (p0287, p0288, p0289, p0546)
+            - hirotoshi: hirotoshi (p0607, p0617); hirōtōshi (p0028)
+            - hoshiko: hoshiko (p0431, p0433); hōshikō (p0027)
+            - jinpo: jinpo (p0090, p0613, p0618); jinpō (p0028)
+            - kago: kago (p0026, p0229, p0231); kagō (p0247)
+            - kameido: kameido (p0027, p0369, p0385); kaméido (p0362, p0368, p0372)
+            - kamiide: kamiide (p0276, p0277); kamiidé (p0534)
+            - ko: ko (p0203, p0347, p0551); kō (p0223)
+            - komei: komei (p0095, p0099); kōmei (p0100, p0102)
+            - koshu: koshu (p0296, p0347); kōshu (p0206, p0272, p0282)
+            - kotsukake: kotsukake (p0212); kotsukaké (p0200)
+            - kumamoto: kumamoto (p0026, p0183); kumamōto (p0448); kumamōtō (p0180, p0181, p0182)
+            - mine: mine (p0049, p0099, p0253, p0322, p0448, p0481…); miné (p0339, p0347)
+            - mukojima: mukojima (p0624); mukōjima (p0362, p0363, p0367, p0371, p0373)
+            - negligee: negligee (p0183); negligée (p0026, p0182)
+            - o: o (p0031, p0049, p0050, p0071, p0072, p0083…); ō (p0504, p0507, p0592)
+            - okubo: ōkubo (p0233); ōkubō (p0368)
+            - omi: omi (p0555); ōmi (p0551, p0568)
+            - osaka: osaka (p0043, p0100, p0140); ōsaka (p0563, p0564, p0567)
+            - piece: piece (p0039, p0043, p0093, p0094, p0095, p0096…); pièce (p0379)
+            - resistance: resistance (p0212); résistance (p0379)
+            - shinto: shinto (p0027, p0074, p0077, p0084, p0151, p0153…); shintō (p0362)
+            - shogun: shogun (p0058, p0062, p0197, p0277, p0287, p0466…); shōgun (p0233)
+            - shoji: shoji (p0026, p0027, p0121, p0182, p0237, p0243…); shōji (p0022, p0235, p0239, p0240, p0241, p0242…)
+            - shokonsha: shokonsha (p0606); shōkonsha (p0368)
+            - toshiyoshi: toshiyoshi (p0090, p0607); tōshiyōshi (p0028, p0616)
+            - via: via (p0242); viâ (p0276)
+            - yoshida: yoshida (p0246, p0251, p0252); yōshida (p0351, p0352, p0355)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0106: “deputes” — “deputies” is common (50; a letter dropped or transposed?)
+            - p0321: “serrate” — “serrated” is common (87; a letter dropped or transposed?)
+            - p0558: “tasses” — “tassels” is common (100; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …in Japan during several visits, the dated ones between 1903 and 1906. The chapters a…
+            - book.json summary: …he rapids of the Katsura river, climbs of the volcanoes Aso and Asama, a tour round …
+            - book.json summary: … during the Russo-Japanese War, and some passages concern soldiers and officers of that tim…
+            - book.json notes_on_text: …anese names and words are kept, with accents and long marks as printe…
+            - book.json notes_on_text: … than one way (Shoji and Shōji, Osaka and Ōsaka, Yoshida and Y…
+            - book.json notes_on_text: …oji and Shōji, Osaka and Ōsaka, Yoshida and Yōshida). Yezo is Ho…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0119: “groundwork” (the book also has it hyphenated, 2×)
+            - p0169: “springtime” (the book also has it hyphenated, 7×)
+            - p0247: “foothills” (the book also has it hyphenated, 1×)
+            - p0307: “zigzag” (the book also has it hyphenated, 3×)
+            - p0310: “zigzag” (the book also has it hyphenated, 3×)
+            - p0310: “zigzag” (the book also has it hyphenated, 3×)
+            - p0371: “schoolgirls” (the book also has it hyphenated, 2×)
+            - p0371: “schoolboys” (the book also has it hyphenated, 3×)
+            - p0390: “misinformation” (the book also has it hyphenated, 1×)
+            - p0448: “breadwinners” (the book also has it hyphenated, 1×)
+            - p0558: “afterglow” (the book also has it hyphenated, 1×)
+            - p0610: “spellbound” (the book also has it hyphenated, 2×)
+            - p0616: “springtime” (the book also has it hyphenated, 7×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: in-lotus-land-japan-ponting v1 — 1 to fix, 0 waived; to look at: hyphen-joins 2, accents 36, rare-forms 3, serial-commas 6, closed-compounds 13 — tools@a51a9e5cd 2026-12-23
