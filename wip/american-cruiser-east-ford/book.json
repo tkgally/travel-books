@@ -27,13 +27,17 @@
   "United States"
  ],
  "period": "1890–93",
- "summary": "",
+ "summary": "John D. Ford, an officer of the United States Navy, left a post in Baltimore in 1890 to join the old steamer Alert in California for a long cruise in the East. The ship patrolled the Bering Sea against illegal sealers and then visited Kamchatka, Japan, China, Korea, Formosa, and Manila. A large part of the book is on Japan: Yokohama, Tokyo, Kobe, Osaka, and Nagasaki, with chapters on government, industry, religion, and the arts. Much of it reads as a guide, with general information set among the author’s own observations. Appendices cover the war between Japan and China of 1894–95 and the fighting at Manila in 1898. The book has some 180 pictures, most of them photographs. Its language about Asian peoples is of its time.",
  "source": {
   "ia_identifier": "cu31924023270873",
   "contributor": "Cornell University Library",
   "hidden_leaves": []
  },
- "notes_on_text": [],
+ "notes_on_text": [
+  "In the footnote tables on pages 191 and 192 the ditto marks are left out and the entries are run on in one line each, separated by semicolons.",
+  "The list of illustrations has “Sangley Point” where the caption on the plate reads “Langley Point”; both are kept as printed.",
+  "The book’s title, printed again above Chapter I, is left out of the reading editions."
+ ],
  "history": [
   {
    "version": 1,
@@ -61,6 +65,15 @@
   {
    "at": "p0018",
    "kind": "introduction"
+  },
+  {
+   "at": "p0022",
+   "kind": "front"
+  },
+  {
+   "at": "p0022",
+   "n": 2,
+   "kind": "chapter"
   },
   {
    "at": "p0468",
@@ -94,8 +107,13 @@
  "toc": {
   "subtitles": "all"
  },
- "ornaments": [],
- "keep_hyphens": [],
+ "ornaments": [
+  "p0022-1"
+ ],
+ "keep_hyphens": [
+  "p0159",
+  "p0173"
+ ],
  "waivers": [
   {
    "check": "leaves",
