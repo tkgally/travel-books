@@ -5860,11 +5860,13 @@
    "place": "Toronto",
    "publisher": "James Campbell and Son",
    "images": 296,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole; only his novel Geoffrey Hampstead), The Online Books Page, Wikisource search, web searches of the title and of a sentence of the preface: no reading text; the Distant Reader site has a plain-text file of the HathiTrust copy, raw machine text. Rule 3: a web search shows only a reprint by Outlook Verlag (2023), a reprinter of scans, taken as print on demand. Rule 4: first-hand: a young Toronto law student’s journey by way of Venice to Egypt, through Palestine on horseback and in tents in a snowy winter, and on to the Levant and Greece, rewritten from his letters home. Not checked: Open Library (no answer), Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto (Robarts) scan, 400 ppi, jp2 archive. Pages 1–267, about 98,000 words; folios run without a gap by a check of the OCR leaf by leaf (one constant offset). No plates found. Decorated initials at chapter openings; publisher’s advertisements at the end; some pencil marks by a reader. Second copy lettersfromeastl0003jarv. The humour about Muslims, Jews, and local people is of its time. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 401,
