@@ -139,6 +139,9 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A preflight `verse-joins` item with equal stanza lengths on both sides is usually a fault, not a note: a stanza ending at the page foot takes no `[[cont]]` (*Recollections of Central America*, 2026-12-22, three poems’ stanzas run together: caught by the rendered look though the check had listed them).
 - A heading that ends in a comma, followed by a `[[subtitle]]`, shows “,.” in the contents: give the division a `title` (same book).
 
+- The journey's `period` comes from dates in the narrative, not from the preface's date (*The Real Japan*: preface 1891, journey 1888, caught by the rendered look, 2026-12-24).
+- A skipped opening among unnumbered pages (an itinerary) leaves no gap in the page numbers: read across each turn of unnumbered front matter; show-through that matches no page in the scan is the sign (*Three Weeks in Holland*, 2026-12-24).
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.

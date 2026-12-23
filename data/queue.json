@@ -5826,6 +5826,36 @@
    "started": "2026-12-23",
    "version": 1,
    "published": "2026-12-24"
+  },
+  {
+   "order": 399,
+   "ia": "travelsadventure00mill",
+   "slug": "orchid-hunter-millican",
+   "title": "Travels and Adventures of an Orchid Hunter: An Account of Canoe and Camp Life in Colombia, while Collecting Orchids in the Northern Andes",
+   "author": "Albert Millican",
+   "year": 1891,
+   "place": "London; Paris; Melbourne",
+   "publisher": "Cassell & Company, Limited",
+   "images": 294,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole) none; The Online Books Page: page images at HathiTrust only; Wikisource search: only mentions of the book; web searches of the title and of a sentence of the preface: scans (Biodiversity Heritage Library; a PDF at the Universidad de los Andes, not opened), short extracts at the Public Domain Review and the orchid society site oscov.asn.au, no reading text. Rule 3: a web search shows only print on demand (Kessinger 2009, Forgotten Books, Alpha Editions 2020, and ISBN 9781387366286 of 2022, taken from its number to be a Lulu self-publication). Rule 4: first-hand: five journeys collecting orchids, 1887–1891, by the Magdalena and its tributaries and in the mountains of Colombia, with stops in Barbados, Trinidad, Venezuela, Panama, and Jamaica. Not checked: Open Library (no answer), Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
+   "note": "Brown University scan, 500 ppi, jp2 archive. About 222 pages, 45,000 words, 14 chapters. Folios followed through the OCR text: every shift is by an even number of images at plate leaves, no sign of a missing page. A coloured frontispiece and about 18 plate leaves with blank backs, several printed sideways, and many pictures in the text (printed list, pp. xiii–xv; the plates not yet compared with it one by one). Many Latin plant names in italics. Second copy travelsandadven00millgoog (Google). Full scan check still to do."
+  },
+  {
+   "order": 400,
+   "ia": "lettersfromeastl00jarvuoft",
+   "slug": "letters-from-east-longitudes-jarvis",
+   "title": "Letters from East Longitudes; Sketches of Travel in Egypt, the Holy Land, Greece, and Cities of the Levant",
+   "author": "Thomas Stinson Jarvis",
+   "year": 1875,
+   "place": "Toronto",
+   "publisher": "James Campbell and Son",
+   "images": 296,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole; only his novel Geoffrey Hampstead), The Online Books Page, Wikisource search, web searches of the title and of a sentence of the preface: no reading text; the Distant Reader site has a plain-text file of the HathiTrust copy, raw machine text. Rule 3: a web search shows only a reprint by Outlook Verlag (2023), a reprinter of scans, taken as print on demand. Rule 4: first-hand: a young Toronto law student’s journey by way of Venice to Egypt, through Palestine on horseback and in tents in a snowy winter, and on to the Levant and Greece, rewritten from his letters home. Not checked: Open Library (no answer), Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
+   "note": "University of Toronto (Robarts) scan, 400 ppi, jp2 archive. Pages 1–267, about 98,000 words; folios run without a gap by a check of the OCR leaf by leaf (one constant offset). No plates found. Decorated initials at chapter openings; publisher’s advertisements at the end; some pencil marks by a reader. Second copy lettersfromeastl0003jarv. The humour about Muslims, Jews, and local people is of its time. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7291,6 +7321,16 @@
    "title": "Hayes, The Land of Desolation (1871), landofdesolation00hayeiala",
    "why": "Project Gutenberg (#59217)",
    "checked": "2026-12-22"
+  },
+  {
+   "title": "Codman, Winter Sketches from the Saddle (1888), wintersketchesfr00codm",
+   "why": "a real edition after 1950: Long Riders’ Guild Press, 2001 (ISBN 9781590480250), with a new foreword",
+   "checked": "2026-12-24"
+  },
+  {
+   "title": "Luffmann, A Vagabond in Spain (1895), vagabondinspain00luffrich",
+   "why": "not queued because of a doubt: a web search shows what appears to be a newly prepared e-book for sale from Travelyn Publishing (payhip.com/b/4x7Gm; the page could not be opened). No free text and otherwise only print on demand found; the book is readable and the scan (500 ppi) looks good, so it may be looked at again",
+   "checked": "2026-12-24"
   }
  ]
 }
