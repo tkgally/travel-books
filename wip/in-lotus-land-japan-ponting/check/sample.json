@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "in-lotus-land-japan-ponting",
+ "bookdir": "wip/in-lotus-land-japan-ponting",
+ "version": 1,
+ "seed": "in-lotus-land-japan-ponting v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 123453,
+ "strata": {
+  "book": {
+   "words": 123453,
+   "pages": 395,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0017",
+   "words": 201,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0025",
+   "words": 106,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0026",
+   "words": 190,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0030",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0038",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0110",
+   "words": 307,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0199",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0206",
+   "words": 343,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0246",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0260",
+   "words": 334,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0289",
+   "words": 243,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0363",
+   "words": 303,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0390",
+   "words": 295,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0412",
+   "words": 337,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0419",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0487",
+   "words": 335,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0493",
+   "words": 341,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0503",
+   "words": 313,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0544",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0545",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-lotus-land-japan-ponting",
+   "leaf": "p0593",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
