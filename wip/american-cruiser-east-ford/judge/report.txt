@@ -1,0 +1,7 @@
+judge opus: 6 spots on 5 pages: {'draft': 3, 'verified': 3}; cost $0.21
+p0031 #1 [draft, sure: low] draft 'wn officials.' | verified 'wn officials,' | judge reads 'wn officials.'
+p0207 #1 [draft, sure: medium] draft 'Nügatee' | verified 'Niigatee' | judge reads 'Nügatee'
+p0276 #1 [verified, sure: medium] draft 'title]] Ping-yang, Korea' | verified 'title]] Ping—Yang, Korea' | judge reads 'title]] PING—YANG, KOREA'
+p0429 #1 [draft, sure: low] draft 'ux of old Macao' | verified 'ux of old Maçao' | judge reads 'ux of old Macao'
+p0576 #1 [verified, sure: low] draft 'f>195</pref>;' | verified 'f>195</pref>:' | judge reads 'f>195</pref>:'
+p0576 #2 [verified, sure: medium] draft 'f>472</pref>.' | verified 'f>472</pref>,' | judge reads 'f>472</pref>,'

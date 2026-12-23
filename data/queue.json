@@ -5840,11 +5840,13 @@
    "place": "London; Paris; Melbourne",
    "publisher": "Cassell & Company, Limited",
    "images": 294,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole) none; The Online Books Page: page images at HathiTrust only; Wikisource search: only mentions of the book; web searches of the title and of a sentence of the preface: scans (Biodiversity Heritage Library; a PDF at the Universidad de los Andes, not opened), short extracts at the Public Domain Review and the orchid society site oscov.asn.au, no reading text. Rule 3: a web search shows only print on demand (Kessinger 2009, Forgotten Books, Alpha Editions 2020, and ISBN 9781387366286 of 2022, taken from its number to be a Lulu self-publication). Rule 4: first-hand: five journeys collecting orchids, 1887–1891, by the Magdalena and its tributaries and in the mountains of Colombia, with stops in Barbados, Trinidad, Venezuela, Panama, and Jamaica. Not checked: Open Library (no answer), Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
    "note": "Brown University scan, 500 ppi, jp2 archive. About 222 pages, 45,000 words, 14 chapters. Folios followed through the OCR text: every shift is by an even number of images at plate leaves, no sign of a missing page. A coloured frontispiece and about 18 plate leaves with blank backs, several printed sideways, and many pictures in the text (printed list, pp. xiii–xv; the plates not yet compared with it one by one). Many Latin plant names in italics. Second copy travelsandadven00millgoog (Google). Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 400,
@@ -5877,6 +5879,38 @@
    "checked": "2026-12-24",
    "eligibility": "JATSI 185. Vetted 2026-12-24 (Opus subagent). Lower priority: rule 3 NOT met. Rule 1 met as far as checked: Princeton Theological Seminary scan, 500 ppi, jp2, 826 images; IA’s page-number file shows both runs of folios without a break; six leaves looked at, clear. Rule 2: pg_catalog.csv (whole; other books of hers only), The Online Books Page, a quoted-sentence web search (vol. I, p. 338): no reading text. Rule 3: abridged edition by Hugh Cortazzi, A Diplomat’s Wife in Japan: Sketches at the Turn of the Century (Weatherhill, 1982); no full reprint found, but not searched for beyond one web search. Rule 4 met: letters by the wife of the British Minister, from three years’ residence in Tokyo from 1889, with stays at Atami, Miyanoshita, Karuizawa, Nikko, and Horiuchi. Not checked: Wikisource (rate-limited), A Celebration of Women Writers, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "New edition in one volume, March 1904, from the plates of 1899 (two volumes, each with its own paging and contents; the second ends at p. 387); JATSI lists a 1905 copy, a Digital Library of India scan. Long: about 178,000 words by IA’s OCR, about 800 pages, over the usual 550: take late, or plan more than one session. The title page says 250 illustrations: many halftones in the text with text running round them, others full-page: heavy crop and layout work. Romanized Japanese in italics. The British edition is A Diplomatist’s Wife in Japan. Other copies: lettersfromjapan00frasiala (UC, 400 ppi), cu31924011490137 (Cornell, 300 ppi), diplomatistswife00frasuoft (Toronto, the Hutchinson edition of 1904, 740 images). Full scan check still to do."
+  },
+  {
+   "order": 402,
+   "from": "jatsi",
+   "jatsi": 44,
+   "ia": "womenoforientacc00houg",
+   "slug": "women-of-the-orient-houghton",
+   "title": "Women of the Orient: An Account of the Religious, Intellectual, and Social Condition of Women in Japan, China, India, Egypt, Syria, and Turkey",
+   "author": "Ross C. Houghton",
+   "year": 1877,
+   "place": "Cincinnati",
+   "publisher": "Cranston and Stowe",
+   "images": 514,
+   "status": "queued",
+   "checked": "2026-12-23",
+   "eligibility": "JATSI 44. Vetted 2026-12-23 (Opus subagent). Rules 2 and 3 met as far as checked; rule 4 met only in part (kind mixed). Rule 1: from metadata and OCR text only, no page image looked at: IA’s page-number file gives one constant offset from p. 4 to p. 496, so no gap in the folios. Rule 2: pg_catalog.csv (whole), The Online Books Page (page images only), a quoted-sentence web search (p. 400): no reading text. Rule 3: Open Library and a web search show only the printings of 1877 and print on demand (Kessinger 2007, Creative Media Partners and Franklin Classics 2018). Rule 4: arranged by subject, not a narrative; the preface says it is chiefly from the author’s own observation on a tour of the world in 1873–74, with much quoted from other books, which the preface lists. Not checked: Wikisource (rate-limited), A Celebration of Women Writers, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Princeton Theological Seminary scan. About 135,000 words, 496 pages, 25 chapters, about 60 engravings by the printed list, many in the text: count them at the scan check. Long quotations, some without a source named. Passages read in the middle of the OCR: things seen (a funeral procession at Hankow, a burial outside Foochow, visits to houses in India) stand beside general description; the judgements are those of a missionary supporter of the time. Other copies: cu31924023537560 (Cornell, the one JATSI links), womenoforientacc0000houg, and two Google scans. This copy is a later printing: its title page reads Cranston and Stowe, Cincinnati, and Hunt and Eaton, New York, without a date by the OCR; copyright 1877 by Hitchcock and Walden, the first publishers. 350 ppi. Chosen before Dixon, The Land of the Morning (n 61), which has a proofread text on Wikisource and was reprinted (Scholarly Resources 1973, Ganesha 2003). Full scan check still to do."
+  },
+  {
+   "order": 403,
+   "ia": "southamericanske00crawrich",
+   "slug": "south-american-sketches-crawford",
+   "title": "South American Sketches",
+   "author": "Robert Crawford",
+   "year": 1898,
+   "place": "London",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 314,
+   "status": "queued",
+   "checked": "2026-12-23",
+   "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 1: from metadata and OCR text only, no page image looked at: IA’s page-number file gives one constant offset from p. 3 to p. 279, so no gap in the folios. Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches of the title and of a sentence of p. 177: no reading text; the Distant Reader site has a plain-text file of the HathiTrust copy, raw machine text. Rule 3: Open Library and two web searches show only the 1898 edition and print on demand (Kessinger 2007, Read Books 2010). Rule 4: first-hand: an Irish railway engineer’s residence of three and a half years in Uruguay, ending in 1892, with the voyage out; the preface says that some of the incidents are not his own experience and that some happened elsewhere in South America. Not checked: Wikisource beyond one search that found nothing, Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, jp2 archive. xx, 280 pages, about 58,000 words; no illustrations listed or found in the OCR. The OCR begins with pp. 116–117, which come again in their place: leave out the stray images at the front. Reviews of the author’s other books stand before the title page. Surveying and building a line from El Paso de los Toros to the Brazilian frontier, outlaws, night watchmen, floods, snakes, storms, and revolutions, told with dry humour; Chapter III is a general description of Uruguay. Spanish and Guaraní place names with accents. Other copies: three Google scans (southamericansk00crawgoog, 01, 02) and in.ernet.dli.2015.458733. Full scan check still to do."
   }
  ],
  "rejected": [
