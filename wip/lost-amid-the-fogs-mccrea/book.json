@@ -115,5 +115,16 @@
   "Seal and cod fisheries",
   "Newfoundland politics",
   "Shooting and fishing"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 5501,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "lost-amid-the-fogs-mccrea v1"
+ }
 }

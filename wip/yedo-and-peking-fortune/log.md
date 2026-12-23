@@ -4,7 +4,8 @@ IA: yedopekingnarrat00fort_1.
 Eligibility: checked 2026-12-22 (queue row), re-checked 2026-12-23: unchanged.
 
 ## Status
-Stage reached: scan being fetched (session of 2026-12-23).
+Stage reached: structure, metadata, spot-read, and catalogue proofreading done (2026-12-23); preflight passes except `audit`.
+Next step: rendered look, then the re-transcription check (`notes/workflow.md` §7).
 
 ## Page map
 Scan check 2026-12-23: **PASS**. 476 leaves, p0000–p0475. All contact sheets looked at, about 20 leaves at full
@@ -53,3 +54,21 @@ blanks p0382–p0383; letters p0230–p0234. Faint print on p0336 (p. 298, a few
 "this"); a mark over "cemetery" on p0337. Plate p0196 is printed "Page 116" for 161. IA's OCR has "Cape
 Grotto" in the preface (p0015); the scan has "Cape Gotto". No non-Latin script in the text (only tiny signs inside the engravings).
 Cover image: the title page, p0011 (the front cover has no title).
+
+## Decisions
+- Contents: every chapter with its printed summary (`"toc": {"subtitles": "all"}`), the title page, the preface, and the
+  map (bound after the index: a `back` division of its own with `"reading": true`). No entries of ours are needed.
+- p0010 (back of the folding frontispiece, IA's own notice only): no page file, waiver for `leaves`.
+- p0025: the engraving is printed above “Chapter I.”; moved after the heading and summary so that it stays in the chapter.
+- p0304: the climate table interrupts a paragraph; it stands after that paragraph (the compiler joins only at a page top).
+- pp. 192–197: the letters are in the body type, so they are plain paragraphs. The passport form (p0382–p0383) is a blockquote; its
+  blank spaces are not shown (said in `notes_on_text`).
+- `keep_hyphens`: hill-tops, maiden-hair, tea-gardens, egg-plant, San-go-lin-tsin’s, jade-stone. “Rockwork” joined (7 against 1).
+- `[[corr]]`: p0372 “the the”, p0399 “ahout”, p0459 “Fopular” (catalogue). Worn or broken letters (p0121 “bounded”, p0034
+  “improvement”, p0064 “chrysanthemums”, p0312 “secured”) are typed as the letters set.
+- “San-go-lin-tsin” (p0361) beside “San-ko-lin-tsin”, and “Hakadadi” (index) beside “Hakodadi”, left as printed.
+- Preflight look lists settled on the scan: the 12 closed compounds are printed closed in mid-line; p0364 opens in plain
+  type in print; “acorus”, “hank”, and “lotted” are right; the folio jump at p0440 is the catalogue's own numbering.
+- Tesseract list: all 27 passage items are tables, the plan, display type, running heads, or small type read badly by
+  tesseract; the pitch items are front matter, index, catalogue, a chapter summary, and a table. Doubtful word items of the text seen on crops.
+- Catalogue (p0439–p0470) and index (p0429–p0435) read against 1.35–1.45x crops of every page.

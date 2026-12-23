@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0090: …acks obliterat-|ing all traces … (hyphen removed; check)
             - hyphen join at p0153: …Excellency rea-|soned, “the goo… (hyphen removed; check)
@@ -92,4 +91,4 @@
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: lost-amid-the-fogs-mccrea v1 — 1 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, quote-balance 1, verse-joins 3, accents 3, rare-forms 8, serial-commas 5, doubled-words 4, closed-compounds 14, missing-stop 1 — tools@328e4cba4 2026-12-23
+preflight PASS: lost-amid-the-fogs-mccrea v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, quote-balance 1, verse-joins 3, accents 3, rare-forms 8, serial-commas 5, doubled-words 4, closed-compounds 14, missing-stop 1 — tools@81130cef2 2026-12-23

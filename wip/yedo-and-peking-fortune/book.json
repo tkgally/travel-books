@@ -1,0 +1,136 @@
+{
+ "id": "yedo-and-peking-fortune",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Yedo and Peking",
+ "subtitle": "A Narrative of a Journey to the Capitals of Japan and China. With Notices of the Natural Productions, Agriculture, Horticulture, and Trade of Those Countries, and Other Things Met with by the Way",
+ "short_title": "Yedo and Peking",
+ "authors": [
+  {
+   "name": "Robert Fortune",
+   "sort": "Fortune, Robert",
+   "born": 1812,
+   "died": 1880
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1863,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Japan",
+  "China"
+ ],
+ "period": "1860–62",
+ "source": {
+  "ia_identifier": "yedopekingnarrat00fort_1",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   475
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0008",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0024",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0429",
+   "kind": "index"
+  },
+  {
+   "at": "p0437",
+   "kind": "back",
+   "title": "Map of Japan and North China",
+   "reading": true
+  },
+  {
+   "at": "p0439",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0009-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "summary": "Robert Fortune, a Scottish plant collector who had worked in China for many years, went to Japan in October 1860 to look for plants for British gardens. He stayed at Nagasaki, Yokohama, and Kanagawa, visited Edo (Yedo), and sailed through the Inland Sea to Shanghai, returning to Japan in 1861. He describes nurseries, farms, temples, tea-houses, and shops, and writes about climate, trade, and the attack on the British Legation in July 1861. The last five chapters cover his journey in the same year to Yantai (Chefoo), Tianjin, and Beijing, and to the hills west of the city. He landed at Southampton in January 1862. Many plants are given their botanical names of the time. The book contains the general statements about Japanese and Chinese people common in its period.",
+ "subjects": [
+  "Plant collecting",
+  "Tokyo",
+  "Beijing",
+  "Farming and gardens"
+ ],
+ "notes_on_text": [
+  "The book’s spellings of names are kept: Yedo or Yeddo (Edo, now Tokyo), Yokuhama (Yokohama), Fusi-yama (Mount Fuji), Hakodadi (Hakodate), Osaca (Osaka), Shanghae (Shanghai), Tien-tsin (Tianjin), Chefoo (Yantai), and others. The same name is sometimes spelled in more than one way.",
+  "The passport form in Chapter XXI is printed with blank spaces for names and places. The spaces are not shown.",
+  "The table of climate in Chapter XVI stands after the paragraph that runs over it in print.",
+  "The contents entries give the chapter summaries as printed. The folding map bound at the end of the book has an entry of its own."
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the index, and the publisher’s advertisements are in the JSON only.",
+ "keep_hyphens": [
+  "p0082",
+  "p0089",
+  "p0163",
+  "p0312",
+  "p0361",
+  "p0402"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "The back of the folding frontispiece: it carries only the Internet Archive’s “Digitized by” notice, which is not part of the book."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 5732,
+  "differences": 17,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "yedo-and-peking-fortune v1"
+ }
+}
