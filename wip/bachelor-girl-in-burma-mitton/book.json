@@ -1,0 +1,74 @@
+{
+ "id": "bachelor-girl-in-burma-mitton",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "A Bachelor Girl in Burma",
+ "short_title": "A Bachelor Girl in Burma",
+ "authors": [
+  {
+   "name": "G. E. Mitton [Geraldine Edith Mitton]",
+   "sort": "Mitton, Geraldine Edith",
+   "born": 1868,
+   "died": 1955
+  }
+ ],
+ "place": "London",
+ "publisher": "Adam and Charles Black",
+ "year": 1907,
+ "edition_statement": "First edition",
+ "regions": [
+  "Myanmar",
+  "Sri Lanka"
+ ],
+ "period": "1906–07",
+ "subjects": [],
+ "summary": "",
+ "source": {
+  "ia_identifier": "india.history.resource.91771",
+  "contributor": "Asiatic Society of Mumbai (Bombay)",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "frontispiece": "p0007-1",
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "front"
+  },
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0384",
+   "kind": "index"
+  },
+  {
+   "at": "p0389",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ]
+}
