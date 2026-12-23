@@ -5027,12 +5027,14 @@
    "place": "London",
    "publisher": "Swan Sonnenschein & Co.",
    "images": 412,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-21",
    "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv (whole) for ‘Peripatetic’, the title and ‘Eykyn’: none; Online Books Page: HathiTrust page images only; Wikisource: no such work; a quoted-sentence web search: nothing (raw OCR at distantreader.org does not count). Rule 3: antiquarian copies of 1896 and an 1897 review only; no edition after 1950 found. Rule 4: first-hand: an Anglican clergyman's years in North Queensland, then Fiji, New Zealand briefly, Hawaii, and a chapter on the North American coast; some Hawaiian chapters are background history. Not checked: Faded Page, WorldCat. Re-checked 2026-12-23 before starting (pg_catalog.csv, a web search): no reading text (raw OCR at distantreader.org only).",
    "note": "University of California colour scan, 400 ppi, jp2. Folios 1–388 continuous (leaves 17–404). Frontispiece (Chasm in Waipio Valley) and 22 pictures on numbered text pages; a map of the Pacific (not in the list) at leaf 16. Part I North Queensland (26 short chapters), II Fiji (15), III New Zealand, Hawaii, North America. Humorous voice; the period's views of Aboriginal and Pacific peoples. Other copies: partspacific00parsgoog, partspacific01parsgoog.",
    "order": 355,
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "ia": "chinaaustraliapa00deweiala",

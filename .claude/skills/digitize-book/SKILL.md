@@ -30,6 +30,8 @@ Never Fable. Commit after each run. While runs go, do the page map, crops and me
 Draft pages refused by the output filter: `tools/ocr_fallback.py` straight after the draft run; never retry
 them and never type them yourself (it ends the session). Name them in the log and proofread them against the scan (workflow §2).
 
+Every brief to a subagent says that it writes only in the scratchpad and the book’s `wip/` directory.
+
 ## Where these books go wrong (check each)
 
 - **Proper names and foreign words**: models write the familiar form. Any judge spot or re-transcription spot on a
