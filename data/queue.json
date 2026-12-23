@@ -5679,11 +5679,13 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 386,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "JATSI 88. Vetted 2026-12-23 (Opus subagent). Lower priority: rule 3 NOT met, rule 4 partly met. Rule 1 met as far as checked: Princeton Theological Seminary scan, 500 ppi, of the 1892 Scribner edition JATSI lists. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: no reading text. Rule 3: reprinted by Scholarly Resources, 1973; otherwise print on demand. Rule 4: a journalist’s essays from months of inquiry in Tokyo, partly in the first person, with much description, statistics, and politics. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Folios run without a gap to p. 364. About 59,000 words, 13 chapters; about 50 illustrations; small tables; footnotes; romanized Japanese. Chapter XI is on the licensed quarter. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "order": 391,
@@ -5816,11 +5818,13 @@
    "place": "Chicago",
    "publisher": "The Reilly & Britton Co.",
    "images": 400,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page (page images at HathiTrust only), Wikisource search, a web search of the title and of a quoted sentence: no reading text; the Distant Reader site has a plain-text file of the HathiTrust copy, taken to be raw machine text from its address, not opened. Rule 3: Open Library and a web search show only the 1908–1910 printings and print on demand (Forgotten Books). Rule 4: first-hand: an American couple’s tour by train through the Dutch towns and Belgium, written up from a journal kept on the way. Not checked: Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi, jp2 archive. The copy is the third printing (August 1910) of the 1908 book, so its title page and verso are those of that printing. Pages 9–275, numbered without a gap by a check of the OCR leaf by leaf; about 50,000 words, 32 short chapters. About 50 photograph plates on separate leaves with blank backs (counted from the OCR; no printed list of illustrations found); many captions are missing from the OCR text and are to be read on the scan. Decorated initials at chapter openings; an itinerary after the preface; publisher’s advertisements before the title page and at the end. Second copy cu31924028396400 (Cornell, dated 1910). Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-24"
   }
  ],
  "rejected": [
