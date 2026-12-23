@@ -4,7 +4,7 @@ IA: onhorsebackthrou00falc.
 Eligibility: checked 2026-12-22 (queue row), re-checked 2026-12-23: unchanged.
 
 ## Status
-Stage reached: scan being fetched (session of 2026-12-23).
+Stage reached: structure, spot-read, metadata, and preflight done (2026-12-23); only `audit` fails. Next: rendered look and the re-transcription check (`notes/workflow.md` §7).
 
 ## Page map
 400 leaves (p0000–p0399), checked 2026-12-23. **Scan check: PASS.** Every printed page number 7–306 and 309–312 was
@@ -49,3 +49,15 @@ Offset (leaf − page): 6 to p0030, then 2 more after each plate and its blank: 
 Print is light but readable on some leaves (p0110, p0155, p0185, p0194, p0195, p0308, p0309); p0185, p0308, and p0309 are also a little soft.
 Pencil brackets and ticks by a reader stand in some margins (e.g. p0165, p0327, p0338): not text.
 Crops made 2026-12-23: 34 pictures and `cover.jpg` (front cover).
+
+## Decisions
+- 2026-12-23, structure (stages 4–6). The book's title above Chapter I (p0021) is a `front` division of its own, left out. The index half title (p0377) is a second index division. The map (p0376) is a reading division “Map” after the appendix. The frontispiece follows the title page.
+- `leaf_order`: the plate p0048 (Lokoja and Mount Patti) faces the first page of Chapter II, so it is read after p0049, not at the end of Chapter I.
+- Contents: number and title of each chapter, all alike (each has a short printed title; the summaries, 5–8 lines each, stand at the chapter heads after an epigraph and are left out of the entries); no entries of the editor's.
+- The engineer's letter (pp. 121–122) is set in the text type, apart by space only: plain paragraphs, not `<blockquote>`. The lecture notice (p. 39) is in small type and stays a quotation.
+- p0078: “Sho-|sho” breaks at the line end; hyphen kept (“Sho-sho” in the contents and pp. 73–75). `keep_hyphens` p0198 (rest-|house).
+- p0375 (map folded) has a waiver; blank leaves p0004, p0005, p0012, p0378 have page files.
+- tess.txt: the ten passage items are all right in the file (the words are on the scan once); pitch items are contents, chapter summaries, index, and advertisements. Word items: the doubtful ones looked at, no error in the file.
+- Preflight look lists settled on crops: the 17 closed compounds are printed closed in mid-line; “hent” and “forgo” are as printed; the doubled words are names (Kerri Kerri, Ganna Ganna). The contents item for Chapter X is the print's own difference (“history”/“story” of Argungu).
+- Read against the scan: title page, dedication, preface, contents, list of illustrations, all chapter openings, verse, letter, notice, all pages with footnotes, index, advertisements, and the light pages p0110, p0155, p0185, p0194, p0308, p0309. No printer's error marked. Index “Gateri, 35” (the place is on p. 135) is left as printed. Bold type in the advertisements is not marked.
+- Author's dates 1876–1947: Wikipedia, and the Geological Society obituary of 1947 as listed by the British Geological Survey.
