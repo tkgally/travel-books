@@ -10,8 +10,8 @@ Eligibility: re-checked 2026-12-23 (queue row).
 ## Status
 
 Taken 2026-12-23 (session started 10:06 UTC). Stage reached: scan fetched and checked, Drive cache complete (9 parts),
-pictures cropped, book.json begun (no summary yet).
-Next step: draft (`workflow.md` §2) of the leaves under “To transcribe”.
+pictures cropped, draft, structure pass, metadata, and preflight done.
+Next step: re-transcription check (`workflow.md` §7), then the rest of the rendered look, and publish.
 
 ## Page map
 
@@ -76,7 +76,10 @@ the printed list are all in the scan at their pages; besides them the poem slips
 ## Decisions
 
 - `period` 1889–90 (assumed): the preface, dated Kyoto, Christmas 1890, speaks of a “year’s sojourn”; the start year is taken from *Seas and Lands*.
-- To decide in the structure pass: contents entries inside the three essays (about 10,000 words each, no printed sections).
+- Structure pass 2026-12-23: each essay split into 5 or 6 pages by `toc_entries` (17, editor's titles). Corrections marked: p0031, p0076 (caption), p0131.
+  Kept as printed, checked on the scan: “beach” (p0035, for beech), “the imperial place” (p0099), “Tzanagi”, “Goshiwara”, “Tchikawa”, “sakë” (p0059), “Chrysanthéme” (p0114).
+  Pictures on p0083 and p0096 stand after the text they interrupt; `keep_hyphens` p0099 (samisen-players), p0100 (hand-dressed).
+- The one preflight FAIL left is `audit` (re-transcription check not yet run). Every tess.txt and `look` item settled on the scan; the remaining ones are false alarms.
 
 ## Runs
 
