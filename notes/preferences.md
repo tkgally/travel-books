@@ -564,9 +564,11 @@ the rule that no text has a single model as writer and checker): **"Yes, a sessi
 Done the same day: the pass and the judge are dropped for ordinary books and kept for hard ones; every page is
 compared with Tesseract, with a new check for lost or doubled passages (`workflow.md` §"Choosing the pipeline").
 
-## Questions for Tom
+## 2026-12-23 (answer on *An Englishman in Ireland*)
 
-- 2026-12-23: *An Englishman in Ireland* (R. A. Scott-James, 1910) was published under rule 5 of `selection.md` (every
-  author of a pre-1914 book is assumed dead more than 70 years). Reference works give this author's dates as 1878–1959,
-  so he died less than 70 years ago. Is that all right, or should a book whose author is known to have died after about
-  1955 be treated differently (as JATSI books are, with a note on the page)?
+Asked whether publishing R. A. Scott-James (1878–1959) under the rule that authors of pre-1914 books are assumed to
+have died more than 70 years ago was all right: **"We've already published the book, so let's leave it as it is. But
+treat this as an exception to the rule, which still stands."** So the book stays. Rule 5 of `selection.md` is
+unchanged, and this case is not a precedent for publishing another author known to have died less than 70 years ago.
+
+## Questions for Tom
