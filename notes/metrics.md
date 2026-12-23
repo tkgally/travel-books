@@ -446,6 +446,8 @@
 | Our Neighbourhood (Purcell) v3 | 2026-12-23 | – | one erratum (inked quotation marks on the title page) | – | – | – | – | 0 | PASS, 40 waived | text unchanged except the fix | |
 | The Real Japan (Norman) v1 | 2026-12-24 | 386 (365 drafted) | Opus draft, tesseract comparison; scan check, 56 pictures, structure and spot-read, rendered look by subagents | — | — | — | 25.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,008 | — |
 | Three Weeks in Holland and Belgium (Higinbotham) v1 | 2026-12-24 | 400 (381 drafted) | Opus draft, tesseract comparison; scan check, 52 pictures, structure and spot-read, rendered look by subagents | — | — | — | 24.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,006 | — |
+| England from a Back-Window (Bailey) v1 | 2026-12-24 | 497 (479 drafted) | Opus draft, tesseract comparison; scan check, no pictures, structure and spot-read, rendered look by subagents | — | — | — | 34.6 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,827 | — |
+| England from a Back-Window (Bailey) v1 | 2026-12-24 | 497 (479 drafted) | Opus draft, tesseract comparison; scan check, no pictures, structure and spot-read, rendered look by subagents | — | — | — | 34.6 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,827 | — |
 
 ## Calibrations
 
