@@ -1,0 +1,46 @@
+# tess_compare: 273 pages; 32 word items; 4 pitch items; 0 empty items; 5 passage items
+## Passages
+p0011: lost?    tesseract reads words the file lacks: “boston college library chestnut hill mass …” (6 words)
+p0115: twice?   the file has words tesseract does not read: “hillside these full leaved refreshing ash trees …” (7 words)
+p0141: twice?   the file has words tesseract does not read: “red shafted red wheeled donkey carts …” (6 words)
+p0161: twice?   the file has words tesseract does not read: “ah how now did we ever manage to …” (12 words)
+p0297: lost?    tesseract reads words the file lacks: “bartholomew ainé route by water route by road …” (11 words)
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 32 against the book's 45 (0.71): small type typed as body text?
+p0016: pitch 39 against the book's 45 (0.87): small type typed as body text?
+p0132: pitch 29 against the book's 45 (0.64): small type typed as body text?
+p0279: pitch 32 against the book's 45 (0.71): small type typed as body text?
+## Words
+p0015: print?   file “Lough”, tesseract “Loucu”
+p0016: print?   file “Lough”, tesseract “LoucH”
+p0016: print?   file “Lough”, tesseract “LoucH”
+p0016: print?   file “Round”, tesseract “RounpD”
+p0023: print?   file “answer”, tesseract “ahswer”
+p0057: print?   file “raised”, tesseract “taised”
+p0085: print?   file “reality”, tesseract “teality.”
+p0087: print?   file “rushed”, tesseract “tushed”
+p0114: print?   file “Irish”, tesseract “Trish”
+p0117: print?   file “After”, tesseract “Afier”
+p0122: print?   file “Ireland”, tesseract “Treland,”
+p0125: print?   file “manufactures”, tesseract “manufacturés”
+p0144: print?   file “manœuvre”, tesseract “manceuvre”
+p0149: print?   file “Will”, tesseract “Witt”
+p0151: print?   file “manœuvre”, tesseract “manceuvre”
+p0153: print?   file “manœuvred”, tesseract “manceuvred”
+p0160: print?   file “rather”, tesseract “tather”
+p0174: print?   file “river”, tesseract “tiver,”
+p0180: print?   file “This”, tesseract “Tuts”
+p0181: print?   file “like”, tesseract “Jike”
+p0188: print?   file “mediæval”, tesseract “medizval”
+p0192: print?   file “formulæ”, tesseract “formule”
+p0197: print?   file “rush”, tesseract “tush”
+p0201: print?   file “river”, tesseract “Tiver,”
+p0203: print?   file “manœuvred”, tesseract “manceuvred,”
+p0219: print?   file “almost”, tesseract “alinost”
+p0233: print?   file “manœuvring”, tesseract “manceuvring”
+p0238: print?   file “Having”, tesseract “Havine”
+p0238: print?   file “manœuvred”, tesseract “manceuvred”
+p0279: print?   file “ruin”, tesseract “tuin.”
+p0282: print?   file “ruins”, tesseract “tuins”
+p0292: print?   file “Ireland”, tesseract “Treland”
