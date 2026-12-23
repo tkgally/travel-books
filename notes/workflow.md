@@ -9,10 +9,22 @@ is cited as "p2e".
 | Stage | Who | Why |
 |---|---|---|
 | Draft, every page | Opus, headless, `prompts/transcribe.md` | most accurate single reader in p2e's benchmarks |
-| Corrections pass, every page | Sonnet, headless, `prompts/verify.md` (replies with a corrections list) | a differently biased second reading; cheap; catches dropped lines and duplicated passages |
-| Judge, every spot where the two differ in words or punctuation | Opus, fresh call, readings labelled A/B blind | settles most disputes without the session reading every page |
-| Scan check of what the judge leaves open | the session, on crops (`crop_spot.py`) | judges are wrong 1 time in 6–30 (p2e) |
+| Second reading, every page | Tesseract (`tools/tess_compare.py`: passages, words, type size, empty pages) | differently biased and free; catches lost and doubled passages and many misreadings |
+| Spot-read | Opus subagent, on the pages and items of stage 4 | settles the lists on crops |
+| Corrections pass + judge, **hard books only** (below) | Sonnet, then Opus on the spots | a second model reading where the print is difficult |
 | Re-transcription check, `config.json` `book_check_pages` random pages (now 40) | Opus, fresh calls: a new reading of each page from the image alone, then a blind decision of every difference; the rest confirmed on crops | finds the errors the pipeline left, counted per 1,000 words (`quality.md`; replaced the planted-error audit 2026-12-06) |
+
+**The corrections pass was dropped for ordinary books on 2026-12-23** (Tom allowed the test and acting on it).
+Over 206 books (71,647 pages) it and the judge cost about $2,500, a third of model cost. In a blind reading of 60
+surviving changes on the scans it was mostly right, but the survivors come to only about 0.02 errors per 1,000 words,
+against 0.17 left in published books, and many of its word changes had been undone later. A tesseract comparison
+sent to the judge would have cost about as much as the pass. Accepted loss: of 44 single-word catches in the sample,
+`tess_compare`'s word list would list 8. Details: `metrics.md` §Calibration.
+
+**Hard books keep the two readings** (stage 3b): printed before 1830; a scan the scan check calls faint, overexposed,
+badly speckled or otherwise hard to read; a draft with 〓 on more than a few pages; or a re-transcription check that
+finds 3 or more errors outside catalogue pages (run stage 3b then, over the whole book, before publishing, and check
+fresh pages). Such a book says so in its log.
 
 Calibration on this project's first scan (1880 London printing, 6 pages, 2026-11-19): proofreading with planted
 errors, Opus found 30/30, Sonnet 27/30 (missed two dropped small words and one punctuation mark); the Sonnet
@@ -145,7 +157,18 @@ refused pages of *Flying Leaves*: Opus and Sonnet both refused to draft them; bo
 reading without a refusal. A page refused here too stays without a file (preflight `leaves`) and the book
 goes to `waiting`.
 
-## 3. Corrections pass, review, judge
+## 3. Page files and the second reading
+
+```bash
+mkdir -p $W/pages && cp $W/draft/p*.txt $W/pages/
+python3 $R/tools/move_pictures.py $W/pages          # pictures typed mid-paragraph → after the paragraph
+python3 $R/tools/tess_compare.py --pages-dir $W/pages --images $B/pages --out $W/tess.txt   # about a minute for 300 pages
+```
+- From here `$W/pages/` is the text. Commit and push.
+- `tess.txt` goes to the spot-read (stage 4): every **passage** item (lost or doubled lines) is settled, and the
+  word, pitch and empty-page items as before.
+
+### 3b. Hard books only (§"Choosing the pipeline"): corrections pass and judge
 
 ```bash
 python3 $R/tools/ocr_claude.py --model sonnet --prompt $R/prompts/verify.md --images $B/pages --out $W/verify \
@@ -154,8 +177,8 @@ python3 $R/tools/normalize.py $W/verify
 python3 $R/tools/review.py $W/draft $W/verify --out $W/spots.json
 python3 $R/tools/judge.py --spots $W/spots.json --verified $W/verify --images $B/pages --out $W/judge
 python3 $R/tools/normalize.py $W/judge
-mkdir -p $W/pages && cp $W/judge/p*.txt $W/pages/
-python3 $R/tools/move_pictures.py $W/pages          # pictures typed mid-paragraph → after the paragraph
+mkdir -p $W/pages && cp $W/judge/p*.txt $W/pages/   # if pages/ already has hand edits, apply the judge's changes to them instead
+python3 $R/tools/move_pictures.py $W/pages
 ```
 - `review.py`: look at every correction that was not applied, every length outlier, every page with an error,
   and every `[[cont]]` change the verifier proposed. Since the review after 110 books a correction that only adds or
@@ -166,7 +189,6 @@ python3 $R/tools/move_pictures.py $W/pages          # pictures typed mid-paragra
   draft, and every change towards a more modern or more usual spelling is looked at on a crop
   (`crop_spot.py $B/pages/pNNNN.jpg 'three words there' $S/c.png`) and the page file in `$W/pages` edited.
   A subagent (Opus) can do a batch of these; it gets the crops, not the conclusion.
-- From here `$W/pages/` is the text. Commit and push.
 
 ## 4. Structure pass (the session, in page order)
 

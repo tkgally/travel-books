@@ -24,7 +24,8 @@ places where books actually go wrong. Rules: `CLAUDE.md`. Text decisions: `notes
 
 ## Transcribe
 
-Opus draft → `normalize.py` → Sonnet corrections → `normalize.py` → `review.py` → `judge.py` → scan checks.
+Opus draft → `normalize.py` → `pages/` → `move_pictures.py` → `tess_compare.py` → spot-read on the scan (every passage item).
+Hard books only: Sonnet corrections → `review.py` → `judge.py` as well (`workflow.md` §"Choosing the pipeline" says which).
 Never Fable. Commit after each run. While runs go, do the page map, crops and metadata.
 Draft pages refused by the output filter: `tools/ocr_fallback.py` straight after the draft run; never retry
 them and never type them yourself (it ends the session). Name them in the log and proofread them against the scan (workflow §2).

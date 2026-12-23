@@ -555,11 +555,13 @@ Claude asked whether the free EPUB of *China, Australia and the Pacific Islands*
 New South Wales, whose text looks like OCR with little or no correction, counts as a digital reading edition elsewhere,
 and suggested counting it as unproofread and doing the book. Tom: “Yes, we can do that book.”
 
-## Questions for Tom
+## 2026-12-23 (answer on the corrections pass)
 
-1. **The corrections pass (2026-12-22).** The Sonnet pass over every page is about 30% of the model cost ($31 for
-   today's three books) and gave them 24 places to judge, of which the judge took Sonnet’s reading in 9; in
-   *Brittany* the three of those that changed words were all overturned on the scan. May a session test on a sample
-   whether the pass can be dropped or replaced by something cheaper, and act on the result? It is the only second
-   reading of most pages, and your rule is that no text has a single model as writer and checker. Until you answer,
-   the pipeline stays as it is.
+Asked whether a session may test on a sample whether the Sonnet corrections pass can be dropped or replaced by
+something cheaper, and act on the result (the question noted that it is the only second reading of most pages, against
+the rule that no text has a single model as writer and checker): **"Yes, a session may do as you suggest."**
+
+Done the same day: the pass and the judge are dropped for ordinary books and kept for hard ones; every page is
+compared with Tesseract, with a new check for lost or doubled passages (`workflow.md` §"Choosing the pipeline").
+
+## Questions for Tom

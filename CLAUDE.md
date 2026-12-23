@@ -41,7 +41,7 @@ than three (Tom, 2026-12-18), and stops by that cap or its context budget (`RESU
   3 MB per file, which is why the cache is in parts. Never delete or change another book's files in Drive.
 - **Models.** Claude models only, through Tom's subscription: this session, subagents, and headless calls
   (`tools/ocr_claude.py`, `judge.py`, `quality_audit.py`). Opus for drafts, judging and the re-transcription checks;
-  Sonnet for the corrections pass (and a second re-reader where `notes/quality.md` says); Haiku only for work that involves no reading of scans. **Never Claude Fable** (no
+  Sonnet for the corrections pass on hard books only (dropped for others, 2026-12-23: `notes/workflow.md` §"Choosing the pipeline"; every page is still compared with Tesseract) and as a second re-reader where `notes/quality.md` says; Haiku only for work that involves no reading of scans. **Never Claude Fable** (no
   `--model fable`, no Fable subagents) unless Tom explicitly says so for that occasion. Never the same model
   as both writer and only checker of a text.
 - **OpenRouter** (other companies' models) only for a second opinion on scans Claude models cannot settle, and
