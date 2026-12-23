@@ -1,0 +1,119 @@
+{
+ "id": "lost-amid-the-fogs-mccrea",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Lost Amid the Fogs",
+ "subtitle": "Sketches of Life in Newfoundland, England’s Ancient Colony",
+ "short_title": "Lost Amid the Fogs",
+ "authors": [
+  {
+   "name": "Robert Barlow McCrea",
+   "sort": "McCrea, Robert Barlow"
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Son, & Marston",
+ "year": 1869,
+ "source": {
+  "ia_identifier": "lostamidfogssket00mccr",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   339
+  ]
+ },
+ "frontispiece": "p0012-1",
+ "ornaments": [
+  "p0017-1",
+  "p0025-1",
+  "p0027-1",
+  "p0035-1",
+  "p0056-1",
+  "p0066-1",
+  "p0067-1",
+  "p0080-1",
+  "p0081-1",
+  "p0097-1",
+  "p0098-1",
+  "p0116-1",
+  "p0117-1",
+  "p0130-1",
+  "p0131-1",
+  "p0148-1",
+  "p0149-1",
+  "p0161-1",
+  "p0162-1",
+  "p0186-1",
+  "p0187-1",
+  "p0208-1",
+  "p0229-1",
+  "p0230-1",
+  "p0252-1",
+  "p0253-1",
+  "p0274-1",
+  "p0275-1",
+  "p0294-1",
+  "p0295-1",
+  "p0316-1",
+  "p0317-1",
+  "p0325-1"
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "title": "Lost Amid the Fogs"
+  },
+  {
+   "at": "p0327",
+   "kind": "advertisements",
+   "title": "A List of Books"
+  }
+ ],
+ "regions": [
+  "Canada"
+ ],
+ "period": "1861–64",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "summary": "R. B. McCrea, a British artillery officer, was ordered to Newfoundland in December 1861, during the dispute with the United States over the steamer Trent, and stayed about three years at St John’s. He tells of the crossing by Cunard steamer to Halifax, where his ship left without him, and of a winter journey by sleigh across Nova Scotia and Cape Breton to overtake it. The rest of the book is about the colony: the town and its society, the garrison, party politics and the election riot of May 1861, the Roman Catholic and Anglican bishops, a fatal duel of some decades earlier, the seal and cod fisheries, gardens, and grouse and snipe shooting. He calls Newfoundland “Fish-and-fog-land”. He is hostile to the power of the Roman Catholic clergy, imitates Irish speech, and twice uses a racial slur.",
+ "omitted_from_reading": "The half-title, printed contents, running title above Chapter I, and publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Place names are spelled as in the book: Quiddi Viddi is now Quidi Vidi.",
+  "The frontispiece, a colour plate printed sideways in the book, is shown upright. The other pictures are ornaments at the beginnings and ends of chapters.",
+  "The printed contents gives the title of Chapter XVI as “The Odd Trick and the Rubber”; the chapter’s own heading adds “Social and Political”."
+ ],
+ "waivers": [],
+ "keep_hyphens": [
+  "p0279"
+ ],
+ "subjects": [
+  "Army life",
+  "Seal and cod fisheries",
+  "Newfoundland politics",
+  "Shooting and fishing"
+ ]
+}

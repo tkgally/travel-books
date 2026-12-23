@@ -4,7 +4,7 @@ IA: lostamidfogssket00mccr.
 Eligibility: checked 2026-12-22 (queue row), re-checked 2026-12-23: unchanged.
 
 ## Status
-Stage reached: scan being fetched (session of 2026-12-23).
+Stage reached: stages 4–6 done (2026-12-23); preflight fails only on `audit`. Next step: the re-transcription check (`notes/workflow.md` §7), then the rendered look and publishing.
 
 ## Page map
 
@@ -48,3 +48,20 @@ no page is out of focus, no folding plates or maps.
   near x 210, about y 1010. Where it touches the text (p0239 after “present,”; p0325 after “proclaim”; p0074 after “bad”; p0314 after “at”) it can look
   like a dash or a comma. It is not print.
 - p0172: a blot over the ends of two lines near the foot (“Perhaps”, “if”), still readable. p0109: a stray mark after “gasped”.
+
+## Decisions (stages 4–6, 2026-12-23)
+
+- Contents: the printed contents followed: Introductory and seventeen chapters, each with its title. Chapter XVI has the longer title of its own heading.
+- Page p0027: the book's title above Chapter I is a `front` division; the head-piece stands after it, above “# Chapter I.”. The head-piece of p0295, missed by the draft, added.
+- Blank leaves p0010, p0011, p0016, p0026, and p0326 have page files.
+- Contents page: one paragraph per printed entry, ditto marks as „. Title page: M<sup>c</sup>CREA as printed; “obert” and “arlow” there are pencil, left out.
+- The letters on p0029 and p0314 are in the text type at full width: plain paragraphs, not `<blockquote>`.
+- The two `###` headings (p0085, p0213) are printed so. “Three Little Wreaths” opens with a quotation mark that closes on p0087.
+- Verse: a stanza ends at the foot of p0214 (no `[[cont]]` on p0215); the sentence runs on after the verse on p0071 (`[[cont]]`), not on p0249.
+- Misreading corrected: p0214 “sleet-stuff” (a scratch under the t's neighbour made it look like “slept”).
+- Printer's errors marked: p0014 balllantyne, p0053 a closing quotation mark too many, p0094 comma for a full stop, p0170 two quotation marks, p0177 “o” for “of”, p0238 vsat, p0249 terrestial, p0299 prevade, p0329 in-including.
+- Left as printed: imparted (p0030), siffilated (p0071), coute qui coute (p0154), fledgings (p0301), thimblefull (p0304), oì polloì (p0306), Kennydy (p0291), “Is it of no use?” (p0177).
+- `keep_hyphens` p0279 (fishing-settlement, hyphenated elsewhere).
+- tess.txt: passage items are running heads, chapter headings, or lines tesseract missed; the pages it says lack words were compared with the scan. Word items: the file is right in all that were seen on crops. 60 places where tesseract and the file differ on a comma, full stop, or colon were looked at: the file is right in all.
+- Preflight look lists settled on crops; the closed compounds are printed closed in mid-line. “far far”, “long long”, and “many many” are printed so.
+- Period 1861–64: assumed. The book gives December 1861 for the order and “three years sojourn”, and a June departure, without the year.
