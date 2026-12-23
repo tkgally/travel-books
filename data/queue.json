@@ -5027,11 +5027,12 @@
    "place": "London",
    "publisher": "Swan Sonnenschein & Co.",
    "images": 412,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-21",
-   "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv (whole) for ‘Peripatetic’, the title and ‘Eykyn’: none; Online Books Page: HathiTrust page images only; Wikisource: no such work; a quoted-sentence web search: nothing (raw OCR at distantreader.org does not count). Rule 3: antiquarian copies of 1896 and an 1897 review only; no edition after 1950 found. Rule 4: first-hand: an Anglican clergyman's years in North Queensland, then Fiji, New Zealand briefly, Hawaii, and a chapter on the North American coast; some Hawaiian chapters are background history. Not checked: Faded Page, WorldCat.",
+   "eligibility": "Vetted 2026-12-21 (Opus subagent). Rule 2: pg_catalog.csv (whole) for ‘Peripatetic’, the title and ‘Eykyn’: none; Online Books Page: HathiTrust page images only; Wikisource: no such work; a quoted-sentence web search: nothing (raw OCR at distantreader.org does not count). Rule 3: antiquarian copies of 1896 and an 1897 review only; no edition after 1950 found. Rule 4: first-hand: an Anglican clergyman's years in North Queensland, then Fiji, New Zealand briefly, Hawaii, and a chapter on the North American coast; some Hawaiian chapters are background history. Not checked: Faded Page, WorldCat. Re-checked 2026-12-23 before starting (pg_catalog.csv, a web search): no reading text (raw OCR at distantreader.org only).",
    "note": "University of California colour scan, 400 ppi, jp2. Folios 1–388 continuous (leaves 17–404). Frontispiece (Chasm in Waipio Valley) and 22 pictures on numbered text pages; a map of the Pacific (not in the list) at leaf 16. Part I North Queensland (26 short chapters), II Fiji (15), III New Zealand, Hawaii, North America. Humorous voice; the period's views of Aboriginal and Pacific peoples. Other copies: partspacific00parsgoog, partspacific01parsgoog.",
-   "order": 355
+   "order": 355,
+   "started": "2026-12-23"
   },
   {
    "ia": "chinaaustraliapa00deweiala",
@@ -5729,11 +5730,13 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 160,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "JATSI 90. Vetted 2026-12-23 (Opus subagent). Rule 1 met as far as checked: University of California scan, 400 ppi. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: no reading text. Rule 3: only print on demand found (Elibron/Adamant, Kessinger); Open Library also gives an unexplained 1988 date under Scribner’s name, not settled. Rule 4 partly met: three essays from a year’s residence in Tokyo, partly in the first person, more description than journey. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders. Re-checked 2026-12-23 before starting (pg_catalog.csv, a web search): no reading text found.",
    "note": "First edition of 1891; JATSI lists the 1892 issue (Cornell scan cu31924023563525). Other copies japonica00arno, japonica00blumgoog. Short: about 31,000 words, about 130 pages. Many drawings by Robert Blum (53 by a bookseller’s count) set in the page with the text run round them, some at odd angles: line order needs care. Romanized Japanese phrases; one French quotation. The item has no scandata file. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 394,
@@ -5777,11 +5780,13 @@
    "place": "London",
    "publisher": "Adam and Charles Black",
    "images": 393,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole; other books of hers, not this one), The Online Books Page (page images only), a web search: no reading text; there is a LibriVox audio recording, and page images at Cornell. Rule 3: Open Library and a web search show only print on demand (Creative Media Partners, Legare Street). Rule 4: first-hand: a journey through Rangoon, Moulmein, Mandalay, the upper Irrawaddy, and the Shan Hills. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders. Re-checked 2026-12-23 before starting (pg_catalog.csv, a web search): no reading text found. A LibriVox audio recording exists (not a reading edition; the PDF with it is only a cover).",
    "note": "300 ppi; text and one photograph viewed, both good. The Google scan abachelorgirlin00mittgoog (New York Public Library, 403 images) has clear text, but the photograph viewed there is blank: use it only for text. About 280 pages, 80,000 words, 15 chapters, epilogue, and index. About 47 plate leaves, most with photographs on both sides (about 90 pictures), captions giving page references. Burmese words with accents. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 397,

@@ -1,0 +1,101 @@
+{
+ "id": "bachelor-girl-in-burma-mitton",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "A Bachelor Girl in Burma",
+ "short_title": "A Bachelor Girl in Burma",
+ "authors": [
+  {
+   "name": "G. E. Mitton [Geraldine Edith Mitton]",
+   "sort": "Mitton, Geraldine Edith",
+   "born": 1868,
+   "died": 1955
+  }
+ ],
+ "place": "London",
+ "publisher": "Adam and Charles Black",
+ "year": 1907,
+ "edition_statement": "First edition",
+ "regions": [
+  "Myanmar",
+  "Sri Lanka"
+ ],
+ "period": "1906–07",
+ "subjects": [
+  "Burma",
+  "Irrawaddy River",
+  "Buddhist temples",
+  "Women travelers"
+ ],
+ "summary": "G. E. Mitton (Geraldine Edith Mitton) was an English writer of novels and guidebooks. In the cold season of 1906–07 she spent a little over two months in Burma, then a province of British India. The book describes the voyage out from Liverpool, Rangoon, a stay with friends at Moulmein, where she visited Burmese ladies at home, and a journey up the country made mostly on her own, with a hired Indian servant, Chinnasawmy: by rail to Mandalay and Katha, by steamer to Bhamo, by launch through the Upper Defile of the Irrawaddy to Sinbo, by rail to Maymyo and the Gokteik Gorge, and by cargo boat from Mandalay down to Prome. An epilogue describes a short stay in Ceylon, with a visit to the ruins of Anuradhapura. The photographs are mostly her own. Her remarks on Burmese, Indians, and Eurasians are those of a British visitor of the time.",
+ "source": {
+  "ia_identifier": "india.history.resource.91771",
+  "contributor": "Asiatic Society of Mumbai (Bombay)",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title, a page of advertisements for the author’s books, the printed contents, the list of illustrations, the index, and the printer’s imprint are in the JSON only.",
+ "notes_on_text": [
+  "The page numbers in the captions of some of the plates refer to the pages of the printed book where the subject is mentioned. The names of the photographers are given in the captions where the book prints them under the pictures; the author says that nearly all the others are her own.",
+  "The book spells some names in more than one way (Shwe Dagôn and Shway Dagone; Schwebo and Pakkoku in the text, Shwebo and Pakokku on the map). They are left as printed.",
+  "The sketch map of Burma, bound at the end of the printed book after the index, is on a page of its own at the end of this edition."
+ ],
+ "frontispiece": "p0007-1",
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "front"
+  },
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0384",
+   "kind": "index"
+  },
+  {
+   "at": "p0389",
+   "kind": "back",
+   "title": "A Sketch Map of Burma",
+   "reading": true
+  },
+  {
+   "at": "p0390",
+   "kind": "back"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0174"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 5845,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "bachelor-girl-in-burma-mitton v1"
+ }
+}

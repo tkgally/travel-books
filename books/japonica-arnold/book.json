@@ -1,0 +1,217 @@
+{
+ "id": "japonica-arnold",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Japonica",
+ "short_title": "Japonica",
+ "authors": [
+  {
+   "name": "Edwin Arnold",
+   "sort": "Arnold, Edwin",
+   "born": 1832,
+   "died": 1904
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1891,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1889–90",
+ "source": {
+  "ia_identifier": "japonica00arnoiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "split": true
+  },
+  {
+   "at": "p0063",
+   "kind": "chapter",
+   "split": true
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter",
+   "split": true
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "notes_on_text": [
+  "The illustrations are by Robert Blum. Seven of them have no caption in the print; their titles are in the printed list of illustrations.",
+  "The book is divided only into three parts. The contents entries within each part are the editor’s.",
+  "The three poems in the preface are printed in Japanese handwriting, with the romanized text and the translation beside each. Here each is shown as a picture, followed by the printed text.",
+  "Japanese words are spelled as printed, with different accents in different places (“musumë” and “musmee”, “saké” and “sakë”, “Chô” and “Cho”)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "summary": "Sir Edwin Arnold (1832–1904), an English poet and journalist known for “The Light of Asia”, lived in Japan for about a year, for many months of it in a rented Japanese house at Azabu, Tokyo. This book reprints his articles “Japonica” from Scribner’s Magazine, in three parts. The first describes the country: its climate, villages, temples, timber, flower arrangement, Enoshima, and his house and garden. The second is an imagined walk through the streets of Tokyo, with its shops, public baths, graveyard, jinrikisha men, and the temples of Shiba, ending with a dinner at a restaurant. The third is about Japanese character and customs, among them the position of women, marriage, the samurai and the sword, dancing, names, dreams, and seals. Arnold makes general statements about the Japanese, and about men and women, in the manner of his time. The drawings are by the American artist Robert Blum.",
+ "subjects": [
+  "Tokyo",
+  "Enoshima",
+  "Flower arrangement",
+  "Customs",
+  "Women",
+  "Temples",
+  "Dance"
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, and the list of illustrations are in the JSON only.",
+ "keep_hyphens": [
+  "p0099",
+  "p0100"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0025",
+   "starts": "THERE are two Japans",
+   "title": "The two Japans, and the names of the country"
+  },
+  {
+   "at": "p0030",
+   "starts": "Japan is so broken up",
+   "title": "Climate, landscape, villages, temples, and timber"
+  },
+  {
+   "at": "p0039",
+   "starts": "Special in their love",
+   "title": "Flowers and their arrangement"
+  },
+  {
+   "at": "p0048",
+   "starts": "The forests and gardens",
+   "title": "Nikko, Kamakura, and Enoshima"
+  },
+  {
+   "at": "p0056",
+   "starts": "If I name my garden",
+   "title": "The house and garden at Azabu"
+  },
+  {
+   "at": "p0065",
+   "starts": "“Sukoshi O aruki",
+   "title": "Children and their festivals"
+  },
+  {
+   "at": "p0070",
+   "starts": "We turn the corner",
+   "title": "Shops and the bath-house"
+  },
+  {
+   "at": "p0076",
+   "starts": "Nearly opposite the bath-house",
+   "title": "The graveyard, the samisen, and the jinrikisha"
+  },
+  {
+   "at": "p0085",
+   "starts": "We will not take",
+   "title": "Street life and a temple festival"
+  },
+  {
+   "at": "p0092",
+   "starts": "Turning aside a little",
+   "title": "The temples of Shiba, the Ginza, and the castle"
+  },
+  {
+   "at": "p0101",
+   "starts": "But I must imagine",
+   "title": "Dinner at the “Golden Koi”"
+  },
+  {
+   "at": "p0113",
+   "starts": "St. Francis Xavier",
+   "title": "Opinions of the Japanese, and their manners"
+  },
+  {
+   "at": "p0118",
+   "starts": "But, if a foreign sojourner",
+   "title": "The women of Japan, and some old stories"
+  },
+  {
+   "at": "p0125",
+   "starts": "What renders the semi-angelic",
+   "title": "Marriage and divorce"
+  },
+  {
+   "at": "p0131",
+   "starts": "The principal Japanese good qualities",
+   "title": "Moral ideas, the Emperor, and the samurai"
+  },
+  {
+   "at": "p0136",
+   "starts": "I must forbid myself",
+   "title": "Art, music, dancing, and names"
+  },
+  {
+   "at": "p0144",
+   "starts": "Lightly as religion",
+   "title": "Dreams, beliefs, and seals"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0006",
+   "why": "a leaf carrying only the Internet Archive’s notice, not part of the book"
+  },
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "blank leaf before the frontispiece"
+  },
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard over the frontispiece: show-through only"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "tissue guard over the frontispiece (other side): show-through only"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 6175,
+  "differences": 5,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "japonica-arnold v1"
+ }
+}
