@@ -143,6 +143,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A skipped opening among unnumbered pages (an itinerary) leaves no gap in the page numbers: read across each turn of unnumbered front matter; show-through that matches no page in the scan is the sign (*Three Weeks in Holland*, 2026-12-24).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- A text page missing next to a plate can hide in the numbering: the scan check counted an unnumbered plate as the missing page (*Orchid Hunter* p. 10, 2026-12-23; preflight `folios` passed it too; found by the rendered look, where the sentence did not run on). Compare each plate with the List of Illustrations' “To face page”, and read the join across every plate.
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
 - A picture's id is its leaf (`pNNNN-k`): it cannot be moved to the next page file to stand after a verse there; leave it at the page end (*Journal of a Lady’s Travels*, 2026-11-29: preflight caught the missing image).

@@ -1,0 +1,111 @@
+{
+ "id": "orchid-hunter-millican",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Travels and Adventures of an Orchid Hunter",
+ "subtitle": "An Account of Canoe and Camp Life in Colombia, while Collecting Orchids in the Northern Andes",
+ "short_title": "Travels and Adventures of an Orchid Hunter",
+ "authors": [
+  {
+   "name": "Albert Millican",
+   "sort": "Millican, Albert"
+  }
+ ],
+ "place": "London",
+ "publisher": "Cassell & Company",
+ "year": 1891,
+ "edition_statement": "First edition",
+ "regions": [
+  "Colombia",
+  "Venezuela",
+  "Trinidad and Tobago",
+  "Barbados",
+  "Panama",
+  "Jamaica"
+ ],
+ "period": "1887–91",
+ "summary": "Albert Millican, a plant collector, made five journeys in four years to the orchid districts of northern South America. His account begins with a voyage from Liverpool in 1887, by way of Barbados, Trinidad, Venezuela, and Curaçao, to Barranquilla in Colombia. He travels by steamboat on the Magdalena, by canoe on the Lebrija and other rivers, and on foot and by mule through the forests and over the Andes to Bucaramanga, Bogota, and the emerald mines of Muzo. He describes towns, inns, hunting, and animals, and the felling of some four thousand trees to collect about ten thousand orchids. On the river Opon his party exchanges fire with Indians, and one of his men is killed. The book ends with the return by way of Cartagena, Colon, Jamaica, and Haiti. He writes of Indians and Black people in the disparaging terms of his time.",
+ "source": {
+  "ia_identifier": "travelsadventure00mill",
+  "contributor": "Brown University",
+  "extra_leaves": {
+   "p0246a": {
+    "ia_identifier": "travelsandadven00millgoog",
+    "n": 250,
+    "what": "The plate “A Critical Moment”, missing from the first scan."
+   },
+   "p0033a": {
+    "ia_identifier": "travelsandadven00millgoog",
+    "n": 34,
+    "what": "Printed page 10, missing from the first scan."
+   }
+  },
+  "hidden_leaves": [
+   0,
+   291,
+   292,
+   293,
+   294,
+   295
+  ]
+ },
+ "notes_on_text": [
+  "Printed page 10 and the plate “A Critical Moment” are missing from the scanned copy and are taken from another scan of the same edition.",
+  "Plant, animal, and place names are kept as printed, including forms that differ from present ones.",
+  "One full stop missing at the end of a line on page 217 is supplied.",
+  "The book has no map and no index."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0146",
+  "p0238",
+  "p0239"
+ ],
+ "waivers": [],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 4545,
+  "differences": 6,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "orchid-hunter-millican v1"
+ }
+}
