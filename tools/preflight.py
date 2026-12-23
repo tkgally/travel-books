@@ -489,7 +489,34 @@ def check_omitted_edges(pages, divisions=(), ornaments=(), frontispiece=()):
                     items.append(f"{leaf}: {lines[i][:50]!r} inside the matter left out from {s} has no divisions entry: a reading chapter")
                     om = False
             prev_omitted = om
+    # (e) running text inside a `front` division after the title page is in no edition: a head-title entry at a
+    # chapter's page took the whole chapter with it (*Athos*, 2026-12-23)
+    at, words = None, 0
+    def over():
+        if at and words > FRONT_WORDS:
+            items.append(f"{at}: {words} words in the left-out front division that starts here: in no edition; "
+                         "is a chapter's own divisions entry or heading missing?")
+    for leaf, text in pages:
+        lines = text.splitlines()
+        def begin(d):
+            nonlocal at, words
+            over()
+            front = bool(d and d.get("kind") == "front" and omitted(d) and title_at and leaf > title_at)
+            at, words = (leaf if front else None), 0
+        if (leaf, 1) in entries and not any(ln.startswith("# ") for ln in lines):
+            begin(entries[(leaf, 1)])
+        k = 0
+        for ln in lines:
+            if ln.startswith("# "):
+                k += 1
+                begin(entries.get((leaf, k)))
+            elif at and not ln.startswith("[["):
+                words += len(ln.split())
+    over()
     return items
+
+
+FRONT_WORDS = 150       # a half-title, an epigraph or a head-title is shorter than this
 
 
 def check_folios(pages):

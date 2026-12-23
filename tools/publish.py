@@ -26,6 +26,14 @@ def deploy_blockers(bookdir):
     return [x for x in w if not x.startswith("hyphen join")]
 
 
+def unknown_regions(cfg, path=os.path.join(REPO, "data", "places.json")):
+    """Regions of book.json that data/places.json lacks. The site's test fails on them and stops the deploy
+    (*Athos*, 2026-12-23)."""
+    with open(path, encoding="utf-8") as f:
+        known = json.load(f)["regions"]
+    return [r for r in cfg.get("regions") or [] if r not in known]
+
+
 def record_first_publication(path, slug, version, when):
     """data/published.json: slug → the UTC time version 1 was published (the order of the Books page's "Newest").
     Written once per book; new versions leave it alone."""
@@ -86,6 +94,10 @@ def main():
     blockers = deploy_blockers(src)
     if blockers:
         sys.exit("not published: compile warnings would fail test Books and stop the deploy:\n  " + "\n  ".join(blockers))
+    with open(os.path.join(src, "book.json"), encoding="utf-8") as f:
+        unknown = unknown_regions(json.load(f))
+    if unknown:
+        sys.exit(f"not published: add to data/places.json first (with the part of the world): {', '.join(unknown)}")
     if src == wip:
         os.makedirs(pub)
         for name in ("book.json", "source.json", "log.md", "pages", "images"):

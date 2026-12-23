@@ -2078,6 +2078,14 @@ class NoteTail(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["note-tail"][0], "observe")
 
 
+class PublishRegions(unittest.TestCase):
+    """A region missing from data/places.json passed preflight and publish and broke the deploy (2026-12-23)."""
+
+    def test_unknown_region_named_and_known_passes(self):
+        import publish
+        self.assertEqual(publish.unknown_regions({"regions": ["Greece", "Atlantis"]}), ["Atlantis"])
+
+
 class OmittedEdges(unittest.TestCase):
     """Review after 125 books: lines above the heading of a division left out of the editions ended the reading
     page before it (*Letters from Jamaica*: a catalogue's address and date after the Appendix), and catalogue
@@ -2105,6 +2113,20 @@ class OmittedEdges(unittest.TestCase):
                  ("p0189", "[[page ?]]\n[[image: a head-piece]]\n\n# List of Works.\n\nA book.\n")]
         self.assertEqual(preflight.check_omitted_edges(pages, self.DIVS, {"p0189-1"}), [])
         self.assertEqual(len(preflight.check_omitted_edges(pages, self.DIVS)), 1)
+
+    def test_long_text_in_front_division_listed(self):
+        """A head-title entry without the chapter's own entry left a whole first chapter out (2026-12-23)."""
+        body = " ".join(["word"] * 200)
+        divs = [{"at": "p0010", "kind": "titlepage"}, {"at": "p0020", "kind": "front"}]
+        title = ("p0010", "[[page ?]]\n\n[[center]] A Book\n")
+        pages = [title, ("p0020", "[[page 1]]\n\n[[center]] MOUNT EXAMPLE.\n\n# Chapter I.\n\n" + body + "\n")]
+        items = preflight.check_omitted_edges(pages, divs)
+        self.assertTrue(any("front division" in i and i.startswith("p0020") for i in items))
+        short = [title, ("p0020", "[[page ?]]\n\n# Half-title\n")]
+        self.assertEqual(preflight.check_omitted_edges(short, divs), [])
+        # with the chapter given its own entry, the text is not in the front division
+        divs = [divs[0], {"at": "p0020", "kind": "chapter"}]
+        self.assertFalse(any("front division" in i for i in preflight.check_omitted_edges(pages, divs)))
 
     def test_unlisted_heading_in_catalogue_listed(self):
         pages = [("p0189", "[[page ?]]\n\n# List of Works.\n\nA book.\n"),
