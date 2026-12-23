@@ -104,5 +104,16 @@
    "p0601",
    "p0602"
   ]
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 6228,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "in-lotus-land-japan-ponting v1"
+ }
 }
