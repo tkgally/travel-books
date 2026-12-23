@@ -3342,10 +3342,11 @@
    "place": "New York",
    "publisher": "A. S. Barnes and Company",
    "images": 586,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-11-29",
    "eligibility": "JATSI 186. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Cornell scan (Kirtas, 300 ppi, jp2, 586 images) of the third edition (1905), the edition JATSI lists; the 1898 second edition also at IA (americancruiseri00ford, americancruiseri02ford, 400 ppi). Rule 2 met: not in pg_catalog.csv; none at The Online Books Page; Wikisource only a list mention; a p. 241 sentence found nothing. Rule 3 NOT met (lower priority): facsimile of the 1898 edition, Kyungin Munhwasa, Seoul, 2000 (CiNii BA5235249X). Rule 4 partly met: a naval officer's cruise of 1890–93 in the first person, much guidebook-like and compiled matter.",
-   "note": "About 200 illustrations, most halftones in the text with text running round them, plus appendix plates: heavy crop and layout work; about 535 pp. with index. The USS Alert's cruise: Unalaska, Kamchatka, Yokohama, Tokyo, Kobe, Osaka, Nagasaki (nearly a third on Japan), Korea, China, Formosa and Manila. Take late."
+   "note": "About 200 illustrations, most halftones in the text with text running round them, plus appendix plates: heavy crop and layout work; about 535 pp. with index. The USS Alert's cruise: Unalaska, Kamchatka, Yokohama, Tokyo, Kobe, Osaka, Nagasaki (nearly a third on Japan), Korea, China, Formosa and Manila. Take late.",
+   "started": "2026-12-23"
   },
   {
    "order": 313,
@@ -5839,10 +5840,11 @@
    "place": "London; Paris; Melbourne",
    "publisher": "Cassell & Company, Limited",
    "images": 294,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole) none; The Online Books Page: page images at HathiTrust only; Wikisource search: only mentions of the book; web searches of the title and of a sentence of the preface: scans (Biodiversity Heritage Library; a PDF at the Universidad de los Andes, not opened), short extracts at the Public Domain Review and the orchid society site oscov.asn.au, no reading text. Rule 3: a web search shows only print on demand (Kessinger 2009, Forgotten Books, Alpha Editions 2020, and ISBN 9781387366286 of 2022, taken from its number to be a Lulu self-publication). Rule 4: first-hand: five journeys collecting orchids, 1887–1891, by the Magdalena and its tributaries and in the mountains of Colombia, with stops in Barbados, Trinidad, Venezuela, Panama, and Jamaica. Not checked: Open Library (no answer), Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
-   "note": "Brown University scan, 500 ppi, jp2 archive. About 222 pages, 45,000 words, 14 chapters. Folios followed through the OCR text: every shift is by an even number of images at plate leaves, no sign of a missing page. A coloured frontispiece and about 18 plate leaves with blank backs, several printed sideways, and many pictures in the text (printed list, pp. xiii–xv; the plates not yet compared with it one by one). Many Latin plant names in italics. Second copy travelsandadven00millgoog (Google). Full scan check still to do."
+   "note": "Brown University scan, 500 ppi, jp2 archive. About 222 pages, 45,000 words, 14 chapters. Folios followed through the OCR text: every shift is by an even number of images at plate leaves, no sign of a missing page. A coloured frontispiece and about 18 plate leaves with blank backs, several printed sideways, and many pictures in the text (printed list, pp. xiii–xv; the plates not yet compared with it one by one). Many Latin plant names in italics. Second copy travelsandadven00millgoog (Google). Full scan check still to do.",
+   "started": "2026-12-23"
   },
   {
    "order": 400,
