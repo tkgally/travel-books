@@ -1,0 +1,142 @@
+# tess_compare: 329 pages; 119 word items; 12 pitch items; 0 empty items; 6 passage items
+## Passages
+p0109: twice?   the file has words tesseract does not read: “medicine college of engineering college of literature college …” (9 words)
+p0131: twice?   the file has words tesseract does not read: “tōkyō military schools gendarmes reserves territorial army central …” (12 words)
+p0165: twice?   the file has words tesseract does not read: “vii arts and crafts in japan …” (6 words)
+p0285: twice?   the file has words tesseract does not read: “the yoshiwara an unwritten chapter of japanese life …” (8 words)
+p0309: twice?   the file has words tesseract does not read: “the flowers of yoshiwara an instantaneous photograph …” (7 words)
+p0319: twice?   the file has words tesseract does not read: “xii japan for the japanese there …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0017: pitch 39 against the book's 54 (0.72): small type typed as body text?
+p0136: pitch 41 against the book's 54 (0.76): small type typed as body text?
+p0198: pitch 29 against the book's 54 (0.54): small type typed as body text?
+p0200: pitch 41 against the book's 54 (0.76): small type typed as body text?
+p0243: pitch 41 against the book's 54 (0.76): small type typed as body text?
+p0332: pitch 34 against the book's 54 (0.63): small type typed as body text?
+p0020: 14 lines set closer from y 271 (gap under 0.96 of the book's 54): small type typed as body text?
+p0021: 6 lines set closer from y 269 (gap under 0.96 of the book's 54): small type typed as body text?
+p0109: 6 lines set closer from y 264 (gap under 0.96 of the book's 54): small type typed as body text?
+p0132: 7 lines set closer from y 713 (gap under 0.96 of the book's 54): small type typed as body text?
+p0141: 8 lines set closer from y 1307 (gap under 0.96 of the book's 54): small type typed as body text?
+p0143: 9 lines set closer from y 262 (gap under 0.96 of the book's 54): small type typed as body text?
+## Words
+p0017: print?   file “land”, tesseract “lanv,—”
+p0017: print?   file “could”, tesseract “coula”
+p0017: print?   file “budding”, tesseract “hunding”
+p0017: print?   file “day”, tesseract “dap”
+p0017: print?   file “rightly”, tesseract “rightlp”
+p0017: print?   file “could”, tesseract “coula”
+p0019: print?   file “Japan”, tesseract “Fapan”
+p0019: print?   file “superficial”, tesseract “superficral”
+p0020: print?   file “Japan”, tesseract “Fapan”
+p0020: print?   file “deriving”, tesseract “derwing”
+p0020: print?   file “ideas”, tesseract “zdeas”
+p0020: print?   file “Japanese”, tesseract “Fapanese”
+p0020: print?   file “intention”, tesseract “tntention,”
+p0020: print?   file “visits”, tesseract “veszts”
+p0020: print?   file “Japanese”, tesseract “Fapanese”
+p0020: print?   file “Civil”, tesseract “Ciwil”
+p0020: print?   file “equal”, tesseract “egual”
+p0020: print?   file “Japanese”, tesseract “Fapanese”
+p0021: print?   file “illustrations”, tesseract “wlustrations”
+p0027: print?   file “Japan”, tesseract “VFAPAN:”
+p0043: print?   file “samisen”, tesseract “samzsen”
+p0045: print?   file “Japanese”, tesseract “GFAPANESE”
+p0045: print?   file “Journalism”, tesseract “FOURNALISM.”
+p0047: print?   file “Journalism”, tesseract “FOURNALISM.”
+p0055: print?   file “kana”, tesseract “faza”
+p0063: print?   file “Japan”, tesseract “Yapanx”
+p0063: print?   file “Mail”, tesseract “Mazi,”
+p0064: print?   file “aide”, tesseract “azde”
+p0065: print?   file “Japan”, tesseract “Fafan”
+p0065: print?   file “Mail”, tesseract “Maz’.”
+p0065: print?   file “Japan”, tesseract “¥apan”
+p0065: print?   file “Mail”, tesseract “Mazl”
+p0066: print?   file “Herald”, tesseract “Hevald”
+p0092: print?   file “cloisonné”, tesseract “clozsonné”
+p0093: print?   file “cloisonné”, tesseract “clozsonné,”
+p0094: print?   file “geisha”, tesseract “getsha”
+p0108: print?   file “yen”, tesseract “yex”
+p0110: print?   file “yen”, tesseract “yex”
+p0110: print?   file “yen”, tesseract “yex”
+p0117: print?   file “Japan”, tesseract “GALAN”
+p0119: print?   file “Japan”, tesseract “FAPAN”
+p0122: print?   file “Samurai”, tesseract “Samuraz,”
+p0123: print?   file “Samurai”, tesseract “Samuraz”
+p0128: print?   file “Tōkyō”, tesseract “Tokys.”
+p0139: print?   file “and”, tesseract “azid”
+p0141: print?   file “manœuvres”, tesseract “manceuvres)”
+p0150: print?   file “cloisonné”, tesseract “clotsonné”
+p0151: print?   file “cloisonné”, tesseract “clozsonné”
+p0151: print?   file “Cloisonné”, tesseract “CJozsonné”
+p0158: print?   file “jinrikisha”, tesseract “jzurikisha”
+p0159: print?   file “geisha”, tesseract “gezska,”
+p0167: misread? file “acti”, tesseract “ARTS”
+p0167: print?   file “Daimyo”, tesseract “Dazmyo”
+p0172: print?   file “æsthetic”, tesseract “zsthetic”
+p0175: print?   file “Instantaneous”, tesseract “Instantangous”
+p0175: print?   file “Photograph”, tesseract “Photograth.)”
+p0177: print?   file “cloisonné”, tesseract “clotsonné”
+p0178: print?   file “cloisonné”, tesseract “clozsonné.”
+p0181: print?   file “aërial”, tesseract “aérial”
+p0185: print?   file “Japanese”, tesseract “FAPANESE”
+p0189: print?   file “samisen”, tesseract “samzsex”
+p0189: print?   file “koto”, tesseract “oto,”
+p0202: print?   file “kimono”, tesseract “£zmono.”
+p0203: print?   file “obi”, tesseract “odz-”
+p0205: print?   file “kimono”, tesseract “£zmono,”
+p0211: print?   file “Japanese”, tesseract “FAPANESE”
+p0211: print?   file “Jinks”, tesseract “FINKS.”
+p0213: print?   file “JAPAN”, tesseract “APAN”
+p0217: print?   file “geisha”, tesseract “gezskha”
+p0220: print?   file “jinrikisha”, tesseract “jimrikisha.”
+p0226: print?   file “manœuvre”, tesseract “manceuvre”
+p0227: print?   file “geisha”, tesseract “gezsha”
+p0227: print?   file “Tōkyō”, tesseract “Tokyé,”
+p0229: print?   file “geisha”, tesseract “gezsha”
+p0234: print?   file “samisen”, tesseract “samasen,”
+p0234: print?   file “geisha”, tesseract “gezsha”
+p0235: print?   file “samisen”, tesseract “samzsex”
+p0236: print?   file “geisha”, tesseract “gezsha”
+p0239: print?   file “geisha”, tesseract “gezsha”
+p0240: print?   file “geisha”, tesseract “gezsha”
+p0241: print?   file “samisen”, tesseract “samsen,”
+p0241: print?   file “samisen”, tesseract “samzsen,”
+p0241: print?   file “samisen”, tesseract “samdsen,”
+p0242: print?   file “geisha”, tesseract “gezsha.”
+p0244: print?   file “geisha”, tesseract “gezsha”
+p0256: print?   file “saeter”, tesseract “saefer”
+p0267: print?   file “like”, tesseract “iike”
+p0287: print?   file “Yoshiwara”, tesseract “VOSHIWARKA:”
+p0287: print?   file “Chapter”, tesseract “GHAPTER”
+p0288: misread? file “hour’s”, tesseract “hours”
+p0288: print?   file “jinrikisha”, tesseract “jeurikisha”
+p0288: print?   file “proof”, tesseract “proot”
+p0290: print?   file “coiffure”, tesseract “cowfure”
+p0305: print?   file “nai”, tesseract “naz.”
+p0312: print?   file “coiffure”, tesseract “cozffure,”
+p0317: print?   file “Japan”, tesseract “¥APAN”
+p0320: print?   file “Furious”, tesseract “/urzous,”
+p0321: print?   file “upon”, tesseract “wfon”
+p0321: print?   file “Japanese”, tesseract “Fapanese”
+p0321: print?   file “Japanese”, tesseract “Yapanese”
+p0322: print?   file “either”, tesseract “esther”
+p0322: print?   file “Japanese”, tesseract “Fapanese”
+p0322: print?   file “desires”, tesseract “destres”
+p0325: print?   file “cry”, tesseract “ery”
+p0337: print?   file “denounced”, tesseract “nounced”
+p0339: misread? file “complète”, tesseract “complete”
+p0347: print?   file “XIII”, tesseract “XIIL.”
+p0347: print?   file “Future”, tesseract “FULORE”
+p0351: print?   file “bashi”, tesseract “dashz,”
+p0355: print?   file “Japan”, tesseract “Fagan”
+p0355: print?   file “Mail”, tesseract “Mazl”
+p0356: print?   file “Illustrious”, tesseract ““TIlustrious”
+p0357: print?   file “formulæ”, tesseract “formulze,”
+p0366: print?   file “Tōkyō”, tesseract “Tokyd,”
+p0370: print?   file “æsthetic”, tesseract “zsthetic”
+p0373: print?   file “never”, tesseract “mever”
+p0374: print?   file “geisha”, tesseract “gecska”
+p0374: print?   file “lion”, tesseract “Zion”
+p0374: print?   file “daimio”, tesseract “dazmio”
