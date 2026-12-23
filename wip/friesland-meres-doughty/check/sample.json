@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "friesland-meres-doughty",
+ "bookdir": "wip/friesland-meres-doughty",
+ "version": 1,
+ "seed": "friesland-meres-doughty v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 91481,
+ "strata": {
+  "book": {
+   "words": 91481,
+   "pages": 443,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0078",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0090",
+   "words": 114,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0098",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0101",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0107",
+   "words": 205,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0119",
+   "words": 220,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0217",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0242",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0254",
+   "words": 145,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0287",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0319",
+   "words": 203,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0320",
+   "words": 195,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0346",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0354",
+   "words": 212,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0371",
+   "words": 188,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0407",
+   "words": 233,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0417",
+   "words": 236,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0430",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0449",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0462",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "friesland-meres-doughty",
+   "leaf": "p0477",
+   "words": 177,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
