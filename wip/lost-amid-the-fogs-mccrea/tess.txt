@@ -1,0 +1,138 @@
+# tess_compare: 317 pages; 76 word items; 11 pitch items; 3 empty items; 43 passage items
+## Passages
+p0012: twice?   the file has words tesseract does not read: “quiddi viddi lake st john’s newfoundland …” (6 words)
+p0015: twice?   the file has words tesseract does not read: “contents introductory vii chapter the home destroyed chapter …” (9 words)
+p0039: lost?    tesseract reads words the file lacks: “om on the sad sea wave lb …” (7 words)
+p0073: lost?    tesseract reads words the file lacks: “into the breast of winter at …” (6 words)
+p0082: twice?   the file has words tesseract does not read: “horses changed and were seated round rickety table …” (8 words)
+p0090: twice?   the file has words tesseract does not read: “road neither of us in the confusion …” (7 words)
+p0097: twice?   the file has words tesseract does not read: “ice encrusting the still waters of the basin …” (38 words)
+p0105: lost?    tesseract reads words the file lacks: “first lifts of the fog home restored …” (7 words)
+p0114: twice?   the file has words tesseract does not read: “prize in life’s lottery and had the good …” (12 words)
+p0118: twice?   the file has words tesseract does not read: “the glacis the dogs two large handsome setters …” (10 words)
+p0128: twice?   the file has words tesseract does not read: “not one of them was watching the road …” (11 words)
+p0132: twice?   the file has words tesseract does not read: “and nova scotia to shunt their incorrigibles to …” (8 words)
+p0139: twice?   the file has words tesseract does not read: “do you see the ind of that rope …” (8 words)
+p0145: twice?   the file has words tesseract does not read: “repentance on his lips and yet as in …” (10 words)
+p0148: twice?   the file has words tesseract does not read: “chaplain by no means relished it but …” (7 words)
+p0150: twice?   the file has words tesseract does not read: “engine of fish and fog land working …” (7 words)
+p0158: twice?   the file has words tesseract does not read: “there lay terribly wounded by rifle ball in …” (8 words)
+p0160: twice?   the file has words tesseract does not read: “case may be by plain heart searching words …” (10 words)
+p0167: lost?    tesseract reads words the file lacks: “the last duel in newfoundland ve …” (6 words)
+p0173: twice?   the file has words tesseract does not read: “merry humming mill wheel now eddying …” (6 words)
+p0184: twice?   the file has words tesseract does not read: “justice commit he might as well have roared …” (21 words)
+p0189: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0191: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0193: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church teflective …” (8 words)
+p0194: twice?   the file has words tesseract does not read: “making others love his name there to live …” (11 words)
+p0195: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0197: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0199: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0201: lost?    tesseract reads words the file lacks: “ae the anglican branch of the catholic church …” (8 words)
+p0203: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0205: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0207: lost?    tesseract reads words the file lacks: “the anglican branch of the catholic church …” (7 words)
+p0274: twice?   the file has words tesseract does not read: “wolfe and were far in the realms of …” (55 words)
+p0275: twice?   the file has words tesseract does not read: “frequent during the next few weeks were …” (7 words)
+p0294: twice?   the file has words tesseract does not read: “way know know and love him all the …” (39 words)
+p0297: lost?    tesseract reads words the file lacks: “the odd trick and the rubber …” (6 words)
+p0299: lost?    tesseract reads words the file lacks: “the odd trick and the rubber af es …” (8 words)
+p0303: lost?    tesseract reads words the file lacks: “peter ae the odd trick and the rubber …” (9 words)
+p0307: lost?    tesseract reads words the file lacks: “the odd trick and the rubber …” (6 words)
+p0311: lost?    tesseract reads words the file lacks: “odd trick and the rubber the …” (6 words)
+p0312: twice?   the file has words tesseract does not read: “have had hardish fight to save his own …” (13 words)
+p0313: lost?    tesseract reads words the file lacks: “the odd trick and the rubber …” (6 words)
+p0315: lost?    tesseract reads words the file lacks: “the odd trick and the rubber …” (6 words)
+## Pages tesseract finds empty
+p0097: the file has 39 words, tesseract reads 0: a blank page with show-through typed as text?
+p0274: the file has 60 words, tesseract reads 13: a blank page with show-through typed as text?
+p0294: the file has 42 words, tesseract reads 0: a blank page with show-through typed as text?
+## Line pitch
+p0013: pitch 28 against the book's 48 (0.58): small type typed as body text?
+p0015: pitch 39 against the book's 48 (0.81): small type typed as body text?
+p0047: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0048: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0213: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0214: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0292: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0327: pitch 24 against the book's 48 (0.50): small type typed as body text?
+p0328: pitch 28 against the book's 48 (0.58): small type typed as body text?
+p0329: pitch 23 against the book's 48 (0.48): small type typed as body text?
+p0330: pitch 28 against the book's 48 (0.58): small type typed as body text?
+## Words
+p0015: print?   file “Lifts”, tesseract “LIPTS”
+p0027: print?   file “Fogs”, tesseract “POGS.”
+p0034: print?   file “Irish”, tesseract “Trish”
+p0038: print?   file “again”, tesseract “agai”
+p0044: print?   file “cry”, tesseract “ery,”
+p0050: print?   file “Each”, tesseract “Hach”
+p0052: print?   file “Ice”, tesseract ““Tce!””
+p0067: print?   file “with”, tesseract “iwith”
+p0071: print?   file “Easily”, tesseract “asily”
+p0071: print?   file “credit”, tesseract “eredit”
+p0074: print?   file “laugh”, tesseract “Jaugh,”
+p0081: print?   file “WILLINGLY”, tesseract “JILLINGLY”
+p0081: print?   file “eggs”, tesseract “egos,”
+p0088: print?   file “cry”, tesseract “ery”
+p0096: print?   file “increasing”, tesseract “creasing”
+p0098: print?   file “Lifts”, tesseract “LIFIS”
+p0106: print?   file “match”, tesseract “maich,”
+p0111: print?   file “close”, tesseract “clase”
+p0114: print?   file “opinion”, tesseract “epision”
+p0122: print?   file “Economy”, tesseract “Hconomy,”
+p0123: print?   file “poor”, tesseract “poar,”
+p0138: print?   file “the”, tesseract “tk”
+p0144: print?   file “labour”, tesseract “labot”
+p0144: print?   file “been”, tesseract “heen”
+p0146: print?   file “brought”, tesseract “broug”
+p0152: print?   file “Fisherman”, tesseract “Fisherm”
+p0156: print?   file “firing”, tesseract “firmg”
+p0158: print?   file “collision”, tesseract “collisio”
+p0160: print?   file “heaven”, tesseract “heayen,”
+p0164: print?   file “Irish”, tesseract “Trish”
+p0168: print?   file “which”, tesseract “whi”
+p0172: print?   file “Perhaps”, tesseract “Perhap”
+p0182: print?   file “you”, tesseract “xyou”
+p0189: print?   file “which”, tesseract “whica”
+p0195: print?   file “annually”, tesseract “annualiy”
+p0207: print?   file “curate”, tesseract “curdte”
+p0208: print?   file “DESPERATE”, tesseract “ESPERATH,”
+p0215: print?   file “Ease”, tesseract ““Zase”
+p0220: print?   file “foamed”, tesseract “foaméd”
+p0221: print?   file “Each”, tesseract “Hach”
+p0224: print?   file “touch”, tesseract “touc”
+p0224: print?   file “afternoon”, tesseract “afternoor”
+p0227: print?   file “the”, tesseract “thes”
+p0234: print?   file “Even”, tesseract “Hyen”
+p0235: print?   file “vast”, tesseract “yast”
+p0237: print?   file “who”, tesseract “whq”
+p0242: print?   file “Each”, tesseract “Hach”
+p0244: print?   file “pleasant”, tesseract “pleasa”
+p0245: print?   file “all”, tesseract “ake”
+p0248: print?   file “eggs”, tesseract “eges”
+p0249: print?   file “very”, tesseract “yery”
+p0251: print?   file “Impossible”, tesseract ““Tmpossible,”
+p0252: print?   file “know”, tesseract “kn”
+p0256: print?   file “orders”, tesseract “orde”
+p0258: print?   file “fingers”, tesseract “fingerson”
+p0260: print?   file “birches”, tesseract “birehes”
+p0267: print?   file “Call”, tesseract ““Oall”
+p0268: print?   file “fruitless”, tesseract “fruitle”
+p0272: print?   file “blind”, tesseract “bli”
+p0275: print?   file “Cove”, tesseract “Coye,”
+p0278: print?   file “back”, tesseract “bac”
+p0279: print?   file “came”, tesseract “cdme”
+p0298: print?   file “Each”, tesseract “Hach”
+p0299: print?   file “awful”, tesseract “awiul”
+p0306: print?   file “behind”, tesseract “behi”
+p0313: print?   file “cried”, tesseract “eried”
+p0323: print?   file “even”, tesseract “eyen”
+p0327: print?   file “Coffin”, tesseract “CorFin.”
+p0327: print?   file “photographs”, tesseract “photugraphs”
+p0327: print?   file “William”, tesseract “Wiiuiam”
+p0329: print?   file “Author”, tesseract “Autbor”
+p0329: print?   file “Watering”, tesseract “Watermg”
+p0329: print?   file “Illustrated”, tesseract “[Iillustrated,”
+p0329: print?   file “Illustrated”, tesseract “Tlustrated”
+p0329: print?   file “Professor”, tesseract “Proressor”
+p0330: print?   file “picturesque”, tesseract “picturesq)”
