@@ -3342,11 +3342,13 @@
    "place": "New York",
    "publisher": "A. S. Barnes and Company",
    "images": 586,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "JATSI 186. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Cornell scan (Kirtas, 300 ppi, jp2, 586 images) of the third edition (1905), the edition JATSI lists; the 1898 second edition also at IA (americancruiseri00ford, americancruiseri02ford, 400 ppi). Rule 2 met: not in pg_catalog.csv; none at The Online Books Page; Wikisource only a list mention; a p. 241 sentence found nothing. Rule 3 NOT met (lower priority): facsimile of the 1898 edition, Kyungin Munhwasa, Seoul, 2000 (CiNii BA5235249X). Rule 4 partly met: a naval officer's cruise of 1890–93 in the first person, much guidebook-like and compiled matter.",
    "note": "About 200 illustrations, most halftones in the text with text running round them, plus appendix plates: heavy crop and layout work; about 535 pp. with index. The USS Alert's cruise: Unalaska, Kamchatka, Yokohama, Tokyo, Kobe, Osaka, Nagasaki (nearly a third on Japan), Korea, China, Formosa and Manila. Take late.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 313,
