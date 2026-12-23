@@ -565,3 +565,8 @@ Done the same day: the pass and the judge are dropped for ordinary books and kep
 compared with Tesseract, with a new check for lost or doubled passages (`workflow.md` §"Choosing the pipeline").
 
 ## Questions for Tom
+
+- 2026-12-23: *An Englishman in Ireland* (R. A. Scott-James, 1910) was published under rule 5 of `selection.md` (every
+  author of a pre-1914 book is assumed dead more than 70 years). Reference works give this author's dates as 1878–1959,
+  so he died less than 70 years ago. Is that all right, or should a book whose author is known to have died after about
+  1955 be treated differently (as JATSI books are, with a note on the page)?

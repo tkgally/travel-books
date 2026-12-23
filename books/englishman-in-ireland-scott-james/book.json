@@ -1,0 +1,109 @@
+{
+ "id": "englishman-in-ireland-scott-james",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "An Englishman in Ireland",
+ "subtitle": "Impressions of a Journey in a Canoe by River, Lough and Canal",
+ "short_title": "An Englishman in Ireland",
+ "authors": [
+  {
+   "name": "R. A. Scott-James",
+   "sort": "Scott-James, R. A.",
+   "born": 1878,
+   "died": 1959
+  }
+ ],
+ "place": "London",
+ "publisher": "J. M. Dent & Sons",
+ "year": 1910,
+ "edition_statement": "First edition",
+ "regions": [
+  "Ireland"
+ ],
+ "period": "1909",
+ "subjects": [
+  "Canoeing",
+  "Rivers and canals",
+  "Camping"
+ ],
+ "source": {
+  "ia_identifier": "englishmaninirel00scot",
+  "contributor": "Boston College Library",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   303,
+   304,
+   305,
+   306,
+   307
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0011-1"
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "summary": "R. A. Scott-James, an English journalist and literary critic, travelled through Ireland by canoe in August 1909. He set out with a friend of Irish origin who had lived for many years in America. From Belfast they followed the Lagan Canal to Lough Neagh, and then the River Blackwater and the Ulster Canal to Monaghan, Clones, and Upper Lough Erne, camping on the way. At Belturbet the friend was called back to London, and the author went on alone, by train to Lough Allen and then down the Shannon, by canoe, in tow of a steam yacht, on foot, and by steamer, to Athlone, Clonmacnoise, Killaloe, and Limerick. He describes the boat and camp, the people he talked with, the towns, and the ruins, and writes about land purchase, boycotting, the Catholic Church, and older Irish history. The book contains general statements about Irish and English character, as was common at the time.",
+ "notes_on_text": [
+  "The year of the journey is not given in the book. The dates fit 1909: 3 August is a Tuesday, and 5 August and 12 August are Thursdays.",
+  "A row of dots or a blank space between paragraphs in print is shown as a break.",
+  "The photographs stand after the paragraph that runs on past them. The map bound at the end of the book follows the last chapter; it is too small to read in full here, and its page links to the scan.",
+  "The contents entries give the chapter titles as printed."
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, and the book’s title printed above Chapter I are in the JSON only.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 5353,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "englishman-in-ireland-scott-james v1"
+ }
+}

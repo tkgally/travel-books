@@ -1,0 +1,108 @@
+{
+ "id": "in-lotus-land-japan-ponting",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "In Lotus-Land Japan",
+ "short_title": "In Lotus-Land Japan",
+ "authors": [
+  {
+   "name": "Herbert G. Ponting",
+   "sort": "Ponting, Herbert G.",
+   "born": 1870,
+   "died": 1935
+  }
+ ],
+ "place": "London",
+ "publisher": "Macmillan and Co., Limited",
+ "year": 1910,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1903–06",
+ "subjects": [
+  "Photography",
+  "Mount Fuji",
+  "Volcanoes",
+  "Japanese crafts",
+  "Kyoto",
+  "Ainu"
+ ],
+ "source": {
+  "ia_identifier": "inlotuslandjapan00pontrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  }
+ ],
+ "frontispiece": "p0012-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "summary": "Herbert G. Ponting, an English photographer, spent three years travelling in Japan during several visits, the dated ones between 1903 and 1906. The chapters are arranged by place and subject, not as one journey. He describes the temples and craftsmen of Kyoto, the rapids of the Katsura river, climbs of the volcanoes Aso and Asama, a tour round the base of Fuji, and several days on its summit in stormy weather. Later chapters cover Nikko, Matsushima, Ainu villages in Hokkaido (Yezo), Hikone, Kamakura, and Miyajima. Others are about flower festivals, women, houses, children, and swordsmiths. Ponting was a correspondent with the Japanese army during the Russo-Japanese War, and some passages concern soldiers and officers of that time. It makes general statements about the character of the Japanese and speaks of the Ainu in disparaging terms. The book has 107 pictures, from his own photographs.",
+ "notes_on_text": [
+  "The book’s spellings of Japanese names and words are kept, with accents and long marks as printed. The same name is sometimes spelled in more than one way (Shoji and Shōji, Osaka and Ōsaka, Yoshida and Yōshida). Yezo is Hokkaido.",
+  "The colour plates have their captions printed on a thin guard sheet in front of the picture. Here each caption stands under its picture.",
+  "The small copyright lines printed under fifteen of the photographs (Underwood and Underwood, and the H. C. White Co.) are left out. The preface says that these firms owned the copyright of several of the author’s photographs.",
+  "Three plates bound just before the first page of Chapters IX, XI, and XIX, whose subjects they show, stand here inside those chapters.",
+  "The plates of sword-guards in Chapter XIX have two pictures each, with a number printed above the picture. Here the number begins the caption.",
+  "Some captions differ slightly in wording or accents from the printed list of illustrations. Both are kept as printed.",
+  "The contents entries give the chapter titles as printed."
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, and the list of illustrations are in the JSON only.",
+ "keep_hyphens": [
+  "p0121",
+  "p0236",
+  "p0317",
+  "p0435",
+  "p0501",
+  "p0539"
+ ],
+ "leaf_order": [
+  [
+   "p0239",
+   "p0237",
+   "p0238"
+  ],
+  [
+   "p0361",
+   "p0359",
+   "p0360"
+  ],
+  [
+   "p0603",
+   "p0601",
+   "p0602"
+  ]
+ ]
+}
