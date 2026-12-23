@@ -1,0 +1,40 @@
+# tess_compare: 329 pages; 24 word items; 6 pitch items; 0 empty items; 5 passage items
+## Passages
+p0017: lost?    tesseract reads words the file lacks: “jul oe cc ec ec oe oe ce …” (39 words)
+p0017b: lost?    tesseract reads words the file lacks: “aug ce ce ec ce ec ce ae …” (13 words)
+p0025: twice?   the file has words tesseract does not read: “lamp posts mail boxes telephone poles …” (6 words)
+p0207: lost?    tesseract reads words the file lacks: “eh ae ee ae pr bee oe lee …” (8 words)
+p0239: lost?    tesseract reads words the file lacks: “ee ee er charleroi and mons …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0008: pitch 29 against the book's 48 (0.60): small type typed as body text?
+p0013: pitch 35 against the book's 48 (0.73): small type typed as body text?
+p0017: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0017a: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0017b: pitch 36 against the book's 48 (0.75): small type typed as body text?
+p0385: 7 lines set closer from y 789 (gap under 0.96 of the book's 48): small type typed as body text?
+## Words
+p0016: print?   file “John”, tesseract “Joun”
+p0019: print?   file “AFTER”, tesseract “FTER”
+p0036: print?   file “Delft”, tesseract “Delit”
+p0047: print?   file “every”, tesseract “eyery”
+p0075: print?   file “John”, tesseract “Jolin”
+p0095: misread? file “palaee”, tesseract “palace”
+p0111: print?   file “colored”, tesseract “coloréd”
+p0130: print?   file “several”, tesseract “sevéral”
+p0135: print?   file “form”, tesseract “fornt”
+p0146: print?   file “Delft”, tesseract “Delit,”
+p0181: print?   file “BETWEEN”, tesseract “ETWEEN”
+p0196: print?   file “the”, tesseract “tlie”
+p0210: print?   file “très”, tesseract “trés”
+p0217: print?   file “FROM”, tesseract “ROM”
+p0226: print?   file “unnecessary”, tesseract “umnecessary”
+p0232: print?   file “AFTER”, tesseract “FTER”
+p0269: print?   file “RETURNING”, tesseract “ETURNING”
+p0287: print?   file “VIII”, tesseract “VIIL.,”
+p0296: print?   file “fête”, tesseract “féte”
+p0318: print?   file “façade”, tesseract “fagade”
+p0320: print?   file “see”, tesseract “sce”
+p0325: print?   file “phœnix”, tesseract “pheenix.”
+p0328: print?   file “mediæval”, tesseract “medizval”
+p0349: print?   file “with”, tesseract “witl”
