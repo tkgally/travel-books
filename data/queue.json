@@ -3342,11 +3342,13 @@
    "place": "New York",
    "publisher": "A. S. Barnes and Company",
    "images": 586,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-11-29",
    "eligibility": "JATSI 186. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Cornell scan (Kirtas, 300 ppi, jp2, 586 images) of the third edition (1905), the edition JATSI lists; the 1898 second edition also at IA (americancruiseri00ford, americancruiseri02ford, 400 ppi). Rule 2 met: not in pg_catalog.csv; none at The Online Books Page; Wikisource only a list mention; a p. 241 sentence found nothing. Rule 3 NOT met (lower priority): facsimile of the 1898 edition, Kyungin Munhwasa, Seoul, 2000 (CiNii BA5235249X). Rule 4 partly met: a naval officer's cruise of 1890–93 in the first person, much guidebook-like and compiled matter.",
    "note": "About 200 illustrations, most halftones in the text with text running round them, plus appendix plates: heavy crop and layout work; about 535 pp. with index. The USS Alert's cruise: Unalaska, Kamchatka, Yokohama, Tokyo, Kobe, Osaka, Nagasaki (nearly a third on Japan), Korea, China, Formosa and Manila. Take late.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 313,
@@ -5858,10 +5860,11 @@
    "place": "Toronto",
    "publisher": "James Campbell and Son",
    "images": 296,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole; only his novel Geoffrey Hampstead), The Online Books Page, Wikisource search, web searches of the title and of a sentence of the preface: no reading text; the Distant Reader site has a plain-text file of the HathiTrust copy, raw machine text. Rule 3: a web search shows only a reprint by Outlook Verlag (2023), a reprinter of scans, taken as print on demand. Rule 4: first-hand: a young Toronto law student’s journey by way of Venice to Egypt, through Palestine on horseback and in tents in a snowy winter, and on to the Levant and Greece, rewritten from his letters home. Not checked: Open Library (no answer), Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto (Robarts) scan, 400 ppi, jp2 archive. Pages 1–267, about 98,000 words; folios run without a gap by a check of the OCR leaf by leaf (one constant offset). No plates found. Decorated initials at chapter openings; publisher’s advertisements at the end; some pencil marks by a reader. Second copy lettersfromeastl0003jarv. The humour about Muslims, Jews, and local people is of its time. Full scan check still to do."
+   "note": "University of Toronto (Robarts) scan, 400 ppi, jp2 archive. Pages 1–267, about 98,000 words; folios run without a gap by a check of the OCR leaf by leaf (one constant offset). No plates found. Decorated initials at chapter openings; publisher’s advertisements at the end; some pencil marks by a reader. Second copy lettersfromeastl0003jarv. The humour about Muslims, Jews, and local people is of its time. Full scan check still to do.",
+   "started": "2026-12-23"
   },
   {
    "order": 401,
