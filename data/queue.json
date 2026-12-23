@@ -5473,10 +5473,11 @@
    "place": "London",
    "publisher": "Macmillan and Co., Limited",
    "images": 654,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "JATSI 227. Vetted 2026-12-22 (Opus subagent). Rules 1, 2, and 4 met; rule 3 not strictly: a facsimile limited to 1,500 copies (Isao Masamune, Japan, 1985, reproducing the 1911 reprint, with a Japanese introduction; from a bookseller’s description), so lower priority. Otherwise only print on demand found (Kessinger; Alpha Editions 2019) and a revised edition of 1922 (Dent). Rule 1: UC scan, 500 ppi, colour, clear on the 12 leaves looked at; pp. 1–395, no missing page seen in the running heads of the OCR text (not every leaf looked at). Rule 2: pg_catalog.csv (whole) no Ponting; The Online Books Page: HathiTrust page images only; a web search for phrases of p. 395: no text. Not checked: Wikisource (its API refused, rate limit), WorldCat, Ganesha’s series lists. Rule 4: three years of travel in Japan by a photographer, in the first person, arranged by place, with some chapters of description (women, the house, swordsmiths).",
-   "note": "Title page: 8 illustrations in colour and 96 in monochrome, on plates with blank backs: heavy crop work; count the plates against the printed list at the scan check. Some colour plates have a printed guard sheet with a caption and lines of text. The images are 554 MB; the item has scandata.zip but no _scandata.xml. Other scans: cu31924023222312 (JATSI’s link, Cornell, 642 images), inlotuslandjapan00pont_0. About 125,000 words, 20 chapters; no index. Ascents of Fuji, Aso, and Asama, the Katsura rapids, the Fuji lakes, Matsushima, Yezo, Miyajima. Romanized words in italics; acutes as printed (Hikoné, Isé)."
+   "note": "Title page: 8 illustrations in colour and 96 in monochrome, on plates with blank backs: heavy crop work; count the plates against the printed list at the scan check. Some colour plates have a printed guard sheet with a caption and lines of text. The images are 554 MB; the item has scandata.zip but no _scandata.xml. Other scans: cu31924023222312 (JATSI’s link, Cornell, 642 images), inlotuslandjapan00pont_0. About 125,000 words, 20 chapters; no index. Ascents of Fuji, Aso, and Asama, the Katsura rapids, the Fuji lakes, Matsushima, Yezo, Miyajima. Romanized words in italics; acutes as printed (Hikoné, Isé).",
+   "started": "2026-12-23"
   },
   {
    "order": 380,
@@ -5688,10 +5689,11 @@
    "place": "London",
    "publisher": "J. M. Dent & Sons",
    "images": 306,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: none. Rule 3: only the edition of 1910 and print on demand. Rule 4: first-hand: a summer journey by canoe from Belfast to the Shannon. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Boston College scan, 500 ppi; folios to p. 264 without a gap; nine photographs and a map; about 66,000 words, 27 chapters, plain layout. Full scan check still to do."
+   "note": "Boston College scan, 500 ppi; folios to p. 264 without a gap; nine photographs and a map; about 66,000 words, 27 chapters, plain layout. Full scan check still to do.",
+   "started": "2026-12-23"
   },
   {
    "order": 392,
