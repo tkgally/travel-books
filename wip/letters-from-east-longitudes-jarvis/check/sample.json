@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "letters-from-east-longitudes-jarvis",
+ "bookdir": "wip/letters-from-east-longitudes-jarvis",
+ "version": 1,
+ "seed": "letters-from-east-longitudes-jarvis v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 96428,
+ "strata": {
+  "book": {
+   "words": 96428,
+   "pages": 270,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0021",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0024",
+   "words": 375,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0047",
+   "words": 343,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0049",
+   "words": 392,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0064",
+   "words": 393,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0071",
+   "words": 388,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0072",
+   "words": 404,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0076",
+   "words": 374,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0090",
+   "words": 145,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0097",
+   "words": 401,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0114",
+   "words": 385,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0127",
+   "words": 391,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0138",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0139",
+   "words": 388,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0152",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0194",
+   "words": 377,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0231",
+   "words": 384,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0233",
+   "words": 378,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0249",
+   "words": 386,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0266",
+   "words": 354,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-east-longitudes-jarvis",
+   "leaf": "p0279",
+   "words": 378,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
