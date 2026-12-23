@@ -9,8 +9,9 @@ Eligibility: re-checked 2026-12-23 (queue row).
 ## Status
 
 Taken 2026-12-23 (session started 10:06 UTC). Stage reached: scan fetched and checked (**PASS**), page map, Drive
-cache (37 parts), all crops. Next step: draft (`notes/workflow.md` §2), leaves
-4-5, 7-8, 10-12, 14, 16-18, 20-382, 384-390. Still empty in book.json: summary, subjects, omitted_from_reading, notes_on_text.
+cache (37 parts), all crops. Draft and Tesseract comparison done; structure pass, metadata, and
+preflight done 2026-12-23. Preflight's only item left to fix is `audit` (the re-transcription check, not yet run).
+Next step: rendered look, `quality_audit.py sample/read/compare/decide/todo/report`, then publish.
 
 ## Page map
 
@@ -161,6 +162,17 @@ printed under the picture (12, as the Author’s Note says).
 - Period 1906–07 (assumed): the book prints no year, but “Monday, January 7” (p. 115) and an eclipse of the sun in
   mid-January (p. 152) fit 1907. Author’s dates 1868–1955 from Wikipedia and LibraryThing.
 - Spacing breaks to keep: p0368 (blank line in the text).
+
+- Structure pass (2026-12-23): photographers’ names are in the captions as printed, on a line of their own above the title
+  (15 plates; p0218 prints the name level with the title). Captions printed in capitals take the text’s forms (Nyaung-u,
+  Kutho-daw). All 95 captions compared with the scan.
+- Contents: follow the printed contents (15 chapters with titles, Epilogue), plus the Author’s Note and the map.
+- `[[corr]]`: five stops and commas only (p0142, p0171, p0317, p0329, p0371). “genlemen” (twice), “verry mooch”, “Men-sahib”, and
+  “burberous” are printed so and left (speech of others, or doubtful). “’Tis” is printed “Tis” (p0034), left.
+- Compounds split at line ends follow the form printed in mid-line: port-hole, water-courses, woe-begone, bath-room (p0186).
+  Those left in `closed-compounds` are printed closed in mid-line.
+- Every item of tess.txt read on crops: the file was right each time (passage items: library stamp p0137, plate noise p0194, running head of
+  ch. XII, map lettering p0389; pitch items: six of the pages looked at whole show body type only).
 
 ## Runs
 
