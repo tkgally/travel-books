@@ -5506,10 +5506,11 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 519,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; Wikisource: only citations of it; a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the editions of 1889–1900 and print on demand only (the Ashford Press facsimile of 1985 is of his other book, Our Wherry in Wendish Lands). Rule 4: first-hand: two summers’ cruises (the first in 1887) by the author’s family in their own sailing barge through the lakes and canals of Friesland and round the Netherlands. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Google scan (Harvard) of the third edition, revised and enlarged (1890; first edition 1889), the only copy found on IA; bilevel but clean and sharp on three text pages looked at. Folios 7–457 run on in the scandata apart from the plates and pp. 446–448, which are unnumbered there: check them. About 50 pictures from pen-and-ink sketches, most on text pages and about nine on plates; folded maps may be cut (a map at leaf 195). Small pages, about 90,000 words; many Dutch and Frisian names and words. Full scan check still to do."
+   "note": "Google scan (Harvard) of the third edition, revised and enlarged (1890; first edition 1889), the only copy found on IA; bilevel but clean and sharp on three text pages looked at. Folios 7–457 run on in the scandata apart from the plates and pp. 446–448, which are unnumbered there: check them. About 50 pictures from pen-and-ink sketches, most on text pages and about nine on plates; folded maps may be cut (a map at leaf 195). Small pages, about 90,000 words; many Dutch and Frisian names and words. Full scan check still to do.",
+   "started": "2026-12-23"
   },
   {
    "order": 382,
@@ -5650,11 +5651,60 @@
    "place": "London",
    "publisher": "Longmans, Green, and Co.",
    "images": 482,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page (page images only): none; a quoted-sentence web search: nothing. Rule 3: a web search (which quoted Open Library) shows only the edition of 1887 and print on demand (Kessinger 2007). Rule 4: first-hand: a journey by way of Constantinople and six weeks among the monasteries of Mount Athos in 1883. Not checked: Wikisource (search refused, rate limit), WorldCat, Distributed Proofreaders.",
    "note": "Princeton Theological Seminary scan, 360 ppi; one text page looked at: clean, though the type is a little faint. Another copy: athosormountaino00rileiala. Pages 2–415 run on in the scandata apart from the plates; publishers’ catalogue after. About 125,000 words; 8 full-page plates listed (count them), about 20 woodcuts in the text, and a map at the end. The narrative is broken by lists of churches, relics, and measurements; footnotes; some short Greek (accented) and two or three pages of music in the second appendix. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
+  },
+  {
+   "order": 390,
+   "from": "jatsi",
+   "jatsi": 88,
+   "ia": "realjapanstudies00norm",
+   "slug": "real-japan-norman",
+   "title": "The Real Japan: Studies of Contemporary Japanese Manners, Morals, Administration, and Politics",
+   "author": "Henry Norman",
+   "year": 1892,
+   "place": "New York",
+   "publisher": "Charles Scribner’s Sons",
+   "images": 386,
+   "status": "queued",
+   "checked": "2026-12-23",
+   "eligibility": "JATSI 88. Vetted 2026-12-23 (Opus subagent). Lower priority: rule 3 NOT met, rule 4 partly met. Rule 1 met as far as checked: Princeton Theological Seminary scan, 500 ppi, of the 1892 Scribner edition JATSI lists. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: no reading text. Rule 3: reprinted by Scholarly Resources, 1973; otherwise print on demand. Rule 4: a journalist’s essays from months of inquiry in Tokyo, partly in the first person, with much description, statistics, and politics. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Folios run without a gap to p. 364. About 59,000 words, 13 chapters; about 50 illustrations; small tables; footnotes; romanized Japanese. Chapter XI is on the licensed quarter. Full scan check still to do."
+  },
+  {
+   "order": 391,
+   "ia": "englishmaninirel00scot",
+   "slug": "englishman-in-ireland-scott-james",
+   "title": "An Englishman in Ireland: Impressions of a Journey in a Canoe by River, Lough and Canal",
+   "author": "R. A. Scott-James [Rolfe Arnold Scott-James]",
+   "year": 1910,
+   "place": "London",
+   "publisher": "J. M. Dent & Sons",
+   "images": 306,
+   "status": "queued",
+   "checked": "2026-12-23",
+   "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: none. Rule 3: only the edition of 1910 and print on demand. Rule 4: first-hand: a summer journey by canoe from Belfast to the Shannon. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Boston College scan, 500 ppi; folios to p. 264 without a gap; nine photographs and a map; about 66,000 words, 27 chapters, plain layout. Full scan check still to do."
+  },
+  {
+   "order": 392,
+   "ia": "hungaryin1851wit00brac",
+   "slug": "hungary-in-1851-brace",
+   "title": "Hungary in 1851; with an Experience of the Austrian Police",
+   "author": "Charles Loring Brace",
+   "year": 1852,
+   "place": "New York",
+   "publisher": "Charles Scribner",
+   "images": 468,
+   "status": "queued",
+   "checked": "2026-12-23",
+   "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a web search: none. Rule 3: only the editions of 1852–1853 and print on demand. Rule 4: first-hand: an American’s journey through Hungary, his arrest, a month in prison, and expulsion; about a third of the chapters are political or historical. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi (second copy hungaryin1851wit01brac); folios to p. 419; six illustrations, a folding map (whole in this copy). About 123,000 words, 43 chapters; statistical tables in an appendix. Full scan check still to do."
   }
  ],
  "rejected": [

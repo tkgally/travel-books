@@ -1,0 +1,159 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: summary has 3 words (30–220 expected)
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0001-1 (Front cover of the book, with the title lettered above a Norfolk wherry under full sail towing a small boat, and two other sailing vessels in the distance)
+            - note reference '1' (occurrence 1) has no note in division d028 (p0398…)
+            - note '1' on p0398 has no reference in division d029
+[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: insert …rSecondYear'sCruise.[]→[1]…
+            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (16)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0042: …w of small one-|storied houses;… (hyphen removed; check)
+            - hyphen join at p0045: …l standing lug-|sail. It is alm… (hyphen removed; check)
+            - hyphen join at p0057: …ere, the Neder-|lansch red, whi… (hyphen removed; check)
+            - hyphen join at p0080: …fjes,’ or feet-|warming footsto… (hyphen removed; check)
+            - hyphen join at p0129: …y very English-|looking; higher… (hyphen removed; check) — the book prints “english-looking” elsewhere: keep_hyphens?
+            - hyphen join at p0143: …its name, “Bok-|kum,” lettered … (hyphen removed; check)
+            - hyphen join at p0178: …d lent enchant-|ment. We found … (hyphen removed; check)
+            - hyphen join at p0234: …e or two white-|capped women cl… (hyphen removed; check) — the book prints “white-capped” elsewhere: keep_hyphens?
+            - hyphen join at p0247: … lowered, fore-|stays over derr… (hyphen removed; check) — the book hyphenates other “fore-” words: keep_hyphens?
+            - hyphen join at p0270: …here are forty-|two of them; we… (hyphen removed; check) — the book hyphenates other “forty-” words: keep_hyphens?
+            - hyphen join at p0288: …ts on our quad-|rennial fallows… (hyphen removed; check)
+            - hyphen join at p0316: …Lucas van Leij-|den, who died t… (hyphen removed; check)
+            - hyphen join at p0412: …doors cupboard-|bed and all, wa… (hyphen removed; check) — the book hyphenates other “cupboard-” words: keep_hyphens?
+            - hyphen join at p0442: … comes to (Enu-|matil) is entir… (hyphen removed; check)
+            - hyphen join at p0472: …rom her coffee-|making, and sho… (hyphen removed; check) — the book prints “coffee-making” elsewhere: keep_hyphens?
+            - (and 18 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (5)] folios: printed page numbers that break the sequence
+            - p0404: page 354 after page 363 (p0403)
+            - p0405: page 365 after page 354 (p0404)
+            - p0495: page 417 after page 446 (p0492)
+            - p0496: page 448 after page 417 (p0495)
+            - p0510: page 2 after page 457 (p0507)
+[ FAIL (4)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0002: no page file
+            - p0003: no page file
+            - p0004: no page file
+            - p0007: no page file
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0371: closing ” with no opening “: 'He died at the age of 21.”'
+            - p0371: closing ” with no opening “: 'She died 1586, and entombed at West Minster.”'
+            - p0371: closing ” with no opening “: 'Hiberniæ Fidei Defensores, 1618.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0015: '1887 in Norfolk—Our wherry Gipsy inside and out—Registered as a ship f'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0065: opening in plain type (no small or full capitals) ('No quay loafers, no miscellaneous odours'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0011, p0015, p0016, p0017, p0018, p0019…); à (p0018, p0204, p0225, p0303, p0470)
+            - by: by (p0006, p0011, p0018, p0019, p0020, p0021…); bÿ (p0037)
+            - mynheer: mynheer (p0111, p0173, p0194, p0209, p0279, p0353); mÿnheer (p0089, p0104, p0108, p0189, p0293, p0294…)
+            - wyde: wyde (p0070, p0134, p0136); wÿde (p0070, p0125)
+            - wynhuis: wynhuis (p0023, p0491); wÿnhuis (p0248)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (20)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0034: “pervious” — “previous” is common (1614; a letter dropped or transposed?)
+            - p0039: “snng” — “sung” is common (396)
+            - p0052: “bot” — “hot” is common (4766)
+            - p0092: “wormen” — “workmen” is common (523; a letter dropped or transposed?)
+            - p0111: “weels” — “wheels” is common (953; a letter dropped or transposed?)
+            - p0112: “inven” — “invent” is common (72; a letter dropped or transposed?)
+            - p0126: “handel” — “handle” is common (416; a letter dropped or transposed?)
+            - p0144: “molen” — “molten” is common (84; a letter dropped or transposed?)
+            - p0160: “signa” — “signal” is common (755; a letter dropped or transposed?)
+            - p0190: “teste” — “tested” is common (120; a letter dropped or transposed?)
+            - p0190: “stede” — “steed” is common (223; a letter dropped or transposed?)
+            - p0222: “pilaster” — “pilasters” is common (40; a letter dropped or transposed?)
+            - p0271: “nomina” — “nominal” is common (204; a letter dropped or transposed?)
+            - p0271: “strenuus” — “strenuous” is common (98; a letter dropped or transposed?)
+            - p0294: “moord” — “moored” is common (320; a letter dropped or transposed?)
+            - p0371: “princesse” — “princesses” is common (41; a letter dropped or transposed?)
+            - p0374: “velis” — “veils” is common (135; a letter dropped or transposed?)
+            - p0446: “markt” — “market” is common (2233; a letter dropped or transposed?)
+            - p0457: “buts” — “huts” is common (1694)
+            - p0487: “marche” — “marched” is common (729; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (4)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0070: “ja ja” in …deep enough for us, and “ja ja overal;” bu…
+            - p0111: “Ja ja” in …door. “Might we enter?” “Ja ja, mynheer,”…
+            - p0440: “and and” in …ng of course, collected, and and as we sail…
+            - p0459: “Ananizapta Ananizapta” in …mors capta Cum dicitur Ananizapta Ananizapta fe…
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0001: 'Front cover of the book, with the title lettered above a Norfolk wherr'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (44)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0017: “provinceful” (the book also has it hyphenated, 2×)
+            - p0018: “leeboards” (the book also has it hyphenated, 11×)
+            - p0049: “waterways” (the book also has it hyphenated, 10×)
+            - p0057: “brasswork” (the book also has it hyphenated, 2×)
+            - p0063: “freshwater” (the book also has it hyphenated, 3×)
+            - p0087: “masthead” (the book also has it hyphenated, 5×)
+            - p0094: “overfished” (the book also has it hyphenated, 1×)
+            - p0106: “breastband” (the book also has it hyphenated, 1×)
+            - p0122: “tramcar” (the book also has it hyphenated, 1×)
+            - p0135: “haymakers” (the book also has it hyphenated, 1×)
+            - p0140: “sunburnt” (the book also has it hyphenated, 1×)
+            - p0174: “sightseers” (the book also has it hyphenated, 1×)
+            - p0212: “midstream” (the book also has it hyphenated, 1×)
+            - p0217: “doorway” (the book also has it hyphenated, 1×)
+            - p0280: “farmhouse” (the book also has it hyphenated, 5×)
+            - p0284: “prehistoric” (the book also has it hyphenated, 1×)
+            - p0285: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0293: “boekhandel” (the book also has it hyphenated, 1×)
+            - p0347: “headdress” (the book also has it hyphenated, 5×)
+            - p0357: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0358: “farmhouse” (the book also has it hyphenated, 5×)
+            - p0362: “freshwater” (the book also has it hyphenated, 3×)
+            - p0365: “gunboat” (the book also has it hyphenated, 1×)
+            - p0391: “caretaker” (the book also has it hyphenated, 1×)
+            - p0407: “headdress” (the book also has it hyphenated, 5×)
+            - p0422: “waterlane” (the book also has it hyphenated, 2×)
+            - p0427: “masthead” (the book also has it hyphenated, 5×)
+            - p0428: “halfway” (the book also has it hyphenated, 2×)
+            - p0437: “doorsteps” (the book also has it hyphenated, 1×)
+            - p0438: “towline” (the book also has it hyphenated, 1×)
+            - p0438: “towpath” (the book also has it hyphenated, 4×)
+            - p0441: “waterways” (the book also has it hyphenated, 10×)
+            - p0442: “masthead” (the book also has it hyphenated, 5×)
+            - p0444: “boathooks” (the book also has it hyphenated, 1×)
+            - p0448: “farmhouses” (the book also has it hyphenated, 8×)
+            - p0456: “wildfowl” (the book also has it hyphenated, 3×)
+            - p0462: “waterways” (the book also has it hyphenated, 10×)
+            - p0462: “towpath” (the book also has it hyphenated, 4×)
+            - p0490: “watergate” (the book also has it hyphenated, 2×)
+            - p0509: “waterways” (the book also has it hyphenated, 10×)
+            … 4 more (-v)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0167: “time The” in …e lee of it by breakfast-time The mere is irregu…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: friesland-meres-doughty v1 — 11 to fix, 0 waived; to look at: hyphen-joins 16, folios 5, quote-balance 3, contents 1, openings 1, accents 5, rare-forms 20, doubled-words 4, image-titles 1, closed-compounds 44, missing-stop 1 — tools@6ed9e8e6a 2026-12-23
