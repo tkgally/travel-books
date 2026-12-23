@@ -1,9 +1,6 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 3 words (30–220 expected)
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0403
-            - book.json divisions entry matches no division start: at p0025 n 2
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -17,8 +14,7 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0051: …eemer with all-|embracing Arms … (hyphen removed; check)
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0073: … a curious pic-|turesqueness to… (hyphen removed; check)
             - hyphen join in a note at p0126: …’un champ d’ex-|ploitation, son… (hyphen removed; check)
             - hyphen join at p0412: …elicate needle-|work; in the ce… (hyphen removed; check)
@@ -26,12 +22,11 @@
 [       ok] joins: page joins: missing [[cont]]
 [ look (1)] folios: printed page numbers that break the sequence
             - p0454: page 2 after page 409 (p0447)
-[ FAIL (1)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0007: no page file
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
-[look (52)] contents: entries of the printed contents with no matching heading
+[look (53)] contents: entries of the printed contents with no matching heading
             - p0015: 'Introduction 1'
             - p0015: 'Departure from London—A stiff Window—Bucharest—A Funeral—Rustchuk—Varn'
             - p0015: 'Constantinople—St. Sophia—Dedication and Desecration of St. Sophia—Tri'
@@ -72,16 +67,20 @@
             - p0023: 'St. Gregory'
             - p0023: 'Russico'
             - p0023: '241–258, 300–307, 317–325'
-            … 12 more (-v)
+            … 13 more (-v)
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0152: after the notes: '<verse>'
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
             - p0417: after the caption: '[[center]] <i>Esocclesia.</i>'
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ look (5)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0126: verse continued from p0125: stanzas before [5] | here [7] (a stanza ending at the page foot needs no [[cont]])
+            - p0164: verse continued from p0163: stanzas before [2] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p0253: verse continued from p0252: stanzas before [] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0333: verse continued from p0332: stanzas before [5] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0379: verse continued from p0378: stanzas before [1] | here [3] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [look (21)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0011, p0013, p0015, p0016, p0017, p0018…); à (p0052, p0126, p0370, p0419, p0458)
@@ -109,49 +108,44 @@
             - p0471: “Th” in …chology of Attention. By Th. Ribot. Crown 8vo. 3s.…
 [look (18)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0030: “dicts” — “edicts” is common (54; a letter dropped or transposed?)
-            - p0030: “monasteres” — “monasteries” is common (324; a letter dropped or transposed?)
+            - p0030: “monasteres” — “monasteries” is common (329; a letter dropped or transposed?)
             - p0052: “miseres” — “miseries” is common (94; a letter dropped or transposed?)
             - p0102: “têtes” — “fêtes” is common (43)
             - p0152: “beate” — “beaten” is common (741; a letter dropped or transposed?)
-            - p0152: “assum” — “assume” is common (315; a letter dropped or transposed?)
-            - p0153: “fulle” — “fuller” is common (77; a letter dropped or transposed?)
+            - p0152: “assum” — “assume” is common (318; a letter dropped or transposed?)
+            - p0153: “fulle” — “fuller” is common (78; a letter dropped or transposed?)
             - p0183: “boluses” — “blouses” is common (52; a letter dropped or transposed?)
             - p0205: “tare” — “fare” is common (758)
-            - p0232: “highe” — “higher” is common (2839; a letter dropped or transposed?)
-            - p0232: “betwene” — “between” is common (13169; a letter dropped or transposed?)
-            - p0232: “cleer” — “clever” is common (693; a letter dropped or transposed?)
-            - p0262: “retir” — “retire” is common (430; a letter dropped or transposed?)
+            - p0232: “highe” — “higher” is common (2860; a letter dropped or transposed?)
+            - p0232: “betwene” — “between” is common (13229; a letter dropped or transposed?)
+            - p0232: “cleer” — “clever” is common (695; a letter dropped or transposed?)
+            - p0262: “retir” — “retire” is common (432; a letter dropped or transposed?)
             - p0268: “couvent” — “convent” is common (637)
-            - p0285: “receiv” — “receive” is common (2131; a letter dropped or transposed?)
+            - p0285: “receiv” — “receive” is common (2143; a letter dropped or transposed?)
             - p0357: “chers” — “cheers” is common (178; a letter dropped or transposed?)
             - p0377: “deceiv” — “deceive” is common (89; a letter dropped or transposed?)
             - p0440: “towring” — “towering” is common (557; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …d discusses doctrine at length, as well as the rivalry of Greeks and Russians on Athos. T…
+            - book.json notes_on_text: …oucouzelissa and Coucouzélissa, Gorgoÿpecoos and Gorgoÿpecoös). Many …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
-[ look (1)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0453: 2 line(s) above '# Catalogue of Books' end the reading division before: '[[right]] 39 <sc>Paternoster Row, London</sc>, E.C'
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0400: “it it” in …y had come to the end of it it wanted only…
             - p0460: “Francis Francis” in …List of Salmon Flies. By Francis Francis. Post…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0100: “flintlock” (the book also has it hyphenated, 1×)
+[ look (1)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0414: “cornfields” (the book also has it hyphenated, 1×)
-[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0264: 'and outside the convent:'
-            - p0264: 'making twelve churches in all. Six kellia belong to it, like'
-            - p0363: 'that red orb had begun to disappear behind the promontory of'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0207: “world He” in …atural government of the world He has created.…
             - p0213: “may He” in …e of our separation, and may He again unite His…
-            - p0227: “cave This” in …ng the face of it to the cave This is several h…
-            - p0263: “difficulty There” in …ded his way with extreme difficulty There appeared to be at…
             - p0341: “propitiating His” in …h God and how capable of propitiating His favour. But whil…
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: athos-mountain-of-the-monks-riley v1 — 5 to fix, 0 waived; to look at: hyphen-joins 5, folios 1, contents 52, note-tail 1, caption-tail 1, accents 21, misprints 1, rare-forms 18, omitted-edges 1, doubled-words 2, closed-compounds 2, after-block 3, missing-stop 5 — tools@e932ab5d8 2026-12-23
+preflight FAIL: athos-mountain-of-the-monks-riley v1 — 1 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, contents 53, caption-tail 1, verse-joins 5, accents 21, misprints 1, rare-forms 18, serial-commas 2, doubled-words 2, closed-compounds 1, missing-stop 3 — tools@9ac7b34f1 2026-12-23
