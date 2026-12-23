@@ -1,0 +1,168 @@
+{
+ "id": "real-japan-norman",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Real Japan",
+ "subtitle": "Studies of Contemporary Japanese Manners, Morals, Administration, and Politics",
+ "short_title": "The Real Japan",
+ "authors": [
+  {
+   "name": "Henry Norman",
+   "sort": "Norman, Henry",
+   "born": 1858,
+   "died": 1939
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1892,
+ "edition_statement": "The New York printing of 1892",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1888",
+ "summary": "Henry Norman (1858–1939), an English journalist, spent some months of inquiry in Tokyo, with visits to Siberia, Korea, and Peking. These thirteen essays, several first printed in newspapers, describe the Japanese house, the press, the courts and prisons, the schools, Japan’s position in East Asia, arts and crafts, women, entertainments, the licensed quarter of the Yoshiwara, a journey to a volcano after an eruption, and the question of foreigners’ rights under the treaties. Parts are firsthand observation, others rest on official figures. The photographs are mostly the author’s own.",
+ "source": {
+  "ia_identifier": "realjapanstudies00norm",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   13,
+   14,
+   385
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0017",
+   "kind": "dedication",
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0045",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0069",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0097",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0117",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0145",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0147",
+   "kind": "chapter",
+   "toc_title": "VI. Arts and Crafts in Japan: I. Among the Tōkyō Artificers"
+  },
+  {
+   "at": "p0163",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0165",
+   "kind": "chapter",
+   "toc_title": "VII. Arts and Crafts in Japan: II. Past and Present"
+  },
+  {
+   "at": "p0185",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0211",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0247",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0285",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0317",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  },
+  {
+   "at": "p0345",
+   "kind": "front",
+   "title": "Chapter Half-Title"
+  }
+ ],
+ "frontispiece": "p0012-1",
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, and the half-title before each chapter are in the JSON only.",
+ "notes_on_text": [
+  "Japanese words are spelled as printed, with macrons on long vowels where the book has them; the same word is not always spelled alike (“Kyoto” and “Kyōtō”, “Shogun” and “Shōgun”)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0042",
+  "p0142",
+  "p0296"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 4008,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "real-japan-norman v1"
+ }
+}

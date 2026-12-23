@@ -1,0 +1,114 @@
+{
+ "id": "three-weeks-in-holland-and-belgium-higinbotham",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Three Weeks in Holland and Belgium",
+ "short_title": "Three Weeks in Holland and Belgium",
+ "authors": [
+  {
+   "name": "John U. Higinbotham",
+   "sort": "Higinbotham, John U.",
+   "born": 1867
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "The Reilly & Britton Co.",
+ "year": 1908,
+ "edition_statement": "Third printing, August 1910, of the edition of 1908",
+ "regions": [
+  "Netherlands",
+  "Belgium"
+ ],
+ "period": "1908",
+ "summary": "John U. Higinbotham, an American, spent three weeks of 1908 traveling, mostly by train, through Holland and Belgium with a short visit to Lille and the French border. In thirty-two short chapters he describes the towns, among them Rotterdam, The Hague, Amsterdam, Friesland, Utrecht, Liège, Brussels, Bruges, Ghent, Antwerp, and Middelburg, with their museums, churches, hotels, markets, and local customs. The tone is humorous, and he speaks up for the ordinary tourist. An itinerary with dates and times comes before the text, and the book has fifty photographs.",
+ "source": {
+  "ia_identifier": "threeweeksinholl00higiiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [],
+  "extra_leaves": {
+   "p0017a": {
+    "ia_identifier": "cu31924028396400",
+    "n": 15,
+    "what": "a page of the itinerary that the scan skipped"
+   },
+   "p0017b": {
+    "ia_identifier": "cu31924028396400",
+    "n": 16,
+    "what": "a page of the itinerary that the scan skipped"
+   }
+  }
+ },
+ "divisions": [
+  {
+   "at": "p0001",
+   "kind": "front",
+   "title": "Cover"
+  },
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0016",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0385",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "omitted_from_reading": "The cover, half-title, printed contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The copy transcribed is the third printing (August 1910). Two pages of the itinerary, skipped in its scan, are taken from a scan of another copy of the same printing."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0143",
+  "p0245"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 4006,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "three-weeks-in-holland-and-belgium-higinbotham v1"
+ },
+ "ornaments": [
+  "p0011-1"
+ ]
+}

@@ -444,6 +444,8 @@
 | Seven Eventful Years in Paraguay (Masterman) v1 | 2026-12-22 | 372 drafted (394 images; pp. 78–79 from leaves IA hides) | Opus draft → Sonnet corrections (10 spots) → Opus judge; corrigenda applied; scan check, spot-read, rendered look by Opus subagents | 10 | 3 / 3 / 4 | 0 | 43.0 | 0 | PASS, 4 waived | re-transcription 0 / 21 / 7,307 | |
 | On Foot in Spain (Campion) v1 | 2026-12-22 | 420 drafted (436 images) | Opus draft → Sonnet corrections (7 spots) → Opus judge; scan check, spot-read, rendered look by Opus subagents | 7 | 3 / 3 / 1 | 0 | 46.1 | 0 | PASS, 3 waived | re-transcription 0 / 21 / 5,703 | |
 | Our Neighbourhood (Purcell) v3 | 2026-12-23 | – | one erratum (inked quotation marks on the title page) | – | – | – | – | 0 | PASS, 40 waived | text unchanged except the fix | |
+| The Real Japan (Norman) v1 | 2026-12-24 | 386 (365 drafted) | Opus draft, tesseract comparison; scan check, 56 pictures, structure and spot-read, rendered look by subagents | — | — | — | 25.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,008 | — |
+| Three Weeks in Holland and Belgium (Higinbotham) v1 | 2026-12-24 | 400 (381 drafted) | Opus draft, tesseract comparison; scan check, 52 pictures, structure and spot-read, rendered look by subagents | — | — | — | 24.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,006 | — |
 
 ## Calibrations
 
