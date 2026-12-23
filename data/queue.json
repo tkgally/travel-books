@@ -5561,10 +5561,11 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 476,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "JATSI 23. Vetted 2026-12-22 (Sonnet subagent). Rules 1 and 4 met; rules 2 and 3 NOT met, so lower priority. Rule 1: Princeton Theological Seminary scan, colour, first edition; folios continuous by the OCR running heads. Rule 2: a web edition at kellscraft.com/YedoandPeking/ (never use it, even as a check); pg_catalog.csv: not in it; The Online Books Page: HathiTrust page images only. Rule 3: reprinted by Cambridge University Press (2012) and Ganesha/Edition Synapse (2003). Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Text pp. 1–388, index 389–395, Murray's list of January 1863 from about leaf 439. Frontispiece folding and tinted (leaf 9), plates facing pp. 42, 47, 57, 81, 125 (sideways), 161, 165, 378, wood engravings, a map at the end (leaf 437). 23 chapters with summary heads; Latin plant names in italics. About 100,000 words."
+   "note": "Text pp. 1–388, index 389–395, Murray's list of January 1863 from about leaf 439. Frontispiece folding and tinted (leaf 9), plates facing pp. 42, 47, 57, 81, 125 (sideways), 161, 165, 378, wood engravings, a map at the end (leaf 437). 23 chapters with summary heads; Latin plant names in italics. About 100,000 words.",
+   "started": "2026-12-23"
   },
   {
    "order": 385,
@@ -5576,10 +5577,11 @@
    "place": "London",
    "publisher": "Sampson Low, Son, & Marston",
    "images": 340,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-22",
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv: none; The Online Books Page: HathiTrust page images only; Wikisource and a quoted-sentence search: no text. Rule 3: print on demand and microform only. Rule 4: first-hand: about three years at St John's. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource only by an ordinary search.",
-   "note": "Library of Congress colour scan, 500 ppi. Folios 2–299 without a gap by the scandata. Colour frontispiece mounted sideways. About 85,000 words with a publisher's catalogue. Full scan check still to do."
+   "note": "Library of Congress colour scan, 500 ppi. Folios 2–299 without a gap by the scandata. Colour frontispiece mounted sideways. About 85,000 words with a publisher's catalogue. Full scan check still to do.",
+   "started": "2026-12-23"
   },
   {
    "order": 386,
