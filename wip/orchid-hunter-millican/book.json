@@ -1,0 +1,86 @@
+{
+ "id": "orchid-hunter-millican",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Travels and Adventures of an Orchid Hunter",
+ "subtitle": "An Account of Canoe and Camp Life in Colombia, while Collecting Orchids in the Northern Andes",
+ "short_title": "Travels and Adventures of an Orchid Hunter",
+ "authors": [
+  {
+   "name": "Albert Millican",
+   "sort": "Millican, Albert"
+  }
+ ],
+ "place": "London",
+ "publisher": "Cassell & Company",
+ "year": 1891,
+ "edition_statement": "First edition",
+ "regions": [
+  "Colombia",
+  "Venezuela",
+  "Trinidad and Tobago",
+  "Barbados",
+  "Panama",
+  "Jamaica"
+ ],
+ "period": "1887–91",
+ "summary": "",
+ "source": {
+  "ia_identifier": "travelsadventure00mill",
+  "contributor": "Brown University",
+  "extra_leaves": {
+   "p0246a": {
+    "ia_identifier": "travelsandadven00millgoog",
+    "n": 250,
+    "what": "The plate “A Critical Moment”, missing from the first scan."
+   }
+  },
+  "hidden_leaves": [
+   0,
+   291,
+   292,
+   293,
+   294,
+   295
+  ]
+ },
+ "notes_on_text": [
+  "The plate “A Critical Moment” is missing from the scanned copy and is taken from another scan of the same edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [],
+ "keep_hyphens": [],
+ "waivers": []
+}
