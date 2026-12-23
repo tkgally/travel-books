@@ -361,6 +361,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Inscriptions in capitals without word spaces (Greek, *Across Persia*, 2026-11-27) overflow a 390 px screen: type them as `<verse>` (one printed line a line) and give the book `css_extra` `.book .verse .line { overflow-wrap: anywhere; }`; the rendered look measures `scrollWidth`.
 
 - A glossary of pronunciations in dictionary marks (macron, breve, circumflex, primes; *A Flight for Life*, 35 pages): the draft and the corrections pass differed on breve against macron in 20 spots, and the judge took the macron by habit. An Opus subagent reading every mark on 3x crops of the full-resolution leaves changed about 120 marks in all directions (and 61 stress marks typed as ' or ’). Give such pages that pass every time; the 1800 px leaves are not enough.
+- A publisher’s catalogue after a folding map or plate: the lines above the catalogue’s `#` heading (address, date) are set under the map on a reading page; put the `#` above them (*Yedo and Peking*, 2026-12-23, found by the rendered look).
 
 ## Trigger: quotations in another language
 
