@@ -5709,11 +5709,13 @@
    "place": "New York",
    "publisher": "Charles Scribner",
    "images": 468,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a web search: none. Rule 3: only the editions of 1852–1853 and print on demand. Rule 4: first-hand: an American’s journey through Hungary, his arrest, a month in prison, and expulsion; about a third of the chapters are political or historical. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi (second copy hungaryin1851wit01brac); folios to p. 419; six illustrations, a folding map (whole in this copy). About 123,000 words, 43 chapters; statistical tables in an appendix. Full scan check still to do.",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "order": 393,
