@@ -1,0 +1,204 @@
+{
+ "id": "hungary-in-1851-brace",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Hungary in 1851",
+ "subtitle": "With an Experience of the Austrian Police",
+ "short_title": "Hungary in 1851",
+ "authors": [
+  {
+   "name": "Charles Loring Brace",
+   "sort": "Brace, Charles Loring",
+   "born": 1826,
+   "died": 1890
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner",
+ "year": 1852,
+ "edition_statement": "First edition",
+ "regions": [
+  "Hungary",
+  "Romania",
+  "Austria"
+ ],
+ "period": "1851",
+ "subjects": [
+  "Hungarian Revolution of 1848–49",
+  "Lajos Kossuth",
+  "Prisons"
+ ],
+ "source": {
+  "ia_identifier": "hungaryin1851wit00brac",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   47,
+   48,
+   93,
+   94,
+   119,
+   120,
+   223,
+   224,
+   309,
+   310,
+   465,
+   466,
+   467,
+   468,
+   469
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0029",
+   "kind": "front"
+  },
+  {
+   "at": "p0029",
+   "n": 2,
+   "kind": "chapter",
+   "toc_title": "Chapter I. Vienna"
+  },
+  {
+   "at": "p0035",
+   "toc_title": "Chapter II. Journey on the Danube",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0042",
+   "toc_title": "Chapter III. Gonyo—Komorn",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0051",
+   "toc_title": "Chapter IV. Pesth—Siege of Ofen",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0056",
+   "toc_title": "Chapter V. Society in Pesth",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0087",
+   "toc_title": "Chapter IX. Rail-road to Szolnok",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0171",
+   "toc_title": "Chapter XVIII. Haiduck-tribe",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0447",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "toc_entries": [
+  {
+   "at": "p0447",
+   "starts": "A.",
+   "title": "A. Petition of the Hungarian Protestant Clergymen",
+   "editor": true
+  },
+  {
+   "at": "p0451",
+   "starts": "B.",
+   "title": "B. Statistics of Population in Hungary",
+   "editor": false
+  },
+  {
+   "at": "p0453",
+   "starts": "C.",
+   "title": "C. Statistics of Trade",
+   "editor": false
+  },
+  {
+   "at": "p0455",
+   "starts": "D.",
+   "title": "D. Institutions for Education in Hungary",
+   "editor": false
+  }
+ ],
+ "frontispiece": [
+  "p0010-1",
+  "p0028-1"
+ ],
+ "summary": "Charles Loring Brace, an American, went from Vienna down the Danube to Pesth in April 1851, less than two years after Austria and Russia had put down the Hungarian revolution. He travelled on by railway to Szolnok, by steamer on the Theiss, and by wagon through the villages of the plain to Debreczin, staying with landowners, farmers, and clergymen. At Gros Wardein (now Oradea, Romania) he was arrested on suspicion of being an agent of the Hungarian exiles and held for thirty days in the castle. He describes his examinations and fellow prisoners, his release, and his removal from Austria by the police. Other chapters deal with Kossuth, Görgey, serfdom, local government, the Protestant Church, and Austrian rule. Brace writes as a supporter of the Hungarian cause, and he speaks disparagingly of the Wallachs (Romanians). An appendix gives a petition of the Protestant clergy and tables of statistics.",
+ "notes_on_text": [
+  "Names of people and places are spelled as printed, often in more than one way (Gorgey and Görgey, Fenyes and Fenyés, Chowanez and Chonawez). Pesth and Ofen (Buda) are now Budapest, the Theiss is the Tisza, Pressburg is Bratislava, and Siebenbürgen is Transylvania.",
+  "Chapters I to V, IX, and XVIII have no titles in the text. Their entries in the contents here use topics given for them in the printed contents. The title of Appendix A is the editor’s.",
+  "The printed contents gives page 357 for Chapter XXXIX, which begins on page 351, and no page number for Chapter VI. Both are left as printed.",
+  "The figures in the tables are as printed. Some totals do not agree with the figures above them.",
+  "The folding map is bound after the printed contents. Here it stands at the beginning of Chapter I. It is too small to read in full here; the scan at the Internet Archive shows it larger.",
+  "The lithographers’ lines in small type under some of the plates are left out."
+ ],
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the title of the book repeated above Chapter I are in the JSON only.",
+ "keep_hyphens": [
+  "p0103"
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0453: ",
+   "why": "Ditto marks in the table of races and sects, printed as turned-down quotation marks (looked at on the scan)."
+  },
+  {
+   "check": "spacing",
+   "match": "p0456: ",
+   "why": "Ditto marks in the list of schools, printed as quotation marks (looked at on the scan)."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 6003,
+  "differences": 1,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "hungary-in-1851-brace v1"
+ }
+}
