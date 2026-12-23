@@ -169,5 +169,16 @@
    "match": "p0375",
    "why": "A first shot of the map at the end of the book, still folded: only a corner of it shows. The map is on p0376."
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-23",
+  "pages": 21,
+  "words": 5415,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "on-horseback-through-nigeria-falconer v1"
+ }
 }
