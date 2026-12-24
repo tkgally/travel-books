@@ -1528,6 +1528,27 @@ class SessionMeter(unittest.TestCase):
         self.assertEqual(session_meter.window("x"), session_meter.WINDOW)
 
 
+class ZippedScandata(unittest.TestCase):
+    """Older items keep scandata.xml inside scandata.zip; missing it lost the hidden leaves (Robinson, 2026-12-24)."""
+
+    def test_picked_and_read(self):
+        import ia, prep_pages
+        md = {"files": [{"name": "x_jp2.zip"}, {"name": "scandata.zip"}]}
+        self.assertEqual(ia.pick_files(md)["scandata"]["name"], "scandata.zip")
+        md["files"].append({"name": "x_scandata.xml"})
+        self.assertEqual(ia.pick_files(md)["scandata"]["name"], "x_scandata.xml")
+        xml = ('<book xmlns="http://archive.org/scribe/xml"><pageData>'
+               '<page leafNum="0"><pageType>Color Card</pageType><addToAccessFormats>false</addToAccessFormats></page>'
+               '<page leafNum="1"><pageType>Cover</pageType><addToAccessFormats>true</addToAccessFormats></page>'
+               '</pageData></book>')
+        with tempfile.TemporaryDirectory() as d:
+            with zipfile.ZipFile(os.path.join(d, "scandata.zip"), "w") as z:
+                z.writestr("scandata.xml", xml)
+            info, hidden = prep_pages.scandata(d)
+        self.assertEqual(hidden, [0])
+        self.assertEqual(info[1]["type"], "Cover")
+
+
 if __name__ == "__main__":
     unittest.main()
 
