@@ -2086,6 +2086,24 @@ class PublishRegions(unittest.TestCase):
         self.assertEqual(publish.unknown_regions({"regions": ["Greece", "Atlantis"]}), ["Atlantis"])
 
 
+class LinesAboveHeading(unittest.TestCase):
+    """A head-piece above the book's title above Chapter I was in no edition (2026-12-24)."""
+
+    DIVS = [{"at": "p0021", "kind": "contents"}]
+    LIST = ("p0021", "[[page ?]]\n\n# Contents\n\nI. A Start.\n")
+
+    def test_picture_above_a_line_listed(self):
+        pages = [self.LIST, ("p0027", "[[page 1]]\n[[image: a band]]\n\n[[center]] MY JOURNEY\n\n# Chapter I\n\nText.\n")]
+        items = preflight.check_lines_above_heading(pages, self.DIVS)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0027"])
+
+    def test_title_alone_or_picture_last_not_listed(self):
+        for top in ("[[center]] MY JOURNEY\n", "[[center]] MY JOURNEY\n\n[[image: a band]]\n", "[[image: a band]]\n"):
+            pages = [self.LIST, ("p0027", "[[page 1]]\n" + top + "\n# Chapter I\n\nText.\n")]
+            self.assertEqual(preflight.check_lines_above_heading(pages, self.DIVS), [])
+        self.assertEqual(preflight.CHECKS["lines-above-heading"][0], "observe")
+
+
 class OmittedEdges(unittest.TestCase):
     """Review after 125 books: lines above the heading of a division left out of the editions ended the reading
     page before it (*Letters from Jamaica*: a catalogue's address and date after the Appendix), and catalogue
