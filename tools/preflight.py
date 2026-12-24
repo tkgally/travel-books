@@ -66,6 +66,7 @@ CHECKS = collections.OrderedDict([
     ("title-page",      ("observe", "the reading editions do not begin with the book's title page (divisions: kind \"titlepage\")")),
     ("serial-commas",   ("observe", "book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)")),
     ("line-breaks",     ("observe", "a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?")),
+    ("lines-above-heading", ("observe", "a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition")),
     ("omitted-edges",   ("observe", "the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)")),
     ("running-heads",   ("observe", "a heading at a page top that repeats a heading of the page before: a running head typed as a heading?")),
     ("doubled-words",   ("observe", "a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading")),
@@ -399,6 +400,35 @@ def check_running_heads(pages, divisions=()):
         if top and top in prev[1]:
             items.append(f"{leaf}: {lines[0].strip()[:60]!r} at the page top, also a heading on {prev[0]}: a running head?")
         prev = (leaf, {k for k in map(key, lines) if k})
+    return items
+
+
+def check_lines_above_heading(pages, divisions=()):
+    """A picture above a line of text above the first `#` heading of a reading division, after a left-out one, ends
+    that division and is in no edition (*Japanese Life in Town and Country*, 2026-12-24: the head-piece of Chapter
+    I, above the book’s title repeated there). The repeated title alone is left out on purpose and not listed."""
+    def omitted(d):
+        return d.get("reading") is False or (d.get("kind") in compile_book.NOT_READING and d.get("reading") is not True)
+    entries = {(d["at"], d.get("n", 1)): d for d in divisions if d.get("at")}
+    items, before = [], False           # is the division in hand left out?
+    for leaf, text in pages:
+        lines = [ln.strip() for ln in text.splitlines()]
+        heads = [i for i, ln in enumerate(lines) if ln.startswith("# ")]
+        if not heads:
+            if (leaf, 1) in entries:
+                before = omitted(entries[(leaf, 1)])
+            continue
+        above = [ln for ln in lines[:heads[0]]
+                 if ln and not ln.startswith(("[[page ", "[[caption]]", "[[blank]]", "[[cont]]"))]
+        pic = next((i for i, ln in enumerate(above) if ln.startswith("[[image:")), None)
+        first = entries.get((leaf, 1))
+        if (before and pic is not None and any(not ln.startswith("[[image:") for ln in above[pic:])
+                and not (first and omitted(first))):
+            items.append(f"{leaf}: a picture and a line of text above the heading, after a left-out division: in no "
+                         "edition; move the picture below the line")
+        for k in range(1, len(heads) + 1):
+            d = entries.get((leaf, k))
+            before = bool(d) and omitted(d)
     return items
 
 
@@ -1387,6 +1417,8 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["sc-caps"] = check_sc(pages)
         res["heading-caps"] = check_heading_caps(pages)
         res["running-heads"] = check_running_heads(pages, cfg.get("divisions") or [])
+        res["lines-above-heading"] = check_lines_above_heading(compile_book.apply_leaf_order(pages, cfg.get("leaf_order")),
+                                                              cfg.get("divisions") or [])
         res["omitted-edges"] = check_omitted_edges(compile_book.apply_leaf_order(pages, cfg.get("leaf_order")),   # in reading order
                                                    cfg.get("divisions") or [], set(cfg.get("ornaments") or []), cfg.get("frontispiece") or ())
         res["hyphen-joins"] = triage_hyphen_joins([w for w in warnings if w.startswith("hyphen join")], pages)
