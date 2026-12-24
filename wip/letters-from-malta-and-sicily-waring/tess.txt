@@ -1,0 +1,70 @@
+# tess_compare: 320 pages; 43 word items; 20 pitch items; 0 empty items; 2 passage items
+## Passages
+p0255: twice?   the file has words tesseract does not read: “of miserable road side ale house …” (6 words)
+p0335: twice?   the file has words tesseract does not read: “city scenes or peep into london …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0123: pitch 54 against the book's 67 (0.81): small type typed as body text?
+p0223: pitch 35 against the book's 67 (0.52): small type typed as body text?
+p0224: pitch 35 against the book's 67 (0.52): small type typed as body text?
+p0225: pitch 35 against the book's 67 (0.52): small type typed as body text?
+p0323: pitch 28 against the book's 67 (0.42): small type typed as body text?
+p0324: pitch 31 against the book's 67 (0.46): small type typed as body text?
+p0325: pitch 25 against the book's 67 (0.37): small type typed as body text?
+p0326: pitch 28 against the book's 67 (0.42): small type typed as body text?
+p0327: pitch 27 against the book's 67 (0.40): small type typed as body text?
+p0328: pitch 36 against the book's 67 (0.54): small type typed as body text?
+p0329: pitch 30 against the book's 67 (0.45): small type typed as body text?
+p0330: pitch 35 against the book's 67 (0.52): small type typed as body text?
+p0331: pitch 37 against the book's 67 (0.55): small type typed as body text?
+p0332: pitch 28 against the book's 67 (0.42): small type typed as body text?
+p0333: pitch 30 against the book's 67 (0.45): small type typed as body text?
+p0334: pitch 30 against the book's 67 (0.45): small type typed as body text?
+p0335: pitch 43 against the book's 67 (0.64): small type typed as body text?
+p0336: pitch 41 against the book's 67 (0.61): small type typed as body text?
+p0337: pitch 44 against the book's 67 (0.66): small type typed as body text?
+p0338: pitch 42 against the book's 67 (0.63): small type typed as body text?
+## Words
+p0014: print?   file “very”, tesseract “yery”
+p0028: print?   file “silks”, tesseract “sélks,”
+p0044: print?   file “stripping”, tesseract “strippimg”
+p0044: print?   file “mainmast”, tesseract “maimmast”
+p0044: print?   file “cries”, tesseract “eries”
+p0045: print?   file “vessel”, tesseract “yessel”
+p0062: print?   file “rocky”, tesseract “tocky”
+p0063: print?   file “lake”, tesseract “Jake”
+p0116: print?   file “unto”, tesseract “unio”
+p0117: print?   file “inmates”, tesseract “immates,”
+p0120: print?   file “allowance”, tesseract “allowdice”
+p0120: print?   file “ounces”, tesseract “ounees”
+p0171: print?   file “trifling”, tesseract “triflmg”
+p0182: print?   file “had”, tesseract “Thad”
+p0183: print?   file “called”, tesseract “callea”
+p0186: print?   file “seeing”, tesseract “seemg”
+p0192: print?   file “disagreeable”, tesseract “disagreeble”
+p0233: print?   file “tails”, tesseract “tazls,”
+p0257: print?   file “account”, tesseract “aceount”
+p0258: print?   file “effluvia”, tesseract “eflluvia,”
+p0269: print?   file “volcano”, tesseract “voleano.”
+p0308: print?   file “having”, tesseract “havmg”
+p0309: print?   file “diet”, tesseract “dict”
+p0314: print?   file “left”, tesseract “lett”
+p0318: print?   file “departure”, tesseract “departue,”
+p0320: print?   file “bites”, tesseract “betes”
+p0323: print?   file “Chiefly”, tesseract “Chietly”
+p0323: print?   file “People”, tesseract “Weople,”
+p0323: print?   file “engraved”, tesseract “ergraved”
+p0324: print?   file “Historical”, tesseract “Wistortcal”
+p0324: print?   file “consisting”, tesseract “@ONSISTING”
+p0325: print?   file “acceptance”, tesseract “acceptauce”
+p0326: print?   file “HACK”, tesseract “HAUK.”
+p0326: print?   file “ILLUSTRATIVE”, tesseract “JLLUSTRATIVE”
+p0326: print?   file “induced”, tesseract “nduced”
+p0326: print?   file “selected”, tesseract “selccted,”
+p0327: print?   file “English”, tesseract “Euglish”
+p0329: print?   file “Coloured”, tesseract “Colovred”
+p0329: print?   file “agreeably”, tesseract “AGREEAELY”
+p0332: print?   file “Foolscap”, tesseract “Foolseap”
+p0333: print?   file “admirably”, tesseract “admirabiy”
+p0336: print?   file “Price”, tesseract “PRIGE”
+p0337: print?   file “Miller”, tesseract “Minier.”
