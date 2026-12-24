@@ -41,6 +41,8 @@ def pick_files(md):
             out["images"] = f
         elif n.endswith("_scandata.xml") or n == "scandata.xml":
             out["scandata"] = f
+        elif n == "scandata.zip" and "scandata" not in out:     # older items keep scandata.xml in a zip
+            out["scandata"] = f
         elif n.endswith("_djvu.txt"):
             out["ocr_text"] = f
         elif n.endswith(".pdf") and f.get("format", "").endswith("PDF") and "pdf" not in out:

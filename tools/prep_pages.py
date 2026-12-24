@@ -35,18 +35,33 @@ def read_member(path, name):
     return tarfile.open(path).extractfile(name).read()
 
 
+def scandata_roots(src):
+    """The parsed scandata of an item: …_scandata.xml, or scandata.xml inside scandata.zip."""
+    for f in sorted(os.listdir(src)):
+        if f.endswith("scandata.xml"):
+            yield ET.parse(os.path.join(src, f)).getroot()
+            return
+    z = os.path.join(src, "scandata.zip")
+    if os.path.exists(z):
+        with zipfile.ZipFile(z) as zf:
+            for n in zf.namelist():
+                if n.endswith("scandata.xml"):
+                    yield ET.fromstring(zf.read(n))
+                    return
+
+
 def scandata(src):
     out, hidden = {}, []
-    for f in os.listdir(src):
-        if f.endswith("scandata.xml"):
-            root = ET.parse(os.path.join(src, f)).getroot()
-            for p in root.iter("page"):
-                n = int(p.get("leafNum"))
-                acc = (p.findtext("addToAccessFormats") or "true").strip().lower()
-                out[n] = {"type": p.findtext("pageType") or "", "number": p.findtext("pageNumber") or ""}
-                if acc == "false":
-                    hidden.append(n)
-                    out[n]["hidden"] = True
+    for root in scandata_roots(src):
+        # some zipped scandata files are in a namespace
+        for p in (e for e in root.iter() if e.tag.rpartition("}")[2] == "page"):
+            fields = {c.tag.rpartition("}")[2]: (c.text or "") for c in p}
+            n = int(p.get("leafNum"))
+            acc = (fields.get("addToAccessFormats") or "true").strip().lower()
+            out[n] = {"type": fields.get("pageType", ""), "number": fields.get("pageNumber", "")}
+            if acc == "false":
+                hidden.append(n)
+                out[n]["hidden"] = True
     return out, hidden
 
 

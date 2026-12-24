@@ -6026,11 +6026,13 @@
    "place": "London",
    "publisher": "Hurst & Blackett",
    "images": 422,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; a sentence search: nothing. Rule 3: only the editions of 1910 and 1911. Rule 4: first-hand residence and river journeys on the White and Blue Nile from 1901. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi. About 327 pp.; 32 plates listed (not looked at). Use this scan, not fiveyearsinsudan00foth (seems to lack a plate). Full scan check still to do.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "order": 410,
