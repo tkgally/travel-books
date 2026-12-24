@@ -6036,10 +6036,11 @@
    "place": "London",
    "publisher": "Harvey and Darton",
    "images": 346,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a sentence search: no reading text. Rule 3: only the 1843 edition and print on demand. Rule 4: first-hand letters from November 1833: Gibraltar, Malta, Sicily. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Library of Congress scan, 300 ppi. 292 small pages, about 50,000 words; catalogue at end. Printed page numbers 207–208 used twice and 239–240 skipped, no text missing. About ten plates. Latin names. Full scan check still to do."
+   "note": "Library of Congress scan, 300 ppi. 292 small pages, about 50,000 words; catalogue at end. Printed page numbers 207–208 used twice and 239–240 skipped, no text missing. About ten plates. Latin names. Full scan check still to do.",
+   "started": "2026-12-24"
   },
   {
    "order": 411,
