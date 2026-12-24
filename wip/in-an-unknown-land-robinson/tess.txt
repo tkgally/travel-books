@@ -1,0 +1,23 @@
+# tess_compare: 172 pages; 5 word items; 1 pitch items; 0 empty items; 12 passage items
+## Passages
+p0034: twice?   the file has words tesseract does not read: “baptism of babies on board the boat …” (7 words)
+p0047: twice?   the file has words tesseract does not read: “little labrador lassie with artificial legs …” (6 words)
+p0125: twice?   the file has words tesseract does not read: “strange shaped stones shilling in the centre to …” (13 words)
+p0143: twice?   the file has words tesseract does not read: “see page mountaineer indians at north west river …” (8 words)
+p0169: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0171: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0173: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0175: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0177: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0179: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0181: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+p0183: lost?    tesseract reads words the file lacks: “on the trail of the mammoth …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0018: pitch 41 against the book's 61 (0.67): small type typed as body text?
+## Words
+p0017: print?   file “London”, tesseract “Lonpon.”
+p0094: print?   file “across”, tesseract “acros&”
+p0109: print?   file “FARTHER”, tesseract “ARTHER”
+p0164: print?   file “programme”, tesseract “progranime”
+p0185: print?   file “AFTER”, tesseract “FTER”

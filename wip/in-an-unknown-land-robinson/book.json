@@ -1,0 +1,107 @@
+{
+ "id": "in-an-unknown-land-robinson",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "In an Unknown Land",
+ "subtitle": "A Journey through the Wastes of Labrador in Search of Gold",
+ "short_title": "In an Unknown Land",
+ "authors": [
+  {
+   "name": "Edward Colpitts Robinson",
+   "sort": "Robinson, Edward Colpitts"
+  }
+ ],
+ "place": "London",
+ "publisher": "Elliot Stock",
+ "year": 1909,
+ "edition_statement": "First edition",
+ "regions": [
+  "Canada"
+ ],
+ "period": "1908",
+ "subjects": [
+  "Labrador",
+  "Newfoundland",
+  "Fisheries",
+  "Inuit",
+  "Innu"
+ ],
+ "summary": [
+  "Edward Colpitts Robinson, a Fellow of the Geological Society who had travelled in Western Australia, West Africa, and Siberia, went to Labrador to look for gold. He crossed from Liverpool to St. John’s and went up the coast by mail steamer, stopping at Battle, where Wilfred Grenfell’s mission had its hospital. From Cartwright he sailed and rowed up the Paradise River with one hired man, and later went up the Hamilton River to the Musk-Rat Falls with the Governor of Newfoundland.",
+  "He says at the start that he will not report on the prospects for gold. He writes of the fishermen and settlers, the Inuit (“Eskimos”) and Innu (“Mountaineer Indians”), the northern lights, flies, seals, sledge dogs, and wild berries, and retells hunters’ stories of bears, caribou, and unexplained footprints. He argues for paper-pulp and fruit industries in Labrador. The remarks on Indigenous people are those of their time. There are eight photographs."
+ ],
+ "source": {
+  "ia_identifier": "inunknownlandjou00robiuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   0
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0018",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0021",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title, the printed contents and list of illustrations, and the book’s title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The book does not give the year of the journey. It is taken here as 1908, the summer in which Robert Peary’s ship Roosevelt, which Robinson saw taking on whale-meat, sailed north for Peary’s last attempt to reach the Pole.",
+  "The text, the list of illustrations, and the captions spell some names in more than one way (Hawk’s Harbour and Hawkes Harbour, Musk-Rat and Muskrat); they are left as printed."
+ ],
+ "keep_hyphens": ["p0134"],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "tissue guard, with the title page showing through; not transcribed"
+  },
+  {
+   "check": "leaves",
+   "match": "p0010",
+   "why": "tissue guard over the frontispiece; not transcribed"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ]
+}
