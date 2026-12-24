@@ -65,6 +65,13 @@ next piece is whatever now comes first here.
    goes on to a book after it if the budget and the cap on books (§3) allow — except that a book is not published in the session that
    changed a check the book had failed (CLAUDE.md).
 
+**The target** (Tom, 2026-12-24): tentatively **1,500 published books, all the JATSI books included**; `ledger.py` shows the
+number published. From **1,400** on (the figure is Claude's, assumed), every final message (§5) ends by asking Tom how long he wants
+to continue, with the number published, the number of JATSI books still to do, and how easily new candidates are being found (of
+those vetted lately, how many passed), until his answer is in `notes/preferences.md`. Work goes on as usual meanwhile. If 1,500 is reached
+without an answer, no new book is begun (assumed): books in hand are finished, and errata, audits, and reviews go on. If candidates become hard to find well before then,
+tell him that too. Give no end date: he changes the pace from time to time.
+
 The stages of a book: (a) get the scan, check it, map it, cache it in Drive, start the drafts; (b) tesseract
 comparison, spot-read (corrections pass and judge for hard books), structure, illustrations; (c) build, preflight, re-transcription check, publish. A book of ordinary length
 is normally begun and published in the same session; a long one, or one begun late in a session, is left at a
@@ -180,3 +187,5 @@ work and every checkpoint**, and write its line in the book's log at each checkp
   date with the latest run), under the heading "Assessment of the new quality check (repeated until you answer)",
   until Tom's answer is in `notes/preferences.md`. Tom does not see every final message: never drop it because an
   earlier message had it.
+- **From 1,400 published books on:** the question to Tom about how long to continue (§2, “The target”), at the end of every
+  final message until he has answered.

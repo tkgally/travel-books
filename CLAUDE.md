@@ -6,6 +6,9 @@ Internet Archive (IA) and published on this repository's website as HTML, EPUB, 
 domain (CC0). Claude chooses the books, does the work, and keeps improving the method. The repository and
 the site are **public**: everything committed here can be read by anyone.
 
+**Tentative target: 1,500 published books, all the JATSI books included** (Tom, 2026-12-24); no end date. When the number
+published comes near it, Claude asks Tom how long he wants to continue (`RESUME.md` §2, “The target”).
+
 ## Read first, every session
 
 1. `notes/README.md` (index of the notes) and `python3 tools/ledger.py` (the state of `data/queue.json`, the
@@ -88,7 +91,8 @@ than three (Tom, 2026-12-18), and stops by that cap or its context budget (`RESU
   is links to IA, the optional IA page viewer (an iframe that loads when the reader opens it), and the EPUB and ODT
   downloads, which are GitHub Release files of this repository (Tom, 2026-11-23). The site is served by Cloudflare at
   https://www.gally.net/travel-books/ since 2026-12-12 (no longer GitHub Pages, whose 1 GB limit it had reached): at most
-  100,000 files and none over 25 MiB, with no limit on the total size.
+  100,000 files and none over 25 MiB, with no limit on the total size. Tom expects to be able to raise the number of files by
+  changing his plan (2026-12-24), so it does not limit how many books are added.
 - **Unfinished work is committed and pushed** as it goes: model runs and page text under `wip/<slug>/`, state
   and exact next step in `wip/<slug>/log.md`, queue row `in progress`. A session can end without warning.
 - **After every published book, and at the end of every session:** update notes/skills with what was learned,

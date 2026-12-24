@@ -30,7 +30,9 @@ started (in progress or published) since the policy began, a JATSI book is due w
 number at least twice the JATSI books started: JATSI, other, other, JATSI, … (confirmed by Tom, 2026-11-20).
 It is a pace, not a lock: when the JATSI book that is due cannot be started (a scan problem, a tool not ready),
 take another book and let the count catch up. Tom may run the regular sessions more often later; he does not
-want the lower-priority books to be "years away", so plan for all 247.
+want the lower-priority books to be "years away", so plan for all 247. All of them are part of the tentative target of
+1,500 books (Tom, 2026-12-24; `RESUME.md` §2): at this pace the list is finished well before the target, and the rest are
+other books.
 
 ## Which rules apply to a JATSI book (`selection.md` has the rules; Tom's answers of 2026-11-20)
 
