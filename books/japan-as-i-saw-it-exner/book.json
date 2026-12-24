@@ -1,0 +1,199 @@
+{
+ "id": "japan-as-i-saw-it-exner",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Japan As I Saw It",
+ "short_title": "Japan As I Saw It",
+ "authors": [
+  {
+   "name": "A. H. Exner",
+   "sort": "Exner, A. H."
+  }
+ ],
+ "place": "New York",
+ "publisher": "Frederick A. Stokes Co.",
+ "year": 1912,
+ "edition_statement": "American issue, printed at Norwich, England; undated (1912)",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "about 1890",
+ "subjects": [
+  "Japan",
+  "Japanese history",
+  "Manners and customs"
+ ],
+ "summary": "A. H. Exner describes Japan place by place, beginning with his arrival by sea from Shanghai at Nagasaki and going on to Kobe, Osaka, Kioto, Lake Biwa, the Katsura-gawa rapids, Yokohama, Tokio, Nikko, and Ise. The first chapter, more than a quarter of the book, is a history of Japan from its legends to the death of the Emperor Mutsu Hito in 1912. The later chapters say little about his own journey: short passages on hotels, a theatre, a tea-house, and the rapids stand among general accounts of family life, houses, dress, food, farming, silk, tea, writing, and religion. He gives no dates for his travels, and parts of the text were written long after others. His remarks on Chinese and Japanese people and on women are those of his time. There are more than sixty pictures, most of them drawings and photographs on plates.",
+ "source": {
+  "ia_identifier": "cu31924023492527",
+  "contributor": "Cornell University Library"
+ },
+ "omitted_from_reading": "The half-title, the publisher’s advertisement before the title page, the printed contents and lists of illustrations, and the head-title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "Four of the plates named in the printed lists are missing from the scanned copy: “Lighting the Kitchen Fire” (facing p. 96), “On the Verandah” (facing p. 112, where only the empty mount with its caption is left), “Fuji-no Yama” (facing p. 178), and “Working the Waterwheel” (facing p. 186).",
+  "On pp. 204–205 the author prints a few Chinese characters in an ancient form beside the modern one. The ancient forms cannot be typed: the text has “[old form]” in their place, and the printed lines are shown as pictures.",
+  "Plates printed sideways are turned upright.",
+  "The contents follow the book’s nine chapters. The three longest chapters (I, II, and IV) are divided into sections, whose titles are not in the book.",
+  "The title page has no date. The latest event in the text is the death of the Emperor on 30 July 1912. The author does not say when he was in Japan; a canal opened in May 1890 is described as “now” in use, while other passages were written after 1900."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0005",
+   "kind": "advertisements",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0012",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0018",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0020",
+   "kind": "front",
+   "title": "Head-title"
+  },
+  {
+   "at": "p0020",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0107",
+   "kind": "chapter",
+   "split": true
+  },
+  {
+   "at": "p0193",
+   "kind": "chapter",
+   "split": true
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0020",
+   "starts": "From the oldest cultured",
+   "title": "The name of Japan, the creation myths, and the first Emperor"
+  },
+  {
+   "at": "p0033",
+   "starts": "The history of Nippon counts",
+   "title": "The Mikados, the Shoguns, and the three dictators"
+  },
+  {
+   "at": "p0043",
+   "starts": "About the year 1300",
+   "title": "The first Europeans, the Jesuits, and the persecution of the Christians"
+  },
+  {
+   "at": "p0061",
+   "starts": "Besides the Chinese there",
+   "title": "The Dutch at Deshima and the rule of the Tokugawa Shoguns"
+  },
+  {
+   "at": "p0076",
+   "starts": "This seclusion of Japan",
+   "title": "Commodore Perry, the treaties, and the last Shogun"
+  },
+  {
+   "at": "p0086",
+   "starts": "Now that the absolute",
+   "title": "The new era: reforms, the Satsuma rebellion, and the constitution"
+  },
+  {
+   "at": "p0098",
+   "starts": "The late Emperor Mutsu Hito",
+   "title": "The Emperor Mutsu Hito, the wars with China and Russia, and Korea"
+  },
+  {
+   "at": "p0107",
+   "starts": "After a somewhat stormy",
+   "title": "The harbour, the town, and the people"
+  },
+  {
+   "at": "p0119",
+   "starts": "While in China the male",
+   "title": "Children, hair-dressing, and dress"
+  },
+  {
+   "at": "p0139",
+   "starts": "In discussing the Japanese",
+   "title": "Marriage and the position of women"
+  },
+  {
+   "at": "p0153",
+   "starts": "We may now pass on",
+   "title": "Houses, fires, baths, and gardens"
+  },
+  {
+   "at": "p0193",
+   "starts": "Kioto, which affords",
+   "title": "The town, its temples, and the Mikado’s palace"
+  },
+  {
+   "at": "p0207",
+   "starts": "I reserved my evenings",
+   "title": "The theatre"
+  },
+  {
+   "at": "p0222",
+   "starts": "Next to theatre performances",
+   "title": "Wrestlers, tea-houses, and dancing girls"
+  },
+  {
+   "at": "p0240",
+   "starts": "I also spent some time",
+   "title": "Painting, lacquer, porcelain, and bronze"
+  }
+ ],
+ "keep_hyphens": [
+  "p0181",
+  "p0385"
+ ],
+ "waivers": [],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 4494,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japan-as-i-saw-it-exner v1"
+ }
+}
