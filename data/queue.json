@@ -5903,10 +5903,11 @@
    "place": "Cincinnati",
    "publisher": "Cranston and Stowe",
    "images": 514,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-23",
    "eligibility": "JATSI 44. Vetted 2026-12-23 (Opus subagent). Rules 2 and 3 met as far as checked; rule 4 met only in part (kind mixed). Rule 1: from metadata and OCR text only, no page image looked at: IA’s page-number file gives one constant offset from p. 4 to p. 496, so no gap in the folios. Rule 2: pg_catalog.csv (whole), The Online Books Page (page images only), a quoted-sentence web search (p. 400): no reading text. Rule 3: Open Library and a web search show only the printings of 1877 and print on demand (Kessinger 2007, Creative Media Partners and Franklin Classics 2018). Rule 4: arranged by subject, not a narrative; the preface says it is chiefly from the author’s own observation on a tour of the world in 1873–74, with much quoted from other books, which the preface lists. Not checked: Wikisource (rate-limited), A Celebration of Women Writers, Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Princeton Theological Seminary scan. About 135,000 words, 496 pages, 25 chapters, about 60 engravings by the printed list, many in the text: count them at the scan check. Long quotations, some without a source named. Passages read in the middle of the OCR: things seen (a funeral procession at Hankow, a burial outside Foochow, visits to houses in India) stand beside general description; the judgements are those of a missionary supporter of the time. Other copies: cu31924023537560 (Cornell, the one JATSI links), womenoforientacc0000houg, and two Google scans. This copy is a later printing: its title page reads Cranston and Stowe, Cincinnati, and Hunt and Eaton, New York, without a date by the OCR; copyright 1877 by Hitchcock and Walden, the first publishers. 350 ppi. Chosen before Dixon, The Land of the Morning (n 61), which has a proofread text on Wikisource and was reprinted (Scholarly Resources 1973, Ganesha 2003). Full scan check still to do."
+   "note": "Princeton Theological Seminary scan. About 135,000 words, 496 pages, 25 chapters, about 60 engravings by the printed list, many in the text: count them at the scan check. Long quotations, some without a source named. Passages read in the middle of the OCR: things seen (a funeral procession at Hankow, a burial outside Foochow, visits to houses in India) stand beside general description; the judgements are those of a missionary supporter of the time. Other copies: cu31924023537560 (Cornell, the one JATSI links), womenoforientacc0000houg, and two Google scans. This copy is a later printing: its title page reads Cranston and Stowe, Cincinnati, and Hunt and Eaton, New York, without a date by the OCR; copyright 1877 by Hitchcock and Walden, the first publishers. 350 ppi. Chosen before Dixon, The Land of the Morning (n 61), which has a proofread text on Wikisource and was reprinted (Scholarly Resources 1973, Ganesha 2003). Full scan check still to do.",
+   "started": "2026-12-24"
   },
   {
    "order": 403,
@@ -6114,10 +6115,11 @@
    "place": "London",
    "publisher": "Witherby & Co.",
    "images": 408,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: only the IA scan; web search of a quoted sentence: nothing. Rule 3: Open Library (1913 only) and a web search: only print on demand (Forgotten Books). Rule 4: first-hand: camping journeys with mules through the island, Canea to Sitia, Ida, and the gorge to Rumeli (about pp. 1–235 of 308); then notes on caves, animals, plants, and people (about 70 pages), the cave chapter by Dorothea M. A. Bate. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Toronto (Robarts) color scan, 500 ppi, clear; the only IA scan found. xxi, 308 pages, about 80,000 words. Folios followed through the OCR text: no gap seen; the plate leaves agree roughly with the 32 plates and a map of the title page, to be counted at the scan check. A few Greek words; accents on place names (Thériso, Sphakiá); lists of species in the last part. First book on Crete. Full scan check still to do."
+   "note": "Toronto (Robarts) color scan, 500 ppi, clear; the only IA scan found. xxi, 308 pages, about 80,000 words. Folios followed through the OCR text: no gap seen; the plate leaves agree roughly with the 32 plates and a map of the title page, to be counted at the scan check. A few Greek words; accents on place names (Thériso, Sphakiá); lists of species in the last part. First book on Crete. Full scan check still to do.",
+   "started": "2026-12-24"
   },
   {
    "order": 415,
