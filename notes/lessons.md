@@ -143,6 +143,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - The journey's `period` comes from dates in the narrative, not from the preface's date (*The Real Japan*: preface 1891, journey 1888, caught by the rendered look, 2026-12-24).
 - A skipped opening among unnumbered pages (an itinerary) leaves no gap in the page numbers: read across each turn of unnumbered front matter; show-through that matches no page in the scan is the sign (*Three Weeks in Holland*, 2026-12-24).
 
+- A scan with no image file for leaf 0 can come out of `prep_pages.py` with `hidden_leaves` empty, and then every scan link is one page off (*South American Sketches*, 2026-12-24). Compare one page file with IA's viewer page (`/page/nN`) before writing `source.hidden_leaves`.
+
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - A text page missing next to a plate can hide in the numbering: the scan check counted an unnumbered plate as the missing page (*Orchid Hunter* p. 10, 2026-12-23; preflight `folios` passed it too; found by the rendered look, where the sentence did not run on). Compare each plate with the List of Illustrations' “To face page”, and read the join across every plate.
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
