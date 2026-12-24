@@ -23,8 +23,11 @@
  "regions": [
   "Ghana"
  ],
- "period": "1908",
- "summary": "TODO",
+ "period": "1905–06",
+ "summary": [
+  "Decima Moore and her husband, Major F. G. Guggisberg of the Royal Engineers, tell of some months in the Gold Coast and Ashanti in 1905 and 1906, where he directed a survey making a map of the colony. She speaks throughout and he writes, from her notes.",
+  "They describe life in Accra, a railway journey, the gold mines around Tarkwa, a week at Coomassie with an account of the siege of 1900, and a tour of some hundreds of miles by hammock, with carriers, to Bompata, Abetife, and back. A chapter of folk tales is given in pidgin English. The attitudes to Africans are those of British officials of the time."
+ ],
  "source": {
   "ia_identifier": "wetwoinwestafric00gugg",
   "contributor": "University of Illinois",
@@ -64,6 +67,11 @@
   {
    "at": "p0382",
    "kind": "index"
+  },
+  {
+   "at": "p0390",
+   "kind": "appendix",
+   "title": "Map of the Gold Coast"
   }
  ],
  "frontispiece": "p0008-1",
@@ -75,5 +83,20 @@
    "date": "2026-12-24",
    "note": "First publication."
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0276",
+  "p0377"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 6692,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "we-two-in-west-africa-guggisberg v1"
+ }
 }
