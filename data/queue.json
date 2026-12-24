@@ -5761,10 +5761,11 @@
    "place": "London",
    "publisher": "Anthony Treherne & Co.",
    "images": 566,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-23",
    "eligibility": "JATSI 180. Vetted 2026-12-23 (Opus subagent). Lower priority: rule 3 probably NOT met, rule 4 partly met. Rule 1 met as far as checked: University of California scan, 500 ppi, second impression, 1904. Rule 2: pg_catalog.csv (whole), The Online Books Page (only More Queer Things, page images), Wikisource: no reading text. Rule 3: Open Library lists a 1968 edition and the publisher Singing Tree Press; a web search did not confirm it; otherwise print on demand. Rule 4: humorous topical chapters from the author’s stay in Tokyo and Yokohama, then chapters by place from Yokohama to Nagasaki. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "About 443 numbered pages, 116,000 words, 27 chapters and appendices (one of them a table of dates). Title page: seven coloured pages, end-papers, and thirty full-page illustrations by Hokusai; plates to be counted at the scan check. Romanized Japanese in italics; quotations of English as written in Japan. Second copy: Cornell cu31924023496502 (the JATSI link). Full scan check still to do."
+   "note": "About 443 numbered pages, 116,000 words, 27 chapters and appendices (one of them a table of dates). Title page: seven coloured pages, end-papers, and thirty full-page illustrations by Hokusai; plates to be counted at the scan check. Romanized Japanese in italics; quotations of English as written in Japan. Second copy: Cornell cu31924023496502 (the JATSI link). Full scan check still to do.",
+   "started": "2026-12-24"
   },
   {
    "order": 395,
@@ -6056,10 +6057,11 @@
    "place": "London",
    "publisher": "Elliot Stock",
    "images": 198,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a sentence search: none. Rule 3: one print-on-demand reprint only. Rule 4: first-hand journey along the Labrador coast and up the Hamilton River. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto scan, 400 ppi. About 155 pp.; eight plates listed. Full scan check still to do."
+   "note": "University of Toronto scan, 400 ppi. About 155 pp.; eight plates listed. Full scan check still to do.",
+   "started": "2026-12-24"
   }
  ],
  "rejected": [
