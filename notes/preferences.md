@@ -5,7 +5,7 @@
 - **Purpose:** a long-term, open-ended public project: highly accurate and readable digital versions of
   first-person nonfiction travel books written and published in English before 1914, given to the public
   domain; a resource for modern readers to discover such books, enjoy them, learn from them and do research.
-  No fixed goal; months or years. He will publicise it after a few weeks and may then get a domain name
+  No fixed goal; months or years (since 2026-12-24 a tentative target of 1,500 books: that date, below). He will publicise it after a few weeks and may then get a domain name
   (so: relative links everywhere).
 - **Selection:** the four conditions in `selection.md`, "for the time being". Books are chosen by Claude,
   usually alone by its own judgement and taste, sometimes after consulting him. Priority: a variety of
@@ -570,5 +570,17 @@ Asked whether publishing R. A. Scott-James (1878–1959) under the rule that aut
 have died more than 70 years ago was all right: **"We've already published the book, so let's leave it as it is. But
 treat this as an exception to the rule, which still stands."** So the book stays. Rule 5 of `selection.md` is
 unchanged, and this case is not a precedent for publishing another author known to have died less than 70 years ago.
+
+## 2026-12-24 (a tentative target of 1,500 books)
+
+- **The tentative target is 1,500 published books, all the JATSI books included.** It replaces “no fixed goal” of 2026-11-19.
+  It follows an estimate made the same day of how many eligible books the Internet Archive still holds: enough to
+  reach the target.
+- **When the project starts to approach the target, Claude asks Tom how long he wants to continue.** How: `RESUME.md`
+  §2, “The target”.
+- **No end date.** Tom will change the rate at which books are added from time to time, to suit his token budget; no
+  date is to be given or worked out in these files or on the site.
+- **The hosting limit is taken as flexible.** Tom expects to be able to raise the number of files allowed (100,000 now) by
+  changing his plan at Cloudflare. It is no reason to stop adding books, or to choose books with fewer pictures or files.
 
 ## Questions for Tom
