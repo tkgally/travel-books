@@ -6057,11 +6057,13 @@
    "place": "London",
    "publisher": "Elliot Stock",
    "images": 198,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a sentence search: none. Rule 3: one print-on-demand reprint only. Rule 4: first-hand journey along the Labrador coast and up the Hamilton River. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto scan, 400 ppi. About 155 pp.; eight plates listed. Full scan check still to do.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   }
  ],
  "rejected": [
