@@ -292,7 +292,7 @@ python3 $R/tools/quality_audit.py report $C --final                   # once eve
 
 ## 8. Publish
 
-1. `python3 $R/tools/publish.py <slug>` (runs preflight again; moves `wip/<slug>` → `books/<slug>`; queue row; for version 1, the time in `data/published.json`, which orders the Books page's Newest — commit it).
+1. Sum the runs’ `cost` for the log and `metrics.md` first (`publish.py` removes `draft/` and `check/`). Then `python3 $R/tools/publish.py <slug>` (runs preflight again; moves `wip/<slug>` → `books/<slug>`; queue row; for version 1, the time in `data/published.json`, which orders the Books page's Newest — commit it).
 2. `log.md`: versions row with the preflight stamp and the audit result; waivers and reasons; known issues.
    `notes/metrics.md`: one row.
 3. Tests, commit, push, PR, merge. When the Pages run finishes, open the live book page once.
@@ -327,6 +327,7 @@ visibly differs from newer ones.
   paragraph after the block → `continues` in the JSON, set without an indent; `page-markup.md`, test `RunOnAfterVerse`). The
   22 earlier books whose logs name such paragraphs as a known issue look the same in the editions already (a paragraph after
   a block is set flush); their JSON can be given the mark when each is next revised.
+- A quotation’s paragraph that goes on over a page turn after a full stop is shown as two paragraphs (the compiler cannot tell; *Women of the Orient*, four places, 2026-12-24). A candidate for a markup, with a test.
 - A footnote printed in more than one paragraph: solved at the review after 205 books (`[[fn para]]`, `page-markup.md`; test `NoteParagraphs`). Earlier books typed such notes as one paragraph (*Journey through the Caucasus*, *A Journey from Merut*, *The Antipodes and Round the World*, *Ten Weeks in Japan*, *A Scandinavian Summer*): give them the mark when each is next revised.
 - Greek, Arabic or other scripts quoted in the text: transcribe in the script. Tried on a few words of Arabic (*A Land of Mosques and Marabouts*, 2026-11-20): Opus drafted them letter for letter, Maghrebi letters included (ڢ, گ, ک), and an Opus spot-read on crops checked them; digits are stored in reading order (a year printed reversed was marked `[[corr]]`). Rendering checked in the browser and the EPUB; a book with long passages is still untested. Open: the renderers do not tag such text with `lang`/`dir` (screen readers may pick the wrong voice): for a later session, with a test. Chinese script: *A Yankee on the Yangtze* (2026-11-22, about 400 characters in proverbs and the Sacred Edict) went through draft, corrections, judge and the builders; renders in the browser and the EPUB; spans tagged `lang` (test `test_han_script_tagged`); see `lessons.md` "Chinese or Japanese script". Japanese script (kanji,
   kana) will come with the JATSI books (`jatsi.md`): before the first book that has more than a few characters, try

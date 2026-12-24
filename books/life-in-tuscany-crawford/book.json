@@ -1,0 +1,243 @@
+{
+ "id": "life-in-tuscany-crawford",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Life in Tuscany",
+ "short_title": "Life in Tuscany",
+ "authors": [
+  {
+   "name": "Mabel Sharman Crawford",
+   "sort": "Crawford, Mabel Sharman",
+   "born": 1820,
+   "died": 1912
+  }
+ ],
+ "place": "New York",
+ "publisher": "Sheldon and Company",
+ "year": 1859,
+ "edition_statement": "American edition, “from the London edition” of the same year",
+ "regions": [
+  "Italy"
+ ],
+ "period": "1856",
+ "subjects": [
+  "society",
+  "customs",
+  "peasants",
+  "religion"
+ ],
+ "summary": "Mabel Sharman Crawford, an Irishwoman, spent ten months in Tuscany, and this book describes the country as she saw it in and around 1856. She writes of summer stays at the baths of Monte Catini, the sea-bathing town of Viareggio, and the Baths of Lucca, of a carnival at Pisa in a season of rain, and of the festivals and public walks of Florence. Longer chapters deal with society and the position of women, the homes, food, and work of the peasants, everyday customs, prices, and police rules, and religion, and one describes the charitable brotherhood of the Misericordia. The last two chapters are mainly history: Galileo and Michael Angelo, and the revolution of 1848–49. She was a Protestant, and her judgments of Italian morals and of the Roman Catholic Church are often severe.",
+ "source": {
+  "ia_identifier": "lifeintuscanymabel00crawrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   376,
+   377,
+   378,
+   379
+  ]
+ },
+ "omitted_from_reading": "The printed contents and the book’s title repeated above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The spelling is that of the American edition (“favorable”, “neighbors”, “traveler”). Italian and French words and names are as printed, without correction of the author’s Italian (“cativi”, “princepe”, “Guiseppe”, “San Miniata”); a few plain misprints in them are corrected and listed below.",
+  "Some spellings and wordings that may be the author’s or the printer’s are left as they stand: “acqueduct”, “threshhold”, “harrassed”, “deceipt”, “vary somewhat in equality” (p. 9), “there was voices heard” (p. 313), “loose” for lose, “reigns” for reins, “soi-distant”.",
+  "The contents follow the book’s own. The four longest chapters (III, VI, VII, and VIII) are divided here into sections with titles added for this edition; the book prints no divisions inside its chapters.",
+  "The book does not follow the order of her stay: the events it dates run from the carnival at Pisa early in 1856 to that October."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0021",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "front",
+   "n": 1
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0066",
+   "starts": "LUCCA rises",
+   "title": "The Town of Lucca"
+  },
+  {
+   "at": "p0076",
+   "starts": "But if the Lucchese",
+   "title": "The Serchio Valley and the Three Villages of the Baths"
+  },
+  {
+   "at": "p0087",
+   "starts": "Truly, however, those",
+   "title": "The Hills, the Chestnut Harvest, and the Emigrants"
+  },
+  {
+   "at": "p0095",
+   "starts": "Since the annexation",
+   "title": "The Grand Duke, Carlo Ludovico, and the End of the Season"
+  },
+  {
+   "at": "p0140",
+   "starts": "THE name of Italy",
+   "title": "Italian Character and Government"
+  },
+  {
+   "at": "p0146",
+   "starts": "But, injurious as",
+   "title": "The Position of Women, and a Florentine Widow"
+  },
+  {
+   "at": "p0153",
+   "starts": "In a country where",
+   "title": "The Education of Girls"
+  },
+  {
+   "at": "p0159",
+   "starts": "The idea of a girl",
+   "title": "Restrictions on Girls and Married Women"
+  },
+  {
+   "at": "p0166",
+   "starts": "In the summer of 1856",
+   "title": "Courtship and Marriage"
+  },
+  {
+   "at": "p0177",
+   "starts": "IN no country",
+   "title": "The Country and the Peasant’s House"
+  },
+  {
+   "at": "p0184",
+   "starts": "Seen through the medium",
+   "title": "Work, Food, and Land Tenure"
+  },
+  {
+   "at": "p0193",
+   "starts": "Though from the interior",
+   "title": "The Vine Disease"
+  },
+  {
+   "at": "p0199",
+   "starts": "Little is it",
+   "title": "Ignorance, Dress, Manners, and Country Society"
+  },
+  {
+   "at": "p0207",
+   "starts": "In addition to the vine",
+   "title": "Taxes, Conscription, Emigration, and Silk"
+  },
+  {
+   "at": "p0215",
+   "starts": "TUSCANY enjoys",
+   "title": "The Cost of Living"
+  },
+  {
+   "at": "p0220",
+   "starts": "The Tuscans may well",
+   "title": "Winter Cold and the Scaldino"
+  },
+  {
+   "at": "p0227",
+   "starts": "Throughout Tuscany, and",
+   "title": "Opinions of the English"
+  },
+  {
+   "at": "p0233",
+   "starts": "To one custom",
+   "title": "Shopping and Bargaining"
+  },
+  {
+   "at": "p0238",
+   "starts": "The universality of beggary",
+   "title": "Beggars, Language, and Music"
+  },
+  {
+   "at": "p0244",
+   "starts": "At Easter time, either",
+   "title": "Marriage Portions, Wives, and Window-Gazing"
+  },
+  {
+   "at": "p0251",
+   "starts": "The towns of San Miniata",
+   "title": "Titles for Sale, Beliefs, and Money"
+  },
+  {
+   "at": "p0257",
+   "starts": "In no part of Italy",
+   "title": "Police, Custom-Houses, and Spies"
+  },
+  {
+   "at": "p0263",
+   "starts": "Amongst the different ways",
+   "title": "Travel by Vetturino, Brigands, and Tourists"
+  }
+ ],
+ "ornaments": [
+  "p0025-1",
+  "p0042-1",
+  "p0043-1",
+  "p0066-1",
+  "p0103-1",
+  "p0104-1",
+  "p0119-1",
+  "p0120-1",
+  "p0139-1",
+  "p0140-1",
+  "p0176-1",
+  "p0177-1",
+  "p0214-1",
+  "p0215-1",
+  "p0275-1",
+  "p0306-1",
+  "p0324-1",
+  "p0325-1",
+  "p0337-1"
+ ],
+ "keep_hyphens": [
+  "p0031",
+  "p0184",
+  "p0199"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 4886,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "life-in-tuscany-crawford v1"
+ }
+}

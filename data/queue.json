@@ -6135,11 +6135,13 @@
    "place": "New York",
    "publisher": "Sheldon and Company",
    "images": 378,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: IA, HathiTrust page images, and the University of Michigan’s Making of America (page images with uncorrected OCR, which does not count); web search of a quoted sentence: nothing. Rule 3: a web search (with Open Library’s listing): London and New York 1859, and Read Books 2008 (print on demand). Rule 4: first-hand account of ten months’ residence (Monte Catini, Viareggio, Lucca, Pisa, Florence), partly by topic (society, the peasant, religion); the last two chapters, on Galileo and Michael Angelo and on the late revolution (from p. 301), are mainly history. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California color scan, 500 ppi, clear. American edition, with a note to it after the author’s introduction; the London edition (Smith, Elder, 1859) is on IA only in Google and DLI copies seen in the search (lifeintuscany04crawgoog and others, editions not checked). x, 339 pages, about 85,000 words; no illustrations listed. Folios followed through the OCR text: no gap. Italian phrases, footnotes at the page foot. The author was Irish (Crawfordsburn, County Down). Full scan check still to do.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "order": 416,
