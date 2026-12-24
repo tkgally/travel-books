@@ -1,0 +1,132 @@
+{
+ "id": "women-of-the-orient-houghton",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Women of the Orient",
+ "subtitle": "An Account of the Religious, Intellectual, and Social Condition of Women in Japan, China, India, Egypt, Syria, and Turkey",
+ "short_title": "Women of the Orient",
+ "authors": [
+  {
+   "name": "Ross C. Houghton",
+   "sort": "Houghton, Ross C."
+  }
+ ],
+ "place": "Cincinnati",
+ "publisher": "Cranston and Stowe",
+ "year": 1877,
+ "edition_statement": "Later printing, undated (copyright 1877 by Hitchcock & Walden; preface dated September 1877)",
+ "regions": [
+  "Japan",
+  "China",
+  "India",
+  "Egypt",
+  "Syria",
+  "Lebanon",
+  "Israel",
+  "Palestine",
+  "Turkey"
+ ],
+ "period": "1873–74",
+ "subjects": [
+  "Women",
+  "Marriage customs",
+  "Education",
+  "Missions"
+ ],
+ "collection": "jatsi",
+ "summary": "Ross C. Houghton, an American minister, went round the world in 1873–74 with the Methodist bishop W. L. Harris, visiting mission stations in Japan, China, India, Egypt, Syria, and Turkey. The book is not a narrative of the journey but an account, arranged by subject, of the lives of women in those countries: religion, birth, infanticide, education, foot-binding, marriage, polygamy, houses, seclusion, dress, prostitution, labor, widowhood, suttee, and funerals. The preface says that it is chiefly the result of his own observation, but a large part is quoted or drawn from other books, periodicals, and letters, with scattered passages on what he saw himself. The last chapters are about American women’s missionary societies, their schools, and their medical work; the final one is by Clara A. Swain, a physician at Bareilly. He writes as a supporter of missions, and many of his judgments on the peoples and religions are severe.",
+ "source": {
+  "ia_identifier": "womenoforientacc00houg",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   513
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0503",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [
+  "p0009-1",
+  "p0023-1",
+  "p0071-1",
+  "p0149-1",
+  "p0180-1",
+  "p0222-1",
+  "p0271-1",
+  "p0326-1",
+  "p0362-1",
+  "p0394-1",
+  "p0421-1",
+  "p0458-1"
+ ],
+ "notes_on_text": [
+  "The scanned copy was printed from worn plates. A few letters and punctuation marks that are missing from the print have been supplied; the JSON marks each of them.",
+  "Chapter XXV is by Clara A. Swain. Many passages elsewhere are quoted from other books, periodicals, and letters, some without a named source; those the book prints in smaller type are set as quotations.",
+  "The small pictures at the openings of eleven chapters have no captions and are not in the printed list of illustrations. Some captions differ a little from the entries in that list."
+ ],
+ "omitted_from_reading": "The cover, the printed contents and list of illustrations, the book’s title above Chapter I, and the index are in the JSON only.",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 6190,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "women-of-the-orient-houghton v1"
+ }
+}

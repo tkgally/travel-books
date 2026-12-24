@@ -5903,11 +5903,13 @@
    "place": "Cincinnati",
    "publisher": "Cranston and Stowe",
    "images": 514,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-23",
    "eligibility": "JATSI 44. Vetted 2026-12-23 (Opus subagent). Rules 2 and 3 met as far as checked; rule 4 met only in part (kind mixed). Rule 1: from metadata and OCR text only, no page image looked at: IA’s page-number file gives one constant offset from p. 4 to p. 496, so no gap in the folios. Rule 2: pg_catalog.csv (whole), The Online Books Page (page images only), a quoted-sentence web search (p. 400): no reading text. Rule 3: Open Library and a web search show only the printings of 1877 and print on demand (Kessinger 2007, Creative Media Partners and Franklin Classics 2018). Rule 4: arranged by subject, not a narrative; the preface says it is chiefly from the author’s own observation on a tour of the world in 1873–74, with much quoted from other books, which the preface lists. Not checked: Wikisource (rate-limited), A Celebration of Women Writers, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Princeton Theological Seminary scan. About 135,000 words, 496 pages, 25 chapters, about 60 engravings by the printed list, many in the text: count them at the scan check. Long quotations, some without a source named. Passages read in the middle of the OCR: things seen (a funeral procession at Hankow, a burial outside Foochow, visits to houses in India) stand beside general description; the judgements are those of a missionary supporter of the time. Other copies: cu31924023537560 (Cornell, the one JATSI links), womenoforientacc0000houg, and two Google scans. This copy is a later printing: its title page reads Cranston and Stowe, Cincinnati, and Hunt and Eaton, New York, without a date by the OCR; copyright 1877 by Hitchcock and Walden, the first publishers. 350 ppi. Chosen before Dixon, The Land of the Morning (n 61), which has a proofread text on Wikisource and was reprinted (Scholarly Resources 1973, Ganesha 2003). Full scan check still to do.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "order": 403,
@@ -6135,6 +6137,36 @@
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: IA, HathiTrust page images, and the University of Michigan’s Making of America (page images with uncorrected OCR, which does not count); web search of a quoted sentence: nothing. Rule 3: a web search (with Open Library’s listing): London and New York 1859, and Read Books 2008 (print on demand). Rule 4: first-hand account of ten months’ residence (Monte Catini, Viareggio, Lucca, Pisa, Florence), partly by topic (society, the peasant, religion); the last two chapters, on Galileo and Michael Angelo and on the late revolution (from p. 301), are mainly history. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California color scan, 500 ppi, clear. American edition, with a note to it after the author’s introduction; the London edition (Smith, Elder, 1859) is on IA only in Google and DLI copies seen in the search (lifeintuscany04crawgoog and others, editions not checked). x, 339 pages, about 85,000 words; no illustrations listed. Folios followed through the OCR text: no gap. Italian phrases, footnotes at the page foot. The author was Irish (Crawfordsburn, County Down). Full scan check still to do."
+  },
+  {
+   "order": 416,
+   "ia": "bynileeuphratesr00geeruoft",
+   "slug": "by-nile-and-euphrates-geere",
+   "title": "By Nile and Euphrates: A Record of Discovery and Adventure",
+   "author": "H. Valentine Geere",
+   "year": 1904,
+   "place": "Edinburgh",
+   "publisher": "T. & T. Clark",
+   "images": 450,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: HathiTrust page images only; web search of a quoted sentence: nothing; ctesiphon.com has a page about the book that is not its text (about 1,300 words, scripts included). Rule 3: Open Library lists only the 1904 edition; two web searches found no reprint. Rule 4: first-hand: the author’s service with the University of Pennsylvania’s excavations at Nippur from 1895, a season in Egypt between, Baghdad, camp life at Niffer, and the caravan journeys between Baghdad and Syria; ch. XI is partly on the results of the digging, and the last chapter partly argues for British excavation and trade. Not checked: Wikisource (rate-limited), Faded Page (search gave no usable answer), WorldCat, Distributed Proofreaders.",
+   "note": "Toronto scan, 500 ppi, one text page looked at: clean and sharp. xii, 355 pages, about 95,000 words; nineteen numbered chapters without titles, a glossary (table layout) at the end. Folios followed through the OCR text: no gap (pp. 1–355). Frontispiece and 33 further illustrations listed (photographs, plans, two sketch maps); plate leaves found by the OCR text at every one of the 33 places, with an extra pair at leaves 192–193 (key to the plan of Nippur): that the folded maps and plans are whole is to be checked on the scan. Arabic words in italics. A second scan, bynileeuphratesr00geer (448 images), has the same folios; also bynileandeuphra00geergoog and bynileeuphrates0000hval. Full scan check still to do."
+  },
+  {
+   "order": 417,
+   "ia": "missionarypionee00payn_1",
+   "slug": "missionary-pioneering-in-bolivia-payne-wilson",
+   "title": "Missionary Pioneering in Bolivia, with Some Account of Work in Argentina",
+   "author": "Will Payne and Chas. T. W. Wilson",
+   "year": 1904,
+   "place": "London",
+   "publisher": "H. A. Raymond",
+   "images": 270,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: not listed; web search of a quoted sentence: nothing; Princeton Theological Commons has the scan. Rule 3: a web search found only the 1904 edition. Rule 4: first-hand: the overland journeys of two missionaries (Plymouth Brethren) by train, mule, and coach from Buenos Aires by Tucuman, Jujuy, and Tupiza to Sucre, Potosi, Oruro, Cochabamba, and La Paz, from 1895; chapters signed by one or other author, one (III) also by two companions; the last two chapters (pp. 134–148) are on mining, commerce, and the state of religion, with documents quoted. Not checked: Open Library (no answer), Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Illinois scan, 500 ppi; one text page and one plate looked at: clear, paper browned. iv, 148 pages, only about 35,000 words. Leaf count and folios in the OCR text agree with pp. 5–148 complete and 47 plate leaves among them, besides the frontispiece and a map of South America; about 55 photographs, some plates with two, some printed sideways. Page 1 begins the introduction. Quechua and Spanish words. Strongly Protestant: much on the Roman Catholic clergy. Other scans: missionarypionee00payn (Connecticut, 400 ppi), missionarypionee01payn (Duke, 360 ppi), missionarypionee00payn_0 (Princeton). Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7662,6 +7694,30 @@
   {
    "title": "Archibald Forder, Ventures among the Arabs (1905, 1909), venturesamongara00forduoft",
    "why": "reprinted by Gorgias Press, 2002 (rule 3; from a web search); 2026-12-24"
+  },
+  {
+   "title": "L. Crookall, British Guiana; or, Work and Wanderings among the Creoles and Coolies (1898), britishguianaorw00croorich",
+   "why": "pp. 160–161 missing from the California scan by the folios in the OCR text (three Google copies and two Digital Library of India copies not checked for them), and much of it general description and sermon rather than the author’s own experience; not a reprint case (print on demand only): could be looked at again; 2026-12-24"
+  },
+  {
+   "title": "Frank Bolles, From Blomidon to Smoky, and Other Papers (1894), blomidontosmoky00boll",
+   "why": "only the first 105 of about 278 pages are travel (Nova Scotia and Cape Breton); the rest are essays on birds (rule 4); 2026-12-24"
+  },
+  {
+   "title": "Charles Ives, The Isles of Summer; or, Nassau and the Bahamas (1880), islesofsummerorn00ives",
+   "why": "mainly chapters by subject (plants, fishes, corals, climate, health) with weather tables, not the author’s own experience (rule 4); 2026-12-24"
+  },
+  {
+   "title": "M. W. Hilton-Simpson, Land and Peoples of the Kasai (1911), landpeoplesofkas00hilt",
+   "why": "Project Gutenberg 76192 (rule 2); 2026-12-24"
+  },
+  {
+   "title": "Marcus R. P. Dorman, A Journal of a Tour in the Congo Free State (1905), journaloftourinc00dormiala",
+   "why": "Project Gutenberg 15240 (rule 2); 2026-12-24"
+  },
+  {
+   "title": "William Taylor, Scenes and Adventures in Affghanistan (1842), scenesadventures00taylrich",
+   "why": "Project Gutenberg 33496 (rule 2); 2026-12-24"
   }
  ]
 }
