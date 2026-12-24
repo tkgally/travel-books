@@ -1,0 +1,183 @@
+{
+ "id": "camping-in-crete-trevor-battye",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Camping in Crete",
+ "subtitle": "With Notes upon the Animal and Plant Life of the Island",
+ "short_title": "Camping in Crete",
+ "authors": [
+  {
+   "name": "Aubyn Trevor-Battye",
+   "sort": "Trevor-Battye, Aubyn",
+   "born": 1855,
+   "died": 1922
+  }
+ ],
+ "place": "London",
+ "publisher": "Witherby & Co.",
+ "year": 1913,
+ "edition_statement": "First edition",
+ "regions": [
+  "Crete"
+ ],
+ "period": "1908–09",
+ "subjects": [
+  "camping",
+  "natural history",
+  "mountains",
+  "monasteries",
+  "caves"
+ ],
+ "summary": "Aubyn Trevor-Battye, an English naturalist, describes journeys in Crete, most of them made in May and June of one year, probably 1909. He rode with hired mule-boys and slept in a sleeping-bag, in monasteries, or at the stations of the Civil Guard. From Canea he visited the plain of Hómalo, the snow of the White Mountains, and the monastery of Goniá; he went round the west and south coasts by steamer, climbed Mount Ida, crossed the east of the island to Sitía, and went from Candia to Sphakiá and up the gorge of Samaría, where he bought two young wild goats. He writes about birds, plants, rocks, and village life; politics and excavation, he says in the preface, are left out. The last sixty pages are notes on birds, plants, harbours, farming, the people, and travelling, with chapters on caves and mammals by Dorothea M. A. Bate.",
+ "source": {
+  "ia_identifier": "campingincretewi00trev",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   407
+  ]
+ },
+ "leaf_order": [
+  [
+   "p0259",
+   "p0258"
+  ],
+  [
+   "p0227",
+   "p0226"
+  ]
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the index are in the JSON only.",
+ "notes_on_text": [
+  "The spelling and accents of Cretan names vary in the book (Akrotiri and Akrotíri, Retimo and Rétimo), and are given as printed; the author explains his spelling in the Introduction. The Greek words are also as printed, with their errors.",
+  "The journeys are dated by day and month, not by year. The weekdays given (Tuesday, 1 June, and Thursday, 1 July) fit 1909; the author mentions a first visit in March 1908.",
+  "On p. 151, in the sentence beginning “A journey such as we are making now”, two printed lines seem to have changed places: “takes us through Candia, Temenós, Pediádha,” should probably come before “Vianó, Hierápetras, Sitía”. The text is as printed.",
+  "A note at the foot of p. xviii, printed without a mark in the text, stands after the paragraph that runs on to p. xix. The third note on p. 174 is printed without its mark, which has been supplied.",
+  "The contents of this edition add the map to the printed list. The names on the folding map cannot be read at the size shown here; they can be read in the scan."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0031",
+   "kind": "part"
+  },
+  {
+   "at": "p0125",
+   "kind": "part"
+  },
+  {
+   "at": "p0149",
+   "kind": "part"
+  },
+  {
+   "at": "p0203",
+   "kind": "part"
+  },
+  {
+   "at": "p0253",
+   "kind": "part"
+  },
+  {
+   "at": "p0325",
+   "kind": "part"
+  },
+  {
+   "at": "p0391",
+   "kind": "index",
+   "title": "Index (half-title)"
+  },
+  {
+   "at": "p0393",
+   "kind": "index"
+  },
+  {
+   "at": "p0401",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0352",
+   "starts": "I. Small",
+   "title": "I. Small Flowering Plants",
+   "editor": false
+  },
+  {
+   "at": "p0356",
+   "starts": "II. Trees",
+   "title": "II. Trees and Shrubs",
+   "editor": false
+  },
+  {
+   "at": "p0361",
+   "starts": "III. Forests",
+   "title": "III. Forests",
+   "editor": false
+  },
+  {
+   "at": "p0362",
+   "starts": "IV. Some",
+   "title": "IV. Some Cretan Plants",
+   "editor": false
+  },
+  {
+   "at": "p0367",
+   "starts": "V. Principal",
+   "title": "V. Principal Writers on Cretan Plants",
+   "editor": false
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 5755,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "camping-in-crete-trevor-battye v1"
+ }
+}
