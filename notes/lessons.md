@@ -147,6 +147,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A pale Google-style scan can have single openings where the upright strokes are gone (*Across France in a Caravan*, 2026-12-24: four leaves unreadable even in the jp2, no other copy; book `waiting`). Ask the scan check of a pale scan to measure or look at every leaf for lost strokes, not only the pages it samples.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+- A plate bound between a sentence ending “like this:” and the drawing it introduces: `leaf_order` reads the plate’s leaf earlier (*Camping in Crete* p. 159, 2026-12-24: caught by the rendered look).
 - A text page missing next to a plate can hide in the numbering: the scan check counted an unnumbered plate as the missing page (*Orchid Hunter* p. 10, 2026-12-23; preflight `folios` passed it too; found by the rendered look, where the sentence did not run on). Compare each plate with the List of Illustrations' “To face page”, and read the join across every plate.
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
 - A leaf taken from another scan (`extra_leaves`): look at that one leaf alone before using it. A strip of several leaves sorted wrongly put the title verso in place of the dedication (*From Saranac to the Marquesas*, 2026-11-30); the draft's `[[blank]]` showed it.
@@ -338,6 +339,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Pictures set into the text column (halftones, wood engravings, sketches): the Sonnet pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
 
 ## Trigger: footnotes
+- Two lines of verse quoted in a footnote go in the note’s one line: typed with `[[fn para]]` they become two paragraphs (*Life in Tuscany*, 2026-12-24).
 - Endnote numbers in the text (`<sup>N</sup>`): list them by script for a gap or a repeat. In *From Saranac to the Marquesas* (2026-11-30) the gap was a misread (37 typed 87), and one repeat was printed (88 twice): settle each on the scan.
 
 - A chapter that ends on a page where the next one begins (two-column books, *Japan in Yezo*: 7 pages): its notes, typed at the page end, fall into the next chapter and nothing pairs. Put such a `[[fn]]` line just before the next chapter's `#` heading on that page (the compiler accepts it there).

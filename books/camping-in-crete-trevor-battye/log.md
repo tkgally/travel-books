@@ -4,7 +4,7 @@ IA: campingincretewi00trev.
 Eligibility: re-checked 2026-12-24 (queue row, vetted this week; a web search for a text or reprint found none; HathiTrust has page images only).
 
 ## Status
-Stage (c): preflight PASS, re-transcription check done, rendered look. Next: publish.
+Published, version 1 (2026-12-24).
 
 ## Page map
 See scan-check.md.
