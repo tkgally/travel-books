@@ -1,0 +1,138 @@
+{
+ "id": "japanese-life-in-town-and-country-knox",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Japanese Life in Town and Country",
+ "short_title": "Japanese Life in Town and Country",
+ "authors": [
+  {
+   "name": "George William Knox",
+   "sort": "Knox, George William",
+   "born": 1853,
+   "died": 1912
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "G. P. Putnam’s Sons",
+ "year": 1908,
+ "edition_statement": "The printing of September 1908 (first published 1904)",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1877–93",
+ "summary": "TODO",
+ "source": {
+  "ia_identifier": "japaneselifeinto00knox_0",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   13,
+   14,
+   351
+  ],
+  "extra_leaves": {
+   "p0327a": {
+    "ia_identifier": "japaneselifeint00knox",
+    "n": 321,
+    "what": "printed p. 266, missing from the scan"
+   },
+   "p0327b": {
+    "ia_identifier": "japaneselifeint00knox",
+    "n": 322,
+    "what": "printed p. 267, missing from the scan"
+   }
+  }
+ },
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Series List"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0017",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface",
+   "title": "Acknowledgment"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents",
+   "title": "Illustrations"
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0331",
+   "kind": "index"
+  },
+  {
+   "at": "p0339",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0012-1",
+ "ornaments": [
+  "p0021-1",
+  "p0022-1",
+  "p0023-1",
+  "p0024-1",
+  "p0027-1",
+  "p0037-1",
+  "p0038-1",
+  "p0045-1",
+  "p0046-1",
+  "p0053-1",
+  "p0067-1",
+  "p0068-1",
+  "p0091-1",
+  "p0092-1",
+  "p0113-1",
+  "p0114-1",
+  "p0140-1",
+  "p0141-1",
+  "p0158-1",
+  "p0159-1",
+  "p0178-1",
+  "p0179-1",
+  "p0195-1",
+  "p0196-1",
+  "p0229-1",
+  "p0230-1",
+  "p0248-1",
+  "p0288-1",
+  "p0289-1",
+  "p0309-1",
+  "p0310-1",
+  "p0327b-1",
+  "p0331-1",
+  "p0337-1"
+ ],
+ "omitted_from_reading": "The series list, half-titles, printed contents, list of illustrations, index, and publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Printed pages 266 and 267, the last two pages of the text, are missing from the scan used; they are taken from the University of Toronto copy of the 1904 printing, which has the same setting."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ]
+}

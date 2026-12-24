@@ -1,0 +1,111 @@
+# tess_compare: 311 pages; 82 word items; 14 pitch items; 0 empty items; 10 passage items
+## Passages
+p0012: twice?   the file has words tesseract does not read: “the entrance to the imperial gardens tokyo …” (7 words)
+p0015: lost?    tesseract reads words the file lacks: “ray of pr eh cat rh jun …” (7 words)
+p0033: twice?   the file has words tesseract does not read: “the home of buddhist monk tenanted by foreigners …” (8 words)
+p0095: twice?   the file has words tesseract does not read: “the approach to the shrine nikko …” (6 words)
+p0133: twice?   the file has words tesseract does not read: “but in our thought so is it …” (7 words)
+p0203: twice?   the file has words tesseract does not read: “stubby pony shod with straw and laden with …” (10 words)
+p0213: twice?   the file has words tesseract does not read: “farce before the wife of the shogun …” (7 words)
+p0297: twice?   the file has words tesseract does not read: “of the eye and of the memory …” (7 words)
+p0301: twice?   the file has words tesseract does not read: “the prince of mito corrects statement in the …” (9 words)
+p0313: twice?   the file has words tesseract does not read: “the moat where the lotus grew …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0331: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0332: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0333: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0334: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0335: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0336: pitch 40 against the book's 46 (0.87): small type typed as body text?
+p0339: pitch 24 against the book's 46 (0.52): small type typed as body text?
+p0340: pitch 32 against the book's 46 (0.70): small type typed as body text?
+p0341: pitch 32 against the book's 46 (0.70): small type typed as body text?
+p0342: pitch 32 against the book's 46 (0.70): small type typed as body text?
+p0343: pitch 24 against the book's 46 (0.52): small type typed as body text?
+p0344: pitch 33 against the book's 46 (0.72): small type typed as body text?
+p0327a: 31 lines set closer from y 248 (gap under 0.96 of the book's 46): small type typed as body text?
+p0327b: 18 lines set closer from y 229 (gap under 0.96 of the book's 46): small type typed as body text?
+## Words
+p0015: print?   file “The”, tesseract “Tbe”
+p0019: print?   file “Transactions”, tesseract “Zvansactions”
+p0019: print?   file “The”, tesseract “Zhe”
+p0035: print?   file “mediæval”, tesseract “medizeval”
+p0046: print?   file “WHILE”, tesseract “HILE”
+p0054: print?   file “Shogun”, tesseract “Skogun”
+p0065: print?   file “samurai”, tesseract “samuvaz,”
+p0065: print?   file “samurai”, tesseract “samuraz”
+p0074: print?   file “samurai”, tesseract “samurat.”
+p0076: print?   file “samurai”, tesseract “samurvaz”
+p0076: print?   file “samurai”, tesseract “samuraz,”
+p0077: print?   file “samurai”, tesseract “samurvaz”
+p0080: print?   file “samurai”, tesseract “samurat”
+p0084: print?   file “samurai”, tesseract “samuraz”
+p0084: print?   file “samurai”, tesseract “samuraz”
+p0089: print?   file “samurai”, tesseract “samuraz,”
+p0094: print?   file “formulæ”, tesseract “formule”
+p0098: print?   file “æsthetic”, tesseract “zsthetic”
+p0110: print?   file “mediæval”, tesseract “medizeval”
+p0114: print?   file “samurai”, tesseract “samuvaz,”
+p0114: print?   file “samurai”, tesseract “samuraz,”
+p0126: print?   file “Shogun”, tesseract “Shoguz”
+p0159: print?   file “samurai”, tesseract “samurat.”
+p0161: print?   file “samurai”, tesseract “samuraz”
+p0161: print?   file “samurai”, tesseract “samuraz”
+p0161: print?   file “samurai”, tesseract “Samurat”
+p0163: print?   file “samurai”, tesseract “samuvaz.”
+p0163: print?   file “samurai”, tesseract “samuraz,”
+p0163: print?   file “samurai”, tesseract “samuraz,”
+p0167: print?   file “samurai”, tesseract “samuraz”
+p0168: print?   file “samurai”, tesseract “samuraz”
+p0168: print?   file “samurai”, tesseract “samuraz”
+p0169: print?   file “samurai”, tesseract “samuraz”
+p0171: print?   file “samurai”, tesseract “samurvaz”
+p0173: print?   file “koku”, tesseract “foku'”
+p0173: print?   file “samurai”, tesseract “samuraz”
+p0173: print?   file “koku”, tesseract “Zoku”
+p0174: print?   file “clerk”, tesseract “aclerk”
+p0176: print?   file “samurai”, tesseract “samurvaz”
+p0179: print?   file “samurai”, tesseract “samuraz”
+p0184: print?   file “ronin”, tesseract “vonin,”
+p0186: print?   file “samurai”, tesseract “samuraz.”
+p0192: print?   file “Shogun”, tesseract “Shoguz”
+p0192: print?   file “Shoguns”, tesseract “Shogums”
+p0195: print?   file “samurai”, tesseract “samuraz”
+p0196: print?   file “samurai”, tesseract “samuraz”
+p0196: print?   file “samurai”, tesseract “samuvai”
+p0196: print?   file “samurai”, tesseract “samuvaz”
+p0202: print?   file “æsthetic”, tesseract “zesthetic,”
+p0207: print?   file “samurai”, tesseract “samuraz”
+p0207: print?   file “samurai”, tesseract “samuraz”
+p0209: print?   file “fêtes”, tesseract “fétes.”
+p0210: print?   file “samurai”, tesseract “samuvaz”
+p0212: print?   file “samurai”, tesseract “samuraz,”
+p0212: print?   file “samurai”, tesseract “samurat,”
+p0218: print?   file “samurai”, tesseract “samurat”
+p0219: print?   file “samurai”, tesseract “samuraz”
+p0219: print?   file “samurai”, tesseract “samuraz,”
+p0221: print?   file “samurai”, tesseract “samuraz”
+p0222: print?   file “samurai”, tesseract “samuraz”
+p0224: print?   file “samurai”, tesseract “samuraz”
+p0226: print?   file “samurai”, tesseract “samuraz,”
+p0228: print?   file “samurai”, tesseract “samuraz”
+p0228: print?   file “samurai”, tesseract “samuvaz”
+p0231: print?   file “samurai”, tesseract “samuraz,”
+p0244: print?   file “samurai”, tesseract “samuvaz,”
+p0282: print?   file “samurai”, tesseract “samuraz”
+p0297: print?   file “mediæval”, tesseract “medizeval”
+p0308: print?   file “samurai”, tesseract “samuvaz”
+p0310: print?   file “æsthetic”, tesseract “zesthetic”
+p0316: print?   file “fêtes”, tesseract “fétes.”
+p0322: print?   file “samurai”, tesseract “samurat,”
+p0322: print?   file “samurai”, tesseract “samuvaz,”
+p0327a: print?   file “East”, tesseract “Kast”
+p0327a: print?   file “East”, tesseract “Kast.”
+p0327a: print?   file “development”, tesseract “velopment,”
+p0339: print?   file “and”, tesseract “ané”
+p0340: print?   file “Illuminating”, tesseract ““Tiluminating”
+p0342: print?   file “Banner”, tesseract “Banne>.”
+p0343: print?   file “quarter”, tesseract “uarter”
+p0343: print?   file “deal”, tesseract “deat,”
+p0344: print?   file “Bard”, tesseract “Barp.”

@@ -5968,11 +5968,12 @@
    "place": "Edinburgh and London",
    "publisher": "William Blackwood and Sons",
    "images": 474,
-   "status": "in progress",
+   "status": "waiting",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, a sentence search: no reading text. Rule 3: only 1892–1893 editions and print on demand. Rule 4: first-hand: a winter journey by horse-drawn caravan from Bordeaux to Genoa. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi, the only copy on IA; print pale: look at full-size images first. About 406 pp., 25 chapters, 50 illustrations by John Wallace (7 full-page), a route map, a publisher’s catalogue. Full scan check still to do.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "waiting_for": "another copy of printed pp. 148, 149, 156, and 157 (leaves p0172, p0173, p0180, p0181): unreadable in the only IA scan (2026-12-24, checked at full resolution)"
   },
   {
    "order": 407,
@@ -5984,10 +5985,11 @@
    "place": "London",
    "publisher": "William Heinemann",
    "images": 396,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page (page images only), Wikisource, a sentence search: no reading text. Rule 3: only the 1909 editions and print on demand. Rule 4: first-hand: a journey and residence in the Gold Coast and Ashanti with a survey party. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Illinois scan, 500 ppi, second impression. 368 pp., well over 100 photographs (some sideways), maps: many crops. Second copy wetwoinwestafri00gugggoog. Full scan check still to do."
+   "note": "University of Illinois scan, 500 ppi, second impression. 368 pp., well over 100 photographs (some sideways), maps: many crops. Second copy wetwoinwestafri00gugggoog. Full scan check still to do.",
+   "started": "2026-12-24"
   },
   {
    "order": 408,
