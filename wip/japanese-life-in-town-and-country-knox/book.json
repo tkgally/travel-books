@@ -21,7 +21,10 @@
   "Japan"
  ],
  "period": "1877–93",
- "summary": "TODO",
+ "summary": [
+  "George William Knox (1853–1912), an American who spent fifteen years in Japan as a missionary, wrote these fifteen chapters during the Russo-Japanese War. The first ten are mostly on history, religion, and ethics, with long translations from Japanese books and a popular sermon.",
+  "The later chapters draw more on his own experience: a stay of some weeks in Tosa, where he lodged in a samurai’s house, and accounts of farmers, artisans, merchants, inns, women, servants, language, schools, and Tokyo. He argues that the Japanese are not inscrutable, and makes general judgments about “Orientals” of a kind common at the time."
+ ],
  "source": {
   "ia_identifier": "japaneselifeinto00knox_0",
   "contributor": "Princeton Theological Seminary Library",
@@ -85,6 +88,10 @@
   {
    "at": "p0339",
    "kind": "advertisements"
+  },
+  {
+   "at": "p0343",
+   "kind": "advertisements"
   }
  ],
  "frontispiece": "p0012-1",
@@ -134,5 +141,16 @@
    "date": "2026-12-24",
    "note": "First publication."
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 5342,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japanese-life-in-town-and-country-knox v1"
+ }
 }

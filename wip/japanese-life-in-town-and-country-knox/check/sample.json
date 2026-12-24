@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "japanese-life-in-town-and-country-knox",
+ "bookdir": "wip/japanese-life-in-town-and-country-knox",
+ "version": 1,
+ "seed": "japanese-life-in-town-and-country-knox v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 66700,
+ "strata": {
+  "book": {
+   "words": 66700,
+   "pages": 270,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0027",
+   "words": 143,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0084",
+   "words": 246,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0104",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0139",
+   "words": 254,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0183",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0202",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0221",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0226",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0235",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0239",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0243",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0253",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0257",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0262",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0271",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0303",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0308",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0316",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0327",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0332",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-life-in-town-and-country-knox",
+   "leaf": "p0342",
+   "words": 243,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
