@@ -6024,10 +6024,11 @@
    "place": "London",
    "publisher": "Hurst & Blackett",
    "images": 422,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; a sentence search: nothing. Rule 3: only the editions of 1910 and 1911. Rule 4: first-hand residence and river journeys on the White and Blue Nile from 1901. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of California scan, 500 ppi. About 327 pp.; 32 plates listed (not looked at). Use this scan, not fiveyearsinsudan00foth (seems to lack a plate). Full scan check still to do."
+   "note": "University of California scan, 500 ppi. About 327 pp.; 32 plates listed (not looked at). Use this scan, not fiveyearsinsudan00foth (seems to lack a plate). Full scan check still to do.",
+   "started": "2026-12-24"
   },
   {
    "order": 410,
@@ -6064,6 +6065,40 @@
    "started": "2026-12-24",
    "version": 1,
    "published": "2026-12-24"
+  },
+  {
+   "order": 412,
+   "from": "jatsi",
+   "jatsi": 192,
+   "ia": "morequeerthingsa00sladrich",
+   "slug": "more-queer-things-about-japan-sladen-lorimer",
+   "title": "More Queer Things about Japan",
+   "author": "Douglas Sladen and Norma Lorimer",
+   "year": 1905,
+   "place": "London",
+   "publisher": "Anthony Treherne & Co.",
+   "images": 650,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "JATSI 192. Vetted 2026-12-24 (Opus subagent). Rules 2 and 3 met as far as checked; rule 4 met only in part (kind mixed). Rule 1 met as far as checked: University of California scan, 500 ppi, the Peace Edition of 1905 that JATSI lists; IA’s page-number file runs to p. 483, and its jumps fall at plates and part titles; about 20 leaves looked at, clear. One plate is not whole in it (see note). Rule 2: pg_catalog.csv (whole; other books of theirs only), The Online Books Page (page images only), Wikisource search (nothing), a quoted-sentence web search (p. 37): no reading text. Rule 3: Open Library and a web search show only the printings of 1904 and 1905 and print on demand (Nabu 2010, Arkose 2015). Rule 4: Part I (Lorimer, pp. 3–about 130) and Part IV (Sladen, pp. 318–456) are topical sketches from the authors’ own stay in Japan; Part II is a Japanese life of Napoleon and other lives, translated; Part III is Will Adams’s letters of 1611–17 with Saris’s narrative. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
+   "note": "About 483 numbered pages and a long front matter (a chronicle of the war with Russia and the peace terms, in list form); about 125,000 words. The sequel to Queer Things about Japan (n 180): leave some books between the two. Part II translated by Yoshio Markino (printed Yoshio Marking), who died in 1956: say so in notes_on_text (notes/jatsi.md). 24 double-page plates, each on two facing leaves; Japanese script inside the plates. In this copy the printed side of the plate at pp. 158–159 (Napoleon burning the British Ambassador) was not photographed, only its back: take it from morequeerthingsa00slad (UC, 400 ppi, the first edition of 1904), leaves n257–n258, where it is clear. The 1904 edition also has a coloured frontispiece and four coloured double-page plates that the Peace Edition leaves out (two seen, at pp. 98 and 340). The Adams letters are in old spelling: keep it. Other copies: cu31924023496510 (Cornell, the JATSI link, also the Peace Edition though catalogued as 1904), peaceeditionofmo0000doug, two Google scans. No scandata file in the item. Full scan check still to do."
+  },
+  {
+   "order": 413,
+   "from": "jatsi",
+   "jatsi": 105,
+   "ia": "wanderingwordsre00arno",
+   "slug": "wandering-words-arnold",
+   "title": "Wandering Words",
+   "author": "Sir Edwin Arnold",
+   "year": 1894,
+   "place": "London",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 474,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "JATSI 105. Vetted 2026-12-24 (Opus subagent). Lower priority: rule 3 NOT met. Rule 1 met as far as checked: University of California scan, 400 ppi; IA’s page-number file shows no gap other than plates and unnumbered chapter openings to p. 371; ten leaves looked at, clear. Rule 2: pg_catalog.csv (whole; no match), The Online Books Page (no entry), Wikisource search (nothing), a quoted-sentence web search (p. 152): no reading text. Rule 3: reprinted by Books for Libraries Press, 1972 (Open Library; Essay Index Reprint Series). Rule 4 met in part: twenty papers from the Daily Telegraph and magazines. Hawaii, the Lick Observatory, the Nile, the Holy Land, Indian princes, Japan (three papers), and India are mostly from the author’s own travels; others are tales told as true (India, the Cornish coast), country life in England, and an essay on oriental story-tellers. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
+   "note": "372 pp. and a publisher’s catalogue of over 20 pp. at the end; about 90,000 words. 22 full-page plates by the printed list, and the plate leaves in the page-number file agree (21 and the frontispiece); about 20 smaller pictures in the text, some with text beside them. Hindustani and Japanese words in italics; English dialect speech; quotations in smaller type. Little of it is about Japan. The other copies are a Google scan (wanderingwordsr00bootgoog) and two from the Digital Library of India. Full scan check still to do."
   }
  ],
  "rejected": [

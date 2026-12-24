@@ -4,8 +4,8 @@ IA: queerthingsabout00sladrich.
 Eligibility: re-checked 2026-12-24 (queue row, vetted this week).
 
 ## Status
-Stage (a): scan checked, pages cached in Drive, drafts running (Opus, `draft/`).
-Next step: normalize.py, pages/, move_pictures.py, tess_compare.py, spot-read.
+Stage 6 done (2026-12-24): structure pass, spot-read, book.json, rendered look. Preflight: only the missing re-transcription audit record.
+Next step: the re-transcription check (`quality_audit.py sample … --book wip/queer-things-about-japan-sladen`), then publish.
 
 ## Scan check (Opus subagent, 2026-12-24)
 ### Verdict: PASS for the text; four plate faces are missing and must be taken from another scan
@@ -57,6 +57,21 @@ p0000–p0004, p0007, p0010, p0012, p0042, p0558–p0567, and the blank backs ab
 p0009 p0011 p0014 p0076 p0226 whole, short or centred matter; p0010 p0559 blank; p0065 p0093 p0107 p0244 p0517 blank backs of plates; p0561 card pocket; p0566 white. None is a cropped text page.
 
 ## Decisions
+- Pictures taken from other copies: p0214a, p0214b, p0517a (Toronto), p0517b (bwb_KU-998-352 n522), in `source.extra_leaves`. The pictures of p0160, p0161, p0230, p0231 are also from Toronto; those leaves stay the main scan's, their captions read on Toronto.
+- The three two-leaf views are one picture each on the first leaf, with the two caption halves joined; p0381, p0419, p0493 are empty.
+- `leaf_order` reads p0519 before p0517a and p0517b, so the garden pictures fall in Chapter XXVII and not at the end of XXVI. p0517b is one picture, its labels one caption.
+- "To back on p. N" over the drawings and the Japanese titles over the coloured plates left out.
+- Contents: chapter number and title as headed in the text (the printed contents words several differently); Appendix II has a short `toc_title`, its printed title being a long sentence.
+- The book's title above Chapter I is a `front` division. The running head "Dates of Japanese History" (p0553) was typed as a heading: removed; the chronology is one table over pp. 438–442.
+- The advertisements and essay quoted in Chapter X and the passage in Appendix IV are plain paragraphs (body type of their pages), not `<blockquote>`.
+- The religious festivals (pp. xxxii–xxxiii) are one table; the national holidays and popular festivals (pp. xxxiii–xxxv) are paragraphs (the draft had a table on p. xxxv).
+- Spot-read coverage: whole pages read on the scan are the front matter, tables, pictures, notes, verse, Chapter X and the tess.txt passages; elsewhere only crops of listed items (tesseract differences, line-end hyphens, rare words). The italics as typed were read as a list and the odd ones cropped; italics the draft may have missed were not looked for. The body text was not read through.
+- Printer's errors marked: conservation (p. 126), a missing closing quotation mark after Ki-li-tse (p. 135), crytomerias, monoply, convalesence, banvan. Left as printed: all of the quoted English, Will Adams's letter (also "tweue", "lettle"), diluvies, embarcations, sake/sakè, Chrysanthême/Chrysanthème, dais/daïs, crepes/crêpes, Ise/Isé, Jimmu-Timmo, "Mat su", dates (Kioto 794 before 602; Czar 1894).
+- "conservation" (p. 126) is Sladen's own sentence, not a quotation: marked; the least certain of the six.
+- Line-end hyphens follow the forms the book prints in mid-line (rai-road, fire-flies, note-book, chop-sticks, iron-clad, Ama-terasu; sandspit, bathroom, tabakomono, Gongensama). Takashima and Dainichi-do joined.
+- Page 233 is printed "33": the page file has 233.
+- Period 1889–90: he landed in December (Chapter XIX) and was in Tokyo on the last day of 1889 (Chapter XIII); the end is from *The Japs at Home*.
+- Doubt: the vetting (queue row) found a listed 1968 edition not confirmed (rule 3); as a JATSI book it goes ahead.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |
