@@ -6010,6 +6010,51 @@
    "started": "2026-12-24",
    "version": 1,
    "published": "2026-12-24"
+  },
+  {
+   "order": 409,
+   "ia": "fiveyearsinsudan00fothrich",
+   "slug": "five-years-in-the-sudan-fothergill",
+   "title": "Five Years in the Sudan",
+   "author": "Edward Fothergill",
+   "year": 1910,
+   "place": "London",
+   "publisher": "Hurst & Blackett",
+   "images": 422,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole) and The Online Books Page: none; a sentence search: nothing. Rule 3: only the editions of 1910 and 1911. Rule 4: first-hand residence and river journeys on the White and Blue Nile from 1901. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi. About 327 pp.; 32 plates listed (not looked at). Use this scan, not fiveyearsinsudan00foth (seems to lack a plate). Full scan check still to do."
+  },
+  {
+   "order": 410,
+   "ia": "lettersfrommalta00wari",
+   "slug": "letters-from-malta-and-sicily-waring",
+   "title": "Letters from Malta and Sicily, Addressed to a Young Naturalist",
+   "author": "George Waring",
+   "year": 1843,
+   "place": "London",
+   "publisher": "Harvey and Darton",
+   "images": 346,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a sentence search: no reading text. Rule 3: only the 1843 edition and print on demand. Rule 4: first-hand letters from November 1833: Gibraltar, Malta, Sicily. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 300 ppi. 292 small pages, about 50,000 words; catalogue at end. Printed page numbers 207–208 used twice and 239–240 skipped, no text missing. About ten plates. Latin names. Full scan check still to do."
+  },
+  {
+   "order": 411,
+   "ia": "inunknownlandjou00robiuoft",
+   "slug": "in-an-unknown-land-robinson",
+   "title": "In an Unknown Land: A Journey through the Wastes of Labrador in Search of Gold",
+   "author": "Edward Colpitts Robinson",
+   "year": 1909,
+   "place": "London",
+   "publisher": "Elliot Stock",
+   "images": 198,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a sentence search: none. Rule 3: one print-on-demand reprint only. Rule 4: first-hand journey along the Labrador coast and up the Hamilton River. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Toronto scan, 400 ppi. About 155 pp.; eight plates listed. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7505,6 +7550,26 @@
   {
    "title": "Sommerville, Sands of Sahara (1901), sandsofsahara00somm",
    "why": "general description of customs, little journey"
+  },
+  {
+   "title": "Dashwood, Chiploquorgan (1871), chiploquorganorl00dashuoft",
+   "why": "reprinted by Saint Annes Point Press, 1979 (rule 3); 2026-12-24"
+  },
+  {
+   "title": "Watson, Sunshine and Sentiment in Portugal (1904), sunshinesentimen00watsuoft",
+   "why": "reads as a novel (rule 4; judged from contents and a sample); 2026-12-24"
+  },
+  {
+   "title": "Speedy, My Wanderings in the Soudan (1884), mywanderingsinso02speeuoft",
+   "why": "two volumes; 2026-12-24"
+  },
+  {
+   "title": "Richardson, Vacation Days in Greece (1903), vacationdaysingr00richuoft",
+   "why": "Project Gutenberg 45175 (rule 2); 2026-12-24"
+  },
+  {
+   "title": "Post, Across the Andes (1912), acrossandes00postrich",
+   "why": "Project Gutenberg 48613 (rule 2); 2026-12-24"
   }
  ]
 }
