@@ -20,7 +20,14 @@
  "source": {
   "ia_identifier": "zephyrusholidayi00edgcuoft",
   "contributor": "University of Toronto",
-  "hidden_leaves": [],
+  "hidden_leaves": [
+   9,
+   10,
+   298,
+   299,
+   300,
+   301
+  ],
   "extra_leaves": {
    "p0175a": {
     "ia_identifier": "zephyrusholidayi00edgc",
