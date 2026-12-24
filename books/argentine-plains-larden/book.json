@@ -16,7 +16,15 @@
  "year": 1911,
  "source": {
   "ia_identifier": "argentineplainsa00lardrich",
-  "contributor": "University of California Libraries"
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   9,
+   10,
+   428,
+   429,
+   430,
+   431
+  ]
  },
  "place": "New York and London",
  "publisher": "Charles Scribner’s Sons; T. Fisher Unwin",

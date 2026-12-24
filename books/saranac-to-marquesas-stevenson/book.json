@@ -43,7 +43,15 @@
     "n": 10,
     "what": "the dedication (p. v), a leaf the Toronto copy's scan lacks"
    }
-  }
+  },
+  "hidden_leaves": [
+   9,
+   10,
+   402,
+   403,
+   404,
+   405
+  ]
  },
  "omitted_from_reading": "The half-title, the head title above Part I, the printed contents and list of illustrations, the index, and the publisher’s catalogue (dated October 1908) are in the JSON only.",
  "notes_on_text": [
