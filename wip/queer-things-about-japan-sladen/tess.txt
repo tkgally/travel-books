@@ -1,0 +1,131 @@
+# tess_compare: 516 pages; 82 word items; 36 pitch items; 0 empty items; 8 passage items
+## Passages
+p0189: twice?   the file has words tesseract does not read: “pipe cases hibachis the finger stoves …” (6 words)
+p0207: twice?   the file has words tesseract does not read: “younger rady measuring ten stone and wearing six …” (11 words)
+p0213: twice?   the file has words tesseract does not read: “where go what do suppose rain …” (6 words)
+p0348: twice?   the file has words tesseract does not read: “master of the centre of heaven …” (6 words)
+p0488: twice?   the file has words tesseract does not read: “gin kaku ji san jiu san gen do …” (8 words)
+p0520: twice?   the file has words tesseract does not read: “torii bell towers dancing stages tea houses …” (7 words)
+p0537: twice?   the file has words tesseract does not read: “out of the way curio shops …” (6 words)
+p0547: twice?   the file has words tesseract does not read: “tea cups tea saucers tea trays …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0006: pitch 42 against the book's 49 (0.86): small type typed as body text?
+p0031: pitch 39 against the book's 49 (0.80): small type typed as body text?
+p0038: pitch 40 against the book's 49 (0.82): small type typed as body text?
+p0039: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0040: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0041: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0517b: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0528: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0529: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0530: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0531: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0532: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0533: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0534: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0535: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0536: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0537: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0538: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0539: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0540: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0541: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0542: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0543: pitch 20 against the book's 49 (0.41): small type typed as body text?
+p0545: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0546: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0547: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0548: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0549: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0550: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0552: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0553: pitch 41 against the book's 49 (0.84): small type typed as body text?
+p0554: pitch 40 against the book's 49 (0.82): small type typed as body text?
+p0555: pitch 40 against the book's 49 (0.82): small type typed as body text?
+p0556: pitch 40 against the book's 49 (0.82): small type typed as body text?
+p0557: pitch 40 against the book's 49 (0.82): small type typed as body text?
+p0032: 6 lines set closer from y 426 (gap under 0.96 of the book's 49): small type typed as body text?
+## Words
+p0006: print?   file “There”, tesseract “Tuere”
+p0014: print?   file “Authors”, tesseract “Autuors’”
+p0014: print?   file “Club”, tesseract “Cius,”
+p0014: print?   file “London”, tesseract “Lonpon,”
+p0028: print?   file “koku”, tesseract “kokw”
+p0031: print?   file “tripod”, tesseract “ipod).”
+p0043: print?   file “Japanese”, tesseract “JapaNnEsE”
+p0047: print?   file “screen”, tesseract “sereen”
+p0059: print?   file “trailing”, tesseract “trailng”
+p0063: print?   file “cry”, tesseract “ery”
+p0069: print?   file “European”, tesseract “Kuropean”
+p0071: print?   file “netsuke”, tesseract “(netswke)”
+p0074: misread? file “primâ”, tesseract “prima”
+p0075: print?   file “occasions”, tesseract “oceasions”
+p0078: print?   file “being”, tesseract “bemg”
+p0091: print?   file “Tokyo”, tesseract “Toxyo”
+p0091: print?   file “doing”, tesseract “domg”
+p0106: print?   file “its”, tesseract “tts”
+p0118: print?   file “Phœnix”, tesseract “Phoenix”
+p0127: print?   file “driving”, tesseract “drivmg.”
+p0135: print?   file “explain”, tesseract “explam”
+p0138: print?   file “netsuke”, tesseract “(netswke);”
+p0147: print?   file “shillings”, tesseract “shillgs.”
+p0149: print?   file “finding”, tesseract “findmg”
+p0170: print?   file “going”, tesseract “gomg”
+p0178: print?   file “insurance”, tesseract “msurance”
+p0208: print?   file “falling”, tesseract “fallmg”
+p0211: print?   file “Finding”, tesseract “Findimg”
+p0221: print?   file “crêpe”, tesseract “crépe.”
+p0224: print?   file “Iyeyasu”, tesseract “Tyeyasu,”
+p0224: print?   file “European”, tesseract “Kuropean”
+p0263: print?   file “being”, tesseract “bemg”
+p0284: print?   file “fencing”, tesseract “fencmg?’”
+p0287: print?   file “Six”, tesseract “Stix”
+p0304: print?   file “Ecstatic”, tesseract “Kestatic”
+p0329: print?   file “scarce”, tesseract “searce”
+p0336: print?   file “politics”, tesseract “polities”
+p0342: print?   file “inhabitants”, tesseract “mhabitants”
+p0344: print?   file “æsthetic”, tesseract “zsthetic”
+p0344: print?   file “East”, tesseract “Kast.”
+p0361: print?   file “idea”, tesseract “¢dea”
+p0367: print?   file “wherever”, tesseract “wheréver”
+p0371: print?   file “European”, tesseract “Kuropean”
+p0373: print?   file “Iyeyasu”, tesseract “Lyeyasu,”
+p0373: print?   file “Iyeyasu”, tesseract “Lyeyasu”
+p0383: print?   file “hibachi”, tesseract “hibacht,”
+p0388: print?   file “fête”, tesseract “féte”
+p0391: print?   file “Even”, tesseract “Kven”
+p0392: print?   file “dinner”, tesseract “dimner”
+p0397: print?   file “European”, tesseract “Kuropean”
+p0400: print?   file “nothing”, tesseract “nothmg”
+p0401: print?   file “morning”, tesseract “mornmg”
+p0405: print?   file “catering”, tesseract “catermg”
+p0406: print?   file “entertaining”, tesseract “entertainmg”
+p0410: print?   file “liable”, tesseract “lable”
+p0423: print?   file “Fujiyama”, tesseract “Fujtyama”
+p0453: print?   file “guide”, tesseract “Suide,”
+p0464: print?   file “Iyeyasu”, tesseract “Tyeyasu”
+p0465: print?   file “passing”, tesseract “passmg”
+p0469: print?   file “Iyeyasu”, tesseract “Tyeyasu”
+p0471: print?   file “æsthetic”, tesseract “wsthetic”
+p0473: print?   file “East”, tesseract “Kast”
+p0474: print?   file “Iyeyasu”, tesseract “Tyeyasu”
+p0475: print?   file “bookcase”, tesseract “bookease”
+p0482: print?   file “thing”, tesseract “thmg”
+p0483: print?   file “this”, tesseract “iis”
+p0485: print?   file “Kyoto”, tesseract “Kyoro,”
+p0488: print?   file “torii”, tesseract “torvz.”
+p0499: print?   file “phœnix”, tesseract “phoenix,”
+p0504: print?   file “Phœnix”, tesseract “Phoenix”
+p0507: print?   file “East”, tesseract “Kast.”
+p0522: print?   file “kagura”, tesseract “hkagura”
+p0525: print?   file “zinc”, tesseract “zine”
+p0525: print?   file “zinc”, tesseract “zine”
+p0528: print?   file “There”, tesseract “Tuer”
+p0539: print?   file “One”, tesseract “Onxr”
+p0553: print?   file “the”, tesseract “ithe”
+p0554: print?   file “Iyeyasu”, tesseract “Tyeyasu”
+p0554: print?   file “into”, tesseract “ints”
+p0554: print?   file “trade”, tesseract “trates”
+p0554: print?   file “United”, tesseract “Uuited”
+p0555: print?   file “while”, tesseract “rile”
