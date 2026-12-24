@@ -4,8 +4,8 @@ IA: fiveyearsinsudan00fothrich.
 Eligibility: re-checked 2026-12-24 (queue row, vetted the same day).
 
 ## Status
-Stage (a): scan checked, pages cached in Drive, drafts running (Opus, `draft/`).
-Next step: normalize.py, pages/, move_pictures.py, tess_compare.py, spot-read.
+Stages 4–6 done (structure, spot-read, metadata, pictures, rendered look). Preflight: only the audit record is missing.
+Next step: the re-transcription check (`quality_audit.py sample …/check --book …`), then `publish.py`.
 
 ## Scan check (Opus subagent, 2026-12-24)
 
@@ -130,6 +130,19 @@ p0284 p0290 p0302 p0308 p0314 p0320 p0342 p0348 p0354 p0370 p0386
 
 
 ## Decisions
+
+- Not a hard book: Opus drafts, no corrections pass or judge. Every item of `tess.txt` settled on the scan: no misreading (tesseract's faults in small type, italics and small capitals; the "twice?" items are contents, list and caption pages it cannot read).
+- Read on the scan by the session's Opus subagent: title page, preface, contents, list, 15 chapter openings, all 32 plates and captions, verse (pp. 190, 277, 279), p. 272 (shaved line ends: all right), p. 295, appendices and index in full; all preflight lists on crops. Read for sense in the page files, odd places checked on crops: chapters I, II, V, XIV, XV and most of VIII (pp. 140–156). The rest of the body has not been read through.
+- Head-title above Chapter I: a `front` division of its own (left out of the editions). Contents entries: chapter number and title; the long summaries of the printed contents stay in the JSON. Appendix A's entry also names the 1908 ordinance (`toc_title`, ours), as the printed contents does.
+- Titles differ between contents and chapter heads (VIII "The" Belgian Congo; XIII Superstition/Superstitions): each as printed.
+- Row of dots on p. 295 (an omission in a quoted article): typed as a centred line of six dots, not `[[break]]`. The article's title (p. 292) opens a quotation mark that closes on p. 297: as printed.
+- Printer's errors marked: 7 (pp. 10 look/looked, 25 comma for stop, 92 "there many"/there are, 317 While/White twice, 318 cf/of, 319 a stop for a closing bracket).
+- Left as printed though odd: "Mohammedan rights" (p. 10), "as without it is impossible" (p. 145), "would have chanced in our direction" (p. 147), "the Sudan properly" (p. 149), "When his scheme" (p. 297), "disposal of some officer" (p. 322).
+- Line-end hyphens: "head-quarters" (p. 93) and "bush-buck" (p. 205) hyphenated, as the book has them mostly in mid-line; "headquarters" (pp. 2, 5), "fireflies", "afterthought", "longsuffering", "blockhouse" are printed closed in mid-line. `keep_hyphens`: Postmaster-General, Governor-General.
+- Credit line p. 144 plate: the stops of "G. B." are broken in print; typed as on the other plates.
+- `hidden_leaves`: IA's viewer pages n0–n415 compared with ours: n0 = p0001, n7 = p0008, n8 = p0011, n400 = p0403, n415 = p0418; so 0, 9, 10 and 419–423 are hidden.
+- Period "1901–about 1906": arrival 1901 (p. 1), left "some five years later" (p. 33); assumed. Author's dates not known. Regions: Sudan and South Sudan (the "Belgian Congo" of the book is the Lado enclave, now South Sudan).
+- "First edition" assumed (the queue row mentions an edition of 1911; nothing on the title page or its verso).
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |

@@ -1,0 +1,112 @@
+{
+ "id": "five-years-in-the-sudan-fothergill",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Five Years in the Sudan",
+ "short_title": "Five Years in the Sudan",
+ "authors": [
+  {
+   "name": "Edward Fothergill",
+   "sort": "Fothergill, Edward"
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst & Blackett",
+ "year": 1910,
+ "edition_statement": "First edition",
+ "regions": [
+  "Sudan",
+  "South Sudan"
+ ],
+ "period": "1901–about 1906",
+ "subjects": [
+  "river steamers",
+  "big-game shooting",
+  "colonial government"
+ ],
+ "summary": "Edward Fothergill went to the Sudan in 1901, three years after the battle of Omdurman, to work on the government steamers that carried stores and mails along the Nile. In five years he travelled up the White Nile and the Sobat, through the floating vegetation called sudd on the Bahr-el-Ghazal and the Bahr-el-Gebel, to Mongalla and the neighbouring Belgian posts, and up the Blue Nile to Roseires and the Abyssinian frontier. He describes Khartoum and Omdurman, the river stations, shooting trips, his crews and servants, and local customs, and gives his opinions on missionaries, slavery, and the military and civil government. There are 32 plates, most from photographs by G. B. Middleton. The appendices print the game and ammunition regulations. The book expresses the racial attitudes of its time; some of the photographs show nudity, and many show dead animals.",
+ "source": {
+  "ia_identifier": "fiveyearsinsudan00fothrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   419,
+   420,
+   421,
+   422,
+   423
+  ]
+ },
+ "omitted_from_reading": "The half-title, printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [
+  "The contents entries are the chapter titles printed at the heads of the chapters; the printed contents also gives a long summary of each chapter, which is in the JSON. The entry for Appendix A also names the ordinance printed in its second part.",
+  "The printed list of illustrations and the captions differ in a few words (Gunboat and Gun-boat, Schoolboys and School Boys); each is given as printed. The portrait of Slatin Pasha is marked “p. 4” on the plate but stands at page 40, as the list says.",
+  "Place names and other words vary in spelling within the book (Geteina and Getenia, Famica and Famika, head-quarters and headquarters) and are kept as printed.",
+  "In the first schedule of Appendix A, the lists of animals that may be shot, printed in two columns, are set in one."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "front"
+  },
+  {
+   "at": "p0025",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0399",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0399",
+   "n": 2,
+   "kind": "appendix",
+   "toc_title": "Appendix A. Districts Closed to Travellers; The Preservation of Wild Animals Ordinance, 1908"
+  },
+  {
+   "at": "p0406",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0411",
+   "kind": "index"
+  }
+ ],
+ "waivers": [],
+ "keep_hyphens": [
+  "p0189",
+  "p0408"
+ ]
+}
