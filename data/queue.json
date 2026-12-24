@@ -6103,6 +6103,36 @@
    "checked": "2026-12-24",
    "eligibility": "JATSI 105. Vetted 2026-12-24 (Opus subagent). Lower priority: rule 3 NOT met. Rule 1 met as far as checked: University of California scan, 400 ppi; IA’s page-number file shows no gap other than plates and unnumbered chapter openings to p. 371; ten leaves looked at, clear. Rule 2: pg_catalog.csv (whole; no match), The Online Books Page (no entry), Wikisource search (nothing), a quoted-sentence web search (p. 152): no reading text. Rule 3: reprinted by Books for Libraries Press, 1972 (Open Library; Essay Index Reprint Series). Rule 4 met in part: twenty papers from the Daily Telegraph and magazines. Hawaii, the Lick Observatory, the Nile, the Holy Land, Indian princes, Japan (three papers), and India are mostly from the author’s own travels; others are tales told as true (India, the Cornish coast), country life in England, and an essay on oriental story-tellers. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
    "note": "372 pp. and a publisher’s catalogue of over 20 pp. at the end; about 90,000 words. 22 full-page plates by the printed list, and the plate leaves in the page-number file agree (21 and the frontispiece); about 20 smaller pictures in the text, some with text beside them. Hindustani and Japanese words in italics; English dialect speech; quotations in smaller type. Little of it is about Japan. The other copies are a Google scan (wanderingwordsr00bootgoog) and two from the Digital Library of India. Full scan check still to do."
+  },
+  {
+   "order": 414,
+   "ia": "campingincretewi00trev",
+   "slug": "camping-in-crete-trevor-battye",
+   "title": "Camping in Crete, with Notes upon the Animal and Plant Life of the Island",
+   "author": "Aubyn Trevor-Battye",
+   "year": 1913,
+   "place": "London",
+   "publisher": "Witherby & Co.",
+   "images": 408,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: only the IA scan; web search of a quoted sentence: nothing. Rule 3: Open Library (1913 only) and a web search: only print on demand (Forgotten Books). Rule 4: first-hand: camping journeys with mules through the island, Canea to Sitia, Ida, and the gorge to Rumeli (about pp. 1–235 of 308); then notes on caves, animals, plants, and people (about 70 pages), the cave chapter by Dorothea M. A. Bate. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Toronto (Robarts) color scan, 500 ppi, clear; the only IA scan found. xxi, 308 pages, about 80,000 words. Folios followed through the OCR text: no gap seen; the plate leaves agree roughly with the 32 plates and a map of the title page, to be counted at the scan check. A few Greek words; accents on place names (Thériso, Sphakiá); lists of species in the last part. First book on Crete. Full scan check still to do."
+  },
+  {
+   "order": 415,
+   "ia": "lifeintuscanymabel00crawrich",
+   "slug": "life-in-tuscany-crawford",
+   "title": "Life in Tuscany",
+   "author": "Mabel Sharman Crawford",
+   "year": 1859,
+   "place": "New York",
+   "publisher": "Sheldon and Company",
+   "images": 378,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: IA, HathiTrust page images, and the University of Michigan’s Making of America (page images with uncorrected OCR, which does not count); web search of a quoted sentence: nothing. Rule 3: a web search (with Open Library’s listing): London and New York 1859, and Read Books 2008 (print on demand). Rule 4: first-hand account of ten months’ residence (Monte Catini, Viareggio, Lucca, Pisa, Florence), partly by topic (society, the peasant, religion); the last two chapters, on Galileo and Michael Angelo and on the late revolution (from p. 301), are mainly history. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California color scan, 500 ppi, clear. American edition, with a note to it after the author’s introduction; the London edition (Smith, Elder, 1859) is on IA only in Google and DLI copies seen in the search (lifeintuscany04crawgoog and others, editions not checked). x, 339 pages, about 85,000 words; no illustrations listed. Folios followed through the OCR text: no gap. Italian phrases, footnotes at the page foot. The author was Irish (Crawfordsburn, County Down). Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7618,6 +7648,18 @@
   {
    "title": "Post, Across the Andes (1912), acrossandes00postrich",
    "why": "Project Gutenberg 48613 (rule 2); 2026-12-24"
+  },
+  {
+   "title": "C. S. Smith, Glimpses of Africa, West and Southwest Coast (1895), glimpsesofafrica00smit",
+   "why": "about half not travel: the first part is general chapters, one compiled from Whitaker’s Almanac (rule 4); 2026-12-24"
+  },
+  {
+   "title": "T. Wemyss Reid, The Land of the Bey (1882), landbeybeingimp00reidgoog",
+   "why": "Project Gutenberg 72265 (rule 2); 2026-12-24"
+  },
+  {
+   "title": "Archibald Forder, Ventures among the Arabs (1905, 1909), venturesamongara00forduoft",
+   "why": "reprinted by Gorgias Press, 2002 (rule 3; from a web search); 2026-12-24"
   }
  ]
 }
