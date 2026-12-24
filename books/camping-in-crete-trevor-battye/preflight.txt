@@ -1,0 +1,116 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (1)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - (and 2 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0019: 'Journeys in the Island.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0187: opening in plain type (no small or full capitals) ('To be in Crete and not to see its mounta'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (56)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - akrotiri: akrotiri (p0033, p0038, p0090, p0093, p0094, p0095…); akrotíri (p0019, p0021, p0091, p0328, p0329, p0330…)
+            - apodhulo: apodhulo (p0159, p0351); apodhúlo (p0019, p0151, p0159, p0164, p0165, p0166…)
+            - arkadhi: arkadhi (p0027); arkádhi (p0116, p0153, p0273, p0275)
+            - askiphu: askíphu (p0020, p0061, p0077, p0140, p0256, p0284…); askîphu (p0346)
+            - crete: crete (p0011, p0015, p0016, p0017, p0019, p0020…); crète (p0025, p0342, p0348); crête (p0355, p0388)
+            - damasta: damasta (p0365); damásta (p0361)
+            - dhamasta: dhamasta (p0395); dhamásta (p0272, p0273)
+            - diamantopolos: diamantopolos (p0017); diamantópolos (p0070)
+            - dionysiades: dionysiades (p0370); dionysiádes (p0246)
+            - ela: ela (p0318, p0319); éla (p0318, p0319)
+            - galini: galini (p0127, p0147, p0395); galíni (p0165)
+            - gournia: gournia (p0026); gourniá (p0225)
+            - grabusa: grabusa (p0098, p0328, p0331); grabúsa (p0127, p0132, p0136, p0224, p0395)
+            - haghia: haghiá (p0395); haghía (p0033, p0095, p0101, p0127, p0133, p0147…); hághia (p0074)
+            - haghios: haghios (p0332); hághios (p0021, p0101, p0152, p0153, p0163, p0209…)
+            - ioannis: ioannis (p0021, p0101, p0136, p0153, p0167, p0227…); ioánnis (p0336)
+            - iuktas: iuktas (p0259, p0260); iuktás (p0021, p0024, p0209, p0219, p0258)
+            - kamares: kamares (p0329, p0340); kamáres (p0167, p0188, p0190, p0346)
+            - kavusi: kavusi (p0230, p0395); kavúsi (p0355)
+            - kedros: kedros (p0371); kédros (p0163, p0164, p0171, p0396)
+            - keramia: keramia (p0021); keramía (p0083, p0086, p0354)
+            - khania: khania (p0101); khaniá (p0134, p0220, p0329, p0330, p0331, p0356…); khanía (p0034, p0136)
+            - kisamo: kisamo (p0396); kisámo (p0377); kísamo (p0131)
+            - la: la (p0034, p0098, p0372, p0396); lá (p0039)
+            - lakkos: lakkos (p0028, p0387); lákkos (p0058, p0067, p0068, p0071, p0072, p0073…)
+            - lithinos: lithinos (p0396); líthinos (p0146)
+            - malaxa: malaxa (p0332); maláxa (p0365)
+            - malevizi: malevizi (p0259); malevízi (p0020, p0021, p0263, p0267, p0395)
+            - megalo: megalo (p0373); megálo (p0028)
+            - melidhoni: melidhoni (p0327, p0334, p0335, p0338); melidhóni (p0274, p0396)
+            - messara: messara (p0143); messará (p0146, p0152, p0165, p0211, p0213, p0378…)
+            - mytos: mytos (p0360, p0397); mýtos (p0219, p0220, p0221)
+            - nibros: nibros (p0286, p0287, p0397); níbros (p0361)
+            - nisi: nisi (p0226); nísi (p0217, p0373, p0395)
+            - pachyammos: pachyammos (p0397); pachyámmos (p0225, p0246)
+            - platanos: platanós (p0067); platános (p0354); plátanos (p0019, p0034, p0045, p0345, p0346, p0347…)
+            - platypotamos: platypotamos (p0182); platypótamos (p0164)
+            - preveli: preveli (p0399); préveli (p0019, p0115, p0116, p0151, p0152, p0153…)
+            - psychro: psychro (p0339); psychró (p0021, p0235, p0238, p0239, p0399)
+            - psykro: psykró (p0360); psýkro (p0205)
+            … 16 more (-v)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0368: “Th” in …ords 750 species.
+
+1846.—Th. von Heldreich added 588…
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0209: “cruses” — “curses” is common (105; a letter dropped or transposed?)
+            - p0340: “sherds” — “shreds” is common (63; a letter dropped or transposed?)
+            - p0367: “aet” — “act” is common (1881)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …t, describes journeys in Crete, most of them made in May and June of one year, pr…
+            - book.json summary: …he east of the island to Sitía, and went from Candia to Sphakiá and up the gorge of Sama…
+            - book.json summary: …ng, the people, and travelling, with chapters on caves and mammals by Dorothea …
+            - book.json notes_on_text: …he book (Akrotiri and Akrotíri, Retimo and Rétimo), and are giv…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0143: “north north” in …invariably from between north north-west and…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0120: “woodwork” (the book also has it hyphenated, 1×)
+            - p0188: “midday” (the book also has it hyphenated, 2×)
+            - p0205: “seaport” (the book also has it hyphenated, 1×)
+            - p0249: “hillside” (the book also has it hyphenated, 3×)
+            - p0311: “waterfall” (the book also has it hyphenated, 1×)
+            - p0323: “halfway” (the book also has it hyphenated, 1×)
+            - p0343: “horseshoe” (the book also has it hyphenated, 1×)
+            - p0345: “sandhills” (the book also has it hyphenated, 1×)
+            - p0355: “restharrow” (the book also has it hyphenated, 2×)
+            - p0371: “midday” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: camping-in-crete-trevor-battye v1 — 0 to fix, 0 waived; to look at: hyphen-joins 1, contents 1, openings 1, accents 56, misprints 1, rare-forms 3, serial-commas 4, doubled-words 1, closed-compounds 10 — tools@f318db7b6 2026-12-24
