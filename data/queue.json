@@ -5997,11 +5997,13 @@
    "place": "Quebec",
    "publisher": "Hunter, Rose & Co.",
    "images": 148,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, sentence searches: no reading edition (machine OCR, page images, and a subscription database only). Rule 3: only 1865 and a 1982 entry that is apparently microfiche. Rule 4: first-hand: from Quebec to Melbourne and the Ovens diggings, 1852. Not checked: State Library of New South Wales catalogue itself, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Toronto (Fisher) scan, 300 ppi. Lacks pp. 3–4 (Preface and Contents): take them from roughandsmootho00campgoog and say so. About 43,000 words, 13 chapters, no illustrations. Full scan check still to do.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   }
  ],
  "rejected": [
