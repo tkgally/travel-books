@@ -1,0 +1,96 @@
+{
+ "id": "south-american-sketches-crawford",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "South American Sketches",
+ "short_title": "South American Sketches",
+ "authors": [
+  {
+   "name": "Robert Crawford",
+   "sort": "Crawford, Robert"
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1898,
+ "edition_statement": "First edition",
+ "regions": [
+  "Uruguay",
+  "Brazil"
+ ],
+ "period": "1888–92",
+ "subjects": [
+  "Railway building",
+  "River Plate",
+  "Revolutions",
+  "Outlaws and police",
+  "Birds and animals"
+ ],
+ "summary": "Robert Crawford, an Irish civil engineer, left home in November 1888 to build a railway in Uruguay, his third stay in South America, and remained more than three years. The line ran from Paso de los Toros, on the Rio Negro, to Rivera, on the Brazilian frontier. After the voyage out and a short general description of the country, the chapters are arranged by subject: the survey, outlaws in the Tambores valley, night watchmen and police, flooded rivers, landowners and workmen, the town of San Fructuoso, his garden, snakes, lawyers, newspaper editors, the frontier towns, revolutions, birds and animals, the climate, and the railways of the country, with a table. The preface says that some of the incidents are not his own experience and that some happened elsewhere in South America. There are no illustrations.",
+ "source": {
+  "ia_identifier": "southamericanske00crawrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Notices of the author’s other books, and the half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "n": 1,
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter",
+   "n": 2
+  }
+ ],
+ "omitted_from_reading": "The notices of the author’s other books, the half-title, the printed contents, and the book’s title above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The printed contents gives a list of topics for each chapter; the chapters themselves have only their titles, and the contents of this edition follows the chapters.",
+  "The table of railways at the end of Chapter XXIII is printed sideways on an unnumbered page."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0069",
+  "p0196",
+  "p0197"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-24",
+  "pages": 21,
+  "words": 4184,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "south-american-sketches-crawford v1"
+ }
+}

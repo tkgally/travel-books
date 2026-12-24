@@ -5918,6 +5918,85 @@
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 1: from metadata and OCR text only, no page image looked at: IA’s page-number file gives one constant offset from p. 3 to p. 279, so no gap in the folios. Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches of the title and of a sentence of p. 177: no reading text; the Distant Reader site has a plain-text file of the HathiTrust copy, raw machine text. Rule 3: Open Library and two web searches show only the 1898 edition and print on demand (Kessinger 2007, Read Books 2010). Rule 4: first-hand: an Irish railway engineer’s residence of three and a half years in Uruguay, ending in 1892, with the voyage out; the preface says that some of the incidents are not his own experience and that some happened elsewhere in South America. Not checked: Wikisource beyond one search that found nothing, Faded Page (search page gave no usable answer), WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, jp2 archive. xx, 280 pages, about 58,000 words; no illustrations listed or found in the OCR. The OCR begins with pp. 116–117, which come again in their place: leave out the stray images at the front. Reviews of the author’s other books stand before the title page. Surveying and building a line from El Paso de los Toros to the Brazilian frontier, outlaws, night watchmen, floods, snakes, storms, and revolutions, told with dry humour; Chapter III is a general description of Uruguay. Spanish and Guaraní place names with accents. Other copies: three Google scans (southamericansk00crawgoog, 01, 02) and in.ernet.dli.2015.458733. Full scan check still to do.",
    "started": "2026-12-24"
+  },
+  {
+   "order": 404,
+   "from": "jatsi",
+   "jatsi": 59,
+   "ia": "japanitsarchitec00dres",
+   "slug": "japan-its-architecture-dresser",
+   "title": "Japan: Its Architecture, Art, and Art Manufactures",
+   "author": "Christopher Dresser",
+   "year": 1882,
+   "place": "London",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 498,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "JATSI 59. Vetted 2026-12-24 (Opus subagent). Lower priority: rule 3 NOT met. Rule 1 met as far as checked: Boston Public Library scan, 400 ppi; page numbers run from p. 3 to p. 467. Rule 2: pg_catalog.csv, The Online Books Page (page images only), Wikisource author page (IA scan only), two sentence searches: no reading text. Rule 3: reprinted by Garland (1977), Routledge, and Cambridge University Press (2015). Rule 4 met in part: Part I (pp. 1–224) is a first-person narrative of four months in Japan from December 1876; Part II is on religion, architecture, and manufactures. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "467 pp., about 155,000 words. 202 wood engravings, most with text running round them; eight double-page pictures (leaves about 317–337, scandata type Foldout); ten leaves marked Delete. Japanese script only inside pictures; circumflexes in names. Other copy: japanitsarchitec00dres_0 (Getty, 350 ppi). Full scan check still to do."
+  },
+  {
+   "order": 405,
+   "from": "jatsi",
+   "jatsi": 216,
+   "ia": "japaneselifeinto00knox_0",
+   "slug": "japanese-life-in-town-and-country-knox",
+   "title": "Japanese Life in Town and Country",
+   "author": "George William Knox",
+   "year": 1908,
+   "place": "New York",
+   "publisher": "G. P. Putnam’s Sons",
+   "images": 352,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "JATSI 216. Vetted 2026-12-24 (Opus subagent). Rules 2 and 3 met as far as checked; rule 4 met only in part (mixed). Rule 1 as far as checked: Princeton Theological Seminary scan, 500 ppi; six leaves looked at. Rule 2: pg_catalog.csv, The Online Books Page, a sentence search: none. Rule 3: only Putnam printings of 1904–08 and print on demand. Rule 4: topical chapters by a missionary of fifteen years’ residence; Chapter XI is a first-person stay in Tosa; Chapters II–X are mostly history, religion, and philosophy. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "275 pp. with index, about 70,000 words, 19 plates and a folding map. First published 1904; this is the printing of September 1908 that JATSI lists. The Library of Congress and California copies of 1904 seem to lack plates. Full scan check still to do."
+  },
+  {
+   "order": 406,
+   "ia": "acrossfranceinca00nugeiala",
+   "slug": "across-france-in-a-caravan-nugent-bankes",
+   "title": "Across France in a Caravan",
+   "author": "[George Nugent-Bankes]",
+   "year": 1892,
+   "place": "Edinburgh and London",
+   "publisher": "William Blackwood and Sons",
+   "images": 474,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, a sentence search: no reading text. Rule 3: only 1892–1893 editions and print on demand. Rule 4: first-hand: a winter journey by horse-drawn caravan from Bordeaux to Genoa. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi, the only copy on IA; print pale: look at full-size images first. About 406 pp., 25 chapters, 50 illustrations by John Wallace (7 full-page), a route map, a publisher’s catalogue. Full scan check still to do."
+  },
+  {
+   "order": 407,
+   "ia": "wetwoinwestafric00gugg",
+   "slug": "we-two-in-west-africa-guggisberg",
+   "title": "We Two in West Africa",
+   "author": "Decima Moore and F. G. Guggisberg",
+   "year": 1909,
+   "place": "London",
+   "publisher": "William Heinemann",
+   "images": 396,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page (page images only), Wikisource, a sentence search: no reading text. Rule 3: only the 1909 editions and print on demand. Rule 4: first-hand: a journey and residence in the Gold Coast and Ashanti with a survey party. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Illinois scan, 500 ppi, second impression. 368 pp., well over 100 photographs (some sideways), maps: many crops. Second copy wetwoinwestafri00gugggoog. Full scan check still to do."
+  },
+  {
+   "order": 408,
+   "ia": "roughsmoothorhof00camp",
+   "slug": "rough-and-smooth-campbell",
+   "title": "Rough and Smooth; or, Ho! for an Australian Gold Field",
+   "author": "Mrs. A. Campbell [Isabella Campbell]",
+   "year": 1865,
+   "place": "Quebec",
+   "publisher": "Hunter, Rose & Co.",
+   "images": 148,
+   "status": "queued",
+   "checked": "2026-12-24",
+   "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, sentence searches: no reading edition (machine OCR, page images, and a subscription database only). Rule 3: only 1865 and a 1982 entry that is apparently microfiche. Rule 4: first-hand: from Quebec to Melbourne and the Ovens diggings, 1852. Not checked: State Library of New South Wales catalogue itself, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Toronto (Fisher) scan, 300 ppi. Lacks pp. 3–4 (Preface and Contents): take them from roughandsmootho00campgoog and say so. About 43,000 words, 13 chapters, no illustrations. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7393,6 +7472,26 @@
    "title": "Luffmann, A Vagabond in Spain (1895), vagabondinspain00luffrich",
    "why": "not queued because of a doubt: a web search shows what appears to be a newly prepared e-book for sale from Travelyn Publishing (payhip.com/b/4x7Gm; the page could not be opened). No free text and otherwise only print on demand found; the book is readable and the scan (500 ppi) looks good, so it may be looked at again",
    "checked": "2026-12-24"
+  },
+  {
+   "title": "Ansdell, A Trip to the Highlands of Viti Levu (1882), triptohighlandso00ansd",
+   "why": "under the length limit (83 pp.); otherwise passed, readable"
+  },
+  {
+   "title": "Blakesley, Four Months in Algeria (1859), fourmonthsinalge00blak_1",
+   "why": "sampled part mostly history of the conquest"
+  },
+  {
+   "title": "Gastineau, A Hobble through the Channel Islands in 1858 (1860), hobblethroughcha00gast",
+   "why": "reads as a guidebook, flat"
+  },
+  {
+   "title": "Eden, My Holiday in Austria (1869), myholidayinaustr00ede",
+   "why": "flat, much retold local history"
+  },
+  {
+   "title": "Sommerville, Sands of Sahara (1901), sandsofsahara00somm",
+   "why": "general description of customs, little journey"
   }
  ]
 }
