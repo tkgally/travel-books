@@ -24,11 +24,13 @@
  "subjects": [
   "Clonmacnoise",
   "Joyce Country",
-  "Clare Island",
   "Croagh Patrick",
-  "Achill"
+  "Achill",
+  "Clare Island",
+  "Irish folklore",
+  "Protestant missions"
  ],
- "summary": "TODO summary to be written from the text of the book before publication; it is not yet ready.",
+ "summary": "The author, who signs the preface “C. O.” and writes as a Protestant interested in Irish history and antiquities, describes a journey of early summer 1838 from Dublin into Connaught, by coach, jaunting car, boat, and on foot, by way of Athlone, Aughrim, Tuam, Cong, Joyce Country, Westport, Croagh Patrick, and Achill. He draws also on earlier visits, to Clonmacnoise and Clare Island among other places. He describes ruins, scenery, farming, and poverty, and retells history and legends, often in an imitation of Irish speech. He is strongly hostile to Roman Catholic teaching and popular religious practice, supports the Protestant mission settlement on Achill, and often calls the poor ignorant or superstitious. An appendix quotes historical sources, some in Latin.",
  "source": {
   "ia_identifier": "tourinconnaughtc00otwauoft",
   "contributor": "Robarts Library, University of Toronto",
@@ -52,6 +54,10 @@
  "omitted_from_reading": "The printed contents, list of illustrations, and advertisements are in the JSON only.",
  "notes_on_text": [
   "The Toronto copy that was transcribed lacks the frontispiece; it was taken from a scan of another copy of the same edition (University of California Libraries)."
+ ],
+ "keep_hyphens": [
+  "p0019",
+  "p0353"
  ],
  "divisions": [
   {
