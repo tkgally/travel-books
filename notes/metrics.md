@@ -449,6 +449,7 @@
 | England from a Back-Window (Bailey) v1 | 2026-12-24 | 497 (479 drafted) | Opus draft, tesseract comparison; scan check, no pictures, structure and spot-read, rendered look by subagents | — | — | — | 34.6 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,827 | — |
 | England from a Back-Window (Bailey) v1 | 2026-12-24 | 497 (479 drafted) | Opus draft, tesseract comparison; scan check, no pictures, structure and spot-read, rendered look by subagents | — | — | — | 34.6 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,827 | — |
 | Noto (Lowell, JATSI) v1 | 2026-12-25 | 284 (265 drafted) | Opus draft, tesseract comparison; scan check, spot-read with structure, and rendered look by subagents | — | — | — | 18.7 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 3,634 (1 difference) | — |
+| Delagoa Bay (Monteiro) v1 | 2026-12-25 | 314 (297 drafted) | Opus draft, tesseract comparison; scan check, crops, spot-read with structure, and rendered look by subagents | — | — | — | 20.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 3,916 (0 differences) | — |
 
 ## Calibrations
 
