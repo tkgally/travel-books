@@ -1,0 +1,97 @@
+{
+ "id": "ride-in-france-cobbett",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "A Ride of Eight Hundred Miles in France",
+ "subtitle": "",
+ "short_title": "A Ride of Eight Hundred Miles in France",
+ "authors": [
+  {
+   "name": "James Paul Cobbett",
+   "sort": "Cobbett, James Paul"
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for the author, and published by Charles Clement",
+ "year": 1824,
+ "edition_statement": "First edition",
+ "regions": [
+  "France"
+ ],
+ "period": "1823",
+ "subjects": [
+  "France",
+  "Riding",
+  "Agriculture",
+  "Prices and wages",
+  "Public finance"
+ ],
+ "summary": "James Paul Cobbett, a young law student and a son of William Cobbett, took his own horse from Dover to Calais in October 1823 and rode through Picardy, Paris, Berry, Touraine, Maine, and Normandy and back to Calais, about 800 miles. In numbered paragraphs he records prices, wages, farming, the vintage, inns, buildings, field work by women, the law of inheritance, priests, and a trial at St. Omer, comparing France with England, often in France’s favor on poverty and crime and with broad statements about national character. A short account of the French government’s receipts and spending in 1822 follows.",
+ "source": {
+  "ia_identifier": "rideofeighthundr00cobb",
+  "contributor": "Library of Congress"
+ },
+ "omitted_from_reading": "The half-title, the heading above the first section, the index, and the erratum note are in the JSON only.",
+ "notes_on_text": [
+  "The paragraphs are numbered as printed; the index, which is in the JSON only, refers to these numbers. The erratum printed at the end had already been made in this copy."
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "Head title"
+  },
+  {
+   "at": "p0013",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0206",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0209",
+   "kind": "index"
+  },
+  {
+   "at": "p0217",
+   "kind": "errata"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "toc": {
+  "subtitles": "none"
+ },
+ "keep_hyphens": [
+  "p0056",
+  "p0087",
+  "p0127"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 4620,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "ride-in-france-cobbett v1"
+ }
+}

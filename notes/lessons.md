@@ -272,6 +272,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   books (“potatoës”, “Dŭrbar”, “gaïshas”); the `accents` list shows them beside the plain form. Read it for every book.
 
 - A printer may set an unusual accented letter throughout (o with a ring, o̊, for ö in Swedish names: *A Summer Tour in Finland*, about 60 places): drafts and judges type ö, ô or õ by turns. Crop every member of the `accents` groups enlarged; type the letter as printed (combining U+030A) and say so in `notes_on_text`.
+- Early printers’ italic ô has a slanted circumflex that the models read as an acute (“Hóte” for “Hôte”, *A Ride in France*, 2026-12-25, eleven places, found only by the rendered look). Enlarge one before accepting an acute on “Hôtel”.
 
 ## Trigger: drop capitals at chapter openings
 - A chapter opening whose first word has two letters (“As”, “To”, “No”) is typed plain by every stage where the print sets a capital and a small capital (A<sc>s</sc>): *Travels of a Naturalist*, 2 of 22 (2026-12-07); preflight `openings` lists such openings since then.
@@ -308,6 +309,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A book whose chapters print only long summaries may still have short chapter titles in its printed contents (*Two Years in Three Continents*, 2026-12-03: a log planned editor's titles before anyone read the contents page): give each chapter that title as `toc_title` (“Chapter N. Title”), by script from the contents table.
 
 - A printed contents numbered with bare roman numerals (“IX. …”) is listed whole by preflight `contents` (it strips “Chapter IX”, not “IX.”): an observe item to read past (*Kennedy at the Cape*, 2026-12-22); a candidate for the check at the next review.
+- Chapters that each have a leaf of their own with number, title, and summary, repeated over the first text page: start the chapter at that leaf and take out the repeated heading (*Japan To-Day*); a bare half-title with no summary is a `front` division instead (*The Model Settlement*).
 
 ## Trigger: no printed contents, chapters without titles
 
@@ -390,6 +392,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Again in *Our Journey Around the World* (2026-12-06): 10 run-ons after verse, none marked by draft, corrections or judge. A candidate for preflight: list every paragraph after `</verse>` mid-page that starts in lower case or with a conjunction, for a look on the scan.
 - A sentence that resumes after a set-off block at a page top must not get `[[cont]]`: it would be joined to
   the paragraph before the block [p2e].
+- A table (or any block on its own leaves) that falls inside a sentence: the next page’s `[[cont]]` joins the last block before it, not the sentence (*Japan To-Day* pp. 23–26, 2026-12-25, caught by the rendered look). Move the blocks in the page files to after the continuing paragraph and say so in `notes_on_text`.
 
 ## Trigger: index or in-book page references
 

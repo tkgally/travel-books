@@ -6248,11 +6248,13 @@
    "place": "London",
    "publisher": "Printed for the author, and published by Charles Clement",
    "images": 224,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page map runs to p. 202 with one offset, and the index follows. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the printings of 1824 and 1827, an entry dated 2007 with no publisher seen, and two modern reprints that look like print on demand by their ISBNs (9781163599280, 9780265532638); no real edition found, but look at the 2007 one before starting. Rule 4: first-hand: a dated journal of a ride on horseback from Calais through Paris, Berry, Touraine, and Normandy, October 1823 onward. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Library of Congress scan, 500 ppi. About 45,000 words, 202 pp. and an index. By a son of William Cobbett. Numbered paragraphs, and the index refers to them, not to pages; prices and farming throughout; a section on French finances at the end, tables likely. No plates noticed. Other copies: arideeighthundr00cobbgoog, arideeighthundr01cobbgoog, arideeighthundr02cobbgoog (Google). No page image looked at; full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 422,
