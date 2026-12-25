@@ -1,0 +1,114 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0062: …ection to fore-|go, under a pro… (hyphen removed; check)
+            - hyphen join at p0065: …an of Normaniz-|ing this <sc>du… (hyphen removed; check)
+            - hyphen join at p0078: …coat, a righte-|ous rat, vexed … (hyphen removed; check)
+            - hyphen join at p0094: …give the sacra-|ment to his cle… (hyphen removed; check)
+            - hyphen join at p0101: …ty in the door-|way at its west… (hyphen removed; check) — the book prints “door-way” elsewhere: keep_hyphens?
+            - hyphen join at p0214: …land, and West-|moreland, as se… (hyphen removed; check)
+            - hyphen join at p0237: …ely, and flash-|ingly dressed f… (hyphen removed; check)
+            - hyphen join at p0257: …ys as a punish-|ment for the in… (hyphen removed; check)
+            - hyphen join at p0321: …ut rakish, ruf-|fianly-looking … (hyphen removed; check)
+            - (and 28 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0057: closing ” with no opening “: 'The country from Tyrrell’s-pass to Kilbeggan is improved. Th'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (38)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0077: “reigne” — “reigned” is common (257; a letter dropped or transposed?)
+            - p0077: “workes” — “workers” is common (638; a letter dropped or transposed?)
+            - p0077: “majestie” — “majestic” is common (492)
+            - p0096: “edicated” — “dedicated” is common (529; a letter dropped or transposed?)
+            - p0220: “illas” — “villas” is common (445; a letter dropped or transposed?)
+            - p0248: “fallin” — “falling” is common (1836; a letter dropped or transposed?)
+            - p0248: “spreadin” — “spreading” is common (693; a letter dropped or transposed?)
+            - p0249: “prayin” — “praying” is common (392; a letter dropped or transposed?)
+            - p0249: “belongin” — “belonging” is common (1672; a letter dropped or transposed?)
+            - p0249: “followin” — “following” is common (5663; a letter dropped or transposed?)
+            - p0250: “drivin” — “driving” is common (1285; a letter dropped or transposed?)
+            - p0250: “poundin” — “pounding” is common (105; a letter dropped or transposed?)
+            - p0250: “airly” — “fairly” is common (1927; a letter dropped or transposed?)
+            - p0250: “tarin” — “train” is common (4737; a letter dropped or transposed?)
+            - p0250: “darlin” — “darling” is common (61; a letter dropped or transposed?)
+            - p0250: “dancin” — “dancing” is common (1351; a letter dropped or transposed?)
+            - p0250: “bastly” — “beastly” is common (48; a letter dropped or transposed?)
+            - p0251: “beggin” — “begging” is common (337; a letter dropped or transposed?)
+            - p0251: “movin” — “moving” is common (1408; a letter dropped or transposed?)
+            - p0253: “gatherin” — “gathering” is common (782; a letter dropped or transposed?)
+            - p0254: “helpin” — “helping” is common (280; a letter dropped or transposed?)
+            - p0254: “swearin” — “swearing” is common (140; a letter dropped or transposed?)
+            - p0254: “clearin” — “clearing” is common (552; a letter dropped or transposed?)
+            - p0254: “darin” — “daring” is common (369; a letter dropped or transposed?)
+            - p0254: “clappin” — “clapping” is common (174; a letter dropped or transposed?)
+            - p0254: “hidin” — “hiding” is common (374; a letter dropped or transposed?)
+            - p0254: “flyin” — “flying” is common (1365; a letter dropped or transposed?)
+            - p0255: “headin” — “heading” is common (114; a letter dropped or transposed?)
+            - p0300: “shouler” — “shoulder” is common (1177; a letter dropped or transposed?)
+            - p0332: “chaper” — “chapter” is common (871; a letter dropped or transposed?)
+            - p0343: “chape” — “chapel” is common (1272; a letter dropped or transposed?)
+            - p0343: “rists” — “wrists” is common (121; a letter dropped or transposed?)
+            - p0403: “referre” — “referred” is common (630; a letter dropped or transposed?)
+            - p0403: “prominet” — “prominent” is common (883; a letter dropped or transposed?)
+            - p0407: “cahirs” — “chairs” is common (1563; a letter dropped or transposed?)
+            - p0451: “clement” — “element” is common (689)
+            - p0461: “talis” — “tails” is common (505; a letter dropped or transposed?)
+            - p0462: “decepit” — “decrepit” is common (53; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …e draws also on earlier visits, to Clonmacnoise and Clare Island among o…
+            - book.json summary: … scenery, farming, and poverty, and retells history and legends, often in an…
+            - book.json summary: …t mission settlement on Achill, and often calls the poor ignorant or superstitious. An ap…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0224: “entirely entirely” in …l show where a great man entirely entirely was b…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0036: “dunghills” (the book also has it hyphenated, 1×)
+            - p0038: “beggarwoman” (the book also has it hyphenated, 2×)
+            - p0039: “beggarwoman” (the book also has it hyphenated, 2×)
+            - p0043: “wayfaring” (the book also has it hyphenated, 1×)
+            - p0068: “womankind” (the book also has it hyphenated, 1×)
+            - p0119: “casework” (the book also has it hyphenated, 1×)
+            - p0318: “earrings” (the book also has it hyphenated, 1×)
+            - p0376: “boghole” (the book also has it hyphenated, 2×)
+            - p0409: “sandstone” (the book also has it hyphenated, 1×)
+            - p0456: “wayside” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: tour-in-connaught-otway v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 1, rare-forms 38, serial-commas 3, doubled-words 1, closed-compounds 10 — tools@290e5687e 2026-12-25
