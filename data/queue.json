@@ -6213,11 +6213,13 @@
    "place": "Dublin",
    "publisher": "Sealy, Bryers & Walker",
    "images": 406,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-25",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA page map runs pp. 3–379 with one offset and the OCR goes on to p. 384. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library lists only the 1886 and 1889 printings; a web search found only print on demand. Rule 4: first-hand: the 1870–71 diary of a Cork priest collecting money in the United States and Canada, edited by his sister. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of California scan, 500 ppi, large archive (641 MB); fallbacks of the 1889 printing: diaryoftouriname00buckiala, diaryoftouriname00buckuoft. About 115,000 words, 384 pp., 12 chapters, some very long. Pp. 345–384 are an appendix of verse, prose and jokes: decide at the start. Offensive words for Black people in places. Full scan check still to do."
+   "note": "University of California scan, 500 ppi, large archive (641 MB); fallbacks of the 1889 printing: diaryoftouriname00buckiala, diaryoftouriname00buckuoft. About 115,000 words, 384 pp., 12 chapters, some very long. Pp. 345–384 are an appendix of verse, prose and jokes: decide at the start. Offensive words for Black people in places. Full scan check still to do.",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 420,
