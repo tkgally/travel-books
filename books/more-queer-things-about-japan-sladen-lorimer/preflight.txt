@@ -1,0 +1,177 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0119: …nics, and moon-|light excursion… (hyphen removed; check)
+            - hyphen join at p0149: …ailed to recog-|nise them! At t… (hyphen removed; check)
+            - hyphen join at p0432: …which, in cons-|sideracion I wo… (hyphen removed; check)
+            - hyphen join at p0456: …he towne accom-|panying vs out … (hyphen removed; check)
+            - hyphen join at p0566: … Dai Nippon em-|ploys a go-betw… (hyphen removed; check)
+            - hyphen join at p0640: …hat the indeli-|cacy was not bl… (hyphen removed; check)
+            - (and 10 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0011: no [[cont]] but the page before ends …'letter iii. 245' and this one starts 'letter iv., with introduc'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0158: closing ” with no opening “: 'three-year-old tots of both sexes trudging sturdily along on'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+            - p0617: …'The Yoshiwara from Within' | picture | 'In my other books on Japa'
+[look (42)] contents: entries of the printed contents with no matching heading
+            - p0009: '(A Special Introduction written for the Peace Edition, containing a Sk'
+            - p0009: 'By Norma Lorimer'
+            - p0009: '1. how europeans live in japan 3'
+            - p0009: '2. childhood in japan 11'
+            - p0009: '3. marrying and giving in marriage 19'
+            - p0009: '4. the japanese husband from a woman’s point of view 28'
+            - p0009: '5. a japanese woman’s life day by day 36'
+            - p0009: '6. housekeeping in japan 42'
+            - p0009: '7. japanese domestics 49'
+            - p0009: '8. dinners in japan 57'
+            - p0009: '9. clothes in japan 65'
+            - p0009: '10. shopping in japan 74'
+            - p0009: '11. the japanese labouring classes 80'
+            - p0009: '12. lie-europeans: what the japanese mean by honour 89'
+            - p0009: '13. theatre-going in japan 97'
+            - p0009: '14. japan from a riksha 105'
+            - p0009: '15. temple-going in japan 113'
+            - p0009: '16. keeping the fifth commandment in japan 121'
+            - p0010: 'Written by a Japanese in the First Half of the Nineteenth Century, and'
+            - p0010: 'introduction, with notes by the japanese author, by yoshio markino, an'
+            - p0010: '1. a japanese history of napoleon 143'
+            - p0010: '2. continuation of the same 152'
+            - p0010: '3. notes on the state of france in the napoleonic epoch 176'
+            - p0010: '4. a japanese history of peter the great 180'
+            - p0010: '5. a japanese history of alexander the great, with notes on aristotle '
+            - p0010: '6. notes on greece in the napoleonic epoch 200'
+            - p0010: 'Written from Japan between a.d. 1611 and 1617: Reprinted by special pe'
+            - p0011: 'letter iv., with introduction and the narrative of captain saris 254'
+            - p0011: 'letter v., and observations 298'
+            - p0011: 'letter vi., and conclusion 306'
+            - p0011: 'By Douglas Sladen'
+            - p0011: '1. the army and the family in japan 318'
+            - p0011: '2. japan, the italy of the east 340'
+            - p0011: '3. travelling in japan 354'
+            - p0011: '4. topsy-turvy tokyo 368'
+            - p0011: '5. how the japanese spends his holidays 381'
+            - p0011: '6. shops a job-line in japan 395'
+            - p0011: '7. the cheerful lot of the japanese women 408'
+            - p0011: '8. the japanese girl 422'
+            - p0011: '9. japanese domestic joys for england 434'
+            … 2 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (13)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0007, p0009, p0010, p0011, p0014…); à (p0048, p0445)
+            - be: be (p0013, p0015, p0018, p0024, p0028, p0029…); bé (p0030)
+            - core: core (p0603); coré (p0065, p0412)
+            - crepe: crepe (p0200); crêpe (p0162, p0553)
+            - done: done (p0059, p0090, p0126, p0131, p0167, p0168…); doné (p0035)
+            - frejus: frejus (p0253); frèjus (p0287, p0288, p0339)
+            - ise: ise (p0498); isé (p0541)
+            - kyoho: kyoho (p0315, p0316, p0321); kyōhō (p0621)
+            - piece: piece (p0085, p0092, p0189, p0205, p0390, p0501…); pièce (p0203)
+            - sake: sake (p0060, p0180, p0182, p0363); sakè (p0109); saké (p0079, p0093, p0094, p0097, p0103, p0139…)
+            - take: take (p0041, p0050, p0052, p0059, p0065, p0073…); takè (p0078, p0079); také (p0138)
+            - ware: ware (p0515, p0550); waré (p0065, p0412)
+            - ye: ye (p0061, p0062, p0154, p0379, p0380, p0381…); yê (p0381)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (133)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0005: “norma” — “normal” is common (182; a letter dropped or transposed?)
+            - p0063: “felle” — “felled” is common (91; a letter dropped or transposed?)
+            - p0065: “terrifie” — “terrific” is common (387)
+            - p0065: “eares” — “cares” is common (318)
+            - p0066: “seque” — “sequel” is common (77; a letter dropped or transposed?)
+            - p0349: “hindred” — “hindered” is common (44; a letter dropped or transposed?)
+            - p0350: “lacke” — “lacked” is common (101; a letter dropped or transposed?)
+            - p0350: “traves” — “travels” is common (701; a letter dropped or transposed?)
+            - p0354: “burne” — “burned” is common (726; a letter dropped or transposed?)
+            - p0358: “cruell” — “cruelly” is common (130; a letter dropped or transposed?)
+            - p0361: “knowledg” — “knowledge” is common (2767; a letter dropped or transposed?)
+            - p0372: “minde” — “minded” is common (378; a letter dropped or transposed?)
+            - p0372: “losse” — “loses” is common (273; a letter dropped or transposed?)
+            - p0374: “pilote” — “piloted” is common (44; a letter dropped or transposed?)
+            - p0374: “leauing” — “leaning” is common (401)
+            - p0375: “creepe” — “creeper” is common (82; a letter dropped or transposed?)
+            - p0376: “pirats” — “pirates” is common (336; a letter dropped or transposed?)
+            - p0378: “wondred” — “wondered” is common (647; a letter dropped or transposed?)
+            - p0381: “purposs” — “purposes” is common (1281; a letter dropped or transposed?)
+            - p0382: “damas” — “damask” is common (62; a letter dropped or transposed?)
+            - p0383: “lett” — “left” is common (16759)
+            - p0385: “inquir” — “inquiry” is common (533; a letter dropped or transposed?)
+            - p0386: “hade” — “bade” is common (548)
+            - p0389: “ranke” — “ranked” is common (51; a letter dropped or transposed?)
+            - p0389: “steepe” — “steeper” is common (126; a letter dropped or transposed?)
+            - p0389: “helpe” — “helped” is common (712; a letter dropped or transposed?)
+            - p0389: “beare” — “bearer” is common (269; a letter dropped or transposed?)
+            - p0398: “cheape” — “cheaper” is common (320; a letter dropped or transposed?)
+            - p0398: “eddie” — “eddies” is common (72; a letter dropped or transposed?)
+            - p0399: “extroardinary” — “extraordinary” is common (1610; a letter dropped or transposed?)
+            - p0400: “comodities” — “commodities” is common (118; a letter dropped or transposed?)
+            - p0402: “monson” — “monsoon” is common (203; a letter dropped or transposed?)
+            - p0402: “stolne” — “stolen” is common (376; a letter dropped or transposed?)
+            - p0402: “quantitie” — “quantities” is common (1079; a letter dropped or transposed?)
+            - p0403: “drawes” — “drawers” is common (212; a letter dropped or transposed?)
+            - p0405: “litle” — “little” is common (38769; a letter dropped or transposed?)
+            - p0406: “sacke” — “sacked” is common (66; a letter dropped or transposed?)
+            - p0406: “staied” — “stained” is common (419; a letter dropped or transposed?)
+            - p0407: “esteeme” — “esteemed” is common (258; a letter dropped or transposed?)
+            - p0409: “ventur” — “venture” is common (726; a letter dropped or transposed?)
+            … 93 more (-v)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …sued after the war with Russia, opens with a chronicle of the war and the terms of peace. …
+            - book.json notes_on_text: …t letter for letter as printed, with the gaps shown by dots in brackets and the editor’s reading…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (9)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0062: “yt yt” in …can escap: for yf so bee yt yt murtherer c…
+            - p0164: “her her” in …et; but as one will last her her lifetime,…
+            - p0385: “yt yt” in …can escap: for yf so bee yt yt murtherer c…
+            - p0388: “north north” in …d sight of land, bearing north north-east, an…
+            - p0389: “north north” in …nd the island aforesaid, north north-east, is…
+            - p0389: “north north” in …point. Then wee steered north north-west, an…
+            - p0390: “north north” in …entrance of ; , bearing north north-east, an…
+            - p0487: “for for” in …noble, and was provided for for life. All…
+            - p0532: “many many” in …” was started. We spent many many months at…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0014: “teahouse” (the book also has it hyphenated, 4×)
+            - p0080: “midnight” (the book also has it hyphenated, 1×)
+            - p0139: “seaweeds” (the book also has it hyphenated, 2×)
+            - p0142: “teahouse” (the book also has it hyphenated, 4×)
+            - p0172: “chambermaid” (the book also has it hyphenated, 1×)
+            - p0308: “warship” (the book also has it hyphenated, 4×)
+            - p0308: “warship” (the book also has it hyphenated, 4×)
+            - p0358: “countreymen” (the book also has it hyphenated, 1×)
+            - p0427: “northwest” (the book also has it hyphenated, 2×)
+            - p0599: “mountainside” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: more-queer-things-about-japan-sladen-lorimer v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, quote-balance 1, image-splits-open 1, contents 42, accents 13, rare-forms 133, serial-commas 2, doubled-words 9, closed-compounds 10 — tools@2bc812dbe 2026-12-25
