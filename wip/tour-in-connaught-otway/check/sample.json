@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "tour-in-connaught-otway",
+ "bookdir": "wip/tour-in-connaught-otway",
+ "version": 1,
+ "seed": "tour-in-connaught-otway v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 124356,
+ "strata": {
+  "book": {
+   "words": 124356,
+   "pages": 442,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0015",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0030",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0045",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0051",
+   "words": 286,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0061",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0070",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0080",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0105",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0135",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0143",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0146",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0162",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0171",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0189",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0192",
+   "words": 352,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0260",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0275",
+   "words": 249,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0341",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0396",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0418",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "tour-in-connaught-otway",
+   "leaf": "p0427",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
