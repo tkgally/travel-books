@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "letters-from-the-pyrenees-paris",
+ "bookdir": "wip/letters-from-the-pyrenees-paris",
+ "version": 1,
+ "seed": "letters-from-the-pyrenees-paris v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 81820,
+ "strata": {
+  "book": {
+   "words": 81820,
+   "pages": 317,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0044",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0062",
+   "words": 240,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0086",
+   "words": 231,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0087",
+   "words": 266,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0095",
+   "words": 282,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0101",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0121",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0131",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0137",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0150",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0163",
+   "words": 277,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0201",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0221",
+   "words": 262,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0224",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0231",
+   "words": 273,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0234",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0244",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0248",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0254",
+   "words": 142,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0290",
+   "words": 284,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-the-pyrenees-paris",
+   "leaf": "p0298",
+   "words": 283,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
