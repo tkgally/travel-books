@@ -33,7 +33,10 @@
  ],
  "source": {
   "ia_identifier": "goldendagon00palm",
-  "contributor": "The Library of Congress"
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0
+  ]
  },
  "frontispiece": "p0009-1",
  "omitted_from_reading": "The printed contents, the two epigraphs facing page 1 with the half-title above Chapter I, and the publisher’s advertisements are in the JSON only; the engraved title follows the title page.",

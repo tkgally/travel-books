@@ -65,6 +65,13 @@ def scandata(src):
     return out, hidden
 
 
+def not_shown(hidden, present):
+    """The leaves the viewer skips: those the scandata hides and those the archive has no image for (mostly
+    leaf 0, in files that start at 0001; without it every link to the scan was one page off)."""
+    present = set(present)
+    return sorted(set(hidden) | (set(range(max(present, default=0))) - present))
+
+
 def convert(job):
     name, read, out, height, quality, color = job
     from PIL import Image
@@ -103,6 +110,7 @@ def main():
             leaf = "p" + re.search(r"_(\d{4})\.\w+$", n).group(1)
             jobs.append((n, read, os.path.join(a.out, leaf + ".jpg"), a.height, a.quality, a.color))
         info, hidden = scandata(a.src)
+        hidden = not_shown(hidden, (int(re.search(r"_(\d{4})\.\w+$", n).group(1)) for n, _ in ms))
         json.dump({"archive": os.path.basename(arc), "leaf_count": len(ms), "height": a.height, "quality": a.quality,
                    "color": a.color, "hidden_leaves": hidden, "leaves": {f"p{k:04d}": v for k, v in sorted(info.items())}},
                   open(os.path.join(a.out, "leaves.json"), "w", encoding="utf-8"), indent=1)

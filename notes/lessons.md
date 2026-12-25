@@ -143,7 +143,6 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - The journey's `period` comes from dates in the narrative, not from the preface's date (*The Real Japan*: preface 1891, journey 1888, caught by the rendered look, 2026-12-24).
 - A skipped opening among unnumbered pages (an itinerary) leaves no gap in the page numbers: read across each turn of unnumbered front matter; show-through that matches no page in the scan is the sign (*Three Weeks in Holland*, 2026-12-24).
 
-- A scan with no image file for leaf 0 can come out of `prep_pages.py` with `hidden_leaves` empty, and then every scan link is one page off (*South American Sketches*, 2026-12-24). Compare one page file with IA's viewer page (`/page/nN`) before writing `source.hidden_leaves`.
 - A pale Google-style scan can have single openings where the upright strokes are gone (*Across France in a Caravan*, 2026-12-24: four leaves unreadable even in the jp2, no other copy; book `waiting`). Ask the scan check of a pale scan to measure or look at every leaf for lost strokes, not only the pages it samples.
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
