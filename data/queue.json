@@ -6362,11 +6362,13 @@
    "place": "London",
    "publisher": "Blackie & Son",
    "images": 320,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "JATSI 222. Vetted 2026-12-25 (Opus subagent). Lower priority: rules 2 and 3 NOT met. Rule 1 met as far as checked: IA’s page numbers in the Toronto and the University of California scans run alike from p. 3 to p. 279 (the index ends on p. 280), and every gap adjoins one of the seven plates placed in the text; six leaves of the UC scan looked at and one of the Toronto scan, clear. Rule 2: Project Gutenberg 44475 (not to be used). Rule 3: reprinted by Thoemmes/Edition Synapse, 2000 (Marie Stopes: Birth Control and Other Writings, vol. 5; CiNii record seen in a web search). Rule 4 met: a diary of eighteen months, 1907–09.",
    "note": "Toronto (Robarts) scan, 500 ppi; JATSI links a Digital Library of India scan. Second copy: journalfromjapan00stopiala (UC, 400 ppi). 280 pp., about 82,000 words, plain layout, dated entries. A palaeobotanist looking for fossils in coal mines from Hokkaido to Kyushu, working at the university in Tokyo, and walking in Boshu. Eight plates listed, the portrait frontispiece included; index in two columns; people given as an initial and a long dash. Marie Stopes died in 1958: notes_on_text must say so (notes/jatsi.md, rule 5). Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 428,
