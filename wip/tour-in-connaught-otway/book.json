@@ -1,0 +1,90 @@
+{
+ "id": "tour-in-connaught-otway",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "A Tour in Connaught",
+ "subtitle": "Comprising Sketches of Clonmacnoise, Joyce Country, and Achill",
+ "short_title": "A Tour in Connaught",
+ "authors": [
+  {
+   "name": "[Caesar Otway] (‘The Author of “Sketches in Ireland”’)",
+   "sort": "Otway, Caesar",
+   "born": 1780,
+   "died": 1842
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "William Curry, Jun. and Company",
+ "year": 1839,
+ "edition_statement": "First edition",
+ "regions": [
+  "Ireland"
+ ],
+ "period": "1838",
+ "subjects": [
+  "Clonmacnoise",
+  "Joyce Country",
+  "Clare Island",
+  "Croagh Patrick",
+  "Achill"
+ ],
+ "summary": "TODO summary to be written from the text of the book before publication; it is not yet ready.",
+ "source": {
+  "ia_identifier": "tourinconnaughtc00otwauoft",
+  "contributor": "Robarts Library, University of Toronto",
+  "hidden_leaves": [
+   0,
+   473,
+   474,
+   475,
+   476,
+   477
+  ],
+  "extra_leaves": {
+   "p0002a": {
+    "ia_identifier": "tourinconnaughtc00otwaiala",
+    "n": 7,
+    "what": "the frontispiece, missing from the Toronto copy"
+   }
+  }
+ },
+ "frontispiece": "p0002a-1",
+ "omitted_from_reading": "The printed contents, list of illustrations, and advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The Toronto copy that was transcribed lacks the frontispiece; it was taken from a scan of another copy of the same edition (University of California Libraries)."
+ ],
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0005",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0012",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0449",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0463",
+   "kind": "advertisements"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ]
+}
