@@ -1,0 +1,211 @@
+{
+ "id": "under-the-northern-lights-macgahan",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Under the Northern Lights",
+ "subtitle": "",
+ "short_title": "Under the Northern Lights",
+ "authors": [
+  {
+   "name": "J. A. MacGahan",
+   "sort": "MacGahan, J. A.",
+   "born": 1844,
+   "died": 1878
+  }
+ ],
+ "place": "London",
+ "publisher": "Sampson Low, Marston, Searle, & Rivington",
+ "year": 1876,
+ "edition_statement": "First edition",
+ "regions": [
+  "Greenland",
+  "Canada"
+ ],
+ "period": "1875",
+ "subjects": [
+  "Arctic exploration",
+  "North-West Passage",
+  "The Pandora (ship)",
+  "Sir Allen Young",
+  "Inuit",
+  "Ipirvik (“Eskimo Joe”)",
+  "Sir John Franklin’s lost expedition",
+  "Dogs"
+ ],
+ "summary": "MacGahan, a correspondent of the New York Herald, sailed from Portsmouth in June 1875 in the Pandora, commanded by Allen Young, who hoped to take her through the North-West Passage in one season and to find relics of Sir John Franklin. They called at Ivigtut and Disko in Greenland, visited Beechey Island, and went down Peel Strait until pack ice stopped them near Bellot Strait. He writes of dances with Greenland girls, of ice and fog, of the ship’s dogs and pig, and of “Eskimo Joe” (Joseph Ebierbing, or Ipirvik), who had hunted for the Polaris party adrift on the ice. Two chapters on the Eskimos and their tales draw mostly on Rink and Markham; another tells of Young’s sledge journeys of 1859. MacGahan admires the Eskimos, but also calls them savages and barbarians, and contemptuous words for Black people occur. An appendix prints letters and evidence.",
+ "source": {
+  "ia_identifier": "undernorthernlig00macguoft",
+  "contributor": "Robarts Library, University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   51,
+   52,
+   185,
+   186,
+   235,
+   236,
+   243,
+   244,
+   261,
+   262,
+   341,
+   342,
+   425,
+   426,
+   427,
+   428,
+   429
+  ],
+  "extra_leaves": {
+   "p0008a": {
+    "ia_identifier": "cihm_09420",
+    "n": 406,
+    "what": "the folding map (missing from this copy), joined from two overlapping images, n406 and n407"
+   },
+   "p0380a": {
+    "ia_identifier": "undernorthernli00macggoog",
+    "n": 383,
+    "what": "p. 337 (missing from this copy)"
+   },
+   "p0380b": {
+    "ia_identifier": "undernorthernli00macggoog",
+    "n": 384,
+    "what": "p. 338 (missing from this copy)"
+   },
+   "p0380c": {
+    "ia_identifier": "undernorthernli00macggoog",
+    "n": 385,
+    "what": "p. 339 (missing from this copy)"
+   }
+  }
+ },
+ "frontispiece": [
+  "p0008-1",
+  "p0008a-1"
+ ],
+ "omitted_from_reading": "The half-title, the printed contents, the title repeated above Chapter I, and the publisher’s catalogue are in the JSON only.",
+ "notes_on_text": [
+  "The copy transcribed (University of Toronto) lacks pp. 337–339, the end of the appendix, and the folding map. The pages were taken from another copy of the same edition (Internet Archive, undernorthernli00macggoog) and the map from a third (cihm_09420), where it is on two overlapping images, joined here. In that copy the map is bound at the end; here it follows the frontispiece.",
+  "Place names are spelled as printed, including differences such as “Disko” and “Disco,” “Kudliset” and “Kidliset,” and “Yuyarsusuk” and “Yuryarasusuk.” Ivigtut is now called Ivittuut.",
+  "The names of ships are in small capitals as printed, except the Fox, which the book prints in ordinary type.",
+  "In Chapter XI the entries quoted from the journals are not all in the order of their dates; they stand as the book prints them.",
+  "The book’s quotation marks at the start and end of the paragraphs of long quotations follow modern practice.",
+  "The numbered letters and extracts of the appendix are listed in the contents of this edition with the headings printed over them."
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title and Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "n": 1,
+   "title": "Head-title"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "n": 2
+  },
+  {
+   "at": "p0369",
+   "kind": "appendix",
+   "split": false
+  },
+  {
+   "at": "p0381",
+   "kind": "advertisements",
+   "title": "Publisher’s Catalogue"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0156",
+  "p0190",
+  "p0281"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0103",
+   "why": "the tissue guard over the plate p0102, with no print of its own"
+  },
+  {
+   "check": "leaves",
+   "match": "p0104",
+   "why": "a faint second image of the plate p0102 through its tissue guard"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0369",
+   "starts": "No. 1.",
+   "title": "No. 1. Letter from Admiral Richards",
+   "editor": false
+  },
+  {
+   "at": "p0373",
+   "starts": "No. 2.",
+   "title": "No. 2. Letter from Admiral Collinson",
+   "editor": false
+  },
+  {
+   "at": "p0374",
+   "starts": "No. 3.",
+   "title": "No. 3. Letter from Admiral Sir Leopold McClintock",
+   "editor": false
+  },
+  {
+   "at": "p0376",
+   "starts": "No. 4.",
+   "title": "No. 4. Letter from Allen Young",
+   "editor": false
+  },
+  {
+   "at": "p0380a",
+   "starts": "No. 5.",
+   "title": "No. 5. Extract from the Evidence of Dr. Bessels",
+   "editor": false
+  },
+  {
+   "at": "p0380b",
+   "starts": "No. 6.",
+   "title": "No. 6. Extract from the Evidence of Captain Buddington",
+   "editor": false
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 4928,
+  "differences": 34,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "under-the-northern-lights-macgahan v1"
+ }
+}
