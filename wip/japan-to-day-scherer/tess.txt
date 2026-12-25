@@ -1,0 +1,62 @@
+# tess_compare: 337 pages; 42 word items; 11 pitch items; 0 empty items; 4 passage items
+## Passages
+p0010: twice?   the file has words tesseract does not read: “japan to day from drawing by native artist …” (8 words)
+p0015: twice?   the file has words tesseract does not read: “to day chapter ii sunrise land …” (6 words)
+p0016: twice?   the file has words tesseract does not read: “chapter ix japanese traits topsy turvydom negative …” (7 words)
+p0073: twice?   the file has words tesseract does not read: “rain jinrikisha ramble the wheelman’s paradise bishop …” (7 words)
+## Pages tesseract finds empty
+## Line pitch
+p0008: pitch 31 against the book's 48 (0.65): small type typed as body text?
+p0015: pitch 38 against the book's 48 (0.79): small type typed as body text?
+p0016: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0034: pitch 31 against the book's 48 (0.65): small type typed as body text?
+p0035: pitch 22 against the book's 48 (0.46): small type typed as body text?
+p0387: pitch 33 against the book's 48 (0.69): small type typed as body text?
+p0389: pitch 29 against the book's 48 (0.60): small type typed as body text?
+p0390: pitch 33 against the book's 48 (0.69): small type typed as body text?
+p0011: 5 lines set closer from y 502 (gap under 0.96 of the book's 48): small type typed as body text?
+p0341: 8 lines set closer from y 1197 (gap under 0.96 of the book's 48): small type typed as body text?
+p0348: 29 lines set closer from y 327 (gap under 0.96 of the book's 48): small type typed as body text?
+## Words
+p0008: print?   file “Months”, tesseract “Monrus”
+p0015: print?   file “Glimpses”, tesseract “Guimpses”
+p0017: print?   file “and”, tesseract “anu”
+p0017: print?   file “Around”, tesseract “Avyound”
+p0021: print?   file “bending”, tesseract “—hbending”
+p0027: print?   file “repression”, tesseract “pression”
+p0029: print?   file “East”, tesseract “Kast.””
+p0052: print?   file “cryptomeria”, tesseract “eryptomeria,”
+p0054: print?   file “cry”, tesseract “ery”
+p0070: print?   file “Hollow”, tesseract “Holiow”
+p0076: print?   file “Tōkyō”, tesseract “Tékyd”
+p0082: print?   file “Tōkyō”, tesseract “Tokyd,”
+p0157: print?   file “Awful”, tesseract “Awrut”
+p0157: print?   file “Mark”, tesseract “Marx”
+p0158: print?   file “Eastern”, tesseract “Kastern”
+p0178: print?   file “here”, tesseract “herew”
+p0192: print?   file “loitered”, tesseract “Joitered”
+p0192: print?   file “Look”, tesseract ““*QLook”
+p0198: print?   file “cry”, tesseract “ery”
+p0213: print?   file “Evolution”, tesseract ““Kvolution”
+p0214: print?   file “Tōkyō”, tesseract “Tokyé,”
+p0221: print?   file “During”, tesseract “Durine”
+p0232: print?   file “Tōkyō”, tesseract “Tokys.”
+p0238: print?   file “inculcated”, tesseract “inculeated;”
+p0251: print?   file “North”, tesseract “NorRTH”
+p0258: print?   file “cry”, tesseract “ery,”
+p0273: print?   file “Negative”, tesseract “egative”
+p0288: print?   file “inculcate”, tesseract “inculeate,””
+p0295: print?   file “mutual”, tesseract “mutwal”
+p0311: print?   file “When”, tesseract “Wuen”
+p0334: print?   file “entirely”, tesseract “tirely”
+p0344: print?   file “East”, tesseract “Kast”
+p0350: print?   file “light”, tesseract “hght”
+p0351: print?   file “East”, tesseract “Kast”
+p0354: print?   file “East”, tesseract “Kast.”
+p0370: print?   file “Tōkyō”, tesseract “Tokyd.”
+p0376: print?   file “became”, tesseract “beeame”
+p0385: print?   file “East”, tesseract “Kast,”
+p0385: print?   file “East”, tesseract “Kast”
+p0389: print?   file “The”, tesseract “Zhe”
+p0389: print?   file “impressions”, tesseract “pressions”
+p0390: print?   file “The”, tesseract “Zhe”

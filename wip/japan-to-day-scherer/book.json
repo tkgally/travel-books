@@ -1,0 +1,137 @@
+{
+ "id": "japan-to-day-scherer",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Japan To-Day",
+ "subtitle": "",
+ "short_title": "Japan To-Day",
+ "collection": "jatsi",
+ "authors": [
+  {
+   "name": "James A. B. Scherer",
+   "sort": "Scherer, James A. B."
+  }
+ ],
+ "place": "Philadelphia and London",
+ "publisher": "J. B. Lippincott Company",
+ "year": 1905,
+ "edition_statement": "Fourth edition (first published 1904)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1890s–1904",
+ "subjects": [
+  "Japan",
+  "Saga",
+  "Missionaries",
+  "Japanese language",
+  "Ainu",
+  "Russo-Japanese War",
+  "Cycling"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "japantoday00scherich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   395,
+   396,
+   397,
+   398,
+   399
+  ]
+ },
+ "frontispiece": "p0010-1",
+ "ornaments": [
+  "p0011-1"
+ ],
+ "omitted_from_reading": "The half-title, the list of the author’s other books, the printed contents and list of illustrations, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The book prints the number and title of each chapter twice, on the leaf before the chapter and again above its first page; the second printing is left out, as is the book’s title above the first chapter."
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0008",
+   "kind": "advertisements",
+   "title": "Books by the Same Author"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0037",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0073",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0111",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0155",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0181",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0219",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0249",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0273",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0309",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0341",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0387",
+   "kind": "advertisements"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ]
+}
