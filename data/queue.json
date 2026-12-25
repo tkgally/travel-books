@@ -6207,6 +6207,23 @@
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA page map runs pp. 3–379 with one offset and the OCR goes on to p. 384. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library lists only the 1886 and 1889 printings; a web search found only print on demand. Rule 4: first-hand: the 1870–71 diary of a Cork priest collecting money in the United States and Canada, edited by his sister. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, large archive (641 MB); fallbacks of the 1889 printing: diaryoftouriname00buckiala, diaryoftouriname00buckuoft. About 115,000 words, 384 pp., 12 chapters, some very long. Pp. 345–384 are an appendix of verse, prose and jokes: decide at the start. Offensive words for Black people in places. Full scan check still to do."
+  },
+  {
+   "order": 420,
+   "from": "jatsi",
+   "jatsi": 16,
+   "ia": "narrativeofearlo00olip",
+   "slug": "elgins-mission-to-china-and-japan-oliphant",
+   "title": "Narrative of the Earl of Elgin’s Mission to China and Japan in the Years 1857, ’58, ’59",
+   "author": "Laurence Oliphant",
+   "year": 1860,
+   "place": "New York",
+   "publisher": "Harper & Brothers",
+   "images": 670,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "JATSI 16; also covers JATSI 13 (the same work, London 1859, two volumes): do it once. Vetted 2026-12-25 (Opus subagent). Lower priority: rule 3 NOT met (Oxford University Press and Praeger 1970; Cambridge Library Collection 2012). Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, the edition JATSI lists; page numbers run to p. 645 without a gap. Rule 2: pg_catalog.csv (whole; other books only), The Online Books Page, Wikisource (no text), a quoted-sentence web search: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "645 pp., about 250,000 words: a long job. Colour frontispiece, about 55 wood engravings in the text, appendix of treaties and tables in small type, Harper’s catalogue at the end. American spelling. Second copy narrativeofearlo00olipuoft. Full scan check still to do."
   }
  ],
  "rejected": [
