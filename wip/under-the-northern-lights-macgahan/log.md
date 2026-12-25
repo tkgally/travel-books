@@ -2,7 +2,8 @@
 
 ## Status
 
-Started 2026-12-25 (UTC). Stage (a).
+Started 2026-12-25 (UTC). Structure pass, spot-read, catalogue proofreading, and metadata done 2026-12-25; preflight fails only for the missing audit record. Next: rendered look, re-transcription check.
+`Greenland` (book.json regions) must be added to `data/places.json` (Polar regions) before publishing.
 
 ## Page map
 
@@ -63,3 +64,11 @@ Plate blanks: p0007, p0049, p0101, p0188, p0238, p0241, p0264, p0344.
 Condition: sharp, no cropped or hidden text found. A reader's pencil ticks, underlining (sometimes through the
 letters, e.g. p0021, p0168, p0301) and “NB” in the margins on many pages: not to be transcribed as text, italics, or
 dashes. Show-through on chapter openings.
+
+## Decisions
+
+- Ship names in small capitals; the Fox is in ordinary type throughout in print (the draft had it both ways).
+- `[[corr]]` only for dropped, turned, or wrong letters, wrong stops, and missing or stray quotation marks. Left as printed: “hats socks” (p. 53), “proceed to divest” (p. 20), “to stroke” (p. 156), “the life of himself and his sister have lived” (p. 136), “more that a few” is marked (p. 17).
+- The folding map is p0008a, after the frontispiece; the title is lettered inside the map, so there is no caption.
+- The appendix is one page of the editions with six contents entries from its printed headings.
+- Closed and hyphenated compounds both occur in print (flagstaff, topsail, jibboom, wellbeing); checked on the scan.
