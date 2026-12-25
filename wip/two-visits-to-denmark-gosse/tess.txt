@@ -1,0 +1,39 @@
+# tess_compare: 378 pages; 23 word items; 10 pitch items; 0 empty items; 1 passage items
+## Passages
+p0151: twice?   the file has words tesseract does not read: “you are very young man an …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0389: pitch 34 against the book's 53 (0.64): small type typed as body text?
+p0390: pitch 35 against the book's 53 (0.66): small type typed as body text?
+p0391: pitch 35 against the book's 53 (0.66): small type typed as body text?
+p0392: pitch 35 against the book's 53 (0.66): small type typed as body text?
+p0393: pitch 34 against the book's 53 (0.64): small type typed as body text?
+p0394: pitch 35 against the book's 53 (0.66): small type typed as body text?
+p0015: 5 lines set closer from y 1043 (gap under 0.96 of the book's 53): small type typed as body text?
+p0017: 10 lines set closer from y 186 (gap under 0.96 of the book's 53): small type typed as body text?
+p0021: 6 lines set closer from y 779 (gap under 0.96 of the book's 53): small type typed as body text?
+p0161: 32 lines set closer from y 224 (gap under 0.96 of the book's 53): small type typed as body text?
+## Words
+p0015: print?   file “This”, tesseract “Tuis”
+p0025: print?   file “Nothing”, tesseract “Notuine”
+p0043: print?   file “retired”, tesseract “wetired,”
+p0110: print?   file “fête”, tesseract “féte”
+p0143: print?   file “Müller”, tesseract “Miiller,”
+p0160: print?   file “Christian”, tesseract “CurisTIAN”
+p0162: print?   file “Christian”, tesseract “Curistian”
+p0165: print?   file “trading”, tesseract “TRapInG”
+p0172: print?   file “least”, tesseract “Ilcast”
+p0205: print?   file “æsthetic”, tesseract “zsthetic,”
+p0231: print?   file “lane”, tesseract “Jane.”
+p0232: print?   file “Müller”, tesseract “Miiler.”
+p0263: print?   file “emaciated”, tesseract “emaciatea”
+p0273: print?   file “archæologist”, tesseract “archeologist”
+p0277: print?   file “guests”, tesseract “cuests,”
+p0278: print?   file “archæologist”, tesseract “archzologist,”
+p0281: print?   file “mediæval”, tesseract “medizval”
+p0310: print?   file “æsthetic”, tesseract “zsthetic”
+p0315: print?   file “rivals”, tesseract “tivals”
+p0321: print?   file “archæological”, tesseract “archzological”
+p0325: print?   file “invitation”, tesseract “vitation”
+p0329: print?   file “Müller”, tesseract “Miiller”
+p0379: print?   file “last”, tesseract “Jast”

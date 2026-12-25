@@ -1,0 +1,257 @@
+{
+ "id": "journal-from-japan-stopes",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "A Journal from Japan",
+ "subtitle": "A Daily Record of Life as Seen by a Scientist",
+ "short_title": "A Journal from Japan",
+ "authors": [
+  {
+   "name": "Marie C. Stopes",
+   "sort": "Stopes, Marie C.",
+   "born": 1880,
+   "died": 1958
+  }
+ ],
+ "place": "London",
+ "publisher": "Blackie & Son",
+ "year": 1910,
+ "edition_statement": "First edition",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1907–1909",
+ "subjects": [
+  "Fossil hunting",
+  "Coal mines",
+  "Tokyo",
+  "Hokkaido",
+  "Boshu"
+ ],
+ "collection": "jatsi",
+ "summary": "Marie C. Stopes, a British scientist who studied fossil plants, kept this journal in Japan from August 1907 to January 1909. It records journeys to coal mines and fossil sites by train, boat, rickshaw, bicycle, and on foot, from Hokkaido to Kyushu; work in the university in Tokyo; life in Japanese houses; and visits and dinners with professors, officials, and diplomats. A closing chapter gives her views of the Japanese. Many people are identified only by initials, italic for Japanese and ordinary capitals for Westerners. She comments freely, sometimes sharply, on the Japanese, Americans, and missionaries, and describes people with leprosy. The book has photographs and sketches.",
+ "source": {
+  "ia_identifier": "journalfromjapan00stopuoft",
+  "contributor": "Robarts Library, University of Toronto",
+  "hidden_leaves": [
+   0,
+   20,
+   21,
+   319,
+   320,
+   321,
+   322,
+   323
+  ]
+ },
+ "frontispiece": "p0006-1",
+ "omitted_from_reading": "The list of plates, the index, and its half-title are in the JSON only.",
+ "notes_on_text": [
+  "Marie Stopes died in 1958; the book is in the public domain in the United States and Japan, and may still be in copyright in countries where the term is the author’s life and 70 years."
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0299",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0309",
+   "kind": "front",
+   "title": "Half-title to the index"
+  },
+  {
+   "at": "p0311",
+   "kind": "index"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0019",
+   "starts": "Note.—Initials in italics",
+   "title": "6–16 August 1907: Arrival, Tokyo, and Enoshima"
+  },
+  {
+   "at": "p0029",
+   "starts": "August 17.—Before starting",
+   "title": "17–27 August: To Hokkaido and the Yubari Coal Mines"
+  },
+  {
+   "at": "p0042",
+   "starts": "August 28.—We came to Poronai",
+   "title": "28 August–16 September: Poronai, Sapporo, Noboribetsu, and Matsushima"
+  },
+  {
+   "at": "p0057",
+   "starts": "September 17.—After a month",
+   "title": "17 September–6 October: Tokyo, an Earthquake, and Temples"
+  },
+  {
+   "at": "p0064",
+   "starts": "October 8.—I arrived at last",
+   "title": "8–11 October: Coal Mines near Okayama"
+  },
+  {
+   "at": "p0072",
+   "starts": "October 12.—The hour for rising",
+   "title": "12–17 October: Omine, Habu, and the Way to Amakusa"
+  },
+  {
+   "at": "p0080",
+   "starts": "October 18.—Early this morning",
+   "title": "18–25 October: Amakusa, Nagasaki, and the Return to Tokyo"
+  },
+  {
+   "at": "p0087",
+   "starts": "October 26.—A party from",
+   "title": "26 October–8 November: Nikko, New Rooms, and a Nō Performance"
+  },
+  {
+   "at": "p0092",
+   "starts": "November 9.—The King",
+   "title": "9 November–8 December: Garden Parties, Count Okuma, and Fossil Collecting"
+  },
+  {
+   "at": "p0104",
+   "starts": "December 11.—A beautiful",
+   "title": "11–30 December: The Fossil-Cutting Machine and Christmas"
+  },
+  {
+   "at": "p0112",
+   "starts": "January 1, 1908.—This is",
+   "title": "1–27 January 1908: New Year, Kamakura, and Work on the Fossils"
+  },
+  {
+   "at": "p0123",
+   "starts": "January 30.—A national holiday",
+   "title": "30 January–9 February: A Tea-Party, Leprosy, and Winter Nights"
+  },
+  {
+   "at": "p0129",
+   "starts": "February 11.—A national holiday",
+   "title": "11–25 February: A Day in the Country, Hockey, and an Embassy Ball"
+  },
+  {
+   "at": "p0136",
+   "starts": "February 27.—Sunshine",
+   "title": "27 February–9 March: Mrs. D——, the Dolls’ Festival, and the Feast of Inari"
+  },
+  {
+   "at": "p0142",
+   "starts": "March 10.—So seedy",
+   "title": "10–28 March: Illness, Plum Blossom, a Fancy-Dress Ball, and a New House"
+  },
+  {
+   "at": "p0150",
+   "starts": "March 31.—I am making",
+   "title": "31 March–8 April: A Walking Tour in Boshu"
+  },
+  {
+   "at": "p0166",
+   "starts": "April 9.—The cherry flowers",
+   "title": "9–29 April: Snow, the Move to Azabu, Cherry Blossom, and Housekeeping"
+  },
+  {
+   "at": "p0178",
+   "starts": "May 2.—I went to Professor",
+   "title": "2–10 May: Admiralty Gardens, Azaleas, an Easter Service, and Peonies"
+  },
+  {
+   "at": "p0188",
+   "starts": "May 11.—Torrents of rain",
+   "title": "11–30 May: The Debating Society, Spring Cleaning, and the Women’s University"
+  },
+  {
+   "at": "p0200",
+   "starts": "June 1.—The household",
+   "title": "1–19 June: Cycads at Yejiri, the Agricultural University, and Dr. Koch"
+  },
+  {
+   "at": "p0208",
+   "starts": "June 22 and 23.—Uneventful",
+   "title": "22 June–19 July: The Rainy Season, Floods, and Morning Glories"
+  },
+  {
+   "at": "p0223",
+   "starts": "July 20-24.—An uneventful",
+   "title": "20 July–3 August: Cycads at Yokohama and in Boshu; Hakone"
+  },
+  {
+   "at": "p0233",
+   "starts": "August 4.—I set off with my bicycle",
+   "title": "4–17 August: Fossil Insects at Shiobara; Yejiri Again"
+  },
+  {
+   "at": "p0241",
+   "starts": "August 19.—Are the gods",
+   "title": "19 August–12 September: Leprosy, Lotus Flowers, Hayama, and Fever"
+  },
+  {
+   "at": "p0253",
+   "starts": "September 14.—As my temperature",
+   "title": "14 September–8 November: Floods, University Lectures, and the American Fleet"
+  },
+  {
+   "at": "p0265",
+   "starts": "November 11.—Fossils all day",
+   "title": "11–24 November: A Farewell Dinner and Sven Hedin"
+  },
+  {
+   "at": "p0272",
+   "starts": "November 25.—After working till",
+   "title": "25 November–13 December: A Visit to Lafcadio Hearn’s Family"
+  },
+  {
+   "at": "p0282",
+   "starts": "December 16.—It has been blowing",
+   "title": "16 December 1908–24 January 1909: Last Weeks and Departure"
+  }
+ ],
+ "keep_hyphens": [
+  "p0035",
+  "p0093",
+  "p0179"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 5864,
+  "differences": 31,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "journal-from-japan-stopes v1"
+ }
+}
