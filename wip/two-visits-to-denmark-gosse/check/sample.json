@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "two-visits-to-denmark-gosse",
+ "bookdir": "wip/two-visits-to-denmark-gosse",
+ "version": 1,
+ "seed": "two-visits-to-denmark-gosse v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 79769,
+ "strata": {
+  "book": {
+   "words": 79769,
+   "pages": 366,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0051",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0060",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0068",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0073",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0129",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0136",
+   "words": 212,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0137",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0141",
+   "words": 219,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0181",
+   "words": 226,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0182",
+   "words": 219,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0196",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0236",
+   "words": 152,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0238",
+   "words": 224,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0250",
+   "words": 220,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0255",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0315",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0318",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0324",
+   "words": 235,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0326",
+   "words": 228,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0350",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "two-visits-to-denmark-gosse",
+   "leaf": "p0376",
+   "words": 219,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
