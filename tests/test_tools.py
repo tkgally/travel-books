@@ -1549,6 +1549,16 @@ class ZippedScandata(unittest.TestCase):
         self.assertEqual(info[1]["type"], "Cover")
 
 
+class LeavesWithoutImages(unittest.TestCase):
+    """A leaf the archive has no image for is not in the viewer either (106 books' scan links, 2026-12-25)."""
+
+    def test_missing_images_are_hidden(self):
+        import prep_pages
+        self.assertEqual(prep_pages.not_shown([], [1, 2, 3]), [0])
+        self.assertEqual(prep_pages.not_shown([5], [0, 1, 3, 4, 5]), [2, 5])
+        self.assertEqual(prep_pages.not_shown([0], [0, 1, 2]), [0])
+
+
 if __name__ == "__main__":
     unittest.main()
 
