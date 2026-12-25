@@ -4,11 +4,19 @@ IA: wanderingwordsre00arno.
 Eligibility: re-checked 2026-12-25 (pg_catalog.csv, one web search): no free reading edition found; queue row unchanged.
 
 ## Status
-Stage reached: fetching the scan.  Next step: scan check.  Half-finished: —
+Stage reached: structure pass and spot-read done; preflight clean but for “audit”.  Next step: rendered look, then `tools/quality_audit.py sample` (workflow §7).  Half-finished: —
 
 ## Page map
+See `pagemap.md`.
 
 ## Decisions
+- Headings: each essay's `#` heading is on its half-title leaf (II–XX); the same heading printed again on the first text page is dropped, so the facing plate stands after the heading. The re-transcription check will show those headings as differences on the opening pages (by design).
+- Plate p0022 (Honolulu) moved to p0023 as p0023-1 (Kanaka Girl is p0023-2); p0022 is blank.
+- “P. n.” beside plate captions left out. The catalogue (p0437–p0468, dated 1897) is not transcribed.
+- p0064 is all small type (Sir Robert Ball's article): blockquote, as on p0063 and p0065.
+- Contents follow the printed contents (I–XX with titles); the title page and the dedication come first.
+- `[[corr]]`: Litlle (p0019), Shinrlki (p0189), braclet (p0213). Left as printed: treaded (p0116), kuramaya-san (p0247), brich (p0363, dialect), Lilioukalani (p0409).
+- Period 1887–92: Ulwar “in 1887” (p. 102); Honolulu in March, 114 years after Cook (p. 8) = 1892.
 
 ## Runs
 | Stage | Date | Model | Pages | Cost $ | Notes |

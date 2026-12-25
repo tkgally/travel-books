@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "wandering-words-arnold",
+ "bookdir": "wip/wandering-words-arnold",
+ "version": 1,
+ "seed": "wandering-words-arnold v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 79857,
+ "strata": {
+  "book": {
+   "words": 79857,
+   "pages": 307,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0017",
+   "words": 108,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0020",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0025",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0027",
+   "words": 253,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0031",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0053",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0056",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0062",
+   "words": 248,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0105",
+   "words": 265,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0172",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0179",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0285",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0292",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0297",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0311",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0312",
+   "words": 256,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0313",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0343",
+   "words": 104,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0392",
+   "words": 119,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0414",
+   "words": 281,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "wandering-words-arnold",
+   "leaf": "p0430",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
