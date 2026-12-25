@@ -1,0 +1,63 @@
+{
+ "id": "trip-to-alaska-wardman",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "A Trip to Alaska",
+ "subtitle": "A Narrative of What Was Seen and Heard during a Summer Cruise in Alaskan Waters",
+ "short_title": "A Trip to Alaska",
+ "authors": [
+  {
+   "name": "George Wardman",
+   "sort": "Wardman, George"
+  }
+ ],
+ "place": "San Francisco",
+ "publisher": "Samuel Carson & Co.",
+ "year": 1884,
+ "edition_statement": "First edition",
+ "regions": [
+  "Alaska",
+  "Canada",
+  "California"
+ ],
+ "period": "1879",
+ "subjects": [
+  "sealing",
+  "Aleuts",
+  "the Yukon River",
+  "whaling"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "triptoalaskanarr00wardiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   253,
+   254,
+   255,
+   256,
+   257
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ],
+ "omitted_from_reading": "The printed contents page is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ]
+}

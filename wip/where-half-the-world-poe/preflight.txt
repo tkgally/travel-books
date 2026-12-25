@@ -1,0 +1,254 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[ FAIL (2)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0187: illegible mark 〓: 'THERE are so many islands in the Philippine group, which I have just l'
+            - p0226: illegible mark 〓: 'But let us now go to Benares, the fountain-head of the Hindu faith, th'
+[FAIL (46)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - [[cont]] not at the top of a page, dropped: p0270
+            - missing image file for p0008-1 (portrait photograph of Count Okuma in formal dress, with his autograph in Japanese characters at the left)
+            - missing image file for p0009-1 (publisher's device of an open book beneath a flowering tree, with a motto on a ribbon below)
+            - missing image file for p0010-1 (circular printer's device showing the front of a large building with an arched entrance)
+            - missing image file for p0037-1 (a road winding between rows of towering cryptomeria trees, with a lone figure carrying bundles on the back)
+            - missing image file for p0038-1 (Photograph of a Japanese man, a child and a woman carrying a striped bundle, walking in traditional dress)
+            - missing image file for p0038-2 (Photograph of a large Japanese temple with a sweeping tiled roof, and pine trees with limbs trained on supports)
+            - missing image file for p0043-1 (two photographs: above, farm buildings and cattle beyond a rice field, with a wooded hill behind; below, farm workers transplanting rice in a flooded field)
+            - missing image file for p0044-1 (two photographs: above, a line of Japanese school children, mostly boys in caps, walking past a tailor's shop; below, a group of girls in kimonos on a path among trees)
+            - missing image file for p0077-1 (Large seated bronze statue of Buddha on a stone platform, with lanterns, steps and pine trees around it)
+            - missing image file for p0078-1 (Three seated Korean men in robes and black brimmed hats, holding fans and canes)
+            - missing image file for p0078-2 (Three Korean labourers in a field working one spade, two of them pulling on ropes attached to it)
+            - missing image file for p0105-1 (two photographs: covered carts and horses fording a shallow river in open country; below, a railway line and freight cars among great stacks of filled sacks and bean-cake)
+            - missing image file for p0106-1 (three seated Manchurian women in long robes, two with large black head-dresses, two holding fans)
+            - missing image file for p0106-2 (a Chinese waste-paper collector in a broad hat carrying two large baskets on a shoulder pole)
+            - missing image file for p0129-1 (photograph of a seated man in Chinese dress holding a baby in his lap, with a small boy standing beside him, before a screen decorated with cranes)
+            - missing image file for p0130-1 (photograph of a large stack of opium pipes burning outdoors, with a crowd watching behind a rope at the right)
+            - missing image file for p0141-1 (barren, eroded mountains above a stony plain, with a line of pack animals and riders crossing it)
+            - missing image file for p0141-2 (two Chinese labourers seen from behind working a treadmill water-pump at the edge of a pond beside fields)
+            - missing image file for p0142-1 (Two photographs: above, a man standing with camels and bales of goods before a tile-roofed building; below, the author mounted on a donkey beside a carved stone monument, with a Chinese attendant holding the bridle)
+            - missing image file for p0161-1 (Seven Chinese men seated round a table with a white cloth, eating and drinking from bowls)
+            - missing image file for p0161-2 (Two men sawing a large propped-up timber by hand in a lumber yard, with poles stacked behind them)
+            - missing image file for p0162-1 (a scroll of Chinese calligraphy in three columns of large brush-written characters, with a small seal at the right)
+            - missing image file for p0171-1 (the Great Wall of China winding over mountain ridges, with watch-towers)
+            - missing image file for p0171-2 (a Chinese woman's bound feet, one bare and one in a small pointed shoe)
+            - missing image file for p0172-1 (Chinese school children walking in a long line along a road from a city gate)
+            - missing image file for p0172-2 (long low brick building on a rise, with an American flag on a pole)
+            - missing image file for p0181-1 (a thatched native house on stilts beneath tall palm trees, with several people standing beside it)
+            - missing image file for p0182-1 (a boy riding a carabao before thatched stacks, with a loaded sledge and a small cart)
+            - missing image file for p0182-2 (weathered façade and domed bell-tower of an old Spanish cathedral)
+            - missing image file for p0205-1 (two women of Mindanao, each holding a small child)
+            - missing image file for p0205-2 (a street in Manila with a tobacco factory at the left and people walking)
+            - missing image file for p0206-1 (an elephant with a rider on its back lifting a large teak log with its trunk and tusks)
+            - missing image file for p0206-2 (men in turbans pulling and pushing a heavy two-wheeled cart loaded with timber along a street)
+            - missing image file for p0229-1 (two photographs: above, men at Darjeeling, one with long hair and large earrings holding a praying-wheel; below, a group of men and a boy at Delhi, some standing and some seated)
+            - missing image file for p0230-1 (two photographs side by side: a Burmese woman with a parasol holding a cheroot, and a young Hindu girl standing barefoot)
+            - missing image file for p0237-1 (a man rising from a bed of spikes before a reed fence)
+            - missing image file for p0237-2 (two bearded men in turbans standing with three children on a road)
+            - missing image file for p0238-1 (two photographs: a group of Hindu schoolchildren in caps standing under trees; below, children standing in an open space beside railway tracks)
+            - missing image file for p0265-1 (The Taj Mahal seen through the dark arch of the entrance gate, with the water channel and trees in front)
+            - missing image file for p0266-1 (Photograph of a bearded Indian water carrier in a turban with a large goatskin water bag slung from his shoulder, and a boy squatting beside him holding a round water pot)
+            - missing image file for p0273-1 (photograph of people bathing in the Ganges beside stone steps, with large straw umbrellas, stacked wood and tall buildings behind)
+            - missing image file for p0274-1 (the ruined tower and walls of the Residency at Lucknow, with a stone monument and two men standing beside it on the lawn)
+            - missing image file for p0279-1 (men tending funeral pyres of stacked wood on a stone ghat, with onlookers, a small shrine and a white cow)
+            - missing image file for p0279-2 (a camel harnessed to a covered four-wheeled cart with its driver seated in front, a minaret in the background)
+            - missing image file for p0280-1 (photograph of travellers seated on an elephant with its driver, two attendants standing beside it)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 288: …istoricalAssociation,etc.,etc.GardenCityNewYorkDOUBLEDAY,PAG… / …istoricalAssociation,etc.,etc.[Illustration:publisher'sdevic…
+[ FAIL (6)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …' me (I write in a steamer off 〓〓〓ila), that if a man were to '…
+            - text: …'me (I write in a steamer off 〓〓〓ila), that if a man were to v'…
+            - text: …'e (I write in a steamer off 〓〓〓ila), that if a man were to vi'…
+            - text: …'n were to visit one a day, wit〓〓ut stopping for Sundays, it w'…
+            - text: …' were to visit one a day, wit〓〓ut stopping for Sundays, it wo'…
+            - text: …' that I must give more than a 〓aragraph to my impressions of '…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (45)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0105-1.jpg'
+            - web 12.html: missing image 'images/p0106-1.jpg'
+            - web 12.html: missing image 'images/p0106-2.jpg'
+            - web 01.html: missing image 'images/p0009-1.jpg'
+            - web 01.html: missing image 'images/p0008-1.jpg'
+            - web 01.html: missing image 'images/p0010-1.jpg'
+            - web 18.html: missing image 'images/p0171-1.jpg'
+            - web 18.html: missing image 'images/p0171-2.jpg'
+            - web 18.html: missing image 'images/p0172-1.jpg'
+            - web 18.html: missing image 'images/p0172-2.jpg'
+            - web 23.html: missing image 'images/p0229-1.jpg'
+            - web 23.html: missing image 'images/p0230-1.jpg'
+            - web 05.html: missing image 'images/p0037-1.jpg'
+            - web 05.html: missing image 'images/p0038-1.jpg'
+            - web 05.html: missing image 'images/p0038-2.jpg'
+            - web 24.html: missing image 'images/p0237-1.jpg'
+            - web 24.html: missing image 'images/p0237-2.jpg'
+            - web 24.html: missing image 'images/p0238-1.jpg'
+            - web 09.html: missing image 'images/p0077-1.jpg'
+            - web 09.html: missing image 'images/p0078-1.jpg'
+            - web 09.html: missing image 'images/p0078-2.jpg'
+            - web 27.html: missing image 'images/p0265-1.jpg'
+            - web 27.html: missing image 'images/p0266-1.jpg'
+            - web 28.html: missing image 'images/p0273-1.jpg'
+            - web 28.html: missing image 'images/p0274-1.jpg'
+            - web 28.html: missing image 'images/p0279-1.jpg'
+            - web 28.html: missing image 'images/p0279-2.jpg'
+            - web 28.html: missing image 'images/p0280-1.jpg'
+            - web 14.html: missing image 'images/p0129-1.jpg'
+            - web 14.html: missing image 'images/p0130-1.jpg'
+            - web 15.html: missing image 'images/p0141-1.jpg'
+            - web 15.html: missing image 'images/p0141-2.jpg'
+            - web 15.html: missing image 'images/p0142-1.jpg'
+            - web 21.html: missing image 'images/p0205-1.jpg'
+            - web 21.html: missing image 'images/p0205-2.jpg'
+            - web 21.html: missing image 'images/p0206-1.jpg'
+            - web 21.html: missing image 'images/p0206-2.jpg'
+            - web 17.html: missing image 'images/p0161-1.jpg'
+            - web 17.html: missing image 'images/p0161-2.jpg'
+            - web 17.html: missing image 'images/p0162-1.jpg'
+            - web 19.html: missing image 'images/p0181-1.jpg'
+            - web 19.html: missing image 'images/p0182-1.jpg'
+            - web 19.html: missing image 'images/p0182-2.jpg'
+            - web 06.html: missing image 'images/p0043-1.jpg'
+            - web 06.html: missing image 'images/p0044-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/01.xhtml(13,141): Referenced resource "OEBPS/images/p0009-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/01.xhtml(17,155): Referenced resource "OEBPS/images/p0008-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/01.xhtml(21,137): Referenced resource "OEBPS/images/p0010-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/05.xhtml(22,156): Referenced resource "OEBPS/images/p0037-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/05.xhtml(23,155): Referenced resource "OEBPS/images/p0038-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/05.xhtml(24,161): Referenced resource "OEBPS/images/p0038-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/06.xhtml(15,205): Referenced resource "OEBPS/images/p0043-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/06.xhtml(16,217): Referenced resource "OEBPS/images/p0044-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/09.xhtml(27,153): Referenced resource "OEBPS/images/p0077-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/09.xhtml(28,129): Referenced resource "OEBPS/images/p0078-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/09.xhtml(29,146): Referenced resource "OEBPS/images/p0078-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/12.xhtml(21,220): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/12.xhtml(22,146): Referenced resource "OEBPS/images/p0106-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/12.xhtml(23,142): Referenced resource "OEBPS/images/p0106-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/14.xhtml(16,196): Referenced resource "OEBPS/images/p0129-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/14.xhtml(17,159): Referenced resource "OEBPS/images/p0130-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/15.xhtml(13,146): Referenced resource "OEBPS/images/p0141-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/15.xhtml(14,155): Referenced resource "OEBPS/images/p0141-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/15.xhtml(15,264): Referenced resource "OEBPS/images/p0142-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/17.xhtml(25,139): Referenced resource "OEBPS/images/p0161-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/17.xhtml(26,147): Referenced resource "OEBPS/images/p0161-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/17.xhtml(27,164): Referenced resource "OEBPS/images/p0162-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/18.xhtml(26,121): Referenced resource "OEBPS/images/p0171-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/18.xhtml(27,120): Referenced resource "OEBPS/images/p0171-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/18.xhtml(28,126): Referenced resource "OEBPS/images/p0172-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/18.xhtml(29,116): Referenced resource "OEBPS/images/p0172-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/19.xhtml(19,147): Referenced resource "OEBPS/images/p0181-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/19.xhtml(20,134): Referenced resource "OEBPS/images/p0182-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/19.xhtml(21,115): Referenced resource "OEBPS/images/p0182-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-5rsme68p/books/where-half-the-world-poe/where-half-the-world-poe.epub/OEBPS/text/21.xhtml(39,99): Referenced resource "OEBPS/images/p0205-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0074: …s certainly de-|generated into … (hyphen removed; check)
+            - hyphen join at p0134: … up a book con-|taining a list … (hyphen removed; check)
+            - hyphen join at p0153: …hen Chang Chih-|tung was Vicero… (hyphen removed; check) — the book prints “chih-tung” elsewhere: keep_hyphens?
+            - hyphen join at p0211: …nding life-and-|death struggle … (hyphen removed; check)
+            - hyphen join at p0217: …the Indian bul-|lock. Often pur… (hyphen removed; check)
+            - hyphen join at p0288: …e of the flood-|damage to the r… (hyphen removed; check)
+            - hyphen join at p0292: …th its concomi-|tant qualities … (hyphen removed; check)
+            - (and 17 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (4)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0012: no page file
+            - p0025: no page file
+            - p0026: no page file
+            - p0298: no page file
+[ look (6)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0013: closing ” with no opening “: 'THE human race, to which so many of my readers belong,” as M'
+            - p0027: closing ” with no opening “: 'I CANNOT help thinking,” said one of my friends to me when I'
+            - p0033: closing ” with no opening “: 'WHAT is a Japanese city like?” Well, let us “suppose,” as th'
+            - p0058: closing ” with no opening “: 'WITH all the markets of the Orient right at Japan’s doors an'
+            - p0094: closing ” with no opening “: 'UNEASILY sleeps Mukden to-night”—I remember yet how one of t'
+            - p0102: closing ” with no opening “: 'THE Open Door in Manchuria—of what concern is it to me any m'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (31)] contents: entries of the printed contents with no matching heading
+            - p0017: 'Chapter I.'
+            - p0017: 'A Land of Contradictions—Music as an Example—Marriage and the Home Lif'
+            - p0017: 'Chapter II.'
+            - p0017: 'What a Japanese City Is Like—Strange Clothing of the Japanese—Who Ever'
+            - p0017: 'Chapter III.'
+            - p0017: 'Japanese Farm Children Getting More Schooling than American Farm Child'
+            - p0017: 'Chapter IV.'
+            - p0017: 'Manufacturing Bound to Increase—Tariff Legislation Unfair to Agricultu'
+            - p0017: 'Chapter V.'
+            - p0017: 'A Study of Japanese Industrial Conditions—Japanese Labor Cheap but Ine'
+            - p0018: 'The Artistic Touch of the Japanese—Religion Without Morals—Buddhism in'
+            - p0018: 'I Have Become a Contemporary of David—The Fascination of a Primitive C'
+            - p0018: 'Some First-hand Stories of the Russo-Japanese War—A Bit of History wit'
+            - p0018: 'Manchuria the One Great Oriental Empire Not Yet Developed—Its Strategi'
+            - p0019: 'A Chinese Martyr-Hero—The Most Tremendous Moral Achievement of Recent '
+            - p0019: 'The Coming National Parliament—The Successful War Against Opium—China’'
+            - p0019: 'The Camels from Mongolia—Strange Traffic and Travel in Nankou Pass—The'
+            - p0019: 'Street Life in Peking—History That Is History—Martyrdoms That Have Enr'
+            - p0019: 'Healthy Public Sentiment—Slavery and Foot-binding Still Practised—“Big'
+            - p0020: 'A City of 2,000,000 People Without a Vehicle—A Dead Chinaman More Impo'
+            - p0020: 'In Manila—A Trip Through Five Provinces—What the Philippine Country Lo'
+            - p0020: 'Thirty Thousand White People and 7,000,000 Filipinos—Rich Resources an'
+            - p0020: 'Where 10 Cents a Day Is a Laborer’s Wage—The Savage Struggle for Exist'
+            - p0021: 'The Amazing Industry of the Chinese—Easy Money in Cocoanuts—How German'
+            - p0021: 'Theoretical vs. Practical Hinduism—The Kalighat Temple, Calcutta—Human'
+            - p0021: 'India’s Enormous Population—“The Wealth of the Indies” a Romance—A Typ'
+            - p0021: 'Primitive Tools Used by Farmers—What Crops Are Grown—Where Drought Mea'
+            - p0021: 'No Man May Rise Higher, but May Fall Lower—How Fatalism Sustains Caste'
+            - p0021: '“Woman Is Not to Be Trusted”—Twelve-year-old Brides and Bridegrooms—A '
+            - p0022: 'Some Historic Indian Cities—India No More Homogeneous than Europe—Engl'
+            - p0022: 'Conservation the Keynote—What Neglect of Her Forests Has Cost China—Fo'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0198: after the notes: '|  | Daily Wages in Cents |  |'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0009, p0013, p0014, p0015, p0016…); à (p0072)
+            - attaches: attaches (p0137, p0139); attachés (p0059)
+            - cooperate: cooperate (p0276); coöperate (p0275)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0031: “willin” — “willing” is common (1136; a letter dropped or transposed?)
+            - p0074: “familar” — “familiar” is common (1730; a letter dropped or transposed?)
+            - p0126: “goverment” — “government” is common (4906; a letter dropped or transposed?)
+            - p0185: “pospone” — “postpone” is common (53; a letter dropped or transposed?)
+            - p0226: “aragraph” — “paragraph” is common (121; a letter dropped or transposed?)
+            - p0293: “notifed” — “notified” is common (72; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0114: “Russia Russia” in …now they themselves out-Russia Russia. It is…
+            - p0229: “India India” in …a, and at Delhi, Central India India has not…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (7)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0080: “everyday” (the book also has it hyphenated, 1×)
+            - p0145: “horsepower” (the book also has it hyphenated, 1×)
+            - p0217: “foxhound” (the book also has it hyphenated, 1×)
+            - p0232: “nearby” (the book also has it hyphenated, 1×)
+            - p0256: “newborn” (the book also has it hyphenated, 1×)
+            - p0268: “heartbreakingly” (the book also has it hyphenated, 1×)
+            - p0268: “womenfolk” (the book also has it hyphenated, 1×)
+[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0226: 'who ignore it or deride it. In no spirit of cant and with no'
+            - p0233: 'may find at last the rest that it has sought in vain through'
+            - p0295: 'has been the inspiration of the best that men of our race ha'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: where-half-the-world-poe v1 — 136 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 6, contents 31, note-tail 1, accents 3, rare-forms 6, doubled-words 2, closed-compounds 7, after-block 3 — tools@82f69d63a 2026-12-25
