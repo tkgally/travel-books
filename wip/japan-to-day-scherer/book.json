@@ -29,7 +29,7 @@
   "Russo-Japanese War",
   "Cycling"
  ],
- "summary": "",
+ "summary": "James A. B. Scherer, an American Lutheran missionary, went to Japan in 1892 and spent five years there, four of them teaching English at the government school at Saga in Kyushu. His book, first published in 1904, mixes accounts of what he saw, including Tokyo, Kamakura, Nikko, cycling rides, a stay with a pupil’s family, and a visit to the Ainu of Yezo, with chapters on home life, the language, Buddhist preaching, national character, and the missionary Guido Verbeck. It ends early in the war with Russia, arguing for Japan’s side and for missions. He calls the Japanese immoral and deceitful, dismisses Buddhism as idolatry, and uses words such as “Japs” and “Chinaman.”",
  "source": {
   "ia_identifier": "japantoday00scherich",
   "contributor": "University of California Libraries",
@@ -45,6 +45,9 @@
  "frontispiece": "p0010-1",
  "ornaments": [
   "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0292"
  ],
  "omitted_from_reading": "The half-title, the list of the author’s other books, the printed contents and list of illustrations, and the publisher’s advertisements are in the JSON only.",
  "notes_on_text": [
@@ -124,7 +127,8 @@
   },
   {
    "at": "p0387",
-   "kind": "advertisements"
+   "kind": "advertisements",
+   "title": "Publisher’s Advertisements"
   }
  ],
  "history": [

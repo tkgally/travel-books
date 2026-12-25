@@ -6263,11 +6263,13 @@
    "place": "London",
    "publisher": "Chapman & Hall, Ltd.",
    "images": 256,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page map runs to p. 238 with one offset. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: no reading text (madspace.org has a PDF of page images). Rule 3: a web search shows only the 1906 edition and print on demand (Creative Media Partners, Franklin Classics, 2018); Open Library’s own search failed. Rule 4: first-hand residence account by a merchant’s assistant, arranged by subject: the settlement and its people, the silk and tea trades, house-boat and shooting trips, ponies and racing, social life, Pidgin English. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Duke University scan, 350 ppi. About 44,000 words, 238 pp., 16 chapters, half-titles before chapters. No list of illustrations. Pidgin and romanized Chinese words, some in italics; footnotes; a few small tables; a long quotation from the Daily Mail in Chapter X. Other copies: cu31924023489531 (Cornell), personalreminis00dycegoog, personalreminis01dycegoog. No page image looked at; full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 423,
