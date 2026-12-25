@@ -1,0 +1,122 @@
+{
+ "id": "missionary-pioneering-in-bolivia-payne-wilson",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Missionary Pioneering in Bolivia",
+ "subtitle": "With Some Account of Work in Argentina",
+ "short_title": "Missionary Pioneering in Bolivia",
+ "authors": [
+  {
+   "name": "Will Payne",
+   "sort": "Payne, Will"
+  },
+  {
+   "name": "Chas. T. W. Wilson",
+   "sort": "Wilson, Chas. T. W."
+  }
+ ],
+ "place": "London",
+ "publisher": "H. A. Raymond",
+ "year": 1904,
+ "edition_statement": "First edition; no date is printed (1904 in library catalogues)",
+ "regions": [
+  "Bolivia",
+  "Argentina"
+ ],
+ "period": "1895–1902",
+ "subjects": [
+  "missions",
+  "religion",
+  "Indigenous peoples",
+  "mining"
+ ],
+ "summary": "Will Payne and Chas. T. W. Wilson were Protestant missionaries who sold Bibles and held meetings in Argentina and Bolivia. The first chapters describe Buenos Aires and Cordoba, and a journey by Wilson and two companions with mules from Tucuman through northern Argentina to the Bolivian border. Payne then tells of his travels in Bolivia from 1895, some of them with his wife and children: the post-houses and river-bed roads, Sucre and its festivals, a court case over his meetings in 1900, Potosi, Oruro, Cochabamba, where a crowd attacked his house in September 1902, and La Paz. There is much on the customs of the Quechua and Aymará Indians, on mule travel, and on the silver and tin mines. The authors are hostile to the Roman Catholic Church and its priests, and some passages describe Indians and people of mixed descent in the disparaging terms of the time.",
+ "source": {
+  "ia_identifier": "missionarypionee00payn_1",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   269
+  ]
+ },
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The title page has no date. The latest date in the text is May, 1904 (p. 6), and library catalogues give 1904.",
+  "Chapter III is headed as the work of Allan, Pedro Guerrero, and Wilson, Chapter V is signed with Wilson’s initials, and Chapter VI is headed as Payne’s; the chapters after it are also told by Payne.",
+  "Spanish and Quechua words and names are as printed, with their varying accents (“Maté” and “Mate”, “Aymará” and “Aymara”). The ceremony called “El Roseño” on p. 76 is “Reseño” in the chapter’s heading.",
+  "Some oddities that are not plain misprints are left as they stand: “the miracles which these images work are wonderful?” (p. 29), “bright-colored” (p. 110), “purposes together, with Messrs. Allan and Pulling” (p. 125), and the comma that ends the caption of the plate of postillions.",
+  "The opening quotation mark that the book repeats at the start of every line of the extract on pp. 2–3 is given once, as in modern practice.",
+  "The frontispiece follows the title page. The map of South America, printed before the contents, stands at the head of the Introduction; the book gives no key to the numbers on it. The other plates stand after the paragraph in which the page they face ends."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "front",
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0042",
+   "title": "Chapter III. Tucuman to Metan"
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0013-1"
+ ],
+ "ornaments": [
+  "p0033-1",
+  "p0060-1",
+  "p0074-1",
+  "p0098-1",
+  "p0107-1",
+  "p0120-1",
+  "p0142-1",
+  "p0151-1",
+  "p0165-1",
+  "p0174-1",
+  "p0197-1",
+  "p0221-1",
+  "p0264-1"
+ ],
+ "keep_hyphens": [],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 5037,
+  "differences": 26,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "missionary-pioneering-in-bolivia-payne-wilson v1"
+ }
+}
