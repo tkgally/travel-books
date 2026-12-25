@@ -6362,10 +6362,11 @@
    "place": "London",
    "publisher": "Blackie & Son",
    "images": 320,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-25",
    "eligibility": "JATSI 222. Vetted 2026-12-25 (Opus subagent). Lower priority: rules 2 and 3 NOT met. Rule 1 met as far as checked: IA’s page numbers in the Toronto and the University of California scans run alike from p. 3 to p. 279 (the index ends on p. 280), and every gap adjoins one of the seven plates placed in the text; six leaves of the UC scan looked at and one of the Toronto scan, clear. Rule 2: Project Gutenberg 44475 (not to be used). Rule 3: reprinted by Thoemmes/Edition Synapse, 2000 (Marie Stopes: Birth Control and Other Writings, vol. 5; CiNii record seen in a web search). Rule 4 met: a diary of eighteen months, 1907–09.",
-   "note": "Toronto (Robarts) scan, 500 ppi; JATSI links a Digital Library of India scan. Second copy: journalfromjapan00stopiala (UC, 400 ppi). 280 pp., about 82,000 words, plain layout, dated entries. A palaeobotanist looking for fossils in coal mines from Hokkaido to Kyushu, working at the university in Tokyo, and walking in Boshu. Eight plates listed, the portrait frontispiece included; index in two columns; people given as an initial and a long dash. Marie Stopes died in 1958: notes_on_text must say so (notes/jatsi.md, rule 5). Full scan check still to do."
+   "note": "Toronto (Robarts) scan, 500 ppi; JATSI links a Digital Library of India scan. Second copy: journalfromjapan00stopiala (UC, 400 ppi). 280 pp., about 82,000 words, plain layout, dated entries. A palaeobotanist looking for fossils in coal mines from Hokkaido to Kyushu, working at the university in Tokyo, and walking in Boshu. Eight plates listed, the portrait frontispiece included; index in two columns; people given as an initial and a long dash. Marie Stopes died in 1958: notes_on_text must say so (notes/jatsi.md, rule 5). Full scan check still to do.",
+   "started": "2026-12-25"
   },
   {
    "order": 428,
@@ -6392,10 +6393,11 @@
    "place": "London",
    "publisher": "Smith, Elder, & Co.",
    "images": 402,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 4 to p. 371 without a gap; four leaves looked at, clean and sharp. Rule 2: pg_catalog.csv (whole), The Online Books Page title search, a quoted-sentence web search: nothing. Rule 3: Open Library shows 1911 and print on demand (Andesite, 2017; Franklin Classics, 2018; Creative Media Partners, 2022); two web searches: no real edition seen. Rule 4: first-hand, from journals and letters of the time. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of California scan, 400 ppi; 371 pp. with an index (from p. 367), about 83,000 words. Two stays in Copenhagen as a young man, by way of Flensborg and Svendborg: the household of a dean, Hans Christian Andersen, Georg Brandes, theatres, churches, and an excursion to Roeskilde. Much about Danish writers. No list of illustrations. Danish names and words with ö, é, and the like; IA’s OCR drops the accents. Full scan check still to do."
+   "note": "University of California scan, 400 ppi; 371 pp. with an index (from p. 367), about 83,000 words. Two stays in Copenhagen as a young man, by way of Flensborg and Svendborg: the household of a dean, Hans Christian Andersen, Georg Brandes, theatres, churches, and an excursion to Roeskilde. Much about Danish writers. No list of illustrations. Danish names and words with ö, é, and the like; IA’s OCR drops the accents. Full scan check still to do.",
+   "started": "2026-12-25"
   }
  ],
  "rejected": [
