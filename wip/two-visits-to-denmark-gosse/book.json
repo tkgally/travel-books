@@ -94,5 +94,16 @@
   "p0175",
   "p0289",
   "p0335"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 4542,
+  "differences": 2,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "two-visits-to-denmark-gosse v1"
+ }
 }
