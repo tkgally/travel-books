@@ -6195,11 +6195,13 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 344,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA page map runs pp. 3–314 without a gap; not every folio could be read in the OCR. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library lists only the 1843 edition; one modern listing (ISBN 9780282363789, probably print on demand: confirm) and no other reprint or translation. Rule 4: first-hand: dated letters of a walking tour, July to autumn 1842. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brigham Young University scan, 500 ppi; clean, large type. About 85,000 words, letters with run-in summaries, some footnotes, accents. Frontispiece and perhaps 25–30 woodcuts in the text. Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 419,
@@ -6233,6 +6235,53 @@
    "checked": "2026-12-25",
    "eligibility": "JATSI 16; also covers JATSI 13 (the same work, London 1859, two volumes): do it once. Vetted 2026-12-25 (Opus subagent). Lower priority: rule 3 NOT met (Oxford University Press and Praeger 1970; Cambridge Library Collection 2012). Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, the edition JATSI lists; page numbers run to p. 645 without a gap. Rule 2: pg_catalog.csv (whole; other books only), The Online Books Page, Wikisource (no text), a quoted-sentence web search: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "645 pp., about 250,000 words: a long job. Colour frontispiece, about 55 wood engravings in the text, appendix of treaties and tables in small type, Harper’s catalogue at the end. American spelling. Second copy narrativeofearlo00olipuoft. Full scan check still to do."
+  },
+  {
+   "order": 421,
+   "ia": "rideofeighthundr00cobb",
+   "slug": "ride-in-france-cobbett",
+   "title": "A Ride of Eight Hundred Miles in France",
+   "author": "James Paul Cobbett",
+   "year": 1824,
+   "place": "London",
+   "publisher": "Printed for the author, and published by Charles Clement",
+   "images": 224,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page map runs to p. 202 with one offset, and the index follows. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library and web searches show the printings of 1824 and 1827, an entry dated 2007 with no publisher seen, and two modern reprints that look like print on demand by their ISBNs (9781163599280, 9780265532638); no real edition found, but look at the 2007 one before starting. Rule 4: first-hand: a dated journal of a ride on horseback from Calais through Paris, Berry, Touraine, and Normandy, October 1823 onward. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 500 ppi. About 45,000 words, 202 pp. and an index. By a son of William Cobbett. Numbered paragraphs, and the index refers to them, not to pages; prices and farming throughout; a section on French finances at the end, tables likely. No plates noticed. Other copies: arideeighthundr00cobbgoog, arideeighthundr01cobbgoog, arideeighthundr02cobbgoog (Google). No page image looked at; full scan check still to do."
+  },
+  {
+   "order": 422,
+   "ia": "personalreminisc01dyce_0",
+   "slug": "model-settlement-shanghai-dyce",
+   "title": "Personal Reminiscences of Thirty Years’ Residence in the Model Settlement, Shanghai, 1870–1900",
+   "author": "Charles M. Dyce",
+   "year": 1906,
+   "place": "London",
+   "publisher": "Chapman & Hall, Ltd.",
+   "images": 256,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page map runs to p. 238 with one offset. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: no reading text (madspace.org has a PDF of page images). Rule 3: a web search shows only the 1906 edition and print on demand (Creative Media Partners, Franklin Classics, 2018); Open Library’s own search failed. Rule 4: first-hand residence account by a merchant’s assistant, arranged by subject: the settlement and its people, the silk and tea trades, house-boat and shooting trips, ponies and racing, social life, Pidgin English. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Duke University scan, 350 ppi. About 44,000 words, 238 pp., 16 chapters, half-titles before chapters. No list of illustrations. Pidgin and romanized Chinese words, some in italics; footnotes; a few small tables; a long quotation from the Daily Mail in Chapter X. Other copies: cu31924023489531 (Cornell), personalreminis00dycegoog, personalreminis01dycegoog. No page image looked at; full scan check still to do."
+  },
+  {
+   "order": 423,
+   "from": "jatsi",
+   "jatsi": 178,
+   "ia": "japantoday00scherich",
+   "slug": "japan-to-day-scherer",
+   "title": "Japan To-Day",
+   "author": "James A. B. Scherer",
+   "year": 1904,
+   "place": "Philadelphia",
+   "publisher": "J. B. Lippincott Company",
+   "images": 398,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "JATSI 178. Vetted 2026-12-22 and 2026-12-25 (Opus subagent). Lower priority: rule 3 NOT met (Routledge Revivals, 2015). Rule 1 met as far as checked: IA’s page map runs to p. 323, broken only by the plate leaves. Rule 2: pg_catalog.csv (whole), The Online Books Page: no reading text found; the Routledge reprint is also sold as an e-book. Rule 4 met in part: five years as a teacher and missionary, four of them at Saga; first-person chapters on cycling, Kyushu, and the school, the rest topical (language, religion, the Ainu, Verbeck, the war with Russia) with long quotations from other writers. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Taken next in the order of notes/jatsi.md: of the books reprinted after 1950 and not at Gutenberg, the only one left in a single volume under 550 pages. University of California scan, 500 ppi, of the fourth edition (title page 1905, copyright 1904); JATSI lists cu31924023222338 (Cornell, 1904, 394 images): compare the two and choose at the start. Other copies: japantoday00sche (Princeton). 323 pp., about 60,000 words. 28 illustrations listed; the page map has room for all 28. Macrons in names; publisher’s advertisements at the front. No page image looked at; full scan check still to do."
   }
  ],
  "rejected": [
@@ -7784,6 +7833,26 @@
   {
    "title": "William Taylor, Scenes and Adventures in Affghanistan (1842), scenesadventures00taylrich",
    "why": "Project Gutenberg 33496 (rule 2); 2026-12-24"
+  },
+  {
+   "title": "Angus B. Reach, Claret and Olives, from the Garonne to the Rhone (1852), claretolivesfrom00reac_0",
+   "why": "Project Gutenberg 43844 (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Ninian Pinkney, Travels through the South of France (1814), travelsthroughs00pink",
+   "why": "Project Gutenberg 21256 (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Richard Twiss, A Trip to Paris in July and August, 1792 (1793), triptoparisinjul00twis",
+   "why": "Project Gutenberg 20304 (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Amy Neally, To Nuremberg and Back (1892), tonurembergbackg00neal",
+   "why": "Project Gutenberg 45983 (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Henry James Forman, In the Footprints of Heine (1910), infootprintsofhe00form",
+   "why": "a reserve, not queued: a readable walk in the Harz, not at Gutenberg; reprints and the scan not checked; 2026-12-25"
   }
  ]
 }
