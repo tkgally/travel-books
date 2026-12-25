@@ -6303,6 +6303,36 @@
    "checked": "2026-12-25",
    "eligibility": "JATSI 111. Vetted 2026-12-25 (Opus subagent). Lower priority: rules 2 and 3 NOT met. Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, jp2, the copy JATSI lists; IA’s page-number file runs from p. 2 to p. 261 without a gap; five leaves looked at, clear. Rule 2: Project Gutenberg 2605 (pg_catalog.csv, The Online Books Page); to be transcribed afresh from the scan, Gutenberg’s text not used; the Wikisource author page has no text of it. Rule 3: volume IV of Percival Lowell: Collected Writings on Japan and Asia, edited by David Strauss (Edition Synapse, 2006); others found are print on demand or small e-book editions. Rule 4 met: a first-person journey from Tokyo to the Noto peninsula and back over the mountains and down the Tenryu river. Not checked: Faded Page and Open Library’s search (no answer), WorldCat, Distributed Proofreaders.",
    "note": "Taken from the Gutenberg group of notes/jatsi.md ahead of the longer reprinted books (Dixon n 61, Griffis n 100, Norman n 116, and the two-volume works) because it is a single volume under 550 pages. First published 1891; this is the printing of 1895. 261 pp., about 45,000 words, twenty-one short chapters; no list of illustrations and no plates noted in IA’s page data. Macrons in romanized names (Riūzanjita, Tenriūgawa, tōge), which IA’s OCR loses; running heads in italic; dedication to Basil Hall Chamberlain. Other copies: notounexploredco00lowe (Princeton, 1895, 350 ppi), noto00lowe (Smithsonian, 1891, 300 ppi, 304 images). Full scan check still to do."
+  },
+  {
+   "order": 425,
+   "ia": "delagoabay00montiala",
+   "slug": "delagoa-bay-monteiro",
+   "title": "Delagoa Bay: Its Natives and Natural History",
+   "author": "Rose Monteiro",
+   "year": 1891,
+   "place": "London",
+   "publisher": "George Philip & Son",
+   "images": 314,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run to p. 273 and the text to p. 274; every gap in them is explained by a blank or unnumbered page or a plate; three leaves looked at, clean and sharp. Rule 2: pg_catalog.csv (whole), The Online Books Page (only the IA scan), Wikisource search (only bibliography entries), a quoted-sentence web search: nothing. Rule 3: Open Library shows 1891 and print on demand (Creative Media Partners, 2023); web search: no real edition seen. Rule 4: first-hand: five years’ residence at Lourenço Marques, Mozambique, in the 1880s. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California (Riverside) scan, 400 ppi, colour; about 50,000 words, 274 pp., 12 chapters. By the widow of Joachim John Monteiro (Angola and the River Congo), a collector of insects and plants, living alone in her cottage: servants, pets, markets, huts, burglaries, railway improvements, and, in chapters IX and X, caterpillars and butterflies at length. Six full-page plates listed (frontispiece in colour with a numbered key), about 14 text figures, some set into the text or a chapter initial; the plate leaves match the number listed, but were not each looked at. Latin names in italics. Full scan check still to do."
+  },
+  {
+   "order": 426,
+   "ia": "undernorthernlig00macguoft",
+   "slug": "under-the-northern-lights-macgahan",
+   "title": "Under the Northern Lights",
+   "author": "J. A. MacGahan",
+   "year": 1876,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, & Rivington",
+   "images": 428,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 3 to p. 335, and the gaps are explained by chapter ends, blanks and plates; pp. 336–339 (end of the appendix) are unnumbered in IA’s map, so look at them first; three text leaves looked at, clean. Rule 2: pg_catalog.csv (whole), The Online Books Page (nothing in the curated list), a quoted-sentence web search: nothing. Rule 3: Open Library shows 1876, a 1980 microfiche (CIHM 09420) and print on demand (Kessinger, 2007; Creative Media Partners, 2021), and AbeBooks a “Classic Reprint”; no real edition seen. Rule 4: first-hand: a newspaper correspondent’s voyage in the Pandora, 1875. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Toronto (Robarts) scan, 500 ppi; about 80,000 words without the publisher’s catalogue bound at the end; 339 pp., 28 short chapters. Allen Young’s attempt on the North-West Passage: Greenland (Ivigtut, Disko, the Waigat), Eskimo Joe, the ship’s dogs and pig, Beechey Island, Peel Strait. Wood-engraved plates after G. R. De Wilde, some printed sideways, with no printed list, so count them against another copy (undernorthernli00macggoog, undernorthernli01macggoog, cihm_09420); one is followed by a faint second image (IA page index 99: offset or tissue). Ship names in small capitals. Appendix of letters, pp. 325–339. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7874,6 +7904,18 @@
   {
    "title": "Henry James Forman, In the Footprints of Heine (1910), infootprintsofhe00form",
    "why": "a reserve, not queued: a readable walk in the Harz, not at Gutenberg; reprints and the scan not checked; 2026-12-25"
+  },
+  {
+   "title": "G. C. Musgrave, To Kumassi with Scott (1896), KumassiwithScot00Musg",
+   "why": "apparently republished in 2021 as an e-book, An Ashanti Uprising (Wars and Words, book 1), by the author’s great-nephew Adrian Musgrave (rules 2 and 3; seen in a web search, its text not compared); 2026-12-25"
+  },
+  {
+   "title": "A. H. W. Haywood, Through Timbuctu and across the Great Sahara (1912)",
+   "why": "Project Gutenberg 70221 (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Sir John Rogers, Sport in Vancouver and Newfoundland (1912), sportinvancouver00rogerich",
+   "why": "Project Gutenberg 47253 (rule 2); 2026-12-25"
   }
  ]
 }
