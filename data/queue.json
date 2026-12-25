@@ -6396,11 +6396,13 @@
    "place": "London",
    "publisher": "Smith, Elder, & Co.",
    "images": 402,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 4 to p. 371 without a gap; four leaves looked at, clean and sharp. Rule 2: pg_catalog.csv (whole), The Online Books Page title search, a quoted-sentence web search: nothing. Rule 3: Open Library shows 1911 and print on demand (Andesite, 2017; Franklin Classics, 2018; Creative Media Partners, 2022); two web searches: no real edition seen. Rule 4: first-hand, from journals and letters of the time. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; 371 pp. with an index (from p. 367), about 83,000 words. Two stays in Copenhagen as a young man, by way of Flensborg and Svendborg: the household of a dean, Hans Christian Andersen, Georg Brandes, theatres, churches, and an excursion to Roeskilde. Much about Danish writers. No list of illustrations. Danish names and words with ö, é, and the like; IA’s OCR drops the accents. Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 430,
