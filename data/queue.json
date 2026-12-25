@@ -6306,11 +6306,13 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company",
    "images": 284,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "JATSI 111. Vetted 2026-12-25 (Opus subagent). Lower priority: rules 2 and 3 NOT met. Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, jp2, the copy JATSI lists; IA’s page-number file runs from p. 2 to p. 261 without a gap; five leaves looked at, clear. Rule 2: Project Gutenberg 2605 (pg_catalog.csv, The Online Books Page); to be transcribed afresh from the scan, Gutenberg’s text not used; the Wikisource author page has no text of it. Rule 3: volume IV of Percival Lowell: Collected Writings on Japan and Asia, edited by David Strauss (Edition Synapse, 2006); others found are print on demand or small e-book editions. Rule 4 met: a first-person journey from Tokyo to the Noto peninsula and back over the mountains and down the Tenryu river. Not checked: Faded Page and Open Library’s search (no answer), WorldCat, Distributed Proofreaders.",
    "note": "Taken from the Gutenberg group of notes/jatsi.md ahead of the longer reprinted books (Dixon n 61, Griffis n 100, Norman n 116, and the two-volume works) because it is a single volume under 550 pages. First published 1891; this is the printing of 1895. 261 pp., about 45,000 words, twenty-one short chapters; no list of illustrations and no plates noted in IA’s page data. Macrons in romanized names (Riūzanjita, Tenriūgawa, tōge), which IA’s OCR loses; running heads in italic; dedication to Basil Hall Chamberlain. Other copies: notounexploredco00lowe (Princeton, 1895, 350 ppi), noto00lowe (Smithsonian, 1891, 300 ppi, 304 images). Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 425,
@@ -6342,6 +6344,53 @@
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 3 to p. 335, and the gaps are explained by chapter ends, blanks and plates; pp. 336–339 (end of the appendix) are unnumbered in IA’s map, so look at them first; three text leaves looked at, clean. Rule 2: pg_catalog.csv (whole), The Online Books Page (nothing in the curated list), a quoted-sentence web search: nothing. Rule 3: Open Library shows 1876, a 1980 microfiche (CIHM 09420) and print on demand (Kessinger, 2007; Creative Media Partners, 2021), and AbeBooks a “Classic Reprint”; no real edition seen. Rule 4: first-hand: a newspaper correspondent’s voyage in the Pandora, 1875. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Toronto (Robarts) scan, 500 ppi; about 80,000 words without the publisher’s catalogue bound at the end; 339 pp., 28 short chapters. Allen Young’s attempt on the North-West Passage: Greenland (Ivigtut, Disko, the Waigat), Eskimo Joe, the ship’s dogs and pig, Beechey Island, Peel Strait. Wood-engraved plates after G. R. De Wilde, some printed sideways, with no printed list, so count them against another copy (undernorthernli00macggoog, undernorthernli01macggoog, cihm_09420); one is followed by a faint second image (IA page index 99: offset or tissue). Ship names in small capitals. Appendix of letters, pp. 325–339. Full scan check still to do."
+  },
+  {
+   "order": 427,
+   "from": "jatsi",
+   "jatsi": 222,
+   "ia": "journalfromjapan00stopuoft",
+   "slug": "journal-from-japan-stopes",
+   "title": "A Journal from Japan: A Daily Record of Life as Seen by a Scientist",
+   "author": "Marie C. Stopes",
+   "year": 1910,
+   "place": "London",
+   "publisher": "Blackie & Son",
+   "images": 320,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "JATSI 222. Vetted 2026-12-25 (Opus subagent). Lower priority: rules 2 and 3 NOT met. Rule 1 met as far as checked: IA’s page numbers in the Toronto and the University of California scans run alike from p. 3 to p. 279 (the index ends on p. 280), and every gap adjoins one of the seven plates placed in the text; six leaves of the UC scan looked at and one of the Toronto scan, clear. Rule 2: Project Gutenberg 44475 (not to be used). Rule 3: reprinted by Thoemmes/Edition Synapse, 2000 (Marie Stopes: Birth Control and Other Writings, vol. 5; CiNii record seen in a web search). Rule 4 met: a diary of eighteen months, 1907–09.",
+   "note": "Toronto (Robarts) scan, 500 ppi; JATSI links a Digital Library of India scan. Second copy: journalfromjapan00stopiala (UC, 400 ppi). 280 pp., about 82,000 words, plain layout, dated entries. A palaeobotanist looking for fossils in coal mines from Hokkaido to Kyushu, working at the university in Tokyo, and walking in Boshu. Eight plates listed, the portrait frontispiece included; index in two columns; people given as an initial and a long dash. Marie Stopes died in 1958: notes_on_text must say so (notes/jatsi.md, rule 5). Full scan check still to do."
+  },
+  {
+   "order": 428,
+   "ia": "tourinconnaughtc00otwauoft",
+   "slug": "tour-in-connaught-otway",
+   "title": "A Tour in Connaught: Comprising Sketches of Clonmacnoise, Joyce Country, and Achill",
+   "author": "[Caesar Otway] (‘The Author of “Sketches in Ireland”’)",
+   "year": 1839,
+   "place": "Dublin",
+   "publisher": "William Curry, Jun. and Company",
+   "images": 476,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 3 to p. 441; the only gaps (pp. 272–274, 278–280, 298) were looked at and the pages are there, beside plates; 28 leaves looked at, clean and sharp. Rule 2: pg_catalog.csv (whole), The Online Books Page (page images only), a quoted-sentence web search: nothing; Ask About Ireland lists the book in its digital collection (format not established: look before starting). Rule 3: Open Library and two web searches show 1839 and print on demand (Creative Media Partners/Legare Street, 2023; Antigonos, 2025); no real edition seen. Rule 4: first-hand: a clergyman’s excursion of the summer of 1838. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Toronto (Robarts) scan, 500 ppi; about 129,000 words with the publisher’s advertisements at the end; 19 chapters and an appendix (from p. 429). Dublin to Athlone, Clonmacnoise, Aughrim, Tuam, Cong, Joyce Country, Clare Island, Croagh Patrick, and Achill, with talk and stories in Irish English (spelling as printed). A young friend’s narrative is quoted at length from p. 232. Anti-Catholic remarks in places. Eight wood engravings listed, those seen on their own leaves; small-type chapter summaries; footnotes at the page foot, some running on to the next page. Second copy: tourinconnaughtc00otwaiala (UC). Full scan check still to do."
+  },
+  {
+   "order": 429,
+   "ia": "twovisitstodenma00gossiala",
+   "slug": "two-visits-to-denmark-gosse",
+   "title": "Two Visits to Denmark, 1872, 1874",
+   "author": "Edmund Gosse",
+   "year": 1911,
+   "place": "London",
+   "publisher": "Smith, Elder, & Co.",
+   "images": 402,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 4 to p. 371 without a gap; four leaves looked at, clean and sharp. Rule 2: pg_catalog.csv (whole), The Online Books Page title search, a quoted-sentence web search: nothing. Rule 3: Open Library shows 1911 and print on demand (Andesite, 2017; Franklin Classics, 2018; Creative Media Partners, 2022); two web searches: no real edition seen. Rule 4: first-hand, from journals and letters of the time. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi; 371 pp. with an index (from p. 367), about 83,000 words. Two stays in Copenhagen as a young man, by way of Flensborg and Svendborg: the household of a dean, Hans Christian Andersen, Georg Brandes, theatres, churches, and an excursion to Roeskilde. Much about Danish writers. No list of illustrations. Danish names and words with ö, é, and the like; IA’s OCR drops the accents. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -7925,6 +7974,18 @@
   {
    "title": "Sir John Rogers, Sport in Vancouver and Newfoundland (1912), sportinvancouver00rogerich",
    "why": "Project Gutenberg 47253 (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Mary E. Steuart, Every Day Life on a Ceylon Cocoa Estate (1905), everydaylifeonce00steurich",
+   "why": "full text at Project Gutenberg of Australia (0400421) and as web pages at books.lakdiva.org.lk (rule 2); 2026-12-25"
+  },
+  {
+   "title": "Mrs. Gill, Six Months in Ascension (1878), sixmonthsinascen00gillrich",
+   "why": "Cambridge University Press reprint, 2010 (rule 3); 2026-12-25"
+  },
+  {
+   "title": "Mary Holderness, New Russia: Journey from Riga to the Crimea (1823), newrussiajourney00holdrich",
+   "why": "the journey ends at p. 104; the rest is a systematic account of colonies, trade, and customs, dry where read (rule 4 doubtful); no reprint but print on demand seen; 2026-12-25"
   }
  ]
 }
