@@ -6169,11 +6169,13 @@
    "place": "London",
    "publisher": "H. A. Raymond",
    "images": 270,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "Vetted 2026-12-24 (Opus subagent). Rule 2: pg_catalog.csv (whole): no; The Online Books Page: not listed; web search of a quoted sentence: nothing; Princeton Theological Commons has the scan. Rule 3: a web search found only the 1904 edition. Rule 4: first-hand: the overland journeys of two missionaries (Plymouth Brethren) by train, mule, and coach from Buenos Aires by Tucuman, Jujuy, and Tupiza to Sucre, Potosi, Oruro, Cochabamba, and La Paz, from 1895; chapters signed by one or other author, one (III) also by two companions; the last two chapters (pp. 134–148) are on mining, commerce, and the state of religion, with documents quoted. Not checked: Open Library (no answer), Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of Illinois scan, 500 ppi; one text page and one plate looked at: clear, paper browned. iv, 148 pages, only about 35,000 words. Leaf count and folios in the OCR text agree with pp. 5–148 complete and 47 plate leaves among them, besides the frontispiece and a map of South America; about 55 photographs, some plates with two, some printed sideways. Page 1 begins the introduction. Quechua and Spanish words. Strongly Protestant: much on the Roman Catholic clergy. Other scans: missionarypionee00payn (Connecticut, 400 ppi), missionarypionee01payn (Duke, 360 ppi), missionarypionee00payn_0 (Princeton). Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   }
  ],
  "rejected": [
