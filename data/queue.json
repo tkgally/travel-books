@@ -6085,11 +6085,13 @@
    "place": "London",
    "publisher": "Anthony Treherne & Co.",
    "images": 650,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-24",
    "eligibility": "JATSI 192. Vetted 2026-12-24 (Opus subagent). Rules 2 and 3 met as far as checked; rule 4 met only in part (kind mixed). Rule 1 met as far as checked: University of California scan, 500 ppi, the Peace Edition of 1905 that JATSI lists; IA’s page-number file runs to p. 483, and its jumps fall at plates and part titles; about 20 leaves looked at, clear. One plate is not whole in it (see note). Rule 2: pg_catalog.csv (whole; other books of theirs only), The Online Books Page (page images only), Wikisource search (nothing), a quoted-sentence web search (p. 37): no reading text. Rule 3: Open Library and a web search show only the printings of 1904 and 1905 and print on demand (Nabu 2010, Arkose 2015). Rule 4: Part I (Lorimer, pp. 3–about 130) and Part IV (Sladen, pp. 318–456) are topical sketches from the authors’ own stay in Japan; Part II is a Japanese life of Napoleon and other lives, translated; Part III is Will Adams’s letters of 1611–17 with Saris’s narrative. Not checked: Faded Page, A Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
    "note": "About 483 numbered pages and a long front matter (a chronicle of the war with Russia and the peace terms, in list form); about 125,000 words. The sequel to Queer Things about Japan (n 180): leave some books between the two. Part II translated by Yoshio Markino (printed Yoshio Marking), who died in 1956: say so in notes_on_text (notes/jatsi.md). 24 double-page plates, each on two facing leaves; Japanese script inside the plates. In this copy the printed side of the plate at pp. 158–159 (Napoleon burning the British Ambassador) was not photographed, only its back: take it from morequeerthingsa00slad (UC, 400 ppi, the first edition of 1904), leaves n257–n258, where it is clear. The 1904 edition also has a coloured frontispiece and four coloured double-page plates that the Peace Edition leaves out (two seen, at pp. 98 and 340). The Adams letters are in old spelling: keep it. Other copies: cu31924023496510 (Cornell, the JATSI link, also the Peace Edition though catalogued as 1904), peaceeditionofmo0000doug, two Google scans. No scandata file in the item. Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 413,
@@ -6177,6 +6179,53 @@
    "started": "2026-12-25",
    "version": 1,
    "published": "2026-12-25"
+  },
+  {
+   "order": 418,
+   "ia": "lettersfrompyren00pari",
+   "slug": "letters-from-the-pyrenees-paris",
+   "title": "Letters from the Pyrenees during Three Months’ Pedestrian Wanderings amidst the Wildest Scenes of the French and Spanish Mountains, in the Summer of 1842",
+   "author": "T. Clifton Paris",
+   "year": 1843,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 344,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA page map runs pp. 3–314 without a gap; not every folio could be read in the OCR. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library lists only the 1843 edition; one modern listing (ISBN 9780282363789, probably print on demand: confirm) and no other reprint or translation. Rule 4: first-hand: dated letters of a walking tour, July to autumn 1842. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Brigham Young University scan, 500 ppi; clean, large type. About 85,000 words, letters with run-in summaries, some footnotes, accents. Frontispiece and perhaps 25–30 woodcuts in the text. Full scan check still to do."
+  },
+  {
+   "order": 419,
+   "ia": "diarytouram00buckrich",
+   "slug": "diary-of-a-tour-in-america-buckley",
+   "title": "Diary of a Tour in America",
+   "author": "M. B. Buckley",
+   "year": 1886,
+   "place": "Dublin",
+   "publisher": "Sealy, Bryers & Walker",
+   "images": 406,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA page map runs pp. 3–379 with one offset and the OCR goes on to p. 384. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library lists only the 1886 and 1889 printings; a web search found only print on demand. Rule 4: first-hand: the 1870–71 diary of a Cork priest collecting money in the United States and Canada, edited by his sister. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, large archive (641 MB); fallbacks of the 1889 printing: diaryoftouriname00buckiala, diaryoftouriname00buckuoft. About 115,000 words, 384 pp., 12 chapters, some very long. Pp. 345–384 are an appendix of verse, prose and jokes: decide at the start. Offensive words for Black people in places. Full scan check still to do."
+  },
+  {
+   "order": 420,
+   "from": "jatsi",
+   "jatsi": 16,
+   "ia": "narrativeofearlo00olip",
+   "slug": "elgins-mission-to-china-and-japan-oliphant",
+   "title": "Narrative of the Earl of Elgin’s Mission to China and Japan in the Years 1857, ’58, ’59",
+   "author": "Laurence Oliphant",
+   "year": 1860,
+   "place": "New York",
+   "publisher": "Harper & Brothers",
+   "images": 670,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "JATSI 16; also covers JATSI 13 (the same work, London 1859, two volumes): do it once. Vetted 2026-12-25 (Opus subagent). Lower priority: rule 3 NOT met (Oxford University Press and Praeger 1970; Cambridge Library Collection 2012). Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, the edition JATSI lists; page numbers run to p. 645 without a gap. Rule 2: pg_catalog.csv (whole; other books only), The Online Books Page, Wikisource (no text), a quoted-sentence web search: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "645 pp., about 250,000 words: a long job. Colour frontispiece, about 55 wood engravings in the text, appendix of treaties and tables in small type, Harper’s catalogue at the end. American spelling. Second copy narrativeofearlo00olipuoft. Full scan check still to do."
   }
  ],
  "rejected": [
