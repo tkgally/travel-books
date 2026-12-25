@@ -6306,11 +6306,13 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company",
    "images": 284,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "JATSI 111. Vetted 2026-12-25 (Opus subagent). Lower priority: rules 2 and 3 NOT met. Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, jp2, the copy JATSI lists; IA’s page-number file runs from p. 2 to p. 261 without a gap; five leaves looked at, clear. Rule 2: Project Gutenberg 2605 (pg_catalog.csv, The Online Books Page); to be transcribed afresh from the scan, Gutenberg’s text not used; the Wikisource author page has no text of it. Rule 3: volume IV of Percival Lowell: Collected Writings on Japan and Asia, edited by David Strauss (Edition Synapse, 2006); others found are print on demand or small e-book editions. Rule 4 met: a first-person journey from Tokyo to the Noto peninsula and back over the mountains and down the Tenryu river. Not checked: Faded Page and Open Library’s search (no answer), WorldCat, Distributed Proofreaders.",
    "note": "Taken from the Gutenberg group of notes/jatsi.md ahead of the longer reprinted books (Dixon n 61, Griffis n 100, Norman n 116, and the two-volume works) because it is a single volume under 550 pages. First published 1891; this is the printing of 1895. 261 pp., about 45,000 words, twenty-one short chapters; no list of illustrations and no plates noted in IA’s page data. Macrons in romanized names (Riūzanjita, Tenriūgawa, tōge), which IA’s OCR loses; running heads in italic; dedication to Basil Hall Chamberlain. Other copies: notounexploredco00lowe (Princeton, 1895, 350 ppi), noto00lowe (Smithsonian, 1891, 300 ppi, 304 images). Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 425,

@@ -1,0 +1,124 @@
+{
+ "id": "noto-lowell",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Noto",
+ "subtitle": "An Unexplored Corner of Japan",
+ "short_title": "Noto",
+ "authors": [
+  {
+   "name": "Percival Lowell",
+   "sort": "Lowell, Percival",
+   "born": 1855,
+   "died": 1916
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1895,
+ "edition_statement": "The printing of 1895 (first published 1891)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1889",
+ "subjects": [
+  "Noto Peninsula",
+  "Tateyama",
+  "Tenryu River",
+  "Inns",
+  "Mountain passes"
+ ],
+ "collection": "jatsi",
+ "summary": "Percival Lowell, an American from Boston who later became known as an astronomer, noticed the Noto peninsula on a map in Tokyo and set out for it on 3 May with Yejiro, his Japanese servant and cook. He traveled by train and on foot over the Usui pass to Zenkoji and Naoyetsu, by jinrikisha along the cliffs of the Sea of Japan, and on foot over the Arayama pass into Noto, where he crossed the bay by steamer and rowing boat. He then tried to cross the snow-covered mountains by the Harinoki pass, turned back, and went by boat down the rapids of the Tenryu River to the sea. The book describes roads, inns, porters, and policemen, often jokingly, with general remarks on Japan and its people and a few lines of verse. It has no maps or pictures.",
+ "source": {
+  "ia_identifier": "notounexploredco00lowe_0",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   283
+  ],
+  "extra_leaves": {
+   "p0101": {
+    "ia_identifier": "noto00lowe",
+    "n": 98,
+    "what": "page torn in the scanned copy; taken from a copy of the 1891 printing"
+   },
+   "p0102": {
+    "ia_identifier": "noto00lowe",
+    "n": 99,
+    "what": "page torn in the scanned copy; taken from a copy of the 1891 printing"
+   },
+   "p0135": {
+    "ia_identifier": "noto00lowe",
+    "n": 132,
+    "what": "page torn in the scanned copy; taken from a copy of the 1891 printing"
+   },
+   "p0136": {
+    "ia_identifier": "noto00lowe",
+    "n": 133,
+    "what": "page torn in the scanned copy; taken from a copy of the 1891 printing"
+   }
+  }
+ },
+ "ornaments": [
+  "p0009-1"
+ ],
+ "keep_hyphens": [
+  "p0181"
+ ],
+ "omitted_from_reading": "The list of the author’s books facing the title page, the printed contents, and the book’s title repeated above Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "The scan is of a copy printed in 1895. Pages 87, 88, 121, and 122 are torn in that copy; their text was taken from a scan of a copy of the 1891 printing (Smithsonian Libraries), in which the lines of these pages are the same.",
+  "The book does not say in what year the journey was made. The biography of Lowell by his brother, A. Lawrence Lowell (1935), gives May 1889; some later accounts say 1886.",
+  "The author’s romanized names are as printed: Tenriūgawa is the Tenryu River, Etchiu is Etchu (now Toyama Prefecture), Anamidzu is Anamizu, and Naoyetsu is Naoetsu."
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Books by Percival Lowell"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "title": "Head-title"
+  },
+  {
+   "at": "p0015",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 3634,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "noto-lowell v1"
+ }
+}
