@@ -6398,6 +6398,39 @@
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA’s page numbers run from p. 4 to p. 371 without a gap; four leaves looked at, clean and sharp. Rule 2: pg_catalog.csv (whole), The Online Books Page title search, a quoted-sentence web search: nothing. Rule 3: Open Library shows 1911 and print on demand (Andesite, 2017; Franklin Classics, 2018; Creative Media Partners, 2022); two web searches: no real edition seen. Rule 4: first-hand, from journals and letters of the time. Not checked: Wikisource (rate-limited; look before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; 371 pp. with an index (from p. 367), about 83,000 words. Two stays in Copenhagen as a young man, by way of Flensborg and Svendborg: the household of a dean, Hans Christian Andersen, Georg Brandes, theatres, churches, and an excursion to Roeskilde. Much about Danish writers. No list of illustrations. Danish names and words with ö, é, and the like; IA’s OCR drops the accents. Full scan check still to do.",
    "started": "2026-12-25"
+  },
+  {
+   "order": 430,
+   "from": "jatsi",
+   "jatsi": 242,
+   "ia": "wherehalfworldis00poec",
+   "slug": "where-half-the-world-poe",
+   "title": "Where Half the World Is Waking Up: The Old and the New in Japan, China, the Philippines, and India, Reported with Especial Reference to American Conditions",
+   "author": "Clarence Poe",
+   "year": 1911,
+   "place": "Garden City, N.Y.",
+   "publisher": "Doubleday, Page & Company",
+   "images": 308,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "JATSI 242. Vetted 2026-12-25 (Sonnet subagent). Lower priority: rule 2 NOT met. Rule 1 met as far as checked: Library of Congress scan, 400 ppi, jp2; page numbers run without a gap from p. 4 to p. 273, index to p. 276. Rule 2: Project Gutenberg 29546 (not to be used). Rule 3 met as far as searched: web searches and Open Library show only print on demand. Rule 4 met: dispatches written in each country during a year's tour. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Use this copy, not the Cornell one JATSI links (it lacks p. 266 and has p. 269 twice). 26 short chapters, about 87,000 words; many photograph plates counted in the pagination; a few small tables. Clarence Poe died in 1964: notes_on_text must say so (notes/jatsi.md, rule 5). Full scan check still to do."
+  },
+  {
+   "order": 431,
+   "from": "jatsi",
+   "jatsi": 199,
+   "ia": "anenglishgirlin00benngoog",
+   "slug": "english-girl-in-japan-bennett",
+   "title": "An English Girl in Japan",
+   "author": "Ella M. Hart Bennett",
+   "year": 1906,
+   "images": 203,
+   "status": "waiting",
+   "waiting_for": "another scan",
+   "checked": "2026-12-25",
+   "eligibility": "JATSI 199. Looked at 2026-12-25 (Sonnet subagent). Rule 1 NOT met: the only IA scan found (Google, Harvard) lacks pp. 172–173, repeats pp. 155–157 and has pp. 164–165 out of order. Gutenberg 54591.",
+   "note": "Needs a complete scan."
   }
  ],
  "rejected": [
