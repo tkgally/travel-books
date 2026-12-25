@@ -28,7 +28,7 @@
   "caravan travel",
   "Arabs"
  ],
- "summary": "H. Valentine Geere was an Englishman on the staff of the University of Pennsylvania’s expedition to Nippur, in what is now southern Iraq. This book covers the years 1895 to 1900. On his first journey he reached the site through floods and tribal fighting, only to be sent back. He then worked for a season in Egypt with Flinders Petrie at Deshasheh, and at Oxyrhynchus. In 1898 he returned to Baghdad, where he fell ill with typhoid and stayed through a summer before going down to the camp. He describes the city and its bazaars, the ruins, the workmen, and the sheikhs of the marshes, visits to Nejef and Kerbellah, and the caravan roads along the Euphrates to Damascus and Aleppo. Some passages criticize the methods of the earlier excavators. The last chapter argues for British excavation and for British control of the railway south of Baghdad. His remarks on Arabs, Turks, and Persians are often disparaging.",
+ "summary": "H. Valentine Geere was an Englishman on the staff of the University of Pennsylvania’s expedition to Nippur, in what is now southern Iraq. This book covers the years 1895 to 1900. On his first journey he reached the site through floods and tribal fighting, only to be sent back. He then worked for a season on excavations in Egypt, at Oxyrhynchus and with Flinders Petrie at Deshasheh. In 1898 he returned to Baghdad, where he fell ill with typhoid and stayed through a summer before going down to the camp. He describes the city and its bazaars, the ruins, the workmen, and the sheikhs of the marshes, visits to Nejef and Kerbellah, and the caravan roads along the Euphrates to Damascus and Aleppo. Some passages criticize the methods of the earlier excavators. The last chapter argues for British excavation and for British control of the railway south of Baghdad. His remarks on Arabs, Turks, and Persians are sometimes disparaging.",
  "source": {
   "ia_identifier": "bynileeuphratesr00geeruoft",
   "contributor": "University of Toronto",
@@ -239,5 +239,16 @@
    "match": "p0007",
    "why": "IA leaf 7 is the Internet Archive’s own “Digitized by” page, not a leaf of the book (scan-check.md)."
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 0,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "by-nile-and-euphrates-geere v1"
+ }
 }
