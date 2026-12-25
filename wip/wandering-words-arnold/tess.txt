@@ -1,0 +1,89 @@
+# tess_compare: 376 pages; 63 word items; 5 pitch items; 0 empty items; 16 passage items
+## Passages
+p0010: twice?   the file has words tesseract does not read: “from the land of the rising sun …” (7 words)
+p0087: twice?   the file has words tesseract does not read: “oh wise little maid of the delta …” (7 words)
+p0102: twice?   the file has words tesseract does not read: “jerusalem from the mount of olives …” (6 words)
+p0231: twice?   the file has words tesseract does not read: “sea green sky blue rose red …” (6 words)
+p0256: twice?   the file has words tesseract does not read: “near the little quay where the trawlers lay …” (8 words)
+p0282: twice?   the file has words tesseract does not read: “ever burning automatically supplied gas buoys …” (6 words)
+p0308: twice?   the file has words tesseract does not read: “he at last puts aside the bushes …” (7 words)
+p0314: twice?   the file has words tesseract does not read: “did you do it did you do it …” (8 words)
+p0352: twice?   the file has words tesseract does not read: “when the fog lifts he looks and sees …” (12 words)
+p0355: lost?    tesseract reads words the file lacks: “how the dead saved the living …” (6 words)
+p0359: lost?    tesseract reads words the file lacks: “how the dead saved the living …” (6 words)
+p0361: lost?    tesseract reads words the file lacks: “how the dead saved the living …” (6 words)
+p0365: lost?    tesseract reads words the file lacks: “how the dead saved the living …” (6 words)
+p0370: twice?   the file has words tesseract does not read: “day of blue and gold lighting up an …” (15 words)
+p0408: twice?   the file has words tesseract does not read: “mina mina’s knife was plunged with all the …” (17 words)
+p0430: twice?   the file has words tesseract does not read: “light winged butterflies the chalk white …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0006: pitch 29 against the book's 45 (0.64): small type typed as body text?
+p0020: pitch 36 against the book's 45 (0.80): small type typed as body text?
+p0064: pitch 35 against the book's 45 (0.78): small type typed as body text?
+p0019: 23 lines set closer from y 688 (gap under 0.96 of the book's 45): small type typed as body text?
+p0189: 16 lines set closer from y 254 (gap under 0.96 of the book's 45): small type typed as body text?
+## Words
+p0019: print?   file “Land”, tesseract “Lanp”
+p0019: print?   file “Rising”, tesseract “Ristne”
+p0019: print?   file “Little”, tesseract “LivrLe”
+p0019: print?   file “Edge”, tesseract “EpGE”
+p0019: print?   file “Lifts”, tesseract “Lirts,”
+p0019: print?   file “Looks”, tesseract “Looxs”
+p0019: print?   file “and”, tesseract “anp”
+p0019: print?   file “Bit”, tesseract “Birr”
+p0020: print?   file “and”, tesseract “anp”
+p0020: print?   file “Gold”, tesseract “Gop,”
+p0020: print?   file “Lighting”, tesseract “LigHTinGc”
+p0020: print?   file “Body”, tesseract “Bopy”
+p0020: print?   file “Foot”, tesseract “Foor”
+p0020: print?   file “God”, tesseract “Gop”
+p0020: print?   file “Fired”, tesseract “FirRED”
+p0020: print?   file “Urashima”, tesseract “Urasaima”
+p0020: print?   file “Fairy”, tesseract “Farry”
+p0020: print?   file “Islands”, tesseract “IsLanps”
+p0020: print?   file “They”, tesseract “Tuey”
+p0020: print?   file “Received”, tesseract “Recetvep”
+p0033: print?   file “unaffected”, tesseract “unatiected”
+p0035: print?   file “expanded”, tesseract “panded”
+p0043: print?   file “Watching”, tesseract “WALCHING”
+p0060: print?   file “lateral”, tesseract “latetal”
+p0067: print?   file “destruction”, tesseract “struction”
+p0079: print?   file “watch”, tesseract “wateh”
+p0081: print?   file “vain”, tesseract “yain”
+p0094: print?   file “Rejoiced”, tesseract “tejoiced”
+p0096: print?   file “even”, tesseract “eyen”
+p0119: print?   file “swollen”, tesseract “swullen”
+p0120: print?   file “loaded”, tesseract “Joaded”
+p0129: print?   file “This”, tesseract “Tuts”
+p0150: print?   file “carved”, tesseract “caryed”
+p0158: print?   file “Everybody”, tesseract “Hverybody”
+p0172: print?   file “nai”, tesseract “nav.””
+p0174: print?   file “miya”, tesseract “mzya”
+p0185: print?   file “VII”, tesseract “Vil”
+p0193: print?   file “Samurai”, tesseract “Sumurai,”
+p0193: print?   file “beau”, tesseract “beaw”
+p0205: print?   file “especially”, tesseract “espécially”
+p0236: print?   file “ishi”, tesseract “(tshi,”
+p0241: print?   file “Obviously”, tesseract “Obyiously”
+p0248: print?   file “ricksha”, tesseract ““vicksha,””
+p0248: print?   file “ricksha”, tesseract ““yicksha.””
+p0267: print?   file “right”, tesseract “!—tright”
+p0268: misread? file “p’int”, tesseract “pint”
+p0270: print?   file “reverently”, tesseract “reyerently”
+p0283: print?   file “Eighteen”, tesseract “Highteen”
+p0284: print?   file “East”, tesseract “Kast”
+p0291: print?   file “conversation”, tesseract “conyersation”
+p0314: print?   file “hyæna”, tesseract “hyzena,”
+p0337: print?   file “Spring”, tesseract “Sprinc”
+p0339: print?   file “This”, tesseract “‘Ihis”
+p0347: print?   file “manœuvre”, tesseract “manceuvre”
+p0358: print?   file “cry”, tesseract “ery”
+p0385: print?   file “East”, tesseract “Kast”
+p0386: print?   file “East”, tesseract “Kast,”
+p0389: print?   file “ugly”, tesseract “ugiy”
+p0392: print?   file “leaves”, tesseract “leayes”
+p0394: print?   file “However”, tesseract “THowever”
+p0418: print?   file “Mai”, tesseract “Maz”
+p0429: print?   file “façade”, tesseract “fagade”
+p0434: misread? file “butti”, tesseract “butt:”
