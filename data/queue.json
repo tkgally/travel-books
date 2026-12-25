@@ -6195,11 +6195,13 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 344,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Opus subagent). Rule 1: IA page map runs pp. 3–314 without a gap; not every folio could be read in the OCR. Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: nothing. Rule 3: Open Library lists only the 1843 edition; one modern listing (ISBN 9780282363789, probably print on demand: confirm) and no other reprint or translation. Rule 4: first-hand: dated letters of a walking tour, July to autumn 1842. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brigham Young University scan, 500 ppi; clean, large type. About 85,000 words, letters with run-in summaries, some footnotes, accents. Frontispiece and perhaps 25–30 woodcuts in the text. Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 419,
