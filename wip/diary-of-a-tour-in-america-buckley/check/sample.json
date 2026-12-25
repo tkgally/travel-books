@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "diary-of-a-tour-in-america-buckley",
+ "bookdir": "wip/diary-of-a-tour-in-america-buckley",
+ "version": 1,
+ "seed": "diary-of-a-tour-in-america-buckley v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 112045,
+ "strata": {
+  "book": {
+   "words": 112045,
+   "pages": 381,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0011",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0016",
+   "words": 312,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0024",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0062",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0065",
+   "words": 335,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0100",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0136",
+   "words": 338,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0138",
+   "words": 321,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0143",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0165",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0235",
+   "words": 313,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0241",
+   "words": 302,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0251",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0286",
+   "words": 308,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0296",
+   "words": 315,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0305",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0322",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0344",
+   "words": 404,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0368",
+   "words": 142,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0369",
+   "words": 156,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "diary-of-a-tour-in-america-buckley",
+   "leaf": "p0392",
+   "words": 152,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
