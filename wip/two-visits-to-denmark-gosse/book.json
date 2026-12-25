@@ -1,0 +1,88 @@
+{
+ "id": "two-visits-to-denmark-gosse",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Two Visits to Denmark",
+ "subtitle": "1872, 1874",
+ "short_title": "Two Visits to Denmark",
+ "authors": [
+  {
+   "name": "Edmund Gosse",
+   "sort": "Gosse, Edmund",
+   "born": 1849,
+   "died": 1928
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder, & Co.",
+ "year": 1911,
+ "edition_statement": "First edition",
+ "regions": [
+  "Denmark",
+  "Germany"
+ ],
+ "period": "1872 and 1874",
+ "subjects": [
+  "Copenhagen",
+  "Hans Christian Andersen",
+  "Danish literature",
+  "Theaters"
+ ],
+ "summary": "TODO summary to be written from the text of the book before publication; it is not yet ready.",
+ "source": {
+  "ia_identifier": "twovisitstodenma00gossiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   399,
+   400,
+   401,
+   402,
+   403
+  ]
+ },
+ "omitted_from_reading": "The printed contents and the index are in the JSON only.",
+ "notes_on_text": [],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0023",
+   "kind": "part"
+  },
+  {
+   "at": "p0155",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0163",
+   "kind": "part"
+  },
+  {
+   "at": "p0389",
+   "kind": "index"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ]
+}
