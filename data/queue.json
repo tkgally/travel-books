@@ -6431,6 +6431,36 @@
    "checked": "2026-12-25",
    "eligibility": "JATSI 199. Looked at 2026-12-25 (Sonnet subagent). Rule 1 NOT met: the only IA scan found (Google, Harvard) lacks pp. 172–173, repeats pp. 155–157 and has pp. 164–165 out of order. Gutenberg 54591.",
    "note": "Needs a complete scan."
+  },
+  {
+   "order": 432,
+   "ia": "notesofnineyears00harr",
+   "slug": "nine-years-in-russia-harrison",
+   "title": "Notes of a Nine Years’ Residence in Russia, from 1844 to 1853",
+   "author": "Robert Harrison",
+   "year": 1855,
+   "place": "London",
+   "publisher": "T. Cautley Newby",
+   "images": 344,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Sonnet subagent). pg_catalog.csv (whole) and The Online Books Page: none. Open Library and web search: only scan-based reprints. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Getty colour scan, 300 ppi; 316 numbered pages; four chromolithographs signed F. Harrison (one sideways). Travel in chapters I–IV, then sketches from residence. Printing has errors. Full scan check still to do."
+  },
+  {
+   "order": 433,
+   "ia": "triptoalaskanarr00wardiala",
+   "slug": "trip-to-alaska-wardman",
+   "title": "A Trip to Alaska: A Narrative of What Was Seen and Heard during a Summer Cruise in Alaskan Waters",
+   "author": "George Wardman",
+   "year": 1884,
+   "place": "San Francisco",
+   "publisher": "Samuel Carson & Co.",
+   "images": 256,
+   "status": "queued",
+   "checked": "2026-12-25",
+   "eligibility": "Vetted 2026-12-25 (Sonnet subagent). pg_catalog.csv: none; The Online Books Page: page images only; web searches and Open Library: no reading edition or regular reprint. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi; about 237 pages, short chapters, plain layout. A cruise of 1879 in the revenue cutter Rush; some later chapters partly from others’ information. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -8026,6 +8056,14 @@
   {
    "title": "Mary Holderness, New Russia: Journey from Riga to the Crimea (1823), newrussiajourney00holdrich",
    "why": "the journey ends at p. 104; the rest is a systematic account of colonies, trade, and customs, dry where read (rule 4 doubtful); no reprint but print on demand seen; 2026-12-25"
+  },
+  {
+   "title": "A. E. J. Cavendish, Korea and the Sacred White Mountain (1894), koreasacredwhite00cave",
+   "why": "reprinted in facsimile in 2001 by Kyung-In, a Korean academic reprint publisher (rule 3); 2026-12-25"
+  },
+  {
+   "title": "William Wallace Duthie, A Tramp’s Wallet (1858)",
+   "why": "on Project Gutenberg (#28320); 2026-12-25"
   }
  ]
 }

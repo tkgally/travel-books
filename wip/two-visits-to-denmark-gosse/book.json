@@ -19,16 +19,19 @@
  "edition_statement": "First edition",
  "regions": [
   "Denmark",
-  "Germany"
+  "Germany",
+  "Sweden"
  ],
  "period": "1872 and 1874",
  "subjects": [
   "Copenhagen",
-  "Hans Christian Andersen",
   "Danish literature",
-  "Theaters"
+  "Hans Christian Andersen",
+  "Georg Brandes",
+  "Theater",
+  "Lutheran Church"
  ],
- "summary": "TODO summary to be written from the text of the book before publication; it is not yet ready.",
+ "summary": "Edmund Gosse, a young English writer who had taken up Danish literature, visited Denmark in July and August 1872 and again in the spring of 1874, staying both times with Dr. Fog, a Copenhagen clergyman. The first time he went by rail from Hamburg to Flensborg, then under German rule, and on by steamer among the islands; the second time he sailed from London. Writing in 1911 from journals and letters, he describes churches, theater, ballet, art, and household life in Copenhagen; outings to Elsinore, Roskilde, and Lund in Sweden; and meetings with Hans Christian Andersen, the poet Paludan-Müller, Bishop Grundtvig, the critic Georg Brandes, the composer Niels Gade, and others. A short interlude covers 1873. Some remarks about Greenlanders and Jews show prejudices of the time.",
  "source": {
   "ia_identifier": "twovisitstodenma00gossiala",
   "contributor": "University of California Libraries",
@@ -67,7 +70,7 @@
   },
   {
    "at": "p0155",
-   "kind": "chapter"
+   "kind": "part"
   },
   {
    "at": "p0163",
