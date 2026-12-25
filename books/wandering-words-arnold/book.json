@@ -1,0 +1,124 @@
+{
+ "id": "wandering-words-arnold",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Wandering Words",
+ "short_title": "Wandering Words",
+ "authors": [
+  {
+   "name": "Edwin Arnold",
+   "sort": "Arnold, Edwin",
+   "born": 1832,
+   "died": 1904
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1894,
+ "edition_statement": "First edition",
+ "collection": "jatsi",
+ "regions": [
+  "Japan",
+  "India",
+  "Egypt",
+  "Palestine",
+  "Hawaii",
+  "United States",
+  "England"
+ ],
+ "period": "1887–92",
+ "summary": "Twenty papers by Edwin Arnold, author of “The Light of Asia,” reprinted from the “Daily Telegraph” and foreign journals and magazines. He writes of a call at Honolulu on the way to Japan, a night at the Lick Observatory in California, a voyage up the Nile with his family that ended in a wreck, a ride through Palestine, and visits to the Maharajah of Ulwar and other Indian princes. Three papers are about Japan: women and marriage, a wrestling tournament in Tokyo, and children, games, and customs. Others are about Christmas in India, wild boars, tent life, eastern story-tellers, and the sea, or are stories told as he heard them on the English coast, in India, and in Hawaii. The papers are not in order of date, and few give one. Some opinions about races and women are those of the time.",
+ "source": {
+  "ia_identifier": "wanderingwordsre00arno",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   186,
+   187,
+   473,
+   474,
+   475,
+   476,
+   477
+  ]
+ },
+ "omitted_from_reading": "The list of the author’s other books, the half-title, the printed contents and list of illustrations, and the book’s title above the first paper are in the JSON only.",
+ "notes_on_text": [
+  "Every paper but the first has a leaf of its own with its number and title, and the same heading is printed again where the text begins. The heading is given once, at the first of these, and the plate that faces the opening of the paper follows it.",
+  "The plate “Honolulu” is bound before page 1; here it follows the heading of the first paper.",
+  "The years given for the travels are from the text: the visit to Ulwar was in 1887, the first paper is dated March 8th, 1892, and the paper on the wrestlers is dated Tôkyô, June 10, 1892. The other journeys are not dated.",
+  "The List of Illustrations gives page 287 for the picture of Grace with a bucket of water, which faces page 281.",
+  "The page numbers printed beside the captions of the plates (“P. 161.”) are left out.",
+  "A publisher’s catalogue of 32 pages, printed in 1897 and bound at the end of the copy scanned, is not part of the book of 1894 and is not transcribed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "title": "Works by Sir Edwin Arnold, and Half-title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front",
+   "title": "The book’s title above Essay I"
+  },
+  {
+   "at": "p0023",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "keep_hyphens": [
+  "p0031",
+  "p0192",
+  "p0238",
+  "p0323",
+  "p0434"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0009",
+   "why": "the Internet Archive’s digitization notice, not part of the book"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 19,
+  "words": 4863,
+  "differences": 3,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "wandering-words-arnold v1"
+ }
+}
