@@ -6562,10 +6562,11 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 380,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only Murray’s editions of 1839 and 1856 and print on demand. First-hand letters of 1837–38. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto scan, 400 ppi, first edition; about 88,000 words; page numbers 9–347 continuous; census table and appendix; Murray advertisements. Full scan check still to do."
+   "note": "University of Toronto scan, 400 ppi, first edition; about 88,000 words; page numbers 9–347 continuous; census table and appendix; Murray advertisements. Full scan check still to do.",
+   "started": "2026-12-27"
   },
   {
    "order": 439,
@@ -6577,11 +6578,60 @@
    "place": "London",
    "publisher": "William Clowes & Sons",
    "images": 214,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only the 1911 edition. First-hand: three years in New Zealand from 1901. State Library of New South Wales catalogue not reachable by script: look again before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; 151 pages; 20 illustrations, several sideways; author printed Massey on the title page, preface signed Massy (check). Date from IA and Open Library. Full scan check still to do.",
-   "started": "2026-12-27"
+   "started": "2026-12-27",
+   "version": 1,
+   "published": "2026-12-27"
+  },
+  {
+   "order": 440,
+   "ia": "arabsintripoli00ostlrich",
+   "slug": "arabs-in-tripoli-ostler",
+   "title": "The Arabs in Tripoli",
+   "author": "Alan Ostler",
+   "year": 1912,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 356,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "Vetted 2026-12-26 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: no reading text (a PDF at kerko.ibadica.org appears to be a scan; not opened). Rule 3: only 1912 and print on demand. Rule 4: first-hand: a correspondent’s months with the Turkish and Arab forces in Libya, 1911–12. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, colour; about 70,000 words; frontispiece and seven plates by H. Seppings Wright, some sideways; second scan in.ernet.dli.2015.83219. Full scan check still to do."
+  },
+  {
+   "order": 441,
+   "ia": "waterlilyondanub00mansiala",
+   "slug": "water-lily-on-the-danube-mansfield",
+   "title": "The Water Lily on the Danube: Being a Brief Account of the Perils of a Pair-Oar during a Voyage from Lambeth to Pesth",
+   "author": "[Robert Blachford Mansfield] (“The Author of the ‘Log of the Water Lily’”)",
+   "year": 1853,
+   "place": "London",
+   "publisher": "John W. Parker and Son",
+   "images": 262,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "Vetted 2026-12-26 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, a quoted-sentence web search: no reading text. Rule 3: only the 1853 edition and apparent print on demand. Rule 4: first-hand: three Englishmen row from the Main to Pesth. Not checked: Wikisource (rate-limited: repeat before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California (Santa Barbara) scan, 400 ppi; about 45,000 words; map and seven plates; pictorial title page. Full scan check still to do."
+  },
+  {
+   "order": 442,
+   "from": "jatsi",
+   "jatsi": 21,
+   "ia": "bub_gb_qd6X58r273EC",
+   "slug": "capital-of-the-tycoon-alcock",
+   "title": "The Capital of the Tycoon: A Narrative of a Three Years’ Residence in Japan",
+   "author": "Sir Rutherford Alcock",
+   "year": 1863,
+   "place": "London",
+   "publisher": "Longman, Green, Longman, Roberts, & Green",
+   "images": 1108,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "JATSI 21. Vetted 2026-12-26 (Sonnet subagent). Lower priority: rule 3 NOT met (facsimiles: Scholarly Press; Greenwood 1969). Rule 1 met as far as checked: National Library of Naples copy, both volumes, Google scan in colour. Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, web searches: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Very long: two volumes (bub_gb_qd6X58r273EC, bub_gb_LQ5DumYLr5wC), about 1,100 pages: plan several sessions. Folding maps not opened in this scan (look at capitaloftycoonn0000ruth and others). Do not use JATSI’s UC scans (later reissue, plates missing). Errata lists in both volumes. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -8201,6 +8251,18 @@
   {
    "title": "William Munn, Three Men on a Chinese Houseboat (1913), cu31924023123015",
    "why": "a facetious third-person story, doubtful as first-hand narrative (rule 4); 2026-12-26"
+  },
+  {
+   "title": "George Copway, Running Sketches of Men and Places (1851), runningsketches00copwgoog",
+   "why": "much of the middle is sketches of public men and Peace Congress speeches rather than travel (rule 4); 2026-12-26"
+  },
+  {
+   "title": "Rakhal Das Haldar, The English Diary of an Indian Student, 1861–62 (1903), in.ernet.dli.2015.127478",
+   "why": "clipped diary entries, mostly calls and dinners, with letters in Bengali script (readability, tools); 2026-12-26"
+  },
+  {
+   "title": "Charles Edward Anthon, A Pilgrimage to Treves (1845), pilgrimagetotrev00anth",
+   "why": "in the part read, mostly local history taken from other books (readability); 2026-12-26"
   }
  ]
 }
