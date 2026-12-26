@@ -2378,6 +2378,23 @@ class TocTitles(unittest.TestCase):
         self.assertEqual(preflight.CHECKS["toc-titles"][0], "observe")
 
 
+class TwoSubtitles(unittest.TestCase):
+    """A title line above the summary: only the first reaches the contents. Invented text."""
+
+    DIVS = [{"kind": "chapter", "first_leaf": "p0011",
+             "blocks": [{"role": "subtitle", "text": "The Harbour."}, {"role": "subtitle", "text": "Boats. A storm."}]},
+            {"kind": "chapter", "first_leaf": "p0020", "toc_title": "Chapter II. The Hills",
+             "blocks": [{"role": "subtitle", "text": "The Hills."}, {"role": "subtitle", "text": "Sheep."}]},
+            {"kind": "chapter", "first_leaf": "p0030", "blocks": [{"role": "subtitle", "text": "Home."}]}]
+
+    def test_listed(self):
+        items = preflight.check_two_subtitles(self.DIVS)
+        self.assertEqual([i.split(":")[0] for i in items], ["p0011"])
+
+    def test_observe(self):
+        self.assertEqual(preflight.CHECKS["two-subtitles"][0], "observe")
+
+
 class LineBreaks(unittest.TestCase):
     """*Five Months in Labrador* p0029 (2026-11-27): “had a glimpse of two or” / “three half naked beings” on two lines
     with no blank line between, so the compiler made two paragraphs; only the rendered look saw it. Invented text."""

@@ -78,6 +78,7 @@ CHECKS = collections.OrderedDict([
     ("italic-figures",  ("observe", "an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("toc-titles",      ("observe", "a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries (\"toc\": {\"subtitles\": \"all\"}): its entry has no summary; drop the title or give a toc_title")),
+    ("two-subtitles",   ("observe", "a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
 ])
@@ -910,6 +911,19 @@ def check_image_titles(pages):
     return out
 
 
+def check_two_subtitles(divisions):
+    """A chapter that prints a title line above its summary gets two [[subtitle]] paragraphs, and only the first
+    reaches the contents entry (*Wanderings in a Wild Country* 2026-11-29, *A Naturalist in the Guianas* 2026-12-26)."""
+    items = []
+    for d in divisions:
+        if d.get("kind") != "chapter" or d.get("toc_title"):
+            continue
+        n = sum(1 for b in d.get("blocks", []) if b.get("role") == "subtitle")
+        if n > 1:
+            items.append(f"{d.get('first_leaf')}: {n} summary paragraphs, the contents entry shows the first")
+    return items
+
+
 def check_toc_titles(cfg, divisions):
     """With "toc": {"subtitles": "all"} the compiler adds a chapter's summary to its contents entry only when it takes
     the title from the heading; a `title` given in book.json leaves that entry without its summary, unlike the others
@@ -1456,6 +1470,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["image-titles"] = check_image_titles(pages)
         res["line-breaks"] = check_line_breaks(pages)
         res["toc-titles"] = check_toc_titles(cfg, book["divisions"])
+        res["two-subtitles"] = check_two_subtitles(book["divisions"])
         res["image-before-heading"] = check_image_before_heading(pages, set(cfg.get("ornaments") or []))
         # conservation
         pc, jc = [], []          # image captions apart: the compiler moves some images (see page_streams)

@@ -289,7 +289,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 ## Trigger: a printed contents with chapter summaries
 - Preflight `contents` lists a printed summary with no matching `[[subtitle]]`: read each such item against the chapter opening, not as noise. *Highways and Homes of Japan* (2026-12-11): the draft had lost half of Ch. V’s synopsis (and left it without `[[subtitle]]`); the list showed it, the spot-read found it.
 - A contents set in columns (numeral, title, leaders, page) was drafted with each numeral as a centred line of its own (*The Japs at Home*: 22 of the re-transcription check’s 23 errors). Look at the contents page file against the scan in the spot-read: one paragraph per printed entry.
-- A chapter with two `[[subtitle]]` lines (a short place title and the summary): the contents entry takes the first; set the division's `toc_title` to the summary the printed contents gives (*Wanderings in a Wild Country*, ch. IV, 2026-11-29: caught by the rendered look).
+- A chapter with two `[[subtitle]]` lines (a short place title and the summary): the contents entry takes the first; set the division's `toc_title` to the summary the printed contents gives (*Wanderings in a Wild Country*, ch. IV, 2026-11-29: caught by the rendered look; again in six chapters of *A Naturalist in the Guianas*, 2026-12-26: now preflight `two-subtitles`, observe; where the printed line is a chapter title, give title and summary).
 
 - A chapter summary printed after an epigraph (heading, verse, then summary) is not taken as the chapter's `[[subtitle]]` by the compiler: give that chapter a `toc_title` from the printed contents (*Peters*, Chapter I, 2026-11-28).
 - Headnotes set in small capitals: drafts type proper names inside `<sc>` in lower case (“british sportsmen”, “mr. burrows”), which the editions' contents then show in lower case; two spot-reads passed them. Compare the capitals of each headnote with the printed contents (*A Summer in Norway*, 2026-11-25: five names, found by the rendered look).
@@ -469,6 +469,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Environment
 
+- `EPUBCHECK_JAR` does not carry over to the next shell call: export it in every command that runs `preflight.py` or `publish.py` (2026-12-26: a publish failed on it).
 - Set shell variables (`slug=…`) in their own command, not in an `a && b && cmd &` chain: the trailing `&` runs the whole chain in a subshell, the variables are lost, and `wip/$slug` became `wip/` (2026-11-22).
 - Several tesseract processes at once (subagents' `crop_spot.py`, `ocr_fallback.py`, a bulk run) each take four threads
   and slowed one page to 15 minutes (2026-11-20): `OMP_THREAD_LIMIT=1` and at most four at a time. `crop_spot.py` and `tess_compare.py` set it themselves (2026-12-10, test `CropSpotThreads`); put it in every
