@@ -1,7 +1,7 @@
 {
  "id": "more-queer-things-about-japan-sladen-lorimer",
- "version": 1,
- "date": "2026-12-25",
+ "version": 2,
+ "date": "2026-12-26",
  "title": "More Queer Things about Japan",
  "short_title": "More Queer Things about Japan",
  "authors": [
@@ -187,24 +187,31 @@
   "The 24 pictures are each printed across two facing pages, with a caption that often runs on from the first half to the second. The halves are joined here into one picture; a little of the drawing is lost at the fold. The line “To back on p. …” printed above each half is left out, and the pictures stand after the paragraph they interrupt.",
   "The old spelling of the letters of Will Adams, Captain Saris, and Richard Cock is kept letter for letter as printed, with the gaps shown by dots in brackets and the editor’s readings in italics. So are the mistakes of the Japanese life of Napoleon and the shop signs quoted in “Topsy-Turvy Tokyo”.",
   "The opening quotation mark that the book repeats at the top of a page when a long quotation runs on is left out.",
-  "The contents give Chapters I to III of Part II, which have no titles in the text, titles made from the printed contents, and those of the letters of Will Adams are worded after the printed contents."
+  "The contents give Chapters I to III of Part II, which have no titles in the text, titles made from the printed contents, and those of the letters of Will Adams are worded after the printed contents.",
+  "Yoshio Markino, translator of Part II, died in 1956; the book is in the public domain in the United States and Japan, and may still be in copyright in countries where the term is the author’s life and 70 years."
  ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-25",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-26",
+   "note": "Added a note on the copyright term; the text is unchanged."
   }
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-25",
   "pages": 21,
   "words": 5038,
   "differences": 0,
   "errors": 0,
   "fixed": 0,
-  "seed": "more-queer-things-about-japan-sladen-lorimer v1"
+  "seed": "more-queer-things-about-japan-sladen-lorimer v1",
+  "note": "text unchanged except listed fixes"
  }
 }

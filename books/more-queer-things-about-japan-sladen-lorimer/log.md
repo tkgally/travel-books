@@ -45,3 +45,4 @@ None.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-25 | preflight PASS: more-queer-things-about-japan-sladen-lorimer v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, quote-balance 1, image-splits-open 1, contents 42, accents 13, rare-forms 133, serial-commas 2, doubled-words 9, closed-compounds 10 — tools@2bc812dbe 2026-12-25 | re-transcription 0 errors / 21 pages / 5,038 words (0 differences, 0 fixed) | First publication. |
+| 2 | 2026-12-26 | preflight PASS: more-queer-things-about-japan-sladen-lorimer v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, joins 1, quote-balance 1, image-splits-open 1, contents 42, accents 13, rare-forms 132, serial-commas 2, doubled-words 9, closed-compounds 10 — tools@1ebf0139a 2026-12-26 | as before (text unchanged except listed fixes) | Added a note on the copyright term; the text is unchanged. |

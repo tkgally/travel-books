@@ -25,5 +25,6 @@ Leaf = printed page + 24 from p0027 (pp. 3–273 = p0027–p0297), plates counte
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-26 | preflight PASS: where-half-the-world-poe v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 26, openings 1, accents 2, rare-forms 1, serial-commas 3, doubled-words 2, closed-compounds 7 — tools@784edc4dd 2026-12-26 | re-transcription 0 errors / 21 pages / 6,925 words (12 differences) | First publication. |
+| 2 | 2026-12-26 | preflight PASS: where-half-the-world-poe v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 26, openings 1, accents 2, rare-forms 1, serial-commas 3, doubled-words 2, closed-compounds 7 — tools@1ebf0139a 2026-12-26 | as before (text unchanged except listed fixes) | Added a note on the copyright term; the text is unchanged. |
 
 ## Known issues
