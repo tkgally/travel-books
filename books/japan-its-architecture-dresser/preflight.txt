@@ -1,0 +1,126 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0069: …at vulgarly re-|decorated which… (hyphen removed; check)
+            - hyphen join at p0076: …slightly stoop-|ing posture. He… (hyphen removed; check)
+            - hyphen join in a quotation at p0244: …ise as preserv-|ing much of the… (hyphen removed; check)
+            - hyphen join in a quotation at p0251: …e paper depend-|ing from a wand… (hyphen removed; check)
+            - (and 12 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (7)] contents: entries of the printed contents with no matching heading
+            - p0019: 'Religion and Architecture Pages 225-320'
+            - p0019: 'Analogies and Symbols 321-344'
+            - p0019: 'The Lacquer Manufactures 345-367'
+            - p0019: 'The Pottery Manufactures 368-414'
+            - p0019: 'The Metal Manufactures 415-430'
+            - p0019: 'Minor Manufactures of Japan 450-466'
+            - p0021: 'ITS ARCHITECTURE, ART, AND ART MANUFACTURES.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[ look (1)] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+            - p0306: after the caption: 'When we consider that writing is only a'
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (30)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0013, p0014, p0015, p0017, p0018, p0021…); à (p0373)
+            - ainos: ainos (p0279); ainōs (p0253)
+            - banko: banko (p0045, p0199, p0394, p0395, p0398, p0399…); bankō (p0199, p0200, p0208)
+            - chin: chin (p0202); chiñ (p0405, p0408)
+            - craquele: craquelè (p0432); craquelé (p0430)
+            - daimios: daimios (p0397); daimiôs (p0066, p0216, p0443)
+            - hakone: hakone (p0051, p0214, p0216, p0217, p0218, p0237); hakoné (p0482)
+            - hen: hen (p0081, p0297, p0298, p0392, p0394); heñ (p0405)
+            - in: in (p0013, p0014, p0015, p0017, p0018, p0021…); iñ (p0406, p0409)
+            - ise: ise (p0237); isé (p0018, p0134, p0185, p0186, p0187, p0189…)
+            - jin: jin (p0409); jiñ (p0405)
+            - jinkuwan: jinkuwan (p0406); jinkuwañ (p0408)
+            - kiku: kiku (p0172, p0228); kikú (p0273)
+            - kobe: kobe (p0017, p0031, p0085, p0086, p0087, p0088…); kobé (p0144, p0211, p0214); kōbe (p0237)
+            - koya: koya (p0015, p0018, p0148, p0151, p0156, p0158…); kōya (p0155)
+            - mino: mino (p0208, p0209, p0237, p0400, p0417, p0421…); minō (p0395)
+            - nikko: nikko (p0223, p0224, p0225, p0230, p0231); nikkô (p0018, p0221, p0222, p0223, p0224, p0225…); nikkō (p0237)
+            - noritane: noritane (p0404); noritané (p0219)
+            - ota: ota (p0402, p0412, p0413, p0415, p0424, p0425…); ōta (p0237)
+            - otsu: otsu (p0018, p0165); ōtsu (p0184)
+            - rin: rin (p0204, p0205, p0225); riñ (p0405)
+            - sajoro: sajōro (p0415); sajōrō (p0402)
+            - san: san (p0024, p0026, p0032, p0054, p0423); sañ (p0409)
+            - shio: shio (p0158); shiō (p0174)
+            - shogun: shogun (p0275); shôgun (p0037, p0039, p0060, p0065, p0069, p0157…)
+            - taiko: taiko (p0030, p0046, p0111); taikō (p0180)
+            - tenno: tenno (p0072, p0108, p0109, p0111); tennō (p0237)
+            - to: to (p0013, p0014, p0015, p0017, p0018, p0021…); tō (p0111)
+            - tofuku: tofuku (p0172, p0270, p0365); tōfuku (p0171)
+            - tokaido: tokaido (p0209, p0218); tōkaidō (p0186)
+[ look (4)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0491: “Th” in …ia. Ternstrœmia Japonica Th. Ternstrœmiaceæ. Used fo…
+            - p0491: “Th” in …hovenia. Hovenia dulcis Th. Rhamnaceæ. Used for joi…
+            - p0492: “Th” in …f oak. Quercus cuspidata Th. Amentiferæ. Used for ha…
+            - p0492: “Th” in …nd of oak. Quercus acuta Th. Amentiferæ. Used for ha…
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0479: “craping” — “scraping” is common (108; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Dresser, a British designer, landed at Yokohama in December 1876 and spent about four mon…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0077: “a a” in …ircular Revolving Stage. a a a, Stalls wh…
+            - p0077: “a a” in …cular Revolving Stage. a a a, Stalls wher…
+            - p0078: “a a” in …tops of the partitions (a a) form the Ai…
+            - p0078: “a a” in …ehind the bamboo screen (a a) the “gods”…
+            - p0080: “a a” in …vation of Bamboo Screen (a a, Fig. 23), t…
+            - p0263: “A A” in …. 72.—Compound Bracket. A A, Sections of…
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0300: 'ten Japanese crests, lettered a to j, formed from the maidenhair leaf'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (16)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0121: “scrollwork” (the book also has it hyphenated, 6×)
+            - p0135: “ragstone” (the book also has it hyphenated, 1×)
+            - p0142: “openwork” (the book also has it hyphenated, 1×)
+            - p0162: “halfpenny” (the book also has it hyphenated, 8×)
+            - p0196: “halfpenny” (the book also has it hyphenated, 8×)
+            - p0196: “halfpenny” (the book also has it hyphenated, 8×)
+            - p0211: “seaweed” (the book also has it hyphenated, 3×)
+            - p0212: “seaweed” (the book also has it hyphenated, 3×)
+            - p0212: “seaweed” (the book also has it hyphenated, 3×)
+            - p0213: “halfpenny” (the book also has it hyphenated, 8×)
+            - p0214: “basketwork” (the book also has it hyphenated, 8×)
+            - p0293: “dovetail” (the book also has it hyphenated, 2×)
+            - p0380: “eggshell” (the book also has it hyphenated, 4×)
+            - p0403: “woodash” (the book also has it hyphenated, 1×)
+            - p0415: “rediscovered” (the book also has it hyphenated, 1×)
+            - p0448: “dovetail” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0160: “carried Our” in …while the jinrikisha is carried Our road lies alon…
+            - p0458: “works It” in …oned in our calico print-works It being, however,…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: japan-its-architecture-dresser v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 7, caption-tail 1, accents 30, misprints 4, rare-forms 1, serial-commas 1, doubled-words 6, image-titles 1, closed-compounds 16, missing-stop 2 — tools@38920c6e4 2026-12-26
