@@ -1,0 +1,130 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0317: …re the scratch-|ing is finished… (hyphen removed; check)
+            - (and 10 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (65)] contents: entries of the printed contents with no matching heading
+            - p0013: '1. Japan—The Land 1'
+            - p0013: '2. The Emperor 12'
+            - p0013: '3. The Palace of the Emperor 17'
+            - p0013: '4. Empress and Princes 21'
+            - p0013: '5. The City of Tokyo 27'
+            - p0013: '6. The Life of Ancient Yedo 32'
+            - p0013: '7. Military and Naval Japan 39'
+            - p0013: '8. Japanese Arts and Crafts 49'
+            - p0013: '9. Japanese Arts and Crafts (concluded) 57'
+            - p0013: '10. Some Thoughts on Japanese Commerce 61'
+            - p0013: '11. Prince Ito 65'
+            - p0013: '12. Two Living Pioneers of Japan’s Greatness 69'
+            - p0013: '13. The Patriots’ Shrine 76'
+            - p0013: '14. The Japanese Nobility 81'
+            - p0013: '15. The Samurai 84'
+            - p0013: '16. Who’s Who in Tokyo 91'
+            - p0013: '17. The Imperial Diet 96'
+            - p0013: '18. The Courts of Law 100'
+            - p0013: '19. The Markets and Fairs of Tokyo 109'
+            - p0014: '20. Shops 113'
+            - p0014: '21. An Aristocratic Country Town 116'
+            - p0014: '22. Life in a Tea, Silk, Saké or Shoyu District 121'
+            - p0014: '23. Life in an Agricultural District 126'
+            - p0014: '24. Village Life 131'
+            - p0014: '25. The Village Pilgrimage 145'
+            - p0014: '26. The Sakurada Gate 149'
+            - p0014: '27. Three Worthies of Yedo 153'
+            - p0014: '28. The Japanese Stage 157'
+            - p0014: '29. The Police 161'
+            - p0014: '30. The Doctor 165'
+            - p0014: '31. The Story-teller 169'
+            - p0014: '32. A Nestor among Printers 174'
+            - p0014: '33. A Poem and its Interpretation 179'
+            - p0014: '34. A Wrestling Match at the Ekoin Temple 183'
+            - p0014: '35. Sights and Cries in Tokyo Streets 188'
+            - p0014: '36. A Visit to the Fox-god’s Oracle 192'
+            - p0014: '37. Kamakura 198'
+            - p0014: '38. Karuizawa 205'
+            - p0014: '39. Nikko 210'
+            - p0014: '40. Hakone 216'
+            … 25 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0053: verse continued from p0052: stanzas before [5] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0122: verse continued from p0121: stanzas before [5, 12, 2] | here [10] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (9)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - bona: bona (p0163); bonâ (p0240, p0363)
+            - choshu: choshu (p0107, p0109, p0112, p0113, p0114, p0138…); chōshū (p0335)
+            - evidence: evidence (p0362); évidence (p0372, p0380)
+            - ikegami: ikegami (p0017, p0020, p0045, p0481); ikégami (p0035)
+            - jodo: jodo (p0300, p0303, p0495, p0496); jōdo (p0485)
+            - ko: ko (p0429, p0430, p0431); kō (p0431)
+            - sake: sake (p0053, p0358, p0392, p0455, p0456); saké (p0014, p0164, p0167, p0169, p0174, p0177…)
+            - shunzo: shunzo (p0372, p0374, p0375, p0376, p0377, p0386…); shunzō (p0330, p0332)
+            - soshi: soshi (p0219, p0220); sōshi (p0365)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0229: “swigs” — “swings” is common (90; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Arthur Lloyd, a lecturer at the Imperial University and at the Higher Naval …
+            - book.json summary: …ry, the Imperial family, Tokyo, the army and navy, arts and craft…
+            - book.json summary: …mily, Tokyo, the army and navy, arts and crafts, commerce, la…
+            - book.json summary: …aw courts, shops, village life, schools and students, marriage, …
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0319: “it it” in …Court. When I first saw it it had already…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (17)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0044: “freewill” (the book also has it hyphenated, 1×)
+            - p0157: “teapots” (the book also has it hyphenated, 1×)
+            - p0201: “ujigami” (the book also has it hyphenated, 2×)
+            - p0257: “midday” (the book also has it hyphenated, 1×)
+            - p0266: “innkeepers” (the book also has it hyphenated, 1×)
+            - p0310: “prayerwheels” (the book also has it hyphenated, 1×)
+            - p0361: “postcard” (the book also has it hyphenated, 2×)
+            - p0364: “birthplace” (the book also has it hyphenated, 1×)
+            - p0369: “baseball” (the book also has it hyphenated, 1×)
+            - p0381: “classroom” (the book also has it hyphenated, 2×)
+            - p0381: “classrooms” (the book also has it hyphenated, 3×)
+            - p0404: “lamproom” (the book also has it hyphenated, 1×)
+            - p0407: “outdoor” (the book also has it hyphenated, 2×)
+            - p0427: “hairpins” (the book also has it hyphenated, 1×)
+            - p0437: “hillside” (the book also has it hyphenated, 1×)
+            - p0447: “oversea” (the book also has it hyphenated, 2×)
+            - p0461: “outdoor” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: every-day-japan-lloyd v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, contents 65, verse-joins 2, accents 9, rare-forms 1, serial-commas 4, doubled-words 1, closed-compounds 17 — tools@2a183d1fa 2026-12-26
