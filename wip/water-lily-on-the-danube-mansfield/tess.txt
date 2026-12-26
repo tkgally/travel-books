@@ -1,0 +1,71 @@
+# tess_compare: 239 pages; 42 word items; 12 pitch items; 0 empty items; 12 passage items
+## Passages
+p0005: lost?    tesseract reads words the file lacks: “as daring lie ing voyas co sp bo …” (10 words)
+p0005: twice?   the file has words tesseract does not read: “of pair oar during voyage from lambeth to …” (9 words)
+p0005: twice?   the file has words tesseract does not read: “by one of the crew london john parker …” (12 words)
+p0012: twice?   the file has words tesseract does not read: “streitberg the riesenberg rabeneck gösweinstein jahrmarkt costume sophien’s …” (12 words)
+p0013: twice?   the file has words tesseract does not read: “engelhardzell splendid defile rough water gale …” (6 words)
+p0013: twice?   the file has words tesseract does not read: “wind the islands another defile linz fortifications difficulty …” (8 words)
+p0014: twice?   the file has words tesseract does not read: “railway the pole the norwegian the american the …” (10 words)
+p0014: twice?   the file has words tesseract does not read: “gemünden traunstein ebensee ischl wirer’s strubb st wolfgang …” (9 words)
+p0015: lost?    tesseract reads words the file lacks: “me vignia el ge se sle ow eo …” (10 words)
+p0016: lost?    tesseract reads words the file lacks: “seon oe ne ss ee es ee tes …” (10 words)
+p0143: twice?   the file has words tesseract does not read: “souvenirs of the salt mines at hallein …” (7 words)
+p0253: lost?    tesseract reads words the file lacks: “printed for john parker and son nsivol in …” (8 words)
+## Pages tesseract finds empty
+## Line pitch
+p0005: pitch 41 against the book's 52 (0.79): small type typed as body text?
+p0011: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0012: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0013: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0014: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0015: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0016: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0046: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0053: pitch 37 against the book's 52 (0.71): small type typed as body text?
+p0199: pitch 45 against the book's 52 (0.87): small type typed as body text?
+p0237: pitch 38 against the book's 52 (0.73): small type typed as body text?
+p0246: pitch 38 against the book's 52 (0.73): small type typed as body text?
+## Words
+p0007: print?   file “Illustrated”, tesseract “Allustrated”
+p0009: print?   file “Dedicated”, tesseract “Devicater,”
+p0011: print?   file “Chapter”, tesseract “Cuapter”
+p0012: print?   file “distances”, tesseract “distaaces—”
+p0014: print?   file “Chapter”, tesseract “CuaptTer”
+p0014: print?   file “Chapter”, tesseract “CuapTer”
+p0015: print?   file “The”, tesseract “—tThe”
+p0038: print?   file “being”, tesseract “bemg”
+p0041: print?   file “irregular”, tesseract “wregular”
+p0044: print?   file “very”, tesseract “yery”
+p0055: print?   file “the”, tesseract “tlie”
+p0059: print?   file “ascended”, tesseract “aséended”
+p0067: print?   file “after”, tesseract “efter”
+p0074: print?   file “which”, tesseract “whiclf”
+p0082: print?   file “BEFORE”, tesseract “EFORE”
+p0089: print?   file “très”, tesseract “trés”
+p0093: print?   file “depôt”, tesseract “depdt”
+p0094: print?   file “husband”, tesseract “hushand”
+p0105: print?   file “see”, tesseract “sce”
+p0110: print?   file “here”, tesseract “kere”
+p0111: print?   file “flowing”, tesseract “flowimg”
+p0115: print?   file “BEING”, tesseract “EING”
+p0119: print?   file “name”, tesseract “uname,”
+p0128: print?   file “Iris”, tesseract “Tris,”
+p0131: print?   file “lake”, tesseract “Jake,”
+p0132: print?   file “each”, tesseract “eaca”
+p0133: print?   file “miles”, tesseract “railes”
+p0139: print?   file “last”, tesseract “iast”
+p0159: print?   file “terra”, tesseract “¢erra”
+p0180: print?   file “streets”, tesseract “strects”
+p0183: print?   file “return”, tesseract “retwn”
+p0190: print?   file “hats”, tesseract “hatis”
+p0198: print?   file “see”, tesseract “sce”
+p0212: print?   file “about”, tesseract “aoout”
+p0227: print?   file “PESTH”, tesseract “ESTH”
+p0230: print?   file “Diet”, tesseract “Dict”
+p0239: print?   file “not”, tesseract “uot,”
+p0242: print?   file “were”, tesseract “ywere”
+p0246: print?   file “public”, tesseract “publie—‘”
+p0251: print?   file “and”, tesseract “anp”
+p0253: print?   file “Lord”, tesseract “Lorp”
+p0254: print?   file “introduced”, tesseract “introducdd”
