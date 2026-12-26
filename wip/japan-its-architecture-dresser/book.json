@@ -90,5 +90,16 @@
    "date": "2026-12-26",
    "note": "First publication."
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 21,
+  "words": 7491,
+  "differences": 3,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "japan-its-architecture-dresser v1"
+ }
 }
