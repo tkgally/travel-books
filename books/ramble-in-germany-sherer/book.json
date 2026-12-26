@@ -1,0 +1,301 @@
+{
+ "id": "ramble-in-germany-sherer",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Notes and Reflections during a Ramble in Germany",
+ "subtitle": "",
+ "short_title": "A Ramble in Germany",
+ "authors": [
+  {
+   "name": "Moyle Sherer",
+   "sort": "Sherer, Moyle",
+   "born": 1789,
+   "died": 1869
+  }
+ ],
+ "place": "London",
+ "publisher": "Longman, Rees, Orme, Brown, and Green",
+ "year": 1827,
+ "edition_statement": "Second edition; published without the author’s name (“by the author of Recollections of the Peninsula”)",
+ "regions": [
+  "Germany",
+  "Switzerland",
+  "Italy",
+  "Austria",
+  "Slovakia",
+  "Czech Republic",
+  "Netherlands",
+  "Belgium",
+  "France"
+ ],
+ "period": "1825",
+ "subjects": [
+  "Germany",
+  "Austria",
+  "Switzerland",
+  "The Tyrol",
+  "Vienna"
+ ],
+ "summary": "Sherer, a British army officer who had written books on the Peninsular War, India, Egypt, and Italy, records an autumn journey of 1825. An introduction tells of the way there by Rotterdam, Brussels, Waterloo, Metz, and Luxembourg; the main narrative goes from Treves through Germany to Switzerland, the Italian lakes, the Tyrol, Salzburg, and Vienna, then by Prague and Dresden to Leipsic, Potsdam, Berlin, and Hamburg. He writes of towns, scenery, soldiers, churches, galleries, and the people met on the road, mixed with reflections on history, war, religion, and liberty.",
+ "source": {
+  "ia_identifier": "notesreflections00sher",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   28,
+   29,
+   415
+  ]
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [
+  "The book has no chapters. The section titles in the contents are the editor’s; they follow the places named in the running heads.",
+  "Spellings in German, Italian, French, and Latin are left as printed.",
+  "Botzen (Bolzano) is printed “Bautzen.”"
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "introduction"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0037",
+   "starts": "The common sounds in the cities",
+   "title": "Treves"
+  },
+  {
+   "at": "p0048",
+   "starts": "The descent into the valley of the Rhine",
+   "title": "Coblentz"
+  },
+  {
+   "at": "p0058",
+   "starts": "I took a calêche to myself",
+   "title": "The Rhine from Coblentz to Bingen"
+  },
+  {
+   "at": "p0066",
+   "starts": "The route to Mayence crosses the Rheingau",
+   "title": "Mayence"
+  },
+  {
+   "at": "p0073",
+   "starts": "From hence I drove to Wiesbaden",
+   "title": "Wiesbaden and Frankfort"
+  },
+  {
+   "at": "p0079",
+   "starts": "The road to Darmstadt traverses",
+   "title": "Darmstadt"
+  },
+  {
+   "at": "p0087",
+   "starts": "The first part of the road from Darmstadt",
+   "title": "Heidelberg and the Students"
+  },
+  {
+   "at": "p0097",
+   "starts": "On my way to Manheim I visited",
+   "title": "Schwetzingen, Manheim, and Karlsruhe"
+  },
+  {
+   "at": "p0108",
+   "starts": "In Rastadt I passed only a few hours",
+   "title": "Rastadt and the Château of Favorite"
+  },
+  {
+   "at": "p0117",
+   "starts": "You pass into the well-known watering-place",
+   "title": "Baden-Baden"
+  },
+  {
+   "at": "p0125",
+   "starts": "On the road from Baden to Strasburg",
+   "title": "Strasburg"
+  },
+  {
+   "at": "p0132",
+   "starts": "The gentleman whom I had fallen in with",
+   "title": "Friburgh and the Hollenthal"
+  },
+  {
+   "at": "p0142",
+   "starts": "Switzerland is to no thinking mind",
+   "title": "Schaffhausen and Zurich"
+  },
+  {
+   "at": "p0149",
+   "starts": "The route towards Zug is delightful",
+   "title": "Zug, the Righi, and Lucerne"
+  },
+  {
+   "at": "p0163",
+   "starts": "We took a boat from Lucerne to Altorf",
+   "title": "Altorf, the Reuss, and the Furca"
+  },
+  {
+   "at": "p0175",
+   "starts": "At early dawn I was on horseback",
+   "title": "Over the St. Gothard to Bellinzone"
+  },
+  {
+   "at": "p0183",
+   "starts": "According to my plan, I went forward",
+   "title": "Lugano, Como, Bergamo, and Brescia"
+  },
+  {
+   "at": "p0191",
+   "starts": "I took a carriage to a small town",
+   "title": "The Lake of Garda, Roveredo, and Trent"
+  },
+  {
+   "at": "p0197",
+   "starts": "As I left very early in the morning",
+   "title": "Bautzen and Brixen"
+  },
+  {
+   "at": "p0206",
+   "starts": "After breakfast I procured an old dusty",
+   "title": "Stertzingen and the Tyrolese War of 1809"
+  },
+  {
+   "at": "p0213",
+   "starts": "The road between Stertzingen and Inspruck",
+   "title": "Inspruck"
+  },
+  {
+   "at": "p0225",
+   "starts": "I engaged a place in a carriage",
+   "title": "From Inspruck to Saltzburg"
+  },
+  {
+   "at": "p0234",
+   "starts": "The entrance to Saltzburg is very striking",
+   "title": "Saltzburg and the Salt-Works of Hallein"
+  },
+  {
+   "at": "p0245",
+   "starts": "The day following I made an excursion",
+   "title": "The Lake of Berchtolsgaden"
+  },
+  {
+   "at": "p0250",
+   "starts": "The kutcher had supplied the place",
+   "title": "From Saltzburg to Vienna"
+  },
+  {
+   "at": "p0261",
+   "starts": "It was dark when I reached the barrier",
+   "title": "Vienna: The City and Its Collections"
+  },
+  {
+   "at": "p0273",
+   "starts": "I have before said that I am ignorant",
+   "title": "Vienna: The Theatre and the People"
+  },
+  {
+   "at": "p0282",
+   "starts": "I saw the garrison under arms",
+   "title": "Vienna: The Garrison, Baden, and Schoenbrunn"
+  },
+  {
+   "at": "p0291",
+   "starts": "Almost all the time that I was at Vienna",
+   "title": "Vienna: Young Napoleon"
+  },
+  {
+   "at": "p0296",
+   "starts": "The distance from Vienna to Presburg",
+   "title": "Presburg and the Hungarian Diet"
+  },
+  {
+   "at": "p0308",
+   "starts": "As I approached Vienna, on my return",
+   "title": "Vienna: The Prater, Music, and Society"
+  },
+  {
+   "at": "p0317",
+   "starts": "It cannot be denied that the political",
+   "title": "Vienna: Police, Churches, and Monuments"
+  },
+  {
+   "at": "p0326",
+   "starts": "There is an eilwagen to Prague",
+   "title": "Prague"
+  },
+  {
+   "at": "p0339",
+   "starts": "I had a delightful drive, slept",
+   "title": "Lowositz and Töplitz"
+  },
+  {
+   "at": "p0344",
+   "starts": "Dresden I entered by night",
+   "title": "Dresden: The Picture Gallery"
+  },
+  {
+   "at": "p0350",
+   "starts": "There was a grand requiem performed",
+   "title": "Dresden: The Court Church, the Armoury, and the Theatre"
+  },
+  {
+   "at": "p0360",
+   "starts": "After six delightful days in Dresden",
+   "title": "Leipsic and Lutzen"
+  },
+  {
+   "at": "p0373",
+   "starts": "I am glad to have seen Potsdam",
+   "title": "Potsdam and Sans Souci"
+  },
+  {
+   "at": "p0382",
+   "starts": "It is only four German miles from Potsdam",
+   "title": "Berlin"
+  },
+  {
+   "at": "p0391",
+   "starts": "But with all their martial display",
+   "title": "Berlin: The Army and the Coffee-Houses"
+  },
+  {
+   "at": "p0401",
+   "starts": "There is a woman’s grave near Berlin",
+   "title": "Charlottenburgh and the Road to Hamburgh"
+  },
+  {
+   "at": "p0408",
+   "starts": "The conclusion of this light volume",
+   "title": "Conclusion"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 21,
+  "words": 3854,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "ramble-in-germany-sherer v1"
+ }
+}

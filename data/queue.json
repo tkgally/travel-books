@@ -5650,11 +5650,13 @@
    "place": "London",
    "publisher": "Longman, Rees, Orme, Brown, and Green",
    "images": 414,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-26",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole; only his novel The Broken Font) and The Online Books Page (page images only): none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only the editions of 1826–1827 and print on demand (British Library Historical Print Editions, HardPress, Forgotten Books). Rule 4: first-hand: an autumn journey through Holland, the Rhine, Switzerland, the Italian lakes, the Tyrol, Austria, Saxony, and Prussia. Not checked: Wikisource (search refused, rate limit), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Library of Congress scan, 500 ppi, of the second edition (1827; first edition 1826, also on IA: notesreflections00sherrich). Published anonymously, “by the author of Recollections of the Peninsula”. One text page looked at: clean and sharp. Pages 2–400 run on in the scandata except two extra leaves between pp. 19 and 20 (leaves 28–29: look). Small pages, about 75,000 words, no plates noticed; verse quotations and some Italian and German. Full scan check still to do."
+   "note": "Library of Congress scan, 500 ppi, of the second edition (1827; first edition 1826, also on IA: notesreflections00sherrich). Published anonymously, “by the author of Recollections of the Peninsula”. One text page looked at: clean and sharp. Pages 2–400 run on in the scandata except two extra leaves between pp. 19 and 20 (leaves 28–29: look). Small pages, about 75,000 words, no plates noticed; verse quotations and some Italian and German. Full scan check still to do.",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "order": 389,
@@ -6531,6 +6533,53 @@
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv (whole): none. The Online Books Page: the IA scan only. Web searches and Open Library: only print on demand. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; second scan myjourneyfromrho00kass (Smithsonian, 650 ppi): compare. 107 illustrations from photographs and three maps, plates not counted. Africa is well represented on the shelf already: take others first."
+  },
+  {
+   "order": 437,
+   "from": "jatsi",
+   "jatsi": 218,
+   "ia": "japaneveryday00lloyrich",
+   "slug": "every-day-japan-lloyd",
+   "title": "Every-Day Japan: Written after Twenty-Five Years’ Residence and Work in the Country",
+   "author": "Arthur Lloyd",
+   "year": 1909,
+   "place": "London",
+   "publisher": "Cassell and Company",
+   "images": 506,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "JATSI 218. Vetted 2026-12-26 (Opus subagent). Rule 1 met as far as checked: University of California scan, 500 ppi; IA page numbers 9–379 with none skipped. Rule 2: pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: no reading text. Rule 3: only Cassell’s printings of 1909 and 1911 and print on demand seen. Rule 4 met in part: chapters by subject by a long resident. Not checked: Faded Page, WorldCat, NDL, Distributed Proofreaders.",
+   "note": "381 pages with index, about 135,000 words; 64 short chapters; 8 colour plates and 96 reproductions of photographs. Compare the Princeton copy everydayjapanwri00lloy (tight inner margin on p. 191 of this one). Full scan check still to do."
+  },
+  {
+   "order": 438,
+   "ia": "domesticscenesin00venauoft",
+   "slug": "domestic-scenes-in-russia-venables",
+   "title": "Domestic Scenes in Russia: In a Series of Letters Describing a Year’s Residence in That Country, Chiefly in the Interior",
+   "author": "Rev. R. Lister Venables [Richard Lister Venables]",
+   "year": 1839,
+   "place": "London",
+   "publisher": "John Murray",
+   "images": 380,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only Murray’s editions of 1839 and 1856 and print on demand. First-hand letters of 1837–38. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Toronto scan, 400 ppi, first edition; about 88,000 words; page numbers 9–347 continuous; census table and appendix; Murray advertisements. Full scan check still to do."
+  },
+  {
+   "order": 439,
+   "ia": "memoriesofmaoril00mass",
+   "slug": "memories-of-maoriland-massy",
+   "title": "Memories of Maoriland",
+   "author": "E. I. Massy [Ellen Ida Massy]",
+   "year": 1911,
+   "place": "London",
+   "publisher": "William Clowes & Sons",
+   "images": 214,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only the 1911 edition. First-hand: three years in New Zealand from 1901. State Library of New South Wales catalogue not reachable by script: look again before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi; 151 pages; 20 illustrations, several sideways; author printed Massey on the title page, preface signed Massy (check). Date from IA and Open Library. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -8142,6 +8191,14 @@
   {
    "title": "Marie Fraser, In Stevenson’s Samoa (1895), instevensonssamo00frasuoft",
    "why": "Kegan Paul edition of 2005 (rule 3); 2026-12-26"
+  },
+  {
+   "title": "[anonymous], An Autumn in Silesia, Austria-Proper, and the Ober Enns (1859), autumninsilesiaa00lond",
+   "why": "flat: sights, churches, and retold legends (readability); 2026-12-26"
+  },
+  {
+   "title": "William Munn, Three Men on a Chinese Houseboat (1913), cu31924023123015",
+   "why": "a facetious third-person story, doubtful as first-hand narrative (rule 4); 2026-12-26"
   }
  ]
 }
