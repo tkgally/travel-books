@@ -1,0 +1,34 @@
+# tess_compare: 178 pages; 22 word items; 1 pitch items; 0 empty items; 6 passage items
+## Passages
+p0014: lost?    tesseract reads words the file lacks: “re mauuta tre toxo ai me be ze …” (8 words)
+p0014: lost?    tesseract reads words the file lacks: “fishine as ie ae ae wa wart warroa …” (8 words)
+p0014: lost?    tesseract reads words the file lacks: “ae ba re aa ka stream piouga we …” (10 words)
+p0014: twice?   the file has words tesseract does not read: “landing place milford sound stirling falls milford sound …” (8 words)
+p0103: twice?   the file has words tesseract does not read: “sophia’s wharé wairoa from photograph by seldon rotorua …” (8 words)
+p0111: twice?   the file has words tesseract does not read: “the white terraces from photograph by josiah martin …” (9 words)
+## Pages tesseract finds empty
+## Line pitch
+p0014: 5 lines set closer from y 794 (gap under 0.96 of the book's 44): small type typed as body text?
+## Words
+p0013: print?   file “Maori”, tesseract “Maorr”
+p0014: print?   file “Wild”, tesseract “Witp”
+p0024: print?   file “strolling”, tesseract “strollmg”
+p0025: print?   file “grunted”, tesseract “erunted”
+p0058: print?   file “Lady”, tesseract “Jady,”
+p0060: print?   file “like”, tesseract “lke”
+p0064: print?   file “tell”, tesseract “teli”
+p0074: print?   file “Let”, tesseract “Lzr”
+p0074: print?   file “places”, tesseract “piaces.”
+p0085: print?   file “During”, tesseract “Dorine”
+p0092: print?   file “Every”, tesseract “Hvery”
+p0097: print?   file “flavour”, tesseract “flayour”
+p0144: print?   file “thought”, tesseract “thonght”
+p0147: print?   file “amazing”, tesseract “ainazing”
+p0147: print?   file “Everybody”, tesseract “Hverybody”
+p0158: print?   file “large”, tesseract “Jarge”
+p0159: print?   file “Eastern”, tesseract “Hastern”
+p0165: print?   file “During”, tesseract “Dvurine”
+p0167: print?   file “some”, tesseract “scme”
+p0177: print?   file “brilliancy”, tesseract “brillianey”
+p0187: print?   file “shrieks”, tesseract “shricks”
+p0195: print?   file “manœuvre”, tesseract “manceuvre”
