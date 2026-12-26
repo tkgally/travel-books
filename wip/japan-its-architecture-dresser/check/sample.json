@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "japan-its-architecture-dresser",
+ "bookdir": "wip/japan-its-architecture-dresser",
+ "version": 1,
+ "seed": "japan-its-architecture-dresser v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 149531,
+ "strata": {
+  "book": {
+   "words": 149531,
+   "pages": 430,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0027",
+   "words": 408,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0095",
+   "words": 386,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0106",
+   "words": 413,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0109",
+   "words": 558,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0110",
+   "words": 526,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0138",
+   "words": 242,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0143",
+   "words": 387,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0201",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0217",
+   "words": 387,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0224",
+   "words": 334,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0261",
+   "words": 368,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0267",
+   "words": 375,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0272",
+   "words": 309,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0293",
+   "words": 184,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0361",
+   "words": 382,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0389",
+   "words": 367,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0395",
+   "words": 379,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0429",
+   "words": 399,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0467",
+   "words": 352,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0478",
+   "words": 396,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japan-its-architecture-dresser",
+   "leaf": "p0489",
+   "words": 125,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
