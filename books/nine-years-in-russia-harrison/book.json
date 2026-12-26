@@ -1,0 +1,94 @@
+{
+ "id": "nine-years-in-russia-harrison",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Notes of a Nine Years’ Residence in Russia, from 1844 to 1853",
+ "subtitle": "With Notices of the Tzars Nicholas I. and Alexander II.",
+ "short_title": "Nine Years’ Residence in Russia",
+ "authors": [
+  {
+   "name": "Robert Harrison",
+   "sort": "Harrison, Robert"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Cautley Newby",
+ "year": 1855,
+ "edition_statement": "First edition",
+ "regions": [
+  "Russia"
+ ],
+ "period": "1844–53",
+ "subjects": [
+  "serfdom",
+  "Russian society",
+  "the Volga",
+  "the Russian Church"
+ ],
+ "summary": "Robert Harrison, an Englishman who lived in Russia from 1844 to 1853, wrote this book from his journals and published it in 1855, during the Crimean War. The first four chapters follow his travels, including St. Petersburg, the road and railway to Moscow, and the Volga. The rest describe what he saw of Russian society, group by group: peasants, priests, landowners, officials, townspeople, soldiers, and the Tsars Nicholas I and Alexander II, with many anecdotes. He is critical of serfdom, official corruption, and the government, and ends by supporting the war against Russia. Four tinted plates show a view of St. Petersburg and Russian figures.",
+ "source": {
+  "ia_identifier": "notesofnineyears00harr",
+  "contributor": "Getty Research Institute",
+  "hidden_leaves": [
+   0,
+   341,
+   342,
+   343,
+   344,
+   345
+  ]
+ },
+ "frontispiece": "p0006-1",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0018",
+   "kind": "illustrations"
+  }
+ ],
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "An ink blot on printed p. 289 covers two letters, supplied from the context. The captions of the plates differ from the names in the list of illustrations; both are as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0046",
+  "p0091",
+  "p0142",
+  "p0217"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 21,
+  "words": 4047,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "nine-years-in-russia-harrison v1"
+ }
+}
