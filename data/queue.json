@@ -5650,7 +5650,8 @@
    "place": "London",
    "publisher": "Longman, Rees, Orme, Brown, and Green",
    "images": 414,
-   "status": "in progress", "started": "2026-12-26",
+   "status": "in progress",
+   "started": "2026-12-26",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole; only his novel The Broken Font) and The Online Books Page (page images only): none; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only the editions of 1826–1827 and print on demand (British Library Historical Print Editions, HardPress, Forgotten Books). Rule 4: first-hand: an autumn journey through Holland, the Rhine, Switzerland, the Italian lakes, the Tyrol, Austria, Saxony, and Prussia. Not checked: Wikisource (search refused, rate limit), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Library of Congress scan, 500 ppi, of the second edition (1827; first edition 1826, also on IA: notesreflections00sherrich). Published anonymously, “by the author of Recollections of the Peninsula”. One text page looked at: clean and sharp. Pages 2–400 run on in the scandata except two extra leaves between pp. 19 and 20 (leaves 28–29: look). Small pages, about 75,000 words, no plates noticed; verse quotations and some Italian and German. Full scan check still to do."
@@ -5941,11 +5942,13 @@
    "place": "London",
    "publisher": "Longmans, Green, and Co.",
    "images": 498,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-26",
    "checked": "2026-12-24",
    "eligibility": "JATSI 59. Vetted 2026-12-24 (Opus subagent). Lower priority: rule 3 NOT met. Rule 1 met as far as checked: Boston Public Library scan, 400 ppi; page numbers run from p. 3 to p. 467. Rule 2: pg_catalog.csv, The Online Books Page (page images only), Wikisource author page (IA scan only), two sentence searches: no reading text. Rule 3: reprinted by Garland (1977), Routledge, and Cambridge University Press (2015). Rule 4 met in part: Part I (pp. 1–224) is a first-person narrative of four months in Japan from December 1876; Part II is on religion, architecture, and manufactures. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "467 pp., about 155,000 words. 202 wood engravings, most with text running round them; eight double-page pictures (leaves about 317–337, scandata type Foldout); ten leaves marked Delete. Japanese script only inside pictures; circumflexes in names. Other copy: japanitsarchitec00dres_0 (Getty, 350 ppi). Full scan check still to do."
+   "note": "467 pp., about 155,000 words. 202 wood engravings, most with text running round them; eight double-page pictures (leaves about 317–337, scandata type Foldout); ten leaves marked Delete. Japanese script only inside pictures; circumflexes in names. Other copy: japanitsarchitec00dres_0 (Getty, 350 ppi). Full scan check still to do.",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "order": 405,

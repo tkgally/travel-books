@@ -1,0 +1,105 @@
+{
+ "id": "japan-its-architecture-dresser",
+ "version": 1,
+ "date": "2026-12-26",
+ "collection": "jatsi",
+ "title": "Japan",
+ "subtitle": "Its Architecture, Art, and Art Manufactures",
+ "short_title": "Japan: Its Architecture, Art, and Art Manufactures",
+ "authors": [
+  {
+   "name": "Christopher Dresser",
+   "sort": "Dresser, Christopher",
+   "born": 1834,
+   "died": 1904
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1882,
+ "edition_statement": "First edition",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1876–1877",
+ "subjects": [
+  "Japanese architecture",
+  "Japanese art",
+  "Lacquer",
+  "Pottery",
+  "Metalwork",
+  "Textiles",
+  "Shinto",
+  "Buddhism"
+ ],
+ "summary": "Dresser, a British designer, landed at Yokohama in December 1876 and spent about four months in Japan. Part I tells of his travels in Tokyo, Kyoto, Nara, and elsewhere: temples, shrines, and their ornament, visits to makers of lacquer, pottery, metalwork, and cloth, meals, inns, and jinrikisha journeys. Part II treats religion and architecture, the meaning of ornament, and the making of lacquer, pottery, metalwork, patterned cloth, and small wares, with quoted reports. About 200 wood engravings show buildings, carvings, patterns, and objects.",
+ "source": {
+  "ia_identifier": "japanitsarchitec00dres",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   22,
+   23,
+   136,
+   137,
+   310,
+   311,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507
+  ]
+ },
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The half-title and the printed contents are in the JSON only.",
+ "notes_on_text": [],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0249",
+   "kind": "chapter",
+   "n": 2,
+   "toc_title": "Chapter I. Religion and Architecture"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 21,
+  "words": 7491,
+  "differences": 3,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "japan-its-architecture-dresser v1"
+ }
+}
