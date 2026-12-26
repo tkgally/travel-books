@@ -364,6 +364,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - Each appendix as `## I. Title` in one Appendix division: `[[subtitle]]` after `##` renders as a plain paragraph.
 - Drafts type running heads ("APPENDIX.") as `#` headings on every page: list all `#` lines and delete them.
+- Tell the spot-reader to keep turned “ ditto marks as printed and waive `spacing` for those pages: it changed them to „ to quiet the check (*A Trip to Alaska*, 2026-12-26).
 - Ditto marks in tables: type them as printed (low „ or turned “) in their own cell or place; preflight `spacing` reads a
   “ ditto as a quotation mark (waive the page, after looking), „ passes (*Journal of a Residence*, 2026-11-20).
 - Spot-read every table and verse page against the scan: an Opus subagent given the page files and images, reporting

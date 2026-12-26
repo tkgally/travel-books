@@ -263,7 +263,7 @@ needs a four-digit year (the list by date). A JATSI book has `"collection": "jat
 
 ```bash
 python3 $R/tools/preflight.py $W --report $W/preflight.txt
-python3 $R/tools/build_site.py --out $S/site --bookdir $W        # then look at it in the browser build
+python3 $R/tools/build_site.py --out $S/site --bookdir $W --only <id>   # then look at it (without --only every book is built: several minutes)
 C=$W/check
 python3 $R/tools/quality_audit.py sample $C --book $W                    # pages from data/quality/config.json
 python3 $R/tools/quality_audit.py read $C --images $B/pages > $S/check.log 2>&1   # background
