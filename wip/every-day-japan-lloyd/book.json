@@ -1,0 +1,85 @@
+{
+ "id": "every-day-japan-lloyd",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Every-Day Japan",
+ "subtitle": "Written after Twenty-Five Years’ Residence and Work in the Country",
+ "short_title": "Every-Day Japan",
+ "authors": [
+  {
+   "name": "Arthur Lloyd",
+   "sort": "Lloyd, Arthur"
+  }
+ ],
+ "place": "London",
+ "publisher": "Cassell and Company",
+ "year": 1909,
+ "edition_statement": "Second impression (1909)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1884–1909",
+ "collection": "jatsi",
+ "summary": "TODO",
+ "source": {
+  "ia_identifier": "japaneveryday00lloyrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   503,
+   504,
+   505,
+   506,
+   507
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0465",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0472",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0480",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0489",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title, printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ]
+}
