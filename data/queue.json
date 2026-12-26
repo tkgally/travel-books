@@ -6562,10 +6562,11 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 380,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only Murray’s editions of 1839 and 1856 and print on demand. First-hand letters of 1837–38. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto scan, 400 ppi, first edition; about 88,000 words; page numbers 9–347 continuous; census table and appendix; Murray advertisements. Full scan check still to do."
+   "note": "University of Toronto scan, 400 ppi, first edition; about 88,000 words; page numbers 9–347 continuous; census table and appendix; Murray advertisements. Full scan check still to do.",
+   "started": "2026-12-27"
   },
   {
    "order": 439,
@@ -6577,11 +6578,13 @@
    "place": "London",
    "publisher": "William Clowes & Sons",
    "images": 214,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only the 1911 edition. First-hand: three years in New Zealand from 1901. State Library of New South Wales catalogue not reachable by script: look again before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; 151 pages; 20 illustrations, several sideways; author printed Massey on the title page, preface signed Massy (check). Date from IA and Open Library. Full scan check still to do.",
-   "started": "2026-12-27"
+   "started": "2026-12-27",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 440,
