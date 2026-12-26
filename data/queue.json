@@ -6562,11 +6562,13 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 380,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: none. Only Murray’s editions of 1839 and 1856 and print on demand. First-hand letters of 1837–38. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto scan, 400 ppi, first edition; about 88,000 words; page numbers 9–347 continuous; census table and appendix; Murray advertisements. Full scan check still to do.",
-   "started": "2026-12-27"
+   "started": "2026-12-27",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 439,

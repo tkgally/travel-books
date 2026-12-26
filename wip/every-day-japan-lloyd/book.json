@@ -1,0 +1,118 @@
+{
+ "id": "every-day-japan-lloyd",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Every-Day Japan",
+ "subtitle": "Written after Twenty-Five Years’ Residence and Work in the Country",
+ "short_title": "Every-Day Japan",
+ "authors": [
+  {
+   "name": "Arthur Lloyd",
+   "sort": "Lloyd, Arthur"
+  }
+ ],
+ "place": "London",
+ "publisher": "Cassell and Company",
+ "year": 1909,
+ "edition_statement": "Second impression (1909)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1884–1909",
+ "collection": "jatsi",
+ "summary": "Arthur Lloyd, a lecturer at the Imperial University and at the Higher Naval and Higher Commercial Schools in Tokyo, wrote this account after twenty-five years’ residence in Japan. Its sixty-four short chapters describe the country, the Imperial family, Tokyo, the army and navy, arts and crafts, commerce, law courts, shops, village life, schools and students, marriage, funerals, and the work of women. Some tell of visits to a wrestling match, a prison, the Fox-god’s shrine at Haneda, Kamakura, Karuizawa, Nikko, Hakone, and the parks of Tokyo. Three appendices outline Japanese history, the restoration of Imperial rule, and religion. Count Hayashi, a former foreign minister, wrote the introduction. There are eight colour plates and ninety-six photographs.",
+ "source": {
+  "ia_identifier": "japaneveryday00lloyrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   503,
+   504,
+   505,
+   506,
+   507
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0403",
+   "kind": "chapter",
+   "toc_title": "Chapter LIV. A Day in a Japanese House: I.—A Picture"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "toc_title": "Chapter LV. A Day in a Japanese House: II.—A Few Grains of Salt"
+  },
+  {
+   "at": "p0465",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0472",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0480",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0489",
+   "kind": "index"
+  },
+  {
+   "at": "p0300",
+   "kind": "chapter",
+   "toc_title": "Chapter XLI. Tokyo’s Four Great Parks"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "omitted_from_reading": "The half-title, printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [
+  "The text is that of the second impression (1909).",
+  "The captions under the plates sometimes differ from the printed list of illustrations.",
+  "A mended tear crosses pp. 371–381 of the scanned copy. A few lost letters in the index are supplied from the context."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0366"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 21,
+  "words": 8166,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "every-day-japan-lloyd v1"
+ }
+}

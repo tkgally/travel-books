@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "every-day-japan-lloyd",
+ "bookdir": "wip/every-day-japan-lloyd",
+ "version": 1,
+ "seed": "every-day-japan-lloyd v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 134487,
+ "strata": {
+  "book": {
+   "words": 134487,
+   "pages": 370,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0098",
+   "words": 390,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0100",
+   "words": 254,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0105",
+   "words": 391,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0120",
+   "words": 402,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0150",
+   "words": 392,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0151",
+   "words": 386,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0154",
+   "words": 377,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0159",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0184",
+   "words": 376,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0199",
+   "words": 401,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0202",
+   "words": 417,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0203",
+   "words": 394,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0306",
+   "words": 382,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0309",
+   "words": 407,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0335",
+   "words": 401,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0364",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0375",
+   "words": 403,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0459",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0467",
+   "words": 526,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0480",
+   "words": 433,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "every-day-japan-lloyd",
+   "leaf": "p0485",
+   "words": 521,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
