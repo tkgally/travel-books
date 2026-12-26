@@ -83,6 +83,36 @@
    "kind": "illustrations"
   },
   {
+   "at": "p0174",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. La Prision. Manufacture of sugar—Method of packing—Molasses and stills—Trade—Cabbage palm and grub—Faculties of insects—Hunting and fishing—Fishing with dynamite—Rise and fall of the Caura—Voracious fish—In dreamland."
+  },
+  {
+   "at": "p0194",
+   "kind": "chapter",
+   "toc_title": "Chapter X. Fauna and Flora of La Prision—The Clearing. Hornets—Butterflies—Nightjars—The wood-nightjar—Hawks—The Guaco—Rice-birds—Ants and ant-thrushes—Man and the other animals—Utopia."
+  },
+  {
+   "at": "p0208",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Fauna and Flora of La Prision—The Forest. Bejucales—Curassows, grullas—Tinamus—Habits of curassows—The king-tody and other flycatchers—Scarcity of snakes in the forest—The jaguar—Orchids—The lajas—The evenings at La Prision."
+  },
+  {
+   "at": "p0223",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Expedition to the Nichare, December 22, 1900, to January 28, 1901—From La Prision to the Mouth of the Nichare. Indians—Preparations for our departure—Departure from La Prision—Dug-outs—Rapids of Mura—Water plants and tapirs—Burrowing birds—Indian settlement at Mura—Strange-looking trees—Christmas on the Caura—Facundo returns to La Prision—The Nichare."
+  },
+  {
+   "at": "p0246",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. Expedition to the Nichare, December 22, 1900–January 28, 1901. The Nichare. My first tapir—Morocotos—Otters—The rubber industry—The rubber on the Nichare—Establishment of settlements—New birds obtained—News of Facundo’s death—Return to La Prision."
+  },
+  {
+   "at": "p0307",
+   "kind": "chapter",
+   "toc_title": "Chapter XVII. Améha. Inaccessible mountains—The koa bird—Concerning our taxidermist—Journey to the cliffs—At the foot of the cliffs—Storm at night—We return to our camp—Further attempts to scale the mountain—We leave the mountain."
+  },
+  {
    "at": "p0397",
    "kind": "index"
   },
@@ -107,5 +137,16 @@
  ],
  "keep_hyphens": [
   "p0101"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 21,
+  "words": 6513,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "naturalist-in-the-guianas-andre v1"
+ }
 }

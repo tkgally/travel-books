@@ -1,10 +1,5 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (5)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0008: first line is not [[page N]]
-            - p0009: first line is not [[page N]]
-            - p0014: first line is not [[page N]]
-            - p0018: first line is not [[page N]]
-            - p0408: first line is not [[page N]]
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
@@ -17,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0200: …very few excep-|tions, persist … (hyphen removed; check)
             - hyphen join at p0369: … to the advisa-|bility of aband… (hyphen removed; check)
@@ -82,4 +76,4 @@
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: naturalist-in-the-guianas-andre v1 — 6 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@1333a81cb 2026-12-26
+preflight PASS: naturalist-in-the-guianas-andre v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@c7279e17c 2026-12-26
