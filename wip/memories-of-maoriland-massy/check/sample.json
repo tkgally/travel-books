@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "memories-of-maoriland-massy",
+ "bookdir": "wip/memories-of-maoriland-massy",
+ "version": 1,
+ "seed": "memories-of-maoriland-massy v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 41003,
+ "strata": {
+  "book": {
+   "words": 41003,
+   "pages": 152,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0014",
+   "words": 105,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0018",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0019",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0025",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0032",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0033",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0034",
+   "words": 279,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0035",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0055",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0071",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0077",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0099",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0137",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0138",
+   "words": 298,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0161",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0166",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0181",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0191",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0195",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0204",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "memories-of-maoriland-massy",
+   "leaf": "p0206",
+   "words": 227,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
