@@ -1,0 +1,48 @@
+# tess_compare: 403 pages; 38 word items; 3 pitch items; 0 empty items; 2 passage items
+## Passages
+p0006: twice?   the file has words tesseract does not read: “london printed by spottiswoode new street square …” (7 words)
+p0012: twice?   the file has words tesseract does not read: “land doors window shutters sash frames …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0005: pitch 43 against the book's 55 (0.78): small type typed as body text?
+p0362: pitch 43 against the book's 55 (0.78): small type typed as body text?
+p0410: pitch 39 against the book's 55 (0.71): small type typed as body text?
+## Words
+p0020: print?   file “Phœnix”, tesseract “Phoenix”
+p0026: print?   file “scene”, tesseract “scetie.”
+p0033: print?   file “fête”, tesseract “féte:”
+p0046: print?   file “watered”, tesseract “tered”
+p0046: print?   file “mantled”, tesseract “maniled”
+p0054: print?   file “devotional”, tesseract “devetional”
+p0062: print?   file “night”, tesseract “nigbe”
+p0062: print?   file “busy”, tesseract “busp”
+p0062: print?   file “sought”, tesseract “soughe,”
+p0062: print?   file “gan”, tesseract “qan”
+p0062: print?   file “last”, tesseract “lase”
+p0062: print?   file “every”, tesseract “eberp”
+p0063: print?   file “instances”, tesseract “instahces,”
+p0097: print?   file “last”, tesseract “Jast”
+p0113: print?   file “happy”, tesseract “bappy”
+p0119: print?   file “with”, tesseract “witha”
+p0119: misread? file “m’a”, tesseract “ma”
+p0135: print?   file “without”, tesseract “withont”
+p0164: print?   file “châlets”, tesseract “chdlets,”
+p0170: print?   file “glorious”, tesseract “gloridus”
+p0173: print?   file “quite”, tesseract “quité”
+p0181: print?   file “every”, tesseract “eyery”
+p0185: print?   file “lakes”, tesseract “Jakes”
+p0190: print?   file “coloured”, tesseract “colcured”
+p0200: misread? file “owner’s”, tesseract “owners”
+p0210: print?   file “cavalry”, tesseract “cavairy,”
+p0222: print?   file “leathern”, tesseract “Jeathern”
+p0223: print?   file “bivouac”, tesseract “divouac”
+p0249: print?   file “which”, tesseract “whiclr”
+p0294: print?   file “lain”, tesseract “Jain”
+p0305: print?   file “Italian”, tesseract “Jtalian”
+p0321: print?   file “mere”, tesseract “meré”
+p0329: print?   file “Gothic”, tesseract “Gothie”
+p0329: print?   file “stained”, tesseract “stamed”
+p0348: misread? file “gâte”, tesseract “gate”
+p0356: print?   file “cavalcade”, tesseract “cavaleade”
+p0381: print?   file “fêtes”, tesseract “fétes.”
+p0410: print?   file “London”, tesseract “Lonnon®”
