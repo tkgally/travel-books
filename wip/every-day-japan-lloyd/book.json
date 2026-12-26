@@ -56,6 +56,16 @@
    "kind": "introduction"
   },
   {
+   "at": "p0403",
+   "kind": "chapter",
+   "toc_title": "Chapter LIV. A Day in a Japanese House: I.—A Picture"
+  },
+  {
+   "at": "p0410",
+   "kind": "chapter",
+   "toc_title": "Chapter LV. A Day in a Japanese House: II.—A Few Grains of Salt"
+  },
+  {
    "at": "p0465",
    "kind": "appendix"
   },
@@ -81,5 +91,8 @@
    "date": "2026-12-27",
    "note": "First publication."
   }
+ ],
+ "keep_hyphens": [
+  "p0366"
  ]
 }
