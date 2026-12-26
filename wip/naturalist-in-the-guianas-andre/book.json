@@ -55,7 +55,10 @@
   "subtitles": "all"
  },
  "omitted_from_reading": "The half-title, the printed contents and list of illustrations, the index, and the publisher’s advertisements are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "A footnote on p. 65 has no mark in the printed text; it is linked here after “1,000 pesos,” the sum it explains.",
+  "The accents of some Spanish and Indian words vary in the print and are left as printed."
+ ],
  "divisions": [
   {
    "at": "p0007",
@@ -101,5 +104,8 @@
    "date": "2026-12-26",
    "note": "First publication."
   }
+ ],
+ "keep_hyphens": [
+  "p0101"
  ]
 }
