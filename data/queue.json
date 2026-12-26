@@ -6546,11 +6546,13 @@
    "place": "London",
    "publisher": "Cassell and Company",
    "images": 506,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-26",
    "eligibility": "JATSI 218. Vetted 2026-12-26 (Opus subagent). Rule 1 met as far as checked: University of California scan, 500 ppi; IA page numbers 9–379 with none skipped. Rule 2: pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: no reading text. Rule 3: only Cassell’s printings of 1909 and 1911 and print on demand seen. Rule 4 met in part: chapters by subject by a long resident. Not checked: Faded Page, WorldCat, NDL, Distributed Proofreaders.",
    "note": "381 pages with index, about 135,000 words; 64 short chapters; 8 colour plates and 96 reproductions of photographs. Compare the Princeton copy everydayjapanwri00lloy (tight inner margin on p. 191 of this one). Full scan check still to do.",
-   "started": "2026-12-27"
+   "started": "2026-12-27",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 438,
