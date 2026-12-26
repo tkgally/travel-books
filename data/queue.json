@@ -6612,6 +6612,23 @@
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, a quoted-sentence web search: no reading text. Rule 3: only the 1853 edition and apparent print on demand. Rule 4: first-hand: three Englishmen row from the Main to Pesth. Not checked: Wikisource (rate-limited: repeat before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California (Santa Barbara) scan, 400 ppi; about 45,000 words; map and seven plates; pictorial title page. Full scan check still to do."
+  },
+  {
+   "order": 442,
+   "from": "jatsi",
+   "jatsi": 21,
+   "ia": "bub_gb_qd6X58r273EC",
+   "slug": "capital-of-the-tycoon-alcock",
+   "title": "The Capital of the Tycoon: A Narrative of a Three Years’ Residence in Japan",
+   "author": "Sir Rutherford Alcock",
+   "year": 1863,
+   "place": "London",
+   "publisher": "Longman, Green, Longman, Roberts, & Green",
+   "images": 1108,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "JATSI 21. Vetted 2026-12-26 (Sonnet subagent). Lower priority: rule 3 NOT met (facsimiles: Scholarly Press; Greenwood 1969). Rule 1 met as far as checked: National Library of Naples copy, both volumes, Google scan in colour. Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, web searches: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Very long: two volumes (bub_gb_qd6X58r273EC, bub_gb_LQ5DumYLr5wC), about 1,100 pages: plan several sessions. Folding maps not opened in this scan (look at capitaloftycoonn0000ruth and others). Do not use JATSI’s UC scans (later reissue, plates missing). Errata lists in both volumes. Full scan check still to do."
   }
  ],
  "rejected": [
