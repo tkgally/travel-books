@@ -6452,11 +6452,13 @@
    "place": "London",
    "publisher": "T. Cautley Newby",
    "images": 344,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Sonnet subagent). pg_catalog.csv (whole) and The Online Books Page: none. Open Library and web search: only scan-based reprints. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Getty colour scan, 300 ppi; 316 numbered pages; four chromolithographs signed F. Harrison (one sideways). Travel in chapters I–IV, then sketches from residence. Printing has errors. Full scan check still to do.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "order": 433,
@@ -6492,6 +6494,36 @@
    "checked": "2026-12-26",
    "eligibility": "JATSI 61. Vetted 2026-12-26 (Sonnet subagent). Lower priority: rule 3 NOT met (facsimiles: Scholarly Resources 1973; Ganesha 2003). Rule 1 met as far as checked: University of California scan, 500 ppi, colour; folios 3–689 continuous; map and four plates there. Rule 2: pg_catalog.csv, The Online Books Page (page images), web searches: no reading text. Rule 4 met. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Long: xx + 689 pages, about 177,000 words. Chapter synopses, footnotes, verse, romanized Japanese; a figure of Chinese characters near p. 130; map on two leaves (/page/n29, n30); catalogue at the end. Other copy: cu31924023514312 (Cornell). Full scan check still to do."
+  },
+  {
+   "order": 435,
+   "ia": "naturalistinguia00andr",
+   "slug": "naturalist-in-the-guianas-andre",
+   "title": "A Naturalist in the Guianas",
+   "author": "Eugène André",
+   "year": 1904,
+   "place": "London",
+   "publisher": "Smith, Elder, & Co.",
+   "images": 414,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv (whole) and The Online Books Page: none. Web searches: scans at IA, BHL and HathiTrust only. Later printings: Scribner 1904, Nelson 1912 (before 1950), Kessinger 2008 (print on demand); no regular publisher after 1950 found. Not checked: Wikisource, Open Library, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Brown University colour scan, 400 ppi; xiv + 310 pages, index; 34 illustrations listed (check the plate leaves near p. 286; frontispiece and folding map not looked at). Journeys up the Caura in Venezuela, 1897–98 and 1900–01. Full scan check still to do."
+  },
+  {
+   "order": 436,
+   "ia": "myjourneyfromrho00kassiala",
+   "slug": "my-journey-from-rhodesia-to-egypt-kassner",
+   "title": "My Journey from Rhodesia to Egypt",
+   "author": "Theo Kassner",
+   "year": 1911,
+   "place": "London",
+   "publisher": "Hutchinson & Co.",
+   "images": 428,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv (whole): none. The Online Books Page: the IA scan only. Web searches and Open Library: only print on demand. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi; second scan myjourneyfromrho00kass (Smithsonian, 650 ppi): compare. 107 illustrations from photographs and three maps, plates not counted. Africa is well represented on the shelf already: take others first."
   }
  ],
  "rejected": [
@@ -8095,6 +8127,14 @@
   {
    "title": "William Wallace Duthie, A Tramp’s Wallet (1858)",
    "why": "on Project Gutenberg (#28320); 2026-12-25"
+  },
+  {
+   "title": "Mrs. Alfred Hort, Tahiti: The Garden of the Pacific (1891), tahitigardenofpa00hortrich",
+   "why": "reprinted by Praeger, 1969 (rule 3); 2026-12-26"
+  },
+  {
+   "title": "Marie Fraser, In Stevenson’s Samoa (1895), instevensonssamo00frasuoft",
+   "why": "Kegan Paul edition of 2005 (rule 3); 2026-12-26"
   }
  ]
 }
