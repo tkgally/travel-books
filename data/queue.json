@@ -6418,11 +6418,13 @@
    "place": "Garden City, N.Y.",
    "publisher": "Doubleday, Page & Company",
    "images": 308,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "JATSI 242. Vetted 2026-12-25 (Sonnet subagent). Lower priority: rule 2 NOT met. Rule 1 met as far as checked: Library of Congress scan, 400 ppi, jp2; page numbers run without a gap from p. 4 to p. 273, index to p. 276. Rule 2: Project Gutenberg 29546 (not to be used). Rule 3 met as far as searched: web searches and Open Library show only print on demand. Rule 4 met: dispatches written in each country during a year's tour. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Use this copy, not the Cornell one JATSI links (it lacks p. 266 and has p. 269 twice). 26 short chapters, about 87,000 words; many photograph plates counted in the pagination; a few small tables. Clarence Poe died in 1964: notes_on_text must say so (notes/jatsi.md, rule 5). Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "order": 431,
@@ -6465,11 +6467,30 @@
    "place": "San Francisco",
    "publisher": "Samuel Carson & Co.",
    "images": 256,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "Vetted 2026-12-25 (Sonnet subagent). pg_catalog.csv: none; The Online Books Page: page images only; web searches and Open Library: no reading edition or regular reprint. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 400 ppi; about 237 pages, short chapters, plain layout. A cruise of 1879 in the revenue cutter Rush; some later chapters partly from others’ information. Full scan check still to do.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
+  },
+  {
+   "order": 434,
+   "from": "jatsi",
+   "jatsi": 61,
+   "ia": "landofmorningacc00dixorich",
+   "slug": "land-of-the-morning-dixon",
+   "title": "The Land of the Morning: An Account of Japan and Its People, Based on a Four Years’ Residence in That Country, Including Travels into the Remotest Parts of the Interior",
+   "author": "William Gray Dixon",
+   "year": 1882,
+   "place": "Edinburgh",
+   "publisher": "James Gemmell",
+   "images": 740,
+   "status": "queued",
+   "checked": "2026-12-26",
+   "eligibility": "JATSI 61. Vetted 2026-12-26 (Sonnet subagent). Lower priority: rule 3 NOT met (facsimiles: Scholarly Resources 1973; Ganesha 2003). Rule 1 met as far as checked: University of California scan, 500 ppi, colour; folios 3–689 continuous; map and four plates there. Rule 2: pg_catalog.csv, The Online Books Page (page images), web searches: no reading text. Rule 4 met. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Long: xx + 689 pages, about 177,000 words. Chapter synopses, footnotes, verse, romanized Japanese; a figure of Chinese characters near p. 130; map on two leaves (/page/n29, n30); catalogue at the end. Other copy: cu31924023514312 (Cornell). Full scan check still to do."
   }
  ],
  "rejected": [

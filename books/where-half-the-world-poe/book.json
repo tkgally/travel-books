@@ -1,0 +1,107 @@
+{
+ "id": "where-half-the-world-poe",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Where Half the World Is Waking Up",
+ "subtitle": "The Old and the New in Japan, China, the Philippines, and India, Reported with Especial Reference to American Conditions",
+ "short_title": "Where Half the World Is Waking Up",
+ "authors": [
+  {
+   "name": "Clarence Poe",
+   "sort": "Poe, Clarence",
+   "born": 1881,
+   "died": 1964
+  }
+ ],
+ "place": "Garden City, New York",
+ "publisher": "Doubleday, Page & Company",
+ "year": 1911,
+ "edition_statement": "First edition",
+ "regions": [
+  "Japan",
+  "China",
+  "Korea",
+  "Philippines",
+  "Singapore",
+  "Myanmar",
+  "India"
+ ],
+ "period": "1910–11",
+ "subjects": [
+  "farming",
+  "factories",
+  "missions",
+  "education"
+ ],
+ "collection": "jatsi",
+ "summary": "Clarence Poe, editor of The Progressive Farmer, a North Carolina farm paper, travelled in 1910–11 through Japan, Korea, Manchuria, China, the Philippines, the Straits Settlements, Burma, and India. The twenty-six chapters, many written first for his paper and all while he was still in Asia, report on farming, factories, schools, wages, religion, government, and the position of women, often comparing what he saw with conditions in the United States. He discusses Japanese competition in trade, Japan’s hold on Korea and Manchuria, China on the eve of the revolution of 1911, American rule in the Philippines, and caste in India. His judgments of Asian peoples and religions are those of an American of his time. Photographs accompany the text.",
+ "source": {
+  "ia_identifier": "wherehalfworldis00poec",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   305,
+   306,
+   307,
+   308,
+   309
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0299",
+   "kind": "index"
+  }
+ ],
+ "omitted_from_reading": "The half-titles, printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [
+  "A torn flap in the transcribed copy hides a few letters on printed p. 163; they were supplied from a scan of another copy of the same edition (Cornell University Library).",
+  "The wage table inside the footnote on printed p. 174 is set as running text in the note, each entry giving the figures for 1899 and 1908."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0153",
+  "p0211",
+  "p0288"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 6925,
+  "differences": 12,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "where-half-the-world-poe v1"
+ }
+}

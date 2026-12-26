@@ -1,0 +1,98 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0074: …s certainly de-|generated into … (hyphen removed; check)
+            - hyphen join at p0134: … up a book con-|taining a list … (hyphen removed; check)
+            - hyphen join at p0217: …the Indian bul-|lock. Often pur… (hyphen removed; check)
+            - hyphen join at p0292: …th its concomi-|tant qualities … (hyphen removed; check)
+            - (and 17 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (26)] contents: entries of the printed contents with no matching heading
+            - p0017: 'A Land of Contradictions—Music as an Example—Marriage and the Home Lif'
+            - p0017: 'What a Japanese City Is Like—Strange Clothing of the Japanese—Who Ever'
+            - p0017: 'Japanese Farm Children Getting More Schooling than American Farm Child'
+            - p0017: 'Manufacturing Bound to Increase—Tariff Legislation Unfair to Agricultu'
+            - p0017: 'A Study of Japanese Industrial Conditions—Japanese Labor Cheap but Ine'
+            - p0018: 'The Artistic Touch of the Japanese—Religion Without Morals—Buddhism in'
+            - p0018: 'I Have Become a Contemporary of David—The Fascination of a Primitive C'
+            - p0018: 'Some First-hand Stories of the Russo-Japanese War—A Bit of History wit'
+            - p0018: 'Manchuria the One Great Oriental Empire Not Yet Developed—Its Strategi'
+            - p0019: 'A Chinese Martyr-Hero—The Most Tremendous Moral Achievement of Recent '
+            - p0019: 'The Coming National Parliament—The Successful War Against Opium—China’'
+            - p0019: 'The Camels from Mongolia—Strange Traffic and Travel in Nankou Pass—The'
+            - p0019: 'Street Life in Peking—History That Is History—Martyrdoms That Have Enr'
+            - p0019: 'Healthy Public Sentiment—Slavery and Foot-binding Still Practised—“Big'
+            - p0020: 'A City of 2,000,000 People Without a Vehicle—A Dead Chinaman More Impo'
+            - p0020: 'In Manila—A Trip Through Five Provinces—What the Philippine Country Lo'
+            - p0020: 'Thirty Thousand White People and 7,000,000 Filipinos—Rich Resources an'
+            - p0020: 'Where 10 Cents a Day Is a Laborer’s Wage—The Savage Struggle for Exist'
+            - p0021: 'The Amazing Industry of the Chinese—Easy Money in Cocoanuts—How German'
+            - p0021: 'Theoretical vs. Practical Hinduism—The Kalighat Temple, Calcutta—Human'
+            - p0021: 'India’s Enormous Population—“The Wealth of the Indies” a Romance—A Typ'
+            - p0021: 'Primitive Tools Used by Farmers—What Crops Are Grown—Where Drought Mea'
+            - p0021: 'No Man May Rise Higher, but May Fall Lower—How Fatalism Sustains Caste'
+            - p0021: '“Woman Is Not to Be Trusted”—Twelve-year-old Brides and Bridegrooms—A '
+            - p0022: 'Some Historic Indian Cities—India No More Homogeneous than Europe—Engl'
+            - p0022: 'Conservation the Keynote—What Neglect of Her Forests Has Cost China—Fo'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0017: opening in small capitals ('I. <sc>Japan: The Land of Upside Down</s'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0009, p0013, p0014, p0015, p0016…); à (p0072)
+            - attaches: attaches (p0137, p0139); attachés (p0059)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0031: “willin” — “willing” is common (1136; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …India. The twenty-six chapters, many written first for his paper and all while he was sti…
+            - book.json summary: … Japanese competition in trade, Japan’s hold on Korea and Manchuria, China on …
+            - book.json notes_on_text: …et as running text in the note, each entry giving the figures for 1899 and 1908.…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0114: “Russia Russia” in …now they themselves out-Russia Russia. It is…
+            - p0229: “India India” in …a, and at Delhi, Central India India has not…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (7)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0080: “everyday” (the book also has it hyphenated, 1×)
+            - p0145: “horsepower” (the book also has it hyphenated, 1×)
+            - p0217: “foxhound” (the book also has it hyphenated, 1×)
+            - p0232: “nearby” (the book also has it hyphenated, 1×)
+            - p0256: “newborn” (the book also has it hyphenated, 1×)
+            - p0268: “heartbreakingly” (the book also has it hyphenated, 1×)
+            - p0268: “womenfolk” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: where-half-the-world-poe v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, contents 26, openings 1, accents 2, rare-forms 1, serial-commas 3, doubled-words 2, closed-compounds 7 — tools@784edc4dd 2026-12-26

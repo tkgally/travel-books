@@ -1,0 +1,92 @@
+{
+ "id": "trip-to-alaska-wardman",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "A Trip to Alaska",
+ "subtitle": "A Narrative of What Was Seen and Heard during a Summer Cruise in Alaskan Waters",
+ "short_title": "A Trip to Alaska",
+ "authors": [
+  {
+   "name": "George Wardman",
+   "sort": "Wardman, George"
+  }
+ ],
+ "place": "San Francisco",
+ "publisher": "Samuel Carson & Co.",
+ "year": 1884,
+ "edition_statement": "First edition",
+ "regions": [
+  "Alaska",
+  "Canada",
+  "California"
+ ],
+ "period": "1879",
+ "subjects": [
+  "sealing",
+  "Aleuts",
+  "the Yukon River",
+  "whaling"
+ ],
+ "summary": "In the summer of 1879 George Wardman sailed from San Francisco in the United States revenue steamer Richard Rush, with permission from the Secretary of the Treasury. The title page of this book of 1884 calls him Treasury agent at the Seal Islands. He describes the voyage by way of Nanaimo to Wrangel, Sitka, Kadiak, the Shumagin Islands, Onalaska, the Fur Seal Islands, St. Michael’s, and the Arctic: Native peoples, the Russian legacy, fur sealing and sea-otter hunting, sled dogs, the Yukon trade, and the exploring ship Jeannette. Some later chapters draw on other people’s information. He concludes that Alaska offers little to settlers.",
+ "source": {
+  "ia_identifier": "triptoalaskanarr00wardiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   253,
+   254,
+   255,
+   256,
+   257
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ],
+ "omitted_from_reading": "The printed contents page is in the JSON only.",
+ "notes_on_text": [
+  "The weather record on pp. 198–199 and its ditto marks are given as printed. “Morton Sound” on p. 200 is left as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0021",
+  "p0176"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-25",
+  "pages": 21,
+  "words": 4450,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "trip-to-alaska-wardman v1"
+ },
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0208",
+   "why": "ditto marks in the weather table, printed as turned commas and transcribed as printed"
+  },
+  {
+   "check": "spacing",
+   "match": "p0209",
+   "why": "ditto marks in the weather table, printed as turned commas and transcribed as printed"
+  }
+ ]
+}
