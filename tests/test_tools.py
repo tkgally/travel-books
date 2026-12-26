@@ -2407,6 +2407,25 @@ class NotesOnTextIsAList(unittest.TestCase):
         self.assertNotIn("book.json: notes_on_text must be a list of strings", preflight.check_meta(cfg, "x"))
 
 
+class CopyrightNote(unittest.TestCase):
+    """Two JATSI books were published without the note the site promises (2026-12-26)."""
+
+    JATSI = {"books": [{"n": 1, "died_after_1955": "A. Writer died in 1964"}, {"n": 2}]}
+    QUEUE = {"books": [{"slug": "a-book", "jatsi": 1}, {"slug": "b-book", "jatsi": 2}]}
+
+    def items(self, **cfg):
+        return preflight.check_copyright_note(cfg, self.JATSI, self.QUEUE)
+
+    def test_missing_note_listed(self):
+        self.assertEqual(len(self.items(id="a-book", collection="jatsi", notes_on_text=["A leaf is torn."])), 1)
+
+    def test_note_or_no_late_death_passes(self):
+        note = "A. Writer died in 1964; the book may still be in copyright in some countries."
+        self.assertEqual(self.items(id="a-book", collection="jatsi", notes_on_text=[note]), [])
+        self.assertEqual(self.items(id="b-book", collection="jatsi"), [])
+        self.assertEqual(self.items(id="a-book"), [])
+
+
 class SiteText(unittest.TestCase):
     """*West Coast of Africa* (2026-11-20): contents titles written by hand in book.json kept straight apostrophes,
     which reached the site and the EPUB nav; the text checks read only the page files."""

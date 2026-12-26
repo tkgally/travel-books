@@ -53,6 +53,7 @@ CHECKS = collections.OrderedDict([
     ("image-splits-open", ("observe", "a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)")),
     ("contents",        ("observe", "entries of the printed contents with no matching heading")),
     ("site-text",       ("enforce", "book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or \"")),
+    ("copyright-note",  ("observe", "a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)")),
     ("site-tags",       ("observe", "book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed")),
     ("note-tail",       ("observe", "text after a page's notes that is not a note (a table or paragraph of a note set as body text)")),
     ("caption-tail",    ("observe", "a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?")),
@@ -1269,6 +1270,27 @@ def check_site_text(cfg):
     return items
 
 
+def check_copyright_note(cfg, jatsi=None, queue=None):
+    """A JATSI book whose author, editor, or illustrator is known to have died after 1955 says so on its page
+    (notes/jatsi.md): two went out without the note (*More Queer Things about Japan*, *Where Half the World Is
+    Waking Up*, 2026-12-26)."""
+    if cfg.get("collection") != "jatsi":
+        return []
+    def load(name):
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", name), encoding="utf-8") as f:
+            return json.load(f)
+    jatsi = jatsi if jatsi is not None else load("jatsi.json")
+    queue = queue if queue is not None else load("queue.json")
+    books = jatsi["books"] if isinstance(jatsi, dict) else jatsi
+    dead = {b["n"]: b.get("died_after_1955") for b in books}
+    notes = cfg.get("notes_on_text", [])
+    notes = [notes] if isinstance(notes, str) else notes
+    if any("in copyright" in n for n in notes):
+        return []
+    return [f"book.json notes_on_text: no note on the copyright term, though {dead[r['jatsi']]}"
+            for r in queue["books"] if r.get("slug") == cfg.get("id") and dead.get(r.get("jatsi"))]
+
+
 def check_site_tags(cfg):
     """Markup in the book.json text the site shows: the site escapes it, so `<i>Casco</i>` in a summary showed its tags
     as text (*From Saranac to the Marquesas*, 2026-11-30, caught by the rendered look). Write the name plain."""
@@ -1397,6 +1419,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["meta"] = check_meta(cfg, bookdir)
         res["site-text"] = check_site_text(cfg)
         res["site-tags"] = check_site_tags(cfg)
+        res["copyright-note"] = check_copyright_note(cfg)
         res["serial-commas"] = check_serial_commas(cfg)
         res["markup"] = check_markup(pages)
         res["accents"] = check_accents(pages)
