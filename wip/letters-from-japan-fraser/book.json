@@ -126,5 +126,16 @@
   "p0611",
   "p0666",
   "p0676"
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 21,
+  "words": 5253,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "letters-from-japan-fraser v1"
+ }
 }
