@@ -6603,11 +6603,13 @@
    "place": "London",
    "publisher": "John Murray",
    "images": 356,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, Wikisource (one search), a quoted-sentence web search: no reading text (a PDF at kerko.ibadica.org appears to be a scan; not opened). Rule 3: only 1912 and print on demand. Rule 4: first-hand: a correspondent’s months with the Turkish and Arab forces in Libya, 1911–12. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, colour; about 70,000 words; frontispiece and seven plates by H. Seppings Wright, some sideways; second scan in.ernet.dli.2015.83219. Full scan check still to do.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 441,
