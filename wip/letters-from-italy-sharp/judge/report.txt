@@ -1,0 +1,5 @@
+judge opus: 5 spots on 5 pages: {'verified': 4, 'draft': 1}; cost $0.19
+p0046 #1 [verified, sure: medium] draft '>Rubicon</i>: I shall' | verified '>Rubicon</i>; I shall' | judge reads '>Rubicon</i>; I shall'
+p0075 #1 [verified, sure: medium] draft 'Mr—has' | verified 'Mr——has' | judge reads 'Mr —— has'
+p0135 #1 [verified, sure: medium] draft 'malgré lui' | verified 'malgrê lui' | judge reads 'malgrê lui'
+p0199 #1 [draft, sure: medium] draft 'cette annêe.' | verified 'cette année.' | judge reads 'cette annêe.'
