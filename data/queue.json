@@ -6802,11 +6802,13 @@
    "place": "Dublin",
    "publisher": "R. M. Tims",
    "images": 167,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, and a quoted-sentence web search: no reading text. Rule 3: Open Library and web searches show only 1824 and print on demand (Kessinger, Creative Media; the publisher of a 2011 paperback, ISBN 9781240912636, was not shown). Rule 4: first-hand: an officer of Devereux’s Irish Legion goes to Margarita, Trinidad, and Maturín, rides over the plains to Angostura, meets Bolívar, and goes down the Orinoco. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Harvard copy, Google scan, black and white; the three pages viewed (title, 27, 57) are clear with some specks; the title page has handwriting. The only copy found on IA. Page numbers followed through the OCR: preface to vii, text pp. 9–160, each at leaf = page + 3, none missing. No list of illustrations and no plate leaves noticed. About 40,000 words (estimate); no chapters, a dated journal, so sections will be needed. IA’s OCR is poor. IA gives another imprint (“Printed and sold for the author, by J. Jones”): the title page says R. M. Tims.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "order": 452,
