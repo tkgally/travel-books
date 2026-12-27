@@ -1,0 +1,62 @@
+# tess_compare: 340 pages; 22 word items; 28 pitch items; 1 empty items; 6 passage items
+## Passages
+p0017: twice?   the file has words tesseract does not read: “lunch disastrous retreat human wreckage absence …” (6 words)
+p0019: twice?   the file has words tesseract does not read: “password more arrests pleasant reunion defence …” (6 words)
+p0019: twice?   the file has words tesseract does not read: “sheep pen culinary experiments left cooking hunger …” (7 words)
+p0064: twice?   the file has words tesseract does not read: “party baffled curiosity fresh quarters another move the …” (8 words)
+p0067: twice?   the file has words tesseract does not read: “to fix it extract this page again from …” (50 words)
+p0251: twice?   the file has words tesseract does not read: “advance polite censors photography forbidden arrested again the …” (8 words)
+## Pages tesseract finds empty
+p0067: the file has 54 words, tesseract reads 0: a blank page with show-through typed as text?
+## Line pitch
+p0016: pitch 43 against the book's 62 (0.69): small type typed as body text?
+p0017: pitch 43 against the book's 62 (0.69): small type typed as body text?
+p0018: pitch 43 against the book's 62 (0.69): small type typed as body text?
+p0019: pitch 43 against the book's 62 (0.69): small type typed as body text?
+p0020: pitch 43 against the book's 62 (0.69): small type typed as body text?
+p0021: pitch 43 against the book's 62 (0.69): small type typed as body text?
+p0022: pitch 37 against the book's 62 (0.60): small type typed as body text?
+p0023: pitch 41 against the book's 62 (0.66): small type typed as body text?
+p0372: pitch 46 against the book's 62 (0.74): small type typed as body text?
+p0373: pitch 45 against the book's 62 (0.73): small type typed as body text?
+p0374: pitch 45 against the book's 62 (0.73): small type typed as body text?
+p0375: pitch 46 against the book's 62 (0.74): small type typed as body text?
+p0376: pitch 45 against the book's 62 (0.73): small type typed as body text?
+p0044: 6 lines set closer from y 633 (gap under 0.96 of the book's 62): small type typed as body text?
+p0064: 6 lines set closer from y 637 (gap under 0.96 of the book's 62): small type typed as body text?
+p0083: 5 lines set closer from y 617 (gap under 0.96 of the book's 62): small type typed as body text?
+p0100: 7 lines set closer from y 644 (gap under 0.96 of the book's 62): small type typed as body text?
+p0119: 6 lines set closer from y 628 (gap under 0.96 of the book's 62): small type typed as body text?
+p0154: 6 lines set closer from y 627 (gap under 0.96 of the book's 62): small type typed as body text?
+p0177: 7 lines set closer from y 644 (gap under 0.96 of the book's 62): small type typed as body text?
+p0200: 6 lines set closer from y 631 (gap under 0.96 of the book's 62): small type typed as body text?
+p0218: 6 lines set closer from y 624 (gap under 0.96 of the book's 62): small type typed as body text?
+p0234: 6 lines set closer from y 622 (gap under 0.96 of the book's 62): small type typed as body text?
+p0251: 5 lines set closer from y 615 (gap under 0.96 of the book's 62): small type typed as body text?
+p0269: 6 lines set closer from y 633 (gap under 0.96 of the book's 62): small type typed as body text?
+p0292: 6 lines set closer from y 626 (gap under 0.96 of the book's 62): small type typed as body text?
+p0331: 6 lines set closer from y 623 (gap under 0.96 of the book's 62): small type typed as body text?
+p0350: 7 lines set closer from y 645 (gap under 0.96 of the book's 62): small type typed as body text?
+## Words
+p0015: print?   file “London”, tesseract “Lonpon,”
+p0036: print?   file “Cavalry”, tesseract “CAVALBY”
+p0054: print?   file “The”, tesseract “TWEE”
+p0088: print?   file “air”, tesseract “aiy,”
+p0090: print?   file “bivouac”, tesseract “biyouac,”
+p0110: misread? file “revolver’s”, tesseract “revolvers”
+p0192: print?   file “Pasha”, tesseract “PASEHIA”
+p0192: print?   file “His”, tesseract “iTIS”
+p0206: print?   file “Daily”, tesseract “Dazly”
+p0206: print?   file “Mail”, tesseract “Mazl,”
+p0206: print?   file “Post”, tesseract “Fost,”
+p0208: print?   file “Lule”, tesseract “LYLE”
+p0210: print?   file “route”, tesseract “voute”
+p0256: print?   file “news”, tesseract “néws”
+p0266: print?   file “depôt”, tesseract “depédt”
+p0290: print?   file “British”, tesseract “BRITISIT”
+p0298: print?   file “The”, tesseract “Zhe”
+p0334: print?   file “depôt”, tesseract “depdt.”
+p0338: print?   file “depôts”, tesseract “depédts”
+p0356: print?   file “Illustrated”, tesseract “/ilustrated”
+p0366: print?   file “Artillery”, tesseract “ARTLLLERY”
+p0374: print?   file “Times”, tesseract “Zzmes”
