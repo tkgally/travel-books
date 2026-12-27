@@ -6727,11 +6727,13 @@
    "place": "London",
    "publisher": "T. Fisher Unwin",
    "images": 378,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-28",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web: no reading text. Rule 3: only 1913. Rule 4: first-hand, a press photographer with the Turkish army. Not checked: Faded Page, Distributed Proofreaders, WorldCat.",
-   "note": "Columbia scan, 400 ppi, clean; about 45,000 words. The plate 'Refugees at Stamboul Ferry' (facing p. 222) is not at its place in this copy."
+   "note": "Columbia scan, 400 ppi, clean; about 45,000 words. The plate 'Refugees at Stamboul Ferry' (facing p. 222) is not at its place in this copy.",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "order": 448,
