@@ -589,3 +589,5 @@ unchanged, and this case is not a precedent for publishing another author known 
   or wholly invented (J. K. Yamagiwa, “Cornwallis’ Account of Japan: A Forgery and its Exposure”, *Monumenta Nipponica* 4, 1941, seen
   only through summaries; passages are said to be copied from Melville’s *Typee* and accounts of the Perry expedition). JATSI books need
   only a good scan, so it is left unqueued until you say: should it be done, with a note on its page, or left out?
+  **Answered 2026-12-27** (Tom): “Remove Cornwallis from the list of books to be done. I will add a note about the claim that it is
+  a forgery to my Japan As They Saw It Sources site.” So it is not to be digitized or queued.

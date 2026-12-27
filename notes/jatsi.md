@@ -34,6 +34,9 @@ want the lower-priority books to be "years away", so plan for all 247. All of th
 1,500 books (Tom, 2026-12-24; `RESUME.md` §2): at this pace the list is finished well before the target, and the rest are
 other books.
 
+**Left out by Tom** (2026-12-27): no. 12, Cornwallis, *Two Journeys to Japan* (1859), whose journey is held to be partly or
+wholly invented. It stays in `data/jatsi.json` (the list as it is) with a `rejected` row in the queue; it is not done.
+
 ## Which rules apply to a JATSI book (`selection.md` has the rules; Tom's answers of 2026-11-20)
 
 | Rule | For a JATSI book |
