@@ -1,0 +1,104 @@
+{
+ "id": "wanderings-east-of-suez-penfield",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Wanderings East of Suez in Ceylon, India, China and Japan",
+ "short_title": "Wanderings East of Suez",
+ "authors": [
+  {
+   "name": "Frederic Courtland Penfield",
+   "sort": "Penfield, Frederic Courtland",
+   "born": 1855,
+   "died": 1922
+  }
+ ],
+ "place": "London",
+ "publisher": "George Bell and Sons",
+ "year": 1907,
+ "edition_statement": "London issue (also issued by The Century Co., New York)",
+ "regions": [
+  "Egypt",
+  "Sri Lanka",
+  "India",
+  "Hong Kong",
+  "China",
+  "Macau",
+  "Japan"
+ ],
+ "period": "1905–06",
+ "collection": "jatsi",
+ "summary": "Frederic Courtland Penfield, an American writer, describes places on the usual steamer route from Suez to Japan. He begins with the history, tolls, and traffic of the Suez Canal, then goes to Colombo, the pearl fishery camp at Marichchikkaddi on the Gulf of Manar, and Kandy. Chapters follow on Bombay and its Parsees, Jeypore, the Taj Mahal at Agra, Benares, Calcutta, Penang, Singapore, Hong Kong, Canton, and Macao with its gambling houses. The last two chapters, on German trade in China and on Japan’s industry and finances after the war with Russia, are mostly about commerce, and Penfield often urges Americans to sell more in Asia. Much of the book is general description, with few dates; his own experiences include buying oysters at the pearl camp. His remarks on Asian peoples show attitudes of the time. The illustrations are photographs, a few drawings, and a map.",
+ "keep_hyphens": [
+  "p0072",
+  "p0104",
+  "p0221"
+ ],
+ "source": {
+  "ia_identifier": "wanderingseastof00penf",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   385,
+   386,
+   387,
+   388,
+   389
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0029",
+   "kind": "front"
+  },
+  {
+   "at": "p0373",
+   "kind": "index"
+  },
+  {
+   "at": "p0375",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 21,
+  "words": 5259,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "wanderings-east-of-suez-penfield v1"
+ }
+}

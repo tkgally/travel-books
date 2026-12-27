@@ -454,6 +454,7 @@
 | A Tour in Connaught (Otway) v1 | 2026-12-25 | 476 (461 drafted) | Opus draft, tesseract comparison; scan check, spot-read with structure, summary, and rendered look by subagents | — | — | — | 33.0 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,831 (2 differences) | — |
 | Delagoa Bay (Monteiro) v1 | 2026-12-25 | 314 (297 drafted) | Opus draft, tesseract comparison; scan check, crops, spot-read with structure, and rendered look by subagents | — | — | — | 20.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 3,916 (0 differences) | — |
 | Under the Northern Lights (MacGahan) v1 | 2026-12-25 | 428 (394 drafted) | Opus draft, tesseract comparison; scan check, crops and chart, spot-read with structure, and rendered look by subagents | — | — | — | 28.5 | 0 | PASS, 2 waived | re-transcription 0 / 21 / 4,928 (34 differences, catalogue prices) | — |
+| Wanderings East of Suez (Penfield) v1 | 2026-12-28 | 390 (366 drafted) | Opus draft, tesseract comparison; scan check, crops check, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 25.7 | 0 | PASS, 0 waived | re-transcription 0 / 0 / 5,259 | — |
 
 ## Calibrations
 
