@@ -1,0 +1,83 @@
+{
+ "id": "wanderings-east-of-suez-penfield",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Wanderings East of Suez in Ceylon, India, China and Japan",
+ "short_title": "Wanderings East of Suez",
+ "authors": [
+  {
+   "name": "Frederic Courtland Penfield",
+   "sort": "Penfield, Frederic Courtland",
+   "born": 1855,
+   "died": 1922
+  }
+ ],
+ "place": "London",
+ "publisher": "George Bell and Sons",
+ "year": 1907,
+ "edition_statement": "London issue (also issued by The Century Co., New York)",
+ "regions": [
+  "Egypt",
+  "Sri Lanka",
+  "India",
+  "Hong Kong",
+  "China",
+  "Macau",
+  "Japan"
+ ],
+ "period": "1906",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "wanderingseastof00penf",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   385,
+   386,
+   387,
+   388,
+   389
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0029",
+   "kind": "front"
+  },
+  {
+   "at": "p0373",
+   "kind": "index"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ]
+}

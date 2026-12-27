@@ -1,0 +1,6 @@
+judge opus: 6 spots on 6 pages: {'verified': 4, 'draft': 2}; cost $0.23
+p0035 #1 [verified, sure: medium] draft 'der-in-Chief.' | verified 'der-in-Chief,' | judge reads 'der-in-Chief,'
+p0050 #1 [draft, sure: medium] draft 'first bogas or' | verified 'first bogus or' | judge reads 'first bogas or'
+p0076 #1 [draft, sure: low] draft 'at top, an arched' | verified 'at top; an arched' | judge reads 'at top, an arched'
+p0113 #1 [verified, sure: medium] draft 't he had been an officer' | verified 't he had beer an officer' | judge reads 't he had beer an officer'
+p0152 #1 [verified, sure: low] draft 'I found Mr. <sc>Leave</' | verified 'I found Mr: <sc>Leave</' | judge reads 'I found Mr: <sc>Leave</'
