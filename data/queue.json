@@ -6783,10 +6783,11 @@
    "place": "London",
    "publisher": "George Bell and Sons",
    "images": 388,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-27",
    "eligibility": "JATSI 211. Vetted 2026-12-27 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 27260, East of Suez, the title of the American issue; its text is not to be used). Rule 1 met as far as checked: University of California scan, 400 ppi, colour, the London issue JATSI lists; in IA’s OCR the pages run from p. 3 to p. 349 at one offset (leaf = page + 25), without a gap, and each of the 54 pages listed for a plate has a plate-like leaf there. Rule 3 UNCERTAIN: Gyan Publishing House, New Delhi, 2024, 349 pp. (ISBN 9789364336055), the same page count as the original, so probably a scan reprint, but not confirmed; otherwise only Kessinger, CreateSpace, tredition, and the like (Open Library, web searches). Rule 4 met as far as read (pp. 163–173, 245–251): travel sketches of places seen, often told as “you”; the chapters on German trade in China (XIV) and Japan (XV) are mainly commercial by their titles and samples. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Taken from the Gutenberg group of notes/jatsi.md ahead of Reed n 52, Griffis n 100, and Norman n 116 because it is a single volume under 550 pages. 349 pp., about 62,000 words, fifteen chapters and an index; Japan only in Chapter XV (pp. 315–344). Frontispiece and 54 listed plates (one a map of the Gulf of Manar, p. 53), counted in the page numbers, blank on the back; many printed sideways; some have a second line of caption. Folios at the page foot. Other copies: cu31924023061876 (Cornell, the same issue, 300 ppi), eastofsuezceylon00penf (American issue). Twelve leaves looked at; full scan check still to do."
+   "note": "Taken from the Gutenberg group of notes/jatsi.md ahead of Reed n 52, Griffis n 100, and Norman n 116 because it is a single volume under 550 pages. 349 pp., about 62,000 words, fifteen chapters and an index; Japan only in Chapter XV (pp. 315–344). Frontispiece and 54 listed plates (one a map of the Gulf of Manar, p. 53), counted in the page numbers, blank on the back; many printed sideways; some have a second line of caption. Folios at the page foot. Other copies: cu31924023061876 (Cornell, the same issue, 300 ppi), eastofsuezceylon00penf (American issue). Twelve leaves looked at; full scan check still to do.",
+   "started": "2026-12-28"
   },
   {
    "order": 451,
@@ -6798,10 +6799,11 @@
    "place": "Dublin",
    "publisher": "R. M. Tims",
    "images": 167,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv, The Online Books Page, and a quoted-sentence web search: no reading text. Rule 3: Open Library and web searches show only 1824 and print on demand (Kessinger, Creative Media; the publisher of a 2011 paperback, ISBN 9781240912636, was not shown). Rule 4: first-hand: an officer of Devereux’s Irish Legion goes to Margarita, Trinidad, and Maturín, rides over the plains to Angostura, meets Bolívar, and goes down the Orinoco. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Harvard copy, Google scan, black and white; the three pages viewed (title, 27, 57) are clear with some specks; the title page has handwriting. The only copy found on IA. Page numbers followed through the OCR: preface to vii, text pp. 9–160, each at leaf = page + 3, none missing. No list of illustrations and no plate leaves noticed. About 40,000 words (estimate); no chapters, a dated journal, so sections will be needed. IA’s OCR is poor. IA gives another imprint (“Printed and sold for the author, by J. Jones”): the title page says R. M. Tims."
+   "note": "Harvard copy, Google scan, black and white; the three pages viewed (title, 27, 57) are clear with some specks; the title page has handwriting. The only copy found on IA. Page numbers followed through the OCR: preface to vii, text pp. 9–160, each at leaf = page + 3, none missing. No list of illustrations and no plate leaves noticed. About 40,000 words (estimate); no chapters, a dated journal, so sections will be needed. IA’s OCR is poor. IA gives another imprint (“Printed and sold for the author, by J. Jones”): the title page says R. M. Tims.",
+   "started": "2026-12-28"
   },
   {
    "order": 452,
