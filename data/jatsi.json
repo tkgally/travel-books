@@ -12,6 +12,7 @@
   "sections": "JATSI's links to the part of a book that is about Japan",
   "gutenberg": "Project Gutenberg ebook numbers: from JATSI's own links and from a title-and-surname match against pg_catalog.csv on 2026-11-20 (no match is not proof that there is no text)",
   "vetted": "what a vetting found for a book that was looked at and not queued (so that it is not done twice); queued books have it on their queue row",
+  "site_note": "a note of this site's own, shown under the entry on the page about the list",
   "died_after_1955": "an author or contributor known to have died after 1955: no bar for a JATSI book (Tom, 2026-11-20), but the book's notes_on_text must say so (notes/jatsi.md)"
  },
  "books": [
@@ -269,6 +270,7 @@
   },
   {
    "n": 12,
+   "site_note": "This book has been called a forgery: see Joseph K. Yamagiwa, “Cornwallis’ Account of Japan: A Forgery and Its Exposure,” Monumenta Nipponica 4 (1941): 124–132. It will not be converted for this Travel Books project.",
    "year": 1859,
    "title": "Two Journeys to Japan, 1856-7",
    "author": "Kinahan Cornwallis",
