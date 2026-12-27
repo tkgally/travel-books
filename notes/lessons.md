@@ -342,6 +342,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Pictures set into the text column (halftones, wood engravings, sketches): the Sonnet pass moves them to the exact line with `[[cont]]` after the caption, mid-sentence, and the judge agrees (*Vacation Days* 34, *Sunny Lands and Seas* 13, *Norway Nights* 4, *The Land of the Muskeg* 24); drafts sometimes leave them mid-paragraph too (*Muskeg* 7). Run `tools/move_pictures.py $W/pages` after `pages/` is made: it joins the halves and puts each picture after its paragraph (on *Muskeg* it gave the draft's pages exactly). Preflight `image-splits` misses a continuation that opens with a quotation mark (‘string,’ — *Muskeg* p0102, found by the rendered look; the tool handles it): a candidate for the check at the next review.
 
 ## Trigger: footnotes
+- A picture printed inside a footnote cannot go in the note: put it after the paragraph and say so in `notes_on_text` (*The Land of the Morning*, a diagram of scales, 2026-12-27).
+- `[[cont]]` after centred lines inside a blockquote shows as markup (preflight `stray-markup`): drop it; the text then starts a new paragraph (same book).
 - Two lines of verse quoted in a footnote go in the note’s one line: typed with `[[fn para]]` they become two paragraphs (*Life in Tuscany*, 2026-12-24).
 - Endnote numbers in the text (`<sup>N</sup>`): list them by script for a gap or a repeat. In *From Saranac to the Marquesas* (2026-11-30) the gap was a misread (37 typed 87), and one repeat was printed (88 twice): settle each on the scan.
 

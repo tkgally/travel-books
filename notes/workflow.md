@@ -192,6 +192,9 @@ python3 $R/tools/move_pictures.py $W/pages
 
 ## 4. Structure pass (the session, in page order)
 
+Write a first `book.json` (divisions from the scan check’s page map) and run preflight **before** the spot-read, and give the
+spot-reader its `look` lists along with `tess.txt`: one reader settles everything (2026-12-27).
+
 - Headings: one `#` per main division, matched against the printed contents; chapter summaries as
   `[[subtitle]]`; running heads gone. Models choose heading levels page by page: make them consistent.
 - `book.json` `divisions`: front matter, title page, contents, list of illustrations, index, advertisements
