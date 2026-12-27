@@ -1,11 +1,8 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - pages→JSON text: insert …itedStatesofAmerica,[]→[[[cont]]]…
-[ FAIL (2)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …'the United States of America, [[cont]]at the Hall of the Kobu '…
-            - text: …'ited States of America, [[cont]]at the Hall of the Kobu Dai Ga'…
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -15,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0163: …se for hesitat-|ing to give fre… (hyphen removed; check)
             - hyphen join at p0639: …ent, the Kuwan-|giyoba, for the… (hyphen removed; check) — the book hyphenates other “kuwan-” words: keep_hyphens?
@@ -147,4 +143,4 @@
             - p0699: 2 summary paragraphs, the contents entry shows the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: land-of-the-morning-dixon v1 — 4 to fix, 0 waived; to look at: hyphen-joins 3, joins 1, openings 1, verse-joins 3, accents 46, rare-forms 5, serial-commas 2, closed-compounds 21, missing-stop 1, two-subtitles 15 — tools@b448765d2 2026-12-26
+preflight PASS: land-of-the-morning-dixon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, joins 1, openings 1, verse-joins 3, accents 46, rare-forms 5, serial-commas 2, closed-compounds 21, missing-stop 1, two-subtitles 15 — tools@527c71646 2026-12-27
