@@ -6658,7 +6658,8 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 384,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "JATSI 67. Vetted 2026-12-27 (Sonnet subagent). Lower priority: rule 2 NOT met (Project Gutenberg ebook 6411). Rule 1 met as far as checked: University of North Carolina scan, 400 ppi, jp2, 384 images; page-number file runs 3 to 359 at a constant offset. Rule 3 met as far as checked (Open Library and one web search: print on demand only since 1933). Rule 4 met: a dated journal of a journey round the world, 1878–79. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Trade edition, enlarged from a private printing of 1879; about 97,000 words; no plates seen; Japan about pp. 40–70. Other scans: cu31924023252574 (the one JATSI links), roundworld00carngoog. Full scan check still to do."
@@ -6673,7 +6674,8 @@
    "place": "London",
    "publisher": "Henry Colburn",
    "images": 388,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: page images only. Rule 3: only 1828 and print on demand. Rule 4: first-hand, a dated journal of 1827–28. Not confirmed: Wikisource (rate-limited). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brown University scan, 500 ppi; xvii, 346 pages, about 65,000 words; four plates, erratum slip, appendix of tables. Other scans: journalofvoyage00bran, journalofvoyaget00branrich. Full scan check still to do."
