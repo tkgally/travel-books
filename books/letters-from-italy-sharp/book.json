@@ -1,0 +1,72 @@
+{
+ "id": "letters-from-italy-sharp",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Letters from Italy",
+ "subtitle": "Describing the Customs and Manners of That Country, in the Years 1765, and 1766",
+ "short_title": "Letters from Italy",
+ "authors": [
+  {
+   "name": "Samuel Sharp",
+   "sort": "Sharp, Samuel"
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry and Cave",
+ "year": 1767,
+ "edition_statement": "Third edition",
+ "regions": [
+  "Italy",
+  "France"
+ ],
+ "period": "1765–66",
+ "summary": "Samuel Sharp, a London surgeon, wrote these letters from Italy between September 1765 and June 1766. He writes from Venice, Padua, Loretto, Rome, and Naples, where he spent the winter, and returns by Rome, Florence, Bologna, and Turin to Lyons. His subjects include government, marriage customs, theatre and opera, the clergy and church ceremonies, the poor, inns and roads, Vesuvius, and the crossing of the Alps. An “Admonition” at the end advises travellers on hiring drivers and on costs. He is often critical of Italian customs and of the Catholic Church.",
+ "source": {
+  "ia_identifier": "b30497826",
+  "contributor": "Wellcome Library",
+  "hidden_leaves": [
+   0,
+   329
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0314",
+   "kind": "appendix",
+   "title": "An Admonition to Gentlemen Who Pass the Alps"
+  }
+ ],
+ "notes_on_text": [
+  "The long s is printed as s. Catchwords are left out, and the quotation marks repeated at the beginning of lines are given only where a quotation opens and closes."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "ornaments": [
+  "p0323-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 21,
+  "words": 4275,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "letters-from-italy-sharp v1"
+ }
+}
