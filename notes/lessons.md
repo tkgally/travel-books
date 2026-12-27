@@ -70,6 +70,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Always
 
+- Long-s printing (before about 1800): a draft can read a long s as f and make a real word (“fingers” for “singers”, *Letters from Italy*, 2026-12-28), which the spot-read, the re-transcription check, and preflight passed. Have a reader search every word with f for a likelier word with s.
+- Black or blank plate versos (a scan that shows them solid black): the draft may write a comment about the page instead of `[[blank]]` (*A War Photographer in Thrace*, 23 pages, 2026-12-28; preflight `markup` caught it). Set those page files to `[[blank]]` before preflight.
 - A carelessly printed book: *Letters from East Longitudes* (2026-12-23) had 35 misprints marked by the spot-read and about 30 more found only when the rendered-look reader read the whole built text for sense. When the spot-read finds many, have the rendered look (or one more subagent) read all of the built text.
 - A picture bound inside a left-out division (a map after the contents, a portrait after the preface): move its `[[image:]]` and `[[caption]]` lines after the next chapter's heading and rename the file to that page's id (*Paraguay*, *Perry journal*, 2026-12-22).
 - A subagent can send a first report before it has finished, and that report can be wrong or invented (a page map with plates and titles that do not exist; a queue row "written" that was not), or it can go on editing page files (nested `[[corr]]` marks). Wait for its completion, check its claims against the files, and have a long job told to finish before replying (2026-12-22).
