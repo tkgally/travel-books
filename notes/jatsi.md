@@ -35,7 +35,7 @@ want the lower-priority books to be "years away", so plan for all 247. All of th
 other books.
 
 **Left out by Tom** (2026-12-27): no. 12, Cornwallis, *Two Journeys to Japan* (1859), whose journey is held to be partly or
-wholly invented. It stays in `data/jatsi.json` (the list as it is) with a `rejected` row in the queue; it is not done.
+wholly invented. It stays in `data/jatsi.json` (the list as it is) with a `rejected` row in the queue; it is not done. Its entry on the site carries a note saying so (`site_note` in `data/jatsi.json`; Tom, 2026-12-27).
 
 ## Which rules apply to a JATSI book (`selection.md` has the rules; Tom's answers of 2026-11-20)
 

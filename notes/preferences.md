@@ -591,3 +591,5 @@ unchanged, and this case is not a precedent for publishing another author known 
   only a good scan, so it is left unqueued until you say: should it be done, with a note on its page, or left out?
   **Answered 2026-12-27** (Tom): “Remove Cornwallis from the list of books to be done. I will add a note about the claim that it is
   a forgery to my Japan As They Saw It Sources site.” So it is not to be digitized or queued.
+  Then, the same day (Tom): “Add a note about the forgery claim and note that the book will not be converted for this Travel
+  Books project.” Done on the entry in the list on `japan-as-they-saw-it.html`.

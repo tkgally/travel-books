@@ -1377,7 +1377,7 @@ class SiteLists(unittest.TestCase):
     def test_jatsi_page(self):
         j = {"books": [{"n": 1, "year": 1860, "title": "First Visit", "author": "A. One", "scans": [{"label": "scan", "ia": "firstvisit00one", "url": "https://archive.org/details/firstvisit00one"}]},
                        {"n": 2, "year": 1860, "title": "Second Visit", "author": "B. Two", "note": "second edition", "scans": [], "gutenberg": [123]},
-                       {"n": 3, "year": 1875, "title": "Third Visit", "author": "", "scans": []}]}
+                       {"n": 3, "year": 1875, "title": "Third Visit", "author": "", "scans": [], "site_note": "Called a \"forgery\"; not converted."}]}
         queue = [{"slug": "book-01", "title": "First Visit", "author": "A. One", "year": 1860, "status": "published", "from": "jatsi", "jatsi": 1},
                  {"slug": "third", "title": "Third Visit", "author": "", "year": 1875, "status": "queued", "from": "jatsi", "jatsi": 3, "ia": "t"},
                  {"slug": "other", "title": "Elsewhere", "author": "C", "year": 1870, "status": "queued", "ia": "e"}]
@@ -1386,6 +1386,9 @@ class SiteLists(unittest.TestCase):
         self.assertIn('<a href="books/book-01/index.html">on this site</a>', h)
         self.assertIn("gutenberg.org/ebooks/123", h)
         self.assertIn("(second edition)", h)
+        # a note of this site's on one entry (Cornwallis, Tom 2026-12-27), its quotation marks curled
+        self.assertIn('<span class="meta">Called a “forgery”; not converted.</span>', h)
+        self.assertEqual(h.count("Called a"), 1)
         self.assertEqual(h.count("— in the queue"), 1)
         self.assertNotIn("Elsewhere", h)
         self.assertLess(h.index('id="y1860"'), h.index('id="y1875"'))

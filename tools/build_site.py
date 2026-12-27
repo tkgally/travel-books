@@ -298,7 +298,9 @@ def build_jatsi(out, books, queue, j=None):
         return (f'<li><cite>{esc(inline.smart_quotes(e["title"]))}</cite>'
                 + (f' ({esc(inline.smart_quotes(e["note"]))})' if e.get("note") else "")
                 + (f', {esc(inline.smart_quotes(e["author"]))}' if e.get("author") else "") + state
-                + (f'<br/><span class="meta">{" · ".join(links)}</span>' if links else "") + "</li>")
+                + (f'<br/><span class="meta">{" · ".join(links)}</span>' if links else "")
+                + (f'<br/><span class="meta">{esc(inline.smart_quotes(e["site_note"]))}</span>' if e.get("site_note") else "")
+                + "</li>")
     years, cur = [], None
     for e in j["books"]:
         if e["year"] != cur:
