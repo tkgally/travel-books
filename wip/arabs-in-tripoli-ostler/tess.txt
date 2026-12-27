@@ -1,0 +1,48 @@
+# tess_compare: 332 pages; 25 word items; 4 pitch items; 0 empty items; 14 passage items
+## Passages
+p0015: twice?   the file has words tesseract does not read: “opponents no man’s land desert diplomacy suspicious looking …” (11 words)
+p0015: twice?   the file has words tesseract does not read: “zechni slow progress turkish outposts pleasant companions fonduk …” (10 words)
+p0016: twice?   the file has words tesseract does not read: “hand ferhat bey neshat bey arab …” (6 words)
+p0016: twice?   the file has words tesseract does not read: “hill soldiers graves prowling dogs azizia …” (6 words)
+p0016: twice?   the file has words tesseract does not read: “africa malice of camels horse stealers …” (6 words)
+p0017: twice?   the file has words tesseract does not read: “well smiling country underground houses non semitic …” (7 words)
+p0018: twice?   the file has words tesseract does not read: “young mehari riders ferhat bey’s harangue italy …” (7 words)
+p0018: twice?   the file has words tesseract does not read: “mission great equipment untravelled men the …” (6 words)
+p0018: twice?   the file has words tesseract does not read: “beggar wasted brilliance cupping delirium the …” (6 words)
+p0031: twice?   the file has words tesseract does not read: “how if the french were trying to take …” (9 words)
+p0051: lost?    tesseract reads words the file lacks: “it is not safe to wear hat …” (7 words)
+p0097: twice?   the file has words tesseract does not read: “th th th th nd th th rd …” (8 words)
+p0111: twice?   the file has words tesseract does not read: “tuareg mehari riders come in from the south …” (8 words)
+p0271: lost?    tesseract reads words the file lacks: “at the tents of the turks …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0015: pitch 32 against the book's 49 (0.65): small type typed as body text?
+p0016: pitch 32 against the book's 49 (0.65): small type typed as body text?
+p0017: pitch 33 against the book's 49 (0.67): small type typed as body text?
+p0018: pitch 36 against the book's 49 (0.73): small type typed as body text?
+## Words
+p0009: print?   file “OSTLER”, tesseract “QSTLER”
+p0027: print?   file “was”, tesseract “Iwas”
+p0028: print?   file “had”, tesseract “wap”
+p0034: print?   file “cry”, tesseract “ery”
+p0040: print?   file “francs”, tesseract “frances,”
+p0066: print?   file “VIII”, tesseract “VIil”
+p0090: print?   file “francs”, tesseract “frances”
+p0091: print?   file “had”, tesseract “wap”
+p0105: print?   file “volcanic”, tesseract “voleanic”
+p0120: print?   file “francs”, tesseract “frances”
+p0164: print?   file “balcony”, tesseract “baleony”
+p0194: print?   file “formulæ”, tesseract “formule”
+p0197: print?   file “circumstances”, tesseract “cireumstances.”
+p0218: print?   file “fête”, tesseract “féte,”
+p0238: print?   file “indomitable”, tesseract “domitable,”
+p0251: print?   file “Barouni”, tesseract “Barount”
+p0306: print?   file “Morning”, tesseract “Morninc”
+p0308: print?   file “slowly”, tesseract “uslowly”
+p0312: print?   file “back”, tesseract “baek”
+p0315: print?   file “looked”, tesseract “Tlooked”
+p0317: print?   file “scientific”, tesseract “scientifie”
+p0321: print?   file “asked”, tesseract “askéd”
+p0330: print?   file “though”, tesseract “ithough”
+p0331: print?   file “Crescent”, tesseract “Creseent”
+p0339: print?   file “unwilling”, tesseract “unwillmg”

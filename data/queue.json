@@ -6496,11 +6496,13 @@
    "place": "Edinburgh",
    "publisher": "James Gemmell",
    "images": 740,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-26",
    "eligibility": "JATSI 61. Vetted 2026-12-26 (Sonnet subagent). Lower priority: rule 3 NOT met (facsimiles: Scholarly Resources 1973; Ganesha 2003). Rule 1 met as far as checked: University of California scan, 500 ppi, colour; folios 3–689 continuous; map and four plates there. Rule 2: pg_catalog.csv, The Online Books Page (page images), web searches: no reading text. Rule 4 met. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Long: xx + 689 pages, about 177,000 words. Chapter synopses, footnotes, verse, romanized Japanese; a figure of Chinese characters near p. 130; map on two leaves (/page/n29, n30); catalogue at the end. Other copy: cu31924023514312 (Cornell). Full scan check still to do.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "order": 435,
