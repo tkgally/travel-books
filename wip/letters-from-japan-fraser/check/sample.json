@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "letters-from-japan-fraser",
+ "bookdir": "wip/letters-from-japan-fraser",
+ "version": 1,
+ "seed": "letters-from-japan-fraser v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 169495,
+ "strata": {
+  "book": {
+   "words": 169495,
+   "pages": 690,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0082",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0100",
+   "words": 162,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0103",
+   "words": 170,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0181",
+   "words": 280,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0254",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0257",
+   "words": 150,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0283",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0360",
+   "words": 206,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0434",
+   "words": 289,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0461",
+   "words": 304,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0470",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0528",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0551",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0663",
+   "words": 194,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0673",
+   "words": 175,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0695",
+   "words": 263,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0763",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0765",
+   "words": 305,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0780",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0786",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "letters-from-japan-fraser",
+   "leaf": "p0804",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
