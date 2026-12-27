@@ -6658,11 +6658,13 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 384,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "JATSI 67. Vetted 2026-12-27 (Sonnet subagent). Lower priority: rule 2 NOT met (Project Gutenberg ebook 6411). Rule 1 met as far as checked: University of North Carolina scan, 400 ppi, jp2, 384 images; page-number file runs 3 to 359 at a constant offset. Rule 3 met as far as checked (Open Library and one web search: print on demand only since 1933). Rule 4 met: a dated journal of a journey round the world, 1878–79. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Trade edition, enlarged from a private printing of 1879; about 97,000 words; no plates seen; Japan about pp. 40–70. Other scans: cu31924023252574 (the one JATSI links), roundworld00carngoog. Full scan check still to do."
+   "note": "Trade edition, enlarged from a private printing of 1879; about 97,000 words; no plates seen; Japan about pp. 40–70. Other scans: cu31924023252574 (the one JATSI links), roundworld00carngoog. Full scan check still to do.",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 444,
@@ -6694,6 +6696,54 @@
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web search: no reading text. Rule 3: only print on demand (the 1970 item is a microfiche). Rule 4: first-hand, 1848–53; Part I, on a whaling voyage, is comic and partly combined incidents. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi; about 456 pages, 180,000 words (long: a book to itself); engraved title, eleven tinted views, two maps; appendices with tables; Hawaiian and Tahitian words with accents. Full scan check still to do."
+  },
+  {
+   "order": 446,
+   "from": "jatsi",
+   "jatsi": 157,
+   "ia": "japanherpeople01hart",
+   "slug": "japan-and-her-people-hartshorne",
+   "title": "Japan and Her People",
+   "author": "Anna C. Hartshorne",
+   "year": 1902,
+   "place": "Philadelphia",
+   "publisher": "Henry T. Coates & Co.",
+   "images": 998,
+   "status": "queued",
+   "checked": "2026-12-27",
+   "eligibility": "JATSI 157. Vetted 2026-12-27 (Sonnet subagent). Lower priority: rule 3 NOT met (Routledge Revivals 2019; Jetlag Press 2007). Rule 1: folios run through both volumes' OCR; plates 25 + 25 as listed. Rule 2: no Gutenberg text; Wikisource partial and largely unproofread. Rule 4: residence and travel sketches, with some history chapters (contents and samples). Not checked: Faded Page (weak check), WorldCat.",
+   "note": "Two volumes: japanherpeople01hart and japanherpeople02hart (University of North Carolina, 500 ppi; title page imprint to be checked). Toronto pair japanherpeople01hartuoft/02hartuoft has the Coates imprint, not checked. Author died 1960: notes_on_text needs the public-domain sentence (notes/jatsi.md). Plates have no printed captions: take them from the lists. Long: a book to itself."
+  },
+  {
+   "order": 447,
+   "ia": "ldpd_6951449_000",
+   "slug": "war-photographer-thrace-baldwin",
+   "title": "A War Photographer in Thrace: An Account of Personal Experiences during the Turco-Balkan War, 1912",
+   "author": "Herbert F. Baldwin",
+   "year": 1913,
+   "place": "London",
+   "publisher": "T. Fisher Unwin",
+   "images": 378,
+   "status": "queued",
+   "checked": "2026-12-27",
+   "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web: no reading text. Rule 3: only 1913. Rule 4: first-hand, a press photographer with the Turkish army. Not checked: Faded Page, Distributed Proofreaders, WorldCat.",
+   "note": "Columbia scan, 400 ppi, clean; about 45,000 words. The plate 'Refugees at Stamboul Ferry' (facing p. 222) is not at its place in this copy."
+  },
+  {
+   "order": 448,
+   "ia": "huntingextinctan00loomuoft",
+   "slug": "hunting-extinct-animals-patagonia-loomis",
+   "title": "Hunting Extinct Animals in the Patagonian Pampas",
+   "author": "Frederic Brewster Loomis",
+   "year": 1913,
+   "place": "New York",
+   "publisher": "Dodd, Mead and Company",
+   "images": 198,
+   "status": "in progress",
+   "started": "2026-12-27",
+   "checked": "2026-12-27",
+   "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web: no reading text (Gutenberg 74077 is another, technical book). Rule 3: only facsimile reprints (Kessinger, Read Books, Forgotten Books; Read Books taken as print on demand, assumed). Rule 4: first-hand, the Amherst expedition of 1911. Not checked: Faded Page, Distributed Proofreaders, WorldCat.",
+   "note": "Toronto scan, 500 ppi, clean; about 141 pages of text, about 40 photographs on plates, a map, small figures in the text."
   }
  ],
  "rejected": [

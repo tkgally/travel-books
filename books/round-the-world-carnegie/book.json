@@ -1,0 +1,189 @@
+{
+ "id": "round-the-world-carnegie",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Round the World",
+ "short_title": "Round the World",
+ "authors": [
+  {
+   "name": "Andrew Carnegie",
+   "sort": "Carnegie, Andrew"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1884,
+ "edition_statement": "The trade edition of 1884, revised and enlarged from a private printing of 1879",
+ "regions": [
+  "United States",
+  "Japan",
+  "China",
+  "Singapore",
+  "Sri Lanka",
+  "India",
+  "Egypt",
+  "Italy",
+  "France",
+  "United Kingdom"
+ ],
+ "period": "1878–79",
+ "collection": "jatsi",
+ "summary": "Andrew Carnegie, the Scottish-born American iron and steel manufacturer, left New York in October 1878 with a companion he calls Vandy and travelled westward round the world, returning in June 1879. They crossed the United States by rail and the Pacific in the steamer Belgic, and visited Japan, Shanghai, Hong Kong, Canton, Singapore, Ceylon, India from Madras and Calcutta to Bombay, Egypt, Sicily, Italy, Paris, London, and Scotland. The book is a series of dated notes on sights, wages and prices, trade, religion, caste, the position of women, and British rule in India, with many quotations from Shakespeare, Burns, and other poets. It was first printed for private circulation; this edition was slightly revised, with additions, for the public.",
+ "source": {
+  "ia_identifier": "roundworld00carn",
+  "contributor": "University of North Carolina at Chapel Hill"
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter",
+   "toc_title": "Round the World: America, the Pacific, and Japan"
+  },
+  {
+   "at": "p0088",
+   "kind": "chapter",
+   "toc_title": "China, Singapore, and Ceylon"
+  },
+  {
+   "at": "p0197",
+   "kind": "chapter",
+   "toc_title": "India and the Journey Home"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0015",
+   "starts": "“Think on thy friends",
+   "title": "New York to San Francisco, 12–23 October 1878"
+  },
+  {
+   "at": "p0027",
+   "starts": "Harbor of San Francisco",
+   "title": "The Voyage across the Pacific: Out from San Francisco, 24–31 October"
+  },
+  {
+   "at": "p0035",
+   "starts": "Friday, November 1",
+   "title": "The Voyage across the Pacific: 1–15 November"
+  },
+  {
+   "at": "p0050",
+   "starts": "Tuesday, November 19",
+   "title": "Japan: Yokohama and Tokio, 19–23 November"
+  },
+  {
+   "at": "p0069",
+   "starts": "Monday, November 25",
+   "title": "Japan: Kioto and Farewell, 25 November–3 December"
+  },
+  {
+   "at": "p0088",
+   "starts": "In one respect",
+   "title": "China: Shanghai, 5–13 December"
+  },
+  {
+   "at": "p0112",
+   "starts": "Shanghai, Saturday",
+   "title": "Shanghai to Canton and Hong Kong, 14–23 December"
+  },
+  {
+   "at": "p0143",
+   "starts": "Hong Kong, Christmas Eve",
+   "title": "Hong Kong and the China Sea, December 1878"
+  },
+  {
+   "at": "p0165",
+   "starts": "Singapore, Saturday",
+   "title": "Singapore, 4–14 January 1879"
+  },
+  {
+   "at": "p0187",
+   "starts": "Kandy",
+   "title": "Ceylon: Kandy, Colombo, and Galle"
+  },
+  {
+   "at": "p0197",
+   "starts": "Madras, Tuesday",
+   "title": "India: Madras, 28 January"
+  },
+  {
+   "at": "p0207",
+   "starts": "We left Madras",
+   "title": "Calcutta"
+  },
+  {
+   "at": "p0225",
+   "starts": "Thursday, February 6",
+   "title": "Calcutta to Benares, 6–8 February"
+  },
+  {
+   "at": "p0241",
+   "starts": "Lucknow, Tuesday",
+   "title": "Lucknow and Agra, 11–14 February"
+  },
+  {
+   "at": "p0274",
+   "starts": "Delhi, Sunday",
+   "title": "Delhi, Saugor, and Bombay, 16–24 February"
+  },
+  {
+   "at": "p0297",
+   "starts": "Bombay, Monday",
+   "title": "From Bombay to Suez, February 1879"
+  },
+  {
+   "at": "p0316",
+   "starts": "Suez, Friday",
+   "title": "Egypt, 28 February–13 March"
+  },
+  {
+   "at": "p0343",
+   "starts": "Alexandria, Friday",
+   "title": "Italy, France, Britain, and Home, March–June 1879"
+  }
+ ],
+ "omitted_from_reading": "The half-title before the text is in the JSON only.",
+ "notes_on_text": [
+  "The book has no chapters or printed contents; the entries of the contents, by place and date, are the editor’s.",
+  "The book is also on Project Gutenberg; the text here was transcribed afresh from the scan.",
+  "The verse printed on a leaf of its own before the first page of text is given at the head of the first chapter."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 21,
+  "words": 5455,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "round-the-world-carnegie v1"
+ }
+}

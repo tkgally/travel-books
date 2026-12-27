@@ -1,0 +1,113 @@
+{
+ "id": "journal-of-a-voyage-to-peru-brand",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Journal of a Voyage to Peru",
+ "subtitle": "A Passage across the Cordillera of the Andes, in the Winter of 1827, Performed on Foot in the Snow; and a Journey across the Pampas",
+ "short_title": "Journal of a Voyage to Peru",
+ "authors": [
+  {
+   "name": "Charles Brand",
+   "sort": "Brand, Charles"
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry Colburn",
+ "year": 1828,
+ "edition_statement": "First edition",
+ "regions": [
+  "Peru",
+  "Chile",
+  "Argentina",
+  "Brazil"
+ ],
+ "period": "1827",
+ "summary": "",
+ "source": {
+  "ia_identifier": "journalofvoyaget00bran",
+  "contributor": "Brown University Library",
+  "hidden_leaves": [
+   0,
+   26,
+   27,
+   124,
+   125,
+   200,
+   201,
+   208,
+   209,
+   294,
+   295,
+   312,
+   313,
+   396,
+   397,
+   399,
+   400,
+   401,
+   402,
+   403
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0028",
+   "kind": "errata"
+  },
+  {
+   "at": "p0029",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0175",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. (continued)"
+  },
+  {
+   "at": "p0371",
+   "kind": "front",
+   "title": "Appendix half-title"
+  },
+  {
+   "at": "p0373",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0380",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0391",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "omitted_from_reading": "The printed contents, the list of illustrations, the erratum slip, the book’s title above the first chapter, the appendix half-title, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1"
+}

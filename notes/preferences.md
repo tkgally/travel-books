@@ -584,3 +584,8 @@ unchanged, and this case is not a precedent for publishing another author known 
   changing his plan at Cloudflare. It is no reason to stop adding books, or to choose books with fewer pictures or files.
 
 ## Questions for Tom
+
+- **2026-12-27, Cornwallis, *Two Journeys to Japan* (1859, JATSI 12):** vetting found that scholars hold the journey to be partly
+  or wholly invented (J. K. Yamagiwa, “Cornwallis’ Account of Japan: A Forgery and its Exposure”, *Monumenta Nipponica* 4, 1941, seen
+  only through summaries; passages are said to be copied from Melville’s *Typee* and accounts of the Perry expedition). JATSI books need
+  only a good scan, so it is left unqueued until you say: should it be done, with a note on its page, or left out?
