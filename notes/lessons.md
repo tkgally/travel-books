@@ -364,6 +364,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - Lettered notes or appendices under one `#` heading: the draft typed two of eleven as `#` (*The Southern World*, Notes F and G, 2026-12-03), which made them divisions of their own and hid the notes after them from the contents; preflight passed, the rendered look caught it. `grep '^# ' ` the back matter and compare with the printed contents; give each its `toc_entries` line.
 - A table running over several pages with its column heads printed again at each page top: drop the repeated head row and start the next page's rows with `[[cont]]`, or the editions show one table per page with different widths (*Notes on Colombia*, departments, caught by the rendered look).
 
+- A printed bracket joining several table rows to one remark comes out as a lone “}” in each cell (*Journal of a Voyage to Peru*, 2026-12-27, caught by the rendered look): leave the braces out and say so in `notes_on_text`.
 - Each appendix as `## I. Title` in one Appendix division: `[[subtitle]]` after `##` renders as a plain paragraph.
 - Drafts type running heads ("APPENDIX.") as `#` headings on every page: list all `#` lines and delete them.
 - Tell the spot-reader to keep turned “ ditto marks as printed and waive `spacing` for those pages: it changed them to „ to quiet the check (*A Trip to Alaska*, 2026-12-26).

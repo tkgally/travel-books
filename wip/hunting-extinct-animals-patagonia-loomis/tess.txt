@@ -1,0 +1,54 @@
+# tess_compare: 160 pages; 28 word items; 4 pitch items; 0 empty items; 17 passage items
+## Passages
+p0011: twice?   the file has words tesseract does not read: “expedition embarkation flying fish neptune ceremonies bahia rio …” (13 words)
+p0011: twice?   the file has words tesseract does not read: “hospitality maté custom dos posos the …” (6 words)
+p0011: twice?   the file has words tesseract does not read: “house no trail fossil shells ostriches …” (6 words)
+p0011: twice?   the file has words tesseract does not read: “eggs long leagues port visser snow one …” (7 words)
+p0011: twice?   the file has words tesseract does not read: “bed camp work some fossils the martineta pyrotherium …” (10 words)
+p0011: twice?   the file has words tesseract does not read: “armadilloes boer colony david venter’s indian grave snow …” (8 words)
+p0011: twice?   the file has words tesseract does not read: “business sarmiento trail boliche hospitality cross country …” (7 words)
+p0011: twice?   the file has words tesseract does not read: “frau romberg’s piano no water mazaredo fossil shells …” (9 words)
+p0012: twice?   the file has words tesseract does not read: “colonists sheep shearing sheep prospecting camp …” (6 words)
+p0012: twice?   the file has words tesseract does not read: “sea divide party tom hall rio deseado ducks …” (8 words)
+p0012: twice?   the file has words tesseract does not read: “pampa lake colhue huapi bogged visit …” (6 words)
+p0012: twice?   the file has words tesseract does not read: “bones no provisions lake musters persistent …” (6 words)
+p0013: lost?    tesseract reads words the file lacks: “revadavia osyaeiay stoic oe ce pea ciate ole …” (9 words)
+p0014: twice?   the file has words tesseract does not read: “diagram to show the rise and fall of …” (9 words)
+p0042: lost?    tesseract reads words the file lacks: “elie cae my miles course of expedition ride …” (12 words)
+p0108: twice?   the file has words tesseract does not read: “long legged long billed heron like …” (6 words)
+p0178: lost?    tesseract reads words the file lacks: “sea level land level hunting extinct animals …” (7 words)
+## Pages tesseract finds empty
+## Line pitch
+p0011: pitch 31 against the book's 38 (0.82): small type typed as body text?
+p0012: pitch 33 against the book's 38 (0.87): small type typed as body text?
+p0013: pitch 27 against the book's 38 (0.71): small type typed as body text?
+p0014: pitch 29 against the book's 38 (0.76): small type typed as body text?
+## Words
+p0011: print?   file “Chapter”, tesseract “CuapTerR”
+p0011: print?   file “Chapter”, tesseract “CuapTerR”
+p0011: print?   file “Comodoro”, tesseract “Comoporo”
+p0012: print?   file “Chapter”, tesseract “CHaprer”
+p0013: print?   file “Indian”, tesseract “InpiAN”
+p0013: print?   file “Professor”, tesseract “ProrEssor”
+p0013: print?   file “Fossil”, tesseract “Fossit”
+p0013: print?   file “Load”, tesseract “Loap”
+p0013: print?   file “Comodoro”, tesseract “Comoporo”
+p0013: print?   file “Wool”, tesseract “Woot”
+p0013: print?   file “Comodoro”, tesseract “Comoporo”
+p0014: print?   file “Typical”, tesseract “Typica”
+p0014: print?   file “Wool”, tesseract “Woot”
+p0014: print?   file “Comodoro”, tesseract “Comoporo”
+p0014: print?   file “Rivadavia”, tesseract “Rivapavia.”
+p0017: print?   file “the”, tesseract “ithe”
+p0017: print?   file “already”, tesseract “calready”
+p0025: print?   file “mediæval”, tesseract “medizval”
+p0057: print?   file “laguna”, tesseract “Jaguna”
+p0093: print?   file “Fossil”, tesseract “Fossit”
+p0118: print?   file “vertebræ”, tesseract “vertebrz,”
+p0128: print?   file “Comodoro”, tesseract “Comoporo”
+p0128: print?   file “Comodoro”, tesseract “Comoporo”
+p0137: print?   file “Señor”, tesseract “Sefior”
+p0138: print?   file “Señor”, tesseract “Sefior”
+p0138: print?   file “Señora”, tesseract “Sefiora”
+p0138: print?   file “Señora”, tesseract “Sefiora”
+p0184: print?   file “vertebræ”, tesseract “vertebre”
