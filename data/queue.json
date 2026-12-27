@@ -6645,6 +6645,53 @@
    "checked": "2026-12-26",
    "eligibility": "JATSI 21. Vetted 2026-12-26 (Sonnet subagent). Lower priority: rule 3 NOT met (facsimiles: Scholarly Press; Greenwood 1969). Rule 1 met as far as checked: National Library of Naples copy, both volumes, Google scan in colour. Rule 2: pg_catalog.csv, The Online Books Page, Wikisource, web searches: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Very long: two volumes (bub_gb_qd6X58r273EC, bub_gb_LQ5DumYLr5wC), about 1,100 pages: plan several sessions. Folding maps not opened in this scan (look at capitaloftycoonn0000ruth and others). Do not use JATSI’s UC scans (later reissue, plates missing). Errata lists in both volumes. Full scan check still to do."
+  },
+  {
+   "order": 443,
+   "from": "jatsi",
+   "jatsi": 67,
+   "ia": "roundworld00carn",
+   "slug": "round-the-world-carnegie",
+   "title": "Round the World",
+   "author": "Andrew Carnegie",
+   "year": 1884,
+   "place": "New York",
+   "publisher": "Charles Scribner’s Sons",
+   "images": 384,
+   "status": "queued",
+   "checked": "2026-12-27",
+   "eligibility": "JATSI 67. Vetted 2026-12-27 (Sonnet subagent). Lower priority: rule 2 NOT met (Project Gutenberg ebook 6411). Rule 1 met as far as checked: University of North Carolina scan, 400 ppi, jp2, 384 images; page-number file runs 3 to 359 at a constant offset. Rule 3 met as far as checked (Open Library and one web search: print on demand only since 1933). Rule 4 met: a dated journal of a journey round the world, 1878–79. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Trade edition, enlarged from a private printing of 1879; about 97,000 words; no plates seen; Japan about pp. 40–70. Other scans: cu31924023252574 (the one JATSI links), roundworld00carngoog. Full scan check still to do."
+  },
+  {
+   "order": 444,
+   "ia": "journalofvoyaget00bran",
+   "slug": "journal-of-a-voyage-to-peru-brand",
+   "title": "Journal of a Voyage to Peru: A Passage across the Cordillera of the Andes, in the Winter of 1827, Performed on Foot in the Snow; and a Journey across the Pampas",
+   "author": "Lieut. Charles Brand, R.N.",
+   "year": 1828,
+   "place": "London",
+   "publisher": "Henry Colburn",
+   "images": 388,
+   "status": "queued",
+   "checked": "2026-12-27",
+   "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: page images only. Rule 3: only 1828 and print on demand. Rule 4: first-hand, a dated journal of 1827–28. Not confirmed: Wikisource (rate-limited). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Brown University scan, 500 ppi; xvii, 346 pages, about 65,000 words; four plates, erratum slip, appendix of tables. Other scans: journalofvoyage00bran, journalofvoyaget00branrich. Full scan check still to do."
+  },
+  {
+   "order": 445,
+   "ia": "namotuorreefrovi00perkrich",
+   "slug": "na-motu-perkins",
+   "title": "Na Motu; or, Reef-Rovings in the South Seas: A Narrative of Adventures at the Hawaiian, Georgian and Society Islands",
+   "author": "Edward T. Perkins",
+   "year": 1854,
+   "place": "New York",
+   "publisher": "Pudney & Russell",
+   "images": 502,
+   "status": "queued",
+   "checked": "2026-12-27",
+   "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web search: no reading text. Rule 3: only print on demand (the 1970 item is a microfiche). Rule 4: first-hand, 1848–53; Part I, on a whaling voyage, is comic and partly combined incidents. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi; about 456 pages, 180,000 words (long: a book to itself); engraved title, eleven tinted views, two maps; appendices with tables; Hawaiian and Tahitian words with accents. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -8276,6 +8323,30 @@
   {
    "title": "Charles Edward Anthon, A Pilgrimage to Treves (1845), pilgrimagetotrev00anth",
    "why": "in the part read, mostly local history taken from other books (readability); 2026-12-26"
+  },
+  {
+   "title": "Ralph P. Cobbold, Innermost Asia (1900), innermostasiatra00cobbiala",
+   "why": "reprinted by John Culler & Sons, 1994 (rule 3); 2026-12-27"
+  },
+  {
+   "title": "Oscar Eckenstein, The Karakorams and Kashmir (1896), karakoranskashmi00eckerich",
+   "why": "reprinted by Shubhi Publications, 1998 (rule 3); 2026-12-27"
+  },
+  {
+   "title": "Edward Sullivan, The Bungalow and the Tent (1854), bungalowtentorvi00sullrich",
+   "why": "facsimile of 1999, ISBN 9788120613683 (rule 3); 2026-12-27"
+  },
+  {
+   "title": "Alan Walters, Palms and Pearls (1892), palmspearlsorsce00waltrich",
+   "why": "the middle is a natural-history survey, not travel (rule 4); 2026-12-27"
+  },
+  {
+   "title": "M. A. Lower, Wayside Notes in Scandinavia (1874), waysidenotesinsc00lowe",
+   "why": "in the part read, pedigrees and guidebook matter (readability); 2026-12-27"
+  },
+  {
+   "title": "B. Francis, Isles of the Pacific (1882), islesofpacificor00fran",
+   "why": "in the part read, general description and retold mission stories (rule 4); 2026-12-27"
   }
  ]
 }
