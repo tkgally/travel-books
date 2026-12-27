@@ -1,0 +1,269 @@
+{
+ "id": "arabs-in-tripoli-ostler",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "The Arabs in Tripoli",
+ "short_title": "The Arabs in Tripoli",
+ "authors": [
+  {
+   "name": "Alan Ostler",
+   "sort": "Ostler, Alan"
+  }
+ ],
+ "place": "London",
+ "publisher": "John Murray",
+ "year": 1912,
+ "edition_statement": "First edition",
+ "regions": [
+  "Libya",
+  "Tunisia"
+ ],
+ "period": "1911–12",
+ "summary": [
+  "Alan Ostler, a newspaper correspondent, entered Tripoli from Tunisia in November 1911, during the war that followed Italy’s invasion, and spent some months with the Turkish and Arab forces. He describes the camel journey to the Turkish camp at Ain Zara, camp life and Italian shelling, the retreat of December 1911, Azizia, the mountain town of Gharien, a fight at Gargaresh, a German Red Cross mission, famine among civilians, and his own illness with typhoid. He writes from the Turkish and Arab side and against the Italian campaign. The book has a frontispiece and seven plates by H. Seppings Wright."
+ ],
+ "source": {
+  "ia_identifier": "arabsintripoli00ostlrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   353,
+   354,
+   355,
+   356,
+   357
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "title": "Half-title"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0019",
+   "n": 2,
+   "kind": "chapter",
+   "toc_title": "I. The frontier of Tripoli and Tunis"
+  },
+  {
+   "at": "p0028",
+   "kind": "chapter",
+   "toc_title": "II. No man’s land—Desert diplomacy"
+  },
+  {
+   "at": "p0035",
+   "kind": "chapter",
+   "toc_title": "III. Camels in mud—Arabs and their animals"
+  },
+  {
+   "at": "p0043",
+   "kind": "chapter",
+   "toc_title": "IV. Reception at Rigdalin—A Greek doctor"
+  },
+  {
+   "at": "p0049",
+   "kind": "chapter",
+   "toc_title": "V. Interview with the Bimbashi"
+  },
+  {
+   "at": "p0054",
+   "kind": "chapter",
+   "toc_title": "VI. My sorry steed—Palm groves"
+  },
+  {
+   "at": "p0060",
+   "kind": "chapter",
+   "toc_title": "VII. My Turkish companions—Turkish outposts"
+  },
+  {
+   "at": "p0066",
+   "kind": "chapter",
+   "toc_title": "VIII. The camp of Ain Zara—A hospitable welcome"
+  },
+  {
+   "at": "p0072",
+   "kind": "chapter",
+   "toc_title": "IX. Turkish fare—“We do not eat rats”"
+  },
+  {
+   "at": "p0086",
+   "kind": "chapter",
+   "toc_title": "X. Inactivity of Italians—The shelling of the hospital"
+  },
+  {
+   "at": "p0091",
+   "kind": "chapter",
+   "toc_title": "XI. The sortie of December 4th—Battle at dawn"
+  },
+  {
+   "at": "p0105",
+   "kind": "chapter",
+   "toc_title": "XII. A solitary hill—Soldiers’ graves"
+  },
+  {
+   "at": "p0126",
+   "kind": "chapter",
+   "toc_title": "XIII. A sandstorm—Night in the desert"
+  },
+  {
+   "at": "p0135",
+   "kind": "chapter",
+   "toc_title": "XIV. In search of a horse—I purchase Bimbashi"
+  },
+  {
+   "at": "p0142",
+   "kind": "chapter",
+   "toc_title": "XV. A war party under Tahar Bey—Strange weapons"
+  },
+  {
+   "at": "p0153",
+   "kind": "chapter",
+   "toc_title": "XVI. Talaat Bey enlists as a trooper—Underground houses"
+  },
+  {
+   "at": "p0166",
+   "kind": "chapter",
+   "toc_title": "XVII. The Berber problems—Who are the Berbers?"
+  },
+  {
+   "at": "p0185",
+   "kind": "chapter",
+   "toc_title": "XVIII. A mediæval Arab castle—Courtyard and battlements"
+  },
+  {
+   "at": "p0198",
+   "kind": "chapter",
+   "toc_title": "XIX. Life in Gharien—Interesting excursions"
+  },
+  {
+   "at": "p0207",
+   "kind": "chapter",
+   "toc_title": "XX. Sheikh Abdullah—An invitation"
+  },
+  {
+   "at": "p0214",
+   "kind": "chapter",
+   "toc_title": "XXI. Emin, the Syrian Arab—His reckless bravery"
+  },
+  {
+   "at": "p0223",
+   "kind": "chapter",
+   "toc_title": "XXII. Emin Bey’s night enterprise—Riding to battle"
+  },
+  {
+   "at": "p0235",
+   "kind": "chapter",
+   "toc_title": "XXIII. A Fezzani camp—The heroine"
+  },
+  {
+   "at": "p0242",
+   "kind": "chapter",
+   "toc_title": "XXIV. Collecting the spoil—Quarrelsome companies"
+  },
+  {
+   "at": "p0251",
+   "kind": "chapter",
+   "toc_title": "XXV. A council—Sheikh Barouni"
+  },
+  {
+   "at": "p0258",
+   "kind": "chapter",
+   "toc_title": "XXVI. The arrival of the deputies—Mehari riders"
+  },
+  {
+   "at": "p0272",
+   "kind": "chapter",
+   "toc_title": "XXVII. The German medical mission—Great equipment"
+  },
+  {
+   "at": "p0293",
+   "kind": "chapter",
+   "toc_title": "XXVIII. Back in Azizia—A wretched Arab woman"
+  },
+  {
+   "at": "p0306",
+   "kind": "chapter",
+   "toc_title": "XXIX. In camp at ’Bu Geshir—“Sons of the Sword”"
+  },
+  {
+   "at": "p0313",
+   "kind": "chapter",
+   "toc_title": "XXX. Memories of Ferhat Bey—Ferhat’s religion"
+  },
+  {
+   "at": "p0318",
+   "kind": "chapter",
+   "toc_title": "XXXI. Islam’s recruiting ground—The Afghan knife"
+  },
+  {
+   "at": "p0325",
+   "kind": "chapter",
+   "toc_title": "XXXII. “Migraine”—Rifaat Bey ill"
+  },
+  {
+   "at": "p0342",
+   "kind": "chapter",
+   "toc_title": "XXXIII. At Ajellak—Italians bombard Zuara"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "keep_hyphens": [
+  "p0113",
+  "p0345",
+  "p0276"
+ ],
+ "omitted_from_reading": "The half-title, the list of illustrations, the printed contents, and the book’s title printed above the first chapter are in the JSON only.",
+ "notes_on_text": [
+  "The frontispiece is shown after the title page. The chapters are headed only by numbers in the book; their titles in the contents list here are taken from the printed contents’ summaries.",
+  "The last chapter is headed XXXII in print, a mistake for XXXIII. Pencil marks and library stamps in the copy scanned are not part of the text.",
+  "The plates printed sideways are turned upright."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 21,
+  "words": 4798,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "arabs-in-tripoli-ostler v1"
+ }
+}
