@@ -6676,11 +6676,13 @@
    "place": "London",
    "publisher": "Henry Colburn",
    "images": 388,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: page images only. Rule 3: only 1828 and print on demand. Rule 4: first-hand, a dated journal of 1827–28. Not confirmed: Wikisource (rate-limited). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Brown University scan, 500 ppi; xvii, 346 pages, about 65,000 words; four plates, erratum slip, appendix of tables. Other scans: journalofvoyage00bran, journalofvoyaget00branrich. Full scan check still to do."
+   "note": "Brown University scan, 500 ppi; xvii, 346 pages, about 65,000 words; four plates, erratum slip, appendix of tables. Other scans: journalofvoyage00bran, journalofvoyaget00branrich. Full scan check still to do.",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 445,

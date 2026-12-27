@@ -1,0 +1,189 @@
+{
+ "id": "journal-of-a-voyage-to-peru-brand",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Journal of a Voyage to Peru",
+ "subtitle": "A Passage across the Cordillera of the Andes, in the Winter of 1827, Performed on Foot in the Snow; and a Journey across the Pampas",
+ "short_title": "Journal of a Voyage to Peru",
+ "authors": [
+  {
+   "name": "Charles Brand",
+   "sort": "Brand, Charles"
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry Colburn",
+ "year": 1828,
+ "edition_statement": "First edition",
+ "regions": [
+  "Peru",
+  "Chile",
+  "Argentina",
+  "Brazil"
+ ],
+ "period": "1827–28",
+ "summary": "Charles Brand, a lieutenant in the Royal Navy, left Falmouth in April 1827 and sailed by Rio de Janeiro to Montevideo. He rode through the Banda Oriental and crossed the Pampas from Buenos Aires to Mendoza by carriage and on horseback. In August he crossed the Andes to Chile, going on foot through the snow after the mules were left behind, and went on by sea to Lima, where he stayed from September to November. He returned by Valparaiso, the Andes, and the Pampas, and reached Falmouth in April 1828. The book describes post-houses, gauchos, Lima, and the mountain huts, and gives advice to travellers. An appendix has tables of the voyages, post-houses, and distances, and two letters from M. Faraday analysing spring water.",
+ "source": {
+  "ia_identifier": "journalofvoyaget00bran",
+  "contributor": "Brown University Library",
+  "hidden_leaves": [
+   0,
+   26,
+   27,
+   124,
+   125,
+   200,
+   201,
+   208,
+   209,
+   294,
+   295,
+   312,
+   313,
+   396,
+   397,
+   399,
+   400,
+   401,
+   402,
+   403
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0025",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0028",
+   "kind": "errata"
+  },
+  {
+   "at": "p0029",
+   "kind": "chapter",
+   "toc_title": "Chapter I. Voyage to Rio de Janeiro"
+  },
+  {
+   "at": "p0049",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Montevideo and the Banda Oriental"
+  },
+  {
+   "at": "p0064",
+   "kind": "chapter",
+   "toc_title": "Chapter III. Buenos Aires and the Pampas"
+  },
+  {
+   "at": "p0082",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Across the Pampas to Mendoza"
+  },
+  {
+   "at": "p0114",
+   "kind": "chapter",
+   "toc_title": "Chapter V. Into the Andes"
+  },
+  {
+   "at": "p0148",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. On Foot through the Snow"
+  },
+  {
+   "at": "p0175",
+   "kind": "chapter",
+   "toc_title": "Chapter VI (continued). Over the Cordillera"
+  },
+  {
+   "at": "p0210",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Valparaiso and Callao"
+  },
+  {
+   "at": "p0234",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. Valparaiso and Santiago"
+  },
+  {
+   "at": "p0254",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Back over the Andes"
+  },
+  {
+   "at": "p0285",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Cordillera and Buenos Aires"
+  },
+  {
+   "at": "p0318",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Hints to Travellers"
+  },
+  {
+   "at": "p0341",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Homeward by Sea"
+  },
+  {
+   "at": "p0371",
+   "kind": "front",
+   "title": "Appendix half-title"
+  },
+  {
+   "at": "p0373",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0380",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0391",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "omitted_from_reading": "The printed contents, the list of illustrations, the erratum slip, the book’s title above the first chapter, the appendix half-title, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The erratum printed in the book (p. 272) is applied and marked as a correction.",
+  "The dates in the chapter summaries and elsewhere differ in a few places from one another; they are given as printed. So are the differences between the chapter summaries and the printed contents.",
+  "The plates are shown after the paragraphs they interrupt. The plate of travelling on the Pampas shows no title in the scan; its caption is taken from the list of illustrations.",
+  "Some figures in the appendix tables cannot be right; they are given as printed.",
+  "The printed contents gives a long summary for each chapter; the short titles in the contents here are the editor’s, and each summary stands at the head of its chapter.",
+  "In the two tables of post-houses in the appendix, a printed bracket joins eight casuchas to the one remark “All dreary regions, no inhabitants”; the bracket is left out here.",
+  "“Chapter VI” is printed twice; the contents marks the second one “continued”.",
+  "In the table of the homeward voyage, the words for the last day, which run across the printed table, are given in the remarks column."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-27",
+  "pages": 21,
+  "words": 3829,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "journal-of-a-voyage-to-peru-brand v1"
+ }
+}

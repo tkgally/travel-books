@@ -1,0 +1,207 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (48)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0008-1 (a tent and a covered wagon on a wide scrub-covered plain, with low hills on the horizon)
+            - missing image file for p0009-1 (Oval seal of Amherst College, with a radiant sun above an open book between two sprigs of leaves)
+            - missing image file for p0022-1 (costumed figures and sailors on a ship's deck, two seated in chairs draped with British and American flags)
+            - missing image file for p0030-1 (a wide tree-lined avenue with tall buildings, carriages and motor-cars)
+            - missing image file for p0030-2 (docks with rows of cranes, ships' masts, a railway wagon and stacked timber)
+            - missing image file for p0035-1 (Photograph of the front of a museum building with a columned portico, broad steps, and bare trees on the lawn)
+            - missing image file for p0042-1 (Map of Patagonia and Tierra del Fuego, showing the course of the expedition, Billy's ride and the state boundaries)
+            - missing image file for p0043-1 (drawing of a four-cornered stone with a pitted face, an Indian anvil)
+            - missing image file for p0043-2 (drawing of a round stone ball with a groove around its middle)
+            - missing image file for p0044-1 (drawing of a rounded stone hand hammer with pitted centre and chipped edge)
+            - missing image file for p0046-1 (Photograph of a long line of bluffs beyond a sandy plain covered with low bushes)
+            - missing image file for p0046-2 (Photograph of a row of low buildings along a shore, seen from the water, with a small boat near the beach)
+            - missing image file for p0046-3 (Photograph of a dirt trail winding uphill through low scrub, with a dead horse beside it and a horse-drawn wagon in the distance)
+            - missing image file for p0055-1 (a man in a broad-brimmed hat standing beside a large thorny bush on an open plain, holding a cut branch)
+            - missing image file for p0055-2 (a low, spiny bush with a hillside behind it)
+            - missing image file for p0055-3 (a man in a hat and jacket standing beside a wide, many-stemmed bush)
+            - missing image file for p0063-1 (small government building and a tent on a scrubby plain, with low hills behind)
+            - missing image file for p0063-2 (long, low abandoned hotel building at the foot of a rocky canyon slope)
+            - missing image file for p0078-1 (a long, low flat-roofed house on the pampa with men standing before it, a large-wheeled cart and a brush shelter to the right, and a well in the foreground)
+            - missing image file for p0081-1 (drawing of a young rhea standing on a low mound with tufts of grass)
+            - missing image file for p0085-1 (photograph of eroded bluffs and rounded ridges crossed by animal trails)
+            - missing image file for p0085-2 (photograph of a scrubby pampa slope with guanacos on the skyline)
+            - missing image file for p0092-1 (eroded badland slopes and ravine below a scrub-covered hill)
+            - missing image file for p0092-2 (two men beside a long petrified tree trunk lying broken in sections on a stony slope)
+            - missing image file for p0096-1 (Camp with tents, a wagon, men and grazing horses on a scrubby plain, with low hills behind)
+            - missing image file for p0101-1 (a man, a woman and three children standing outside the doorway of a brick house)
+            - missing image file for p0101-2 (a bare hill with a rocky crest rising above a plain dotted with low bushes)
+            - missing image file for p0105-1 (Photograph of a man sitting up in a canvas bedroll on the ground beside a tent, shading his eyes, with bushes behind)
+            - missing image file for p0111-1 (a man in a cap working with a tool on a fossil skull in a steep hillside, with badlands beyond)
+            - missing image file for p0111-2 (three men on hands and knees searching a stony, shell-strewn slope)
+            - missing image file for p0119-1 (Human bones lying among broken rocks on a stony hillside)
+            - missing image file for p0119-2 (Two riders on horseback leading a covered wagon drawn by horses along a track below a scrubby hill)
+            - missing image file for p0124-1 (a man in a cap standing among four mules and a horse on open scrubland)
+            - missing image file for p0124-2 (a covered wagon drawn by a team of horses along a beach at the water's edge, with two riders ahead)
+            - missing image file for p0129-1 (view from above of a small coastal town of low buildings, with the sea beyond)
+            - missing image file for p0129-2 (ox-drawn wagon with a man standing on it, beside piles of wool sacks on a beach)
+            - missing image file for p0135-1 (Oxen drawing a two-wheeled cart across a scrub-covered hillside)
+            - missing image file for p0135-2 (A driver on a loaded wagon drawn by a team of horses on a bare plain, with a covered wagon at the right)
+            - missing image file for p0140-1 (Five horses and two men standing at the edge of a pool of water on an open plain)
+            - missing image file for p0140-2 (A man in a broad-brimmed hat standing with two harnessed horses in front of a hooped wagon)
+            - missing image file for p0143-1 (a woman feeding a young guanaco from a bottle, with a lamb beside her, in front of a corrugated-iron house)
+            - missing image file for p0147-1 (photograph of a few low buildings on a bare, gravelly shore, with wheel tracks leading towards them, low cliffs behind and the sea at the right)
+            - missing image file for p0159-1 (Photograph of low sheet-iron ranch buildings on a grassy, scrub-covered plain with a low ridge behind)
+            - missing image file for p0159-2 (Photograph of a woman with a small child and five men, two standing and three seated on a bench, in front of a corrugated-iron building)
+            - missing image file for p0166-1 (Men loading large sacks of wool into a lighter on a shingle beach, with cliffs and sea beyond)
+            - missing image file for p0178-1 (diagram of the land level of Patagonia relative to sea level from the Cretaceous to Recent times)
+            - missing image file for p0184-1 (drawing of the skull and lower jaw of Pyrotherium, side view)
+            - missing image file for p0185-1 (drawing of a fossil skull of Pachyruckos, side view with jaws and teeth)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 113: …mparativeAnatomyAmherstCollegeEIGHTHAMHERSTEXPEDITION1911NEW… / …mparativeAnatomyAmherstCollege[Illustration:OvalsealofAmhers…
+[ FAIL (2)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'n, so called from their brand [[image: cattle brand representi'…
+            - text: …'rand representing a rising sun]]). The distance was only six l'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (48)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0178-1.jpg'
+            - web 12.html: missing image 'images/p0184-1.jpg'
+            - web 12.html: missing image 'images/p0185-1.jpg'
+            - web 01.html: missing image 'images/p0009-1.jpg'
+            - web 01.html: missing image 'images/p0008-1.jpg'
+            - web 05.html: missing image 'images/p0063-1.jpg'
+            - web 05.html: missing image 'images/p0063-2.jpg'
+            - web 03.html: missing image 'images/p0022-1.jpg'
+            - web 03.html: missing image 'images/p0030-1.jpg'
+            - web 03.html: missing image 'images/p0030-2.jpg'
+            - web 03.html: missing image 'images/p0035-1.jpg'
+            - web 08.html: missing image 'images/p0105-1.jpg'
+            - web 08.html: missing image 'images/p0111-1.jpg'
+            - web 08.html: missing image 'images/p0111-2.jpg'
+            - web 08.html: missing image 'images/p0119-1.jpg'
+            - web 08.html: missing image 'images/p0119-2.jpg'
+            - web 08.html: missing image 'images/p0124-1.jpg'
+            - web 08.html: missing image 'images/p0124-2.jpg'
+            - web 09.html: missing image 'images/p0129-1.jpg'
+            - web 09.html: missing image 'images/p0129-2.jpg'
+            - web 09.html: missing image 'images/p0135-1.jpg'
+            - web 09.html: missing image 'images/p0135-2.jpg'
+            - web 09.html: missing image 'images/p0140-1.jpg'
+            - web 09.html: missing image 'images/p0140-2.jpg'
+            - web 09.html: missing image 'images/p0143-1.jpg'
+            - web 09.html: missing image 'images/p0147-1.jpg'
+            - web 04.html: missing image 'images/p0042-1.jpg'
+            - web 04.html: missing image 'images/p0043-1.jpg'
+            - web 04.html: missing image 'images/p0043-2.jpg'
+            - web 04.html: missing image 'images/p0044-1.jpg'
+            - web 04.html: missing image 'images/p0046-1.jpg'
+            - web 04.html: missing image 'images/p0046-2.jpg'
+            - web 04.html: missing image 'images/p0046-3.jpg'
+            - web 04.html: missing image 'images/p0055-1.jpg'
+            - web 04.html: missing image 'images/p0055-2.jpg'
+            - web 04.html: missing image 'images/p0055-3.jpg'
+            - web 07.html: missing image 'images/p0096-1.jpg'
+            - web 07.html: missing image 'images/p0101-1.jpg'
+            - web 07.html: missing image 'images/p0101-2.jpg'
+            - web 10.html: missing image 'images/p0159-1.jpg'
+            - web 10.html: missing image 'images/p0159-2.jpg'
+            - web 10.html: missing image 'images/p0166-1.jpg'
+            - web 06.html: missing image 'images/p0078-1.jpg'
+            - web 06.html: missing image 'images/p0081-1.jpg'
+            - web 06.html: missing image 'images/p0085-1.jpg'
+            - web 06.html: missing image 'images/p0085-2.jpg'
+            - web 06.html: missing image 'images/p0092-1.jpg'
+            - web 06.html: missing image 'images/p0092-2.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/01.xhtml(12,146): Referenced resource "OEBPS/images/p0009-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/01.xhtml(18,137): Referenced resource "OEBPS/images/p0008-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/03.xhtml(16,156): Referenced resource "OEBPS/images/p0022-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/03.xhtml(34,120): Referenced resource "OEBPS/images/p0030-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/03.xhtml(35,125): Referenced resource "OEBPS/images/p0030-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/03.xhtml(45,159): Referenced resource "OEBPS/images/p0035-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(11,164): Referenced resource "OEBPS/images/p0042-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(13,118): Referenced resource "OEBPS/images/p0043-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(14,111): Referenced resource "OEBPS/images/p0043-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(16,124): Referenced resource "OEBPS/images/p0044-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(17,130): Referenced resource "OEBPS/images/p0046-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(18,155): Referenced resource "OEBPS/images/p0046-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(19,178): Referenced resource "OEBPS/images/p0046-3.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(38,153): Referenced resource "OEBPS/images/p0055-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(39,93): Referenced resource "OEBPS/images/p0055-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/04.xhtml(40,117): Referenced resource "OEBPS/images/p0055-3.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/05.xhtml(16,128): Referenced resource "OEBPS/images/p0063-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/05.xhtml(17,120): Referenced resource "OEBPS/images/p0063-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/06.xhtml(11,205): Referenced resource "OEBPS/images/p0078-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/06.xhtml(16,117): Referenced resource "OEBPS/images/p0081-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/06.xhtml(24,121): Referenced resource "OEBPS/images/p0085-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/06.xhtml(25,114): Referenced resource "OEBPS/images/p0085-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/06.xhtml(32,109): Referenced resource "OEBPS/images/p0092-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/06.xhtml(33,134): Referenced resource "OEBPS/images/p0092-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/07.xhtml(16,140): Referenced resource "OEBPS/images/p0096-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/07.xhtml(27,129): Referenced resource "OEBPS/images/p0101-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/07.xhtml(28,124): Referenced resource "OEBPS/images/p0101-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/08.xhtml(11,166): Referenced resource "OEBPS/images/p0105-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/08.xhtml(20,144): Referenced resource "OEBPS/images/p0111-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-aqw5amwn/books/hunting-extinct-animals-patagonia-loomis/hunting-extinct-animals-patagonia-loomis.epub/OEBPS/text/08.xhtml(21,116): Referenced resource "OEBPS/images/p0111-2.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0122: …r any construc-|tion work. In p… (hyphen removed; check)
+            - (and 10 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (2)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0006: no page file
+            - p0007: no page file
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (11)] contents: entries of the printed contents with no matching heading
+            - p0011: 'Brazil and Argentine Republic 13'
+            - p0011: 'Reasons for the expedition—embarkation—flying fish—Neptune ceremonies—'
+            - p0011: 'Puerto Madryn—finding an Indian camp site—marine fossils—Trelew and th'
+            - p0011: 'Patagonian hospitality—maté custom—Dos Posos—the great rain—a German e'
+            - p0011: 'Lost road—at the mud house—no trail—fossil shells—ostriches and eggs—l'
+            - p0011: 'Boys find petrified trees—their appearance—collecting—packing and ship'
+            - p0011: 'A typical day’s hunt—a find—preparing the specimen—collecting it—getti'
+            - p0011: 'Water supplies—discovery of oil—distilled water—wool—freighters—sheep '
+            - p0012: 'Scotch colonists—sheep shearing—sheep—prospecting—camp by the sea—divi'
+            - p0012: 'Holidays on the pampa—Lake Colhue-Huapi—bogged—visit school—reptile bo'
+            - p0012: 'Age of the rocks—rise and fall of Patagonia—deposition of bone beds—or'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - fayum: fayum (p0110); fâyum (p0182)
+            - piece: piece (p0066, p0068, p0094, p0174); pièce (p0062)
+            - resistance: resistance (p0074); résistance (p0062)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0050: “timer” — “timber” is common (1266; a letter dropped or transposed?)
+            - p0051: “posses” — “possess” is common (1169; a letter dropped or transposed?)
+            - p0061: “everwhere” — “everywhere” is common (2497; a letter dropped or transposed?)
+            - p0146: “telgraph” — “telegraph” is common (789; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[       ok] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: hunting-extinct-animals-patagonia-loomis v1 — 134 to fix, 0 waived; to look at: hyphen-joins 2, contents 11, accents 3, rare-forms 4 — tools@fa21a9c35 2026-12-27
