@@ -1,0 +1,102 @@
+{
+ "id": "water-lily-on-the-danube-mansfield",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "The Water Lily on the Danube",
+ "subtitle": "Being a Brief Account of the Perils of a Pair-Oar during a Voyage from Lambeth to Pesth",
+ "short_title": "The Water Lily on the Danube",
+ "authors": [
+  {
+   "name": "[Robert Blachford Mansfield]",
+   "sort": "Mansfield, Robert Blachford"
+  }
+ ],
+ "place": "London",
+ "publisher": "John W. Parker and Son",
+ "year": 1853,
+ "edition_statement": "First edition",
+ "regions": [
+  "Germany",
+  "Austria",
+  "Slovakia",
+  "Hungary"
+ ],
+ "period": "1852",
+ "summary": "Robert Blachford Mansfield, who signs himself only as the author of an earlier log of the Water Lily, tells of a voyage by pair-oared boat from the River Main to Pesth in the summer of 1852 (the year is not printed). He and two companions went by steamer from Frankfurt up the Main, launched the boat below Kitzingen, and rowed by Bamberg, the Ludwig’s Canal, and the Danube, about seven hundred miles to Pesth, with side journeys into the Franconian Switzerland and the Salzkammergut and a stay in Vienna. The book describes locks, rapids, inns, and encounters on the way, and is illustrated with drawings by one of the crew.",
+ "source": {
+  "ia_identifier": "waterlilyondanub00mansiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   259,
+   260,
+   261,
+   262,
+   263
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0021",
+   "kind": "front",
+   "title": "The book’s title above Chapter I"
+  },
+  {
+   "at": "p0021",
+   "n": 2,
+   "kind": "chapter"
+  },
+  {
+   "at": "p0251",
+   "kind": "advertisements",
+   "title": "Advertisements"
+  }
+ ],
+ "frontispiece": [
+  "p0005-1",
+  "p0020-1"
+ ],
+ "omitted_from_reading": "The book’s title printed above the first chapter, the printed contents, the list of illustrations, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The pictorial title page, printed before the title page, is shown as a picture after it; the map, bound before the first page, stands at the start of Chapter I. The plates are bound in the middle of sentences and are shown after the paragraphs they interrupt.",
+  "The names written in pencil on the title page and other handwriting are not part of the text. The book does not print the year of the voyage; 1852 is worked out from a mention of the Great Exhibition as “last year” and from the days of the week.",
+  "The Latin and English dialogue printed in two columns in a footnote is given exchange by exchange, the Latin first and the English after a slash.",
+  "In the scan the first letter of “Frankfort” at the top left corner of the map is cut off by the edge of the leaf."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-26",
+  "pages": 21,
+  "words": 4147,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "water-lily-on-the-danube-mansfield v1"
+ }
+}
