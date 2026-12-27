@@ -1,0 +1,49 @@
+{
+ "id": "journal-of-voyages-to-marguaritta-adam",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Journal of Voyages to Marguaritta, Trinidad, & Maturin",
+ "subtitle": "With the Author’s Travels across the Plains of the Llaneros, to Angustura, and Subsequent Descent of the Orinoco, in the Years 1819 & 1820",
+ "short_title": "Voyages to Marguaritta",
+ "authors": [
+  {
+   "name": "William Jackson Adam",
+   "sort": "Adam, William Jackson"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "R. M. Tims",
+ "year": 1824,
+ "edition_statement": "First edition",
+ "regions": [
+  "Venezuela",
+  "Trinidad and Tobago"
+ ],
+ "period": "1819–20",
+ "source": {
+  "ia_identifier": "journalvoyagest00adamgoog",
+  "contributor": "Harvard University"
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ]
+}
