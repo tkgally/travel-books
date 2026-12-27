@@ -133,7 +133,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A chapter that prints an epigraph verse between its heading and its summary (*Excursions in Albania* ch. VIII, 2026-12-22): the summary drops out of the contents entry; give the division a `toc_title` (caught by the rendered look).
 - Preflight `missing-stop` also lists stops already marked `[[supplied .]]`: check the page file before the scan (*From Egypt to Japan*, 2026-12-22).
 
-- A head-title for the whole narrative above “Chapter I” (*Sea Nile*, “Travels.”): a `front` division of its own at that page (`"n": 2` on the chapter), not a centred line after the subtitle (caught by the rendered look).
+- A head-title for the whole narrative above “Chapter I” (*Sea Nile*, “Travels.”): a `front` division of its own at that page (`"n": 2` on the chapter), with the head-title typed as a `#` line (a `[[center]]` line before the only `#` of a page ends the division before), not a centred line after the subtitle (caught by the rendered look; *Hunting Extinct Animals*, 2026-12-27).
 - Characters that the markup cannot hold inline (old picture-forms, *In Togo’s Country* p. 94): “[old form]” in the sentence and a picture of the printed lines after the paragraph.
 
 - A scan can be complete and still unusable: *In Togo's Country*'s University of California copy was overexposed, thin strokes lost (“e” as “c”, commas as periods); the Google scan of the same edition was better. Ask the scan check whether the type is safely readable, and compare another copy if not (2026-12-22).

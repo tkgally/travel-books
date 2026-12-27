@@ -6741,11 +6741,13 @@
    "place": "New York",
    "publisher": "Dodd, Mead and Company",
    "images": 198,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web: no reading text (Gutenberg 74077 is another, technical book). Rule 3: only facsimile reprints (Kessinger, Read Books, Forgotten Books; Read Books taken as print on demand, assumed). Rule 4: first-hand, the Amherst expedition of 1911. Not checked: Faded Page, Distributed Proofreaders, WorldCat.",
-   "note": "Toronto scan, 500 ppi, clean; about 141 pages of text, about 40 photographs on plates, a map, small figures in the text."
+   "note": "Toronto scan, 500 ppi, clean; about 141 pages of text, about 40 photographs on plates, a map, small figures in the text.",
+   "version": 1,
+   "published": "2026-12-27"
   }
  ],
  "rejected": [
