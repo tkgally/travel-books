@@ -1,0 +1,142 @@
+{
+ "id": "journal-of-voyages-to-marguaritta-adam",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Journal of Voyages to Marguaritta, Trinidad, & Maturin",
+ "subtitle": "With the Author’s Travels across the Plains of the Llaneros, to Angustura, and Subsequent Descent of the Orinoco, in the Years 1819 & 1820",
+ "short_title": "Voyages to Marguaritta",
+ "authors": [
+  {
+   "name": "William Jackson Adam",
+   "sort": "Adam, William Jackson"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "R. M. Tims",
+ "year": 1824,
+ "edition_statement": "First edition",
+ "regions": [
+  "Venezuela",
+  "Trinidad and Tobago"
+ ],
+ "period": "1819–20",
+ "source": {
+  "ia_identifier": "journalvoyagest00adamgoog",
+  "contributor": "Harvard University",
+  "hidden_leaves": [
+   0
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0013",
+   "starts": "In the month of July",
+   "title": "July–September 1819: Dublin to Marguaritta"
+  },
+  {
+   "at": "p0024",
+   "starts": "30th. A fruitless",
+   "title": "30 September–1 October 1819: Juan Griego and Norte"
+  },
+  {
+   "at": "p0029",
+   "starts": "“The cruelty and",
+   "title": "1 October 1819: Arismendi and Morillo, as told by Romano"
+  },
+  {
+   "at": "p0039",
+   "starts": "2nd—I awoke",
+   "title": "2–13 October 1819: Leaving Marguaritta; the voyage to Trinidad"
+  },
+  {
+   "at": "p0051",
+   "starts": "14th—Having",
+   "title": "14 October–4 November 1819: Trinidad"
+  },
+  {
+   "at": "p0056",
+   "starts": "November 5th",
+   "title": "5–15 November 1819: By boat to the Maine and up the Arac"
+  },
+  {
+   "at": "p0063",
+   "starts": "16th—Before",
+   "title": "16–17 November 1819: On foot through the forest to Maturin"
+  },
+  {
+   "at": "p0075",
+   "starts": "19th. Before",
+   "title": "19–29 November 1819: Maturin"
+  },
+  {
+   "at": "p0089",
+   "starts": "As we had risen early",
+   "title": "30 November–3 December 1819: From Maturin into the plains; the Llaneros"
+  },
+  {
+   "at": "p0101",
+   "starts": "4th—A new guide",
+   "title": "4–10 December 1819: Across the plains to the Orinoco"
+  },
+  {
+   "at": "p0112",
+   "starts": "11th—Sunrise",
+   "title": "December 1819: Angustura; the death of Captain Jamieson"
+  },
+  {
+   "at": "p0124",
+   "starts": "As I was one morning",
+   "title": "Angustura: The arrival of Bolivar; his appearance and character"
+  },
+  {
+   "at": "p0134",
+   "starts": "The following morning, I breakfasted",
+   "title": "Angustura: Marino, Arismendi, and an interview with Bolivar"
+  },
+  {
+   "at": "p0147",
+   "starts": "The sails of the Schooner",
+   "title": "Down the Orinoco to Trinidad; return to Bristol, May 1820"
+  }
+ ],
+ "summary": "W. J. Adam sailed from Dublin in July 1819 as an officer of the Irish Legion raised by General Devereux to fight for South American independence. This journal describes the island of Marguaritta (Margarita), where he found sickness and want among the troops, and Trinidad, where he and Captain Jamieson agreed to carry dispatches to Bolivar for Colonel Meade. They went by open boat to the mainland, on foot through the forest to Maturin, and on horseback across the plains to Angustura (now Ciudad Bolívar), where Jamieson died. Adam describes his meetings with Bolivar and the generals Marino and Arismendi, his journey down the Orinoco, and his return to Bristol in May 1820. A conclusion defends Devereux against officers who had come home. The book describes killings and mutilation in the war, and calls some of the people met “savages.”",
+ "notes_on_text": [
+  "The journal is printed without chapters. The contents entries with dates and places, and the division of the journal into pages at those entries, are added for this edition.",
+  "On page 159 of the print (leaf 163 of the scan) the first letters of many lines are cut at the inner edge. Two letters lost entirely are supplied from the context.",
+  "The book’s quotation marks follow modern practice: marks repeated at the start of each printed line are left out, and one missing at the start of a paragraph within a long quotation (page 29) is supplied.",
+  "Names of people and places are spelled as printed, for example “Marguaritta” for Margarita, “Angustura” for Angostura, and “Montillo” for Montilla."
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 21,
+  "words": 5434,
+  "differences": 5,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "journal-of-voyages-to-marguaritta-adam v1"
+ }
+}
