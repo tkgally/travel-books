@@ -6658,11 +6658,13 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 384,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "JATSI 67. Vetted 2026-12-27 (Sonnet subagent). Lower priority: rule 2 NOT met (Project Gutenberg ebook 6411). Rule 1 met as far as checked: University of North Carolina scan, 400 ppi, jp2, 384 images; page-number file runs 3 to 359 at a constant offset. Rule 3 met as far as checked (Open Library and one web search: print on demand only since 1933). Rule 4 met: a dated journal of a journey round the world, 1878–79. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Trade edition, enlarged from a private printing of 1879; about 97,000 words; no plates seen; Japan about pp. 40–70. Other scans: cu31924023252574 (the one JATSI links), roundworld00carngoog. Full scan check still to do."
+   "note": "Trade edition, enlarged from a private printing of 1879; about 97,000 words; no plates seen; Japan about pp. 40–70. Other scans: cu31924023252574 (the one JATSI links), roundworld00carngoog. Full scan check still to do.",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "order": 444,
@@ -6737,7 +6739,8 @@
    "place": "New York",
    "publisher": "Dodd, Mead and Company",
    "images": 198,
-   "status": "queued",
+   "status": "in progress",
+   "started": "2026-12-27",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web: no reading text (Gutenberg 74077 is another, technical book). Rule 3: only facsimile reprints (Kessinger, Read Books, Forgotten Books; Read Books taken as print on demand, assumed). Rule 4: first-hand, the Amherst expedition of 1911. Not checked: Faded Page, Distributed Proofreaders, WorldCat.",
    "note": "Toronto scan, 500 ppi, clean; about 141 pages of text, about 40 photographs on plates, a map, small figures in the text."
