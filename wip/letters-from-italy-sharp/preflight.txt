@@ -1,30 +1,18 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (3)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0016-1 (a small S-shaped curved line showing the course of the canal)
-            - missing image file for p0281-1 (diagram of a water channel, with arrows showing the direction of the current, feeding two rows of seven troughs of graduated length)
-            - missing image file for p0323-1 (Tailpiece ornament of a crowned goddess in a chariot drawn by peacocks among clouds)
-[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-            - JSON→ODT text: texts differ from character 9031: …ndfrequentedtheringinHydePark.InthewaytotheLazaretto,theisla… / …ndfrequentedtheringinHydePark.[Illustration:asmallSshapedcur…
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[ FAIL (3)] links: every link inside the book's web pages and EPUB has a target
-            - web 57.html: missing image 'images/p0323-1.jpg'
-            - web 04.html: missing image 'images/p0016-1.jpg'
-            - web 52.html: missing image 'images/p0281-1.jpg'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[ FAIL (3)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-007): /tmp/preflight-_nyn1rqy/books/letters-from-italy-sharp/letters-from-italy-sharp.epub/OEBPS/text/04.xhtml(12,110): Referenced resource "OEBPS/images/p0016-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-_nyn1rqy/books/letters-from-italy-sharp/letters-from-italy-sharp.epub/OEBPS/text/52.xhtml(16,181): Referenced resource "OEBPS/images/p0281-1.jpg" could not be found in the EPUB.
-            - ERROR(RSC-007): /tmp/preflight-_nyn1rqy/books/letters-from-italy-sharp/letters-from-italy-sharp.epub/OEBPS/text/57.xhtml(25,133): Referenced resource "OEBPS/images/p0323-1.jpg" could not be found in the EPUB.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0011: … of every nati-|tion, find an e… (hyphen removed; check)
             - hyphen join at p0033: …aid her comple-|ments, in her r… (hyphen removed; check)
@@ -54,26 +42,23 @@
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - cavaliere: cavaliere (p0026, p0027, p0030); cavaliére (p0026, p0027)
             - charge: charge (p0118, p0204, p0254, p0277); chargé (p0294)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0241: “bnt” in …oot-paths in London are, bnt they are chisselled in s…
-[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0012: “stroling” — “strolling” is common (209; a letter dropped or transposed?)
             - p0052: “bedsted” — “bedstead” is common (163; a letter dropped or transposed?)
-            - p0099: “extremly” — “extremely” is common (2215; a letter dropped or transposed?)
             - p0104: “sallowness” — “shallowness” is common (43; a letter dropped or transposed?)
             - p0130: “chaced” — “chanced” is common (213; a letter dropped or transposed?)
-            - p0135: “suposition” — “supposition” is common (129; a letter dropped or transposed?)
-            - p0223: “withont” — “without” is common (17811)
-            - p0241: “bnt” — “but” is common (115495)
-            - p0241: “manuer” — “manner” is common (5718)
             - p0247: “oilet” — “toilet” is common (226; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Samuel Sharp, a London surgeon, wrote these letters from Italy between September 1765 and June 1766. He writes…
+            - book.json summary: …e government, marriage customs, theatre and opera, the clergy an…
+            - book.json summary: …age customs, theatre and opera, the clergy and church ceremonies, t…
+            - book.json summary: …nd church ceremonies, the poor, inns and roads, Vesuvius, and…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
@@ -81,11 +66,9 @@
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0105: “playhouse” (the book also has it hyphenated, 4×)
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0177: “abovementioned” (the book also has it hyphenated, 4×)
             - p0245: “shopkeepers” (the book also has it hyphenated, 1×)
-            - p0316: “sixpence” (the book also has it hyphenated, 4×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
@@ -93,4 +76,4 @@
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: letters-from-italy-sharp v1 — 13 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, accents 2, misprints 1, rare-forms 10, closed-compounds 4 — tools@714d2cd86 2026-12-27
+preflight PASS: letters-from-italy-sharp v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, accents 2, rare-forms 5, serial-commas 4, closed-compounds 2 — tools@52d6e9278 2026-12-27
