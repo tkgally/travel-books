@@ -1,8 +1,6 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - missing image file for p0006-1 (Publisher's circular device: a cross with a monogram M in the centre, stars above, acorns below, and a winged insect on each side)
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
@@ -12,19 +10,14 @@
 [       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - epubcheck jar not found (set EPUBCHECK_JAR; tools/setup_env.sh installs it)
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0059: … in that match-|less descriptio… (hyphen removed; check)
-            - hyphen join at p0087: … a very watery-|looking mixture… (hyphen removed; check)
             - (and 9 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
-[ look (3)] folios: printed page numbers that break the sequence
-            - p0029: page 1 after page 12 (p0028)
-            - p0030: page 14 after page 1 (p0029)
+[ look (1)] folios: printed page numbers that break the sequence
             - p0234: page 2 after page 214 (p0230)
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
@@ -81,35 +74,30 @@
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - hotel: hotel (p0064); hôtel (p0023, p0026, p0028, p0044, p0054, p0090…)
-            - lubecki: lubecki (p0028, p0030, p0064); lübecki (p0029)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0195: “hird” — “bird” is common (2577)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0255: “serie” — “series” is common (1489; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ejudices of the time), farming, hunting and fishing, the Russian…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
-[ look (2)] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
-            - p0232: '# Books of Travel.' inside the matter left out from p0231 has no divisions entry: a reading chapter
-            - p0233: '# Catalogue of Books' inside the matter left out from p0231 has no divisions entry: a reading chapter
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
-[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
-            - p0167: “of of” in …distance from them; one of of whom was a…
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
 [ look (3)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0039: “sheepskin” (the book also has it hyphenated, 1×)
             - p0162: “daylight” (the book also has it hyphenated, 1×)
             - p0179: “groundfloor” (the book also has it hyphenated, 2×)
-[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0068: 'but no such chilling influences are felt, at least this year'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: seven-months-in-russian-poland-anderson v1 — 4 to fix, 0 waived; to look at: hyphen-joins 3, folios 3, contents 160, accents 2, rare-forms 2, omitted-edges 2, doubled-words 1, closed-compounds 3, after-block 1 — tools@36b78c6f9 2026-12-28
+preflight PASS: seven-months-in-russian-poland-anderson v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, contents 160, accents 1, rare-forms 1, serial-commas 1, closed-compounds 3 — tools@a0a92c4d8 2026-12-28

@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "seven-months-in-russian-poland-anderson",
+ "bookdir": "wip/seven-months-in-russian-poland-anderson",
+ "version": 1,
+ "seed": "seven-months-in-russian-poland-anderson v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 64822,
+ "strata": {
+  "book": {
+   "words": 64822,
+   "pages": 242,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0035",
+   "words": 234,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0041",
+   "words": 248,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0055",
+   "words": 258,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0060",
+   "words": 247,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0077",
+   "words": 250,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0080",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0086",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0109",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0119",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0123",
+   "words": 257,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0125",
+   "words": 182,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0133",
+   "words": 230,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0140",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0164",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0190",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0206",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0214",
+   "words": 260,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0217",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0223",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0232",
+   "words": 151,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "seven-months-in-russian-poland-anderson",
+   "leaf": "p0249",
+   "words": 445,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
