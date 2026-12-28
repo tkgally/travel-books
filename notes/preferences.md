@@ -593,3 +593,5 @@ unchanged, and this case is not a precedent for publishing another author known 
   a forgery to my Japan As They Saw It Sources site.” So it is not to be digitized or queued.
   Then, the same day (Tom): “Add a note about the forgery claim and note that the book will not be converted for this Travel
   Books project.” Done on the entry in the list on `japan-as-they-saw-it.html`.
+
+- **2026-12-29, Leith, *A Summer and Winter on Hudson Bay* (1912):** the first author, C. K. Leith, died in September 1956, so in life-plus-70 countries the book is in copyright until 1 January 2027. Claude has held it (drafted, not published) and will finish it on or after that date (assumed). Say if it should be done otherwise.

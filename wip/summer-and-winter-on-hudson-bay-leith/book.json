@@ -1,0 +1,69 @@
+{
+ "id": "summer-and-winter-on-hudson-bay-leith",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "A Summer and Winter on Hudson Bay",
+ "short_title": "A Summer and Winter on Hudson Bay",
+ "authors": [
+  {
+   "name": "C. K. Leith",
+   "sort": "Leith, C. K.",
+   "born": 1875,
+   "died": 1956
+  },
+  {
+   "name": "A. T. Leith",
+   "sort": "Leith, A. T."
+  }
+ ],
+ "place": "Madison, Wisconsin",
+ "publisher": "Cartwell Printing Co.",
+ "year": 1912,
+ "edition_statement": "First edition",
+ "regions": [
+  "Canada"
+ ],
+ "period": "1909–10",
+ "source": {
+  "ia_identifier": "summerwinteronhu0000ckle",
+  "contributor": "",
+  "hidden_leaves": [
+   0,
+   285
+  ]
+ },
+ "summary": "",
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  }
+ ],
+ "frontispiece": "p0006-1"
+}
