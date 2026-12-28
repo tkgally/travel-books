@@ -1,0 +1,90 @@
+{
+ "id": "artists-letters-from-japan-la-farge",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "An Artist’s Letters from Japan",
+ "short_title": "An Artist’s Letters from Japan",
+ "authors": [
+  {
+   "name": "John La Farge",
+   "sort": "La Farge, John",
+   "born": 1835,
+   "died": 1910
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Century Co.",
+ "year": 1903,
+ "edition_statement": "The Century Co. printing of 1903 (copyright 1890–97)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1886",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "artistslettersfr00lafarich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   13,
+   14,
+   327,
+   328,
+   329,
+   330,
+   331
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0012",
+   "kind": "front"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0017",
+   "kind": "dedication",
+   "title": "Dedication to Henry Adams"
+  },
+  {
+   "at": "p0019",
+   "kind": "dedication",
+   "title": "Dedication to Okakura"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "front"
+  },
+  {
+   "at": "p0307",
+   "kind": "appendix"
+  }
+ ],
+ "frontispiece": "p0012-1",
+ "ornaments": [
+  "p0015-1",
+  "p0184-1"
+ ],
+ "summary": "",
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ]
+}
