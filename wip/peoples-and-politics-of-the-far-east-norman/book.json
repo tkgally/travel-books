@@ -186,9 +186,15 @@
    879
   ]
  },
- "summary": "",
+ "summary": [
+  "Henry Norman, an English journalist, travelled in East Asia between 1888 and 1894. He takes in turn the British, French, Russian, Spanish, and Portuguese possessions, then China, Korea, Japan, Siam, and Malaya, mixing accounts of his own journeys with chapters on government, trade, and policy.",
+  "Among the journeys are visits to the frontier of French Indochina and to Vladivostok, a ride across Korea, and travels in Siam and the Malay States. The chapters on China include descriptions of prisons, torture, and executions, with photographs and drawings, one of them of a mutilated body."
+ ],
  "omitted_from_reading": "The half-title, printed contents, list of illustrations, and index are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The caption of the plate “A Street in Peking.” is cut off in the scan used; it was read from another photograph of the same page in the same scan.",
+  "The two folding maps are placed at the start of the first part."
+ ],
  "history": [
   {
    "version": 1,
@@ -223,6 +229,11 @@
    "kind": "illustrations"
   },
   {
+   "at": "p0841",
+   "kind": "chapter",
+   "toc_title": "An Eastern Horoscope"
+  },
+  {
    "at": "p0861",
    "kind": "index"
   }
@@ -240,6 +251,11 @@
   "p0144",
   "p0297",
   "p0399",
-  "p0433"
+  "p0433",
+  "p0525",
+  "p0580",
+  "p0654",
+  "p0849",
+  "p0568"
  ]
 }

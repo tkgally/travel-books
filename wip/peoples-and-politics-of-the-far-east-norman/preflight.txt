@@ -1,0 +1,171 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0122: …rest and brush-|wood. I looked … (hyphen removed; check)
+            - hyphen join at p0369: …and is a Metro-|politan Graduat… (hyphen removed; check)
+            - (and 24 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0265: closing ” with no opening “: 'WHERE the carcase is, there also will the eagles be gathered'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (33)] contents: entries of the printed contents with no matching heading
+            - p0019: 'I. Outposts of Empire: Shanghai and Hongkong 3'
+            - p0019: 'II. A School of Empire: The Straits Settlements 37'
+            - p0019: 'III. Anomalies of Empire: The Protected Malay States 52'
+            - p0019: 'IV. In French Indo-China: Leaves from my Notebooks 71'
+            - p0019: 'V. On the Franco-Chinese Frontier 95'
+            - p0019: 'VI. A Study of French Colonial Administration 103'
+            - p0019: 'VII. The Cost of a French Colony 124'
+            - p0019: 'VIII. Vladivostok: The “Possession of the East” 141'
+            - p0019: 'IX. The Position of Russia on the Pacific 151'
+            - p0019: 'X. The Trans-Siberian Railway and its Results 159'
+            - p0019: 'XI. Manila: The City of Cigars, Hemp, Earthquakes, and Intolerance 169'
+            - p0020: 'XII. Macao: The Lusitanian Thule 183'
+            - p0020: 'XIII. Peking and its Inhabitants 195'
+            - p0020: 'XIV. To the Great Wall of China 211'
+            - p0020: 'XV. Chinese Horrors 219'
+            - p0020: 'XVI. The Imperial Maritime Customs: Sir Robert Hart and his Work 231'
+            - p0020: 'XVII. The Grand Secretary Li 244'
+            - p0020: 'XVIII. China among the Great Powers 260'
+            - p0020: 'XIX. Concerning the People of China 276'
+            - p0020: 'XX. The Future of China 297'
+            - p0020: 'XXI. On Horseback across Korea 323'
+            - p0020: 'XXII. The City of Seoul and its Inhabitants 341'
+            - p0020: 'XXIII. The Question of Korea 356'
+            - p0020: 'XXIV. The Japan of To-day 375'
+            - p0020: 'XXV. Asia for the Asiatics? 394'
+            - p0020: 'XXVI. Bangkok and its People. 407'
+            - p0020: 'XXVII. The Principles and Personalities of Siamese Government 434'
+            - p0020: 'XXVIII. Fictions and Facts of Siamese Affairs 451'
+            - p0020: 'XXIX. The True Story of France and Siam 468'
+            - p0020: 'XXX. England and the Future of Siam 502'
+            - p0021: 'XXXI. The Political Position of the Native States 523'
+            - p0021: 'XXXII. A Jungle Journey in Unknown Malaya 534'
+            - p0021: 'XXXIII. On a Raft through a Forbidden State 558'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0023: opening in small capitals ('| <sc>Law in China: The Confession of Gu'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (38)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0015, p0016, p0017, p0019, p0021…); à (p0134, p0137, p0138, p0157, p0158, p0174…)
+            - allies: allies (p0752); alliés (p0137)
+            - charge: charge (p0087, p0088, p0099, p0127, p0165, p0230…); chargé (p0354, p0485, p0548)
+            - chu: chu (p0318, p0701); chü (p0462, p0473)
+            - detour: detour (p0316); détour (p0794)
+            - donne: donne (p0616); donné (p0272)
+            - du: du (p0115, p0137, p0139, p0143, p0157, p0160…); dû (p0189)
+            - e: e (p0032, p0039, p0082, p0087, p0161, p0191…); ê (p0267)
+            - element: element (p0217, p0469, p0472, p0594, p0595, p0852); élément (p0158)
+            - elephant: elephant (p0219, p0731, p0769, p0773, p0775, p0776…); éléphant (p0137)
+            - eng: eng (p0744); êng (p0323)
+            - etat: etat (p0197, p0429); état (p0197, p0636)
+            - etienne: etienne (p0862); étienne (p0165, p0166, p0167, p0171, p0172, p0173…)
+            - exile: exile (p0116, p0363, p0540, p0670); exilé (p0274)
+            - extreme: extreme (p0058, p0068, p0164, p0173, p0190, p0265…); extrême (p0212)
+            - francaise: francaise (p0033); française (p0143, p0160, p0198)
+            - general: general (p0016, p0032, p0045, p0050, p0053, p0056…); général (p0176, p0197, p0198, p0199)
+            - grace: grace (p0297, p0726, p0727, p0740); grâce (p0138)
+            - hue: hue (p0055); hué (p0159, p0699, p0704)
+            - laisse: laisse (p0134); laissé (p0157)
+            - marques: marques (p0273); marqués (p0139)
+            - mere: mere (p0015, p0029, p0073, p0074, p0085, p0177…); mère (p0188)
+            - nares: narès (p0649, p0663, p0867); narés (p0661)
+            - nu: nu (p0272); nü (p0434)
+            - opera: opera (p0522); opéra (p0031)
+            - ou: ou (p0137, p0197, p0316, p0317, p0318, p0325…); où (p0272)
+            - prosperite: prosperité (p0455); prospérité (p0272)
+            - relation: relation (p0181, p0266, p0390, p0438, p0454, p0634…); rélation (p0139)
+            - role: role (p0398, p0475, p0842); rôle (p0546)
+            - sedangs: sedangs (p0136, p0139); sédangs (p0136, p0137, p0138, p0139)
+            - selangor: selangor (p0762); selángor (p0083, p0084, p0086, p0087, p0088, p0089…)
+            - song: song (p0165, p0605, p0778); söng (p0555)
+            - soupe: soupe (p0112); soupé (p0159)
+            - supreme: supreme (p0298, p0450, p0453, p0554, p0719, p0853); suprême (p0138)
+            - toh: toh (p0793); töh (p0628)
+            - won: won (p0267, p0369, p0397, p0400, p0545, p0608…); wön (p0024, p0244, p0485, p0486, p0487, p0488…)
+            - yuan: yuan (p0411); yüan (p0472, p0473)
+            - yunnan: yunnan (p0578, p0579, p0699, p0734, p0735, p0736…); yünnan (p0427)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (18)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0039: “timers” — “timbers” is common (237; a letter dropped or transposed?)
+            - p0112: “fili” — “fill” is common (1215)
+            - p0117: “tisse” — “tissue” is common (111; a letter dropped or transposed?)
+            - p0134: “philanthropie” — “philanthropic” is common (69)
+            - p0138: “concours” — “concourse” is common (103; a letter dropped or transposed?)
+            - p0157: “tort” — “fort” is common (1592)
+            - p0158: “sociale” — “sociable” is common (166; a letter dropped or transposed?)
+            - p0267: “columna” — “columnar” is common (47; a letter dropped or transposed?)
+            - p0274: “aut” — “ant” is common (295)
+            - p0274: “envie” — “envied” is common (134; a letter dropped or transposed?)
+            - p0274: “tyrans” — “tyrants” is common (42; a letter dropped or transposed?)
+            - p0276: “teu” — “ten” is common (8374)
+            - p0429: “partis” — “parties” is common (1661; a letter dropped or transposed?)
+            - p0429: “paient” — “patient” is common (941; a letter dropped or transposed?)
+            - p0429: “barbe” — “barber” is common (248; a letter dropped or transposed?)
+            - p0569: “heelers” — “wheelers” is common (42; a letter dropped or transposed?)
+            - p0713: “defen” — “defend” is common (335; a letter dropped or transposed?)
+            - p0763: “piment” — “pigment” is common (43; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … Norman, an English journalist, travelled in East Asia between 1888 and 1894. He takes in tu…
+            - book.json summary: …adivostok, a ride across Korea, and travels in Siam and the Malay States. Th…
+            - book.json summary: …isons, torture, and executions, with photographs and drawings, one of the…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0496: “three three” in …like a paper boat, like three three-cornered…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (19)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0048: “uphill” (the book also has it hyphenated, 1×)
+            - p0059: “seaports” (the book also has it hyphenated, 1×)
+            - p0059: “shipowners” (the book also has it hyphenated, 1×)
+            - p0103: “gunshot” (the book also has it hyphenated, 1×)
+            - p0107: “halfway” (the book also has it hyphenated, 5×)
+            - p0147: “breechloaders” (the book also has it hyphenated, 1×)
+            - p0249: “racecourse” (the book also has it hyphenated, 2×)
+            - p0382: “anteroom” (the book also has it hyphenated, 1×)
+            - p0433: “widespread” (the book also has it hyphenated, 1×)
+            - p0495: “warlike” (the book also has it hyphenated, 1×)
+            - p0514: “secondhand” (the book also has it hyphenated, 1×)
+            - p0557: “eyewitness” (the book also has it hyphenated, 3×)
+            - p0596: “pawnshops” (the book also has it hyphenated, 1×)
+            - p0681: “byword” (the book also has it hyphenated, 1×)
+            - p0704: “guesswork” (the book also has it hyphenated, 1×)
+            - p0777: “watertight” (the book also has it hyphenated, 1×)
+            - p0797: “racecourse” (the book also has it hyphenated, 2×)
+            - p0817: “smallpox” (the book also has it hyphenated, 1×)
+            - p0845: “reorganise” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: peoples-and-politics-of-the-far-east-norman v1 — 1 to fix, 0 waived; to look at: hyphen-joins 3, quote-balance 1, contents 33, openings 1, accents 38, rare-forms 18, serial-commas 3, doubled-words 1, closed-compounds 19 — tools@e93861c42 2026-12-28
