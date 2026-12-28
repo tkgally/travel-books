@@ -5785,10 +5785,11 @@
    "place": "London",
    "publisher": "T. Cadell, Jun., and W. Davies",
    "images": 323,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-23",
    "eligibility": "Vetted 2026-12-23 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, a quoted-sentence web search: no reading text; the Qatar Digital Library, Wellcome, and Gale have page images or machine text only. Rule 3: Open Library and a web search show only the 1799 edition and print on demand. Rule 4: first-hand: a dated journal from India by Bagdad, Curdistan, Armenia, Anatolia, Constantinople, Bulgaria, Wallachia, and Transylvania. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Google scan, text pages black and white but clear, the one plate viewed in gray. Second Google copy journeyfromindi01jackgoog (313 images) and Digital Library of India in.ernet.dli.2015.80007 (clear text). Both Google copies show five plate leaves at the same places by a folio count from the OCR; the map is to be found at the scan check. xvi, 277 pages, about 48,000 words. Long s and catchwords; place names in small capitals; publisher’s advertisements at the end. Full scan check still to do."
+   "note": "Google scan, text pages black and white but clear, the one plate viewed in gray. Second Google copy journeyfromindi01jackgoog (313 images) and Digital Library of India in.ernet.dli.2015.80007 (clear text). Both Google copies show five plate leaves at the same places by a folio count from the OCR; the map is to be found at the scan check. xvi, 277 pages, about 48,000 words. Long s and catchwords; place names in small capitals; publisher’s advertisements at the end. Full scan check still to do.",
+   "started": "2026-12-28"
   },
   {
    "order": 396,
@@ -6839,10 +6840,11 @@
    "place": "New York",
    "publisher": "The Century Co.",
    "images": 330,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-28",
    "eligibility": "JATSI 165. Vetted 2026-12-28 (Sonnet subagent). Lower priority: rule 2 NOT met (Project Gutenberg 43160) and rule 3 NOT met (reprints: Kennedy Graphics, New York, 1970; Waterstone, London, 1986; Ganesha/Synapse 1999; Kegan Paul/Routledge 2001; from catalog and bookseller listings found by web search). Rule 1 met as far as checked: University of California scan, 500 ppi, the 1903 printing JATSI lists (copyright 1890–97); the OCR text's page numbers run to p. 293, the last page, with gaps only where expected for pictures. Rule 4 met (letters of the author's 1886 journey). Rule 5 by assumption (author d. 1910). Also searched: pg_catalog.csv (whole), The Online Books Page (no items), Wikisource (web search only, no page found; the API was rate-limited). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "293 pp. plus front matter; letters from Yokohama, Tokio, Nikko, Kamakura, Kioto and on the road. Frontispiece and about 50 drawings listed (Illustrations list). Leaf n16 (p. ix) has a dedication to Okakura printed in brush-written Japanese script (kanji and kana): a picture and typed text (Tom, 2026-11-29), Opus transcriber and Sonnet checker on full-size crops. Appendix at p. 281 is a translated letter of advice in small type. Romanizations as printed (Kioto, Fusi-yama, Iyemitsu). Transcribe afresh: Gutenberg's text is never used. Other IA copy artistslettersf00lafa. Plates not yet counted against the list; full scan check still to do."
+   "note": "293 pp. plus front matter; letters from Yokohama, Tokio, Nikko, Kamakura, Kioto and on the road. Frontispiece and about 50 drawings listed (Illustrations list). Leaf n16 (p. ix) has a dedication to Okakura printed in brush-written Japanese script (kanji and kana): a picture and typed text (Tom, 2026-11-29), Opus transcriber and Sonnet checker on full-size crops. Appendix at p. 281 is a translated letter of advice in small type. Romanizations as printed (Kioto, Fusi-yama, Iyemitsu). Transcribe afresh: Gutenberg's text is never used. Other IA copy artistslettersf00lafa. Plates not yet counted against the list; full scan check still to do.",
+   "started": "2026-12-28"
   },
   {
    "order": 461,
