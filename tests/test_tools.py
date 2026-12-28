@@ -3410,6 +3410,14 @@ class TessCompare(unittest.TestCase):
         self.assertIn("misread?", items[1])
         self.assertIn("“uqon”", items[1])
 
+    def test_drop_long_s(self):
+        """Jackson (1799): 4,500 word items, nearly all a long s that tesseract reads as f."""
+        import tess_compare as tc
+        noise = ["p0001: print?   file “these”, tesseract “thefe,”"] * 100
+        real = ["p0002: misread? file “fingers”, tesseract “singers”", "p0003: print?   file “upon”, tesseract “uqon”"]
+        self.assertEqual(tc.drop_long_s(noise + real), real)
+        self.assertEqual(tc.drop_long_s(noise[:3] + real), noise[:3] + real)
+
     def test_pitch_items(self):
         import tess_compare as tc
         body = " ".join(["word"] * 50)

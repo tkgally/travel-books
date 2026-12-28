@@ -1,0 +1,200 @@
+{
+ "id": "pacific-shores-from-panama-peixotto",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Pacific Shores from Panama",
+ "short_title": "Pacific Shores from Panama",
+ "authors": [
+  {
+   "name": "Ernest Peixotto",
+   "sort": "Peixotto, Ernest",
+   "born": 1869,
+   "died": 1940
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1913,
+ "edition_statement": "First edition",
+ "regions": [
+  "Cuba",
+  "Jamaica",
+  "Panama",
+  "Peru",
+  "Bolivia",
+  "El Salvador",
+  "Guatemala",
+  "Mexico"
+ ],
+ "period": "1912",
+ "source": {
+  "ia_identifier": "pacificshoresfro00peix",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   359,
+   360,
+   361,
+   362,
+   363
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0023",
+   "kind": "front"
+  },
+  {
+   "at": "p0039",
+   "kind": "front"
+  },
+  {
+   "at": "p0059",
+   "kind": "front"
+  },
+  {
+   "at": "p0081",
+   "kind": "front"
+  },
+  {
+   "at": "p0105",
+   "kind": "front"
+  },
+  {
+   "at": "p0133",
+   "kind": "front"
+  },
+  {
+   "at": "p0163",
+   "kind": "front"
+  },
+  {
+   "at": "p0181",
+   "kind": "front"
+  },
+  {
+   "at": "p0209",
+   "kind": "front"
+  },
+  {
+   "at": "p0247",
+   "kind": "front"
+  },
+  {
+   "at": "p0259",
+   "kind": "front"
+  },
+  {
+   "at": "p0291",
+   "kind": "front"
+  },
+  {
+   "at": "p0297",
+   "kind": "front"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0011-1",
+  "p0012-1",
+  "p0019-1"
+ ],
+ "summary": "Ernest Peixotto, an American painter and illustrator, sailed from New York in February 1912 by way of Cuba and Jamaica to Panama, and went down the west coast of South America to Peru. He describes Lima, the Oroya railway to Xauxa and Huancayo, a sugar hacienda, Arequipa, Cuzco and the Inca ruins near it, Lake Titicaca, Tiahuanaco, and La Paz. He returned to Panama and continued by sea to San Francisco, stopping in El Salvador, Guatemala, and the ports of western Mexico. The book has many of his own drawings and wash paintings. His comments on the peoples he saw reflect the views of his time.",
+ "omitted_from_reading": "The half-titles, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The narrative gives no year; 1912 is taken from dates lettered on some of the drawings and agrees with the days of the week and Easter in the text.",
+  "Captions are as printed under the pictures; some differ slightly from the printed list of illustrations."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0139",
+  "p0145",
+  "p0148",
+  "p0200",
+  "p0300"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0107",
+   "starts": "I",
+   "title": "I. To the Roof of the World",
+   "editor": false
+  },
+  {
+   "at": "p0119",
+   "starts": "II",
+   "title": "II. Xauxa and Huancayo",
+   "editor": false
+  },
+  {
+   "at": "p0135",
+   "starts": "I",
+   "title": "I. A Coast Hacienda",
+   "editor": false
+  },
+  {
+   "at": "p0152",
+   "starts": "II",
+   "title": "II. To Arequipa",
+   "editor": false
+  },
+  {
+   "at": "p0299",
+   "starts": "I",
+   "title": "I. In Central American Waters",
+   "editor": false
+  },
+  {
+   "at": "p0313",
+   "starts": "II",
+   "title": "II. Guatemala and Its Capital",
+   "editor": false
+  },
+  {
+   "at": "p0335",
+   "starts": "III",
+   "title": "III. Coast Towns of Mexico",
+   "editor": false
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 21,
+  "words": 4034,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "pacific-shores-from-panama-peixotto v1"
+ }
+}
