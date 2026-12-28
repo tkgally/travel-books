@@ -1,0 +1,105 @@
+{
+ "id": "artists-letters-from-japan-la-farge",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "An Artist’s Letters from Japan",
+ "short_title": "An Artist’s Letters from Japan",
+ "authors": [
+  {
+   "name": "John La Farge",
+   "sort": "La Farge, John",
+   "born": 1835,
+   "died": 1910
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Century Co.",
+ "year": 1903,
+ "edition_statement": "The Century Co. printing of 1903 (copyright 1890–97)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1886",
+ "collection": "jatsi",
+ "source": {
+  "ia_identifier": "artistslettersfr00lafarich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   13,
+   14,
+   327,
+   328,
+   329,
+   330,
+   331
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0012",
+   "kind": "front"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0017",
+   "kind": "dedication",
+   "title": "Dedication to Henry Adams"
+  },
+  {
+   "at": "p0019",
+   "kind": "dedication",
+   "title": "Dedication to Okakura"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "front"
+  },
+  {
+   "at": "p0307",
+   "kind": "appendix"
+  }
+ ],
+ "frontispiece": "p0012-1",
+ "ornaments": [
+  "p0015-1",
+  "p0184-1"
+ ],
+ "summary": "John La Farge, the American painter and stained-glass maker, went to Japan in the summer of 1886 with the historian Henry Adams. These letters are written from Yokohama, Tokio, Nikko, Kamakura, Kioto, and on the road between them. They describe temples and shrines, especially those of Iyéyasŭ and Iyémitsŭ at Nikko, the great Buddha at Kamakura, houses, craftsmen, dancers, and travel by kuruma and kago, and they discuss Japanese architecture, ornament, and the Taoist and Buddhist ideas behind the art. The book is illustrated with drawings and paintings reproduced in black and white, and ends with a translated letter of advice attributed to Iyéyasŭ.",
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The dedication to Okakura is a brush-written Japanese text, shown as a picture; the Japanese typed below it was added for this edition, read from that picture, with one place that could not be read left as […].",
+  "Page numbers in the printed contents and list of illustrations are left as printed: Iyémitsŭ begins on p. 87, not p. 85.",
+  "The Postscript credits the Japanese version of the dedication to Okakura, in “grass characters,” to Mr. H. Shugio."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 21,
+  "words": 6701,
+  "differences": 3,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "artists-letters-from-japan-la-farge v1"
+ }
+}

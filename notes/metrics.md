@@ -461,6 +461,7 @@
 ## Calibrations
 
 | Date | Scan | What | Result |
+| Journey from India (Jackson) v1 | 2026-12-28 | 323 (306 drafted) | Opus draft, Sonnet corrections, judge, tesseract comparison (hard book); scan check, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | 7 | 7 / 0 / 0 | 0 | 31.4 | 0 | PASS, 0 waived | re-transcription 1 / 21 / 3,366 (fixed) | |
 |---|---|---|---|
 | 2026-11-19 | triptomanitoba00fitz, 6 pages (1880, clean) | Opus draft → Sonnet corrections | 0 corrections proposed |
 | 2026-11-19 | same | audit with 30 planted errors, Opus reader | 30/30 found; 0 other differences |
