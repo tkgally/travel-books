@@ -1,0 +1,56 @@
+{
+ "id": "journeyings-in-the-land-of-israel-willan",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "A Narrative of Journeyings in the Land of Israel",
+ "short_title": "Journeyings in the Land of Israel",
+ "authors": [
+  {
+   "name": "Robert Willan",
+   "sort": "Willan, Robert"
+  }
+ ],
+ "place": "London",
+ "publisher": "Houlston and Stoneman",
+ "year": 1849,
+ "edition_statement": "First edition",
+ "regions": [
+  "Israel",
+  "Palestine",
+  "Lebanon"
+ ],
+ "period": "1847–48",
+ "source": {
+  "ia_identifier": "narrativeofjourn00will",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   175
+  ]
+ },
+ "summary": "",
+ "omitted_from_reading": "The printed contents are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ]
+}
