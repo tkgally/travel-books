@@ -42,6 +42,10 @@ jobs:
           if [ "$files" -gt 90000 ]; then echo "::warning::the site has $files files; Cloudflare allows 100,000"; fi
           big=$(find _site -type f -size +25M)
           if [ -n "$big" ]; then echo "::error::files over 25 MiB, which Cloudflare will not serve:"; echo "$big"; exit 1; fi
+      # sitemap.xml, for search engines; https://www.gally.net/sitemap.xml points to it. A failure here never stops a deploy.
+      - name: Sitemap
+        continue-on-error: true
+        run: python3 tools/make_sitemap.py _site https://www.gally.net/travel-books/
       - name: Deploy to Cloudflare
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
         uses: cloudflare/wrangler-action@v3

@@ -16,6 +16,7 @@ for a plan for the home page as the number of books grows. This is it. Change it
 | `authors.html` | the books by author, under letters — only when the Books page no longer lists every book | `authors[0].sort` |
 | `japan-as-they-saw-it.html` | why some books come from the JATSI list; those published and queued; the whole list with scan links | `data/jatsi.json`, the queue |
 | `about.html`, `json-format.html` | | `site/*.md` |
+| `sitemap.xml` | the list of every page, for search engines; https://www.gally.net/sitemap.xml points to it (Tom, 2026-12-28) | the built site: `tools/make_sitemap.py`, run by the Pages workflow; tests `tests/test_make_sitemap.py` |
 | `books/<id>/…` | a book's page, its chapters, EPUB, ODT, JSON | the book |
 | GitHub Releases, tag `book-<id>` | the book's EPUB and ODT, named `<id>-v<N>.epub`/`.odt` (earlier versions kept); the book page links there. The Pages workflow uploads what changed and removes the files from the site (Tom, 2026-11-23; `tools/releases.py`, tests `Releases`). The 1 GB limit that made this necessary was GitHub Pages'; since 2026-12-12 the site is on Cloudflare, which allows 100,000 files of at most 25 MiB each (the workflow warns above 90,000 files and fails on a file over 25 MiB; at that warning tell Tom, who expects to raise the limit by changing his Cloudflare plan, 2026-12-24). Tried on the real API before merging (2026-11-23): a file replaced under the same name is served old from the download address for about 40 s | the build |
 
