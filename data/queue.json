@@ -6700,11 +6700,13 @@
    "place": "New York",
    "publisher": "Pudney & Russell",
    "images": 502,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web search: no reading text. Rule 3: only print on demand (the 1970 item is a microfiche). Rule 4: first-hand, 1848–53; Part I, on a whaling voyage, is comic and partly combined incidents. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi; about 456 pages, 180,000 words (long: a book to itself); engraved title, eleven tinted views, two maps; appendices with tables; Hawaiian and Tahitian words with accents. Full scan check still to do.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "order": 446,
@@ -6824,6 +6826,53 @@
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv has only his Three in Norway; The Online Books Page lists the book (its link was not opened); a quoted-sentence web search: nothing; page images at the Tamil Digital Library. The State Library of New South Wales has it digitised: its site refused access, so whether it offers an EPUB is not known (Tom, 2026-12-22, allowed a book whose EPUB there was uncorrected OCR): look before starting. Rule 3: Open Library and web searches show only 1891, 1892, and print on demand (Kessinger, BiblioLife, Read Books). Rule 4: first-hand: a tea planter’s guest in Ceylon in the 1870s and 1889–90, then North Borneo, Labuan, Brunei, Singapore, and home. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Cornell scan, 300 ppi, clear. Page numbers followed through the OCR: pp. 1–265 all present. 47 illustrations, many in the text; leaves for the frontispiece, the seven other plates, and the Sandakan map are at the listed places (two plates and both maps viewed). About 69,000 words by IA’s OCR; 31 chapters and an appendix. One passage imitates cries with wavy lines of letters (p. 2). Other copies: aboutceylonandb01clutgoog (1891), aboutceylonandb00clutgoog (1892). Full scan check still to do."
+  },
+  {
+   "order": 453,
+   "from": "jatsi",
+   "jatsi": 165,
+   "ia": "artistslettersfr00lafarich",
+   "slug": "artists-letters-from-japan-la-farge",
+   "title": "An Artist’s Letters from Japan",
+   "author": "John La Farge",
+   "year": 1903,
+   "place": "New York",
+   "publisher": "The Century Co.",
+   "images": 330,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "JATSI 165. Vetted 2026-12-28 (Sonnet subagent). Lower priority: rule 2 NOT met (Project Gutenberg 43160) and rule 3 NOT met (reprints: Kennedy Graphics, New York, 1970; Waterstone, London, 1986; Ganesha/Synapse 1999; Kegan Paul/Routledge 2001; from catalog and bookseller listings found by web search). Rule 1 met as far as checked: University of California scan, 500 ppi, the 1903 printing JATSI lists (copyright 1890–97); the OCR text's page numbers run to p. 293, the last page, with gaps only where expected for pictures. Rule 4 met (letters of the author's 1886 journey). Rule 5 by assumption (author d. 1910). Also searched: pg_catalog.csv (whole), The Online Books Page (no items), Wikisource (web search only, no page found; the API was rate-limited). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "293 pp. plus front matter; letters from Yokohama, Tokio, Nikko, Kamakura, Kioto and on the road. Frontispiece and about 50 drawings listed (Illustrations list). Leaf n16 (p. ix) has a dedication to Okakura printed in brush-written Japanese script (kanji and kana): a picture and typed text (Tom, 2026-11-29), Opus transcriber and Sonnet checker on full-size crops. Appendix at p. 281 is a translated letter of advice in small type. Romanizations as printed (Kioto, Fusi-yama, Iyemitsu). Transcribe afresh: Gutenberg's text is never used. Other IA copy artistslettersf00lafa. Plates not yet counted against the list; full scan check still to do."
+  },
+  {
+   "order": 461,
+   "ia": "summerwinteronhu0000ckle",
+   "slug": "summer-and-winter-on-hudson-bay-leith",
+   "title": "A Summer and Winter on Hudson Bay",
+   "author": "C. K. Leith and A. T. Leith",
+   "year": 1912,
+   "place": "Madison, Wisconsin",
+   "publisher": "[Cartwell Printing Co.] (no publisher on the title page; the name is from library catalogues)",
+   "images": 286,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole) has nothing of this title; The Online Books Page (title and author search): none; a quoted-sentence web search: nothing; HathiTrust has page images only. Rule 3: Open Library and web searches show only 1912 and print on demand (Legare Street/Creative Media 2022, Nabu 2010, Forgotten Books). Rule 4: first-hand: C. K. Leith by canoe, sailboat, and kayak from the Canadian Pacific Railway down the Missinaibi and Moose to Moose Factory and up the east coast to Richmond Gulf in the summer of 1909; A. T. Leith’s winter at the Great Whale River post and his return by dog team and snowshoe. C. K. Leith died in September 1956 (Wisconsin Historical Society); A. T. Leith’s dates not found (rule 5 needs none). Not checked: Faded Page, Wikisource (rate-limited), WorldCat, Distributed Proofreaders.",
+   "note": "Not to be started before 2027-01-01: C. K. Leith, the first author, died in September 1956. Colour scan, 360 ppi, clear (seven pages looked at). Page numbers followed through the OCR: pp. 17–203 all present, with 37 plate leaves and the sketch map, as in the printed list. The Library of Congress copy summerwinteronhu00leit (400 ppi, colour, a little cleaner) lacks p. 136 and the plate “Whale River Huskies” (viewed: a blank leaf stands between pp. 135 and 137), so it is not the main scan, but may give better pictures. Cornell copy cu31924028899379 (300 ppi, black and white text) also has p. 136. IA’s record of the main scan mentions invalid jp2 headers: test the images first. About 50,000 words; short titled sections, no chapters. About 25 pages (pp. 122–145) are journals of the Hudson’s Bay Company posts for 1876–77, 1902, and 1909, some kept in the clerks’ own spelling (“measels”, “cofin”), which is to be left as printed. A few footnotes. Full scan check still to do."
+  },
+  {
+   "order": 462,
+   "ia": "pacificshoresfro00peix",
+   "slug": "pacific-shores-from-panama-peixotto",
+   "title": "Pacific Shores from Panama",
+   "author": "Ernest Peixotto",
+   "year": 1913,
+   "place": "New York",
+   "publisher": "Charles Scribner’s Sons",
+   "images": 362,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole) has only books he illustrated; The Online Books Page: page images at HathiTrust only; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only the 1913 edition (a London issue, Bickers, 1913, at HathiTrust). Rule 4: first-hand: the author’s journey from New York by Cuba and Jamaica to Panama, down the coast to Lima, by rail to Huancayo, then Arequipa, Cuzco, Lake Titicaca, Tiahuanaco, and La Paz, and home by Guatemala and the ports of western Mexico. Published October 1913 (copyright page). Not checked: Faded Page, Wikisource (rate-limited), WorldCat, Distributed Proofreaders.",
+   "note": "University of California (Los Angeles) scan, 400 ppi, colour, very clear (seven leaves with text or pictures looked at). Page numbers followed through the OCR: pp. 3–285 all present; the 23 plates “facing” and the frontispiece are at the listed places. About 75 illustrations by the author, most of them drawings in the text, some with the text running above and below; many crops. No map. About 43,000 words; ten titled chapters, some in numbered parts; page numbers in square brackets at the foot; Spanish words in italics. Second copies pacificshoresfro01peix and cu31924020411330 (Cornell). Much of it is description of towns seen by a painter, with some history of Lima and Cuzco. Full scan check still to do."
   }
  ],
  "rejected": [
