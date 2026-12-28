@@ -6875,11 +6875,13 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 362,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole) has only books he illustrated; The Online Books Page: page images at HathiTrust only; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only the 1913 edition (a London issue, Bickers, 1913, at HathiTrust). Rule 4: first-hand: the author’s journey from New York by Cuba and Jamaica to Panama, down the coast to Lima, by rail to Huancayo, then Arequipa, Cuzco, Lake Titicaca, Tiahuanaco, and La Paz, and home by Guatemala and the ports of western Mexico. Published October 1913 (copyright page). Not checked: Faded Page, Wikisource (rate-limited), WorldCat, Distributed Proofreaders.",
    "note": "University of California (Los Angeles) scan, 400 ppi, colour, very clear (seven leaves with text or pictures looked at). Page numbers followed through the OCR: pp. 3–285 all present; the 23 plates “facing” and the frontispiece are at the listed places. About 75 illustrations by the author, most of them drawings in the text, some with the text running above and below; many crops. No map. About 43,000 words; ten titled chapters, some in numbered parts; page numbers in square brackets at the foot; Spanish words in italics. Second copies pacificshoresfro01peix and cu31924020411330 (Cornell). Much of it is description of towns seen by a painter, with some history of Lima and Cuzco. Full scan check still to do.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "order": 463,
