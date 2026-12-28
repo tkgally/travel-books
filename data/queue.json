@@ -6948,11 +6948,13 @@
    "place": "London",
    "publisher": "Houlston and Stoneman",
    "images": 176,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: only 1849 and facsimile reprints taken to be print on demand. Rule 4: first-hand: the winter of 1847–48, on foot in Palestine. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Library of Congress scan, 500 ppi, colour, clear. pp. 1–158, about 43,000 words, eight chapters; a coloured vignette on the title page; many short footnotes. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 470,

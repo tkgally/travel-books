@@ -71,6 +71,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Always
 
+- Death dates are not looked up, but one that is known to be recent counts: where life plus 70 years ends only on a coming 1 January, hold the book until then (assumed; *A Summer and Winter on Hudson Bay*, C. K. Leith d. 1956, 2026-12-29). Say it in the queue row’s `waiting_for`.
 - Long-s printing (before about 1800): a draft can read a long s as f and make a real word (“fingers” for “singers”, *Letters from Italy*, 2026-12-28), which the spot-read, the re-transcription check, and preflight passed. Have a reader search every word with f for a likelier word with s.
 - Black or blank plate versos (a scan that shows them solid black): the draft may write a comment about the page instead of `[[blank]]` (*A War Photographer in Thrace*, 23 pages, 2026-12-28; preflight `markup` caught it). Set those page files to `[[blank]]` before preflight.
 - A carelessly printed book: *Letters from East Longitudes* (2026-12-23) had 35 misprints marked by the spot-read and about 30 more found only when the rendered-look reader read the whole built text for sense. When the spot-read finds many, have the rendered look (or one more subagent) read all of the built text.

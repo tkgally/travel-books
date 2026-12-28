@@ -466,6 +466,7 @@
 | Pacific Shores from Panama (Peixotto) v1 | 2026-12-28 | 364 (344 drafted) | Opus draft, tesseract comparison; scan check with 82 pictures, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 24.2 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,034 | |
 | Seven Months’ Residence in Russian Poland (Anderson) v1 | 2026-12-29 | 264 (252 drafted) | Opus draft, tesseract comparison; scan check, spot-read with structure, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 19.4 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,409 | |
 | The Peoples and Politics of the Far East (Norman) v1 | 2026-12-29 | 880 (722 drafted) | Opus draft, tesseract comparison; scan check, 68 pictures, two spot-reads, and lists with rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 51.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,710 | |
+| A Narrative of Journeyings in the Land of Israel (Willan) v1 | 2026-12-29 | 176 (166 drafted) | Opus draft, tesseract comparison; scan check, spot-read with structure, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 12.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,730 | |
 |---|---|---|---|
 | 2026-11-19 | triptomanitoba00fitz, 6 pages (1880, clean) | Opus draft → Sonnet corrections | 0 corrections proposed |
 | 2026-11-19 | same | audit with 30 planted errors, Opus reader | 30/30 found; 0 other differences |
