@@ -6897,11 +6897,13 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 736,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "JATSI 116. Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: no text. Rule 3: editions of 1895–1907 and print on demand only, as far as found. Rule 4 partly met (mixed): the author’s own travels among chapters of politics and statistics; Japan is about thirty pages. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Long: xvi, 608 pp., about 214,000 words. University of Toronto scan, 400 ppi, clear. Sixty illustrations and four maps by the title page, not yet counted against the list; 144 leaves marked Delete in the scandata: check nothing is lost. Cornell copy cu31924011118449. One chapter (“Chinese Horrors”) has pictures of torture and execution. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 464,
