@@ -36,6 +36,7 @@ Scan check: all 10 sheets and about 20 leaves at full size (Opus subagent, 2026-
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-29 | PASS: untrodden-paths-roumania-walker v1 — 0 to fix, 2 waived; to look at: hyphen-joins 6, contents 16, accents 27, rare-forms 3, serial-commas 3 — tools@ee938a19 2026-11-29 | 30/30; 0 real errors of 6 pages | waivers: p0006 (Getty leaf), p0007 (blank); rendered look: the Chapter I head-piece had been lost with the head-title (moved after the chapter's summary); end ornament lightened and listed in `ornaments` |
+| 2 | 2026-12-29 | preflight PASS: untrodden-paths-roumania-walker v2 — 0 to fix, 2 waived; to look at: hyphen-joins 6, contents 16, openings 1, accents 27, rare-forms 2, serial-commas 3, closed-compounds 8 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - Uncertain readings of hand-lettering kept as read: p0076 “At Adam” (perhaps “St Adam”), p0183 “Cöltea”, p0217 “Dimitri” (perhaps “Dimitru”), p0151 “Nalé”.

@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0043: … cannot be per-|suaded that any… (hyphen removed; check)
             - hyphen join at p0073: …e we are peace-|fully lying, wi… (hyphen removed; check)
@@ -21,13 +21,15 @@
             - hyphen join at p0105: …us, and impene-|trable; clothed… (hyphen removed; check)
             - hyphen join at p0127: …into town, pre-|senting, oursel… (hyphen removed; check)
             - hyphen join at p0136: …us and intoler-|able by an unkn… (hyphen removed; check)
-            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+            - (and 9 joins giving a word the book prints whole elsewhere: not listed)
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0090: closing ” with no opening “: 'but listen to the splendid effect of the next stanza.”'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+            - p0120: …' it, Sydney Smith is to blame;' | picture | '“The bête rouge lays the '
 [look (34)] contents: entries of the printed contents with no matching heading
             - p0017: 'Leaving New York 19'
             - p0017: 'At Sea 22'
@@ -64,6 +66,7 @@
             - p0018: 'End of the Cruise 208'
             - p0018: 'Farewell 209'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
@@ -79,20 +82,30 @@
             - recreo: recréo (p0190); récreo (p0167)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0043: “chiel” — “chisel” is common (44; a letter dropped or transposed?)
-            - p0110: “toves” — “stoves” is common (47; a letter dropped or transposed?)
-            - p0180: “boost” — “boots” is common (741; a letter dropped or transposed?)
+            - p0076: “pomme” — “pommel” is common (40; a letter dropped or transposed?)
+            - p0076: “sickel” — “sickle” is common (89; a letter dropped or transposed?)
+            - p0110: “toves” — “stoves” is common (141; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Barbados, Tobago, and Trinidad, where they visit the Pitch Lake and San Fernando; go to …
             - book.json summary: …. The tone is light and joking, and there are about thirty-six engravings of people and places. His descript…
             - book.json notes_on_text: … this edition are the editor’s, with dates and the place headings o…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (3)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0031: “maintrysail” (the book also has it hyphenated, 1×)
+            - p0040: “background” (the book also has it hyphenated, 1×)
+            - p0089: “companionway” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: west-india-pickles-talboys v1 — 0 to fix, 2 waived; to look at: hyphen-joins 8, quote-balance 1, contents 34, accents 5, rare-forms 3, serial-commas 3 — tools@1e8b95e2 2026-12-02
+preflight PASS: west-india-pickles-talboys v2 — 0 to fix, 2 waived; to look at: hyphen-joins 8, quote-balance 1, image-splits-open 1, contents 34, accents 5, rare-forms 3, serial-commas 3, closed-compounds 3 — tools@36b78c6f9 2026-12-28

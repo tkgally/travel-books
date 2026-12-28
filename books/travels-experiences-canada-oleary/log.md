@@ -33,6 +33,7 @@ Scan check: all sheets, every folio p0013–p0239 read from strips, thirteen lea
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-11 | preflight PASS — 0 to fix, 0 waived — tools@a4c103c6d 2026-12-11 | re-transcription 1 error / 24 pages / 8,703 words (103 differences, 95 the catchwords), fixed | spot-read (Opus subagent): 29 edits; rendered look (Opus subagent): 5 more fixes; total Claude cost $32.11 |
+| 2 | 2026-12-29 | preflight PASS: travels-experiences-canada-oleary v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 1, accents 1, rare-forms 6, serial-commas 4, doubled-words 3, closed-compounds 7, missing-stop 2 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The catchwords are not centred as printed (`notes_on_text`); names inside them are in lower case inside `<sc>` (shown as small capitals).

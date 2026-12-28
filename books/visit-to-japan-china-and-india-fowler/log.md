@@ -45,6 +45,7 @@ with dot leaders and ditto marks (p0210, p0234).
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-26 | PASS tools@1ae7a4e8 | 30/30, 0 real | first publication |
+| 2 | 2026-12-29 | preflight PASS: visit-to-japan-china-and-india-fowler v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, folios 1, verse-joins 1, accents 3, rare-forms 2, serial-commas 4, closed-compounds 3, after-block 2 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The revenue table of pp. 191–192 is two tables in the editions, one per printed page.

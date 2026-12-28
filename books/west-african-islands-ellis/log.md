@@ -32,6 +32,7 @@ Scan check: all 11 contact sheets and 12 pages at full size (Opus subagent), 202
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: west-african-islands-ellis v2 — 0 to fix, 41 waived; to look at: hyphen-joins 5, folios 1, quote-balance 1, accents 4, rare-forms 2, serial-commas 2, closed-compounds 5 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 None.

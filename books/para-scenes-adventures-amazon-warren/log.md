@@ -32,6 +32,7 @@ Scan check: all 8 sheets, about 20 leaves at full size and every running head by
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-23 | preflight PASS: para-scenes-adventures-amazon-warren v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 1, rare-forms 2, serial-commas 3 — tools@9be9ff84 2026-11-23 | 30/30, 0 real | first publication |
+| 2 | 2026-12-29 | preflight PASS: para-scenes-adventures-amazon-warren v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 1, rare-forms 1, serial-commas 3, closed-compounds 3 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - Paragraphs after a verse quotation are set without an indent (site-wide style); asterisk breaks show as space only (site-wide).

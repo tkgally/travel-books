@@ -37,6 +37,7 @@ Scan check: all sheets and a dozen leaves at full size by an Opus subagent 2026-
 |---|---|---|---|---|
 | 1 | 2026-11-22 | preflight PASS: yankee-yangtze-geil v1 — 0 to fix, 13 waived — tools@3a1ce6ee 2026-11-22 | 30/30, 1 real (fixed) | first publication |
 | 2 | 2026-11-29 | PASS: yankee-yangtze-geil v2 — 0 to fix, 13 waived; to look at: hyphen-joins 3, quote-balance 2, contents 1, accents 2, rare-forms 8, serial-commas 5, doubled-words 2 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “the the” (p. 307): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+| 3 | 2026-12-29 | preflight PASS: yankee-yangtze-geil v3 — 0 to fix, 13 waived; to look at: hyphen-joins 3, quote-balance 2, contents 1, accents 2, rare-forms 4, serial-commas 5, doubled-words 2, closed-compounds 7, after-block 2 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 
 ## Known issues

@@ -36,6 +36,7 @@ Scan check: all 12 sheets, the four maps and several leaves at full size, text-b
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: round-world-1870-carlisle v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 35, accents 6, rare-forms 4, serial-commas 3, doubled-words 2, image-titles 1, closed-compounds 16, two-subtitles 3 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The frontispiece world map is missing from every IA scan (said in `notes_on_text`).
