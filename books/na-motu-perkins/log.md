@@ -28,3 +28,5 @@ Scan check (Opus subagent): complete, type safe.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-28 | tools@9a7aa74 | 0 errors / 21 pages | |
+| 2 | 2026-12-28 | (preflight.txt) | 0 errors / 21 pages, text unchanged | quotation mark at p. 129 supplied |
+| 2 | 2026-12-28 | preflight PASS: na-motu-perkins v2 — 0 to fix, 3 waived; to look at: hyphen-joins 4, contents 67, note-tail 1, openings 1, verse-joins 4, accents 135, rare-forms 8, serial-commas 4, closed-compounds 8 — tools@886f04ccf 2026-12-28 | as before (text unchanged except listed fixes) | Quotation marks on p. 113 corrected: an opening single mark is supplied, and the closing single mark is kept as printed. |

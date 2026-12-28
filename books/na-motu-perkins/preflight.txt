@@ -21,8 +21,7 @@
 [       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-[ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0147: closing ” with no opening “: 'There was one of our number, the old gray-headed cooper of N'
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [look (67)] contents: entries of the printed contents with no matching heading
@@ -163,4 +162,4 @@
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: na-motu-perkins v1 — 0 to fix, 3 waived; to look at: hyphen-joins 4, quote-balance 1, contents 67, note-tail 1, openings 1, verse-joins 4, accents 135, rare-forms 8, serial-commas 4, closed-compounds 8 — tools@3cad013bf 2026-12-28
+preflight PASS: na-motu-perkins v2 — 0 to fix, 3 waived; to look at: hyphen-joins 4, contents 67, note-tail 1, openings 1, verse-joins 4, accents 135, rare-forms 8, serial-commas 4, closed-compounds 8 — tools@886f04ccf 2026-12-28

@@ -1,6 +1,6 @@
 {
  "id": "na-motu-perkins",
- "version": 1,
+ "version": 2,
  "date": "2026-12-28",
  "title": "Na Motu; or, Reef-Rovings in the South Seas",
  "subtitle": "A Narrative of Adventures at the Hawaiian, Georgian and Society Islands",
@@ -68,6 +68,11 @@
    "version": 1,
    "date": "2026-12-28",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-28",
+   "note": "Quotation marks on p. 129 corrected: an opening single mark is supplied, and the closing single mark is kept as printed."
   }
  ],
  "summary": "Edward T. Perkins, an American, sailed in the crew of a whaler and later spent time in the Hawaiian Islands and the islands around Tahiti, between 1848 and 1853. The first part is about life aboard the whale-ship, to its arrival at Maui. The second is set in Hawaii: Lahaina, Honolulu, a plantation at Ulupalakua, surveying in Kula, Molokai, and a journey to the volcano Kilauea. The third covers Raiatea, Borabora, and Tahiti, during the French protectorate and a war between rival chiefs on Raiatea. Four appendices deal with Polynesia and the Hawaiian language, statistics of the Hawaiian kingdom, the French in the Pacific, and American whaling. The spelling of island names varies, and the book describes islanders and missionaries with the attitudes of its time.",
@@ -94,13 +99,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-28",
   "pages": 21,
   "words": 8330,
   "differences": 0,
   "errors": 0,
   "fixed": 0,
-  "seed": "na-motu-perkins v1"
+  "seed": "na-motu-perkins v1",
+  "note": "text unchanged except listed fixes"
  }
 }

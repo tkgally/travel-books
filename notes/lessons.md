@@ -148,6 +148,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A pale Google-style scan can have single openings where the upright strokes are gone (*Across France in a Caravan*, 2026-12-24: four leaves unreadable even in the jp2, no other copy; book `waiting`). Ask the scan check of a pale scan to measure or look at every leaf for lost strokes, not only the pages it samples.
 - A part half-title followed by a map or plate bound before Chapter I is not taken for a part (the picture counts as content), so the later parts nest under the first: give each such half-title a `divisions` entry of kind `part` and print the contents tree before the build (*Na Motu*, 2026-12-28: caught by the rendered look).
+- A quotation mark that looks mismatched (“Kupanáha!’) may be a nested quotation with its opening ‘ left out: read the whole paragraph before marking which mark is wrong (*Na Motu* v2, 2026-12-28: the first fix was wrong; preflight `quote-balance` showed it).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 - A plate bound between a sentence ending “like this:” and the drawing it introduces: `leaf_order` reads the plate’s leaf earlier (*Camping in Crete* p. 159, 2026-12-24: caught by the rendered look).
