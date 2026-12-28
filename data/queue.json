@@ -6911,11 +6911,13 @@
    "place": "London and Cambridge",
    "publisher": "Macmillan and Co.",
    "images": 264,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: Open Library shows only 1864; one Swiss bookseller’s listing of the title could not be opened: look again before starting. Rule 4: first-hand: a stay near Wolkowysk in 1863, arrest and imprisonment at Grodno. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto scan, 500 ppi, clear. pp. 1–214 then catalogue; about 58,000 words; no plates found. Google copy sevenmonthsresi00andegoog. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 465,
