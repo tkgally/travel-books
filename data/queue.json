@@ -6875,6 +6875,68 @@
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole) has only books he illustrated; The Online Books Page: page images at HathiTrust only; a quoted-sentence web search: nothing. Rule 3: Open Library and a web search show only the 1913 edition (a London issue, Bickers, 1913, at HathiTrust). Rule 4: first-hand: the author’s journey from New York by Cuba and Jamaica to Panama, down the coast to Lima, by rail to Huancayo, then Arequipa, Cuzco, Lake Titicaca, Tiahuanaco, and La Paz, and home by Guatemala and the ports of western Mexico. Published October 1913 (copyright page). Not checked: Faded Page, Wikisource (rate-limited), WorldCat, Distributed Proofreaders.",
    "note": "University of California (Los Angeles) scan, 400 ppi, colour, very clear (seven leaves with text or pictures looked at). Page numbers followed through the OCR: pp. 3–285 all present; the 23 plates “facing” and the frontispiece are at the listed places. About 75 illustrations by the author, most of them drawings in the text, some with the text running above and below; many crops. No map. About 43,000 words; ten titled chapters, some in numbered parts; page numbers in square brackets at the foot; Spanish words in italics. Second copies pacificshoresfro01peix and cu31924020411330 (Cornell). Much of it is description of towns seen by a painter, with some history of Lima and Cuzco. Full scan check still to do."
+  },
+  {
+   "order": 463,
+   "from": "jatsi",
+   "jatsi": 116,
+   "ia": "peoplespoliticso00norm",
+   "slug": "peoples-and-politics-of-the-far-east-norman",
+   "title": "The Peoples and Politics of the Far East",
+   "author": "Henry Norman",
+   "year": 1895,
+   "place": "New York",
+   "publisher": "Charles Scribner’s Sons",
+   "images": 736,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "JATSI 116. Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: no text. Rule 3: editions of 1895–1907 and print on demand only, as far as found. Rule 4 partly met (mixed): the author’s own travels among chapters of politics and statistics; Japan is about thirty pages. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Long: xvi, 608 pp., about 214,000 words. University of Toronto scan, 400 ppi, clear. Sixty illustrations and four maps by the title page, not yet counted against the list; 144 leaves marked Delete in the scandata: check nothing is lost. Cornell copy cu31924011118449. One chapter (“Chinese Horrors”) has pictures of torture and execution. Full scan check still to do."
+  },
+  {
+   "order": 464,
+   "ia": "sevenmonthsresis00andeuoft",
+   "slug": "seven-months-in-russian-poland-anderson",
+   "title": "Seven Months’ Residence in Russian Poland in 1863",
+   "author": "Fortescue L. M. Anderson",
+   "year": 1864,
+   "place": "London and Cambridge",
+   "publisher": "Macmillan and Co.",
+   "images": 264,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: Open Library shows only 1864; one Swiss bookseller’s listing of the title could not be opened: look again before starting. Rule 4: first-hand: a stay near Wolkowysk in 1863, arrest and imprisonment at Grodno. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Toronto scan, 500 ppi, clear. pp. 1–214 then catalogue; about 58,000 words; no plates found. Google copy sevenmonthsresi00andegoog. Full scan check still to do."
+  },
+  {
+   "order": 465,
+   "ia": "fivemonthsfinewe00carbrich",
+   "slug": "five-months-fine-weather-carbutt",
+   "title": "Five Months’ Fine Weather in Canada, Western U.S., and Mexico",
+   "author": "Mary Rhodes Carbutt [Mrs. E. H. Carbutt]",
+   "year": 1889,
+   "place": "London",
+   "publisher": "Sampson Low, Marston, Searle, & Rivington",
+   "images": 296,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none; Alexander Street (subscription) does not count. Rule 3: only 1889, a 1980 entry taken to be microfiche, and print on demand. Rule 4: first-hand: New York, Canada, the Pacific coast, Mexico, 1888–89. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 500 ppi, clear (the Library of Congress copy has no title page). pp. 1–243, about 70,000 words, no chapters: titled sections to be made. Full scan check still to do."
+  },
+  {
+   "order": 466,
+   "ia": "narrativeofjourn00will",
+   "slug": "journeyings-in-the-land-of-israel-willan",
+   "title": "A Narrative of Journeyings in the Land of Israel",
+   "author": "Robert Willan",
+   "year": 1849,
+   "place": "London",
+   "publisher": "Houlston and Stoneman",
+   "images": 176,
+   "status": "queued",
+   "checked": "2026-12-28",
+   "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: only 1849 and facsimile reprints taken to be print on demand. Rule 4: first-hand: the winter of 1847–48, on foot in Palestine. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 500 ppi, colour, clear. pp. 1–158, about 43,000 words, eight chapters; a coloured vignette on the title page; many short footnotes. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -8538,6 +8600,30 @@
   {
    "title": "J. W. Anderson, Notes of Travel in Fiji and New Caledonia (1880), notestravelinfi00andegoog",
    "why": "pp. 44–45 missing from the only scan found on IA (p. 43 is followed by p. 46); otherwise promising: look again if another copy appears; 2026-12-27"
+  },
+  {
+   "title": "W. W. Mundy, Canton and the Bogue (1875), cantonboguenarra00mundrich",
+   "why": "reprinted by Guangxi Normal University Press, 2019 (rule 3); 2026-12-28"
+  },
+  {
+   "title": "Olive Percival, Mexico City: An Idler’s Note-Book (1901), mexicocityidlers00perc",
+   "why": "an e-book from Mexico’s Secretaría de Cultura (2015; language not confirmed) (rule 2); 2026-12-28"
+  },
+  {
+   "title": "Eliza Schneider, Letters from Broosa (1846), lettersfrombroos00schniala",
+   "why": "biography, essay, lists and polemic more than travel; 2026-12-28"
+  },
+  {
+   "title": "Mrs. A. Thorold, Letters from Brussels (1835), lettersfrombruss00thor",
+   "why": "padded with a language of flowers and guidebook description; 2026-12-28"
+  },
+  {
+   "title": "A. C. Forbes, A Trip to Mexico (1851), triptomexicoorre00forb",
+   "why": "the IA item’s text is another, later book; no other copy looked for; 2026-12-28"
+  },
+  {
+   "title": "Walter White, A July Holiday in Saxony, Bohemia, and Silesia (1857)",
+   "why": "Project Gutenberg 42539; 2026-12-28"
   }
  ]
 }
