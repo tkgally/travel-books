@@ -1,0 +1,199 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - note reference '*' (occurrence 1) has no note in division d014 (p0067…)
+            - note '*' on p0070 has no reference in division d015
+[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - pages→JSON text: texts differ from character 100195: …egillswhenIsmeltthewarmblood."ChapterIX.WhereinItWillBeSeenT… / …egillswhenIsmeltthewarmblood."*ChapterIX.WhereinItWillBeSeen…
+            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
+[ FAIL (6)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'fly to increase our business. [[break]] “To establish sugar or'…
+            - text: …'increase our business. [[break]] “To establish sugar or coffee'…
+            - text: …'her it can reach this extent. [[break]] “The pearl-shell fishe'…
+            - text: …'can reach this extent. [[break]] “The pearl-shell fishery of t'…
+            - text: …'t of this was sent to France. [[break]] “The three chief artic'…
+            - text: …'is was sent to France. [[break]] “The three chief articles of '…
+[       ok] straight-quotes: no straight ' or " in the text
+[ FAIL (6)] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+            - p0439:  Havre'…
+            - p0439:  Cowes, England'…
+            - p0440:  Havre'…
+            - p0478:   | Tons. | Estimated Value.'…
+            - p0478:   | Tons. | Estimated Value.'…
+            - p0478:  Total value of produce |  | $24,600 |'…
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0063: …y muscular con-|traction, he lo… (hyphen removed; check)
+            - hyphen join at p0080: …ainful predica-|ment, and givin… (hyphen removed; check)
+            - hyphen join at p0343: …Brazilian plum-|trees, whose ri… (hyphen removed; check)
+            - hyphen join at p0357: …e a pig, bread-|fruit, and taro… (hyphen removed; check) — the book prints “bread-fruit” elsewhere: keep_hyphens?
+            - hyphen join at p0398: …e in its enter-|prises as that … (hyphen removed; check)
+            - hyphen join at p0413: …ntly the small-|pox has made it… (hyphen removed; check) — the book prints “small-pox” elsewhere: keep_hyphens?
+            - (and 45 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (1)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0008: no page file
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (67)] contents: entries of the printed contents with no matching heading
+            - p0017: 'Introduction—Social Elements—A Forecastle—Our Superiors—Familiar Sketc'
+            - p0017: 'An Industrious Community—“Learning the Ropes”—A Witty Skipper—Scrub-br'
+            - p0017: 'An Unwelcome Visitor—Hope and Despair—Consolation—Death—Sequel—Farewel'
+            - p0017: 'Sunny Skies—African Isles—National Characteristics—Supplies—A Portugue'
+            - p0017: 'All Aboard—Dark Rumors—Tragical Occurrence—A Surprise—Effect upon “Old'
+            - p0017: 'Our Vulcan—Misplaced Confidence—Results—Inconstancy—Steerage Bill—A Da'
+            - p0017: 'Rio de la Plata—Oily Anticipations—The Planet Deserted—Foraging Partie'
+            - p0017: 'Professional Colloquy—Mr. Grasper’s Excitement—Mr. Short’s Humiliation'
+            - p0018: 'A Gale—Securing Prize—Cutting Gear—Perilous Situation of Mr. Easy—Mr. '
+            - p0018: 'Official Congratulations—Occupation of Messrs. Folger and Weasle—Shaks'
+            - p0018: 'Maladies—A Hospital Delivery—Dentistry—Mr. Grasper a Practitioner—His '
+            - p0018: 'Anticipation—Mr. Gurrie’s Resolution—The Home of Selkirk—Preparations—'
+            - p0018: '“Gamming”—Courtesy—Dancing—Accident to “Chips”—Professional Services i'
+            - p0018: 'Evening Tranquillity—Bathing—“Shark, O!”—Mr. Grasper’s Melancholy—Mr. '
+            - p0018: 'Disposition of Characters—Feat of O’Connor—Capitulation of Steerage Bi'
+            - p0019: 'Lahaina—Sights about Town—Interested Hospitality—Scanty Wardrobe—“John'
+            - p0019: 'A Sailor Ashore—Recognition—A Tableau—O’Connor’s Yarn—A Cosmopolite 97'
+            - p0019: 'Forming an Acquaintance—Peculiarities—An Editor’s Sanctum—Our Landlady'
+            - p0019: 'Reminiscences of the Planet—Passage Secured—The “Kammey”—Under Way—Sce'
+            - p0019: 'Mountains of Oahu—The Landscape—An “Island City” Described—Private Dwe'
+            - p0019: 'Places of Recreation—Moral Evidences—Appearance of Surrounding Country'
+            - p0019: '“Hotel de France”—Peculiarities of the Hawaiian Dialect—Native Archite'
+            - p0019: '“Long Jim” and Steve—Gossip—The Premises—Bullock-driving—Propensities '
+            - p0019: 'Social Elements—Our Nantucket Cooper—His Domestic Afflictions—A Polyne'
+            - p0020: 'In the Saddle—Ride through Kúla—Scenery at Makawáo—From Makawáo to Wai'
+            - p0020: 'A Stormy Channel—Girls of Molokái—Dissertation on Domestic Cookery—Tas'
+            - p0020: 'Sand-beach of Oluálu—A Desolate Village—Desert—Whirlwinds—Sand-clouds—'
+            - p0020: 'Loiterings with Chain and Compass—Groves of Kúla—Ascent through the Fo'
+            - p0020: 'A Gale—Bob, the Storekeeper—Effects of the Storm—The Wreck—Cause of th'
+            - p0020: 'Wrecking—Natural Dormitory—Preparations for the Morrow—A Stroll Across'
+            - p0020: 'A Holiday Ramble—Hunting Party—Pigeon-roost—Cheerless Aspect of the La'
+            - p0020: 'A Landscape—The Town—Tragic Scene in Hawaiian History—Assassination of'
+            - p0020: 'Courting—Sterile Aspect of the Shore—Imposing Spectacle—Cruising at Ra'
+            - p0021: 'Kealakekúa Bay, where Cook Fell—Tradition—Repositories of the Dead—Cou'
+            - p0021: 'An Iron-bound Shore—Native Mermaids—A Natural Ornament—Procuring Cargo'
+            - p0021: 'Heathen Relics—Affection for the Dead—Transmigration of Souls—An Unsym'
+            - p0021: 'The “Twin Giants”—Beauty and Sublimity—The Paradise of Hawaii—Hilo Bay'
+            - p0021: 'Quadrupeds and Bipeds—The Journey—Natural Scenery—Roads—The Goddess Pé'
+            - p0021: 'Night—A Fabled Divinity—Legend of Kamapúa, the Centaur of Hawaii—Desce'
+            - p0022: 'Baffling Winds—The “Eliza Mary”—Associates—Merton and Capt. Ben—Mangaí'
+            … 27 more (-v)
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (3)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0027: opening in plain type (no small or full capitals) ('To an observer from the shore, there is '); most chapters open in small capitals
+            - p0126: opening in plain type (no small or full capitals) ('As soon as it was light, the barren moun'); most chapters open in small capitals
+            - p0146: opening in plain type (no small or full capitals) ('To have seen us jogging along together i'); most chapters open in small capitals
+[ look (5)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0300: verse continued from p0299: stanzas before [6] | here [6, 16] (a stanza ending at the page foot needs no [[cont]])
+            - p0301: verse continued from p0300: stanzas before [10] | here [10, 10, 7] (a stanza ending at the page foot needs no [[cont]])
+            - p0304: verse continued from p0303: stanzas before [8, 8, 8] | here [8, 5] (a stanza ending at the page foot needs no [[cont]])
+            - p0423: verse continued from p0422: stanzas before [3] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p0424: verse continued from p0423: stanzas before [9, 6, 4] | here [3, 9, 6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (138)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0011, p0013, p0014, p0015, p0016…); à (p0131, p0150, p0259, p0359, p0365, p0396…); á (p0160)
+            - aina: aína (p0420); áina (p0422)
+            - aita: aita (p0393); aíta (p0392)
+            - aito: aito (p0288); aíto (p0339)
+            - akoni: akoni (p0123); akóni (p0141)
+            - akuas: akuas (p0189); akúas (p0139, p0179)
+            - aloha: aloha (p0111); alóha (p0131, p0140, p0155, p0189, p0196, p0209…)
+            - ana: ana (p0117, p0421); ána (p0421, p0422)
+            - aole: aóle (p0177); áole (p0138)
+            - apero: apero (p0301); apéro (p0299)
+            - apia: apia (p0409, p0415); apía (p0025, p0426, p0432)
+            - apo: apo (p0341); apó (p0023, p0340)
+            - attaches: attaches (p0185, p0194); attachés (p0249)
+            - aue: aue (p0393); aué (p0393)
+            - auguste: augusté (p0268); augúste (p0381, p0382)
+            - auwe: auwé (p0140, p0148, p0420); aúwe (p0420)
+            - bonin: bonin (p0430); bónin (p0380)
+            - borabora: borabora (p0318); borabóra (p0023, p0024, p0261, p0262, p0265, p0305…)
+            - charge: charge (p0038, p0292, p0304, p0326, p0388, p0392…); chargé (p0471)
+            - convolvulus: convolvulus (p0205); convólvulus (p0166)
+            - deshabille: deshabille (p0067, p0098, p0118, p0392); deshabillé (p0358)
+            - e: e (p0091, p0207, p0216, p0219, p0301, p0318…); é (p0257)
+            - eimeo: eimeo (p0024, p0404, p0478); eímeo (p0261)
+            - elephantiasis: elephantiasis (p0413); elephantíasis (p0354)
+            - gigot: gigot (p0254); gígot (p0109)
+            - hana: hana (p0446); hána (p0138)
+            - hapai: hapai (p0416, p0426); hapái (p0323)
+            - hau: hau (p0265); háu (p0262)
+            - havila: havila (p0296); havíla (p0023, p0281)
+            - hea: hea (p0117, p0419); heá (p0207, p0383)
+            - here: here (p0028, p0031, p0037, p0041, p0045, p0046…); hére (p0358, p0422)
+            - honuaula: honuaula (p0446); honuaúla (p0177, p0191, p0214)
+            - horo: horo (p0340); hóro (p0254)
+            - huahine: huahine (p0262, p0271, p0305, p0388); huahíne (p0022, p0247, p0248, p0261, p0262, p0367…)
+            - iaurana: iaurana (p0337); iaurána (p0269, p0319, p0375, p0393, p0394)
+            - iauranas: iauranas (p0362); iauránas (p0249, p0283, p0340, p0367)
+            - kailua: kailua (p0402); kailúa (p0198, p0199, p0200, p0201)
+            - kakou: kakou (p0420, p0421); kakóu (p0119, p0215, p0419, p0420)
+            - kamehameha: kamehameha (p0019, p0122, p0137); kamehaméha (p0021, p0122, p0129, p0154, p0162, p0166…)
+            - kanaka: kanáka (p0422); kanáká (p0210)
+            … 98 more (-v)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0189: “aud” in …er square wooden beater, aud the monotonous sound of…
+            - p0197: “th” in …a black ribbon, she wore th identical piece of gold,…
+            - p0262: “aud” in …upiti have their queens, aud Raiatéa and Borabóra the…
+[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0016: “persual” — “perusal” is common (142; a letter dropped or transposed?)
+            - p0031: “embyro” — “embryo” is common (78; a letter dropped or transposed?)
+            - p0034: “mainfold” — “manifold” is common (110; a letter dropped or transposed?)
+            - p0037: “aginst” — “against” is common (10244; a letter dropped or transposed?)
+            - p0039: “shive” — “shiver” is common (97; a letter dropped or transposed?)
+            - p0051: “polars” — “poplars” is common (193; a letter dropped or transposed?)
+            - p0064: “ulnar” — “lunar” is common (42; a letter dropped or transposed?)
+            - p0080: “harpins” — “hairpins” is common (67; a letter dropped or transposed?)
+            - p0138: “unter” — “hunter” is common (492; a letter dropped or transposed?)
+            - p0138: “eard” — “card” is common (507)
+            - p0200: “volanic” — “volcanic” is common (1008; a letter dropped or transposed?)
+            - p0392: “bou” — “bon” is common (63)
+            - p0482: “literatnre” — “literature” is common (964)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0482: “the the” in …Ganges, or flutters amid the the jungles of…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0044: “spunyarn” (the book also has it hyphenated, 2×)
+            - p0045: “breadfruit” (the book also has it hyphenated, 61×)
+            - p0121: “breadfruit” (the book also has it hyphenated, 61×)
+            - p0140: “breadfruit” (the book also has it hyphenated, 61×)
+            - p0155: “breadfruit” (the book also has it hyphenated, 61×)
+            - p0316: “footpath” (the book also has it hyphenated, 1×)
+            - p0360: “breadfruit” (the book also has it hyphenated, 61×)
+            - p0370: “crowbar” (the book also has it hyphenated, 2×)
+            - p0376: “flagstaff” (the book also has it hyphenated, 1×)
+            - p0427: “shipmaster” (the book also has it hyphenated, 1×)
+            - p0428: “intertropical” (the book also has it hyphenated, 2×)
+[ look (2)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0044: 'but we wrapped him in his blanket, and carried him on deck t'
+            - p0048: 'the huge cat-block was toggled aloft, and happening to be di'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: na-motu-perkins v1 — 19 to fix, 0 waived; to look at: hyphen-joins 7, contents 67, openings 3, verse-joins 5, accents 138, misprints 3, rare-forms 13, doubled-words 1, closed-compounds 11, after-block 2 — tools@59fb81cd6 2026-12-28
