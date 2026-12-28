@@ -43,8 +43,8 @@
             - yaraque: yaraque (p0237); yaraqué (p0022, p0362, p0365, p0375, p0379, p0380…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0121: “cocke” — “cocked” is common (145; a letter dropped or transposed?)
-            - p0147: “atten” — “attend” is common (998; a letter dropped or transposed?)
+            - p0121: “cocke” — “cocked” is common (161; a letter dropped or transposed?)
+            - p0147: “atten” — “attend” is common (1061; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …writes of Indian life, hunting, animals and birds, the rubber, t…
@@ -74,6 +74,7 @@
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: naturalist-in-the-guianas-andre v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@ef1cf7d0f 2026-12-26
+preflight PASS: naturalist-in-the-guianas-andre v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@fcc5fe375 2026-12-28

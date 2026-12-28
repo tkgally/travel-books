@@ -31,5 +31,6 @@ Scan check (Opus subagent, 2026-12-03): all 10 contact sheets, every folio by te
 |---|---|---|---|---|
 | 1 | 2026-12-03 | PASS, 0 waived — tools@64439113d | 30/30, 0 real errors | |
 | 2 | 2026-12-21 | preflight PASS: around-the-kremlin-lowth v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, caption-tail 1, accents 5, serial-commas 4, closed-compounds 10 — tools@42f51b92c 2026-12-21 | as before (text unchanged except the listed fixes) | 1 error of the re-transcription audit of 2026-12-20 corrected (small capitals, p0365) |
+| 3 | 2026-12-29 | preflight PASS: around-the-kremlin-lowth v3 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, caption-tail 1, accents 5, serial-commas 4, closed-compounds 10 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 2 printer’s errors of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues

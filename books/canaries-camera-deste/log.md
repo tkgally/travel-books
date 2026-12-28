@@ -31,5 +31,6 @@ Notes: two-line drop capitals at chapter openings; no footnotes or tables; rows 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-28 | preflight PASS: canaries-camera-deste v1 — 0 to fix, 1 waived; to look at: hyphen-joins 4, folios 1, openings 2, accents 16, rare-forms 7, serial-commas 6, missing-stop 5 — tools@40bef9e1 2026-11-28 | 28/28; 0 real errors / 6 pages | waiver: leaves p0007 (IA placard). Spot-read: 7 edits (title page lines, an opening, a quotation mark marked); rendered look: the Pépé caption's credit line given a stop. Total model cost $40.64 |
+| 2 | 2026-12-29 | preflight PASS: canaries-camera-deste v2 — 0 to fix, 1 waived; to look at: hyphen-joins 4, folios 1, openings 2, accents 16, rare-forms 3, serial-commas 6, doubled-words 3, closed-compounds 4, after-block 1, missing-stop 5 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues

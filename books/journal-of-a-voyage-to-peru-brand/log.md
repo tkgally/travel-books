@@ -26,9 +26,12 @@ Scan check (subagent): all sheets looked at; no damage.
 | Re-transcription check | 2026-12-27 | Opus | 21 | 2.1 |
 
 ## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
 | Version | Date | Preflight | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-27 | PASS | 0 errors / 21 pages / 3,829 words | First publication |
+| 2 | 2026-12-29 | preflight PASS: journal-of-a-voyage-to-peru-brand v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, contents 11, accents 7, rare-forms 1, serial-commas 1, closed-compounds 5, missing-stop 2 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - “occured” (p. 212) is left as printed.

@@ -47,6 +47,7 @@ Scan check (Opus subagent, 2026-11-27): all sheets; folios on nearly every leaf;
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: notes-on-the-late-expedition-whittingham v2 — 0 to fix, 2 waived; to look at: hyphen-joins 7, folios 2, accents 3, serial-commas 3, doubled-words 1, closed-compounds 6, after-block 1 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The advertisements' own page numbers restart (preflight `folios` look items p0325, p0329): as printed.

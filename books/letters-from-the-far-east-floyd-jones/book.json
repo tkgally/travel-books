@@ -1,7 +1,7 @@
 {
  "id": "letters-from-the-far-east-floyd-jones",
- "version": 1,
- "date": "2026-11-22",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Letters from the Far East",
  "subtitle": "Being Impressions of a Tour around the World by Way of England, India, China, and Japan during 1885–86",
  "short_title": "Letters from the Far East",
@@ -101,6 +101,11 @@
    "version": 1,
    "date": "2026-11-22",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "notes_on_text": [
@@ -109,11 +114,12 @@
  ],
  "omitted_from_reading": "The printed contents, the list of illustrations, and the list of errata are in the JSON only.",
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-22",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

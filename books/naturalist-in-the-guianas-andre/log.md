@@ -74,6 +74,7 @@ p0383 (294), p0391 (300).
 |---|---|---|---|---|
 | 1 | 2026-12-26 | preflight PASS: naturalist-in-the-guianas-andre v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@ef1cf7d0f 2026-12-26 | re-transcription 0 errors / 21 pages / 6,513 words (1 differences, 0 fixed) | First publication. |
 | 1 | 2026-12-26 | preflight PASS: naturalist-in-the-guianas-andre v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@ef1cf7d0f 2026-12-26 | re-transcription 0 errors / 21 pages / 6,513 words (1 difference) | First publication. |
+| 2 | 2026-12-29 | preflight PASS: naturalist-in-the-guianas-andre v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, accents 7, rare-forms 2, serial-commas 2, closed-compounds 13 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Publication
 

@@ -1,7 +1,7 @@
 {
  "id": "across-central-america-boddam-whetham",
- "version": 2,
- "date": "2026-11-29",
+ "version": 3,
+ "date": "2026-12-29",
  "title": "Across Central America",
  "short_title": "Across Central America",
  "authors": [
@@ -42,6 +42,11 @@
    "version": 2,
    "date": "2026-11-29",
    "note": "A printer’s error marked: “ride ride” (leaf p0103) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "period": "1875–76",
@@ -148,7 +153,7 @@
   "p0224"
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-28",
   "pages": 6,
   "recall": "30/30",

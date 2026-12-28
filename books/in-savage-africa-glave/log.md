@@ -35,6 +35,7 @@ Scan check: all 7 sheets and about 30 leaves at full size by an Opus subagent 20
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-23 | preflight PASS: in-savage-africa-glave v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, accents 8, rare-forms 6, serial-commas 2 — tools@0bb8142b 2026-11-23 | 30/30 + 4/4 (OCR page), 0 real | first publication |
+| 2 | 2026-12-29 | preflight PASS: in-savage-africa-glave v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, accents 8, rare-forms 4, serial-commas 2, doubled-words 6, closed-compounds 16, two-subtitles 12 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 5 printer’s errors of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The cover picture shows a library barcode label in its corner.

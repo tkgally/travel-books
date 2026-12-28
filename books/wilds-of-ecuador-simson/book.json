@@ -1,7 +1,7 @@
 {
  "id": "wilds-of-ecuador-simson",
- "version": 2,
- "date": "2026-11-28",
+ "version": 3,
+ "date": "2026-12-29",
  "title": "Travels in the Wilds of Ecuador, and the Exploration of the Putumayo River",
  "short_title": "Travels in the Wilds of Ecuador",
  "authors": [
@@ -37,6 +37,11 @@
    "version": 2,
    "date": "2026-11-28",
    "note": "The publisher’s catalogue at the end no longer begins with lines shown at the end of the last chapter."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "divisions": [
@@ -110,7 +115,7 @@
   "On one page of the publisher’s catalogue (p. 30) letters lost at the inner margin of the scan are supplied, and one price that cannot be read is marked as a gap."
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-27",
   "pages": 6,
   "recall": "29/30",

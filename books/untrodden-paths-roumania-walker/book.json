@@ -1,7 +1,7 @@
 {
  "id": "untrodden-paths-roumania-walker",
- "version": 1,
- "date": "2026-11-29",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Untrodden Paths in Roumania",
  "short_title": "Untrodden Paths in Roumania",
  "authors": [
@@ -35,6 +35,11 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "frontispiece": "p0008-1",
@@ -86,12 +91,13 @@
   "Romanian names are spelled, and accented, as printed, which is not always the same way in different places."
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-29",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  },
  "ornaments": [
   "p0375-1"

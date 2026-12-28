@@ -1,7 +1,7 @@
 {
  "id": "padre-in-partibus-reith",
- "version": 1,
- "date": "2026-11-28",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "A Padre in Partibus",
  "subtitle": "Being Notes and Impressions of a Brief Holiday Tour through Java, the Eastern Archipelago and Siam",
  "short_title": "A Padre in Partibus",
@@ -33,6 +33,11 @@
    "version": 1,
    "date": "2026-11-28",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "divisions": [
@@ -238,12 +243,13 @@
   "p0245-1"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-28",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  },
  "keep_hyphens": [
   "p0092",

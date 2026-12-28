@@ -1,7 +1,7 @@
 {
  "id": "on-trek-in-the-transvaal-roche",
- "version": 1,
- "date": "2026-12-06",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "On Trek in the Transvaal",
  "subtitle": "Or, Over Berg and Veldt in South Africa",
  "short_title": "On Trek in the Transvaal",
@@ -37,6 +37,11 @@
    "version": 1,
    "date": "2026-12-06",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "divisions": [
@@ -82,7 +87,7 @@
  },
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-06",
   "pages": 24,
   "words": 4945,
@@ -90,7 +95,7 @@
   "errors": 6,
   "fixed": 6,
   "seed": "on-trek-in-the-transvaal-roche v1",
-  "note": "5 of the 6 errors on two pages of the publisher’s advertisements (small capitals, a ditto rule, italics, a semicolon); 20 more pages checked (seed “on-trek-in-the-transvaal-roche v1 more”, 4,247 words): 0 errors"
+  "note": "text unchanged except listed fixes"
  },
  "keep_hyphens": [
   "p0111"

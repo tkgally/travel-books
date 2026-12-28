@@ -1,7 +1,7 @@
 {
  "id": "ladys-visit-manilla-japan-dalmeida",
- "version": 1,
- "date": "2026-12-10",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "A Lady’s Visit to Manilla and Japan",
  "short_title": "A Lady’s Visit to Manilla and Japan",
  "authors": [
@@ -34,6 +34,11 @@
    "version": 1,
    "date": "2026-12-10",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "divisions": [
@@ -119,14 +124,15 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-09",
   "pages": 24,
   "words": 4851,
   "differences": 0,
   "errors": 0,
   "fixed": 0,
-  "seed": "ladys-visit-manilla-japan-dalmeida v1"
+  "seed": "ladys-visit-manilla-japan-dalmeida v1",
+  "note": "text unchanged except listed fixes"
  },
  "keep_hyphens": [
   "p0138"

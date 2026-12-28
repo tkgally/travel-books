@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0103: … we sought dis-|traction in stu… (hyphen removed; check)
             - hyphen join at p0274: … after a scrim-|mage to fall, t… (hyphen removed; check)
@@ -24,8 +24,11 @@
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
@@ -52,14 +55,10 @@
             - the: the (p0005, p0009, p0011, p0015, p0016, p0017…); thé (p0115)
             - time: time (p0021, p0028, p0037, p0043, p0044, p0045…); timé (p0017, p0272, p0275, p0277, p0278, p0279…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0059: “esitate” — “hesitate” is common (73; a letter dropped or transposed?)
-            - p0090: “coney” — “convey” is common (258; a letter dropped or transposed?)
-            - p0182: “nighbourhood” — “neighbourhood” is common (627; a letter dropped or transposed?)
-            - p0283: “totting” — “trotting” is common (53; a letter dropped or transposed?)
-            - p0309: “stele” — “steel” is common (206; a letter dropped or transposed?)
-            - p0339: “bumble” — “humble” is common (257)
-            - p0340: “pince” — “prince” is common (245; a letter dropped or transposed?)
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0059: “esitate” — “hesitate” is common (285; a letter dropped or transposed?)
+            - p0182: “nighbourhood” — “neighbourhood” is common (1998; a letter dropped or transposed?)
+            - p0283: “totting” — “trotting” is common (212; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …them on Tenerife (“Teneriffe”), with shorter stays on La Palma and Grand Canary. She tr…
@@ -69,13 +68,31 @@
             - book.json summary: …das and the ascent of the Peak, Santa Cruz de la Palma and its pine woods, and …
             - book.json omitted_from_reading: …The half-title, the printed contents and list of illustration…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0073: “to to” in …t is known as the Pew-er-to to some of our…
+            - p0232: “Toddle toddle” in …f the Humboldt Kurhaus. Toddle toddle, jingle…
+            - p0232: “jingle jingle” in …Kurhaus. Toddle toddle, jingle jingle, go the…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0092: “widespread” (the book also has it hyphenated, 1×)
+            - p0279: “headdress” (the book also has it hyphenated, 1×)
+            - p0305: “winepresses” (the book also has it hyphenated, 1×)
+            - p0341: “rearrange” (the book also has it hyphenated, 1×)
+[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+            - p0090: 'and so through the week.'
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0109: “these He” in …y made another race, and these He condemned to perpet…
             - p0109: “first He” in …petual servitude. To the first He gave all the f…
             - p0109: “second He” in …e all the flocks, to the second He gave nothing—d…
             - p0203: “resting His” in …ting upon a low seat and resting His head upon His…
             - p0203: “after His” in …h broken, bleeding knees after His fall on the ro…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: canaries-camera-deste v1 — 0 to fix, 1 waived; to look at: hyphen-joins 4, folios 1, openings 2, accents 16, rare-forms 7, serial-commas 6, missing-stop 5 — tools@40bef9e1 2026-11-28
+preflight PASS: canaries-camera-deste v2 — 0 to fix, 1 waived; to look at: hyphen-joins 4, folios 1, openings 2, accents 16, rare-forms 3, serial-commas 6, doubled-words 3, closed-compounds 4, after-block 1, missing-stop 5 — tools@fcc5fe375 2026-12-28

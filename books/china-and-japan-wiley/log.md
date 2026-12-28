@@ -58,6 +58,7 @@ by the session.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: china-and-japan-wiley v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, contents 1, openings 1, accents 2, misprints 2, rare-forms 1, serial-commas 3, doubled-words 1, closed-compounds 8 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 3 printer’s errors of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The scan cuts the outer border of the engraving on p0117 (p. 109). Captions are typed in upper and lower case (printed in capitals).

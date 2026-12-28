@@ -41,6 +41,7 @@ Notes: running heads; signature marks (“VOL. I. 19”) to drop; statistical ta
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 2 | 2026-11-29 | PASS: east-by-west-lucy v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, accents 10, rare-forms 4, serial-commas 2, doubled-words 4, missing-stop 3 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “a a” (p. 223); “say say” (p. 28): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+| 3 | 2026-12-29 | preflight PASS: east-by-west-lucy v3 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, openings 2, accents 10, rare-forms 4, serial-commas 2, doubled-words 4, closed-compounds 22, missing-stop 3 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 
 ## Known issues
