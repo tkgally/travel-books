@@ -1,0 +1,66 @@
+{
+ "id": "na-motu-perkins",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Na Motu; or, Reef-Rovings in the South Seas",
+ "subtitle": "A Narrative of Adventures at the Hawaiian, Georgian and Society Islands",
+ "short_title": "Na Motu",
+ "authors": [
+  {
+   "name": "Edward T. Perkins",
+   "sort": "Perkins, Edward T."
+  }
+ ],
+ "place": "New York",
+ "publisher": "Pudney & Russell",
+ "year": 1854,
+ "edition_statement": "First edition",
+ "regions": [
+  "Hawaii",
+  "French Polynesia",
+  "Pacific Ocean"
+ ],
+ "period": "1848–53",
+ "source": {
+  "ia_identifier": "namotuorreefrovi00perkrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   499,
+   500,
+   501,
+   502,
+   503
+  ]
+ },
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0007-1",
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ]
+}
