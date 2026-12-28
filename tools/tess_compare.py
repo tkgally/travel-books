@@ -110,6 +110,20 @@ def word_items(leaf, fwords, twords, counts, common=20, rare=1):
     return out
 
 
+def drop_long_s(items, least=100):
+    """In a book printed with the long s, tesseract reads it as f: leave out the items that differ only by the file's s
+    where tesseract has f. Done only when there are at least `least` of them, so that a modern book's list is whole (a
+    file's f where tesseract has s is always kept: a long s misread as f by the draft)."""
+    def only_long_s(item):
+        m = re.search(r"file “(.*?)”, tesseract “(.*?)”", item)
+        if not m:
+            return False
+        f, t = (re.sub(r"^[\W_]+|[\W_]+$", "", w).lower() for w in m.groups())
+        return len(f) == len(t) and f != t and all(a == b or (a == "s" and b == "f") for a, b in zip(f, t))
+    kept = [i for i in items if not only_long_s(i)]
+    return kept if len(items) - len(kept) >= least else items
+
+
 def passage_items(leaf, fwords, twords, counts, least=6):
     """Passages of at least `least` words that one reading has and the other lacks: a line or paragraph the draft lost,
     or one it typed twice (docstring, 5). Words that stand in the other reading in another place (a caption, a note, a
@@ -262,6 +276,7 @@ def main():
         words += word_items(leaf, file_words(t), tw, counts)
         empty += empty_items(leaf, file_words(t), tw)
         passages += passage_items(leaf, file_words(t), tw, counts)
+    words = drop_long_s(words)
     pitch = pitch_items(pitches, texts, a.pitch)
     pitch += [i for i in run_items(bases, texts, ratio=a.run_ratio, min_gaps=a.run) if i.split(":")[0] not in
               {j.split(":")[0] for j in pitch}]
