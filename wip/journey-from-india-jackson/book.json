@@ -205,7 +205,8 @@
   "The folding map at the front is photographed folded in the scan and is not included.",
   "Printed p. 94 and p. 212 are read from a second Internet Archive copy of the same edition (journeyfromindi01jackgoog), because a pencil lies across the first copy’s p. 94 and a smear crosses p. 212.",
   "The plates are printed sideways in the book and are turned upright here. They have no printed captions.",
-  "The contents entries are added for this edition; the book has no chapters or printed contents."
+  "The contents entries are added for this edition; the book has no chapters or printed contents.",
+  "The date heading on p. 174 prints “August 5” (a worn figure) for Thursday, August 3; it is left as printed."
  ],
  "history": [
   {
@@ -213,5 +214,16 @@
    "date": "2026-12-28",
    "note": "First publication."
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-28",
+  "pages": 21,
+  "words": 3366,
+  "differences": 2,
+  "errors": 1,
+  "fixed": 1,
+  "seed": "journey-from-india-jackson v1"
+ }
 }

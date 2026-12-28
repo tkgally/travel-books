@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "journey-from-india-jackson",
+ "bookdir": "wip/journey-from-india-jackson",
+ "version": 1,
+ "seed": "journey-from-india-jackson v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 45505,
+ "strata": {
+  "book": {
+   "words": 45505,
+   "pages": 289,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0018",
+   "words": 166,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0037",
+   "words": 172,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0056",
+   "words": 143,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0069",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0092",
+   "words": 158,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0096",
+   "words": 179,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0104",
+   "words": 153,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0107",
+   "words": 162,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0136",
+   "words": 170,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0160",
+   "words": 152,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0164",
+   "words": 163,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0169",
+   "words": 161,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0177",
+   "words": 175,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0203",
+   "words": 150,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0229",
+   "words": 156,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0239",
+   "words": 128,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0262",
+   "words": 141,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0275",
+   "words": 149,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0297",
+   "words": 143,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0312",
+   "words": 137,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "journey-from-india-jackson",
+   "leaf": "p0315",
+   "words": 267,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
