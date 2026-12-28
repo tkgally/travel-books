@@ -12,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0122: …rest and brush-|wood. I looked … (hyphen removed; check)
             - hyphen join at p0369: …and is a Metro-|politan Graduat… (hyphen removed; check)
@@ -168,4 +167,4 @@
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: peoples-and-politics-of-the-far-east-norman v1 — 1 to fix, 0 waived; to look at: hyphen-joins 3, quote-balance 1, contents 33, openings 1, accents 38, rare-forms 18, serial-commas 3, doubled-words 1, closed-compounds 19 — tools@e93861c42 2026-12-28
+preflight PASS: peoples-and-politics-of-the-far-east-norman v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, quote-balance 1, contents 33, openings 1, accents 38, rare-forms 18, serial-commas 3, doubled-words 1, closed-compounds 19 — tools@a0612d258 2026-12-28
