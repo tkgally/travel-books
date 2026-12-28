@@ -1,7 +1,7 @@
 {
  "id": "to-the-andes-macfarlane",
- "version": 1,
- "date": "2026-12-11",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "To the Andes; Being a Sketch of a Trip to South America; with Observations by the Way on the Family, the Church and the State",
  "short_title": "To the Andes",
  "authors": [
@@ -54,6 +54,11 @@
    "version": 1,
    "date": "2026-12-11",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "divisions": [
@@ -84,13 +89,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-10",
   "pages": 24,
   "words": 7207,
   "differences": 1,
   "errors": 0,
   "fixed": 0,
-  "seed": "to-the-andes-macfarlane v1"
+  "seed": "to-the-andes-macfarlane v1",
+  "note": "text unchanged except listed fixes"
  }
 }

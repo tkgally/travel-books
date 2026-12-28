@@ -32,5 +32,6 @@ Notes: chapter summaries in small capitals (fuller than in the Contents); drop c
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-28 | preflight PASS: padre-in-partibus-reith v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 22, accents 2, rare-forms 13, serial-commas 4, missing-stop 1 — tools@e952a512 2026-11-28 | 30/30; 0 real errors / 6 pages | spot-read: 17 printed errors marked, openings, summaries; rendered look: the Note's contents entry made to match its heading. Total model cost $26.24 |
+| 2 | 2026-12-29 | preflight PASS: padre-in-partibus-reith v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 22, openings 1, accents 2, rare-forms 8, serial-commas 4, doubled-words 3, closed-compounds 18, missing-stop 1 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues

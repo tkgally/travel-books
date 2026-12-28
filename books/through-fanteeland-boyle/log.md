@@ -32,6 +32,7 @@ Scan check: all 12 sheets, about 20 leaves at full size, folios by OCR of every 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-29 | PASS: through-fanteeland-boyle v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, accents 1, rare-forms 7, serial-commas 5 — tools@4f41aa34 | 30/30; 0 real errors of 6 pages | first publication |
+| 2 | 2026-12-29 | preflight PASS: through-fanteeland-boyle v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, accents 1, rare-forms 5, serial-commas 5, closed-compounds 14 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The footnote of pp. 84–85 (an official document with signatures) runs as one paragraph (no paragraphs in notes yet).

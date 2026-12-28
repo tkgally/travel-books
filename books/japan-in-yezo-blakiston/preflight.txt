@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0132: …due to the pub-|lishers of what… (hyphen removed; check)
             - (and 4 joins giving a word the book prints whole elsewhere: not listed)
@@ -22,6 +22,7 @@
 [ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
             - p0121: closing ” with no opening “: 'A peculiar and very noticeable feature on the lower Iskari a'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [look (15)] contents: entries of the printed contents with no matching heading
             - p0012: 'Retrospect of Hakodate: Modern facilities for travel: Shanghai to Japa'
             - p0012: 'Impressions on landing in Yezo: Peninsula of Hakodate: Active Volcanos'
@@ -39,6 +40,7 @@
             - p0013: 'The Iskari valley: Tributaries of the Iskari: Poronai coal region: Mr.'
             - p0013: 'Sapporo and its vicinity: Works of colonization commission: Sapporo cl'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [ look (7)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
             - p0016: after the notes: '# II.'
@@ -60,24 +62,65 @@
             - resume: resume (p0049, p0098, p0115); résumé (p0054)
             - yunai: yunai (p0071); yûnai (p0071)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0031: “inu” — “inn” is common (865)
-            - p0045: “tate” — “fate” is common (646)
-            - p0059: “maste” — “master” is common (1251; a letter dropped or transposed?)
-            - p0084: “treed” — “freed” is common (104)
-            - p0121: “hankers” — “bankers” is common (48)
-            - p0123: “souther” — “southern” is common (1133; a letter dropped or transposed?)
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0045: “tate” — “fate” is common (1310)
+            - p0059: “braken” — “bracken” is common (59; a letter dropped or transposed?)
+            - p0059: “maste” — “master” is common (2993; a letter dropped or transposed?)
+            - p0070: “ostentations” — “ostentatious” is common (58)
+            - p0080: “delinetion” — “delineation” is common (47; a letter dropped or transposed?)
+            - p0084: “treed” — “freed” is common (209)
+            - p0123: “souther” — “southern” is common (2160; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …Thomas Wright Blakiston, a former army officer who traded and lived at Hakodate fo…
             - book.json summary: …writes of routes and distances, harbours and fisheries, the Ainu,…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (1)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0019: “on on” in …however, managed to hold-on on deck, and b…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (33)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0017: “teapot” (the book also has it hyphenated, 1×)
+            - p0022: “zigzag” (the book also has it hyphenated, 9×)
+            - p0030: “treadmill” (the book also has it hyphenated, 1×)
+            - p0032: “forefathers” (the book also has it hyphenated, 1×)
+            - p0035: “lighthouse” (the book also has it hyphenated, 2×)
+            - p0040: “storehouses” (the book also has it hyphenated, 7×)
+            - p0042: “storehouses” (the book also has it hyphenated, 7×)
+            - p0042: “storehouses” (the book also has it hyphenated, 7×)
+            - p0044: “shoreline” (the book also has it hyphenated, 10×)
+            - p0044: “northwest” (the book also has it hyphenated, 52×)
+            - p0049: “storehouse” (the book also has it hyphenated, 3×)
+            - p0061: “southeastern” (the book also has it hyphenated, 4×)
+            - p0061: “honeycombed” (the book also has it hyphenated, 1×)
+            - p0063: “reopening” (the book also has it hyphenated, 1×)
+            - p0063: “postmasters” (the book also has it hyphenated, 1×)
+            - p0078: “cuttlefish” (the book also has it hyphenated, 2×)
+            - p0083: “lighthouse” (the book also has it hyphenated, 2×)
+            - p0085: “blackberry” (the book also has it hyphenated, 1×)
+            - p0089: “hardwood” (the book also has it hyphenated, 3×)
+            - p0092: “storehouse” (the book also has it hyphenated, 3×)
+            - p0094: “sandpipers” (the book also has it hyphenated, 1×)
+            - p0096: “hardwood” (the book also has it hyphenated, 3×)
+            - p0099: “storehouses” (the book also has it hyphenated, 7×)
+            - p0099: “northwest” (the book also has it hyphenated, 52×)
+            - p0100: “boatsheds” (the book also has it hyphenated, 1×)
+            - p0102: “midway” (the book also has it hyphenated, 1×)
+            - p0102: “recrossing” (the book also has it hyphenated, 1×)
+            - p0103: “framework” (the book also has it hyphenated, 1×)
+            - p0105: “seashore” (the book also has it hyphenated, 9×)
+            - p0105: “coastline” (the book also has it hyphenated, 9×)
+            - p0121: “watercourses” (the book also has it hyphenated, 1×)
+            - p0123: “townspeople” (the book also has it hyphenated, 1×)
+            - p0124: “standpoint” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: japan-in-yezo-blakiston v1 — 0 to fix, 3 waived; to look at: hyphen-joins 2, quote-balance 1, contents 15, note-tail 7, accents 5, rare-forms 6, serial-commas 2, doubled-words 1 — tools@5f64fa495 2026-12-03
+preflight PASS: japan-in-yezo-blakiston v2 — 0 to fix, 3 waived; to look at: hyphen-joins 2, quote-balance 1, contents 15, note-tail 7, accents 5, rare-forms 7, serial-commas 2, doubled-words 1, closed-compounds 33 — tools@fcc5fe375 2026-12-28

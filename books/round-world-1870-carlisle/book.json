@@ -1,7 +1,7 @@
 {
  "id": "round-world-1870-carlisle",
- "version": 1,
- "date": "2026-11-29",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Round the World in 1870",
  "subtitle": "An Account of a Brief Tour Made through India, China, Japan, California, and South America",
  "short_title": "Round the World in 1870",
@@ -26,6 +26,11 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "regions": [
@@ -96,11 +101,12 @@
   "p0290"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-29",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

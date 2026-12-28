@@ -33,6 +33,7 @@ Scan check (Opus subagent, 2026-12-03): all 4 sheets, every folio, every leaf's 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-03 | PASS, 3 waived (leaves: the owner's handwritten index) — tools@5f64fa495 | 29/30, 0 real errors | |
+| 2 | 2026-12-29 | preflight PASS: japan-in-yezo-blakiston v2 — 0 to fix, 3 waived; to look at: hyphen-joins 2, quote-balance 1, contents 15, note-tail 7, accents 5, rare-forms 7, serial-commas 2, doubled-words 1, closed-compounds 33 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - p0121 “‘across country”: mismatched marks as printed (quote-balance lists it).

@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0165: …mandarins down-|wards (or shall… (hyphen removed; check)
             - hyphen join at p0376: … it was accumu-|lating for itse… (hyphen removed; check)
@@ -23,6 +23,7 @@
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [look (35)] contents: entries of the printed contents with no matching heading
             - p0014: 'Gibraltar—Malta—Alexandria—The Isthmus of Suez—The Red Sea—Aden—Point '
             - p0014: 'First Impressions—The Midân—The Burning Ghât—The Bazaar—Hockey—The Bot'
@@ -60,6 +61,8 @@
             - p0019: 'The Bay—The City—The Negroes—Botafogo—Tijuca—Chinese View—Ray’s View—U'
             - p0019: 'St. Paul’s Rocks—St. Vincent—Teneriffe—Lisbon—Finisterre—The Bay of Bi'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
@@ -74,25 +77,51 @@
             - me: me (p0038, p0242); mé (p0239, p0244)
             - taj: taj (p0015); tâj (p0086, p0087, p0088)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0030: “searing” — “swearing” is common (61; a letter dropped or transposed?)
-            - p0126: “tallo” — “tallow” is common (42; a letter dropped or transposed?)
-            - p0329: “statu” — “statue” is common (311; a letter dropped or transposed?)
-            - p0341: “huger” — “hunger” is common (163; a letter dropped or transposed?)
-            - p0396: “easing” — “ceasing” is common (57; a letter dropped or transposed?)
-            - p0413: “siu” — “sin” is common (201)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0030: “searing” — “swearing” is common (151; a letter dropped or transposed?)
+            - p0126: “tallo” — “tallow” is common (116; a letter dropped or transposed?)
+            - p0278: “steepy” — “steeply” is common (102; a letter dropped or transposed?)
+            - p0329: “statu” — “statue” is common (895; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: … of Trinity College, Cambridge, left Southampton on Christmas Day 1869 and was back in England …
             - book.json summary: … England thirteen months later, having gone round the world by steamer and rail. The book is ta…
             - book.json summary: …uth by Panama, Peru, and Chile, through the Strait of Magellan to Uruguay and Argentina, and home …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (2)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0125: “chow chow” in …one China boy, he makee chow chow, chop cho…
             - p0125: “chop chop” in …boy, he makee chow chow, chop chop.’ You wil…
+[ look (1)] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+            - p0350: 'Folding map titled “The Provinces of the Rio de la Plata”, covering Ch'
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (16)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0048: “riverside” (the book also has it hyphenated, 2×)
+            - p0061: “sandbanks” (the book also has it hyphenated, 1×)
+            - p0116: “coastline” (the book also has it hyphenated, 6×)
+            - p0117: “coastline” (the book also has it hyphenated, 6×)
+            - p0118: “shopkeeping” (the book also has it hyphenated, 2×)
+            - p0120: “frameworks” (the book also has it hyphenated, 1×)
+            - p0148: “sandhills” (the book also has it hyphenated, 1×)
+            - p0167: “gunboat” (the book also has it hyphenated, 2×)
+            - p0190: “coastline” (the book also has it hyphenated, 6×)
+            - p0242: “watercourse” (the book also has it hyphenated, 1×)
+            - p0296: “storehouse” (the book also has it hyphenated, 1×)
+            - p0329: “sheepskins” (the book also has it hyphenated, 1×)
+            - p0349: “semicircular” (the book also has it hyphenated, 1×)
+            - p0358: “midstream” (the book also has it hyphenated, 2×)
+            - p0377: “reaction” (the book also has it hyphenated, 1×)
+            - p0378: “thoroughbred” (the book also has it hyphenated, 2×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[ look (3)] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+            - p0071: 2 summary paragraphs, the contents entry shows the first
+            - p0083: 2 summary paragraphs, the contents entry shows the first
+            - p0092: 2 summary paragraphs, the contents entry shows the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: round-world-1870-carlisle v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 35, accents 6, rare-forms 6, serial-commas 3, doubled-words 2 — tools@cc07cfcb 2026-11-29
+preflight PASS: round-world-1870-carlisle v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, contents 35, accents 6, rare-forms 4, serial-commas 3, doubled-words 2, image-titles 1, closed-compounds 16, two-subtitles 3 — tools@36b78c6f9 2026-12-28

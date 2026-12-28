@@ -31,5 +31,6 @@ Scan check (Opus subagent, 2026-12-10): all sheets, folios followed through, edg
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-10 | preflight PASS: ladys-visit-manilla-japan-dalmeida v1 — 0 to fix, 0 waived — tools@a5b9007a8 | re-transcription 0 errors / 24 pages / 4,851 words (0 differences) | scan check, crops, spot-read (16 edits), rendered look by Opus subagents |
+| 2 | 2026-12-29 | preflight PASS: ladys-visit-manilla-japan-dalmeida v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, caption-tail 1, verse-joins 1, accents 6, rare-forms 1, serial-commas 6, doubled-words 1, closed-compounds 8 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues

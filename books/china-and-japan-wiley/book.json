@@ -1,7 +1,7 @@
 {
  "id": "china-and-japan-wiley",
- "version": 1,
- "date": "2026-12-02",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "China and Japan",
  "subtitle": "A Record of Observations Made during a Residence of Several Years in China, and a Tour of Official Visitation to the Missions of Both Countries in 1877–78",
  "short_title": "China and Japan",
@@ -47,6 +47,11 @@
    "version": 1,
    "date": "2026-12-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 3 printer’s errors of a tripled or wrong letter, reported by a reader."
   }
  ],
  "frontispiece": "p0008-1",
@@ -164,11 +169,12 @@
   "p0459"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-12-02",
   "pages": 6,
   "recall": "29/29",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

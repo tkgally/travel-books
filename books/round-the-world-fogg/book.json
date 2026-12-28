@@ -1,7 +1,7 @@
 {
  "id": "round-the-world-fogg",
- "version": 2,
- "date": "2026-11-29",
+ "version": 3,
+ "date": "2026-12-29",
  "title": "“Round the World.”",
  "subtitle": "Letters from Japan, China, India, and Egypt",
  "short_title": "Round the World",
@@ -101,6 +101,11 @@
    "version": 2,
    "date": "2026-11-29",
    "note": "Printer’s errors marked: “and and” (p. 24); “Hong Hong” for “Hong Kong” (leaf p0178); “the the” (p. 116); “the the” (leaf p0223); “the the” (p. 200); “and and” (p. 226) (a word printed twice; found by the new preflight list `doubled-words` at the review after 135 books, checked on the scan)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "frontispiece": "p0010-1",
@@ -442,7 +447,7 @@
   "subtitles": "all"
  },
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-28",
   "pages": 6,
   "recall": "30/30",

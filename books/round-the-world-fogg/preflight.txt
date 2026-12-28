@@ -12,7 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0044: …perished miser-|ably on the way… (hyphen removed; check)
             - hyphen join at p0125: …'s feat at Rox-|bury, in Revolu… (hyphen removed; check)
@@ -25,11 +25,14 @@
             - p0171: closing ” with no opening “: 'The motley population of Hong Kong includes a large proporti'
             - p0314: closing ” with no opening “: 'Fifty miles above Perim, on the east coast, we pass within s'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [ look (3)] contents: entries of the printed contents with no matching heading
             - p0017: 'Number Three.'
             - p0021: 'Return Southward; Jubbalpore; Legend of the Nerbudda; The Marble Rocks'
             - p0021: 'From Bombay to Suez; The “Arabia;” My Fellow Passengers; “Susianna;” T'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
@@ -40,27 +43,99 @@
 [ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0029: “th” in …the credit of giving us th  best supper of tender s…
             - p0162: “ean” in …eir male competitors. I  ean over the rail, and befor…
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0162: “ean” — “can” is common (9041)
-            - p0170: “refered” — “referred” is common (255; a letter dropped or transposed?)
-            - p0213: “clining” — “clinging” is common (140; a letter dropped or transposed?)
-            - p0236: “strin” — “string” is common (312; a letter dropped or transposed?)
-            - p0313: “boney” — “honey” is common (143)
-            - p0361: “piaster” — “plaster” is common (124)
+[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0162: “ean” — “can” is common (25859)
+            - p0170: “refered” — “referred” is common (692; a letter dropped or transposed?)
+            - p0213: “prevading” — “pervading” is common (100; a letter dropped or transposed?)
+            - p0213: “clining” — “clinging” is common (347; a letter dropped or transposed?)
+            - p0233: “crannie” — “crannies” is common (44; a letter dropped or transposed?)
+            - p0236: “strin” — “string” is common (907; a letter dropped or transposed?)
+            - p0280: “sacrophagi” — “sarcophagi” is common (75; a letter dropped or transposed?)
+            - p0313: “boney” — “honey” is common (344)
+            - p0345: “devrish” — “dervish” is common (57; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …utta by Benares, Lucknow, Agra, and Delhi to the hills at Mussoorie and Simla and to Bombay,…
             - book.json summary: … to Bombay, and ended in Egypt, at Cairo and the Pyramids. The bo…
             - book.json summary: … for his friends, not for sale, with mounted photographs and a list of errata for…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
 [       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
 [ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
             - p0065: “and and” in …treet Performers—Porters and and Coolies—Oh…
             - p0228: “tom tom” in …alking or playing on the tom tom. The grea…
             - p0233: “in in” in …as they stood waist-deep in in the water,…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0032: “subdivided” (the book also has it hyphenated, 2×)
+            - p0066: “stovepipe” (the book also has it hyphenated, 1×)
+            - p0073: “sunshade” (the book also has it hyphenated, 1×)
+            - p0096: “chopsticks” (the book also has it hyphenated, 5×)
+            - p0127: “picnic” (the book also has it hyphenated, 1×)
+            - p0148: “beforehand” (the book also has it hyphenated, 1×)
+            - p0243: “northwestern” (the book also has it hyphenated, 1×)
+            - p0268: “caravanserai” (the book also has it hyphenated, 1×)
+            - p0277: “sandalwood” (the book also has it hyphenated, 2×)
+            - p0292: “overcoat” (the book also has it hyphenated, 2×)
+            - p0353: “baksheesh” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0041: “time He” in …ed until in His own good time He has provided…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: round-the-world-fogg v2 — 0 to fix, 129 waived; to look at: hyphen-joins 4, quote-balance 2, contents 3, misprints 2, rare-forms 6, serial-commas 3, doubled-words 3, missing-stop 1 — tools@afe8892f 2026-11-29
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0011', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0012', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0037', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0038', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0045', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0046', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0063', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0064', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0069', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0070', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0077', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0078', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0089', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0090', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0097', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0098', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0109', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0110', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0121', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0122', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0129', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0130', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0163', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0164', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0193', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0194', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0205', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0206', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0229', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0230', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0247', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0248', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0253', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0254', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0261', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0262', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0269', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0270', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0281', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0282', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0317', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0318', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0333', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0334', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0341', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0342', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0349', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0350', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0363', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+[   unused] waiver matches nothing: {'check': 'leaves', 'match': 'p0364', 'why': 'a tissue guard over a mounted photograph (not drafted: it shows the photograph or the facing page through it)'}
+preflight PASS: round-the-world-fogg v3 — 0 to fix, 79 waived; to look at: hyphen-joins 4, quote-balance 2, contents 3, misprints 2, rare-forms 9, serial-commas 3, doubled-words 3, closed-compounds 11, missing-stop 1 — tools@36b78c6f9 2026-12-28

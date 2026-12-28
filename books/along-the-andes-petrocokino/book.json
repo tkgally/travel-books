@@ -1,7 +1,7 @@
 {
  "id": "along-the-andes-petrocokino",
- "version": 1,
- "date": "2026-11-29",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Along the Andes",
  "short_title": "Along the Andes",
  "authors": [
@@ -91,6 +91,11 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "frontispiece": "p0006-1",
@@ -251,11 +256,12 @@
   "The two folding maps, bound at the end, are shown at the end of the appendix; at the width of a page their names cannot be read, and the scan at the Internet Archive shows them in full."
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-29",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
-  "fixed": 0
+  "fixed": 0,
+  "note": "text unchanged except listed fixes"
  }
 }

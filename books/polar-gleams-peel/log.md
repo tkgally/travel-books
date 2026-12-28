@@ -57,6 +57,7 @@ by the session.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: polar-gleams-peel v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, joins 1, folios 1, contents 2, accents 4, rare-forms 1, serial-commas 8, image-titles 1, closed-compounds 3 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - Footnotes are numbered page by page as printed. The catalogue's names in small capitals are typed whole in `<sc>`.

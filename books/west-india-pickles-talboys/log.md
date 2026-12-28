@@ -51,5 +51,6 @@ frontispiece, title, first journal page checked by the session.
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: west-india-pickles-talboys v2 — 0 to fix, 2 waived; to look at: hyphen-joins 8, quote-balance 1, image-splits-open 1, contents 34, accents 5, rare-forms 3, serial-commas 3, closed-compounds 3 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues

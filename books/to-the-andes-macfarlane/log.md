@@ -32,6 +32,7 @@ Drafted: p0009–p0192; p0013a, p0013b (preface pp. viii–ix, missing from the 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-11 | preflight PASS — 0 to fix, 0 waived — tools@1969b7592 2026-12-10 | re-transcription 0 errors / 24 pages / 7,207 words (1 difference) | spot-read (Opus subagent): 23 edits; rendered look (Opus subagent): no problems |
+| 2 | 2026-12-29 | preflight PASS: to-the-andes-macfarlane v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, joins 1, contents 5, verse-joins 4, accents 3, rare-forms 5, serial-commas 6, closed-compounds 6, missing-stop 2 — tools@36b78c6f9 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The chapter epigraphs are one paragraph each (quotation and source), as printed on one and a half lines; at wide widths the justified first line is spaced out.

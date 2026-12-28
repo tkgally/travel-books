@@ -1,7 +1,7 @@
 {
  "id": "journal-of-a-voyage-to-peru-brand",
- "version": 1,
- "date": "2026-12-27",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Journal of a Voyage to Peru",
  "subtitle": "A Passage across the Cordillera of the Andes, in the Winter of 1827, Performed on Foot in the Snow; and a Journey across the Pampas",
  "short_title": "Journal of a Voyage to Peru",
@@ -172,18 +172,24 @@
    "version": 1,
    "date": "2026-12-27",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "frontispiece": "p0008-1",
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-27",
   "pages": 21,
   "words": 3829,
   "differences": 1,
   "errors": 0,
   "fixed": 0,
-  "seed": "journal-of-a-voyage-to-peru-brand v1"
+  "seed": "journal-of-a-voyage-to-peru-brand v1",
+  "note": "text unchanged except listed fixes"
  }
 }

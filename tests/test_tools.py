@@ -2528,6 +2528,12 @@ class Misprints(unittest.TestCase):
                  ("p0041", "on the 4<sup>th</sup> of May, the 21th day; 5 th. Wi’ th’ lads")]
         self.assertEqual([i.split(":")[0] for i in preflight.check_misprints(pages)], ["p0017", "p0097"])
 
+    def test_tripled_letters(self):
+        """A reader (issue #589): a letter printed three times running, in any word."""
+        pages = [("p0040", "the villlages and the acccount"), ("p0041", "Vol. XVIIIth, page xviiia; “Khhhhh!” he said."),
+                 ("p0042", "a [[corr litttle|little]] hut")]
+        self.assertEqual([i.split(":")[0] for i in preflight.check_misprints(pages)], ["p0040", "p0040"])
+
     def test_non_words_of_highways(self):
         """*Highways and Byeways in Japan* (2026-12-22): “wth” and “Yokohoma” printed, not marked by any stage."""
         pages = [("p0315", "eaten wth rice"), ("p0054", "we sailed from Yokohoma")]

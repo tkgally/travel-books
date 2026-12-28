@@ -40,6 +40,7 @@ Scan check: all 7 sheets and about 20 leaves at full size (Opus subagent, 2026-1
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-29 | PASS: along-the-andes-petrocokino v1 — 0 to fix, 0 waived; to look at: contents 14, openings 1, accents 6, rare-forms 2, serial-commas 2, doubled-words 2, image-titles 1 — tools@055395dc 2026-11-29 | 30/30; 0 real errors of 6 pages | rendered look: run-on after the loop diagram (p0145) fixed, zigzag crop trimmed, errata note reworded; the title page at one type size, no drop capitals and the table scrolling at 390 px are the site's design |
+| 2 | 2026-12-29 | preflight PASS: along-the-andes-petrocokino v2 — 0 to fix, 0 waived; to look at: contents 14, openings 1, accents 6, rare-forms 1, serial-commas 2, doubled-words 2, image-titles 1, closed-compounds 7 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The Spanish newspaper passage (pp. 80–81) is not tagged `lang="es"` (the renderers do not tag other languages yet: `workflow.md` §"Not yet solved").

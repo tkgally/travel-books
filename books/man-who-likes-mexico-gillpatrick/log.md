@@ -36,6 +36,7 @@ Scan check (Opus subagent, 2026-12-07): all 11 sheets; every folio by tesseract;
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: man-who-likes-mexico-gillpatrick v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, accents 12, misprints 1, rare-forms 2, closed-compounds 9 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
 - The chronology on p0144 is in type perhaps slightly smaller than the text; typed as plain paragraphs.

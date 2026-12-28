@@ -47,6 +47,7 @@ footnotes numbered by page; a dialogue set as a script pp. 15–16; bold sans �
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 2 | 2026-11-29 | PASS: accursed-land-colvile v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 7, rare-forms 1, serial-commas 1, doubled-words 2 — tools@afe8892f 2026-11-29 | as v1 (text unchanged except listed fixes) | “not not” (p. 68): printed doublings marked `[[corr]]` (review after 135 books, list `doubled-words`) |
+| 3 | 2026-12-29 | preflight PASS: accursed-land-colvile v3 — 0 to fix, 0 waived; to look at: hyphen-joins 7, openings 3, accents 7, serial-commas 1, doubled-words 2, closed-compounds 5 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 
 ## Known issues

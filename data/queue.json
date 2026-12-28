@@ -96,8 +96,8 @@
    "eligibility": "Checked 2026-11-19: not in the Project Gutenberg catalogue, The Online Books Page (page images only, if listed), Wikisource or Faded Page; only print-on-demand reprints found. Not checked: WorldCat, Distributed Proofreaders in progress. Reprints seen: Creative Media (print on demand). An excerpt is in an anthology. Re-checked 2026-11-20: not in pg_catalog.csv; a web search found only catalogue records and scan-based e-books.",
    "note": "Getty Research Institute scan, crisp. About 500 pages.",
    "started": "2026-11-20",
-   "version": 8,
-   "published": "2026-11-29"
+   "version": 9,
+   "published": "2026-12-29"
   },
   {
    "order": 5,
@@ -472,8 +472,8 @@
    "eligibility": "JATSI 6. Four of five. Rule 1: Cornell scan (Kirtas, greyscale), clean; the folding chart is in two overlapping halves (the Library of Congress scans notesonlateexped00whit, notesoflateexped00whit may show it whole). Rule 2: no text elsewhere. Rule 3 NOT met: Cambridge Library Collection reprint (2013). Rule 4: first-person, a Royal Engineers captain sailing with the Allied squadron in 1855; about 45% on Japan (Hakodate, Shimoda, Nagasaki). Rule 5: (Paul) Bernard Whittingham, dates not found ('fl. 1850'); a captain of Engineers in 1855, so born before about 1835 (rule 5, unknown death). Searched 2026-11-20 (Opus subagent, sample checked): Project Gutenberg catalogue, The Online Books Page, Wikisource (title search; the API was rate-limited at times), a web search of a sentence from the book, Open Library and web searches for reprints incl. Ganesha / Edition Synapse 'Japan in English'. Not checked: WorldCat, Distributed Proofreaders in progress. Rule 5 no longer applies to JATSI books (Tom, 2026-11-20); the dates are kept for the record. Re-checked 2026-11-27: pg_catalog.csv none; web search: the Cambridge Library Collection reissue (2013) and Cambridge Core (purchase) only, no free text.",
    "note": "xv + 300 pp., ten chapters with long summaries, two appendices, then a publisher's catalogue; one folding chart; few footnotes.",
    "started": "2026-11-27",
-   "version": 1,
-   "published": "2026-11-27"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 25,
@@ -742,8 +742,8 @@
    "eligibility": "Checked 2026-11-20 (Opus subagent): not in pg_catalog.csv; no Online Books Page or Wikisource entry; web search of a distinctive sentence found nothing. Reprints: 1971 Lost Cause Press microfiche (not a print edition), Creative Media Partners 2023 (print on demand). Author 1819–1878 (Wikipedia, DAAO); the 14 lithographs are from his own drawings. Not checked: Faded Page, WorldCat. Scan checked 2026-11-20: complete (135 pp., 14 plates).",
    "note": "Library of Congress scan, 500 ppi; iv + 135 pp. and 14 plates (check all are in the scan). January 1865: Southampton to St Thomas, across Panama by rail, Jamaica (with Governor Eyre, months before Morant Bay), St Kitts, Grenada, Trinidad; a painter sketching. One footnote after Morant Bay praises Eyre's suppression (offensive now; one note).",
    "started": "2026-11-20",
-   "version": 2,
-   "published": "2026-11-29"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 39,
@@ -1406,8 +1406,8 @@
    "eligibility": "Checked 2026-11-22 (Opus subagent; PG checked by the session): not in pg_catalog.csv; The Online Books Page, Wikisource: nothing; web search of a sentence: nothing. Reprints: print on demand only (Andesite, Forgotten Books, Franklin Classics, Creative Media, Legare Street). Geil 1865–1925. Most photographs his; a few by G. F. Stocks, W. C. Taylor, A. H. Faers (dates not found; minor contributors). Not checked: WorldCat. Re-checked 2026-11-22 (session): pg_catalog.csv nothing; web search: print-on-demand reprints only (Andesite, Classic Reprint, a 2023 hardback reprint); Cornell Southeast Asia Visions copy is page images only.",
    "note": "University of California scan, 400 ppi (yankeeonyangtzeb00geilrich, the New York edition, 500 ppi, as alternative). About 100 full-page photographs. An American evangelist up the Yangtze through the gorges to Chungking, overland through Szechuen and Yunnan by Talifu to Bhamo and Mandalay; mandarins, inns, boatmen, missions; some missionary advocacy.",
    "started": "2026-11-22",
-   "version": 2,
-   "published": "2026-11-29"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 76,
@@ -1506,8 +1506,8 @@
    "eligibility": "JATSI 43. Rules 1, 2 and 4 met; rule 3 unsettled. Rule 1: University of California scan (400 ppi, colour), clean; the only other IA copy is a Digital Library of India scan. Rule 2: no text at Project Gutenberg (full catalogue), The Online Books Page or Wikisource, nor in a web search of a sentence from p. 55; South Asia Commons has page images only. Rule 3 UNCERTAIN: Gyan Publishing House, Delhi, 2023, 306 pp. (ISBN 9788121297608), not known whether reset or a scan reprint (settle before starting); British Library print-on-demand (2011) does not count; no Ganesha edition in CiNii. Rule 4: first-person journal of a journey round the world in 1875–76 by New York and San Francisco; ch. II on Japan (Yeddo, Kioto, Nagasaki); more than half on India. Rule 5 does not apply: Sir Robert Nicholas Fowler, Bt., 1828–1891. Searched 2026-11-22 (Opus subagent). Not checked: WorldCat, DP.",
    "note": "viii + 288 pp., 8 chapters; no illustrations seen (confirm at the scan check). About a dozen footnotes quoting Blue Books. The Japan and China chapters lively; the India chapters turn to land revenue, the salt tax and opium policy.",
    "started": "2026-11-26",
-   "version": 1,
-   "published": "2026-11-26"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 81,
@@ -1546,8 +1546,8 @@
    "eligibility": "JATSI 72. Rules 1–4 met. Rule 1: University of North Carolina scan, colour, 400 ppi, clean; JATSI's cu31924023252673 (Cornell Kirtas) has more specks. Rule 2: no text elsewhere (Gutenberg catalogue from the pglaf mirror, to 2025-06; The Online Books Page: HathiTrust images only; Wikisource; web search of a sentence). Rule 3: none found (print-on-demand only; not in the NDL catalogue under Ganesha / Edition Synapse). Rule 4: first-person letters of a US Army colonel's tour round the world in 1885–86 (England, India, Ceylon, China, Japan, California); Japan in letters XXI–XXIV. Rule 5 (for the record): De Lancey Floyd-Jones 1826–1902. Searched 2026-11-22 (Opus subagent). Not checked: WorldCat, DP.",
    "note": "About 300 pp., 26 letters headed with place and date. Frontispiece and 11 plates (not yet looked at in this scan). A printed errata list of 12 items after the list of illustrations: apply as an errata slip. A long quotation in small type in the Agra letter. Plain, informative voice.",
    "started": "2026-11-22",
-   "version": 1,
-   "published": "2026-11-22"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 83,
@@ -1602,8 +1602,8 @@
    "eligibility": "Checked 2026-11-22 (Opus subagent): (1) UCLA copy (University of California Libraries), 400 ppi, jp2 zip and scandata. (2) Not in pg_catalog.csv ('Warren, John', 'Para; or'); The Online Books Page: HathiTrust page images only; no web hit for 'Our bloodthirsty feelings being now'; Faded Page nothing. Wikisource NOT checked (rate-limited): check before starting. (3) Open Library: the 1851 Putnam edition only; no reprint found. (4) First-person account of his stay at Pará and excursions to Marajó and up the river. (5) John Esaias Warren 1827–1896 (LC heading; VIAF). Re-checked 2026-11-23: Wikisource search (API) and a web search: no text, no reprint.",
    "note": "Library scan, not looked at page by page. A young American's narrative with a companion 'J.': canoe trips, monkeys, fandangos; some natural-history digressions and much shooting of animals. Chapter heads carry summary lines.",
    "started": "2026-11-23",
-   "version": 1,
-   "published": "2026-11-23"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 86,
@@ -1708,8 +1708,8 @@
    "eligibility": "Checked 2026-11-22 (Opus subagent): (1) University of California scan, 500 ppi, jp2 zip; page numbers continuous. (2) Not in pg_catalog.csv (full); The Online Books Page: scans only; Wikisource: nothing; exact-phrase search of a sentence from ch. V: nothing; Faded Page not checked. (3) Print-on-demand only (Kessinger, Franklin Classics, Creative Media, Forgotten Books). (4) First-person: six years (1883–89) as a station chief on the Congo under Stanley. (5) Glave 1863–1895; introduction by H. M. Stanley (1841–1904); illustrations by the author, Otto H. Bacher (1856–1909), F. A. Bridgman (1847–1928), V. Gribayedoff (1858–1908), E. W. Kemble (1861–1933), I. Walton Taber (c.1857–1933): Bacher's and Gribayedoff's dates to be confirmed at the start. Re-checked 2026-11-23: web search finds only print-on-demand reprints and catalogue records; no free text.",
    "note": "UC scan, 500 ppi; 247 pp, 12 chapters, many text illustrations, a map and a portrait. Lukolela and Bolobo: hunting, palm wine, slave raids, Tippu Tib; parts first in the Century Magazine. London issue: Six Years of Adventure in Congo-Land (1893). Contains the period's language about Africans.",
    "started": "2026-11-23",
-   "version": 1,
-   "published": "2026-11-23"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 92,
@@ -1728,8 +1728,8 @@
    "eligibility": "JATSI 70. Rules 1–4 met. Rule 1: Harvard/Google scans, 600 ppi bilevel, jp2 zip: Vol. I eastbywestajour04lucygoog (321), Vol. II eastbywest00unkngoog (379); four other Google copies (tif only) and DLI 72 ppi copies are worse. Rule 2: not in pg_catalog.csv (full, pglaf mirror); The Online Books Page none; Wikisource none (web site search; API rate-limited); exact-phrase search none; LibriVox audio only. Rule 3: print-on-demand only (Legare Street 2023, Wentworth 2019, BiblioBazaar 2008); no Ganesha/Edition Synapse, Elibron or Kegan Paul. Rule 4: first-person, 1883–84 world tour; Japan about 210 of 660 pp. Rule 5 n/a: Lucy 1842–1924 (LC gives 1845). Searched 2026-11-23 (Opus subagent). Not checked: Faded Page, WorldCat, DP in progress.",
    "note": "Two volumes (303 + about 360 pp.): needs both IA items (source.items). Vol. II is eastbywest00unkngoog. No plates. Google bilevel scans: clean, but check every page at the start. Vol. II ch. VI is mostly statistics on the Japanese government. Ito, Isabella Bird's guide, travels with them.",
    "started": "2026-11-28",
-   "version": 2,
-   "published": "2026-11-29"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 93,
@@ -1828,8 +1828,8 @@
    "eligibility": "JATSI 32. Rules 1, 3 and 4 met; rule 2 NOT met (lower priority). Rule 1: University of California scan (500 ppi, colour), clean; other IA copies Cornell (300 ppi), three Getty. Rule 2: whole text on Wikisource (all letters transcribed from IA roundworldletter00fogg_0, partly proofread); none at Project Gutenberg (full catalogue); Online Books Page lists HathiTrust page images only. Rule 3: print-on-demand only (Hansebooks, Legare Street, HardPress, Anatiposi); none in CiNii. Rule 4: first-person newspaper letters, a trip round the world westward 1870–71; Japan about pp. 35–90 of 237. Rule 5 does not apply: Fogg 1826–1909 (LoC). Searched 2026-11-23 (Opus subagent). Not checked: WorldCat, DP.",
    "note": "237 pp. of letters headed 'Number One'…'Number Thirty-three' (confirm the numbering on the scan) plus Errata leaf. Mounted albumen photographs with handwritten captions and tissue guards; copies may differ in which photographs they have. Small type in a narrow single column; the preface admits many misprints from the newspaper setting: mark corrections sparingly. Preface 'not for public sale'.",
    "started": "2026-11-28",
-   "version": 2,
-   "published": "2026-11-29"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 98,
@@ -2032,8 +2032,8 @@
    "eligibility": "Checked 2026-11-25 (Opus subagent): pg_catalog.csv (full): none. The Online Books Page: none. Wikisource: only his DNB entry. Exact-sentence search: nothing. Reprints: Kessinger (2008, 2010). Colvile 1852–1907. THE ETCHED FRONTISPIECE IS BY “THE HON. K. RUSSELL”, NOT YET IDENTIFIED: find the etcher's dates before starting (or leave the plate out, a question for Tom). Tom, 2026-11-26: every author, artist and photographer of a pre-1914 book is assumed dead more than 70 years; the unidentified credit above no longer holds the book back. Re-checked 2026-11-26: pg_catalog.csv (full) none; web search none.",
    "note": "Princeton Theological Seminary scan, 360 ppi; about 300 pp. and an appendix of itineraries; coloured folding sketch map. Cairo across Sinai to Akaba, a survey up the Wadi Arabah, back by Nakhl; a comic voice; some survey matter.",
    "started": "2026-11-26",
-   "version": 2,
-   "published": "2026-11-29"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 109,
@@ -2230,8 +2230,8 @@
    "eligibility": "Vetted 2026-11-26 (Opus subagent). pg_catalog.csv: only her With a Camera in Majorca (#54634); not this book. Online Books Page: none. Wikisource: no hits. Web search of a passage: no text. Open Library: Methuen 1909 and Creative Media Partners 2021 (print-on-demand) only. Faded Page not checkable. Re-checked 2026-11-28: web search of the title finds only a Spanish article on the book (Castillo, 2006) and Gutenberg #66355, which is Florence Du Cane, The Canary Islands (1911), a different book.",
    "note": "University of California scan, 500 ppi. 231 pp. and about 51 photographic plates by Mrs R. M. King with blank versos and tissue guards: count the plates against the list (pp. ix–xi) at the scan check; possibly a small map. Six months on Tenerife, La Palma and Grand Canary, winter 1908–9: hotels, Holy Week at Laguna, the Peak, cave-dwellers; light and humorous.",
    "started": "2026-11-28",
-   "version": 1,
-   "published": "2026-11-28"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 120,
@@ -2479,8 +2479,8 @@
    "checked": "2026-11-27",
    "eligibility": "JATSI 64. Vetted 2026-11-27 (Opus subagent). Rule 1 met: Cornell scan (Kirtas), 300 ppi, greyscale, jp2.zip, the only IA scan; folding map present on two overlapping leaves. Rule 2 met: pg_catalog.csv, Online Books Page and Wikisource nothing; HathiTrust page images. Rule 3 UNCERTAIN: Nabu (about 2010) print-on-demand and a xerographic reprint (CiNii); Antigonos / Outlook Verlag paperbacks of 2024 may be re-typeset: check before starting. Rule 4 met: first-person journeys, partly written as notes for travellers.",
    "note": "Quarto in two columns of small type, ii + 119 + vii pp. but about 148,000 words: needs a look at how the tools handle two columns. Appendix of distances in tables; long footnotes quoting reports; pencil notes on endpapers and appendix. 22 chapters: Hakodate, volcanoes, Iturup, the coasts, Sapporo, the Ainu, the colonization commission, a chapter on Miss Bird. Dense but authoritative.",
-   "version": 1,
-   "published": "2026-12-03"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 230,
@@ -2497,8 +2497,8 @@
    "status": "published",
    "checked": "2026-11-27",
    "started": "2026-11-28",
-   "version": 2,
-   "published": "2026-11-29"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 240,
@@ -2515,8 +2515,8 @@
    "status": "published",
    "checked": "2026-11-27",
    "started": "2026-11-27",
-   "version": 2,
-   "published": "2026-11-28"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "order": 250,
@@ -2711,8 +2711,8 @@
    "eligibility": "Vetted 2026-11-28 (Opus subagent). pg_catalog.csv (complete): no match. Online Books Page: no listing of this title. Wikisource: 0 hits. Web: bibliographic records and Cornell page images only; exact sentence not found. No real reprint found. Not checked: WorldCat, Faded Page, DP. Re-checked 2026-11-28 (web search of the title: nothing). Scan check: complete, pp. 1–221 on leaves 25–245.",
    "note": "Smithsonian Libraries (Freer Gallery) scan; page numbers run 4–220 without a gap (leaves 28–244); front matter leaves 1–27. No illustrations. About 25 short chapters reprinted from the Singapore Free Press, a diary of the Presbyterian minister of Singapore: Surabaya, Bali (a visit to van der Tuuk), Lombok after the 1894 fighting, Makassar, Sumbawa, East Java (Bromo), Yogyakarta, Borobudur, Prambanan, Garut, Buitenzorg, Batavia, and Bangkok and Ayutthaya at the end. Some Malay dialogue with footnote translations.",
    "started": "2026-11-28",
-   "version": 1,
-   "published": "2026-11-28"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 279,
@@ -2749,8 +2749,8 @@
    "eligibility": "JATSI 33. Vetted 2026-11-28 (Opus subagent): PG catalogue (pglaf mirror), Online Books Page, Wikisource, a quoted-sentence web search, reprint searches incl. Ganesha/Synapse; not checked: WorldCat, NDL catalogue, Faded Page. Rules 2–4 met: no text found; only a Palala Press print-on-demand copy; first-person narrative from his journal, Japan chs. XIV–XVIII (pp. 160–230, about 17%). 2026-11-29 (session, before starting): pg_catalog.csv nothing; web search: a scan PDF at the Tamil Digital Library and the IA scan only; no reading text, no reprint.",
    "note": "Cornell scan (Kirtas, 300 ppi), clean. Four of five maps present (Part of Japan n162, California n252, Yo-semite Valley n274, Rio de la Plata n350); the frontispiece world map is missing in every IA scan (also the two Google scans and dli.ministry.05800): say so in notes_on_text. Wry present-tense voice; a 13-month tour of 1870–71. Romanizations Osaca, Hakoni, Fusi-yama as printed.",
    "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 281,
@@ -2961,8 +2961,8 @@
    "eligibility": "Vetted 2026-11-29 (Opus subagent). pg_catalog.csv (full): only his orchid books. Online Books Page: none. Wikisource and Faded Page: web search only, nothing. Exact-sentence search: nothing. Reprints: Outlook Verlag 2024 (print on demand). Not checked: WorldCat. Re-checked 2026-11-29 (session): PG catalogue (pglaf mirror): only his orchid books; web search of the title: no text.",
    "note": "Library of Congress scan, 500 ppi, jp2.zip. About 411 pp.: preface, 12 chapters, then an appendix of 15 pp. (documents and tables of route distances, in columns). One folding map (right edge cut in the scan). The diary of a Daily Telegraph correspondent with Wolseley's 1873–74 campaign: Cape Coast, fever and carriers, the camp at the Prah, envoys, Coomassie. Ironic voice, contemptuous of the Fante in places (the views of its time, not the main matter). Footnotes at the page foot.",
    "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 292,
@@ -2995,8 +2995,8 @@
    "eligibility": "Vetted 2026-11-29 (Opus subagent). PG catalogue: none. OBP: HathiTrust page images only. Wikisource: only a citation in the 1911 Britannica. Quoted-sentence web search: no text. Reprints: none found. Not checked: WorldCat, Faded Page. 2026-11-29 (session, before starting): web search for reprints and texts: no reprint; the Spectator review of 1903 only.",
    "note": "Toronto scan (500 ppi). viii + 147 pp. Frontispiece, 25 photo plates with several pictures each, and 2 maps (Bolivia and Peru; Ecuador): check all on the scan. Two errata printed on the leaf after the title page. A diary of 1902: Antofagasta, Oruro, Cochabamba, La Paz, Titicaca, Cuzco, Ayacucho and Lima by mule; then Quito, the Napo, the Aguarico, and Iquitos to Pará. Ends with notes on the rubber trade.",
    "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 294,
@@ -3031,8 +3031,8 @@
    "eligibility": "Vetted 2026-11-29 (Opus subagent): PG catalogue: none. Online Books Page: Google page images only. Faded Page: none. Wikisource: site-restricted web search only, nothing (API rate-limited). Exact-sentence web search: nothing. Reprints: Forgotten Books print on demand only. Not checked: WorldCat. 2026-11-29 (session, before starting): web search for reprints and texts: print-on-demand reprints and the Spectator review of 1889 only.",
    "note": "Getty Research Institute scan, jp2.zip; a second scan, Toronto untroddenpathsin00walk (410 leaves): compare the two for plates before starting. 355 pp., 16 chapters, no list of illustrations; the title page says seventy-seven illustrations by the author, mostly in the text. Galatz, winter on the Danube, Bucharest, monasteries, Curtea de Argeș, Sinaia, the Carpathians. Some long quotations from Ubicini. Romanian place names in varying spellings.",
    "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 296,
@@ -3287,8 +3287,8 @@
    "eligibility": "JATSI 49. Vetted 2026-11-29 (Opus subagent). Rule 1 met: Library of Congress scan, 600 ppi, jp2 zip and scandata, 566 images (also a Google scan and a DLI copy). Rule 2 met: not in the PG catalogue (complete mirror file); Online Books Page: no listing; exact sentence (p. 381) found nothing. Rule 3 met: no edition after 1914 found. NOT checked: Wikisource (rate-limited), WorldCat. Rule 4 partly met: first-person narrative of an 1877–78 tour, but chapters XXIX–XXXIII (pp. 436–547, about a fifth) are essays on Christianity and the religions and women of China and Japan. Re-checked 2026-12-02: not in pg_catalog.csv (full file, pglaf mirror).",
    "note": "Pages 547, no index; about 60 wood engravings in the text pages; 3 maps in the pagination (to be confirmed). Contents misprint: XXX at 462, XXXI at 458. A Methodist bishop's visitation from San Francisco to Yokohama, Peking, Kiukiang, Foochow and Canton, then Hakodate, Kobe, Osaka, the Inland Sea, Nagasaki and Tokyo; plain and earnest. Long: after Finck.",
    "started": "2026-12-02",
-   "version": 1,
-   "published": "2026-12-02"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 310,
@@ -3425,8 +3425,8 @@
    "note": "UC Santa Barbara scan, 400 ppi, jp2. viii + 352 pp.; pp. 3–351 complete by IA's page map; publisher's advertisements at the end. No illustrations. Fifteen chapters on St Helena, Ascension, Fernando Po, the Isles de Los, St Vincent and San Antonio (Cape Verde), Gorée, Grand Canary, Teneriffe (the Peak) and Madeira, from visits on fifteen voyages in 1871–82: first-person scenes alternate with island history, in a dry, sardonic voice. Chapter headings of topics.",
    "order": 316,
    "started": "2026-12-03",
-   "version": 1,
-   "published": "2026-12-03"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "flightforlifeand00robe",
@@ -3461,8 +3461,8 @@
    "note": "UC scan (London first edition), 500 ppi, jp2; fallback Toronto copy of the Chicago McClurg issue (polargleamsaccou00peeluoft). xvii + 211 pp.; 18 illustrations listed (16 plates, 2 maps): check every plate at the scan check. An 1893 voyage by Norway, Vaygach and the Kara Sea to the Yenisei mouth (Samoyed camps, convict labour), then Archangel; Chapter X is Captain Wiggins’s overland journey home across Siberia. Preface by Lord Dufferin; Chapter XII (by Jackson) and the appendices by other hands.",
    "order": 318,
    "started": "2026-12-02",
-   "version": 1,
-   "published": "2026-12-02"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "incidentsofcolle00dent",
@@ -3533,8 +3533,8 @@
    "note": "University of California scan, 500 ppi, jp2; the Getty copy (gri_33125000414090) has no jp2. 209 pp., page numbers continuous; about 30 captioned cuts in the text, no list. Dated diary of a schooner-yacht cruise from New York, winter 1874–75: Puerto Rico, St Croix, St Thomas, Saba, Guadeloupe, Martinique, St Lucia, Barbados, Trinidad (the Pitch Lake), La Guaira and Caracas, Santiago de Cuba, Havana, home by Charleston. Light, humorous voice. Racial slurs in the text and one running head (p. 96). The contents prints San Domingo 152 before Caribbean Sea 153 (as printed).",
    "order": 322,
    "started": "2026-12-02",
-   "version": 1,
-   "published": "2026-12-02"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "lettersfromwesti00lloy",
@@ -3568,8 +3568,8 @@
    "status": "published",
    "started": "2026-12-03",
    "checked": "2026-12-03",
-   "version": 2,
-   "published": "2026-12-21"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "ia": "impressionsofame00port_0",
@@ -3653,8 +3653,8 @@
    "status": "published",
    "checked": "2026-12-03",
    "started": "2026-12-07",
-   "version": 1,
-   "published": "2026-12-07"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "ontrekintransvaa00roch",
@@ -3670,8 +3670,8 @@
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): no Roche title. Online Books Page: page images only (third edition). Wikisource: only a mention in the 1911 Britannica. Open Library: the 1878 edition and a Kessinger print-on-demand copy (2007). Reprint search (incl. Struik's Africana Collectanea): none. Exact-sentence web search: nothing. Not checked: Faded Page, WorldCat. Re-checked 2026-12-06: Project Gutenberg search and a web search: no text, no reprint.",
    "note": "University of Toronto scan, 500 ppi, 428 leaves; second edition, 1878. Scandata has pp. 1–368 with none missing. Folding coloured route map at leaf 22, photographed whole. Publisher's advertisements at the end. Pencil marks in some margins. 16 chapters with argument-style contents; plain layout. Her journal of an ox-wagon journey with her husband, 1875–76, from Durban through Natal and the Orange Free State to Pretoria and the Eersteling gold mine, and back; chatty, with housekeeping prices, Boer homesteads, storms; some Dutch and Zulu words.",
    "started": "2026-12-06",
-   "version": 1,
-   "published": "2026-12-06"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "fromhongkongtohi00clar_0",
@@ -3721,8 +3721,8 @@
    "eligibility": "Vetted 2026-12-04 (Opus subagent). pg_catalog.csv (whole file): only the Irish priest of the same name (a different man). Online Books Page: none. Wikisource full-text search: none. Exact-sentence web search (p. 111): nothing. Canadiana.ca and Toronto Public Library: page images. One print-on-demand listing. Not checked: Faded Page, WorldCat. Date: none on the title page; catalogues give [1877?] (the text refers to 1874 figures and Lord Dufferin as Governor General): settle the year from the book before starting. Re-checked 2026-12-11 (Opus subagent): PG catalogue (whole file; only the priest's Niamh), Online Books Page, Wikisource, Faded Page: nothing; Canadiana oocihm.30423 page images with search only; a sentence search: nothing (a raw HathiTrust OCR dump at distantreader.org is not a reading edition). Reprints: print on demand only (Forgotten Books, Legare Street) and CIHM microfiche. Date: no date on the title page; catalogues 1877 or [1877?] (Peel's Prairie Provinces: 1876, with issues of 1877 and [1880]); the latest date in the text a speech of 26 May 1875.",
    "note": "University of Toronto (Fisher) scan, 250 leaves, 300 ppi, colour; pp. v–viii, 1–225 and publisher's advertisements. No illustrations. 12 chapters: emigrant ship to Quebec, Montreal, Ottawa, Niagara, Toronto, the Dawson route to Winnipeg (Lake Superior, Silver Islet), Winnipeg to St. Paul, Chicago, New York and Philadelphia in winter. An Irish-born London mason and paviour writing plainly for intending emigrants, with wages and figures and lively scenes. Many centred small-capital catchwords set within paragraphs, often mid-sentence: a markup decision needed (inline, not headings). IA's author dates belong to the priest: do not copy them. 2026-12-09: scan fetched once and cached in Drive (wip/travels-experiences-canada-oleary/source.json); not started: the catchwords stand between two parts of one sentence on nearly every page (“…evils of farming is / TOO MUCH LAND, / men have…”), and the markup cannot yet continue a paragraph after a centred line (workflow.md §“Not yet solved”). Add that to the compiler with a test first.",
    "started": "2026-12-11",
-   "version": 1,
-   "published": "2026-12-11"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "familytourroundc00dunb",
@@ -4047,8 +4047,8 @@
    "eligibility": "JATSI 20. Vetted 2026-11-22 (jatsi.json `vetted`): rules 1, 2, 4 met; rule 3 NOT met (lower priority). D'Almeida, A Lady's Visit to Manilla and Japan: Cornell scan cu31924023517398 (Kirtas, 300 ppi), clean; folding frontispiece and title vignette present; the half-title leaf appears twice. Rule 3 not met: Ganesha / Edition Synapse 'Japan in English' (2003; CiNii BA65155797). No text at PG, OBP, Wikisource. First-person 1862 cruise: Hong Kong, Manila and Luzon, Macao, Shanghai, Nagasaki, Yokohama; light, chatty. Anna D'Almeida's dates unknown. 324 images. Lower priority (reprinted); readable. Queued 2026-12-09 from that vetting; re-check rule 2 and look at the scan before starting.",
    "note": "Cornell (Kirtas) scan; folding frontispiece and title vignette; the half-title leaf twice. A first-person 1862 cruise: Hong Kong, Manila and Luzon, Macao, Shanghai, Nagasaki, Yokohama. 2026-12-09: scan fetched once and cached in Drive (wip/ladys-visit-manilla-japan-dalmeida/source.json); not yet looked at for completeness.",
    "started": "2026-12-10",
-   "version": 1,
-   "published": "2026-12-10"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "from": "jatsi",
@@ -4100,8 +4100,8 @@
    "eligibility": "Vetted 2026-12-10 (Opus subagent). PG catalogue: nothing. Online Books Page: nothing. Wikisource: no results. Open Library: the 1877 edition; Creative Media Partners 2022 (print on demand); an abridged Spanish translation, Quito 1994 (does not count). Web search of a sentence from p. 83: no English text. Faded Page: nothing. Not checked: WorldCat.",
    "note": "UC Berkeley scan, 500 ppi, xiv + 174 pp., no gaps. A Scots-born Canadian mining engineer in 1876: Montreal by rail to San Francisco, steamer down the Pacific coast, by mule from Guayaquil over the Chimborazo pass to Riobamba and Ambato, home by Panama and New York. Chapters III–IV vivid; I, II and V mix travel with reflections on church, state and education.",
    "started": "2026-12-10",
-   "version": 1,
-   "published": "2026-12-11"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "ia": "persiaawakeninge00cresrich",
@@ -4365,8 +4365,8 @@
    "eligibility": "Vetted 2026-12-11 (Opus subagent). PG catalogue (whole pg_catalog.csv): nothing. Online Books Page: HathiTrust page images only. Wikisource: a web search found nothing (its API refused). Sentence search (“killed at least three of these monsters on the sand-banks”): nothing. Reprints: print on demand only (Legare Street 2023; a Forgotten Books PDF). Rule 4: 26 first-person letters to his sister, 1850–51. Not checked: WorldCat, Faded Page. Re-checked 2026-12-12: PG catalogue (whole file) nothing new; one web search found no free text or post-1914 edition.",
    "note": "Library of Congress scan, 500 ppi, 308 images, jp2. About 280 pp., running heads continuous pp. 1–256; no plates or maps seen. Gibraltar, Malta, Alexandria, Cairo, up the Nile through Nubia to Berber, Khartoum and the White Nile, the Delta, Jaffa, Jerusalem, Bethlehem, Beirut; his notes on Jericho, the Dead Sea, Mar Saba and Hebron. An English physician and botanist (Flora Vectensis) who died of fever at Damascus; a prefatory note by the family and a closing memorial with his epitaph by others (decide at the start what the editions include). Latin plant names; a detailed contents list.",
    "started": "2026-12-12",
-   "version": 2,
-   "published": "2026-12-21"
+   "version": 3,
+   "published": "2026-12-29"
   },
   {
    "ia": "nilejournal00hornuoft",
@@ -5284,8 +5284,8 @@
    "eligibility": "Vetted 2026-12-22 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, and Wikisource: none; a quoted-sentence web search: nothing. Rule 3: Open Library lists only the edition of 1879, and a web search showed no later one. Rule 4: first-hand: a walk in the winter of 1876–77 with a gun and a dog, from San Sebastian by Pamplona, Tudela, Zaragoza, and Lerida to Barcelona. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan of the second edition (1879, the same year as the first), 500 ppi, clear on the page looked at (p. 254). Folios 1–395 continuous in the scandata. Six plates in the printed list, and six plate leaves (6, 123, 195, 233, 303, 361; two looked at). The library’s perforated stamp ‘Univ. of California’ goes through the pictures: look for a cleaner copy of the plates (onfootinspainaw00campgoog, Oxford; Euskal Memoria Digitala has another). Many Spanish words in italics. Talkative and full of inns and people met; some remarks on women and foreigners are of their time. About 110,000 words.",
    "started": "2026-12-22",
-   "version": 1,
-   "published": "2026-12-22"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 369,
@@ -6528,8 +6528,8 @@
    "checked": "2026-12-26",
    "eligibility": "Vetted 2026-12-26 (Opus subagent). pg_catalog.csv (whole) and The Online Books Page: none. Web searches: scans at IA, BHL and HathiTrust only. Later printings: Scribner 1904, Nelson 1912 (before 1950), Kessinger 2008 (print on demand); no regular publisher after 1950 found. Not checked: Wikisource, Open Library, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brown University colour scan, 400 ppi; xiv + 310 pages, index; 34 illustrations listed (check the plate leaves near p. 286; frontispiece and folding map not looked at). Journeys up the Caura in Venezuela, 1897–98 and 1900–01. Full scan check still to do.",
-   "version": 1,
-   "published": "2026-12-26"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 436,
@@ -6690,8 +6690,8 @@
    "checked": "2026-12-27",
    "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: page images only. Rule 3: only 1828 and print on demand. Rule 4: first-hand, a dated journal of 1827–28. Not confirmed: Wikisource (rate-limited). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Brown University scan, 500 ppi; xvii, 346 pages, about 65,000 words; four plates, erratum slip, appendix of tables. Other scans: journalofvoyage00bran, journalofvoyaget00branrich. Full scan check still to do.",
-   "version": 1,
-   "published": "2026-12-27"
+   "version": 2,
+   "published": "2026-12-29"
   },
   {
    "order": 445,
@@ -6895,10 +6895,11 @@
    "place": "New York",
    "publisher": "Charles Scribner’s Sons",
    "images": 736,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-28",
    "eligibility": "JATSI 116. Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: no text. Rule 3: editions of 1895–1907 and print on demand only, as far as found. Rule 4 partly met (mixed): the author’s own travels among chapters of politics and statistics; Japan is about thirty pages. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Long: xvi, 608 pp., about 214,000 words. University of Toronto scan, 400 ppi, clear. Sixty illustrations and four maps by the title page, not yet counted against the list; 144 leaves marked Delete in the scandata: check nothing is lost. Cornell copy cu31924011118449. One chapter (“Chinese Horrors”) has pictures of torture and execution. Full scan check still to do."
+   "note": "Long: xvi, 608 pp., about 214,000 words. University of Toronto scan, 400 ppi, clear. Sixty illustrations and four maps by the title page, not yet counted against the list; 144 leaves marked Delete in the scandata: check nothing is lost. Cornell copy cu31924011118449. One chapter (“Chinese Horrors”) has pictures of torture and execution. Full scan check still to do.",
+   "started": "2026-12-29"
   },
   {
    "order": 464,
@@ -6910,10 +6911,11 @@
    "place": "London and Cambridge",
    "publisher": "Macmillan and Co.",
    "images": 264,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: Open Library shows only 1864; one Swiss bookseller’s listing of the title could not be opened: look again before starting. Rule 4: first-hand: a stay near Wolkowysk in 1863, arrest and imprisonment at Grodno. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto scan, 500 ppi, clear. pp. 1–214 then catalogue; about 58,000 words; no plates found. Google copy sevenmonthsresi00andegoog. Full scan check still to do."
+   "note": "University of Toronto scan, 500 ppi, clear. pp. 1–214 then catalogue; about 58,000 words; no plates found. Google copy sevenmonthsresi00andegoog. Full scan check still to do.",
+   "started": "2026-12-29"
   },
   {
    "order": 465,

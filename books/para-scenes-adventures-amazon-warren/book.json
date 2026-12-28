@@ -1,7 +1,7 @@
 {
  "id": "para-scenes-adventures-amazon-warren",
- "version": 1,
- "date": "2026-11-23",
+ "version": 2,
+ "date": "2026-12-29",
  "title": "Para",
  "subtitle": "or, Scenes and Adventures on the Banks of the Amazon",
  "short_title": "Para",
@@ -48,6 +48,11 @@
    "version": 1,
    "date": "2026-11-23",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-29",
+   "note": "Marked 1 printer’s error of a tripled or wrong letter, reported by a reader."
   }
  ],
  "divisions": [
@@ -201,12 +206,12 @@
   "p0112"
  ],
  "audit": {
-  "version": 1,
+  "version": 2,
   "date": "2026-11-23",
   "pages": 6,
   "recall": "30/30",
   "real_errors": 0,
   "fixed": 0,
-  "note": "1 candidate: the capitals of a chapter heading (not an error)"
+  "note": "text unchanged except listed fixes"
  }
 }

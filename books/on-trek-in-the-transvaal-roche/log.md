@@ -40,5 +40,6 @@ running heads, signature marks, italic diary dates, initials with long dashes, D
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 2 | 2026-12-29 | preflight PASS: on-trek-in-the-transvaal-roche v2 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 1, contents 2, openings 2, accents 3, misprints 2, rare-forms 3, doubled-words 2, closed-compounds 12 — tools@fcc5fe375 2026-12-28 | as before (text unchanged except listed fixes) | Marked 1 printer’s error of a tripled or wrong letter, reported by a reader. |
 
 ## Known issues
