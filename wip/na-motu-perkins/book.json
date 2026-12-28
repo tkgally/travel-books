@@ -61,5 +61,27 @@
    "date": "2026-12-28",
    "note": "First publication."
   }
+ ],
+ "summary": "Edward T. Perkins, an American, sailed in the crew of a whaler and later spent time in the Hawaiian Islands and the islands around Tahiti, between 1848 and 1853. The first part is about life aboard the whale-ship, to its arrival at Maui. The second is set in Hawaii: Lahaina, Honolulu, a plantation at Ulupalakua, surveying in Kula, Molokai, and a journey to the volcano Kilauea. The third covers Raiatea, Borabora, and Tahiti, during the French protectorate and a war between rival chiefs on Raiatea. Four appendices deal with Polynesia and the Hawaiian language, statistics of the Hawaiian kingdom, the French in the Pacific, and American whaling. The spelling of island names varies, and the book describes islanders and missionaries with the attitudes of its time.",
+ "keep_hyphens": [
+  "p0343",
+  "p0357",
+  "p0413"
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0439",
+   "why": "printed ditto marks (“ Havre) in a table"
+  },
+  {
+   "check": "spacing",
+   "match": "p0440",
+   "why": "printed ditto marks in a table"
+  }
+ ],
+ "notes_on_text": [
+  "The printed contents give the page of Part II, Chapter VI as 112 (it begins on 116) and of Part III, Chapter XXVI as 361 (it begins on 351); the figures are kept, and their links go to the right pages.",
+  "The running title printed above the first chapter of Parts II and III, which repeats the part title, is left out."
  ]
 }
