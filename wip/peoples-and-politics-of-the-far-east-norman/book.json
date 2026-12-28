@@ -227,5 +227,19 @@
    "kind": "index"
   }
  ],
- "frontispiece": "p0008-1"
+ "frontispiece": [
+  "p0008-1",
+  "p0026-1",
+  "p0025-1"
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "keep_hyphens": [
+  "p0045",
+  "p0144",
+  "p0297",
+  "p0399",
+  "p0433"
+ ]
 }
