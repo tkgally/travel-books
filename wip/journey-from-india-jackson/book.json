@@ -1,0 +1,211 @@
+{
+ "id": "journey-from-india-jackson",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Journey from India, towards England, in the Year 1797",
+ "subtitle": "By a Route Commonly Called Over-land, through Countries Not Much Frequented, and Many of Them Hitherto Unknown to Europeans, Particularly between the Rivers Euphrates and Tigris",
+ "short_title": "Journey from India, towards England",
+ "authors": [
+  {
+   "name": "John Jackson",
+   "sort": "Jackson, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Cadell, Jun. and W. Davies",
+ "year": 1799,
+ "edition_statement": "First edition",
+ "regions": [
+  "India",
+  "Iraq",
+  "Turkey",
+  "Bulgaria",
+  "Romania"
+ ],
+ "period": "1797",
+ "source": {
+  "ia_identifier": "journeyfromindi02jackgoog",
+  "contributor": "New York Public Library",
+  "hidden_leaves": []
+ },
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0315",
+   "kind": "advertisements"
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0027",
+   "starts": "On the 4th",
+   "title": "4 May–6 June 1797: from Bombay to the Persian Gulf"
+  },
+  {
+   "at": "p0036",
+   "starts": "On the 7th",
+   "title": "7–11 June: the island of Carrick and the mouth of the river"
+  },
+  {
+   "at": "p0041",
+   "starts": "Monday, June 12",
+   "title": "12–16 June: up the river to Bussora"
+  },
+  {
+   "at": "p0051",
+   "starts": "Saturday, June 17",
+   "title": "17–24 June: Bussora and Margill"
+  },
+  {
+   "at": "p0063",
+   "starts": "Sunday, June 25",
+   "title": "25–26 June: leaving Margill by boat for Bagdad"
+  },
+  {
+   "at": "p0074",
+   "starts": "Tuesday, June 27",
+   "title": "27–30 June: up the Euphrates"
+  },
+  {
+   "at": "p0084",
+   "starts": "Saturday, July 1",
+   "title": "1–3 July: from Suke-shue up the Shat-el-Degela"
+  },
+  {
+   "at": "p0092",
+   "starts": "Tuesday, July 4",
+   "title": "4–6 July: the Hie and Waasut"
+  },
+  {
+   "at": "p0102",
+   "starts": "Friday, July 7",
+   "title": "7–10 July: on the Tigris; Coote"
+  },
+  {
+   "at": "p0111",
+   "starts": "Tuesday, July 11",
+   "title": "11–13 July: Ctesiphon"
+  },
+  {
+   "at": "p0120",
+   "starts": "Friday, July 14",
+   "title": "14–19 July: Bagdad"
+  },
+  {
+   "at": "p0140",
+   "starts": "Thursday, July 20",
+   "title": "20–22 July: leaving Bagdad on horseback"
+  },
+  {
+   "at": "p0150",
+   "starts": "Sunday, July 23",
+   "title": "23–24 July: Kuffree and Tuscomartee"
+  },
+  {
+   "at": "p0160",
+   "starts": "Tuesday, July 25",
+   "title": "25–26 July: Ankava, the Zarp, and Mosul"
+  },
+  {
+   "at": "p0169",
+   "starts": "Thursday, July 27",
+   "title": "27–28 July: with the caravan towards Diarbekir"
+  },
+  {
+   "at": "p0179",
+   "starts": "Saturday, July 29",
+   "title": "29–30 July: Nissibin and Mardin"
+  },
+  {
+   "at": "p0191",
+   "starts": "Monday, July 31",
+   "title": "31 July–1 August: Diarbekir"
+  },
+  {
+   "at": "p0200",
+   "starts": "Wednesday, August 2",
+   "title": "2–3 August: Argeenah"
+  },
+  {
+   "at": "p0210",
+   "starts": "Friday, August 4",
+   "title": "4–5 August: Kessereek and the spinning machine"
+  },
+  {
+   "at": "p0220",
+   "starts": "Sunday, August 6",
+   "title": "6–7 August: from Emir to Hassan Chillaby"
+  },
+  {
+   "at": "p0226",
+   "starts": "Tuesday, August 8",
+   "title": "8–9 August: the encampments on the road"
+  },
+  {
+   "at": "p0239",
+   "starts": "Thursday, August 10",
+   "title": "10–11 August: from Sivas to Tocat"
+  },
+  {
+   "at": "p0244",
+   "starts": "Saturday, August 12",
+   "title": "12–13 August: from Assin to Amasia"
+  },
+  {
+   "at": "p0256",
+   "starts": "Monday, August 14",
+   "title": "14–16 August: from Hadjee Hamza to Tosia"
+  },
+  {
+   "at": "p0264",
+   "starts": "Thursday, August 17",
+   "title": "17–24 August: the forest road to Constantinople"
+  },
+  {
+   "at": "p0273",
+   "starts": "Friday, August 25",
+   "title": "25–28 August: from Constantinople into Bulgaria"
+  },
+  {
+   "at": "p0283",
+   "starts": "Tuesday, August 29",
+   "title": "29–30 August: from Karrapoonar"
+  },
+  {
+   "at": "p0291",
+   "starts": "Thursday, August 31",
+   "title": "31 August–3 September: the Danube and Bukarest"
+  },
+  {
+   "at": "p0298",
+   "starts": "Monday, September 4",
+   "title": "From 4 September: Transylvania and the journey home"
+  }
+ ],
+ "summary": "",
+ "omitted_from_reading": "The publisher’s list at the end is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ]
+}
