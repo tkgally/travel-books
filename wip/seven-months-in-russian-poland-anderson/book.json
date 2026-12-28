@@ -1,0 +1,63 @@
+{
+ "id": "seven-months-in-russian-poland-anderson",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Seven Months’ Residence in Russian Poland in 1863",
+ "short_title": "Seven Months’ Residence in Russian Poland",
+ "authors": [
+  {
+   "name": "Fortescue L. M. Anderson",
+   "sort": "Anderson, Fortescue L. M."
+  }
+ ],
+ "place": "London and Cambridge",
+ "publisher": "Macmillan and Co.",
+ "year": 1864,
+ "edition_statement": "First edition",
+ "regions": [
+  "Poland",
+  "Russia"
+ ],
+ "period": "1863",
+ "source": {
+  "ia_identifier": "sevenmonthsresis00andeuoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   261,
+   262,
+   263,
+   264,
+   265
+  ]
+ },
+ "summary": "",
+ "omitted_from_reading": "The half-title, printed contents, and advertisements are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0231",
+   "kind": "advertisements"
+  }
+ ]
+}

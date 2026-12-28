@@ -653,6 +653,12 @@ MISPRINTS = {
 }
 
 
+# A letter exactly three times in a row (“villlages”, a reader, issue #589, 2026-12-29: 42 printed in 34 books, none
+# marked). Four or more is a sound written out (“Khhhhh”); roman numerals (“XVIIIth”) are not words.
+TRIPLED = re.compile(r"(?i)([^\W\d_])(?<!\1\1)\1\1(?!\1)")
+ROMAN_WORD = re.compile(r"(?i)[ivxlcdm]+(th|st|nd|rd|[a-h])?")
+
+
 def check_misprints(pages):
     """Every word of `MISPRINTS` in the text outside [[corr]]: a misprint the book prints (mark it [[corr]]) or a
     misreading (fix it). The readers copy a printed turned letter faithfully and the judge never sees it."""
@@ -664,7 +670,8 @@ def check_misprints(pages):
             w = m.group(0)
             if w.lower() == "th" and (re.search(r"\d\s*$", t[:m.start()]) or t[m.end():m.end() + 1] in ("’", "'")):
                 continue                                # 4<sup>th</sup>, “5 th”; dialect “th’”
-            if w.lower() in MISPRINTS and w != "Aud":      # Aud the Deeply Wealthy (*By Fell and Fjord*)
+            tripled = TRIPLED.search(w) and not ROMAN_WORD.fullmatch(w)
+            if tripled or w.lower() in MISPRINTS and w != "Aud":      # Aud the Deeply Wealthy (*By Fell and Fjord*)
                 out.append(f"{leaf}: “{m.group(0)}” in …{t[max(0, m.start() - 25):m.end() + 25].strip()}…")
     return out
 
