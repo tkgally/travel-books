@@ -1,0 +1,209 @@
+# tess_compare: 279 pages; 166 word items; 31 pitch items; 0 empty items; 7 passage items
+## Passages
+p0008: twice?   the file has words tesseract does not read: “london printed by gilbert and rivington limited st …” (12 words)
+p0203: lost?    tesseract reads words the file lacks: “ee ee ee ee se in canada western …” (10 words)
+p0215: lost?    tesseract reads words the file lacks: “ne eee in canada western and mexico …” (7 words)
+p0231: lost?    tesseract reads words the file lacks: “ey ee ee ss eel cpi ee pe …” (13 words)
+p0241: lost?    tesseract reads words the file lacks: “ee ee in canada western and mexico …” (7 words)
+p0271: twice?   the file has words tesseract does not read: “pirate jack’s courtship john holdsworth sailor’s sweetheart sea …” (8 words)
+p0285: lost?    tesseract reads words the file lacks: “sampson low marston list of publications lford …” (7 words)
+## Pages tesseract finds empty
+## Line pitch
+p0255: pitch 34 against the book's 49 (0.69): small type typed as body text?
+p0256: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0257: pitch 29 against the book's 49 (0.59): small type typed as body text?
+p0258: pitch 28 against the book's 49 (0.57): small type typed as body text?
+p0259: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0260: pitch 34 against the book's 49 (0.69): small type typed as body text?
+p0261: pitch 34 against the book's 49 (0.69): small type typed as body text?
+p0263: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0264: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0265: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0266: pitch 29 against the book's 49 (0.59): small type typed as body text?
+p0267: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0268: pitch 34 against the book's 49 (0.69): small type typed as body text?
+p0269: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0270: pitch 28 against the book's 49 (0.57): small type typed as body text?
+p0271: pitch 28 against the book's 49 (0.57): small type typed as body text?
+p0272: pitch 28 against the book's 49 (0.57): small type typed as body text?
+p0273: pitch 28 against the book's 49 (0.57): small type typed as body text?
+p0274: pitch 29 against the book's 49 (0.59): small type typed as body text?
+p0275: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0276: pitch 34 against the book's 49 (0.69): small type typed as body text?
+p0277: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0278: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0279: pitch 28 against the book's 49 (0.57): small type typed as body text?
+p0280: pitch 34 against the book's 49 (0.69): small type typed as body text?
+p0281: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0282: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0283: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0284: pitch 29 against the book's 49 (0.59): small type typed as body text?
+p0285: pitch 35 against the book's 49 (0.71): small type typed as body text?
+p0286: pitch 35 against the book's 49 (0.71): small type typed as body text?
+## Words
+p0009: print?   file “reserved”, tesseract “reservea]”
+p0011: print?   file “City”, tesseract “Czty”
+p0012: print?   file “Truth”, tesseract “Zruth,”
+p0017: print?   file “menu”, tesseract “meu,”
+p0026: print?   file “sleep”, tesseract “slecp,”
+p0044: print?   file “perpetual”, tesseract “perpetea”
+p0059: print?   file “Cañon”, tesseract “Cafion.”
+p0060: print?   file “Cañon”, tesseract “Cafion,”
+p0060: print?   file “Cañon”, tesseract “Cafion”
+p0060: print?   file “Cañon”, tesseract “Cafion.”
+p0060: print?   file “Cañon”, tesseract “Cafion”
+p0060: print?   file “Cañon”, tesseract “Cafion”
+p0060: print?   file “Cañon”, tesseract “Cafion”
+p0060: print?   file “Cañon”, tesseract “Cajion”
+p0061: print?   file “Cañon”, tesseract “Cafion”
+p0061: print?   file “Cañon”, tesseract “Cafion”
+p0061: print?   file “Cañon”, tesseract “Cafion”
+p0066: print?   file “engine”, tesseract “enzine”
+p0074: print?   file “Cañon”, tesseract “Cafion”
+p0074: print?   file “Cañon”, tesseract “Cafion,”
+p0075: print?   file “Cañon”, tesseract “Cafion”
+p0080: print?   file “Cañon”, tesseract “Cafion,”
+p0091: print?   file “horses”, tesseract “horsés.”
+p0092: print?   file “cruisers”, tesseract “¢ruisers.”
+p0095: print?   file “afternoon”, tesseract “afternoor”
+p0097: print?   file “rush”, tesseract “tush”
+p0105: print?   file “cañon”, tesseract “cafion”
+p0112: print?   file “eight”, tesseract “cight”
+p0129: print?   file “Daily”, tesseract “Dazly”
+p0129: print?   file “Times”, tesseract “Zimes”
+p0129: print?   file “Times”, tesseract “Zimes”
+p0130: print?   file “Times”, tesseract “Zimes”
+p0131: print?   file “Louis”, tesseract “Louzs”
+p0136: print?   file “viâ”, tesseract “vzé”
+p0149: print?   file “the”, tesseract “asthe”
+p0152: print?   file “Cañon”, tesseract “Cafion”
+p0153: print?   file “Cañon”, tesseract “Cafion”
+p0153: print?   file “cañon”, tesseract “cafion”
+p0154: print?   file “cañon”, tesseract “cajion,”
+p0154: print?   file “cañon”, tesseract “cation.”
+p0160: print?   file “cañons”, tesseract “cafions”
+p0186: print?   file “façade”, tesseract “fagade”
+p0186: print?   file “old”, tesseract “oid”
+p0187: print?   file “wandered”, tesseract “wandeted”
+p0187: print?   file “Señor”, tesseract “Sefior”
+p0187: print?   file “Señor”, tesseract “Sefior”
+p0193: print?   file “Señora”, tesseract “Sefiora”
+p0201: print?   file “accidents”, tesseract “acctdents”
+p0203: print?   file “Señor”, tesseract “Sefior”
+p0203: print?   file “Señor”, tesseract “Sefior”
+p0204: print?   file “Señor”, tesseract “Sefior”
+p0206: print?   file “Señor”, tesseract “Sefior”
+p0206: print?   file “Señor”, tesseract “Sefior”
+p0208: print?   file “balconies”, tesseract “balcenies”
+p0208: print?   file “have”, tesseract “havé”
+p0210: print?   file “shot”, tesseract “shct”
+p0221: print?   file “city”, tesseract “eity”
+p0222: print?   file “miles”, tesseract “tniles,”
+p0223: print?   file “Señor”, tesseract “Sefior,”
+p0223: print?   file “cañon”, tesseract “cafion,”
+p0223: print?   file “cañons”, tesseract “cafions”
+p0227: print?   file “great”, tesseract “gteat”
+p0255: print?   file “ABBEY”, tesseract “BBE”
+p0255: print?   file “photogravure”, tesseract “photograyure”
+p0255: print?   file “Small”, tesseract “Sraall”
+p0256: print?   file “Arts”, tesseract “Aris”
+p0256: print?   file “Illustrated”, tesseract “.\llustrated”
+p0256: print?   file “Illust”, tesseract “LIllust.,”
+p0257: print?   file “complete”, tesseract “coniplete”
+p0257: print?   file “Affections”, tesseract “Afiections,”
+p0257: print?   file “Sharp”, tesseract “Suare.”
+p0257: print?   file “Ill”, tesseract “Ml,”
+p0258: print?   file “Illustrated”, tesseract “(Lllustrated).”
+p0259: print?   file “Illust”, tesseract “Tilust.,”
+p0259: print?   file “Illust”, tesseract “llust.”
+p0260: print?   file “Illust”, tesseract “Ilust.,”
+p0260: print?   file “Imperial”, tesseract “Umperial”
+p0260: print?   file “Illustrated”, tesseract “Lilustrated”
+p0260: print?   file “Fcap”, tesseract “Fecap.”
+p0260: print?   file “Illustrated”, tesseract “Mlustrated,”
+p0261: print?   file “Bird”, tesseract “Birp”
+p0261: print?   file “Choice”, tesseract “Cheice”
+p0261: print?   file “poet”, tesseract “poct.”—”
+p0261: print?   file “Black”, tesseract “Buack.”
+p0261: print?   file “Wills”, tesseract “Witts.”
+p0261: print?   file “Illust”, tesseract “Mlust.,”
+p0262: print?   file “Squatting”, tesseract “Sguatting,”
+p0263: print?   file “Educational”, tesseract “Leducational”
+p0263: print?   file “Illustrated”, tesseract “Mlustrated.”
+p0263: print?   file “English”, tesseract “Lnglish”
+p0264: print?   file “Cañon”, tesseract “Cation.”
+p0264: print?   file “Sunny”, tesseract “Suany”
+p0264: print?   file “Conquest”, tesseract “Conguest.”
+p0265: print?   file “Familiar”, tesseract “Lamiliar”
+p0265: print?   file “Conquer”, tesseract “Conguer.”
+p0265: print?   file “Illustrated”, tesseract “Wlustrated.”
+p0266: print?   file “Black”, tesseract “Biacx.”
+p0266: print?   file “Hardy”, tesseract “Flardy”
+p0266: print?   file “Illust”, tesseract “Illyst.,”
+p0267: print?   file “John”, tesseract “Joun”
+p0267: print?   file “Flowers”, tesseract “Hlowers”
+p0267: print?   file “Earl”, tesseract “Lari”
+p0267: print?   file “Hundred”, tesseract “Flundred”
+p0267: print?   file “Bishop”, tesseract “BisHor”
+p0268: print?   file “Essays”, tesseract “Lssays.”
+p0268: print?   file “Illustrated”, tesseract “Mlustrated.”
+p0268: print?   file “French”, tesseract “——TLrench”
+p0268: print?   file “John”, tesseract “Joun”
+p0269: print?   file “Ill”, tesseract “Ml.”
+p0269: print?   file “Illustrated”, tesseract “Tllustrated,”
+p0269: print?   file “Illust”, tesseract “Tllust.,”
+p0270: print?   file “Knight”, tesseract “KniGurt.”
+p0272: print?   file “French”, tesseract “Frsnsh”
+p0272: print?   file “Sea”, tesseract “Ska”
+p0272: print?   file “Cañon”, tesseract “Cafion.”
+p0273: print?   file “Alcott”, tesseract “ALcorr.”
+p0273: print?   file “Alcott”, tesseract “ALcorT.”
+p0273: print?   file “Illust”, tesseract “IIlust,”
+p0273: print?   file “Alcott”, tesseract “ALcotr.”
+p0273: print?   file “Alcott”, tesseract “ALcorr.”
+p0274: print?   file “Alcott”, tesseract “ALcorT.”
+p0274: print?   file “Alcott”, tesseract “ALcorr.”
+p0274: print?   file “Illust”, tesseract “TIilust.”
+p0274: print?   file “Alcott”, tesseract “ALcorr.”
+p0274: print?   file “Alcott”, tesseract “ALcorr.”
+p0274: print?   file “Alcott”, tesseract “ALcorr.”
+p0274: print?   file “Illust”, tesseract “[IIlust.”
+p0274: print?   file “Alcott”, tesseract “ALcorr.”
+p0275: print?   file “Illustrated”, tesseract “lilustrated”
+p0275: print?   file “Illust”, tesseract “Ilust.,”
+p0276: print?   file “Fcap”, tesseract “Feap.”
+p0276: print?   file “White”, tesseract “WuiTE”
+p0276: print?   file “Illust”, tesseract “TIllust.,”
+p0277: print?   file “Illustrated”, tesseract “Mlustrated”
+p0278: print?   file “Novels”, tesseract “NovEts.”
+p0278: print?   file “Indian”, tesseract “Lndian”
+p0278: print?   file “Illust”, tesseract “Tllust.”
+p0279: print?   file “Alcott”, tesseract “ALcorTrT.”
+p0279: print?   file “Alcott”, tesseract “Atcotr.”
+p0279: print?   file “Alcott”, tesseract “ALcortT.”
+p0279: print?   file “Dodge”, tesseract “Dopce.”
+p0279: print?   file “Alcott”, tesseract “AtcoTr.”
+p0279: print?   file “Alcott”, tesseract “AtcotT.”
+p0279: print?   file “Alcott”, tesseract “ALcort.”
+p0279: print?   file “Highlands”, tesseract “LHighlands”
+p0279: print?   file “John”, tesseract “Joun”
+p0280: print?   file “SAINTS”, tesseract “SANTS”
+p0280: print?   file “Illustrated”, tesseract “TIllustrated.”
+p0280: print?   file “John”, tesseract “Joun”
+p0281: print?   file “Science”, tesseract “Sctence”
+p0281: print?   file “Professor”, tesseract “Prorrssor”
+p0282: print?   file “Standard”, tesseract “SranparD”
+p0282: print?   file “Novels”, tesseract “NOovELs.”
+p0282: print?   file “Library”, tesseract “Liprary.”
+p0282: print?   file “John”, tesseract “Joun”
+p0283: print?   file “Illust”, tesseract “Iilust.,”
+p0283: print?   file “Illust”, tesseract “Ilust.,”
+p0283: print?   file “Illust”, tesseract “Tlust.”
+p0283: print?   file “VAN”, tesseract “VAX”
+p0284: print?   file “each”, tesseract “cach”
+p0285: print?   file “Illustrated”, tesseract “llastrated”
+p0285: print?   file “Illustrated”, tesseract “Wlustrated.”
+p0286: print?   file “William”, tesseract “IVilliam”
+p0286: print?   file “Folk”, tesseract “Foik:”
+p0286: print?   file “fcap”, tesseract “feap.”
+p0286: print?   file “London”, tesseract “Lonvon:”
