@@ -459,6 +459,7 @@
 | Na Motu (Perkins) v1 | 2026-12-28 | 504 (485 drafted) | Opus draft, tesseract comparison; scan check, two spot-reads, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 37.0 | 0 | PASS, 3 waived | re-transcription 0 / 0 / 8,330 | — |
 | Five Months’ Fine Weather (Carbutt) v1 | 2026-12-29 | 296 (279 drafted) | Opus draft, tesseract comparison; scan check, spot-read with the catalogue, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 21.6 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,226 |  |
 | Elgin’s Mission to China and Japan (Oliphant) v1 | 2026-12-29 | 670 (650 drafted) | Opus draft, tesseract comparison; scan check, 61 pictures, two spot-reads, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 48.4 | 0 | PASS, 24 waived (ditto marks in tables) | re-transcription 0 / 21 / 8,877 |  |
+| Mediterranean Moods (Flitch) v1 | 2026-12-29 | 412 (386 drafted) | Opus draft, tesseract comparison; scan check, 34 pictures, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 26.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,077 |  |
 
 ## Calibrations
 

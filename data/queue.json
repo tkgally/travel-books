@@ -7006,11 +7006,13 @@
    "place": "London",
    "publisher": "Grant Richards",
    "images": 412,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: only 1911 and print on demand. Rule 4: first-hand. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, clear. Do NOT use mediterraneanmoo00flituoft (pages missing and doubled). About 74,000 words; coloured frontispiece and 32 plates, maps. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 473,
