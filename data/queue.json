@@ -6934,11 +6934,13 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 296,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none; Alexander Street (subscription) does not count. Rule 3: only 1889, a 1980 entry taken to be microfiche, and print on demand. Rule 4: first-hand: New York, Canada, the Pacific coast, Mexico, 1888–89. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, clear (the Library of Congress copy has no title page). pp. 1–243, about 70,000 words, no chapters: titled sections to be made. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 466,
@@ -7021,6 +7023,36 @@
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, web searches: none. Rule 3: only 1910 and Adamant Media 2003 (print on demand). Rule 4: mostly first-hand; two chapters largely history. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California (Los Angeles) scan, 400 ppi. About 75,000 words; 58 photographs, some sideways; the plate for p. 130 is bound after p. 218; folding railway map after p. 30 in two halves. Full scan check still to do."
+  },
+  {
+   "order": 474,
+   "ia": "unitedstatescuba00tayl",
+   "slug": "united-states-and-cuba-taylor",
+   "title": "The United States and Cuba: Eight Years of Change and Travel",
+   "author": "John Glanville Taylor",
+   "year": 1851,
+   "place": "London",
+   "publisher": "Richard Bentley",
+   "images": 352,
+   "status": "queued",
+   "checked": "2026-12-29",
+   "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page (HathiTrust page images only), Wikisource author search, web search of a quoted sentence: none. Rule 3: two web searches of the title and Open Library: no reprint found, not even print on demand. Rule 4: first-hand (Pennsylvania, Virginia, and Washington in 1841, then years in eastern Cuba); chapters VII and X (about 35 pp.) are mostly argument about slavery. Not checked: Faded Page, WorldCat, Distributed Proofreaders, Darwin Online.",
+   "note": "Brown University scan, 500 ppi, clear on the four pages looked at. Folios 2–320 follow at one constant offset in the OCR (printed page = OCR leaf − 15), no gap found. About 80,000 words; no illustrations found; few footnotes; running heads change from page to page. Gold mine and sugar estate near Holguín and Gibara, the drought and famine, runaway slaves; a young Englishman’s dry humour. Second scan: unitedstatesand00taylgoog (Google). Full scan check still to do."
+  },
+  {
+   "order": 475,
+   "ia": "troublesinbalkan00bootuoft",
+   "slug": "trouble-in-the-balkans-booth",
+   "title": "Trouble in the Balkans",
+   "author": "John L. C. Booth",
+   "year": 1905,
+   "place": "London",
+   "publisher": "Hurst and Blackett",
+   "images": 344,
+   "status": "queued",
+   "checked": "2026-12-29",
+   "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title and author searches, web search of a quoted sentence: none. Rule 3: only print on demand (Kessinger 2008, Forgotten Books, Creative Media Partners 2015 and 2023). Rule 4: first-hand (Bulgaria 1903, Macedonia 1904, by the Graphic’s special correspondent). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "University of Toronto scan, 500 ppi, clear on the pages looked at. IA’s title is wrongly ‘Troubles in the Balkans’; the title page has ‘Trouble’. About 65,000 words, 17 chapters headed with lines from Kipling. Four coloured plates, other plates, and many pen drawings in the text, some with text set round them; maps. The breaks in the folio sequence fall where the list of illustrations puts plates; each plate still to be checked. Publisher’s catalogue at the end. Second scans: ahy8098.0001.001.umich.edu, troublesinbalka00bootgoog. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -8708,6 +8740,58 @@
   {
    "title": "Walter White, A July Holiday in Saxony, Bohemia, and Silesia (1857)",
    "why": "Project Gutenberg 42539; 2026-12-28"
+  },
+  {
+   "title": "Isabel J. Armstrong, Two Roving Englishwomen in Greece (1893), tworovingenglish00armsrich",
+   "why": "reprinted by Cambridge University Press 2013 (ISBN 9781108057516); 2026-12-29"
+  },
+  {
+   "title": "Anthony Wilkin, Among the Berbers of Algeria (1900), amongberbersofal00wilk",
+   "why": "reprinted by Negro Universities Press 1970; 2026-12-29"
+  },
+  {
+   "title": "P. E. Laurent, Recollections of a Classical Tour (1821), recollectionsofc00laur",
+   "why": "passed over, not failed: 57 pages of appendix in Italian and at least one long footnote in Greek; two recent ISBNs of unidentified publisher (9781017646115, 9781021639165), probably print on demand; good Getty scan with coloured plates; possible later; 2026-12-29"
+  },
+  {
+   "title": "J. H. Cliffe, Notes and Recollections of an Angler (1860), cu31924014023927",
+   "why": "mostly an angler’s guide to Welsh lakes, place by place; 2026-12-29"
+  },
+  {
+   "title": "Sultan Jahan Begam of Bhopal, The Story of a Pilgrimage to Hijaz (1909; 1913), storyofpilgrimag00shah",
+   "why": "much of it rules of the pilgrimage and copied official letters; whether she wrote the English not settled; 2026-12-29"
+  },
+  {
+   "title": "Charles Thomas-Stanford, Leaves from a Madeira Garden (1909; 1910), leavesfrommadeir00thom",
+   "why": "not fully vetted: largely gardening and Portuguese politics; 2026-12-29"
+  },
+  {
+   "title": "W. C. Maughan, The Alps of Arabia (1873), alpsofarabia00maug",
+   "why": "not fully vetted: much description taken from Burckhardt and others; flat; 2026-12-29"
+  },
+  {
+   "title": "Francis Collins, Voyages to Portugal, Spain, Sicily, Malta, Asia-Minor, Egypt (1813 edition), voyagestoportuga00colluoft",
+   "why": "mostly religious reflections and long digressive notes in the pages read; 2026-12-29"
+  },
+  {
+   "title": "H. P. Arnold, Gleanings from Pontresina and the Upper Engadine (1880), gleaningsfrompon00arno",
+   "why": "essays with long digressions, little travel in the pages read; 2026-12-29"
+  },
+  {
+   "title": "P. A. Thompson, Lotus Land (1906), cu31924023101789",
+   "why": "account of Siamese art, religion, and customs rather than a journey, in the pages read; 2026-12-29"
+  },
+  {
+   "title": "Augustus Le Messurier, Kandahar in 1879 (1880), kandaharin187900lemerich",
+   "why": "campaign diary with chronologies and supply matters; dry; reprints not checked; 2026-12-29"
+  },
+  {
+   "title": "Mary E. Crouse, Algiers (1906), algiersillustrat00crouuoft",
+   "why": "impressionistic description and history of the city, little personal narrative in the pages read; 2026-12-29"
+  },
+  {
+   "title": "Letters from India and Kashmir, Written 1870 (1874), lettersfromindia00londrich",
+   "why": "not fully vetted: much guidebook history in the pages read; 2026-12-29"
   }
  ]
 }
