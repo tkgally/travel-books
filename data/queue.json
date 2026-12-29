@@ -6248,11 +6248,13 @@
    "place": "New York",
    "publisher": "Harper & Brothers",
    "images": 670,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-25",
    "eligibility": "JATSI 16; also covers JATSI 13 (the same work, London 1859, two volumes): do it once. Vetted 2026-12-25 (Opus subagent). Lower priority: rule 3 NOT met (Oxford University Press and Praeger 1970; Cambridge Library Collection 2012). Rule 1 met as far as checked: Princeton Theological Seminary scan, 350 ppi, the edition JATSI lists; page numbers run to p. 645 without a gap. Rule 2: pg_catalog.csv (whole; other books only), The Online Books Page, Wikisource (no text), a quoted-sentence web search: no reading text. Rule 4 met. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "645 pp., about 250,000 words: a long job. Colour frontispiece, about 55 wood engravings in the text, appendix of treaties and tables in small type, Harper’s catalogue at the end. American spelling. Second copy narrativeofearlo00olipuoft. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 421,
@@ -7004,10 +7006,11 @@
    "place": "London",
    "publisher": "Grant Richards",
    "images": 412,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none. Rule 3: only 1911 and print on demand. Rule 4: first-hand. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of California scan, 500 ppi, clear. Do NOT use mediterraneanmoo00flituoft (pages missing and doubled). About 74,000 words; coloured frontispiece and 32 plates, maps. Full scan check still to do."
+   "note": "University of California scan, 500 ppi, clear. Do NOT use mediterraneanmoo00flituoft (pages missing and doubled). About 74,000 words; coloured frontispiece and 32 plates, maps. Full scan check still to do.",
+   "started": "2026-12-29"
   },
   {
    "order": 473,
