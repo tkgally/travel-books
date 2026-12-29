@@ -457,6 +457,7 @@
 | Wanderings East of Suez (Penfield) v1 | 2026-12-28 | 390 (366 drafted) | Opus draft, tesseract comparison; scan check, crops check, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 25.7 | 0 | PASS, 0 waived | re-transcription 0 / 0 / 5,259 | — |
 | Journal of Voyages to Marguaritta (Adam) v1 | 2026-12-28 | 167 (160 drafted) | Opus draft, Sonnet corrections, judge, tesseract comparison (hard book); scan check, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | 6 | 2 / 4 / 0 | — | 18.4 | 0 | PASS, 0 waived | re-transcription 1 / 1 / 5,434 | — |
 | Na Motu (Perkins) v1 | 2026-12-28 | 504 (485 drafted) | Opus draft, tesseract comparison; scan check, two spot-reads, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 37.0 | 0 | PASS, 3 waived | re-transcription 0 / 0 / 8,330 | — |
+| Five Months’ Fine Weather (Carbutt) v1 | 2026-12-29 | 296 (279 drafted) | Opus draft, tesseract comparison; scan check, spot-read with the catalogue, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 21.6 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,226 |  |
 
 ## Calibrations
 

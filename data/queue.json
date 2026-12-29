@@ -6934,11 +6934,13 @@
    "place": "London",
    "publisher": "Sampson Low, Marston, Searle, & Rivington",
    "images": 296,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource, a quoted-sentence web search: none; Alexander Street (subscription) does not count. Rule 3: only 1889, a 1980 entry taken to be microfiche, and print on demand. Rule 4: first-hand: New York, Canada, the Pacific coast, Mexico, 1888–89. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of California scan, 500 ppi, clear (the Library of Congress copy has no title page). pp. 1–243, about 70,000 words, no chapters: titled sections to be made. Full scan check still to do.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "order": 466,
