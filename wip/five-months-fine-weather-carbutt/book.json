@@ -20,7 +20,7 @@
   "Mexico"
  ],
  "period": "1888–89",
- "summary": "",
+ "summary": "Mrs. E. H. Carbutt’s diary of five months that the author and Edward Carbutt spent in North America from August 1888 to January 1889. They went from New York by the Hudson and Lake George to Montreal, Quebec, Niagara, Chicago, and Yellowstone, crossed by the Canadian Pacific line to Banff and back, saw San Francisco, Yosemite, and southern California, stopped at Virginia City, Salt Lake City, and Denver, and then toured Mexico as far as Lake Patzcuaro and Guadalajara before returning by New Orleans and New York. The author records hotels, food, trains, mines, factories, and opinions of the people met.",
  "source": {
   "ia_identifier": "fivemonthsfinewe00carbrich",
   "contributor": "University of California Libraries",
@@ -79,8 +79,8 @@
    "title": "Helena, the Drumlummon Mine, and Tacoma, September 8–14"
   },
   {
-   "at": "p0071",
-   "starts": "The steamer from Tacoma to Vancouver",
+   "at": "p0072",
+   "starts": "Vancouver, the terminus of the Canadian",
    "title": "Vancouver, Banff, and the Canadian Pacific Railroad, September 14–25"
   },
   {
@@ -190,5 +190,11 @@
    "date": "2026-12-29",
    "note": "First publication."
   }
- ]
+ ],
+ "notes_on_text": [
+  "The book has no chapters: the sections and their titles in this edition are the editor’s.",
+  "Printed dates that do not agree with the days of the week, such as “Monday, September 12th” and “Tuesday, September 8th”, are left as printed.",
+  "In the publisher’s catalogue at the end, one page is cut off at the inner margin; a letter there is supplied, and a mark after a price that cannot be read is left out."
+ ],
+ "omitted_from_reading": "The half-title and the publisher’s catalogue are in the JSON only."
 }
