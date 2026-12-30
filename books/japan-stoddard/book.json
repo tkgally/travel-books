@@ -1,0 +1,171 @@
+{
+ "id": "japan-stoddard",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Japan",
+ "short_title": "Japan",
+ "authors": [
+  {
+   "name": "John L. Stoddard",
+   "sort": "Stoddard, John L.",
+   "born": 1850,
+   "died": 1931
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "Belford, Middlebrook & Company",
+ "year": 1897,
+ "edition_statement": "The edition of 1897",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1890s",
+ "summary": "John L. Stoddard, an American who gave illustrated travel lectures, here tells of a journey in Japan. He goes by jinrikisha and by kago (a basket carried on a pole) through the hills from Miyanóshita to Atami; describes the people, their houses, earthquakes, and tea-houses; visits Kioto, its temples, shops, and crafts; and ends with a visit to the hot-spring district of Haruna. The book is short and is filled with photographs of places, people, and daily life. It states views of the Japanese and of their religion that were common among Western visitors of the time.",
+ "source": {
+  "ia_identifier": "japan00stod",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   117
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0005",
+   "kind": "chapter",
+   "split": true
+  }
+ ],
+ "toc_entries": [
+  {
+   "at": "p0005",
+   "starts": "THE most important",
+   "title": "The Road to Miyanóshita"
+  },
+  {
+   "at": "p0023",
+   "starts": "From this point on",
+   "title": "By Kago over the Mountains"
+  },
+  {
+   "at": "p0039",
+   "starts": "At length, descending",
+   "title": "Atami"
+  },
+  {
+   "at": "p0055",
+   "starts": "Leaving Atami",
+   "title": "The People, Earthquakes, and Tea-Houses"
+  },
+  {
+   "at": "p0075",
+   "starts": "What Moscow is",
+   "title": "Kioto and Its Temples"
+  },
+  {
+   "at": "p0092",
+   "starts": "The streets in Kioto",
+   "title": "Shops and Crafts of Kioto"
+  },
+  {
+   "at": "p0106",
+   "starts": "While walking one day",
+   "title": "Haruna"
+  }
+ ],
+ "notes_on_text": [
+  "The book has no chapters or table of contents; the section titles are added for this edition.",
+  "Many pictures that the print sets beside narrow columns of text, or across them, are placed after the paragraph.",
+  "Some full-page pictures are printed sideways in the book; they are shown upright.",
+  "Where lines of text run into the outline of a picture, the text has been removed from the picture."
+ ],
+ "subjects": [
+  "Japan",
+  "Lectures and lecturing"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0012",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0022",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0034",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0042",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0050",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0058",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0068",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0080",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0088",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0096",
+   "why": "blank back of a full-page plate"
+  },
+  {
+   "check": "leaves",
+   "match": "p0110",
+   "why": "blank back of a full-page plate"
+  }
+ ],
+ "ornaments": [
+  "p0114-1",
+  "p0003-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-30",
+  "pages": 21,
+  "words": 3478,
+  "differences": 14,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "japan-stoddard v1"
+ }
+}

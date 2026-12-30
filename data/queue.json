@@ -7078,13 +7078,15 @@
    "place": "Chicago",
    "publisher": "Belford, Middlebrook & Company",
    "images": 118,
-   "status": "in progress",
+   "status": "published",
    "from": "jatsi",
    "jatsi": 127,
    "checked": "2026-12-30",
    "eligibility": "JATSI 127. Vetted 2026-12-30 (Opus subagent). Rule 1 met as far as checked. Rule 2 not met: the lectures are in Project Gutenberg 62121 (Stoddard's Lectures, vol. 3), so lower priority, to be transcribed afresh from the scan. Rule 3: one web search found reissues before 1950 and print on demand. Rule 4: first-person journey, told as an illustrated lecture. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Library of Congress scan, 400 ppi. Text ends p. 111, about 15,000 words, no chapters (titled sections needed). 138 reproductions of photographs, most set in the text with narrow letter-spaced columns beside them: reading order and captions need care. Full scan check still to do.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "order": 477,
