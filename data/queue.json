@@ -7155,6 +7155,51 @@
    "checked": "2026-12-30",
    "eligibility": "JATSI 156. Vetted 2026-12-30 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 72989), so to be transcribed afresh from the scan. Rule 1 met as far as checked: University of California scan, 400 ppi. Rule 3 met as far as checked: only print on demand in English (a Japanese translation does not count). Rule 4 partly met (mixed). Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Revised edition (first published 1891), the one JATSI lists. About 112,000 words, 37 chapters, index. Halftones and line drawings, many full-page ones sideways. Full scan check still to do."
+  },
+  {
+   "order": 481,
+   "ia": "inargolis00hortuoft",
+   "slug": "in-argolis-horton",
+   "title": "In Argolis",
+   "author": "George Horton",
+   "year": 1903,
+   "place": "London",
+   "publisher": "Duckworth and Company",
+   "images": 286,
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title search, web search of a quoted sentence: no reading text (raw OCR only). Rule 3: only 1902–03 and print on demand. Rule 4: first-hand account of a summer's residence on Poros. Faded Page inconclusive. Not checked: WorldCat, Distributed Proofreaders.",
+   "note": "Toronto scan, 500 ppi; second scan inargolis00hortrich. About 48,000 words; frontispiece and 15 plates; introductory note by Eben Alexander. Full scan check still to do.",
+   "status": "queued",
+   "checked": "2026-12-30"
+  },
+  {
+   "order": 482,
+   "ia": "amongmalagasyunc00houliala",
+   "slug": "among-the-malagasy-houlder",
+   "title": "Among the Malagasy: An Unconventional Record of Missionary Experience",
+   "author": "J. A. Houlder",
+   "year": 1912,
+   "place": "London",
+   "publisher": "James Clarke & Co.",
+   "images": 394,
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title search, web search: none. Rule 3: only 1912 and print on demand. Rule 4: first-hand: missionary residence and journeys in Madagascar from 1871. Faded Page inconclusive. Not checked: WorldCat, Distributed Proofreaders.",
+   "note": "University of California scan, 400 ppi. About 109,000 words including catalogue; frontispiece and 15 plates (photographs and drawings by George Soper). Full scan check still to do.",
+   "status": "queued",
+   "checked": "2026-12-30"
+  },
+  {
+   "order": 483,
+   "ia": "lettersfromconst00gamguoft",
+   "slug": "letters-from-constantinople-muller",
+   "title": "Letters from Constantinople",
+   "author": "Mrs. Max Müller [Georgina Adelaide Müller]",
+   "year": 1897,
+   "place": "London",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 274,
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web search of a quoted sentence: no free text (a subscription copy at Adam Matthew). Rule 3: only 1897 and print on demand (a 1978 Turkish translation does not count). Rule 4: first-hand letters from a three-month stay. Wikisource not checked (rate-limited): search before starting. Not checked: WorldCat, Distributed Proofreaders.",
+   "note": "Toronto scan, 500 ppi. About 61,000 words including catalogue; 16 letters, four of them by F. Max Müller; frontispiece and 11 plates. Full scan check still to do.",
+   "status": "queued",
+   "checked": "2026-12-30"
   }
  ],
  "rejected": [
