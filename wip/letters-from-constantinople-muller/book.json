@@ -1,0 +1,78 @@
+{
+ "id": "letters-from-constantinople-muller",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Letters from Constantinople",
+ "short_title": "Letters from Constantinople",
+ "authors": [
+  {
+   "name": "Mrs. Max Müller",
+   "sort": "Müller, Georgina Max",
+   "born": 1835,
+   "died": 1916
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1897,
+ "edition_statement": "First edition",
+ "regions": [
+  "Turkey"
+ ],
+ "period": "1896",
+ "summary": "TODO",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "lettersfromconst00gamguoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   271,
+   272,
+   273,
+   274,
+   275
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0006",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0235",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1"
+}
