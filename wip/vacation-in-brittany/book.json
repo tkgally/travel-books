@@ -59,5 +59,20 @@
    "at": "p0015",
    "kind": "illustrations"
   }
- ]
+ ],
+ "keep_hyphens": [
+  "p0099",
+  "p0224"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-31",
+  "pages": 21,
+  "words": 4602,
+  "differences": 4,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "vacation-in-brittany v1"
+ }
 }

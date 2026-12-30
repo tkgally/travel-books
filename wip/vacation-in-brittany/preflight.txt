@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 1 words (30–220 expected)
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -13,14 +12,11 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0043: …Prelate’s fore-|head, which, sa… (hyphen removed; check)
-            - hyphen join at p0099: …e of the cross-|roads, over whi… (hyphen removed; check) — the book prints “cross-roads” elsewhere: keep_hyphens?
             - hyphen join at p0112: … to our Planta-|genets, grows t… (hyphen removed; check)
             - hyphen join at p0179: …he sad improvi-|dence of thresh… (hyphen removed; check)
-            - hyphen join at p0224: …eated as waste-|paper; and the … (hyphen removed; check)
             - hyphen join at p0257: …nce famous Cis-|tercian Convent… (hyphen removed; check)
             - hyphen join at p0267: …ly meteorologi-|cal and other i… (hyphen removed; check)
             - hyphen join at p0295: …morning rendez-|vous in Crach B… (hyphen removed; check)
@@ -44,12 +40,11 @@
             - p0096: opening in plain type (no small or full capitals) ('To make a profitable and pleasant tour i'); most chapters open in small capitals
             - p0191: opening in plain type (no small or full capitals) ('No; Brest is not Brittany. Such was my i'); most chapters open in small capitals
             - p0347: opening in plain type (no small or full capitals) ('I was made very sensible that my pleasan'); most chapters open in small capitals
-[ look (3)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
-            - p0066: verse continued from p0065: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0231: verse continued from p0230: stanzas before [5] | here [5] (a stanza ending at the page foot needs no [[cont]])
             - p0292: verse continued from p0291: stanzas before [3] | here [9] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[look (46)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[look (45)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0005, p0007, p0009, p0010, p0011, p0012…); à (p0045, p0062, p0071, p0073, p0094, p0110…)
             - abelard: abelard (p0026, p0034); abélard (p0009, p0013, p0278, p0290, p0291, p0292…)
             - age: age (p0070, p0082, p0130, p0135, p0157, p0266…); âge (p0152)
@@ -76,7 +71,6 @@
             - hotel: hotel (p0015, p0022, p0059, p0061, p0066, p0113…); hôtel (p0009, p0017, p0025, p0034, p0061, p0065…)
             - ideal: ideal (p0289); idéal (p0331)
             - imagine: imagine (p0078, p0148, p0150, p0198, p0230, p0350); imaginé (p0350)
-            - kerdevot: kerdevot (p0012, p0013, p0210, p0219, p0221, p0229…); kerdévot (p0238)
             - les: les (p0053, p0062, p0064, p0065, p0083, p0104…); lès (p0180)
             - mere: mere (p0056, p0057, p0092, p0105); mère (p0110)
             - napoleon: napoleon (p0014, p0025, p0036, p0071, p0075, p0081…); napoléon (p0067)
@@ -86,22 +80,19 @@
             - ou: ou (p0045, p0223, p0255, p0333); où (p0230, p0238, p0242)
             - ouessant: ouessant (p0207, p0208); oüessant (p0020)
             - penitents: penitents (p0221); pénitents (p0238)
-            - piece: piece (p0093, p0105, p0148, p0163, p0181, p0285…); pièce (p0068, p0237)
+            - piece: piece (p0093, p0105, p0148, p0181, p0285, p0321…); pièce (p0068, p0237)
             - presence: presence (p0033, p0073, p0078, p0084, p0142, p0190…); présence (p0223)
             - preserve: preserve (p0022, p0202); préservé (p0045)
             - repose: repose (p0022, p0151, p0201, p0354, p0356); reposé (p0223)
-            … 6 more (-v)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0074: “xiiiᵉ” in …frāce: qui trespasse: le xiiiᵉ
-jour: de juillet: l’an:…
-[look (28)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - resistance: resistance (p0250, p0341); résistance (p0237)
+            … 5 more (-v)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (26)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0031: “duc” — “due” is common (2691)
             - p0072: “claves” — “calves” is common (189; a letter dropped or transposed?)
             - p0074: “repos” — “repose” is common (754; a letter dropped or transposed?)
             - p0110: “fondation” — “foundation” is common (736; a letter dropped or transposed?)
             - p0110: “compte” — “compete” is common (162; a letter dropped or transposed?)
-            - p0140: “extraordinay” — “extraordinary” is common (1961; a letter dropped or transposed?)
-            - p0181: “anthentic” — “authentic” is common (159)
             - p0195: “arces” — “races” is common (1366; a letter dropped or transposed?)
             - p0222: “mendiants” — “mendicants” is common (61; a letter dropped or transposed?)
             - p0222: “objet” — “object” is common (4099; a letter dropped or transposed?)
@@ -124,7 +115,12 @@ jour: de juillet: l’an:…
             - p0345: “empres” — “empress” is common (116; a letter dropped or transposed?)
             - p0345: “advis” — “advise” is common (262; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …1855 for a holiday in Brittany, going by way of Jersey and Granville. He descri…
+            - book.json summary: …. Michel, Dol, St. Malo, Dinan, the coast around Paimpol and Tréguier, the towns …
+            - book.json summary: …st around Paimpol and Tréguier, the towns and churches of Finistèr…
+            - book.json summary: … Brest, Quimper, and Quimperlé, the standing stones of Carnac and the monuments of the…
+            - book.json summary: …ls, and farming of the Bretons, with remarks on fishing and sketching. The book …
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
@@ -132,30 +128,14 @@ jour: de juillet: l’an:…
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0139: “heirlooms” (the book also has it hyphenated, 1×)
-            - p0160: “chimneypiece” (the book also has it hyphenated, 1×)
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0211: “steamboat” (the book also has it hyphenated, 1×)
             - p0224: “headpieces” (the book also has it hyphenated, 1×)
-[look (14)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0094: 'without an endeavour at least to punish the evildoer. They t'
-            - p0115: 'for not until the girls could foot it no longer did their pa'
-            - p0169: 'and the Pentalpha, are widowed of their brilliant gems; and '
-            - p0186: 'and yet it would be wise to educate the lower orders to resp'
-            - p0245: 'which have a peculiar charm to the angler’s eye, I succeeded'
-            - p0256: 'up the Blavet to the ruins, or site rather, for there is sca'
-            - p0267: 'but an examination of the stones in question will, I conceiv'
-            - p0282: 'until, when about three miles from Auray, the expansion of t'
-            - p0283: 'and there is every reason to believe that the Morbihan oyste'
-            - p0291: 'should have been metamorphosed by the Bretons into a maligna'
-            - p0303: 'in which lusty trouts took their pleasure, were an equal all'
-            - p0313: 'words which had the effect of inspiring the wounded chief an'
-            - p0333: 'when his burst of generous zeal was cut short by a ball whic'
-            - p0358: 'but solid stone constructions which give dignity and grandeu'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: vacation-in-brittany v1 — 2 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, openings 3, verse-joins 3, accents 46, misprints 1, rare-forms 28, closed-compounds 4, after-block 14 — tools@c1c6b3385 2026-12-30
+preflight PASS: vacation-in-brittany v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, joins 1, openings 3, verse-joins 2, accents 45, rare-forms 26, serial-commas 5, closed-compounds 2 — tools@50e8d09ef 2026-12-30
