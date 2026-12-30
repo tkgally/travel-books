@@ -1,0 +1,98 @@
+{
+ "id": "jinrikisha-days-in-japan-scidmore",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Jinrikisha Days in Japan",
+ "short_title": "Jinrikisha Days in Japan",
+ "authors": [
+  {
+   "name": "Eliza Ruhamah Scidmore",
+   "sort": "Scidmore, Eliza Ruhamah",
+   "born": 1856,
+   "died": 1928
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Harper & Brothers",
+ "year": 1902,
+ "edition_statement": "Revised edition, 1902 (first published 1891)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1885–1902",
+ "collection": "jatsi",
+ "summary": "Eliza Ruhamah Scidmore, an American writer, first went to Japan in the 1880s and revisited it six times before revising this book in 1902. She writes as both tourist and foreign resident. The chapters describe Yokohama and its surroundings, Kamakura, and Tokio with its flower festivals, theatre, court, and suburbs; then Nikko, Chiuzenji, and Yumoto; a climb of Fujiyama; the Tokaido road; Nagoya, Lake Biwa, and Kioto with its temples, palaces, silk, embroidery, and pottery; and Uji, Nara, Osaka, Kobé, the tea trade, the Inland Sea, and Nagasaki. The book is illustrated with photographs and drawings.",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "jinrikishadaysin00scidiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   409,
+   410,
+   411,
+   412,
+   413
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0393",
+   "kind": "index"
+  },
+  {
+   "at": "p0404",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "keep_hyphens": [
+  "p0139",
+  "p0218",
+  "p0316",
+  "p0342",
+  "p0380"
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0011",
+   "why": "the printed ditto mark under the date line (““ March, 1902.) stands apart from the word it precedes, as printed"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-31",
+  "pages": 20,
+  "words": 6380,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "jinrikisha-days-in-japan-scidmore v1"
+ }
+}

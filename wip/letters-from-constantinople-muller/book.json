@@ -1,0 +1,98 @@
+{
+ "id": "letters-from-constantinople-muller",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Letters from Constantinople",
+ "short_title": "Letters from Constantinople",
+ "authors": [
+  {
+   "name": "Mrs. Max Müller",
+   "sort": "Müller, Georgina Max",
+   "born": 1835,
+   "died": 1916
+  }
+ ],
+ "place": "London",
+ "publisher": "Longmans, Green, and Co.",
+ "year": 1897,
+ "edition_statement": "First edition",
+ "regions": [
+  "Turkey"
+ ],
+ "period": "1893",
+ "summary": "Georgina Max Müller spent three months in Constantinople in 1893 with her husband, the scholar F. Max Müller, visiting their son, who was in the British Embassy there. Her letters describe arriving in the city, the Galata Bridge, the Seraglio and its treasury, the Sultan’s Friday visit to the mosque, dinner and audiences at the Yildiz Palace, the mosques and tombs, the old walls, excursions on the Bosphorus, the Bairam reception, Brusa, and the lives of Turkish women. Four of the sixteen letters are by F. Max Müller, on the city’s bridge, the Prophet, the new museum and its Sidon sarcophagi, and the Muharram commemoration of Hasan and Husain.",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "lettersfromconst00gamguoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   271,
+   272,
+   273,
+   274,
+   275
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0006",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0016",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0026",
+   "kind": "chapter",
+   "toc_title": "II. The Bridge of Galata (F. M. M.)"
+  },
+  {
+   "at": "p0082",
+   "kind": "chapter",
+   "toc_title": "VI. The Prophet (F. M. M.)"
+  },
+  {
+   "at": "p0161",
+   "kind": "chapter",
+   "toc_title": "XII. The New Museum and the Sidon Sarcophagi (F. M. M.)"
+  },
+  {
+   "at": "p0200",
+   "kind": "chapter",
+   "toc_title": "XIV. Hasan and Husain (F. M. M.)"
+  },
+  {
+   "at": "p0235",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0008-1"
+}
