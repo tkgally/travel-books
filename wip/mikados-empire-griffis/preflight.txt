@@ -1,19 +1,10 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (4)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0645: illegible mark 〓: '| Russian | 16 | .. | 14 | .. | .. | 〓 | .. | 3 | 35 | .. |'
-            - p0654: illegible mark 〓: 'Aztec, <pref>2〓9</pref>, <pref>580</pref>.'
-            - p0657: illegible mark 〓: 'Gambling, <pref>344</pref>, 〓50, <pref>369</pref>.'
-            - p0664: illegible mark 〓: 'Proverbs, <pref>146</pref>, <pref>376</pref>, <pref>437</pref>, <pref>'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
             - [[cont]] with nothing to continue, treated as a new block: p0072
             - [[cont]] with nothing to continue, treated as a new block: p0282
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
-[ FAIL (5)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
-            - text: …' 35 .. Russian 16 .. 14 .. .. 〓 .. 3 35 .. Spanish 42 .. .. .'…
-            - text: …'2. Azaleas, 436, 565. Aztec, 2〓9, 580. Azuchi yama, 231, 233.'…
-            - text: …' begin with g. Gambling, 344, 〓50, 369. Games, 209, 210, 452–'…
-            - text: …'146, 376, 437, 457, 498, 504–5〓〓, 553. Provinces, names of, 7'…
-            - text: …'46, 376, 437, 457, 498, 504–5〓〓, 553. Provinces, names of, 74'…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
@@ -23,7 +14,7 @@
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
 [ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-012): /tmp/preflight-09ullk1n/books/mikados-empire-griffis/mikados-empire-griffis.epub/OEBPS/text/nav.xhtml(41,558): Fragment identifier is not defined.
+            - ERROR(RSC-012): /tmp/preflight-sx2vqh2_/books/mikados-empire-griffis/mikados-empire-griffis.epub/OEBPS/text/nav.xhtml(41,558): Fragment identifier is not defined.
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
@@ -49,24 +40,7 @@
 [ look (1)] joins: page joins: missing [[cont]]
             - p0296: no [[cont]] but the page before ends …'will serve as a specimen:' and this one starts 'to the'
 [       ok] folios: printed page numbers that break the sequence
-[FAIL (17)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
-            - p0010: no page file
-            - p0023: no page file
-            - p0046: no page file
-            - p0090: no page file
-            - p0138: no page file
-            - p0176: no page file
-            - p0180: no page file
-            - p0188: no page file
-            - p0290: no page file
-            - p0334: no page file
-            - p0344: no page file
-            - p0376: no page file
-            - p0394: no page file
-            - p0404: no page file
-            - p0470: no page file
-            - p0484: no page file
-            - p0498: no page file
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
@@ -189,4 +163,4 @@ The map…
             - p0520: 2 summary paragraphs, the contents entry shows the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: mikados-empire-griffis v1 — 31 to fix, 0 waived; to look at: hyphen-joins 18, joins 1, contents 1, note-tail 6, openings 2, accents 148, misprints 4, rare-forms 6, serial-commas 3, doubled-words 1, closed-compounds 18, after-block 2, missing-stop 2, two-subtitles 1 — tools@3fc3ec2f2 2026-12-30
+preflight FAIL: mikados-empire-griffis v1 — 5 to fix, 0 waived; to look at: hyphen-joins 18, joins 1, contents 1, note-tail 6, openings 2, accents 148, misprints 4, rare-forms 6, serial-commas 3, doubled-words 1, closed-compounds 18, after-block 2, missing-stop 2, two-subtitles 1 — tools@f83dbab5a 2026-12-30

@@ -1,0 +1,99 @@
+{
+ "id": "trouble-in-the-balkans-booth",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Trouble in the Balkans",
+ "short_title": "Trouble in the Balkans",
+ "authors": [
+  {
+   "name": "John L. C. Booth",
+   "sort": "Booth, John L. C."
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1905,
+ "edition_statement": "First edition",
+ "regions": [
+  "Bulgaria",
+  "North Macedonia"
+ ],
+ "period": "1903–04",
+ "summary": "TO WRITE",
+ "source": {
+  "ia_identifier": "troublesinbalkan00bootuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   0,
+   19,
+   20,
+   343,
+   344,
+   345,
+   346,
+   347
+  ],
+  "extra_leaves": {
+   "p0018a": {
+    "ia_identifier": "ahy8098.0001.001.umich.edu",
+    "n": 19,
+    "what": "Map of the Balkan Peninsula, not in the Toronto copy"
+   },
+   "p0039a": {
+    "ia_identifier": "ahy8098.0001.001.umich.edu",
+    "n": 39,
+    "what": "Folding plate facing page 18, photographed closed in the Toronto copy"
+   }
+  }
+ },
+ "omitted_from_reading": "The half-title, printed contents, list of illustrations, index, and publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the University of Toronto copy (Internet Archive: troublesinbalkan00bootuoft). The map of the Balkan Peninsula and the folding plate facing page 18, which that scan does not show, are taken from the University of Michigan copy of the same edition (ahy8098.0001.001.umich.edu), scanned in black and white only."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0329",
+   "kind": "index"
+  },
+  {
+   "at": "p0335",
+   "kind": "advertisements"
+  }
+ ],
+ "toc": {},
+ "ornaments": [
+  "p0156-1",
+  "p0328-1",
+  "p0334-1"
+ ]
+}
