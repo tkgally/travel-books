@@ -7136,11 +7136,13 @@
    "place": "New York",
    "publisher": "John Lane",
    "images": 360,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-30",
    "eligibility": "JATSI 155. Vetted 2026-12-30 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 57239; also transcribed on Wikisource), so to be transcribed afresh from the scan. Rule 1 met as far as checked: University of California scan, 500 ppi; page numbers in the OCR show no gap. Rule 3 met as far as checked: only print on demand found. Rule 4 partly met (mixed): essays on the theatre with personal reminiscences of a half-year's stay. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "About 80,000 words, 306 numbered pages, nine chapters, index, 13 plate leaves. IA says Heinemann, London, but the title page is John Lane, New York, 1901. Some French; romanized words in italics. Other scans: japaneseplayspla00edwa, japaneseplayspla00edwauoft. Full scan check still to do.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "order": 480,
