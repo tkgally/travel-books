@@ -11,8 +11,7 @@
 [       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - epubcheck jar not found (set EPUBCHECK_JAR; tools/setup_env.sh installs it)
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
@@ -110,4 +109,4 @@
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: jinrikisha-days-in-japan-scidmore v1 — 3 to fix, 0 waived; to look at: hyphen-joins 12, joins 1, quote-balance 1, openings 3, accents 12, misprints 1, rare-forms 10, closed-compounds 17 — tools@8d599a966 2026-12-30
+preflight FAIL: jinrikisha-days-in-japan-scidmore v1 — 2 to fix, 0 waived; to look at: hyphen-joins 12, joins 1, quote-balance 1, openings 3, accents 12, misprints 1, rare-forms 10, closed-compounds 17 — tools@2c6fa01a7 2026-12-30
