@@ -1,0 +1,130 @@
+# tess_compare: 378 pages; 97 word items; 14 pitch items; 0 empty items; 14 passage items
+## Passages
+p0008: twice?   the file has words tesseract does not read: “copyright by harper brothers all rights reserved …” (7 words)
+p0013: lost?    tesseract reads words the file lacks: “peso tos sa eae oy aa ae ee …” (8 words)
+p0014: lost?    tesseract reads words the file lacks: “see emai as weal ate eins selene ties …” (10 words)
+p0015: lost?    tesseract reads words the file lacks: “srmegigi fe ee af pst se gc ss …” (23 words)
+p0015: twice?   the file has words tesseract does not read: “plum trees uyéno tea house iris gardens at …” (12 words)
+p0015: lost?    tesseract reads words the file lacks: “se ewe ee pa duossomg ren teeeede re …” (14 words)
+p0051: lost?    tesseract reads words the file lacks: “il ee tll he eee the environs of …” (9 words)
+p0053: lost?    tesseract reads words the file lacks: “ae ee the environs of yokohama …” (6 words)
+p0118: twice?   the file has words tesseract does not read: “hap hazard two hour after dinner …” (6 words)
+p0119: twice?   the file has words tesseract does not read: “tea house presents to servants received payment fukkuya …” (8 words)
+p0223: twice?   the file has words tesseract does not read: “heavy roofed iron clamped gate ways …” (6 words)
+p0246: twice?   the file has words tesseract does not read: “long drawn na na na na na …” (7 words)
+p0255: lost?    tesseract reads words the file lacks: “the monto temples and the daimonji …” (6 words)
+p0300: twice?   the file has words tesseract does not read: “side shows peep shows puppet shows wax works …” (9 words)
+## Pages tesseract finds empty
+## Line pitch
+p0013: pitch 36 against the book's 41 (0.88): small type typed as body text?
+p0016: pitch 33 against the book's 41 (0.80): small type typed as body text?
+p0393: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0394: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0395: pitch 29 against the book's 41 (0.71): small type typed as body text?
+p0396: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0397: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0398: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0399: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0400: pitch 28 against the book's 41 (0.68): small type typed as body text?
+p0401: pitch 29 against the book's 41 (0.71): small type typed as body text?
+p0402: pitch 29 against the book's 41 (0.71): small type typed as body text?
+p0404: pitch 31 against the book's 41 (0.76): small type typed as body text?
+p0119: 7 lines set closer from y 1254 (gap under 0.96 of the book's 41): small type typed as body text?
+## Words
+p0007: print?   file “Japanese”, tesseract “Fapanese”
+p0009: print?   file “This”, tesseract “TuIs”
+p0024: print?   file “jinrikisha”, tesseract “jimrikisha,”
+p0028: print?   file “ancestors”, tesseract “cestors”
+p0030: print?   file “which”, tesseract “whicn”
+p0035: print?   file “fête”, tesseract “féte”
+p0037: print?   file “bonzes”, tesseract “Jonzes,”
+p0042: print?   file “whole”, tesseract “wholé”
+p0044: print?   file “fête”, tesseract “féte”
+p0045: print?   file “rice”, tesseract “tice,”
+p0045: print?   file “æsthetic”, tesseract “zsthetic”
+p0047: print?   file “fêtes”, tesseract “fétes”
+p0048: print?   file “nesans”, tesseract “zesazs,”
+p0048: print?   file “tableaux”, tesseract “¢ableaux”
+p0052: print?   file “volcano”, tesseract “voleano”
+p0052: print?   file “constructed”, tesseract “cofistructed”
+p0054: print?   file “joined”, tesseract “jained,”
+p0058: print?   file “Japonica”, tesseract “Faponica,”
+p0061: print?   file “manœuvre”, tesseract “manceuvre.”
+p0064: print?   file “geisha”, tesseract “geésha”
+p0065: print?   file “solemn”, tesseract “soiemn”
+p0067: print?   file “kakemonos”, tesseract “akemonos.”
+p0069: print?   file “fête”, tesseract “féte”
+p0069: print?   file “religious”, tesseract “feligious”
+p0070: print?   file “semi”, tesseract “sem?,”
+p0070: print?   file “obis”, tesseract “ods”
+p0072: print?   file “fête”, tesseract “féte”
+p0073: print?   file “fêtes”, tesseract “fétes”
+p0073: print?   file “fête”, tesseract “féte,”
+p0074: print?   file “maiko”, tesseract “mazko”
+p0081: print?   file “æsthetic”, tesseract “xsthetic”
+p0090: print?   file “æsthetic”, tesseract “zsthetic”
+p0093: print?   file “fêtes”, tesseract “fétes”
+p0102: print?   file “Among”, tesseract “Amonc”
+p0103: print?   file “tokonoma”, tesseract “fokonoma,”
+p0103: print?   file “hibachi”, tesseract “Aébachi”
+p0107: print?   file “minutiæ”, tesseract “minutiz,”
+p0108: print?   file “æsthetic”, tesseract “zsthetic”
+p0113: print?   file “mediæval”, tesseract “medizval”
+p0120: print?   file “kagos”, tesseract “Zagos,”
+p0132: print?   file “fête”, tesseract “féte”
+p0135: print?   file “phœnix”, tesseract “phoenix,”
+p0141: print?   file “Thirty”, tesseract “Tuirty”
+p0147: print?   file “fêtes”, tesseract “fétes”
+p0148: print?   file “quadrille”, tesseract “guadrille”
+p0148: print?   file “lancers”, tesseract “Jancers”
+p0151: print?   file “fête”, tesseract “féte”
+p0160: print?   file “involved”, tesseract “involyed”
+p0164: print?   file “within”, tesseract “withiu”
+p0167: print?   file “the”, tesseract “AHL”
+p0169: print?   file “There”, tesseract “‘Lhere,”
+p0170: print?   file “muslin”, tesseract “mislin,”
+p0185: print?   file “fête”, tesseract “féte,”
+p0191: print?   file “cañon”, tesseract “cafion,”
+p0192: print?   file “scoriæ”, tesseract “scoriz,”
+p0192: print?   file “fête”, tesseract “féte,”
+p0196: print?   file “gohei”, tesseract “gofez,”
+p0201: print?   file “appeared”, tesseract “peared”
+p0207: print?   file “ancient”, tesseract “cient”
+p0208: print?   file “Fuji”, tesseract “/iuji”
+p0218: print?   file “mulberry”, tesseract “mulber-”
+p0223: print?   file “mediæval”, tesseract “medizval”
+p0224: print?   file “foreign”, tesseract “foreigh”
+p0228: print?   file “mediæval”, tesseract “medizval”
+p0231: print?   file “ended”, tesseract “—efided”
+p0239: print?   file “now”, tesseract “iow”
+p0240: print?   file “flaring”, tesseract “Haring”
+p0241: print?   file “æsthetic”, tesseract “zsthetic”
+p0243: print?   file “until”, tesseract “unti]”
+p0257: print?   file “temple”, tesseract “tempie”
+p0262: print?   file “inviting”, tesseract “viting”
+p0267: print?   file “groves”, tesseract “groyes”
+p0268: print?   file “cañon”, tesseract “cafion”
+p0269: print?   file “swimming”, tesseract “swimfning”
+p0271: print?   file “Kioto”, tesseract “Kroro”
+p0288: print?   file “mediæval”, tesseract “medizval”
+p0292: print?   file “one”, tesseract “oné”
+p0298: print?   file “useless”, tesseract “useléss”
+p0302: print?   file “shrine”, tesseract “shririe,”
+p0302: print?   file “allowed”, tesseract “ailowed”
+p0307: print?   file “money”, tesseract “imoney,”
+p0308: print?   file “Japanese”, tesseract “Fapanese”
+p0308: print?   file “Tales”, tesseract “Zales”
+p0308: print?   file “Japan”, tesseract “Fapan”
+p0310: print?   file “ichi”, tesseract “zchd,”
+p0310: print?   file “ichi”, tesseract “échi”
+p0310: print?   file “mai”, tesseract “maz”
+p0314: print?   file “daikon”, tesseract “dackon”
+p0316: print?   file “fête”, tesseract “féte”
+p0328: print?   file “had”, tesseract “hdd”
+p0332: print?   file “lanterns”, tesseract “lariterns”
+p0350: print?   file “The”, tesseract “Zhe”
+p0354: print?   file “fêtes”, tesseract “fétes.”
+p0374: print?   file “cañons”, tesseract “cafions,”
+p0385: print?   file “yellow”, tesseract “yéllow”
+p0390: print?   file “leaving”, tesseract “leaying”
+p0404: print?   file “much”, tesseract “muelh”
