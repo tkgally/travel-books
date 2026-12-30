@@ -462,6 +462,7 @@
 | Mediterranean Moods (Flitch) v1 | 2026-12-29 | 412 (386 drafted) | Opus draft, tesseract comparison; scan check, 34 pictures, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 26.9 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,077 |  |
 | The United States and Cuba (Taylor) v1 | 2026-12-30 | 370 (335 drafted) | Opus draft, tesseract comparison; scan check, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 23.4 | 0 | PASS, 0 waived | re-transcription 0 / 0 / 4,823 | — |
 | The Mikado’s Empire (Griffis, JATSI) v1 | 2026-12-30 | 678 (647 drafted) | Opus draft, tesseract comparison; scan check, 109 crops, three spot-reads, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 51.1 | 0 | PASS, 0 waived | re-transcription 0 / 0 / 8,896 | — |
+| Trouble in the Balkans (Booth) v1 | 2026-12-30 | 344 (312 drafted) | Opus draft, tesseract comparison; scan check, 73 pictures, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 22.9 | 0 | PASS, 1 waived | re-transcription 0 / 0 / 4,951 | — |
 
 ## Calibrations
 

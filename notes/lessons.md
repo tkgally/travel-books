@@ -69,6 +69,11 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 | A `compile` waiver passed preflight, but test `Books` failed once the book was merged and stopped the deploy of the site; the cause was two footnote tables set as body text (preflight `note-tail`, read and not acted on) [*Brown Men and Women* v1, 2026-11-22] | `publish.py` refuses compile warnings other than hyphen joins; test `test_publish_refuses_compile_warnings`. A table in a footnote is made one line of its note |
 | A sentence split by a picture whose second half begins with a capital, a dash or a quotation mark (“which once inhabited \| picture \| Argentina”, *To the River Plate and Back* p0283; *Assam*, *By Fell and Fjord*, *Copping*, *Parsons*: all caught only by the rendered look) | preflight `image-splits-open` (observe; review after 250 books); test `ImageSplitsOpen` |
 
+## Tables inside footnotes, with their own notes
+
+- A table printed in a footnote is run on within the note (`[[fn para]]` lines). Notes on the table itself are typed there as plain * and †: `[[fnref]]` inside a note fails `conservation` (*The Mikado’s Empire* p0281, 2026-12-30).
+- A chapter summary that follows a verse motto is left out of the contents entry: give that division a `toc_title` (*The United States and Cuba*, ch. IX).
+
 ## Always
 
 - Death dates are not looked up, but one that is known to be recent counts: where life plus 70 years ends only on a coming 1 January, hold the book until then (assumed; *A Summer and Winter on Hudson Bay*, C. K. Leith d. 1956, 2026-12-29). Say it in the queue row’s `waiting_for`.

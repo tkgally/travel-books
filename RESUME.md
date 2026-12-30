@@ -150,8 +150,8 @@ work and every checkpoint**, and write its line in the book's log at each checkp
   workflow §"When a check is wrong". Do not stop the whole session for it: leave that book ready, fix the
   check, and use the rest of the session on other work from §2.
 - **Waiting for something** (a model run, a deploy): start long commands in the background and go on with
-  other work; `sleep` in the foreground is blocked. A deploy takes about a minute: check it once after the
-  next thing is done.
+  other work; `sleep` in the foreground is blocked. A deploy takes about 20 minutes, and `tools/run_tests.sh`
+  about 10 (2026-12-30): run both behind other work and check the deploy once after the next thing is done.
 - **When Tom answers during a session:** write the answer in `notes/preferences.md`, commit and push, then act.
 - **Starting a book:** as soon as its eligibility is re-checked and its scan is found good, set the queue row
   `in progress` with `started`, create `wip/<slug>/log.md`, commit, push and merge to `main` (a small pull
