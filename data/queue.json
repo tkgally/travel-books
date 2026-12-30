@@ -7060,11 +7060,13 @@
    "place": "London",
    "publisher": "Hurst and Blackett",
    "images": 344,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title and author searches, web search of a quoted sentence: none. Rule 3: only print on demand (Kessinger 2008, Forgotten Books, Creative Media Partners 2015 and 2023). Rule 4: first-hand (Bulgaria 1903, Macedonia 1904, by the Graphic’s special correspondent). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "University of Toronto scan, 500 ppi, clear on the pages looked at. IA’s title is wrongly ‘Troubles in the Balkans’; the title page has ‘Trouble’. About 65,000 words, 17 chapters headed with lines from Kipling. Four coloured plates, other plates, and many pen drawings in the text, some with text set round them; maps. The breaks in the folio sequence fall where the list of illustrations puts plates; each plate still to be checked. Publisher’s catalogue at the end. Second scans: ahy8098.0001.001.umich.edu, troublesinbalka00bootgoog. Full scan check still to do.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "order": 476,
