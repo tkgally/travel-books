@@ -7267,6 +7267,51 @@
    "checked": "2026-12-31",
    "eligibility": "JATSI 107. Vetted 2026-12-31 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 55802), so to be transcribed afresh from the scan; rule 3 NOT met (Tuttle 1972; Routledge Revivals 2015). Rule 1 met as far as checked: University of Toronto scan, 500 ppi. Rule 4 partly met (mixed). Wikisource has an index page for the 1895 edition with no transcribed pages found: look again before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Do NOT use the Duke scan outofeastreverie01hear_0 (pp. 194-195 missing). About 67,000 words, 11 chapters, 341 pages; romanized words with macrons; footnotes. The item has scandata.zip. Full scan check still to do."
+  },
+  {
+   "order": 487,
+   "ia": "trottingsoftende00philuoft",
+   "slug": "trottings-of-a-tenderfoot-phillipps-wolley",
+   "title": "The Trottings of a Tenderfoot: A Visit to the Columbian Fiords, and Spitzbergen",
+   "author": "Clive Phillipps-Wolley",
+   "year": 1884,
+   "place": "London",
+   "publisher": "Richard Bentley and Son",
+   "images": 378,
+   "status": "queued",
+   "checked": "2026-12-31",
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches of the title and quoted phrases: only scans and raw OCR. Rule 3: 1884, a 1981 microform, and print on demand. Rule 4: first-hand. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Robarts (Toronto) scan, 500 ppi, pp. 1-350, about 62,000 words, no plates seen. Northwest America and Virginia; pp. 253-350 are a separate voyage to Spitsbergen. Full scan check still to do."
+  },
+  {
+   "order": 488,
+   "ia": "cooscoosoo00fort",
+   "slug": "coos-coo-soo-fort",
+   "title": "Coos-coo-soo; or, Letters from Tangier, in Africa",
+   "author": "G. Fort [Glorvina Fort]",
+   "year": 1859,
+   "place": "Philadelphia",
+   "publisher": "J. S. M'Calla, printer",
+   "images": 318,
+   "status": "queued",
+   "checked": "2026-12-31",
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: only 1859. Rule 4: letters by a resident of seven years. The author's full name is from a search summary of an article by Manuela Marín: confirm before using. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 500 ppi, 299 pp., 48 short letters, about 60,000 words, no illustrations seen; the letters are dated '18-'. Full scan check still to do."
+  },
+  {
+   "order": 489,
+   "ia": "inindiasketcheso0000mitc",
+   "slug": "in-india-mitchell",
+   "title": "In India: Sketches of Indian Life and Travel from Letters and Journals",
+   "author": "Mrs. Murray Mitchell [Maria Mitchell]",
+   "year": 1876,
+   "place": "London",
+   "publisher": "T. Nelson and Sons",
+   "images": 328,
+   "status": "queued",
+   "checked": "2026-12-31",
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: only scans. Rule 3: 1876 and print on demand. Rule 4: dated letters and journals. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Claremont scan, 360 ppi, to p. 319, about 96,000 words. Much mission matter. Second scan inindiasketches00mitcgoog. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -9014,6 +9059,13 @@
   {
    "title": "Martha Kean, A Transplanted Nursery, transplantednurs00gund",
    "why": "The only IA scan found has p. 162 twice and lacks p. 165. 2026-12-30"
+  },
+  {
+   "ia": "ladysglimpseofla00eden",
+   "title": "A Lady's Glimpse of the Late War in Bohemia",
+   "author": "Lizzie Selina Eden",
+   "year": 1867,
+   "rejected": "2026-12-31: rule 2 — a text of it at A Celebration of Women Writers (digital.library.upenn.edu), found by web search"
   }
  ]
 }
