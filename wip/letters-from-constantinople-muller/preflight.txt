@@ -1,7 +1,5 @@
 [       ok] meta: book.json: required fields present and sane
-[ FAIL (2)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0007: first line is not [[page N]]
-            - p0012: first line is not [[page N]]
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
@@ -14,8 +12,7 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0018: …arch of employ-|ment. They were… (hyphen removed; check)
             - hyphen join at p0085: …he many stereo-|typed phrases w… (hyphen removed; check)
@@ -57,8 +54,8 @@
             - theodore: theodore (p0236, p0240); théodore (p0171)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0130: “reparations” — “preparations” is common (891; a letter dropped or transposed?)
-            - p0137: “soothly” — “smoothly” is common (237; a letter dropped or transposed?)
+            - p0130: “reparations” — “preparations” is common (893; a letter dropped or transposed?)
+            - p0137: “soothly” — “smoothly” is common (238; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …in the city, the Galata Bridge, the Seraglio and its treasury, the Su…
@@ -79,26 +76,12 @@
             - p0065: “headdress” (the book also has it hyphenated, 1×)
             - p0148: “glowworms” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-[look (13)] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. CRICKET. By…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. CYCLING. By…
-            - p0243: “6d” in …Text Crown 8vo., 10<i>s</i>. <i>6d</i>. DANCING. By…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. DRIVING. By…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. FISHING. By…
-            - p0243: “6d” in …, &c. Crown 8vo., 10<i>s</i>. <i>6d</i>. Vol. II. <sc…
-            - p0243: “6d” in …, &c. Crown 8vo., 10<i>s</i>. <i>6d</i>. FENCING, BOX…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. GOLF. By <sc…
-            - p0243: “6d” in …e Text. Cr. 8vo., 10<i>s</i>. <i>6d</i>. HUNTING. By…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. MOUNTAINEERI…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. POETRY OF SP…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>. RACING AND S…
-            - p0243: “6d” in …Text. Crown 8vo., 10<i>s</i>. <i>6d</i>.…
-[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0092: “what He” in …, “Thus: God will create what He will; when He…
             - p0092: “when He” in …ill create what He will; when He decreeth a thing,…
-            - p0127: “defence There” in …was almost a sufficient defence There are traces of…
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: letters-from-constantinople-muller v1 — 3 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, contents 3, accents 13, rare-forms 2, serial-commas 5, doubled-words 2, closed-compounds 2, italic-figures 13, missing-stop 3 — tools@2c6fa01a7 2026-12-30
+preflight PASS: letters-from-constantinople-muller v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, contents 3, accents 13, rare-forms 2, serial-commas 5, doubled-words 2, closed-compounds 2, missing-stop 2 — tools@99c68ba7c 2026-12-30
