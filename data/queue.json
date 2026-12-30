@@ -7113,11 +7113,13 @@
    "place": "London",
    "publisher": "R. Bentley & Son",
    "images": 336,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-30",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title search, web search of a quoted sentence: no reading edition (raw OCR only elsewhere). Rule 3: only print on demand. Rule 4: first-hand (Bruges, Nuremberg, Salzburg, and a month's cure at Gastein, 1870). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Library of Congress scan, 350 ppi. About 54,000 words, 17 titled chapters, 21 plates counted in the pagination. Title page anonymous and undated (1873 is IA's and pencil): attribution to Wood and date to be confirmed. Second scan monthatgasteinor00lond. Full scan check still to do.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   }
  ],
  "rejected": [
