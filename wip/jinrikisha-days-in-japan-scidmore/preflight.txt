@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: summary has 1 words (30–220 expected)
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -13,27 +12,19 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
-            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0097: … malarial exha-|lations, as the… (hyphen removed; check)
             - hyphen join at p0105: …brace one chop-|stick firmly in… (hyphen removed; check)
-            - hyphen join at p0139: … ignoble dress-|maker could be … (hyphen removed; check) — the book prints “dress-maker” elsewhere: keep_hyphens?
-            - hyphen join at p0218: …ng in the salt-|waters. The Tok… (hyphen removed; check)
-            - hyphen join at p0288: …on, god of war-|and force, hold… (hyphen removed; check)
             - hyphen join at p0295: …men slowly bur-|nish the gold b… (hyphen removed; check)
             - hyphen join at p0308: … happy and emi-|nently Japanese… (hyphen removed; check)
-            - hyphen join at p0316: …a wan</i> (tea-|bowl), <i>cha s… (hyphen removed; check) — the book prints “tea-bowl” elsewhere: keep_hyphens?
-            - hyphen join at p0342: …s, wading knee-|deep in the mud… (hyphen removed; check) — the book prints “knee-deep” elsewhere: keep_hyphens?
             - hyphen join at p0343: …nd relics, dat-|ing from the ti… (hyphen removed; check)
-            - hyphen join at p0380: …orced by spear-|points into the… (hyphen removed; check)
             - (and 42 joins giving a word the book prints whole elsewhere: not listed)
-[ look (1)] joins: page joins: missing [[cont]]
-            - p0016: no [[cont]] but the page before ends …' bath-house at yumoto 171' and this one starts 'the shojo 213'
+[       ok] joins: page joins: missing [[cont]]
 [       ok] folios: printed page numbers that break the sequence
 [       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
 [ look (1)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
-            - p0011: 2 quotations left open: '““March, 1902.'
+            - p0011: 2 quotations left open: '“ “ March, 1902.'
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
 [       ok] contents: entries of the printed contents with no matching heading
@@ -43,10 +34,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
-[ look (3)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
-            - p0205: opening in plain type (no small or full capitals) ('As the kago gave way to the jinrikisha, '); most chapters open in small capitals
-            - p0252: opening in plain type (no small or full capitals) ('As an evidence of the vitality of their '); most chapters open in small capitals
-            - p0404: opening in full capitals ('IN THE FORBIDDEN LAND. An Account of a J'); most chapters open in small capitals
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [look (12)] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -62,21 +50,17 @@
             - sake: sake (p0050, p0218, p0338, p0380, p0389); saké (p0015, p0046, p0051, p0074, p0086, p0090…)
             - senke: senke (p0108, p0400); senké (p0014, p0312, p0313, p0314, p0315, p0316)
             - uyeno: uyeno (p0402); uyéno (p0015, p0063, p0066, p0067, p0086, p0087…)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0317: “speeeh” in …ufacturer, made a formal speeeh of welcome, and begged u…
-[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0047: “cresent” — “crescent” is common (225; a letter dropped or transposed?)
-            - p0049: “fragant” — “fragrant” is common (492; a letter dropped or transposed?)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0093: “botan” — “botany” is common (85; a letter dropped or transposed?)
             - p0176: “glaces” — “glances” is common (192; a letter dropped or transposed?)
-            - p0204: “watied” — “waited” is common (1338; a letter dropped or transposed?)
             - p0277: “tans” — “fans” is common (493)
             - p0285: “contagions” — “contagious” is common (67)
-            - p0317: “speeeh” — “speech” is common (1184)
             - p0318: “ozens” — “dozens” is common (227; a letter dropped or transposed?)
             - p0362: “braked” — “barked” is common (79; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …h Scidmore, an American writer, first went to Japan in the 1880s and revisited it six tim…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
@@ -84,23 +68,16 @@
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (17)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[look (10)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0011: “mainland” (the book also has it hyphenated, 1×)
             - p0024: “washbowl” (the book also has it hyphenated, 1×)
             - p0031: “catchpenny” (the book also has it hyphenated, 1×)
             - p0059: “roadway” (the book also has it hyphenated, 1×)
-            - p0063: “gateway” (the book also has it hyphenated, 35×)
-            - p0065: “courtyards” (the book also has it hyphenated, 4×)
+            - p0063: “gateway” (the book also has it hyphenated, 34×)
             - p0074: “waterfalls” (the book also has it hyphenated, 4×)
             - p0077: “shopkeepers” (the book also has it hyphenated, 1×)
-            - p0139: “indoor” (the book also has it hyphenated, 1×)
             - p0176: “teapot” (the book also has it hyphenated, 4×)
-            - p0177: “outdoor” (the book also has it hyphenated, 6×)
             - p0203: “greenhouse” (the book also has it hyphenated, 1×)
-            - p0207: “footpath” (the book also has it hyphenated, 3×)
-            - p0211: “roadside” (the book also has it hyphenated, 5×)
-            - p0212: “waterfall” (the book also has it hyphenated, 1×)
-            - p0221: “downhill” (the book also has it hyphenated, 1×)
             - p0227: “townspeople” (the book also has it hyphenated, 1×)
 [       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
@@ -109,4 +86,4 @@
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: jinrikisha-days-in-japan-scidmore v1 — 2 to fix, 0 waived; to look at: hyphen-joins 12, joins 1, quote-balance 1, openings 3, accents 12, misprints 1, rare-forms 10, closed-compounds 17 — tools@2c6fa01a7 2026-12-30
+preflight PASS: jinrikisha-days-in-japan-scidmore v1 — 0 to fix, 1 waived; to look at: hyphen-joins 6, quote-balance 1, accents 12, rare-forms 6, serial-commas 1, closed-compounds 10 — tools@ce7b50f52 2026-12-30
