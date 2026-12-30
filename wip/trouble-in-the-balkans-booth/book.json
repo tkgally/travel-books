@@ -117,5 +117,16 @@
    "match": "p0011",
    "why": "The dedication prints dot leaders on both sides of “and” (. . and . .); kept as printed."
   }
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-30",
+  "pages": 21,
+  "words": 4951,
+  "differences": 9,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "trouble-in-the-balkans-booth v1"
+ }
 }
