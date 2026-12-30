@@ -1,40 +1,31 @@
 [       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-[ FAIL (2)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
-            - [[cont]] with nothing to continue, treated as a new block: p0072
-            - [[cont]] with nothing to continue, treated as a new block: p0282
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
 [       ok] straight-quotes: no straight ' or " in the text
 [       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
 [       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
 [       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
-[ FAIL (1)] links: every link inside the book's web pages and EPUB has a target
-            - epub nav.xhtml: link to missing anchor '04.xhtml#pg-10'
+[       ok] links: every link inside the book's web pages and EPUB has a target
 [       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
 [       ok] nav: contents: at least one reading division; each has a title and text
-[ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
-            - ERROR(RSC-012): /tmp/preflight-sx2vqh2_/books/mikados-empire-griffis/mikados-empire-griffis.epub/OEBPS/text/nav.xhtml(41,558): Fragment identifier is not defined.
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join in a note at p0042: …een in the cor-|nucopia-banners… (hyphen removed; check)
             - hyphen join at p0159: …this fresh dum-|my in 1308, and… (hyphen removed; check)
-            - hyphen join at p0291: …s our old text-|books, in stere… (hyphen removed; check) — the book prints “text-books” elsewhere: keep_hyphens?
             - hyphen join at p0294: …ng their signa-|tures, accordin… (hyphen removed; check)
             - hyphen join at p0298: … walk of a fur-|long or two up … (hyphen removed; check)
             - hyphen join at p0337: …ish their occu-|pants. Tall, mu… (hyphen removed; check)
             - hyphen join at p0345: …rs. Confection-|ers display the… (hyphen removed; check)
             - hyphen join at p0391: …with these out-|spittings of pi… (hyphen removed; check)
-            - hyphen join at p0400: …istricts, rice-|fields, and man… (hyphen removed; check) — the book prints “rice-fields” elsewhere: keep_hyphens?
             - hyphen join at p0451: …e most unsatis-|factory tint. H… (hyphen removed; check)
             - hyphen join at p0529: …reen silk book-|mark, with autu… (hyphen removed; check) — the book hyphenates other “book-” words: keep_hyphens?
             - hyphen join at p0532: …in the matrimo-|nial market, se… (hyphen removed; check)
-            - hyphen join at p0542: …in <i>kami</i>-|<i>shimo</i> (c… (hyphen removed; check) — the book prints “kami-shimo” elsewhere: keep_hyphens?
             - hyphen join at p0555: … busy at house-|cleaning. To us… (hyphen removed; check) — the book hyphenates other “house-” words: keep_hyphens?
-            - hyphen join at p0596: …ated in a life-|time. His chief… (hyphen removed; check) — the book prints “life-time” elsewhere: keep_hyphens?
-            - hyphen join at p0622: …must be twenty-|five years old,… (hyphen removed; check) — the book prints “twenty-five” elsewhere: keep_hyphens?
             - hyphen join at p0640: …d on caste dis-|tinctions, whic… (hyphen removed; check)
             - (and 95 joins giving a word the book prints whole elsewhere: not listed)
 [ look (1)] joins: page joins: missing [[cont]]
@@ -44,18 +35,16 @@
 [       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
-[ look (1)] contents: entries of the printed contents with no matching heading
+[ look (4)] contents: entries of the printed contents with no matching heading
             - p0018: 'Supplementary Chapter: I. Japan in 1883 579'
+            - p0018: 'Supplementary Chapter: II. Japan in 1886 597'
+            - p0018: 'Supplementary Chapter: III. Japan in 1890 605'
+            - p0018: 'Supplementary Chapter: IV. Japan in 1894 617'
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
 [       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
 [       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
-[ look (6)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0071: after the notes: '| “Beginning of Spring” | February 3. |'
-            - p0082: after the notes: '| <i>Yamashiro</i>, | or | Joshiu. |'
-            - p0153: after the notes: '<verse>'
-            - p0183: after the notes: '| Chief Sects (Shiu). | Total Number of Temples. |'
-            - p0204: after the notes: '| 1. Takauji | 1335–1357 |'
-            - p0281: after the notes: '| 1. | Iyéyasŭ | 1603–1604 |'
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p0131: after the notes: '## Chronological List of Japanese Emperors.'
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
@@ -63,7 +52,7 @@
             - p0559: opening in plain type (no small or full capitals) ('No one who is interested in the welfare '); most chapters open in small capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[look (148)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[look (146)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0007, p0011, p0012, p0013, p0014, p0015…); à (p0341, p0391, p0514, p0531)
             - amaterasu: amaterasŭ (p0056, p0057, p0058, p0060, p0069, p0107…); amatérasŭ (p0653)
             - ame: ame (p0061); amé (p0051, p0117)
@@ -99,26 +88,21 @@
             - homio: homiō (p0522, p0659); hōmiō (p0296)
             - i: i (p0007, p0011, p0012, p0013, p0014, p0015…); ĭ (p0022)
             - iyeyasu: iyeyasŭ (p0048); iyéyasŭ (p0017, p0018, p0196, p0205, p0236, p0238…)
-            - jimmu: jimmu (p0015, p0059, p0062, p0063, p0064, p0065…); jimmū (p0131)
             - jipangu: jipangü (p0655); jipangŭ (p0255, p0660)
             - jito: jito (p0149, p0660); jitō (p0131)
             - jo: jo (p0323, p0324, p0381, p0448, p0657, p0660); jō (p0111, p0127, p0183, p0195, p0200, p0201…)
             - joshiu: joshiu (p0082); jōshiu (p0082)
-            … 108 more (-v)
-[ look (4)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - kadzusa: kadzusa (p0041, p0050, p0076, p0078, p0082, p0124…); kadzŭsa (p0212)
+            … 106 more (-v)
+[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p0022: “iu” in …n uai is sounded as wai; iu as yu; E or é, as e in p…
             - p0022: “th” in …and the digraphs ph and th, are not used.
 
 The map…
-            - p0037: “likenesss” in …found to show as great a likenesss to the Ainō as to modern…
-            - p0120: “acccessible” in …acccessible to the ships coming from…
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0168: “implicity” — “simplicity” is common (763; a letter dropped or transposed?)
-            - p0196: “crysanthemum” — “chrysanthemum” is common (209; a letter dropped or transposed?)
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0314: “inten” — “intent” is common (317; a letter dropped or transposed?)
             - p0441: “tierce” — “fierce” is common (950)
             - p0452: “honed” — “horned” is common (113; a letter dropped or transposed?)
-            - p0647: “dreses” — “dresses” is common (948; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …t Griffis, an American teacher, went to Japan in 1870 and taught in Fukui and …
@@ -132,28 +116,19 @@ The map…
             - p0517: “one one” in …; By saving one cash (one one-hundredth…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[look (18)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
-            - p0106: “gateway” (the book also has it hyphenated, 3×)
-            - p0112: “storehouses” (the book also has it hyphenated, 9×)
+[look (11)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0115: “headkerchief” (the book also has it hyphenated, 1×)
-            - p0149: “headquarters” (the book also has it hyphenated, 4×)
             - p0241: “kuangun” (the book also has it hyphenated, 3×)
-            - p0295: “courtyard” (the book also has it hyphenated, 7×)
             - p0444: “overgrown” (the book also has it hyphenated, 1×)
-            - p0506: “storehouse” (the book also has it hyphenated, 4×)
-            - p0528: “needlework” (the book also has it hyphenated, 1×)
             - p0548: “watchword” (the book also has it hyphenated, 2×)
             - p0550: “daikon” (the book also has it hyphenated, 3×)
-            - p0559: “scapegoat” (the book also has it hyphenated, 5×)
             - p0594: “gunshot” (the book also has it hyphenated, 1×)
             - p0607: “statecraft” (the book also has it hyphenated, 5×)
             - p0607: “readjusted” (the book also has it hyphenated, 1×)
             - p0615: “statecraft” (the book also has it hyphenated, 5×)
             - p0633: “rearranged” (the book also has it hyphenated, 1×)
             - p0651: “teapots” (the book also has it hyphenated, 2×)
-[ look (2)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0645: 'or, in English,'
-            - p0645: 'or,'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
             - p0514: “are The” in …weth its own bitterness” are The sage sickens;…
@@ -163,4 +138,4 @@ The map…
             - p0520: 2 summary paragraphs, the contents entry shows the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: mikados-empire-griffis v1 — 5 to fix, 0 waived; to look at: hyphen-joins 18, joins 1, contents 1, note-tail 6, openings 2, accents 148, misprints 4, rare-forms 6, serial-commas 3, doubled-words 1, closed-compounds 18, after-block 2, missing-stop 2, two-subtitles 1 — tools@f83dbab5a 2026-12-30
+preflight FAIL: mikados-empire-griffis v1 — 1 to fix, 0 waived; to look at: hyphen-joins 13, joins 1, contents 4, note-tail 1, openings 2, accents 146, misprints 2, rare-forms 3, serial-commas 3, doubled-words 1, closed-compounds 11, missing-stop 2, two-subtitles 1 — tools@66619475e 2026-12-30
