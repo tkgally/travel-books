@@ -73,6 +73,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 - A table printed in a footnote is run on within the note (`[[fn para]]` lines). Notes on the table itself are typed there as plain * and †: `[[fnref]]` inside a note fails `conservation` (*The Mikado’s Empire* p0281, 2026-12-30).
 - A chapter summary that follows a verse motto is left out of the contents entry: give that division a `toc_title` (*The United States and Cuba*, ch. IX).
+- Verse quoted inside a footnote is typed one printed line to a `[[fn para]]` line; a `<verse>` block after the notes is set as body text (preflight `note-tail`; *A Vacation in Brittany*, three pages, 2026-12-31).
+- Chapter head-pieces that are views with captions, printed above the chapter heading: move picture and caption after the heading and subtitle (preflight `image-before-heading`; the same book, 19 chapters).
 
 ## Always
 
