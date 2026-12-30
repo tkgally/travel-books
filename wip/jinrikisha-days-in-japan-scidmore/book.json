@@ -1,0 +1,73 @@
+{
+ "id": "jinrikisha-days-in-japan-scidmore",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Jinrikisha Days in Japan",
+ "short_title": "Jinrikisha Days in Japan",
+ "authors": [
+  {
+   "name": "Eliza Ruhamah Scidmore",
+   "sort": "Scidmore, Eliza Ruhamah",
+   "born": 1856,
+   "died": 1928
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Harper & Brothers",
+ "year": 1902,
+ "edition_statement": "Revised edition, 1902 (first published 1891)",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1885–1902",
+ "collection": "jatsi",
+ "summary": "TODO",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "jinrikishadaysin00scidiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   409,
+   410,
+   411,
+   412,
+   413
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0393",
+   "kind": "index"
+  },
+  {
+   "at": "p0404",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0006-1"
+}
