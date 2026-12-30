@@ -1,0 +1,134 @@
+# tess_compare: 314 pages; 114 word items; 11 pitch items; 0 empty items; 4 passage items
+## Passages
+p0158: twice?   the file has words tesseract does not read: “thee with sleep when pillow indeed no go …” (14 words)
+p0190: lost?    tesseract reads words the file lacks: “japanese plays and playfellows japanese ana no oh …” (43 words)
+p0235: lost?    tesseract reads words the file lacks: “on ao oo ise ad ae …” (6 words)
+p0349: twice?   the file has words tesseract does not read: “dango zaka dan no ura dōgō dōshisha fuji …” (12 words)
+## Pages tesseract finds empty
+## Line pitch
+p0052: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0053: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0054: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0055: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0056: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0154: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0174: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0317: pitch 37 against the book's 44 (0.84): small type typed as body text?
+p0347: pitch 31 against the book's 44 (0.70): small type typed as body text?
+p0348: pitch 32 against the book's 44 (0.73): small type typed as body text?
+p0349: pitch 31 against the book's 44 (0.70): small type typed as body text?
+## Words
+p0013: print?   file “reminiscences”, tesseract “reminzscences,”
+p0013: print?   file “its”, tesseract “tts”
+p0013: print?   file “picturesqueness”, tesseract “picturesgueness,”
+p0013: print?   file “its”, tesseract “tts”
+p0014: print?   file “itself”, tesseract “wself.”
+p0014: print?   file “impartial”, tesseract “wmpartial”
+p0014: print?   file “their”, tesseract “thetr”
+p0025: print?   file “The”, tesseract “Zhe”
+p0032: print?   file “Tōkyō”, tesseract “Tokyé”
+p0035: print?   file “Kyōto”, tesseract “Kydto”
+p0037: print?   file “Foreigners”, tesseract “Loreigners”
+p0037: print?   file “manœuvres”, tesseract “manceuvres”
+p0045: print?   file “musumé”, tesseract “mwsumé”
+p0045: print?   file “The”, tesseract “Zhe”
+p0046: print?   file “geisha”, tesseract “gezsha,”
+p0049: print?   file “régime”, tesseract “végzme,”
+p0052: print?   file “Eastern”, tesseract “Hastern”
+p0054: print?   file “Tōkyō”, tesseract “Tokyd”
+p0054: print?   file “The”, tesseract “Zhe”
+p0063: print?   file “samurai”, tesseract “samurat,”
+p0063: print?   file “mediæval”, tesseract “medizeval”
+p0071: print?   file “saké”, tesseract “saéé”
+p0078: print?   file “archæologists”, tesseract “archzeologists”
+p0082: print?   file “less”, tesseract “Jess”
+p0089: print?   file “Tōkyō”, tesseract “Tokyé,””
+p0090: print?   file “æsthetic”, tesseract “zsthetic”
+p0096: print?   file “samurai”, tesseract “samuvat,”
+p0097: print?   file “mediæval”, tesseract “medizval”
+p0097: print?   file “fascination”, tesseract “Jascination”
+p0098: print?   file “samurai”, tesseract “samuraz,”
+p0106: print?   file “reprehensible”, tesseract “réprehensible.”
+p0117: print?   file “Tōkyō”, tesseract “Tokyd”
+p0118: print?   file “samisen”, tesseract “samdsen,”
+p0120: print?   file “upon”, tesseract “ypon”
+p0130: print?   file “koto”, tesseract “Zofo”
+p0132: print?   file “æsthetic”, tesseract “zsthetic”
+p0132: print?   file “Tōkyō”, tesseract “Tokyd,”
+p0132: print?   file “kimono”, tesseract “Azmono,”
+p0137: print?   file “kimono”, tesseract “£zmono”
+p0137: print?   file “Kuruma”, tesseract “Kuru-”
+p0138: print?   file “Kyōto”, tesseract “Kydto”
+p0138: print?   file “Kyōto”, tesseract “Kyéto,”
+p0139: print?   file “Kyōto”, tesseract “Kydto”
+p0140: print?   file “samisen”, tesseract “samzsen,”
+p0157: print?   file “Pillow”, tesseract “PitLow”
+p0159: print?   file “engraven”, tesseract “engrayen”
+p0163: print?   file “Husband”, tesseract “Huspanp.”
+p0163: print?   file “Warning”, tesseract “Warninc.”
+p0166: print?   file “White”, tesseract “WuitE”
+p0166: print?   file “Peony”, tesseract “Prony.”
+p0168: print?   file “phœnix”, tesseract “phoenix.”
+p0169: print?   file “Dissolution”, tesseract “DissoLurtion.”
+p0191: print?   file “musumé”, tesseract “mausumé”
+p0195: print?   file “kimono”, tesseract “&zmono”
+p0197: print?   file “samurai”, tesseract “samuract”
+p0199: print?   file “débris”, tesseract “déérzs”
+p0199: print?   file “Kyōto”, tesseract “Kydto”
+p0203: print?   file “Tōkyō”, tesseract “Tokyd”
+p0203: print?   file “samisen”, tesseract “samzsen”
+p0205: print?   file “gohei”, tesseract “gohez,”
+p0205: print?   file “Tōkyō”, tesseract “Tokyé,”
+p0208: print?   file “kami”, tesseract “famz,”
+p0208: print?   file “Kyōto”, tesseract “Kydto.”
+p0218: print?   file “samurai”, tesseract “samuraz,”
+p0221: print?   file “débris”, tesseract “dééris.”
+p0222: print?   file “kakemono”, tesseract “£akemono”
+p0226: print?   file “kimono”, tesseract “&zmono”
+p0233: print?   file “torii”, tesseract “¢oriz,”
+p0240: print?   file “kimono”, tesseract “£zmono,”
+p0240: print?   file “kimono”, tesseract “£zcmono”
+p0247: print?   file “This”, tesseract “Tuts”
+p0247: print?   file “monsieur”, tesseract “monsceur,”
+p0251: print?   file “kakemono”, tesseract “£akemono”
+p0254: print?   file “yen”, tesseract “yex”
+p0255: print?   file “treacherous”, tesseract “treacherousg¢”
+p0255: print?   file “uchi”, tesseract “uchz,”
+p0256: print?   file “uchi”, tesseract “ucht”
+p0259: print?   file “uchi”, tesseract “uchz).”
+p0259: print?   file “uchi”, tesseract “ucht.”
+p0259: print?   file “Tōkyō”, tesseract “Tokys.””
+p0262: print?   file “Tōkyō”, tesseract “Tokyé”
+p0265: print?   file “Kyōto”, tesseract “Kydto,”
+p0267: print?   file “kimono”, tesseract “Aémono”
+p0268: print?   file “yen”, tesseract “yex/)”
+p0268: print?   file “Kyōto”, tesseract “Kydto.”
+p0268: misread? file “cri”, tesseract “cr”
+p0270: print?   file “Six”, tesseract “Srx”
+p0271: print?   file “Maru”, tesseract “Marv.””
+p0275: print?   file “Shōguns”, tesseract “Shodguns,”
+p0276: print?   file “Kyōto”, tesseract “Kydto,”
+p0276: print?   file “æsthetic”, tesseract “zsthetic”
+p0280: print?   file “The”, tesseract “TueE”
+p0291: print?   file “Samurai”, tesseract “Samurat”
+p0293: print?   file “ennui”, tesseract “exnuz,”
+p0296: print?   file “kakemono”, tesseract “sakemono”
+p0296: print?   file “and”, tesseract “anp”
+p0297: print?   file “kimono”, tesseract “£zmono.””
+p0300: print?   file “Tōkyō”, tesseract “Tokyd.”
+p0300: print?   file “mediæval”, tesseract “medizval”
+p0306: print?   file “kimono”, tesseract “&zmono”
+p0307: print?   file “Tōkyō”, tesseract “Tokyé”
+p0307: print?   file “Kyōto”, tesseract “Kydto,”
+p0309: print?   file “Tōkyō”, tesseract “Tokyé,”
+p0321: print?   file “Kyōto”, tesseract “Kyédto”
+p0323: print?   file “sweeping”, tesseract “swceping”
+p0324: print?   file “samurai”, tesseract “samuraz”
+p0326: print?   file “coiffure”, tesseract “cozffure,”
+p0327: print?   file “Shōgun”, tesseract “Shodgun”
+p0327: print?   file “samurai”, tesseract “samuraz,”
+p0333: print?   file “samisens”, tesseract “samzsens,”
+p0334: print?   file “kimono”, tesseract “&£zmono”
+p0341: print?   file “Whenever”, tesseract “WueNEVER”
+p0342: print?   file “samurai”, tesseract “samurat,”
+p0342: print?   file “Wish”, tesseract “WisuH.”

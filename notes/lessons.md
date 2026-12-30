@@ -405,6 +405,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
   in others (*Journey through the Caucasus*, 3 of about 20): a spot-read on the scan finds them; make them all as printed.
 
 ## Trigger: verse and quotations over page breaks
+
+- A book that never indents a page’s first line (the draft cannot see the break): the draft marks new paragraphs `[[cont]]` (*In Argolis*, 13, the worst between speeches, 2026-12-30: found by the rendered look). In the spot-read, check each `[[cont]]` against the previous page’s last line: short means a new paragraph.
 - A spot-reader told to look at `after-block` items may add `[[cont]]` before every flush paragraph after verse, new sentences with a capital included (*A Nile Journal*, three of five, 2026-12-09): `[[cont]]` only where the sentence runs on; the editions set a paragraph after a block flush anyway.
 
 - A stanza that ends at a page foot: drafts put `[[cont]]` on the next page's first stanza, so the editions run two stanzas together (*Twelve Years in Canterbury*): preflight `verse-joins` lists each such join with the stanza lengths; look at every item on the scan.
