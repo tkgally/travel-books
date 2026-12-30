@@ -1,0 +1,95 @@
+[       ok] meta: book.json: required fields present and sane
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0361: unknown or broken [[…]]: 'Life and the Ideal. By J. <sc>Brierley</sc>, Author of “Ourselves and '
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0073: …f his manipula-|tions, and the … (hyphen removed; check)
+            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0356: page 2 after page 319 (p0353)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (12)] contents: entries of the printed contents with no matching heading
+            - p0011: 'On board the Sea Breeze—Fine Trip down Channel—Miseries of Sea-sicknes'
+            - p0011: 'Our intended Work—Doubts as to suitable Station—We are sent South to e'
+            - p0012: 'Attempt to modernize the Army—Bringing up the Armstrong—Coming of the '
+            - p0012: 'Preparations for the long Journey—Away down Country—Through the Forest'
+            - p0012: 'The Slaying of the Serpent—A good Sabbath Service—The Men strike but a'
+            - p0013: 'The Queen’s Messenger—A delicate Situation—He becomes an Opponent—And '
+            - p0013: 'We remove to Antanànarìvo—Trouble about country Churches—Repairing the'
+            - p0013: 'We leave by the Grantully—A rumour of War—We get no News at the Cape—C'
+            - p0014: 'On the road to Mòjangà—A search for Gold—The Governor of Malàtsy—No Ma'
+            - p0014: 'Trying Journey down—Changes in the Town—Difficulties of Work on the Co'
+            - p0015: 'I leave in the Lismore—Arrive duly at Tamatàve—Establish Training Scho'
+            - p0015: 'Watching for News—The End comes at last—Sorrow for the Malagasy—Desire'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0046: opening in plain type (no small or full capitals) ('To encourage the native Christians who h'); most chapters open in small capitals
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0119: verse continued from p0118: stanzas before [] | here [10] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (14)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - antananarivo: antanànarìvo (p0011, p0013, p0017, p0019, p0034, p0035…); antànanarìvo (p0239, p0240)
+            - antsihanaka: antsihànaka (p0162, p0343); antsìhànakà (p0256)
+            - betsileo: betsileo (p0046); bètsilèo (p0058, p0085, p0268)
+            - e: e (p0060, p0069, p0293, p0355, p0358, p0359…); è (p0190)
+            - mahanoro: mahanòro (p0014, p0225, p0226); màhanòro (p0255, p0256, p0258)
+            - mahavelona: mahavèlona (p0012, p0119); màhavèlona (p0265, p0277)
+            - mangoro: mangòro (p0033, p0106, p0227); màngòro (p0253)
+            - maningory: maningòry (p0013, p0168); màningòry (p0124)
+            - miserable: miserable (p0011, p0014, p0047, p0088, p0102, p0160…); misérable (p0267)
+            - mojanga: mojangà (p0017, p0158, p0159, p0160, p0248, p0338…); mòjangà (p0014)
+            - radama: radama (p0041, p0044); radàma (p0143, p0155, p0235)
+            - rainilaiarivony: rainilàiarivòny (p0042); raìnilàiarivòny (p0076, p0177); ràinilàiarivòny (p0009, p0041)
+            - rainimaro: raìnimàro (p0291); ràinimàro (p0128, p0129)
+            - via: via (p0340); viâ (p0211)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0244: “relined” — “reclined” is common (65; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … the London Missionary Society, sailed to Madagascar with his wife in 1871 and served there, with i…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0033: “midday” (the book also has it hyphenated, 3×)
+            - p0184: “newcomers” (the book also has it hyphenated, 4×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0058: “deny His” in …r attached, He would not deny His servants the oppor…
+            - p0170: “advance His” in …y bless their efforts to advance His cause. It was t…
+            - p0235: “also His” in …self was conquered. Here also His power has been…
+            - p0245: “without His” in …oming. Trust in God, for without His aid all will…
+            - p0321: “whilst His” in …y is not willing to wait whilst His people are slowl…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: among-the-malagasy-houlder v1 — 2 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, contents 12, openings 1, verse-joins 1, accents 14, rare-forms 1, serial-commas 1, closed-compounds 2, missing-stop 5 — tools@bc3a35f9c 2026-12-30

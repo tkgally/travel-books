@@ -1,0 +1,88 @@
+{
+ "id": "among-the-malagasy-houlder",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Among the Malagasy",
+ "subtitle": "An Unconventional Record of Missionary Experience",
+ "short_title": "Among the Malagasy",
+ "authors": [
+  {
+   "name": "J. A. Houlder",
+   "sort": "Houlder, J. A."
+  }
+ ],
+ "place": "London",
+ "publisher": "James Clarke & Co.",
+ "year": 1912,
+ "edition_statement": "First edition",
+ "regions": [
+  "Madagascar"
+ ],
+ "period": "1871–96",
+ "summary": "J. A. Houlder, a missionary of the London Missionary Society, sailed to Madagascar with his wife in 1871 and served there, with intervals in England, until the end of 1896. He taught in Antananarivo, had charge of a country district, managed the mission printing office, and later worked at Tamatave on the east coast. The book describes long journeys by palanquin, canoe, and on foot; the Hova government, forced labour, and slavery, which he opposed; illness and deaths in his family; and the French wars of the 1880s and 1890s, including two occupations of Tamatave. He often writes of non-Christian Malagasy as heathen, ignorant, or savage. Illustrations include photographs, mostly by John Parrett, and drawings by George Soper.",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "amongmalagasyunc00houliala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   391,
+   392,
+   393,
+   394,
+   395
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0355",
+   "kind": "advertisements",
+   "title": "Publisher’s Catalogue"
+  },
+  {
+   "at": "p0382",
+   "kind": "advertisements",
+   "title": "Index of Titles"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0006-1",
+ "omitted_from_reading": "The printed contents, list of illustrations, and publisher’s catalogue are in the JSON only.",
+ "notes_on_text": [
+  "Plates printed sideways are shown upright."
+ ],
+ "waivers": [],
+ "keep_hyphens": [
+  "p0292"
+ ]
+}
