@@ -157,5 +157,10 @@
   "Plates printed sideways are shown upright.",
   "The year of the visit is not stated in so many words; 1898 is inferred from dated events in the text."
  ],
- "waivers": []
+ "waivers": [],
+ "keep_hyphens": [
+  "p0029",
+  "p0055",
+  "p0105"
+ ]
 }
