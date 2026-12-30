@@ -1,0 +1,63 @@
+{
+ "id": "vacation-in-brittany",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "A Vacation in Brittany",
+ "short_title": "A Vacation in Brittany",
+ "authors": [
+  {
+   "name": "Charles Richard Weld",
+   "sort": "Weld, Charles Richard",
+   "born": 1813,
+   "died": 1869
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1856,
+ "edition_statement": "First edition",
+ "regions": [
+  "France"
+ ],
+ "period": "1855",
+ "summary": "TODO",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "vacationinbritta00weld",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   373,
+   374,
+   375,
+   376,
+   377
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  }
+ ]
+}
