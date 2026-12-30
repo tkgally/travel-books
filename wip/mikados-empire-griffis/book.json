@@ -1,0 +1,84 @@
+{
+ "id": "mikados-empire-griffis",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "The Mikado’s Empire",
+ "subtitle": "Book I. History of Japan, from 660 B.C. to 1872 A.D. Book II. Personal Experiences, Observations, and Studies in Japan, 1870–1874",
+ "short_title": "The Mikado’s Empire",
+ "authors": [
+  {
+   "name": "William Elliot Griffis",
+   "sort": "Griffis, William Elliot",
+   "born": 1843,
+   "died": 1928
+  }
+ ],
+ "place": "New York",
+ "publisher": "Harper & Brothers",
+ "year": 1894,
+ "edition_statement": "Seventh edition, with supplementary chapters on Japan in 1883, 1886, 1890, and 1894",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1870–74",
+ "collection": "jatsi",
+ "summary": [
+  "William Elliot Griffis, an American teacher, went to Japan in 1870 and taught in Fukui and Tokio until 1874. The first half of this book is a history of Japan from the legendary first emperor to 1872, with chapters on its peoples, religions, and society.",
+  "The second half tells of his own time there: arriving, travelling the Tōkaidō, living in Tokio and in Fukui as feudalism ended, his students, household life, children’s games, folklore and proverbs, the position of women, and the new government. This seventh edition of 1894 adds chapters on Japan from 1883 to 1894."
+ ],
+ "source": {
+  "ia_identifier": "mikadosempire05grif",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   677
+  ]
+ },
+ "omitted_from_reading": "The printed contents, list of illustrations, and index are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0022",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0653",
+   "kind": "index"
+  }
+ ],
+ "toc": {}
+}
