@@ -1,0 +1,29 @@
+# tess_compare: 101 pages; 19 word items; 0 pitch items; 0 empty items; 5 passage items
+## Passages
+p0024: twice?   the file has words tesseract does not read: “rain coat among the flowers kago …” (6 words)
+p0028: twice?   the file has words tesseract does not read: “japan the world renowned fuji yama fuji yama …” (8 words)
+p0054: twice?   the file has words tesseract does not read: “ta ra ra boom de ay …” (6 words)
+p0057: twice?   the file has words tesseract does not read: “the guardian of travelers and little children …” (7 words)
+p0072: twice?   the file has words tesseract does not read: “japanese tea house carrying tea from the field …” (8 words)
+## Pages tesseract finds empty
+## Line pitch
+## Words
+p0014: print?   file “characteristic”, tesseract “haracteristic”
+p0019: print?   file “carefully”, tesseract “caréfully”
+p0023: print?   file “moaned”, tesseract “Moancd:”
+p0027: print?   file “gleamed”, tesseract “eamed”
+p0038: print?   file “twenty”, tesseract “twen-”
+p0043: print?   file “Even”, tesseract “Ewen”
+p0053: print?   file “samisen”, tesseract “samdsen.”
+p0053: print?   file “geishas”, tesseract “gezshas”
+p0062: print?   file “débris”, tesseract “dédrzs,”
+p0063: print?   file “accommodation”, tesseract “accommbdation”
+p0069: print?   file “flat”, tesseract “ilat..”
+p0069: print?   file “Their”, tesseract “Thetr”
+p0082: print?   file “either”, tesseract “cither”
+p0100: print?   file “cloisonné”, tesseract “clotsonné”
+p0101: print?   file “cloisonné”, tesseract “clotsonné”
+p0102: print?   file “piers”, tesseract “enpiers.”
+p0105: print?   file “the”, tesseract “thie”
+p0107: print?   file “Are”, tesseract ““ORre”
+p0113: print?   file “fifty”, tesseract “fiy”
