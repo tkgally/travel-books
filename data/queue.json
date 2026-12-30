@@ -7136,10 +7136,11 @@
    "place": "New York",
    "publisher": "John Lane",
    "images": 360,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-30",
    "eligibility": "JATSI 155. Vetted 2026-12-30 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 57239; also transcribed on Wikisource), so to be transcribed afresh from the scan. Rule 1 met as far as checked: University of California scan, 500 ppi; page numbers in the OCR show no gap. Rule 3 met as far as checked: only print on demand found. Rule 4 partly met (mixed): essays on the theatre with personal reminiscences of a half-year's stay. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "About 80,000 words, 306 numbered pages, nine chapters, index, 13 plate leaves. IA says Heinemann, London, but the title page is John Lane, New York, 1901. Some French; romanized words in italics. Other scans: japaneseplayspla00edwa, japaneseplayspla00edwauoft. Full scan check still to do."
+   "note": "About 80,000 words, 306 numbered pages, nine chapters, index, 13 plate leaves. IA says Heinemann, London, but the title page is John Lane, New York, 1901. Some French; romanized words in italics. Other scans: japaneseplayspla00edwa, japaneseplayspla00edwauoft. Full scan check still to do.",
+   "started": "2026-12-30"
   },
   {
    "order": 480,
@@ -7170,8 +7171,9 @@
    "images": 286,
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title search, web search of a quoted sentence: no reading text (raw OCR only). Rule 3: only 1902–03 and print on demand. Rule 4: first-hand account of a summer's residence on Poros. Faded Page inconclusive. Not checked: WorldCat, Distributed Proofreaders.",
    "note": "Toronto scan, 500 ppi; second scan inargolis00hortrich. About 48,000 words; frontispiece and 15 plates; introductory note by Eben Alexander. Full scan check still to do.",
-   "status": "queued",
-   "checked": "2026-12-30"
+   "status": "in progress",
+   "checked": "2026-12-30",
+   "started": "2026-12-30"
   },
   {
    "order": 482,
