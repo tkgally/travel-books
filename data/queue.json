@@ -6974,10 +6974,11 @@
    "place": "New York",
    "publisher": "Harper & Brothers",
    "images": 678,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-29",
    "eligibility": "JATSI 100. Vetted 2026-12-29 (Opus subagent). Lower priority: rule 3 NOT met (ICG Muse 2000; Kegan Paul 2002; Stone Bridge 2006; Cambridge Library Collection 2015). Rule 1 met as far as checked: Library of Congress scan, 500 ppi, seventh edition; page numbers run without a gap. Rule 2: pg_catalog.csv, The Online Books Page, Wikisource author page, web search: no reading text. Rule 4 partly met (mixed): Book I history, Book II residence and journeys of 1870–74. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Long: 661 pp., about 270,000 words. Frontispiece, one map, 108 numbered illustrations mostly in the text; vowel marks in Japanese names (crops needed); footnotes; appendices with tables; index from p. 645. Full scan check still to do."
+   "note": "Long: 661 pp., about 270,000 words. Frontispiece, one map, 108 numbered illustrations mostly in the text; vowel marks in Japanese names (crops needed); footnotes; appendices with tables; index from p. 645. Full scan check still to do.",
+   "started": "2026-12-30"
   },
   {
    "order": 471,
@@ -7039,10 +7040,11 @@
    "place": "London",
    "publisher": "Richard Bentley",
    "images": 352,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page (HathiTrust page images only), Wikisource author search, web search of a quoted sentence: none. Rule 3: two web searches of the title and Open Library: no reprint found, not even print on demand. Rule 4: first-hand (Pennsylvania, Virginia, and Washington in 1841, then years in eastern Cuba); chapters VII and X (about 35 pp.) are mostly argument about slavery. Not checked: Faded Page, WorldCat, Distributed Proofreaders, Darwin Online.",
-   "note": "Brown University scan, 500 ppi, clear on the four pages looked at. Folios 2–320 follow at one constant offset in the OCR (printed page = OCR leaf − 15), no gap found. About 80,000 words; no illustrations found; few footnotes; running heads change from page to page. Gold mine and sugar estate near Holguín and Gibara, the drought and famine, runaway slaves; a young Englishman’s dry humour. Second scan: unitedstatesand00taylgoog (Google). Full scan check still to do."
+   "note": "Brown University scan, 500 ppi, clear on the four pages looked at. Folios 2–320 follow at one constant offset in the OCR (printed page = OCR leaf − 15), no gap found. About 80,000 words; no illustrations found; few footnotes; running heads change from page to page. Gold mine and sugar estate near Holguín and Gibara, the drought and famine, runaway slaves; a young Englishman’s dry humour. Second scan: unitedstatesand00taylgoog (Google). Full scan check still to do.",
+   "started": "2026-12-30"
   },
   {
    "order": 475,
