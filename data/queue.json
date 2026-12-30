@@ -7040,11 +7040,13 @@
    "place": "London",
    "publisher": "Richard Bentley",
    "images": 352,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page (HathiTrust page images only), Wikisource author search, web search of a quoted sentence: none. Rule 3: two web searches of the title and Open Library: no reprint found, not even print on demand. Rule 4: first-hand (Pennsylvania, Virginia, and Washington in 1841, then years in eastern Cuba); chapters VII and X (about 35 pp.) are mostly argument about slavery. Not checked: Faded Page, WorldCat, Distributed Proofreaders, Darwin Online.",
    "note": "Brown University scan, 500 ppi, clear on the four pages looked at. Folios 2–320 follow at one constant offset in the OCR (printed page = OCR leaf − 15), no gap found. About 80,000 words; no illustrations found; few footnotes; running heads change from page to page. Gold mine and sugar estate near Holguín and Gibara, the drought and famine, runaway slaves; a young Englishman’s dry humour. Second scan: unitedstatesand00taylgoog (Google). Full scan check still to do.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "order": 475,
@@ -7056,10 +7058,58 @@
    "place": "London",
    "publisher": "Hurst and Blackett",
    "images": 344,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-29",
    "eligibility": "Vetted 2026-12-29 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title and author searches, web search of a quoted sentence: none. Rule 3: only print on demand (Kessinger 2008, Forgotten Books, Creative Media Partners 2015 and 2023). Rule 4: first-hand (Bulgaria 1903, Macedonia 1904, by the Graphic’s special correspondent). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "University of Toronto scan, 500 ppi, clear on the pages looked at. IA’s title is wrongly ‘Troubles in the Balkans’; the title page has ‘Trouble’. About 65,000 words, 17 chapters headed with lines from Kipling. Four coloured plates, other plates, and many pen drawings in the text, some with text set round them; maps. The breaks in the folio sequence fall where the list of illustrations puts plates; each plate still to be checked. Publisher’s catalogue at the end. Second scans: ahy8098.0001.001.umich.edu, troublesinbalka00bootgoog. Full scan check still to do."
+   "note": "University of Toronto scan, 500 ppi, clear on the pages looked at. IA’s title is wrongly ‘Troubles in the Balkans’; the title page has ‘Trouble’. About 65,000 words, 17 chapters headed with lines from Kipling. Four coloured plates, other plates, and many pen drawings in the text, some with text set round them; maps. The breaks in the folio sequence fall where the list of illustrations puts plates; each plate still to be checked. Publisher’s catalogue at the end. Second scans: ahy8098.0001.001.umich.edu, troublesinbalka00bootgoog. Full scan check still to do.",
+   "started": "2026-12-30"
+  },
+  {
+   "order": 476,
+   "ia": "japan00stod",
+   "slug": "japan-stoddard",
+   "title": "Japan",
+   "author": "John L. Stoddard",
+   "year": 1897,
+   "place": "Chicago",
+   "publisher": "Belford, Middlebrook & Company",
+   "images": 118,
+   "status": "queued",
+   "from": "jatsi",
+   "jatsi": 127,
+   "checked": "2026-12-30",
+   "eligibility": "JATSI 127. Vetted 2026-12-30 (Opus subagent). Rule 1 met as far as checked. Rule 2 not met: the lectures are in Project Gutenberg 62121 (Stoddard's Lectures, vol. 3), so lower priority, to be transcribed afresh from the scan. Rule 3: one web search found reissues before 1950 and print on demand. Rule 4: first-person journey, told as an illustrated lecture. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 400 ppi. Text ends p. 111, about 15,000 words, no chapters (titled sections needed). 138 reproductions of photographs, most set in the text with narrow letter-spaced columns beside them: reading order and captions need care. Full scan check still to do."
+  },
+  {
+   "order": 477,
+   "ia": "b29286906",
+   "slug": "extracts-from-a-journal-monson",
+   "title": "Extracts from a Journal",
+   "author": "W. J. Monson",
+   "year": 1820,
+   "place": "London",
+   "publisher": "Rodwell and Martin",
+   "images": 294,
+   "status": "queued",
+   "checked": "2026-12-30",
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web search of a quoted sentence: none. Rule 3: only the 1820 edition and print on demand (HardPress 2020). Rule 4: first-hand dated journal (Istria and Dalmatia 1817; Sicily, Malta, and Calabria 1819). Wikisource search not completed (rate limit): search before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Wellcome Library scan, 300 ppi. About 53,000 words; footnotes; two sideways engraved plates (compare extractsfromajo00monsgoog for missing ones). Latin, French, Italian and a little Greek quotation. Printed before 1830: a hard book. Full scan check still to do."
+  },
+  {
+   "order": 478,
+   "ia": "monthatgastein00lond",
+   "slug": "month-at-gastein-wood",
+   "title": "A Month at Gastein; or, Footfalls in the Tyrol",
+   "author": "[Charles William Wood]",
+   "year": 1873,
+   "place": "London",
+   "publisher": "R. Bentley & Son",
+   "images": 336,
+   "status": "queued",
+   "checked": "2026-12-30",
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title search, web search of a quoted sentence: no reading edition (raw OCR only elsewhere). Rule 3: only print on demand. Rule 4: first-hand (Bruges, Nuremberg, Salzburg, and a month's cure at Gastein, 1870). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Library of Congress scan, 350 ppi. About 54,000 words, 17 titled chapters, 21 plates counted in the pagination. Title page anonymous and undated (1873 is IA's and pencil): attribution to Wood and date to be confirmed. Second scan monthatgasteinor00lond. Full scan check still to do."
   }
  ],
  "rejected": [
