@@ -7230,9 +7230,11 @@
    "images": 376,
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web search of a quoted sentence: no free text. Rule 3: only 1856 and print on demand. Rule 4: first-hand holiday tour. Not checked: Wikisource (rate-limited; search before starting), WorldCat, Distributed Proofreaders, Faded Page.",
    "note": "Toronto scan, 400 ppi; page numbers in the OCR run unbroken 1–351. About 80,000 words, 19 chapters, 33 wood engravings in the text; some French and Latin, ballads, footnotes, chapter summaries in small capitals. Second copy avacationinbrit00weldgoog. Full scan check still to do.",
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-31",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 485,
