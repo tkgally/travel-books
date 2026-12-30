@@ -1,35 +1,5 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
-[FAIL (29)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
-            - p0010: first line is not [[page N]]
-            - p0012: first line is not [[page N]]
-            - p0016: first line is not [[page N]]
-            - p0018: first line is not [[page N]]
-            - p0020: first line is not [[page N]]
-            - p0034: first line is not [[page N]]
-            - p0058: first line is not [[page N]]
-            - p0068: first line is not [[page N]]
-            - p0080: first line is not [[page N]]
-            - p0084: first line is not [[page N]]
-            - p0092: first line is not [[page N]]
-            - p0124: first line is not [[page N]]
-            - p0126: first line is not [[page N]]
-            - p0128: first line is not [[page N]]
-            - p0148: first line is not [[page N]]
-            - p0172: first line is not [[page N]]
-            - p0176: first line is not [[page N]]
-            - p0194: first line is not [[page N]]
-            - p0213: first line is not [[page N]]
-            - p0214: first line is not [[page N]]
-            - p0216: first line is not [[page N]]
-            - p0236: first line is not [[page N]]
-            - p0246: first line is not [[page N]]
-            - p0274: first line is not [[page N]]
-            - p0288: first line is not [[page N]]
-            - p0302: first line is not [[page N]]
-            - p0314: first line is not [[page N]]
-            - p0316: first line is not [[page N]]
-            - p0344: first line is not [[page N]]
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
 [       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
@@ -44,11 +14,8 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
-            - hyphen join at p0029: … in the treaty-|ports without f… (hyphen removed; check) — the book prints “treaty-ports” elsewhere: keep_hyphens?
-            - hyphen join at p0055: …(outside Anglo-|Saxondom), and … (hyphen removed; check) — the book hyphenates other “anglo-” words: keep_hyphens?
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0063: …zan. But hence-|forward, as an … (hyphen removed; check)
-            - hyphen join at p0105: … requires self-|slaughter, and … (hyphen removed; check) — the book hyphenates other “self-” words: keep_hyphens?
             - hyphen join at p0121: …y piece of ord-|nance hoisted o… (hyphen removed; check)
             - hyphen join at p0250: …tensive inunda-|tions of the To… (hyphen removed; check)
             - hyphen join at p0299: …ysanthemum ele-|phants, castles… (hyphen removed; check)
@@ -80,7 +47,7 @@
 [ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
             - p0156: verse continued from p0155: stanzas before [2] | here [2, 4] (a stanza ending at the page foot needs no [[cont]])
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
-[look (30)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[look (31)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0013, p0014, p0017, p0021, p0022, p0023…); à (p0022, p0151, p0203, p0294, p0310)
             - buddha: buddha (p0074, p0081, p0082, p0097, p0108, p0142…); buddhä (p0264)
             - cho: cho (p0328, p0330, p0332, p0334, p0337); chō (p0088)
@@ -95,6 +62,7 @@
             - kogakuro: kogakuro (p0219); kogakurō (p0218)
             - kyoto: kyoto (p0223); kyōto (p0035, p0055, p0069, p0072, p0076, p0098…); kyōtō (p0225)
             - la: la (p0094, p0150, p0174, p0185, p0266, p0284…); là (p0266)
+            - naif: naif (p0237); naïf (p0026, p0082, p0090, p0098, p0150, p0189…)
             - nikko: nikko (p0179, p0349); nikkō (p0138, p0143, p0199, p0224)
             - no: no (p0014, p0017, p0022, p0023, p0025, p0028…); nō (p0008, p0017, p0059, p0061, p0062, p0063…)
             - okuma: okuma (p0032, p0042, p0047, p0049, p0105); ōkuma (p0348)
@@ -114,12 +82,15 @@
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0165: “toru” — “torn” is common (657)
-            - p0203: “mothered” — “smothered” is common (146; a letter dropped or transposed?)
-            - p0266: “entrais” — “entrails” is common (68; a letter dropped or transposed?)
+            - p0203: “mothered” — “smothered” is common (147; a letter dropped or transposed?)
+            - p0266: “entrais” — “entrails” is common (69; a letter dropped or transposed?)
             - p0317: “porche” — “porches” is common (52; a letter dropped or transposed?)
             - p0317: “torche” — “torches” is common (301; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ad studied Japanese beforehand, spent half a year in Japan and gave most of his att…
+            - book.json summary: …he Nō and its comic interludes, the popular theatre and its actors, geisha a…
+            - book.json summary: …popular theatre and its actors, geisha and their spring dances,…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
@@ -127,20 +98,14 @@
 [       ok] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (4)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0105: “battlefield” (the book also has it hyphenated, 1×)
             - p0169: “lifelong” (the book also has it hyphenated, 1×)
-            - p0192: “playground” (the book also has it hyphenated, 1×)
-            - p0282: “semicircular” (the book also has it hyphenated, 1×)
-[ look (3)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0151: 'the pathos of life-long love is conveyed quite as poignantly'
-            - p0151: 'the pathos of recollected innocence in a prostitute of Montm'
-            - p0295: 'and on the other a poem, which the old man of eighty compose'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
-[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-            - p0101: “dream His” in …than a midsummer-night’s dream His audience would jus…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: japanese-plays-and-playfellows-edwards v1 — 31 to fix, 0 waived; to look at: hyphen-joins 8, contents 10, verse-joins 1, accents 30, rare-forms 5, closed-compounds 4, after-block 3, missing-stop 1 — tools@012914676 2026-12-30
+preflight FAIL: japanese-plays-and-playfellows-edwards v1 — 1 to fix, 0 waived; to look at: hyphen-joins 5, contents 10, verse-joins 1, accents 31, rare-forms 5, serial-commas 3, closed-compounds 2 — tools@8a675cb9a 2026-12-30

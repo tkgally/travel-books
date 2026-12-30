@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "japanese-plays-and-playfellows-edwards",
+ "bookdir": "wip/japanese-plays-and-playfellows-edwards",
+ "version": 1,
+ "seed": "japanese-plays-and-playfellows-edwards v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 76271,
+ "strata": {
+  "book": {
+   "words": 76271,
+   "pages": 281,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0022",
+   "words": 269,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0025",
+   "words": 287,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0026",
+   "words": 299,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0095",
+   "words": 282,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0107",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0114",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0117",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0121",
+   "words": 295,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0142",
+   "words": 276,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0145",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0221",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0232",
+   "words": 300,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0248",
+   "words": 288,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0251",
+   "words": 300,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0313",
+   "words": 274,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0322",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0327",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0331",
+   "words": 285,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0337",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0342",
+   "words": 268,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "japanese-plays-and-playfellows-edwards",
+   "leaf": "p0347",
+   "words": 177,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
