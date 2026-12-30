@@ -1,0 +1,282 @@
+{
+ "id": "in-argolis-horton",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "In Argolis",
+ "short_title": "In Argolis",
+ "authors": [
+  {
+   "name": "George Horton",
+   "sort": "Horton, George"
+  }
+ ],
+ "place": "London",
+ "publisher": "Duckworth and Company",
+ "year": 1903,
+ "edition_statement": "First English edition",
+ "regions": [
+  "Greece"
+ ],
+ "period": "1898",
+ "summary": "George Horton, an American writer who had lost his post as consul at Athens, spent the spring and summer of 1898 with his wife and baby daughter in a house by the sea opposite the island of Poros. These sketches describe the household and servants, the market, food and fasts, Easter and other church customs, beliefs about the evil eye, Nereids, and vampires, courtship, weddings, funerals, fishing, and the countryside, with frequent reference to ancient Greek literature. Horton generalizes freely about Greeks and other peoples, sometimes in terms now offensive. Eben Alexander, a former United States minister to Greece, wrote the introductory note. The book has photographs.",
+ "subjects": [],
+ "source": {
+  "ia_identifier": "inargolis00hortuoft",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   283,
+   284,
+   285,
+   286,
+   287
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "introduction"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "toc_title": "I. Why We Went to Poros"
+  },
+  {
+   "at": "p0034",
+   "kind": "chapter",
+   "toc_title": "II. The Nurse and the Voyage"
+  },
+  {
+   "at": "p0037",
+   "kind": "chapter",
+   "toc_title": "III. Arrival and Island Breeches"
+  },
+  {
+   "at": "p0042",
+   "kind": "chapter",
+   "toc_title": "IV. The First Evening by the Sea"
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "toc_title": "V. Stoves, Colds, Callers, and Garlic"
+  },
+  {
+   "at": "p0052",
+   "kind": "chapter",
+   "toc_title": "VI. Lemon Harvest and Spring Blossoms"
+  },
+  {
+   "at": "p0056",
+   "kind": "chapter",
+   "toc_title": "VII. Fasting and Popular Religion"
+  },
+  {
+   "at": "p0061",
+   "kind": "chapter",
+   "toc_title": "VIII. Our Boatman Loukas at Table"
+  },
+  {
+   "at": "p0064",
+   "kind": "chapter",
+   "toc_title": "IX. The Walk to Market and Honey"
+  },
+  {
+   "at": "p0075",
+   "kind": "chapter",
+   "toc_title": "X. Beetles, Poppies, Anemones, and Wells"
+  },
+  {
+   "at": "p0080",
+   "kind": "chapter",
+   "toc_title": "XI. The Lane and the Frogs"
+  },
+  {
+   "at": "p0084",
+   "kind": "chapter",
+   "toc_title": "XII. Asphodel, the Ferry, and a Funeral"
+  },
+  {
+   "at": "p0095",
+   "kind": "chapter",
+   "toc_title": "XIII. Lenten Food at the Market"
+  },
+  {
+   "at": "p0101",
+   "kind": "chapter",
+   "toc_title": "XIV. The Butcher’s Lamb and Goat"
+  },
+  {
+   "at": "p0106",
+   "kind": "chapter",
+   "toc_title": "XV. A Priest Blesses the House"
+  },
+  {
+   "at": "p0114",
+   "kind": "chapter",
+   "toc_title": "XVI. Nightingales in the Lemon Groves"
+  },
+  {
+   "at": "p0118",
+   "kind": "chapter",
+   "toc_title": "XVII. Seafood for the Fast Days"
+  },
+  {
+   "at": "p0125",
+   "kind": "chapter",
+   "toc_title": "XVIII. The Wedding of Loukas’s Sister"
+  },
+  {
+   "at": "p0136",
+   "kind": "chapter",
+   "toc_title": "XIX. Beliefs About the Nereids"
+  },
+  {
+   "at": "p0143",
+   "kind": "chapter",
+   "toc_title": "XX. The Priest and the Nereid"
+  },
+  {
+   "at": "p0148",
+   "kind": "chapter",
+   "toc_title": "XXI. The Gardener’s Baby and Evil Eye"
+  },
+  {
+   "at": "p0154",
+   "kind": "chapter",
+   "toc_title": "XXII. Charms for Babies and Children"
+  },
+  {
+   "at": "p0158",
+   "kind": "chapter",
+   "toc_title": "XXIII. The Three Fates and Infants"
+  },
+  {
+   "at": "p0162",
+   "kind": "chapter",
+   "toc_title": "XXIV. Greek Nursery Rhymes"
+  },
+  {
+   "at": "p0166",
+   "kind": "chapter",
+   "toc_title": "XXV. Holy Week in Poros"
+  },
+  {
+   "at": "p0171",
+   "kind": "chapter",
+   "toc_title": "XXVI. Easter and the Roast Lamb"
+  },
+  {
+   "at": "p0175",
+   "kind": "chapter",
+   "toc_title": "XXVII. The Burning of Judas"
+  },
+  {
+   "at": "p0178",
+   "kind": "chapter",
+   "toc_title": "XXVIII. Shepherds and Stories of Saints"
+  },
+  {
+   "at": "p0190",
+   "kind": "chapter",
+   "toc_title": "XXIX. An Inquest and Funeral Customs"
+  },
+  {
+   "at": "p0205",
+   "kind": "chapter",
+   "toc_title": "XXX. Stories of Vampires"
+  },
+  {
+   "at": "p0212",
+   "kind": "chapter",
+   "toc_title": "XXXI. Kyrios Douzinas Buys a Fish"
+  },
+  {
+   "at": "p0216",
+   "kind": "chapter",
+   "toc_title": "XXXII. The Fishing Boats Come In"
+  },
+  {
+   "at": "p0218",
+   "kind": "chapter",
+   "toc_title": "XXXIII. The Sea and the Fishermen"
+  },
+  {
+   "at": "p0225",
+   "kind": "chapter",
+   "toc_title": "XXXIV. Washing Day in the Garden"
+  },
+  {
+   "at": "p0233",
+   "kind": "chapter",
+   "toc_title": "XXXV. Mountain Springs, Washing, and Water"
+  },
+  {
+   "at": "p0238",
+   "kind": "chapter",
+   "toc_title": "XXXVI. The Nurse’s Serenading Lover"
+  },
+  {
+   "at": "p0246",
+   "kind": "chapter",
+   "toc_title": "XXXVII. June and Creatures of the Shore"
+  },
+  {
+   "at": "p0250",
+   "kind": "chapter",
+   "toc_title": "XXXVIII. Basil, Reaping, and Threshing"
+  },
+  {
+   "at": "p0254",
+   "kind": "chapter",
+   "toc_title": "XXXIX. Days and Nights in August"
+  },
+  {
+   "at": "p0259",
+   "kind": "chapter",
+   "toc_title": "XL. A Festival at the Monastery"
+  },
+  {
+   "at": "p0265",
+   "kind": "chapter",
+   "toc_title": "XLI. The Wines of Greece"
+  },
+  {
+   "at": "p0270",
+   "kind": "chapter",
+   "toc_title": "XLII. The Evening Steamer and Our Departure"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0011-1"
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The list of illustrations is in the JSON only.",
+ "notes_on_text": [
+  "The chapters are headed in print only by roman numerals; the descriptions beside the numerals in the contents are this edition’s. The heading of the first chapter reads “In Argolis. I” in print.",
+  "Photographs printed sideways are shown upright, and the running title printed in the margin of some pages is left out."
+ ],
+ "waivers": []
+}
