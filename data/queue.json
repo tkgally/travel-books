@@ -7121,6 +7121,40 @@
    "started": "2026-12-30",
    "version": 1,
    "published": "2026-12-30"
+  },
+  {
+   "order": 479,
+   "from": "jatsi",
+   "jatsi": 155,
+   "ia": "japaneseplayspla00edwarich",
+   "slug": "japanese-plays-and-playfellows-edwards",
+   "title": "Japanese Plays and Playfellows",
+   "author": "Osman Edwards",
+   "year": 1901,
+   "place": "New York",
+   "publisher": "John Lane",
+   "images": 360,
+   "status": "queued",
+   "checked": "2026-12-30",
+   "eligibility": "JATSI 155. Vetted 2026-12-30 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 57239; also transcribed on Wikisource), so to be transcribed afresh from the scan. Rule 1 met as far as checked: University of California scan, 500 ppi; page numbers in the OCR show no gap. Rule 3 met as far as checked: only print on demand found. Rule 4 partly met (mixed): essays on the theatre with personal reminiscences of a half-year's stay. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "About 80,000 words, 306 numbered pages, nine chapters, index, 13 plate leaves. IA says Heinemann, London, but the title page is John Lane, New York, 1901. Some French; romanized words in italics. Other scans: japaneseplayspla00edwa, japaneseplayspla00edwauoft. Full scan check still to do."
+  },
+  {
+   "order": 480,
+   "from": "jatsi",
+   "jatsi": 156,
+   "ia": "jinrikishadaysin00scidiala",
+   "slug": "jinrikisha-days-in-japan-scidmore",
+   "title": "Jinrikisha Days in Japan",
+   "author": "Eliza Ruhamah Scidmore",
+   "year": 1902,
+   "place": "New York and London",
+   "publisher": "Harper & Brothers",
+   "images": 412,
+   "status": "queued",
+   "checked": "2026-12-30",
+   "eligibility": "JATSI 156. Vetted 2026-12-30 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 72989), so to be transcribed afresh from the scan. Rule 1 met as far as checked: University of California scan, 400 ppi. Rule 3 met as far as checked: only print on demand in English (a Japanese translation does not count). Rule 4 partly met (mixed). Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "Revised edition (first published 1891), the one JATSI lists. About 112,000 words, 37 chapters, index. Halftones and line drawings, many full-page ones sideways. Full scan check still to do."
   }
  ],
  "rejected": [
