@@ -7212,9 +7212,11 @@
    "images": 274,
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web search of a quoted sentence: no free text (a subscription copy at Adam Matthew). Rule 3: only 1897 and print on demand (a 1978 Turkish translation does not count). Rule 4: first-hand letters from a three-month stay. Wikisource not checked (rate-limited): search before starting. Not checked: WorldCat, Distributed Proofreaders.",
    "note": "Toronto scan, 500 ppi. About 61,000 words including catalogue; 16 letters, four of them by F. Max Müller; frontispiece and 11 plates. Full scan check still to do.",
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-31",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 484,
