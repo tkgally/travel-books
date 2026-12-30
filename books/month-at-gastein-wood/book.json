@@ -1,0 +1,93 @@
+{
+ "id": "month-at-gastein-wood",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "A Month at Gastein",
+ "subtitle": "or, Footfalls in the Tyrol",
+ "short_title": "A Month at Gastein",
+ "authors": [
+  {
+   "name": "[attributed to Charles William Wood]",
+   "sort": "Wood, Charles William"
+  }
+ ],
+ "place": "London",
+ "publisher": "R. Bentley & Son",
+ "year": 1873,
+ "edition_statement": "The only edition found (the title page has no date)",
+ "regions": [
+  "Austria",
+  "Germany",
+  "Belgium"
+ ],
+ "period": "1870",
+ "summary": "Told by his doctor that he needed a holiday, the author, who is not named in the book, set out for Gastein, a spa in the Austrian Alps, in May 1870. He goes by way of Bruges, Nuremberg, and Salzburg, then spends about a month taking the baths: the waters, the guests at table, rainy days, walks, village processions, and proverbs. He goes on to Lake Hallstadt and ends as war between France and Prussia breaks out. The book has twenty-one engravings. Catalogues give the author as Charles W. Wood.",
+ "source": {
+  "ia_identifier": "monthatgastein00lond",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   335
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "illustrations"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0006-1",
+ "ornaments": [
+  "p0007-1"
+ ],
+ "keep_hyphens": [
+  "p0019",
+  "p0039"
+ ],
+ "notes_on_text": [
+  "The book names no author and no date. Catalogues attribute it to Charles William Wood and date it 1873.",
+  "Engravings printed sideways in the book are shown upright.",
+  "The book’s title, repeated above the first chapter, is left out."
+ ],
+ "subjects": [
+  "Austria",
+  "Spas"
+ ],
+ "waivers": [],
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-30",
+  "pages": 21,
+  "words": 3806,
+  "differences": 1,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "month-at-gastein-wood v1"
+ }
+}
