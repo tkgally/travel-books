@@ -7078,12 +7078,15 @@
    "place": "Chicago",
    "publisher": "Belford, Middlebrook & Company",
    "images": 118,
-   "status": "queued",
+   "status": "published",
    "from": "jatsi",
    "jatsi": 127,
    "checked": "2026-12-30",
    "eligibility": "JATSI 127. Vetted 2026-12-30 (Opus subagent). Rule 1 met as far as checked. Rule 2 not met: the lectures are in Project Gutenberg 62121 (Stoddard's Lectures, vol. 3), so lower priority, to be transcribed afresh from the scan. Rule 3: one web search found reissues before 1950 and print on demand. Rule 4: first-person journey, told as an illustrated lecture. Not checked: Wikisource, Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Library of Congress scan, 400 ppi. Text ends p. 111, about 15,000 words, no chapters (titled sections needed). 138 reproductions of photographs, most set in the text with narrow letter-spaced columns beside them: reading order and captions need care. Full scan check still to do."
+   "note": "Library of Congress scan, 400 ppi. Text ends p. 111, about 15,000 words, no chapters (titled sections needed). 138 reproductions of photographs, most set in the text with narrow letter-spaced columns beside them: reading order and captions need care. Full scan check still to do.",
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "order": 477,
@@ -7110,10 +7113,11 @@
    "place": "London",
    "publisher": "R. Bentley & Son",
    "images": 336,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-30",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, Wikisource title search, web search of a quoted sentence: no reading edition (raw OCR only elsewhere). Rule 3: only print on demand. Rule 4: first-hand (Bruges, Nuremberg, Salzburg, and a month's cure at Gastein, 1870). Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Library of Congress scan, 350 ppi. About 54,000 words, 17 titled chapters, 21 plates counted in the pagination. Title page anonymous and undated (1873 is IA's and pencil): attribution to Wood and date to be confirmed. Second scan monthatgasteinor00lond. Full scan check still to do."
+   "note": "Library of Congress scan, 350 ppi. About 54,000 words, 17 titled chapters, 21 plates counted in the pagination. Title page anonymous and undated (1873 is IA's and pencil): attribution to Wood and date to be confirmed. Second scan monthatgasteinor00lond. Full scan check still to do.",
+   "started": "2026-12-30"
   }
  ],
  "rejected": [
