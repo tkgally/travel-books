@@ -160,6 +160,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 - A quotation mark that looks mismatched (“Kupanáha!’) may be a nested quotation with its opening ‘ left out: read the whole paragraph before marking which mark is wrong (*Na Motu* v2, 2026-12-28: the first fix was wrong; preflight `quote-balance` showed it).
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
+
+- `frontispiece` moves a picture only from a division left out of the reading editions: one bound inside a chapter stays there. Move its leaf before the title page’s neighbours with `leaf_order` (a list of the leaves in reading order), and look at `01.html` (*Glimpses of East Africa*, 2026-12-30).
 - A plate bound between a sentence ending “like this:” and the drawing it introduces: `leaf_order` reads the plate’s leaf earlier (*Camping in Crete* p. 159, 2026-12-24: caught by the rendered look).
 - A text page missing next to a plate can hide in the numbering: the scan check counted an unnumbered plate as the missing page (*Orchid Hunter* p. 10, 2026-12-23; preflight `folios` passed it too; found by the rendered look, where the sentence did not run on). Compare each plate with the List of Illustrations' “To face page”, and read the join across every plate.
 - Plate leaves cut out of the IA copy (*Motoring in the Balkans*, 2026-12-10: frontispiece and three leaves) can come from a Google scan of the same edition, but its page JPEGs (`/page/nN.jpg`) are bilevel and show photographs blank: take the plate from the item's PDF, which has a colour layer at 300 ppi.
