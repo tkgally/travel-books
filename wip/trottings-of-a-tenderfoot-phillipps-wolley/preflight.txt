@@ -1,5 +1,4 @@
-[ FAIL (1)] meta: book.json: required fields present and sane
-            - book.json: missing 'summary'
+[       ok] meta: book.json: required fields present and sane
 [       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
 [       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
 [       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
@@ -15,11 +14,8 @@
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
 [ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
             - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
-[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0042: …ch painful pre-|cision, that yo… (hyphen removed; check)
-            - hyphen join at p0133: …earing the dog-|fish instead of… (hyphen removed; check) — the book prints “dog-fish” elsewhere: keep_hyphens?
-            - hyphen join at p0173: …s dry mountain-|side. No man co… (hyphen removed; check) — the book prints “mountain-side” elsewhere: keep_hyphens?
-            - hyphen join at p0201: …, work the 300-|acre farm witho… (hyphen removed; check)
             - hyphen join at p0204: … by driving un-|shod horses ove… (hyphen removed; check)
             - hyphen join at p0275: …rdon never con-|jured up in the… (hyphen removed; check)
             - hyphen join at p0282: …meant a butter-|fly or a bee; b… (hyphen removed; check)
@@ -56,16 +52,14 @@
 [ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - cache: cache (p0144); câche (p0073)
             - molte: molte (p0289); mölte (p0293)
-[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-            - p0259: “annnm” in …e 40 million gallons per annnm after the next five year…
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0109: “gorgousness” — “gorgeousness” is common (45; a letter dropped or transposed?)
-            - p0197: “homsteads” — “homesteads” is common (93; a letter dropped or transposed?)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0225: “monoplies” — “monopolies” is common (49; a letter dropped or transposed?)
-            - p0259: “annnm” — “annum” is common (275)
             - p0289: “molte” — “molten” is common (131; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
-[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Clive Phillipps-Wolley, an English barrister and sportsman, describes…
+            - book.json summary: …r and canoe with Indian guides, hunting wapiti and mountain goats. On t…
 [       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
 [       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
 [       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
@@ -74,21 +68,17 @@
             - p0139: “Francis Francis” in …hat I had not brought a ‘Francis Francis’ fly w…
 [       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
 [       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
-[ look (8)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+[ look (5)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
             - p0028: “digest” (the book also has it hyphenated, 1×)
-            - p0037: “newcomers” (the book also has it hyphenated, 3×)
-            - p0037: “newcomers” (the book also has it hyphenated, 3×)
             - p0073: “dogcart” (the book also has it hyphenated, 1×)
             - p0088: “coalfields” (the book also has it hyphenated, 1×)
             - p0257: “tenderfoot” (the book also has it hyphenated, 2×)
             - p0272: “tenderfoot” (the book also has it hyphenated, 2×)
-            - p0321: “birdsnesting” (the book also has it hyphenated, 1×)
-[ look (1)] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
-            - p0126: 'and no matter how long a coast Indian has left his home, the'
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
 [       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight FAIL: trottings-of-a-tenderfoot-phillipps-wolley v1 — 2 to fix, 0 waived; to look at: hyphen-joins 11, contents 10, accents 2, misprints 1, rare-forms 5, doubled-words 1, closed-compounds 8, after-block 1 — tools@960cfe11a 2026-12-31
+preflight FAIL: trottings-of-a-tenderfoot-phillipps-wolley v1 — 1 to fix, 0 waived; to look at: hyphen-joins 8, contents 10, accents 2, rare-forms 2, serial-commas 2, doubled-words 1, closed-compounds 5 — tools@c241a22ed 2026-12-31
