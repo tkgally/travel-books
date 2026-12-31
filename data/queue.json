@@ -7283,11 +7283,13 @@
    "place": "London",
    "publisher": "Richard Bentley and Son",
    "images": 378,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches of the title and quoted phrases: only scans and raw OCR. Rule 3: 1884, a 1981 microform, and print on demand. Rule 4: first-hand. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Robarts (Toronto) scan, 500 ppi, pp. 1-350, about 62,000 words, no plates seen. Northwest America and Virginia; pp. 253-350 are a separate voyage to Spitsbergen. Full scan check still to do.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 488,
@@ -7321,6 +7323,36 @@
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: only scans. Rule 3: 1876 and print on demand. Rule 4: dated letters and journals. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Claremont scan, 360 ppi, to p. 319, about 96,000 words. Much mission matter. Second scan inindiasketches00mitcgoog. Full scan check still to do."
+  },
+  {
+   "order": 490,
+   "ia": "gypsyroadjourney00coleiala",
+   "slug": "gypsy-road-cole",
+   "title": "The Gypsy Road: A Journey from Krakow to Coblentz",
+   "author": "Grenville A. J. Cole [Grenville Arthur James Cole]",
+   "year": 1894,
+   "place": "London",
+   "publisher": "Macmillan and Co.",
+   "images": 198,
+   "status": "queued",
+   "checked": "2026-12-31",
+   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: only raw OCR. Rule 3: only a Kessinger print on demand (2008). Rule 4: first-hand cycle tour. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library.",
+   "note": "California scan, 400 ppi, pp. 1-166, about 28,000 words. Line drawings by Edmund H. New (no list: count on the scan); tables of pronunciation and journeys; Polish, Czech, and Hungarian names with accents. Full scan check still to do."
+  },
+  {
+   "order": 491,
+   "ia": "landoftomorrowne00kerbrich",
+   "slug": "land-of-to-morrow-kerbey",
+   "title": "The Land of To-morrow: A Newspaper Exploration up the Amazon and over the Andes to the California of South America",
+   "author": "J. Orton Kerbey [Joseph Orton Kerbey]",
+   "year": 1906,
+   "place": "New York",
+   "publisher": "W. F. Brainard",
+   "images": 460,
+   "status": "queued",
+   "checked": "2026-12-31",
+   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library.",
+   "note": "California scan, 500 ppi, about 105,000 words to p. 405; p. 252 seems misnumbered; 30 illustrations listed (photographs and pen sketches). Full scan check still to do."
   }
  ],
  "rejected": [
@@ -9073,6 +9105,21 @@
    "ia": "ladysglimpseofla00eden",
    "title": "Lizzie Selina Eden, A Lady's Glimpse of the Late War in Bohemia, ladysglimpseofla00eden",
    "why": "Rule 2: a text of it at A Celebration of Women Writers (digital.library.upenn.edu), found by web search. 2026-12-31"
+  },
+  {
+   "ia": "cu31924012424473",
+   "title": "Blayney Walshe, Sporting and Military Adventures in Nepaul and the Himalayas (1875)",
+   "why": "Reads as partly invented; truth of it doubtful. Reprints and texts not checked. 2026-12-31"
+  },
+  {
+   "ia": "onplainpeaksport00hodgiala",
+   "title": "Randolph Ll. Hodgson, On Plain and Peak (1898)",
+   "why": "Mostly shooting sketches and statistics. Reprints and texts not checked. 2026-12-31"
+  },
+  {
+   "ia": "tibetturkestanjo00crosrich",
+   "title": "Oscar T. Crosby, Tibet and Turkestan (1905)",
+   "why": "The journey ends about a third of the way; the rest is geography, history, and politics. Reprints and texts not checked. 2026-12-31"
   }
  ]
 }
