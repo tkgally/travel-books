@@ -1,0 +1,74 @@
+{
+ "id": "voyage-in-the-sunbeam-brassey",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "A Voyage in the ‘Sunbeam’",
+ "subtitle": "Our Home on the Ocean for Eleven Months",
+ "short_title": "A Voyage in the ‘Sunbeam’",
+ "authors": [
+  {
+   "name": "Annie Brassey",
+   "sort": "Brassey, Annie",
+   "born": 1839,
+   "died": 1887
+  }
+ ],
+ "place": "St. Louis, Mo.",
+ "publisher": "J. W. Henry",
+ "year": 1891,
+ "edition_statement": "St. Louis printing of 1891 (first published 1878)",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1876–77",
+ "source": {
+  "ia_identifier": "aroundworldinyac00bras",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   543,
+   544,
+   545
+  ]
+ },
+ "summary": "",
+ "omitted_from_reading": "The printed contents and lists of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0010",
+   "kind": "introduction",
+   "title": "Note"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  }
+ ]
+}

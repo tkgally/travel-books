@@ -7336,11 +7336,13 @@
    "place": "London",
    "publisher": "Macmillan and Co.",
    "images": 198,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: only raw OCR. Rule 3: only a Kessinger print on demand (2008). Rule 4: first-hand cycle tour. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library.",
    "note": "California scan, 400 ppi, pp. 1-166, about 28,000 words. Line drawings by Edmund H. New (no list: count on the scan); tables of pronunciation and journeys; Polish, Czech, and Hungarian names with accents. Full scan check still to do.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 491,
