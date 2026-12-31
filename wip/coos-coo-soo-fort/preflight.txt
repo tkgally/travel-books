@@ -1,0 +1,114 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[ FAIL (5)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0022: illegible mark 〓: '[[cont]]miles in circumference, and about two and a half long, it look'
+            - p0033: illegible mark 〓: 'This Bay is said to be in some places 125 fathoms deep. While we were '
+            - p0087: illegible mark 〓: 'In our country if a m〓n wants to know the character and habits of any '
+            - p0258: illegible mark 〓: 'About two weeks ago we walked one afternoon by the broad, sandy road t'
+            - p0266: illegible mark 〓: '[[cont]]had a very pleasant chat with some three or four gentlemen of '
+[ FAIL (1)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0011-1 (small ornamental rule)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: insert …r,INAFRICA.BYG.FORT.[]→[[Illustration:smallornamentalrule]]…
+[ FAIL (5)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …' its side full of open and gla〓ing red eye-balls. The apparen'…
+            - text: …'n board of a Portuguese mistic〓 of war, who were said to be p'…
+            - text: …' beheld! In our country if a m〓n wants to know the character '…
+            - text: …'lew towards them; then again s〓ared and appeared to be waitin'…
+            - text: …'party; the others all left us 〓 the tents and the lakes as so'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[ FAIL (1)] links: every link inside the book's web pages and EPUB has a target
+            - web 01.html: missing image 'images/p0011-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[ FAIL (1)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-705i1719/books/coos-coo-soo-fort/coos-coo-soo-fort.epub/OEBPS/text/01.xhtml(13,71): Referenced resource "OEBPS/images/p0011-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0046: …ting the watch-|word, or showin… (hyphen removed; check) — the book prints “watch-word” elsewhere: keep_hyphens?
+            - hyphen join at p0047: …e military con-|temptuously sty… (hyphen removed; check)
+            - hyphen join at p0056: …feeble discrip-|tion of it, you… (hyphen removed; check)
+            - hyphen join at p0106: …es of the ever-|moving sea, and… (hyphen removed; check) — the book hyphenates other “ever-” words: keep_hyphens?
+            - hyphen join at p0114: … after our wel-|fare, before he… (hyphen removed; check)
+            - hyphen join at p0145: …ling of his be-|trothed, a pres… (hyphen removed; check)
+            - hyphen join at p0183: …within its bor-|ders, as it is … (hyphen removed; check)
+            - hyphen join at p0194: …th so much ten-|derness, was a … (hyphen removed; check)
+            - hyphen join at p0197: …o the soft mur-|muring of the w… (hyphen removed; check)
+            - hyphen join at p0221: …t of the grati-|fication of fea… (hyphen removed; check)
+            - hyphen join at p0281: …away. If by ac-|cident a piece … (hyphen removed; check)
+            - hyphen join at p0298: …nd so much mis-|represented. Th… (hyphen removed; check)
+            - (and 22 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (4)] contents: entries of the printed contents with no matching heading
+            - p0017: 'A Moorish Tea Drinking. A Tangier Water Seller. The Breach in the Wall'
+            - p0017: 'The Renegades. The Haik. Passports 198'
+            - p0017: 'A Jewish Wedding in Tangier 203'
+            - p0018: 'A New Year’s Day. Departure from Tangier 293'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0042: verse continued from p0041: stanzas before [7] | here [7, 7, 7] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0013, p0015, p0016, p0017, p0018, p0019…); á (p0300)
+[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0137: “esteeemed” in …onal dish, and is highly esteeemed by all the natives of Mo…
+            - p0164: “aud” in …is used only for washing aud cleaning. The supply of…
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0071: “steril” — “sterile” is common (158; a letter dropped or transposed?)
+            - p0124: “exqusite” — “exquisite” is common (1411; a letter dropped or transposed?)
+            - p0130: “happines” — “happiness” is common (894; a letter dropped or transposed?)
+            - p0148: “crakers” — “crackers” is common (162; a letter dropped or transposed?)
+            - p0164: “aud” — “and” is common (1030098)
+            - p0201: “striken” — “stricken” is common (358; a letter dropped or transposed?)
+            - p0257: “asembled” — “assembled” is common (1061; a letter dropped or transposed?)
+            - p0294: “cales” — “scales” is common (242; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0132: “la la” in …“Allah kabeer la el lah la la ela Allah,…
+            - p0132: “ela ela” in …llah, la el la Allah, la ela ela Allah, ash…
+            - p0272: “a a” in …codile, but so much like a a cradle that…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (13)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0048: “sunset” (the book also has it hyphenated, 14×)
+            - p0048: “graveyard” (the book also has it hyphenated, 5×)
+            - p0049: “tombstones” (the book also has it hyphenated, 1×)
+            - p0074: “overshadowing” (the book also has it hyphenated, 1×)
+            - p0102: “sunset” (the book also has it hyphenated, 14×)
+            - p0122: “sunset” (the book also has it hyphenated, 14×)
+            - p0137: “housekeeper” (the book also has it hyphenated, 1×)
+            - p0164: “whitewashings” (the book also has it hyphenated, 1×)
+            - p0186: “graveyard” (the book also has it hyphenated, 5×)
+            - p0245: “bombshells” (the book also has it hyphenated, 1×)
+            - p0258: “sunset” (the book also has it hyphenated, 14×)
+            - p0286: “sunset” (the book also has it hyphenated, 14×)
+            - p0308: “sunset” (the book also has it hyphenated, 14×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: coos-coo-soo-fort v1 — 16 to fix, 0 waived; to look at: hyphen-joins 13, contents 4, verse-joins 1, accents 1, misprints 2, rare-forms 8, doubled-words 3, closed-compounds 13 — tools@1d35b77ef 2026-12-31
