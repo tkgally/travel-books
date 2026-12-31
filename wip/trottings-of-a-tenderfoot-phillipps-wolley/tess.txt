@@ -1,0 +1,46 @@
+# tess_compare: 359 pages; 32 word items; 3 pitch items; 0 empty items; 6 passage items
+## Passages
+p0149: lost?    tesseract reads words the file lacks: “on the trail of the wapiti …” (6 words)
+p0155: lost?    tesseract reads words the file lacks: “on the trail of the wapiti …” (6 words)
+p0157: lost?    tesseract reads words the file lacks: “on the trail of the wapiti …” (6 words)
+p0161: lost?    tesseract reads words the file lacks: “on the trail of the wapiti …” (6 words)
+p0163: lost?    tesseract reads words the file lacks: “on the trail of the wapiti …” (6 words)
+p0369: lost?    tesseract reads words the file lacks: “price one shilling lonion magazing for town and …” (29 words)
+## Pages tesseract finds empty
+## Line pitch
+p0007: pitch 45 against the book's 60 (0.75): small type typed as body text?
+p0369: pitch 34 against the book's 60 (0.57): small type typed as body text?
+p0011: 13 lines set closer from y 646 (gap under 0.96 of the book's 60): small type typed as body text?
+## Words
+p0007: print?   file “Visit”, tesseract “Bisit”
+p0007: print?   file “Fiords”, tesseract “Siords,”
+p0011: print?   file “VIII”, tesseract “VIIL”
+p0017: print?   file “Everybody”, tesseract “Everypopy”
+p0024: print?   file “Each”, tesseract “Hach”
+p0029: print?   file “Eastern”, tesseract “Hastern”
+p0042: print?   file “East”, tesseract “Kast”
+p0045: print?   file “Eastern”, tesseract “Hastern”
+p0050: print?   file “Portland”, tesseract “Porttanp”
+p0051: print?   file “fête”, tesseract “féte”
+p0080: print?   file “cause”, tesseract “éause”
+p0131: print?   file “seem”, tesseract “seerh”
+p0137: print?   file “fête”, tesseract “féte.”
+p0141: print?   file “stream”, tesseract “streain”
+p0156: print?   file “wood”, tesseract “woed,”
+p0199: print?   file “occur”, tesseract “oceur”
+p0207: print?   file “some”, tesseract “somé”
+p0246: print?   file “When”, tesseract “Wuen”
+p0251: print?   file “English”, tesseract “Hnglish”
+p0255: print?   file “Eastern”, tesseract “Hastern”
+p0257: print?   file “sake”, tesseract “seke”
+p0259: misread? file “annnm”, tesseract “annum”
+p0286: print?   file “untenanted”, tesseract “wuntenanted”
+p0287: print?   file “those”, tesseract “thse”
+p0292: print?   file “cry”, tesseract “ery”
+p0292: print?   file “you”, tesseract “Ifyou”
+p0295: print?   file “eggs”, tesseract “eges”
+p0320: print?   file “close”, tesseract “closé”
+p0333: print?   file “eggs”, tesseract “eges”
+p0334: print?   file “rôle”, tesseract “réle”
+p0369: print?   file “John”, tesseract “”"?—Yohn”
+p0369: print?   file “Standard”, tesseract “—Svandard.”
