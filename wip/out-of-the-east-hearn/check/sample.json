@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "out-of-the-east-hearn",
+ "bookdir": "wip/out-of-the-east-hearn",
+ "version": 1,
+ "seed": "out-of-the-east-hearn v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 63587,
+ "strata": {
+  "book": {
+   "words": 63587,
+   "pages": 338,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0020",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0032",
+   "words": 195,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0040",
+   "words": 175,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0043",
+   "words": 200,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0110",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0117",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0124",
+   "words": 184,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0178",
+   "words": 187,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0191",
+   "words": 156,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0211",
+   "words": 177,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0216",
+   "words": 184,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0219",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0223",
+   "words": 271,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0224",
+   "words": 186,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0225",
+   "words": 213,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0243",
+   "words": 157,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0293",
+   "words": 187,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0325",
+   "words": 176,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0329",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0332",
+   "words": 184,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "out-of-the-east-hearn",
+   "leaf": "p0351",
+   "words": 197,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
