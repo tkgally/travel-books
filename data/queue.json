@@ -7249,11 +7249,13 @@
    "place": "St. Louis, Mo.",
    "publisher": "J. W. Henry",
    "images": 544,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-31",
    "eligibility": "JATSI 82. Vetted 2026-12-31 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 14836, the same work), so to be transcribed afresh from the scan; rule 3 NOT met (Cambridge Library Collection, 2010). Rule 1 met as far as checked: Library of Congress scan, 500 ppi. Rule 4 met. Not checked: Wikisource (rate-limited), Faded Page, Celebration of Women Writers, WorldCat, Distributed Proofreaders.",
    "note": "First published 1878; this issue has no appendix (the Holt editions have one): say so in notes_on_text. Holt scans: aroundworldinyac01bras, aroundworldinyac02bras. About 156,000 words, 28 chapters, 488 pages; many engravings and plates. Full scan check still to do.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 486,
