@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "voyage-in-the-sunbeam-brassey",
+ "bookdir": "wip/voyage-in-the-sunbeam-brassey",
+ "version": 1,
+ "seed": "voyage-in-the-sunbeam-brassey v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 151530,
+ "strata": {
+  "book": {
+   "words": 151530,
+   "pages": 483,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0044",
+   "words": 367,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0047",
+   "words": 314,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0055",
+   "words": 123,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0069",
+   "words": 334,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0094",
+   "words": 336,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0116",
+   "words": 366,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0121",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0163",
+   "words": 170,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0202",
+   "words": 354,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0214",
+   "words": 361,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0273",
+   "words": 353,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0297",
+   "words": 352,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0329",
+   "words": 349,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0354",
+   "words": 347,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0359",
+   "words": 357,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0395",
+   "words": 272,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0401",
+   "words": 202,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0425",
+   "words": 189,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0460",
+   "words": 356,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0472",
+   "words": 353,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "voyage-in-the-sunbeam-brassey",
+   "leaf": "p0494",
+   "words": 328,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
