@@ -5,21 +5,63 @@
  "title": "Coos-coo-soo",
  "subtitle": "Or, Letters from Tangier, in Africa",
  "short_title": "Coos-coo-soo",
- "authors": [{"name": "G. Fort [Glorvina Fort]", "sort": "Fort, G. (Glorvina)"}],
+ "authors": [
+  {
+   "name": "G. Fort [Glorvina Fort]",
+   "sort": "Fort, G. (Glorvina)"
+  }
+ ],
  "place": "Philadelphia",
  "publisher": "J. S. M’Calla",
  "year": 1859,
  "edition_statement": "First edition",
- "regions": ["Morocco", "Gibraltar"],
- "period": "1824–31",
- "summary": "",
- "source": {"ia_identifier": "cooscoosoo00fort", "contributor": "Library of Congress", "hidden_leaves": [0, 9, 10, 317]},
- "history": [{"version": 1, "date": "2026-12-31", "note": "First publication."}],
- "divisions": [
-  {"at": "p0011", "kind": "titlepage", "title": "Title Page"},
-  {"at": "p0013", "kind": "preface"},
-  {"at": "p0015", "kind": "contents"}
+ "regions": [
+  "Morocco",
+  "Gibraltar"
  ],
- "keep_hyphens": ["p0046", "p0106"],
- "frontispiece": "p0008-1"
+ "period": "1824–31",
+ "summary": "Forty-eight letters to a friend from Tangier, by G. Fort: Glorvina Fort, daughter of the American consul there, who lived in the town from about 1824 to 1831. The letters give no year. They begin in December with arrival by sailing ship at Gibraltar, quarantine, and walks on the Rock, and go on to Tangier and life in the consul’s house. They describe the town, its castle, markets, and gardens, Moorish houses and cooking (coos-coo-soo is named as the national dish), Moorish and Jewish weddings, festivals, and funerals, a famine, the foreign consuls, and an excursion to the lakes. The last letter, dated January 8th, describes how travelers leave the port. Moors, Jews, and Africans are described with the prejudices of the time.",
+ "source": {
+  "ia_identifier": "cooscoosoo00fort",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   317
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0046",
+  "p0106"
+ ],
+ "frontispiece": "p0008-1",
+ "notes_on_text": [
+  "The title page names the author only as “G. Fort”. The first name, the relation to the American consul, and the years of residence come from modern scholarship (Manuela Marín, Clepsydra, 2022), not from the book.",
+  "The letters are dated “18—”. One of them speaks of 1856 as the present year, so they were evidently revised long after the residence.",
+  "A former owner of the scanned copy made corrections in ink. The text follows the print, not the ink; in a few places where a printed letter is covered or rubbed out, it has been supplied.",
+  "The dinner menu in the printed book has braces and side-dish labels set sideways; here it is a plain table."
+ ]
 }

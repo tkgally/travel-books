@@ -64,5 +64,16 @@
   "The book has no illustrations.",
   "Japanese words are spelled as printed, including differences between pieces (for example Jōdō and Jōdo, saké and sake).",
   "Verse translations given in footnotes keep one line of verse to a line."
- ]
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2026-12-31",
+  "pages": 21,
+  "words": 4021,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "out-of-the-east-hearn v1"
+ }
 }
