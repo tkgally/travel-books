@@ -95,6 +95,7 @@ Do each work once and say on the queue row which entries it covers.
 
 | Date | What |
 |---|---|
+| 2026-12-31 | *A Voyage in the ‘Sunbeam’* (Brassey; n 82) published from the LoC scan of a St. Louis printing of 1891: 120 pictures; the print has many misprints (44 marked). Two more lower-priority books queued (Webster n 189, *Occult Japan* n 106). |
 | 2026-12-31 | *Jinrikisha Days in Japan* (Scidmore; n 156) published from the UC scan of the 1902 revised edition: 43 pictures; romanizations as printed; no Japanese script in the type. |
 | 2026-12-30 | *The Mikado’s Empire* (Griffis; n 100) published from the LoC scan of the seventh edition (647 pages drafted, 109 pictures, footnote tables; no Japanese script in the type). A vetting found **no unqueued JATSI narrative left at normal priority**: what remains unqueued fails rule 2, 3, or 4, so later JATSI books are the lower-priority ones. Stoddard, *Japan* (n 127) queued. Brassey (n 82) appears to be *A Voyage in the Sunbeam*, which Project Gutenberg has (14836). |
 | 2026-12-24 | *Queer Things about Japan* (Sladen, 1904; n 180) published from the UC scan, four plate faces from two other copies; topical sketches, then places; romanizations in italics as printed; no Japanese script to type. Two more vetted and queued: *More Queer Things about Japan* (n 192; translator d. 1956) and Arnold, *Wandering Words* (n 105). |
