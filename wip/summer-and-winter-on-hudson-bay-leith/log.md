@@ -4,7 +4,7 @@ IA: summerwinteronhu0000ckle (286 leaves).
 Eligibility: re-checked 2026-12-29 (queue row).
 
 ## Status
-**Waiting until 2027-01-01** (C. K. Leith died in 1956: under a life-plus-70 term the book is free from that day; assumed, noted in preferences). Stage reached: scan check, Drive cache, draft (277 pages, $17.94), pages/ and tess.txt made. Next step: pictures, spot-read and structure, preflight, check, publish.
+In progress since 2026-12-31 15:20 UTC (1 January 2027 in Tom’s time zone, when the hold ends). Stage reached: scan check, Drive cache, draft, pages/, tess.txt. Next: pictures, spot-read and structure, preflight, check, publish.
 
 ## Page map
 Frontispiece map p0006 · title p0007 · contents p0009–10 · illustrations p0011–12 · preface p0013 · Part I p0015–p0159 · Part II p0161–p0277 (p. 203) · no index. 37 plate leaves; 22 sideways. Cree syllabics p0079.
