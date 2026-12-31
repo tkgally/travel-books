@@ -1,0 +1,26 @@
+{
+ "id": "trottings-of-a-tenderfoot-phillipps-wolley",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "The Trottings of a Tenderfoot",
+ "subtitle": "A Visit to the Columbian Fiords, and Spitzbergen",
+ "short_title": "The Trottings of a Tenderfoot",
+ "authors": [{"name": "Clive Phillipps-Wolley", "sort": "Phillipps-Wolley, Clive", "died": 1918}],
+ "place": "London",
+ "publisher": "Richard Bentley and Son",
+ "year": 1884,
+ "edition_statement": "First edition",
+ "regions": ["United States", "Canada", "Svalbard"],
+ "period": "1883",
+ "summary": "",
+ "source": {"ia_identifier": "trottingsoftende00philuoft", "contributor": "University of Toronto", "hidden_leaves": [0, 375, 376, 377, 378, 379]},
+ "history": [{"version": 1, "date": "2026-12-31", "note": "First publication."}],
+ "divisions": [
+  {"at": "p0005", "kind": "front"},
+  {"at": "p0007", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0009", "kind": "dedication"},
+  {"at": "p0011", "kind": "contents"},
+  {"at": "p0013", "kind": "preface"},
+  {"at": "p0369", "kind": "advertisements"}
+ ]
+}
