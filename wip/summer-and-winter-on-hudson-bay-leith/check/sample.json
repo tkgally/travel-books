@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "summer-and-winter-on-hudson-bay-leith",
+ "bookdir": "wip/summer-and-winter-on-hudson-bay-leith",
+ "version": 1,
+ "seed": "summer-and-winter-on-hudson-bay-leith v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 52142,
+ "strata": {
+  "book": {
+   "words": 52142,
+   "pages": 188,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0021",
+   "words": 259,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0033",
+   "words": 264,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0048",
+   "words": 290,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0117",
+   "words": 282,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0131",
+   "words": 294,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0139",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0143",
+   "words": 298,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0144",
+   "words": 300,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0147",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0156",
+   "words": 261,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0159",
+   "words": 119,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0164",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0166",
+   "words": 270,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0173",
+   "words": 293,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0190",
+   "words": 255,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0220",
+   "words": 296,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0224",
+   "words": 291,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0234",
+   "words": 316,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0262",
+   "words": 310,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0274",
+   "words": 275,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "summer-and-winter-on-hudson-bay-leith",
+   "leaf": "p0275",
+   "words": 278,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
