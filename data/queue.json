@@ -7265,10 +7265,11 @@
    "place": "Boston and New York",
    "publisher": "Houghton, Mifflin and Company",
    "images": 364,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-31",
    "eligibility": "JATSI 107. Vetted 2026-12-31 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 55802), so to be transcribed afresh from the scan; rule 3 NOT met (Tuttle 1972; Routledge Revivals 2015). Rule 1 met as far as checked: University of Toronto scan, 500 ppi. Rule 4 partly met (mixed). Wikisource has an index page for the 1895 edition with no transcribed pages found: look again before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Do NOT use the Duke scan outofeastreverie01hear_0 (pp. 194-195 missing). About 67,000 words, 11 chapters, 341 pages; romanized words with macrons; footnotes. The item has scandata.zip. Full scan check still to do."
+   "note": "Do NOT use the Duke scan outofeastreverie01hear_0 (pp. 194-195 missing). About 67,000 words, 11 chapters, 341 pages; romanized words with macrons; footnotes. The item has scandata.zip. Full scan check still to do.",
+   "started": "2026-12-31"
   },
   {
    "order": 487,
@@ -7295,10 +7296,11 @@
    "place": "Philadelphia",
    "publisher": "J. S. M'Calla, printer",
    "images": 318,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: only 1859. Rule 4: letters by a resident of seven years. The author's full name is from a search summary of an article by Manuela Marín: confirm before using. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Library of Congress scan, 500 ppi, 299 pp., 48 short letters, about 60,000 words, no illustrations seen; the letters are dated '18-'. Full scan check still to do."
+   "note": "Library of Congress scan, 500 ppi, 299 pp., 48 short letters, about 60,000 words, no illustrations seen; the letters are dated '18-'. Full scan check still to do.",
+   "started": "2026-12-31"
   },
   {
    "order": 489,
