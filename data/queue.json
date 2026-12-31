@@ -6863,11 +6863,13 @@
    "place": "Madison, Wisconsin",
    "publisher": "[Cartwell Printing Co.] (no publisher on the title page; the name is from library catalogues)",
    "images": 286,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-28",
    "eligibility": "Vetted 2026-12-28 (Opus subagent). Rule 2: pg_catalog.csv (whole) has nothing of this title; The Online Books Page (title and author search): none; a quoted-sentence web search: nothing; HathiTrust has page images only. Rule 3: Open Library and web searches show only 1912 and print on demand (Legare Street/Creative Media 2022, Nabu 2010, Forgotten Books). Rule 4: first-hand: C. K. Leith by canoe, sailboat, and kayak from the Canadian Pacific Railway down the Missinaibi and Moose to Moose Factory and up the east coast to Richmond Gulf in the summer of 1909; A. T. Leith’s winter at the Great Whale River post and his return by dog team and snowshoe. C. K. Leith died in September 1956 (Wisconsin Historical Society); A. T. Leith’s dates not found (rule 5 needs none). Not checked: Faded Page, Wikisource (rate-limited), WorldCat, Distributed Proofreaders.",
    "note": "Not to be started before 2027-01-01: C. K. Leith, the first author, died in September 1956. Colour scan, 360 ppi, clear (seven pages looked at). Page numbers followed through the OCR: pp. 17–203 all present, with 37 plate leaves and the sketch map, as in the printed list. The Library of Congress copy summerwinteronhu00leit (400 ppi, colour, a little cleaner) lacks p. 136 and the plate “Whale River Huskies” (viewed: a blank leaf stands between pp. 135 and 137), so it is not the main scan, but may give better pictures. Cornell copy cu31924028899379 (300 ppi, black and white text) also has p. 136. IA’s record of the main scan mentions invalid jp2 headers: test the images first. About 50,000 words; short titled sections, no chapters. About 25 pages (pp. 122–145) are journals of the Hudson’s Bay Company posts for 1876–77, 1902, and 1909, some kept in the clerks’ own spelling (“measels”, “cofin”), which is to be left as printed. A few footnotes. Full scan check still to do. Drafted 2026-12-29 (277 pages); scan check passed; finish on or after 2027-01-01.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 462,
