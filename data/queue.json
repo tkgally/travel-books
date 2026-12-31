@@ -7283,11 +7283,13 @@
    "place": "London",
    "publisher": "Richard Bentley and Son",
    "images": 378,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches of the title and quoted phrases: only scans and raw OCR. Rule 3: 1884, a 1981 microform, and print on demand. Rule 4: first-hand. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Robarts (Toronto) scan, 500 ppi, pp. 1-350, about 62,000 words, no plates seen. Northwest America and Virginia; pp. 253-350 are a separate voyage to Spitsbergen. Full scan check still to do.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "order": 488,
