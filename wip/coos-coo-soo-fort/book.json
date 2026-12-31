@@ -1,0 +1,24 @@
+{
+ "id": "coos-coo-soo-fort",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Coos-coo-soo",
+ "subtitle": "Or, Letters from Tangier, in Africa",
+ "short_title": "Coos-coo-soo",
+ "authors": [{"name": "G. Fort [Glorvina Fort]", "sort": "Fort, G. (Glorvina)"}],
+ "place": "Philadelphia",
+ "publisher": "J. S. M’Calla",
+ "year": 1859,
+ "edition_statement": "First edition",
+ "regions": ["Morocco", "Gibraltar"],
+ "period": "1824–31",
+ "summary": "",
+ "source": {"ia_identifier": "cooscoosoo00fort", "contributor": "Library of Congress", "hidden_leaves": [0, 9, 10, 317]},
+ "history": [{"version": 1, "date": "2026-12-31", "note": "First publication."}],
+ "divisions": [
+  {"at": "p0011", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0013", "kind": "preface"},
+  {"at": "p0015", "kind": "contents"}
+ ],
+ "frontispiece": "p0008-1"
+}

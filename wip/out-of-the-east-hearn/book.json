@@ -1,0 +1,24 @@
+{
+ "id": "out-of-the-east-hearn",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "“Out of the East”",
+ "subtitle": "Reveries and Studies in New Japan",
+ "short_title": "Out of the East",
+ "authors": [{"name": "Lafcadio Hearn", "sort": "Hearn, Lafcadio", "born": 1850, "died": 1904}],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1895,
+ "edition_statement": "First edition",
+ "regions": ["Japan"],
+ "period": "1891–94",
+ "collection": "jatsi",
+ "summary": "",
+ "source": {"ia_identifier": "outofeastreverie00hearuoft", "contributor": "University of Toronto", "hidden_leaves": [0, 361, 362, 363, 364, 365]},
+ "history": [{"version": 1, "date": "2026-12-31", "note": "First publication."}],
+ "divisions": [
+  {"at": "p0007", "kind": "titlepage", "title": "Title Page"},
+  {"at": "p0009", "kind": "dedication"},
+  {"at": "p0011", "kind": "contents"}
+ ]
+}
