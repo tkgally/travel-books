@@ -1,0 +1,184 @@
+{
+ "id": "occult-japan-lowell",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Occult Japan",
+ "subtitle": "Or, The Way of the Gods: An Esoteric Study of Japanese Personality and Possession",
+ "short_title": "Occult Japan",
+ "authors": [
+  {
+   "name": "Percival Lowell",
+   "sort": "Lowell, Percival",
+   "born": 1855,
+   "died": 1916
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1895,
+ "edition_statement": "The edition of 1895",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1891",
+ "source": {
+  "ia_identifier": "occultjapanorwa00lowe",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   411,
+   412,
+   413,
+   414,
+   415
+  ]
+ },
+ "summary": "In August 1891 Percival Lowell (1855–1916), an American then in Japan, climbed the mountain Ontaké with a friend and saw pilgrims enter trances in which they were believed to be possessed by gods. The book describes what Lowell then sought out and witnessed in Shintō and Buddhist practice: ordeals by boiling water and hot coals, possessions, pilgrim clubs and their pilgrimages, the paper symbol called the gohei, and the shrines of Ise. A long last chapter offers a theory of trance, personality, and the self.",
+ "omitted_from_reading": "The publisher’s list of books by the author, the printed contents, the list of illustrations, and the book’s title printed above the first chapter are in the JSON only.",
+ "notes_on_text": [
+  "The section numbers are as printed: the chapters on Ontaké and the shrines of Ise print no number for their first section.",
+  "A former reader’s pencil notes in the last chapter are left out.",
+  "The titles of the thirteen sections of the chapter “Noumena” are printed only in the table of contents; they are used here as contents entries."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "title": "The book’s title above the first chapter"
+  },
+  {
+   "at": "p0019",
+   "n": 2,
+   "kind": "chapter"
+  }
+ ],
+ "ornaments": [
+  "p0013-1",
+  "p0019-1",
+  "p0033-1",
+  "p0034-1",
+  "p0053-1",
+  "p0054-1",
+  "p0114-1",
+  "p0115-1",
+  "p0212-1",
+  "p0213-1",
+  "p0254-1",
+  "p0294-1",
+  "p0301-1",
+  "p0302-1"
+ ],
+ "keep_hyphens": [
+  "p0088",
+  "p0109",
+  "p0128",
+  "p0195",
+  "p0377"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0302",
+   "starts": "I.",
+   "title": "Self"
+  },
+  {
+   "at": "p0309",
+   "starts": "II.",
+   "title": "Selfhood a Force"
+  },
+  {
+   "at": "p0314",
+   "starts": "III.",
+   "title": "Possession"
+  },
+  {
+   "at": "p0322",
+   "starts": "IV.",
+   "title": "Will"
+  },
+  {
+   "at": "p0328",
+   "starts": "V.",
+   "title": "Self as Ideas"
+  },
+  {
+   "at": "p0331",
+   "starts": "VI.",
+   "title": "Ideas a Mode of Motion"
+  },
+  {
+   "at": "p0341",
+   "starts": "VII.",
+   "title": "Ideas a Force"
+  },
+  {
+   "at": "p0344",
+   "starts": "VIII.",
+   "title": "Individuality"
+  },
+  {
+   "at": "p0347",
+   "starts": "IX.",
+   "title": "The Japanese Character"
+  },
+  {
+   "at": "p0356",
+   "starts": "X.",
+   "title": "Dreams"
+  },
+  {
+   "at": "p0367",
+   "starts": "XI.",
+   "title": "Hypnotic Trances"
+  },
+  {
+   "at": "p0379",
+   "starts": "XII.",
+   "title": "Possession Trances"
+  },
+  {
+   "at": "p0392",
+   "starts": "XIII.",
+   "title": "The Shintō Gods"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-01",
+  "pages": 21,
+  "words": 4076,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "occult-japan-lowell v1"
+ }
+}

@@ -404,6 +404,8 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Trigger: quotations in another language
 
+- Greek with a letter the printer dropped (“σεναγμοις” for στεναγμοις) is restored silently by the draft and passed by the spot-read and the judge: only the re-transcription check saw it (*Monson*, 2027-01-01). Give the spot-reader each Greek word letter by letter on full-size crops.
+
 - Greek type of the period has no separate italic: the drafts put 8 of about 410 Greek words in `<i>` (*Greek Vignettes*, 2026-12-21; the re-transcription check found two). In a book with Greek script, unwrap `<i>` round Greek-only spans by script after the judge, and give every Greek word to an Opus subagent on full-resolution crops (accents, breathings; it found 21 faults and 7 printer’s errors there).
 
 - Upright figures inside an italic quotation (a year in a Spanish inscription, *The Man Who Likes Mexico* p. 252, 2026-12-07) were typed inside the italics by every stage, the kind of error the first weekly audit found 18 times: the re-transcription check caught it. Look at the figures of every italic passage on the spot-read.

@@ -1,7 +1,0 @@
-judge opus: 7 spots on 7 pages: {'draft': 3, 'neither': 1, 'verified': 3}; cost $0.28
-p0041 #1 [draft, sure: medium] draft '<sc>salvia postuma sergii de sua pecunia.</sc>' | verified 'SALVIA POSTUMA SERGII DE SUA PECUNIA.' | judge reads '<sc>salvia postuma sergii de sua pecunia.</sc>'
-p0051 #1 [draft, sure: medium] draft '<i>caffé</i>' | verified '<i>caffè</i>' | judge reads '<i>caffé</i>'
-p0141 #1 [draft, sure: low] draft 'adding 3/185' | verified 'adding 3/187' | judge reads 'adding 3/185'
-p0142 #1 [neither, sure: low] draft '10 1/〓;' | verified '10¼;' | judge reads '10 1/7;'
-p0143 #1 [verified, sure: medium] draft 'at Malta.' | verified 'at Malta,' | judge reads 'at Malta,'
-p0282 #1 [verified, sure: medium] draft 'Our courier' | verified 'Our ccurier' | judge reads 'Our ccurier'
