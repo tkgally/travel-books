@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "occult-japan-lowell",
+ "bookdir": "wip/occult-japan-lowell",
+ "version": 1,
+ "seed": "occult-japan-lowell v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 72004,
+ "strata": {
+  "book": {
+   "words": 72004,
+   "pages": 374,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0029",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0041",
+   "words": 183,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0049",
+   "words": 192,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0100",
+   "words": 188,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0118",
+   "words": 199,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0121",
+   "words": 182,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0128",
+   "words": 203,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0135",
+   "words": 201,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0138",
+   "words": 200,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0189",
+   "words": 173,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0194",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0218",
+   "words": 200,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0242",
+   "words": 186,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0291",
+   "words": 198,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0306",
+   "words": 206,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0318",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0324",
+   "words": 210,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0360",
+   "words": 199,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0366",
+   "words": 196,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0371",
+   "words": 206,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "occult-japan-lowell",
+   "leaf": "p0378",
+   "words": 181,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
