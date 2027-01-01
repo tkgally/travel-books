@@ -1,0 +1,79 @@
+{
+ "id": "japan-from-the-old-to-the-new-webster",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Japan: From the Old to the New",
+ "short_title": "Japan: From the Old to the New",
+ "authors": [
+  {
+   "name": "Robert Grant Webster",
+   "sort": "Webster, Robert Grant"
+  }
+ ],
+ "place": "London",
+ "publisher": "S. W. Partridge & Co.",
+ "year": 1905,
+ "edition_statement": "The edition of 1905",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "Early 1870s; written 1905",
+ "source": {
+  "ia_identifier": "japanfromoldtone00websrich",
+  "contributor": "University of California Libraries"
+ },
+ "summary": "Robert Grant Webster, an English barrister, stayed in Japan in the early 1870s and wrote this book in 1905, after Japan’s war with Russia. Part of it draws on his own visit and quotes his letters home: first impressions, the Tokaido road, Atami, the volcano Asama-yama, and Nikko. The other chapters are compiled accounts of Japanese history, the position of women, the constitution, the wars with China and Russia, and the alliance with Britain. The texts of two treaties of 1905 are added, with sixteen plates and a sketch map.",
+ "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The plates were cropped from the page images; plates printed sideways are turned upright.",
+  "The spellings in the captions differ in places from those in the list of illustrations; both are as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0335",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0340",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0036-1"
+}
