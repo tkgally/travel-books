@@ -7417,11 +7417,13 @@
    "place": "Boston and New York",
    "publisher": "H. M. Caldwell Company",
    "images": 480,
-   "status": "in progress",
+   "status": "published",
    "checked": "2027-01-01",
    "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Wikisource: no hit. Rule 3: Open Library and web searches: 1903, 1909 (the same publisher), and print on demand only. Rule 4: the author's own journeys, to mines and collecting for the American Museum of Natural History. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "California scan, 500 ppi, to about p. 375, about 78,000 words. Colombia, the Goajira, Central America, and Panama: mules, canoes, mines, Indian villages (one chapter tells how he took a burial for a museum). About 37 half-tone plates outside the page numbers, and maps: count them against the printed list. Second scan aroundcaribbean00nich (Smithsonian). Full scan check still to do.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "order": 496,
@@ -7440,6 +7442,85 @@
    "started": "2027-01-01",
    "version": 1,
    "published": "2027-01-01"
+  },
+  {
+   "order": 497,
+   "ia": "arcticalaskasibe00aldr",
+   "slug": "arctic-alaska-and-siberia-aldrich",
+   "title": "Arctic Alaska and Siberia; or, Eight Months with the Arctic Whalemen",
+   "author": "Herbert L. Aldrich",
+   "year": 1889,
+   "place": "Chicago and New York",
+   "publisher": "Rand, McNally & Company",
+   "images": 296,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page and web searches found no text. Rule 3: 1889, 1937, and print on demand only. Rule 4: first-person cruise with the whaling fleet, 1887. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "California scan, 400 ppi, 234 pp., about 48,000 words with a publisher's catalogue; 24 plate leaves (author's photographs). Second scan arcticalaskasib00aldr (LoC). Full scan check still to do."
+  },
+  {
+   "order": 498,
+   "ia": "cu31924023488590",
+   "slug": "where-chineses-drive",
+   "title": "“Where Chineses Drive.” English Student-Life at Peking",
+   "author": "A Student Interpreter",
+   "year": 1885,
+   "place": "London",
+   "publisher": "W. H. Allen & Co.",
+   "images": 292,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists page images only; web searches found no text. Rule 3: 1885 only. Rule 4: residence account of a student interpreter at the British Legation. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "Cornell scan, 300 ppi, about 80,000 words; Chinese script in places (leaves 7, 91, 99, 127). Author not settled (a Zurich catalogue entry seen in a search result gives Thomas Kirkman Dealy): settle before naming anyone. Second scan wherechinesesdri00studuoft: compare."
+  },
+  {
+   "order": 499,
+   "ia": "inlandoffilipino00buckiala",
+   "slug": "in-the-land-of-the-filipino-buckland",
+   "title": "In the Land of the Filipino",
+   "author": "Ralph Kent Buckland",
+   "year": 1912,
+   "place": "New York",
+   "publisher": "Every Where Publishing Company",
+   "images": 318,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists page images only; web searches found no text. Rule 3: 1912 only. Rule 4: first-person account of an American teacher in the Visayas. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "California scan, 400 ppi, 244 pp., about 61,000 words; 29 plate leaves. The shelf has a similar book (Freer): take others first."
+  },
+  {
+   "order": 500,
+   "from": "jatsi",
+   "jatsi": 230,
+   "ia": "vagabondjourneya01fran",
+   "slug": "vagabond-journey-around-the-world-franck",
+   "title": "A Vagabond Journey Around the World: A Narrative of Personal Experience",
+   "author": "Harry A. Franck",
+   "year": 1910,
+   "place": "New York",
+   "publisher": "The Century Co.",
+   "images": 656,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "JATSI 230. Vetted 2027-01-01 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 56732; transcribe afresh from the scan). Rules 1, 3, and 4 met as far as checked; at Nagasaki (pp. 462–463) he is taken by mistake to a house of prostitution and leaves, no ages given. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "LoC scan, 400 ppi, 502 pp., about 225,000 words: long. Over 100 photographs. Japan is ch. XXI. The author died in 1962: notes_on_text must say so."
+  },
+  {
+   "order": 501,
+   "from": "jatsi",
+   "jatsi": 214,
+   "ia": "fareastrevisited00angiiala",
+   "slug": "far-east-revisited-angier",
+   "title": "The Far East Revisited: Essays on Political, Commercial, Social, and General Conditions in Malaya, China, Korea and Japan",
+   "author": "A. Gorton Angier",
+   "year": 1908,
+   "place": "London",
+   "publisher": "Witherby & Co.",
+   "images": 454,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "JATSI 214. Vetted 2027-01-01 (Opus subagent). Lower priority: rule 4 only partly met (a journalist's letters, mostly trade and finance). Rules 1–3 met as far as checked (title search only, no sentence search). Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "California scan, 400 ppi, about 124,000 words; about 35 pictures on 33 plate leaves and four maps."
   }
  ],
  "rejected": [
@@ -9237,6 +9318,26 @@
    "ia": "landoftomorrowne00kerbrich",
    "title": "J. Orton Kerbey, The Land of To-morrow (1906)",
    "why": "Removed from the project at Tom's instruction, 2027-01-01. Not to be vetted or queued."
+  },
+  {
+   "ia": "voyageofprinceal00snow",
+   "title": "W. Parker Snow, Voyage of the Prince Albert (1851)",
+   "why": "Cambridge Library Collection reprint. 2027-01-01"
+  },
+  {
+   "ia": "turbanstailsorsk00bamfrich",
+   "title": "Alfred J. Bamford, Turbans and Tails (1888)",
+   "why": "Impersonal essays where read, not travel. 2027-01-01"
+  },
+  {
+   "ia": "damascusitspeopl0000mack",
+   "title": "Mrs. Mackintosh, Damascus and Its People (1883)",
+   "why": "A description of customs tied to Bible texts, little of the author's own experience where read. 2027-01-01"
+  },
+  {
+   "ia": "P000410",
+   "title": "Samuel H. Scudder, The Winnipeg Country (1886)",
+   "why": "Small, low-quality scan. 2027-01-01"
   }
  ]
 }

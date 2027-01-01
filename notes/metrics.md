@@ -468,6 +468,7 @@
 | In a Mule Litter to the Tomb of Confucius (Armstrong) v1 | 2027-01-01 | 182 (169 drafted) | Opus draft, tesseract comparison; scan check, crops with spot-read, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 13.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,745 | |
 | Occult Japan (Lowell, JATSI) v1 | 2027-01-01 | 412 (388 drafted) | Opus draft, tesseract comparison; scan check, spot-read with ornament crops, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 26.7 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,076 | |
 | Extracts from a Journal (Monson) v1 | 2027-01-01 | 294 (268 drafted) | Opus draft, Sonnet corrections and Opus judge (1820); scan check, spot-read, and rendered look by Opus subagents; Drive uploads by Haiku | 7 | 3 / 3 | 1 | 28.1 | 0 | PASS, 0 waived | re-transcription 1 / 21 / 4,227 (fixed) | |
+| Around the Caribbean and Across Panama (Nicholas) v1 | 2027-01-01 | 480 (423 drafted) | Opus draft, tesseract comparison; scan check, spot-read, crops, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 29.1 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,331 | |
 
 ## Calibrations
 
