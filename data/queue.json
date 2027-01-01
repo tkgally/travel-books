@@ -6828,9 +6828,9 @@
    "place": "London",
    "publisher": "Longmans, Green, and Co.",
    "images": 311,
-   "status": "queued",
+   "status": "rejected",
    "checked": "2026-12-27",
-   "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv has only his Three in Norway; The Online Books Page lists the book (its link was not opened); a quoted-sentence web search: nothing; page images at the Tamil Digital Library. The State Library of New South Wales has it digitised: its site refused access, so whether it offers an EPUB is not known (Tom, 2026-12-22, allowed a book whose EPUB there was uncorrected OCR): look before starting. Rule 3: Open Library and web searches show only 1891, 1892, and print on demand (Kessinger, BiblioLife, Read Books). Rule 4: first-hand: a tea planter’s guest in Ceylon in the 1870s and 1889–90, then North Borneo, Labuan, Brunei, Singapore, and home. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
+   "eligibility": "Vetted 2026-12-27 (Opus subagent). Rule 2: pg_catalog.csv has only his Three in Norway; The Online Books Page lists the book (its link was not opened); a quoted-sentence web search: nothing; page images at the Tamil Digital Library. The State Library of New South Wales has it digitised: its site refused access, so whether it offers an EPUB is not known (Tom, 2026-12-22, allowed a book whose EPUB there was uncorrected OCR): look before starting. Rule 3: Open Library and web searches show only 1891, 1892, and print on demand (Kessinger, BiblioLife, Read Books). Rule 4: first-hand: a tea planter’s guest in Ceylon in the 1870s and 1889–90, then North Borneo, Labuan, Brunei, Singapore, and home. Not checked: Wikisource (rate-limited), Faded Page, WorldCat, Distributed Proofreaders. Re-check 2027-01-01: FAILS rule 2: The Online Books Page lists a free illustrated HTML edition at fiftywordsforsnow.com (the site refuses automated clients; search results show its contents and body text).",
    "note": "Cornell scan, 300 ppi, clear. Page numbers followed through the OCR: pp. 1–265 all present. 47 illustrations, many in the text; leaves for the frontispiece, the seven other plates, and the Sandakan map are at the listed places (two plates and both maps viewed). About 69,000 words by IA’s OCR; 31 chapters and an appendix. One passage imitates cries with wavy lines of letters (p. 2). Other copies: aboutceylonandb01clutgoog (1891), aboutceylonandb00clutgoog (1892). Full scan check still to do. 2026-12-31: the State Library copy was not looked at (a session’s fetch of devfeature-collection.sl.nsw.gov.au did not resolve); left queued."
   },
   {
@@ -7356,10 +7356,11 @@
    "place": "New York",
    "publisher": "W. F. Brainard",
    "images": 460,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library.",
-   "note": "California scan, 500 ppi, about 105,000 words to p. 405; p. 252 seems misnumbered; 30 illustrations listed (photographs and pen sketches). Full scan check still to do."
+   "note": "California scan, 500 ppi, about 105,000 words to p. 405; p. 252 seems misnumbered; 30 illustrations listed (photographs and pen sketches). Full scan check still to do.",
+   "started": "2027-01-01"
   },
   {
    "order": 492,
@@ -7373,10 +7374,11 @@
    "place": "London",
    "publisher": "S. W. Partridge & Co.",
    "images": 352,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-31",
    "eligibility": "JATSI 189. Vetted 2026-12-31 (Opus subagent; first looked at 2026-12-22). Lower priority: rule 4 only PARTLY met (mixed): by the contents list and about 20 pages read, first impressions, places, the Tokaido, Atami, Asama-yama, and Nikko (Chapters II, IV, VI, VII) draw on his own stay in the early 1870s and quote his letters; the chapters on history, the constitution, the wars, and the alliance are compiled. Rule 1 met as far as checked: University of California copy, 500 ppi; folios followed through IA’s OCR to the last page (339) without a gap. Rule 2: pg_catalog.csv, The Online Books Page, a web search of a sentence: no reading text. Rule 3 met as far as found: Open Library shows only the 1905 edition and one of 2005 by Adamant (Elibron, does not count); two web searches found no other. Not checked: Wikisource search (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "339 pages, about 81,000 words by the OCR. Sixteen plates listed, sixteen plate leaves counted in the OCR; plates count in the page numbers, except the frontispiece, which is bound at image 35, after the introduction. Sketch map in the text of p. 337. Two appendices (the second is the treaty of 1905). Other scan: cu31924023222395 (Cornell). Only the frontispiece and the map page were looked at as images; full scan check still to do."
+   "note": "339 pages, about 81,000 words by the OCR. Sixteen plates listed, sixteen plate leaves counted in the OCR; plates count in the page numbers, except the frontispiece, which is bound at image 35, after the introduction. Sketch map in the text of p. 337. Two appendices (the second is the treaty of 1905). Other scan: cu31924023222395 (Cornell). Only the frontispiece and the map page were looked at as images; full scan check still to do.",
+   "started": "2027-01-01"
   },
   {
    "order": 493,

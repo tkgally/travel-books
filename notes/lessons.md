@@ -78,6 +78,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Always
 
+- When The Online Books Page lists a book outside HathiTrust, read the format note and the link before queuing it (Clutterbuck, *About Ceylon and Borneo*, had an HTML edition; found only at the start, 2027-01-01).
 - A blank leaf inside the drafted range needs a page file of two lines, `[[page ?]]` then `[[blank]]` (preflight `markup` caught 17 written without the first, *A Voyage in the ‘Sunbeam’*, 2026-12-31).
 - A former owner’s ink corrections can run through a whole copy, not only where the scan check saw them (*Coos-coo-soo*, 2026-12-31: accents, commas, and words changed or rubbed out on many pages). When any are seen, tell the spot-reader to search every page for gray ink and to type what is printed.
 - Death dates are not looked up, but one that is known to be recent counts: where life plus 70 years ends only on a coming 1 January, hold the book until then (assumed; *A Summer and Winter on Hudson Bay*, C. K. Leith d. 1956, 2026-12-29). Say it in the queue row’s `waiting_for`.
