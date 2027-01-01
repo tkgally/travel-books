@@ -1,0 +1,77 @@
+{
+ "id": "around-the-caribbean-nicholas",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Around the Caribbean and Across Panama",
+ "subtitle": "",
+ "short_title": "Around the Caribbean and Across Panama",
+ "authors": [
+  {
+   "name": "Francis C. Nicholas",
+   "sort": "Nicholas, Francis C."
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "H. M. Caldwell Company",
+ "year": 1903,
+ "edition_statement": "The Caldwell edition of 1903",
+ "regions": [
+  "Honduras",
+  "Costa Rica",
+  "Panama",
+  "Colombia",
+  "Jamaica"
+ ],
+ "period": "1890s",
+ "source": {
+  "ia_identifier": "aroundcaribbeana00nichrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   477,
+   478,
+   479,
+   480,
+   481
+  ]
+ },
+ "summary": "",
+ "omitted_from_reading": "The printed contents and list of illustrations are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0008-1",
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents"
+  },
+  {
+   "at": "p0023",
+   "kind": "illustrations"
+  }
+ ]
+}
