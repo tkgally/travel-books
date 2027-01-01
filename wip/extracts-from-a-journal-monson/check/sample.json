@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "extracts-from-a-journal-monson",
+ "bookdir": "wip/extracts-from-a-journal-monson",
+ "version": 1,
+ "seed": "extracts-from-a-journal-monson v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 50674,
+ "strata": {
+  "book": {
+   "words": 50674,
+   "pages": 251,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0013",
+   "words": 146,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0014",
+   "words": 175,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0036",
+   "words": 223,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0070",
+   "words": 203,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0072",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0120",
+   "words": 213,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0135",
+   "words": 232,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0146",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0154",
+   "words": 205,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0159",
+   "words": 193,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0160",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0175",
+   "words": 127,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0206",
+   "words": 213,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0209",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0211",
+   "words": 229,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0213",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0241",
+   "words": 140,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0244",
+   "words": 208,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0246",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0265",
+   "words": 199,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "extracts-from-a-journal-monson",
+   "leaf": "p0273",
+   "words": 229,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
