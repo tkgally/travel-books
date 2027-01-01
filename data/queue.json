@@ -7357,9 +7357,9 @@
    "place": "New York",
    "publisher": "W. F. Brainard",
    "images": 460,
-   "status": "in progress",
+   "status": "rejected",
    "checked": "2026-12-31",
-   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library.",
+   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library. REJECTED 2027-01-01 after the full read: it describes real children in sexual terms and treats a 13-year-old as a romantic object. Not to be published or requeued.",
    "note": "California scan, 500 ppi, about 105,000 words to p. 405; p. 252 seems misnumbered; 30 illustrations listed (photographs and pen sketches). Full scan check still to do.",
    "started": "2027-01-01"
   },
