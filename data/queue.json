@@ -7440,10 +7440,11 @@
    "place": "London",
    "publisher": "James Nisbet & Co.",
    "images": 190,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2027-01-01",
    "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Rule 3: Open Library and web searches: 1896 and print on demand (Kessinger, 2007) only. Rule 4: one winter journey through Shandong, told day by day. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
-   "note": "Cornell scan (Kirtas), 300 ppi, to p. 147 and advertisements, about 36,000 words: a short book. About 10 plates outside the page numbers, all with a leaf in the OCR by the page offsets. Chinese words in romanization with apostrophes and accents; a few symbols (a letter Y turned upside down, p. 49). Some mission matter. Title page date reads 1896 in the catalogues, garbled in the OCR: look. Oregon Digital has a PDF of another copy. Full scan check still to do."
+   "note": "Cornell scan (Kirtas), 300 ppi, to p. 147 and advertisements, about 36,000 words: a short book. About 10 plates outside the page numbers, all with a leaf in the OCR by the page offsets. Chinese words in romanization with apostrophes and accents; a few symbols (a letter Y turned upside down, p. 49). Some mission matter. Title page date reads 1896 in the catalogues, garbled in the OCR: look. Oregon Digital has a PDF of another copy. Full scan check still to do.",
+   "started": "2027-01-01"
   }
  ],
  "rejected": [
