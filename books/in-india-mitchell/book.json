@@ -1,0 +1,99 @@
+{
+ "id": "in-india-mitchell",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "In India",
+ "subtitle": "Sketches of Indian Life and Travel from Letters and Journals",
+ "short_title": "In India",
+ "authors": [
+  {
+   "name": "Mrs. Murray Mitchell",
+   "sort": "Mitchell, Mrs. Murray"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Nelson and Sons",
+ "year": 1876,
+ "edition_statement": "The edition of 1876",
+ "regions": [
+  "India"
+ ],
+ "period": "1867–73",
+ "source": {
+  "ia_identifier": "inindiasketcheso0000mitc",
+  "contributor": "Claremont School of Theology",
+  "extra_leaves": {
+   "p0009a": {
+    "ia_identifier": "inindiasketches00mitcgoog",
+    "n": 10,
+    "what": "p. vi, missing from the scan used"
+   },
+   "p0009b": {
+    "ia_identifier": "inindiasketches00mitcgoog",
+    "n": 11,
+    "what": "p. vii, missing from the scan used"
+   }
+  }
+ },
+ "summary": "Mrs. Murray Mitchell, the wife of a Free Church of Scotland missionary, had lived in western India before she and her husband were sent to Calcutta. These letters and journals begin with the voyage by Suez and follow their life in the city: housekeeping, the climate, mission schools and colleges, festivals, and visits to women in the zenanas. Later letters describe journeys to Chota-Nagpore and Berhampore, and then by rail and road through Benares, Agra, Delhi, and the Punjab. The return from Simla goes by Lucknow, the Marble Rocks of the Nerbudda, and the Gond country to Bombay. The letters give days and months but seldom years. Her husband edited the book and signed some of the notes. She writes as a missionary, and her judgments of Hindu religion and customs are often severe.",
+ "omitted_from_reading": "The half-title, the dedication, and the printed contents are in the JSON only.",
+ "notes_on_text": [
+  "Pages vi and vii, missing from the copy scanned, were transcribed from another scan of the same edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0006",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0009b",
+   "kind": "contents"
+  },
+  {
+   "at": "p0319",
+   "kind": "appendix"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "keep_hyphens": [
+  "p0071",
+  "p0140",
+  "p0228"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-01",
+  "pages": 21,
+  "words": 6249,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "in-india-mitchell v1"
+ }
+}
