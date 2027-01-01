@@ -7374,11 +7374,13 @@
    "place": "London",
    "publisher": "S. W. Partridge & Co.",
    "images": 352,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-31",
    "eligibility": "JATSI 189. Vetted 2026-12-31 (Opus subagent; first looked at 2026-12-22). Lower priority: rule 4 only PARTLY met (mixed): by the contents list and about 20 pages read, first impressions, places, the Tokaido, Atami, Asama-yama, and Nikko (Chapters II, IV, VI, VII) draw on his own stay in the early 1870s and quote his letters; the chapters on history, the constitution, the wars, and the alliance are compiled. Rule 1 met as far as checked: University of California copy, 500 ppi; folios followed through IA’s OCR to the last page (339) without a gap. Rule 2: pg_catalog.csv, The Online Books Page, a web search of a sentence: no reading text. Rule 3 met as far as found: Open Library shows only the 1905 edition and one of 2005 by Adamant (Elibron, does not count); two web searches found no other. Not checked: Wikisource search (rate-limited), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "339 pages, about 81,000 words by the OCR. Sixteen plates listed, sixteen plate leaves counted in the OCR; plates count in the page numbers, except the frontispiece, which is bound at image 35, after the introduction. Sketch map in the text of p. 337. Two appendices (the second is the treaty of 1905). Other scan: cu31924023222395 (Cornell). Only the frontispiece and the map page were looked at as images; full scan check still to do.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "order": 493,
