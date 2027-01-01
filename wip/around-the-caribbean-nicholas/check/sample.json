@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "around-the-caribbean-nicholas",
+ "bookdir": "wip/around-the-caribbean-nicholas",
+ "version": 1,
+ "seed": "around-the-caribbean-nicholas v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 73702,
+ "strata": {
+  "book": {
+   "words": 73702,
+   "pages": 365,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0032",
+   "words": 218,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0035",
+   "words": 195,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0074",
+   "words": 213,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0103",
+   "words": 214,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0105",
+   "words": 217,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0109",
+   "words": 205,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0112",
+   "words": 237,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0120",
+   "words": 176,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0143",
+   "words": 225,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0186",
+   "words": 207,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0197",
+   "words": 221,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0208",
+   "words": 216,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0234",
+   "words": 215,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0246",
+   "words": 119,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0258",
+   "words": 209,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0289",
+   "words": 200,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0291",
+   "words": 199,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0326",
+   "words": 222,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0390",
+   "words": 206,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0433",
+   "words": 206,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "around-the-caribbean-nicholas",
+   "leaf": "p0458",
+   "words": 211,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}
