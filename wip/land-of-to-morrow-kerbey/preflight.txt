@@ -1,0 +1,212 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: summary has 1 words (30–220 expected)
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (35)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0006-1 (Full-length portrait of a bearded man in a broad-brimmed hat, dark jacket, white trousers and high boots, one foot resting on a low stone wall)
+            - missing image file for p0007-1 (small ornament of an acorn with a curling stem)
+            - missing image file for p0041-1 (view over shrubs and trees to a wide river with sailing boats and a low island, several people standing by a railing)
+            - missing image file for p0045-1 (Waterfront of Para seen across the water, with warehouses, palm trees and a twin-towered church)
+            - missing image file for p0055-1 (pen drawing of a street with balconied houses, where a man on a stool milks a cow at the kerb, with another cow, two standing men and potted trees)
+            - missing image file for p0061-1 (photograph of a long straight avenue lined with tall royal palms, with people standing beside a house at the right)
+            - missing image file for p0069-1 (a man seated on a log under a palm and thatched roof, holding a paddle of rubber in the smoke rising from a clay jar, with a basin, gourds and a sleeping dog in the foreground)
+            - missing image file for p0085-1 (a steamboat dressed with flags on a river, seen from a bank with shrubs and a man in a hat in the foreground)
+            - missing image file for p0101-1 (steamers and small boats at anchor on a wide river harbor, with a pier and sheds on piles at the right)
+            - note '*' on p0108 has no reference in division d010
+            - missing image file for p0111-1 (a river steamer moored at the end of a long wooden pier, with a grassy bank in the foreground and a wooded island beyond)
+            - missing image file for p0125-1 (drawing of a long, low arcaded building with a small flag-topped tower, seen across open ground between palms and tropical foliage)
+            - missing image file for p0137-1 (riverside square with an arcaded palace, a flagpole, men with pack animals and two women carrying water jars on their heads)
+            - note '*' on p0136 has no reference in division d012
+            - missing image file for p0147-1 (drawing of a street with thatched houses and palm trees, a woman in hat and shawl walking in the foreground and a man leaning against a wall)
+            - missing image file for p0163-1 (palm trees and dense tropical foliage beside a clearing, with a thatched house at the left)
+            - missing image file for p0173-1 (pen drawing of two cloaked men before a fenced house with tiled and thatched roofs and a tall palm tree)
+            - missing image file for p0183-1 (drawing of a loaded canoe with Indian paddlers and a standing traveller on a river with giant water-lilies and palms)
+            - missing image file for p0189-1 (photograph of a wooded river bank with a small house and a tall tree, seen across the water)
+            - missing image file for p0203-1 (engraving of a river bank with palms, trees and a thatched hut)
+            - missing image file for p0216-1 (decorated initial letter T with figures seated among rocks)
+            - missing image file for p0238-1 (a sick man lying in a hammock slung between the posts of an open veranda, with a dog, a small table and a pot beside him)
+            - missing image file for p0251-1 (drawing of two rubber gatherers in a forest clearing, one standing with a machete, the other crouching over a sheet of caucho beside a jug)
+            - missing image file for p0304-1 (a long-tailed bird flying beside a mossy branch hung with trailing plants and orchids)
+            - missing image file for p0307-1 (photograph of a forest river pool with a sandy bank, bathers in the water, and a kneeling man drawing a bow in the foreground)
+            - missing image file for p0310-1 (decorated initial letter T with two women carrying a jar and a basket on their heads)
+            - missing image file for p0317-1 (drawing of a man reclining in a hammock among palms while a young woman brings him coffee)
+            - missing image file for p0329-1 (women in draped dresses carrying water jars along a path, with palm trees and low buildings behind)
+            - missing image file for p0353-1 (drawing of a river with a thatched house on stilts on the bank, palms, a covered boat in the foreground and a small boat crossing)
+            - missing image file for p0370-1 (drawing of thatched conical huts among palms and banana plants, with a man standing holding a spear and others seated by the huts)
+            - missing image file for p0379-1 (two riders on mules climbing a mountain trail among palms and banana plants, with a house and peaks in the distance)
+            - missing image file for p0389-1 (drawing of people with packs kneeling before a wayside cross entwined with orchids on a mountain trail, with a rider and pack mules approaching)
+            - missing image file for p0415-1 (Drawing of two women carrying water jars on their heads along a paved village street, with a third woman and a child, palms and tiled houses behind)
+            - missing image file for p0421-1 (Photograph of a large old cathedral with two domed bell towers and an ornate central gable, facing an open square)
+            - missing image file for p0437-1 (riders and laden pack mules on a narrow mountain trail along a steep rocky slope, with snowy peaks and condors beyond)
+[ FAIL (2)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 93: …stotheCaliforniaofSouthAmericaByJ.ORTONKERBEYAuthorof"THEBOY… / …stotheCaliforniaofSouthAmerica[Illustration:smallornamentofa…
+            - JSON→ODT notes: the footnotes of the ODT are not the notes of the JSON
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (33)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0183-1.jpg'
+            - web 12.html: missing image 'images/p0189-1.jpg'
+            - web 01.html: missing image 'images/p0007-1.jpg'
+            - web 01.html: missing image 'images/p0006-1.jpg'
+            - web 23.html: missing image 'images/p0370-1.jpg'
+            - web 05.html: missing image 'images/p0069-1.jpg'
+            - web 24.html: missing image 'images/p0379-1.jpg'
+            - web 24.html: missing image 'images/p0389-1.jpg'
+            - web 03.html: missing image 'images/p0041-1.jpg'
+            - web 08.html: missing image 'images/p0111-1.jpg'
+            - web 08.html: missing image 'images/p0125-1.jpg'
+            - web 09.html: missing image 'images/p0137-1.jpg'
+            - web 04.html: missing image 'images/p0045-1.jpg'
+            - web 04.html: missing image 'images/p0055-1.jpg'
+            - web 04.html: missing image 'images/p0061-1.jpg'
+            - web 07.html: missing image 'images/p0101-1.jpg'
+            - web 27.html: missing image 'images/p0415-1.jpg'
+            - web 27.html: missing image 'images/p0421-1.jpg'
+            - web 20.html: missing image 'images/p0310-1.jpg'
+            - web 20.html: missing image 'images/p0317-1.jpg'
+            - web 20.html: missing image 'images/p0329-1.jpg'
+            - web 22.html: missing image 'images/p0353-1.jpg'
+            - web 11.html: missing image 'images/p0163-1.jpg'
+            - web 11.html: missing image 'images/p0173-1.jpg'
+            - web 28.html: missing image 'images/p0437-1.jpg'
+            - web 14.html: missing image 'images/p0216-1.jpg'
+            - web 15.html: missing image 'images/p0238-1.jpg'
+            - web 10.html: missing image 'images/p0147-1.jpg'
+            - web 13.html: missing image 'images/p0203-1.jpg'
+            - web 16.html: missing image 'images/p0251-1.jpg'
+            - web 19.html: missing image 'images/p0304-1.jpg'
+            - web 19.html: missing image 'images/p0307-1.jpg'
+            - web 06.html: missing image 'images/p0085-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/01.xhtml(10,96): Referenced resource "OEBPS/images/p0007-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/01.xhtml(17,192): Referenced resource "OEBPS/images/p0006-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/03.xhtml(75,166): Referenced resource "OEBPS/images/p0041-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/04.xhtml(13,145): Referenced resource "OEBPS/images/p0045-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/04.xhtml(40,279): Referenced resource "OEBPS/images/p0055-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/04.xhtml(56,164): Referenced resource "OEBPS/images/p0061-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/05.xhtml(24,225): Referenced resource "OEBPS/images/p0069-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/06.xhtml(20,158): Referenced resource "OEBPS/images/p0085-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/07.xhtml(29,152): Referenced resource "OEBPS/images/p0101-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/08.xhtml(14,170): Referenced resource "OEBPS/images/p0111-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/08.xhtml(63,180): Referenced resource "OEBPS/images/p0125-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/09.xhtml(31,173): Referenced resource "OEBPS/images/p0137-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/10.xhtml(23,275): Referenced resource "OEBPS/images/p0147-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/11.xhtml(21,140): Referenced resource "OEBPS/images/p0163-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/11.xhtml(51,238): Referenced resource "OEBPS/images/p0173-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/12.xhtml(40,251): Referenced resource "OEBPS/images/p0183-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/12.xhtml(55,141): Referenced resource "OEBPS/images/p0189-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/13.xhtml(23,112): Referenced resource "OEBPS/images/p0203-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/14.xhtml(8,108): Referenced resource "OEBPS/images/p0216-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/15.xhtml(38,170): Referenced resource "OEBPS/images/p0238-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/16.xhtml(33,273): Referenced resource "OEBPS/images/p0251-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/19.xhtml(80,220): Referenced resource "OEBPS/images/p0304-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/19.xhtml(93,175): Referenced resource "OEBPS/images/p0307-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/20.xhtml(8,134): Referenced resource "OEBPS/images/p0310-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/20.xhtml(43,224): Referenced resource "OEBPS/images/p0317-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/20.xhtml(98,148): Referenced resource "OEBPS/images/p0329-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/22.xhtml(36,179): Referenced resource "OEBPS/images/p0353-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/23.xhtml(44,264): Referenced resource "OEBPS/images/p0370-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/24.xhtml(19,165): Referenced resource "OEBPS/images/p0379-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-qmisyhje/books/land-of-to-morrow-kerbey/land-of-to-morrow-kerbey.epub/OEBPS/text/24.xhtml(42,278): Referenced resource "OEBPS/images/p0389-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0073: … ball, uninter-|ruptedly discha… (hyphen removed; check)
+            - hyphen join at p0149: …s the illigiti-|mate and innoce… (hyphen removed; check)
+            - (and 20 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (4)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0002: no page file
+            - p0003: no page file
+            - p0004: no page file
+            - p0005: no page file
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0081: closing ” with no opening “: 'I was not relieved, however, until after a year’s enforced r'
+            - p0153: closing ” with no opening “: 'On the little plaza in front of the Prefecturo or palace whe'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (27)] contents: entries of the printed contents with no matching heading
+            - p0009: 'Introductory or Foreword 1'
+            - p0009: 'Amazonia, the Land of To-morrow. How to get There. Tramp Steamers and '
+            - p0009: 'Some erroneous impressions of the sea-port of the Amazon. Customs. Arc'
+            - p0009: 'Extensive business in rubber and tropical products. Expensive living. '
+            - p0009: 'First Thousand Miles up the Amazon, Steamer Service, Mileage and Navig'
+            - p0010: 'Manaos, the St. Louis of the Amazon. Business. Climate. Health and Soc'
+            - p0010: 'The Second thousand miles up the Amazon. Voyage of the Juan Alfredo. H'
+            - p0010: 'Iquitos. Amazonian Peru. Direct river navigation. Opportunities for Am'
+            - p0010: 'Social Life in Iquitos. Bamboo and Thatch Architecture. Churches and t'
+            - p0010: 'Source of the Amazon and origin of the name. From Iquitos to Yurrimagu'
+            - p0011: 'Resources of the Upper Amazon. Peonage or Peruvian Slavery. Canoeing o'
+            - p0011: 'Canoeing by Daylight or dawn. Indians’ queer customs. Bananas the brea'
+            - p0011: 'Change Canoes and Paddlers. Two days and a half in Canyon. Hot water c'
+            - p0011: 'First day over the Mountains. A rain storm, and a night of discomfort,'
+            - p0011: 'The Valley of Tarapota the Garden of the Gods. Climate and Products. O'
+            - p0012: 'Continuing the journey on mules. A first experience with Guirapa. An A'
+            - p0012: 'A fracas with drunken Indians. Chenoa the Balsa. A Night of Horror. Cr'
+            - p0012: 'The Andes—Three distinct ranges. Five days’ tramp over the first or Ea'
+            - p0012: 'Moyabamba valley and town. The Land of To-Morrow. A conception of an i'
+            - p0012: 'An Amazonian Arcadia. Calling things by the right name. Senoritas and '
+            - p0012: 'Homeward bound by the Pacific. Farewell to Arcadia. The Napo interpret'
+            - p0013: 'Scaling the Central Andes on Mules. The way of the transgressor. Looki'
+            - p0013: 'Three miles above the Earth on a mule. Suggestions for Scientific rese'
+            - p0013: 'Cha-cha-poyas, the half way town between the Amazon and the Pacific. T'
+            - p0013: 'Farewell to Inez. A misunderstanding with the Prefecto. Rough Riding a'
+            - p0013: 'Cajamarca, the ancient City of Peru. Prescott’s history and the story '
+            - p0013: 'On the Pacific Coast. A Comparison with the Land of To-morrow. The fir'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0146: “occurences” — “occurrences” is common (101; a letter dropped or transposed?)
+            - p0180: “sportman” — “sportsman” is common (404; a letter dropped or transposed?)
+            - p0248: “hacinda” — “hacienda” is common (162; a letter dropped or transposed?)
+            - p0375: “critcal” — “critical” is common (404; a letter dropped or transposed?)
+            - p0381: “togther” — “together” is common (8628; a letter dropped or transposed?)
+            - p0401: “oposite” — “opposite” is common (4476; a letter dropped or transposed?)
+            - p0420: “ingenius” — “ingenious” is common (454; a letter dropped or transposed?)
+            - p0450: “subseqnently” — “subsequently” is common (687)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (9)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0079: “Bery Bery” in …as Beri-Beri (pronounced Bery Bery approxima…
+            - p0154: “tom tom” in …de over the floor to the tom tom music acco…
+            - p0154: “tom tom” in …on earthen floors to the tom tom drums that…
+            - p0156: “tom tom” in …d along, followed by the tom tom music and…
+            - p0179: “of of” in …paddlers, is at the rate of of five soles…
+            - p0239: “many many” in …h of the interpreter for many many days and…
+            - p0275: “to to” in …ther nation and disposed to to put on airs…
+            - p0282: “tom tom” in …Peruvian flags and loud tom tom music was…
+            - p0445: “the the” in …romenades in groups over the the broad walk…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (2)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0296: “footsore” (the book also has it hyphenated, 1×)
+            - p0366: “foothold” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0078: “chance He” in …k, which meant, have I a chance He replied in broken…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: land-of-to-morrow-kerbey v1 — 107 to fix, 0 waived; to look at: hyphen-joins 3, quote-balance 2, contents 27, rare-forms 8, doubled-words 9, closed-compounds 2, missing-stop 1 — tools@6dc76de95 2027-01-01
