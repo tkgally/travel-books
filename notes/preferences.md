@@ -601,3 +601,7 @@ unchanged, and this case is not a precedent for publishing another author known 
 Claude did not publish it, because it describes real children in sexual terms. Tom: **“Please delete it from this
 project. If there is anything I need to do manually to remove related files, let me know.”**
 
+
+Later the same day Tom asked whether it is ethically all right to leave the git history as it is, the book being on the
+Internet Archive still. Claude's answer: yes, reasonably (text only, never on the site, little or nothing added to what
+the Archive offers); purging remains his choice. History left as it is; no rewrite is to be done unless he asks.
