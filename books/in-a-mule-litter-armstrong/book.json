@@ -1,0 +1,148 @@
+{
+ "id": "in-a-mule-litter-armstrong",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "In a Mule Litter to the Tomb of Confucius",
+ "short_title": "In a Mule Litter to the Tomb of Confucius",
+ "authors": [
+  {
+   "name": "Alex. Armstrong",
+   "sort": "Armstrong, Alex."
+  }
+ ],
+ "place": "London",
+ "publisher": "James Nisbet & Co.",
+ "year": 1896,
+ "edition_statement": "The edition of 1896",
+ "regions": [
+  "China"
+ ],
+ "period": "1890–1891",
+ "source": {
+  "ia_identifier": "cu31924023502556",
+  "contributor": "Cornell University Library"
+ },
+ "summary": "The author, a Scot at the Collegiate School in Chefoo (now Yantai), left that port on 15 December with a Chinese teacher, a servant, and a muleteer, and travelled for thirty-six days through the province of Shantung in a covered litter carried by two mules. He went by Wei-hsien and Ch’ing-chou-fu to Chi-nan-fu, the provincial capital, then south past the mountain T’ai-shan to the tomb of Confucius at Ch’ü-fou, and returned in January through snow. The book describes roads, inns, breakdowns, temples, mission stations, and conversations on the way, and retells several stories heard from the Chinese. The author preached and gave out Christian tracts as he went, and judges Chinese religion and customs as a Protestant of his time. There are eleven plates.",
+ "omitted_from_reading": "The half-title, printed contents, and advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The plates were cropped from the page images; those printed sideways are turned upright.",
+  "The chapters have no titles in the book: those in the contents are the editor’s, made from the summaries in the printed contents.",
+  "The year of the journey is not stated. Monday, 15 December, the day of the start, and the events mentioned point to the winter of 1890–1891."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter",
+   "toc_title": "Chapter I. The Start from Chefoo and a Chinese Inn"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "toc_title": "Chapter II. Lai-yang and the Temple of a Thousand Idols"
+  },
+  {
+   "at": "p0035",
+   "kind": "chapter",
+   "toc_title": "Chapter III. Gold Mines and Wei-hsien"
+  },
+  {
+   "at": "p0049",
+   "kind": "chapter",
+   "toc_title": "Chapter IV. Ch’ing-chou-fu"
+  },
+  {
+   "at": "p0061",
+   "kind": "chapter",
+   "toc_title": "Chapter V. The Princes’ Pyramids and Ts’ou-p’ing"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter",
+   "toc_title": "Chapter VI. New Year’s Day and the Road to Chi-nan-fu"
+  },
+  {
+   "at": "p0086",
+   "kind": "chapter",
+   "toc_title": "Chapter VII. Chi-nan-fu"
+  },
+  {
+   "at": "p0096",
+   "kind": "chapter",
+   "toc_title": "Chapter VIII. T’ai-an-fu and T’ai-shan"
+  },
+  {
+   "at": "p0108",
+   "kind": "chapter",
+   "toc_title": "Chapter IX. Ch’ü-fou-hsien and the Tomb of Confucius"
+  },
+  {
+   "at": "p0121",
+   "kind": "chapter",
+   "toc_title": "Chapter X. The Turn towards Home"
+  },
+  {
+   "at": "p0137",
+   "kind": "chapter",
+   "toc_title": "Chapter XI. Ch’ing-chou-fu Again and the Wei-hsien Plains"
+  },
+  {
+   "at": "p0151",
+   "kind": "chapter",
+   "toc_title": "Chapter XII. Lai-chou-fu and Huang-hsien"
+  },
+  {
+   "at": "p0164",
+   "kind": "chapter",
+   "toc_title": "Chapter XIII. Snowed Up, and Two Stories"
+  },
+  {
+   "at": "p0175",
+   "kind": "chapter",
+   "toc_title": "Chapter XIV. Ku-hsien and the Return to Chefoo"
+  },
+  {
+   "at": "p0182",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0007-1",
+ "keep_hyphens": [
+  "p0030",
+  "p0129"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-01",
+  "pages": 21,
+  "words": 4745,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "in-a-mule-litter-armstrong v1"
+ }
+}

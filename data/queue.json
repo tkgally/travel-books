@@ -7323,11 +7323,13 @@
    "place": "London",
    "publisher": "T. Nelson and Sons",
    "images": 328,
-   "status": "in progress",
+   "status": "published",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: only scans. Rule 3: 1876 and print on demand. Rule 4: dated letters and journals. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "Claremont scan, 360 ppi, to p. 319, about 96,000 words. Much mission matter. Second scan inindiasketches00mitcgoog. Full scan check still to do.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "order": 490,
@@ -7424,11 +7426,13 @@
    "place": "London",
    "publisher": "James Nisbet & Co.",
    "images": 190,
-   "status": "in progress",
+   "status": "published",
    "checked": "2027-01-01",
    "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Rule 3: Open Library and web searches: 1896 and print on demand (Kessinger, 2007) only. Rule 4: one winter journey through Shandong, told day by day. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
    "note": "Cornell scan (Kirtas), 300 ppi, to p. 147 and advertisements, about 36,000 words: a short book. About 10 plates outside the page numbers, all with a leaf in the OCR by the page offsets. Chinese words in romanization with apostrophes and accents; a few symbols (a letter Y turned upside down, p. 49). Some mission matter. Title page date reads 1896 in the catalogues, garbled in the OCR: look. Oregon Digital has a PDF of another copy. Full scan check still to do.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   }
  ],
  "rejected": [

@@ -464,6 +464,8 @@
 | The Mikado’s Empire (Griffis, JATSI) v1 | 2026-12-30 | 678 (647 drafted) | Opus draft, tesseract comparison; scan check, 109 crops, three spot-reads, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 51.1 | 0 | PASS, 0 waived | re-transcription 0 / 0 / 8,896 | — |
 | Trouble in the Balkans (Booth) v1 | 2026-12-30 | 344 (312 drafted) | Opus draft, tesseract comparison; scan check, 73 pictures, spot-read, and rendered look by Opus subagents; Drive uploads by a Haiku subagent | — | — | — | 22.9 | 0 | PASS, 1 waived | re-transcription 0 / 0 / 4,951 | — |
 | Japan: From the Old to the New (Webster, JATSI) v1 | 2027-01-01 | 353 (339 drafted) | Opus draft, tesseract comparison; scan check, spot-read, crops, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 24.0 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 5,535 | |
+| In India (Mitchell) v1 | 2027-01-01 | 322 (320 drafted, 2 from a second scan) | Opus draft, tesseract comparison; scan check, spot-read, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 24.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,249 | |
+| In a Mule Litter to the Tomb of Confucius (Armstrong) v1 | 2027-01-01 | 182 (169 drafted) | Opus draft, tesseract comparison; scan check, crops with spot-read, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 13.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,745 | |
 
 ## Calibrations
 
