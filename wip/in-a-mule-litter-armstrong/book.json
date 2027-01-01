@@ -1,0 +1,61 @@
+{
+ "id": "in-a-mule-litter-armstrong",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "In a Mule Litter to the Tomb of Confucius",
+ "short_title": "In a Mule Litter to the Tomb of Confucius",
+ "authors": [
+  {
+   "name": "Alex. Armstrong",
+   "sort": "Armstrong, Alex."
+  }
+ ],
+ "place": "London",
+ "publisher": "James Nisbet & Co.",
+ "year": 1896,
+ "edition_statement": "The edition of 1896",
+ "regions": [
+  "China"
+ ],
+ "period": "1890s",
+ "source": {
+  "ia_identifier": "cu31924023502556",
+  "contributor": "Cornell University Library"
+ },
+ "summary": "TODO",
+ "omitted_from_reading": "The half-title, printed contents, and advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The plates were cropped from the page images; those printed sideways are turned upright."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0008",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0010",
+   "kind": "contents"
+  },
+  {
+   "at": "p0182",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0007-1"
+}
