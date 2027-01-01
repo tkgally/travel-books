@@ -7323,10 +7323,11 @@
    "place": "London",
    "publisher": "T. Nelson and Sons",
    "images": 328,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-31",
    "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: only scans. Rule 3: 1876 and print on demand. Rule 4: dated letters and journals. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Claremont scan, 360 ppi, to p. 319, about 96,000 words. Much mission matter. Second scan inindiasketches00mitcgoog. Full scan check still to do."
+   "note": "Claremont scan, 360 ppi, to p. 319, about 96,000 words. Much mission matter. Second scan inindiasketches00mitcgoog. Full scan check still to do.",
+   "started": "2027-01-01"
   },
   {
    "order": 490,
@@ -7356,9 +7357,9 @@
    "place": "New York",
    "publisher": "W. F. Brainard",
    "images": 460,
-   "status": "in progress",
+   "status": "rejected",
    "checked": "2026-12-31",
-   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library.",
+   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library. REJECTED 2027-01-01 after the full read: it describes real children in sexual terms and treats a 13-year-old as a romantic object. Not to be published or requeued.",
    "note": "California scan, 500 ppi, about 105,000 words to p. 405; p. 252 seems misnumbered; 30 illustrations listed (photographs and pen sketches). Full scan check still to do.",
    "started": "2027-01-01"
   },
@@ -7398,6 +7399,51 @@
    "checked": "2026-12-31",
    "eligibility": "JATSI 106. Vetted 2026-12-31 (Opus subagent; first looked at 2026-12-24). Lower priority: rule 2 NOT met (a Wikisource edition divided into chapters, how far proofread not checked; no Project Gutenberg text in pg_catalog.csv; none on The Online Books Page), rule 3 NOT met (Inner Traditions International 1990; also in his Collected Writings on Japan and Asia, Edition Synapse, as Wikisource’s author page lists that set, contents not checked). Rule 4 partly met (mixed): opens with his climb of Ontake in 1891 and describes trances, fire-walking, and pilgrim clubs he saw; the last hundred pages (“Noumena”) are theory. Rule 1 met as far as checked: Princeton Theological Seminary copy, 500 ppi; folios followed through IA’s OCR to the last page (379) without a gap. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
    "note": "379 pages, about 75,000 words by the OCR. Title page dated 1895, copyright 1894 (JATSI gives 1894). Four illustrations listed: frontispiece and three plates, unnumbered leaves; the plate facing p. 162 looked at and good, sideways on the page. Romanized words with macrons, printed as such (Shintō, Ryōbu): OCR garbles them. Other scans: cu31924022940351 (Cornell, linked by JATSI), occultjapanorway00lowe (a later printing with a preface to the fourth edition). Full scan check still to do. Another book of Lowell’s, Noto, is already in this ledger."
+  },
+  {
+   "order": 494,
+   "ia": "sketchesadventur00marciala",
+   "slug": "sketches-in-madeira-march",
+   "title": "Sketches and Adventures in Madeira, Portugal, and the Andalusias of Spain",
+   "author": "Charles W. March [Charles Wainwright March]",
+   "year": 1856,
+   "place": "New York",
+   "publisher": "Harper & Brothers",
+   "images": 468,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Rule 3: Open Library and web searches: 1856 (New York and London) and print on demand only. Rule 4: first-person journey. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "California scan, 400 ppi, to about p. 445, about 130,000 words. An American's journey from Madeira by Portugal to Seville, Ronda, Malaga, and Granada; joking, talkative manner. 12 illustrations listed, some counted in the page numbers: plates not counted one by one. Folios in the OCR keep one offset throughout. Scandata in a zip. Full scan check still to do."
+  },
+  {
+   "order": 495,
+   "ia": "aroundcaribbeana00nichrich",
+   "slug": "around-the-caribbean-nicholas",
+   "title": "Around the Caribbean and Across Panama",
+   "author": "Francis C. Nicholas [Francis Child Nicholas]",
+   "year": 1903,
+   "place": "Boston and New York",
+   "publisher": "H. M. Caldwell Company",
+   "images": 480,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Wikisource: no hit. Rule 3: Open Library and web searches: 1903, 1909 (the same publisher), and print on demand only. Rule 4: the author's own journeys, to mines and collecting for the American Museum of Natural History. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
+   "note": "California scan, 500 ppi, to about p. 375, about 78,000 words. Colombia, the Goajira, Central America, and Panama: mules, canoes, mines, Indian villages (one chapter tells how he took a burial for a museum). About 37 half-tone plates outside the page numbers, and maps: count them against the printed list. Second scan aroundcaribbean00nich (Smithsonian). Full scan check still to do."
+  },
+  {
+   "order": 496,
+   "ia": "cu31924023502556",
+   "slug": "in-a-mule-litter-armstrong",
+   "title": "In a Mule Litter to the Tomb of Confucius",
+   "author": "Alex. Armstrong [Alexander Armstrong]",
+   "year": 1896,
+   "place": "London",
+   "publisher": "James Nisbet & Co.",
+   "images": 190,
+   "status": "queued",
+   "checked": "2027-01-01",
+   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Rule 3: Open Library and web searches: 1896 and print on demand (Kessinger, 2007) only. Rule 4: one winter journey through Shandong, told day by day. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
+   "note": "Cornell scan (Kirtas), 300 ppi, to p. 147 and advertisements, about 36,000 words: a short book. About 10 plates outside the page numbers, all with a leaf in the OCR by the page offsets. Chinese words in romanization with apostrophes and accents; a few symbols (a letter Y turned upside down, p. 49). Some mission matter. Title page date reads 1896 in the catalogues, garbled in the OCR: look. Oregon Digital has a PDF of another copy. Full scan check still to do."
   }
  ],
  "rejected": [
@@ -9165,6 +9211,31 @@
    "ia": "tibetturkestanjo00crosrich",
    "title": "Oscar T. Crosby, Tibet and Turkestan (1905)",
    "why": "The journey ends about a third of the way; the rest is geography, history, and politics. Reprints and texts not checked. 2026-12-31"
+  },
+  {
+   "ia": "fromcyprustozanz00vizerich",
+   "title": "Edward Vizetelly, From Cyprus to Zanzibar (1901)",
+   "why": "Reprinted by Cambridge University Press (Cambridge Library Collection, 2012). 2027-01-01"
+  },
+  {
+   "ia": "czarhiscourtpeop00maxw_0",
+   "title": "John S. Maxwell, The Czar, His Court and People (1848)",
+   "why": "Mostly description of Russia, trade, and court history; little of the journey in the pages read. No other text or real reprint found. 2027-01-01"
+  },
+  {
+   "ia": "cruiseofbrooklyn00beehiala",
+   "title": "W. H. Beehler, The Cruise of the Brooklyn (1885)",
+   "why": "Drill and inspection records, and political history of the places visited; parts by other officers. Dull. No other text or real reprint found. 2027-01-01"
+  },
+  {
+   "ia": "summerscruiseinw00colbrich",
+   "title": "Alfred Colbeck, A Summer's Cruise in the Waters of Greece, Turkey and Russia (1887)",
+   "why": "Legend, history, and politics more than things seen, in the pages read. Reprints and texts not checked. 2027-01-01"
+  },
+  {
+   "ia": "veryfarwestindeed00john",
+   "title": "R. Byron Johnson, Very Far West Indeed (1872)",
+   "why": "Long digressions and told tales, and Open Library gives an edition of 1981, not identified (perhaps microform). No other text found. 2027-01-01"
   }
  ]
 }
