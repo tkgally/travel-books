@@ -7102,10 +7102,11 @@
    "place": "London",
    "publisher": "Rodwell and Martin",
    "images": 294,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2026-12-30",
-   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web search of a quoted sentence: none. Rule 3: only the 1820 edition and print on demand (HardPress 2020). Rule 4: first-hand dated journal (Istria and Dalmatia 1817; Sicily, Malta, and Calabria 1819). Wikisource search not completed (rate limit): search before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders.",
-   "note": "Wellcome Library scan, 300 ppi. About 53,000 words; footnotes; two sideways engraved plates (compare extractsfromajo00monsgoog for missing ones). Latin, French, Italian and a little Greek quotation. Printed before 1830: a hard book. Full scan check still to do."
+   "eligibility": "Vetted 2026-12-30 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web search of a quoted sentence: none. Rule 3: only the 1820 edition and print on demand (HardPress 2020). Rule 4: first-hand dated journal (Istria and Dalmatia 1817; Sicily, Malta, and Calabria 1819). Wikisource search not completed (rate limit): search before starting. Not checked: Faded Page, WorldCat, Distributed Proofreaders. Re-checked 2027-01-01 at the start: web search for a Wikisource or other text found only the Wellcome scan and catalogue records.",
+   "note": "Wellcome Library scan, 300 ppi. About 53,000 words; footnotes; two sideways engraved plates (compare extractsfromajo00monsgoog for missing ones). Latin, French, Italian and a little Greek quotation. Printed before 1830: a hard book. Full scan check still to do.",
+   "started": "2027-01-01"
   },
   {
    "order": 478,
