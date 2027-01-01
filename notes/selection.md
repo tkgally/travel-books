@@ -97,7 +97,7 @@ judgement and taste, sometimes after asking Tom. So:
   handle them (`workflow.md` §"Not yet solved").
 - Books of their time contain views that are offensive now. That is not a reason to leave a book out or to
   alter it; the About page says so once. A book whose main matter is abuse is not chosen, and neither is
-  one that describes children in sexual terms, however small a part of it that is (Claude, 2027-01-01, Kerbey): say so
+  one that describes children in sexual terms, however small a part of it that is (Claude, 2027-01-01): say so
   when vetting, and search the OCR text for such passages before any model run.
 
 The JATSI books will make Japan the largest single destination on the shelf: that is decided and is not a reason
