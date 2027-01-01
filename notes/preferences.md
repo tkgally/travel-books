@@ -605,3 +605,5 @@ project. If there is anything I need to do manually to remove related files, let
 Later the same day Tom asked whether it is ethically all right to leave the git history as it is, the book being on the
 Internet Archive still. Claude's answer: yes, reasonably (text only, never on the site, little or nothing added to what
 the Archive offers); purging remains his choice. History left as it is; no rewrite is to be done unless he asks.
+
+- **2027-01-01, Nicholas, *Around the Caribbean and Across Panama* (1903), published:** on pp. 47–48 the author declines a village’s offer of twelve wives by saying he will wait for a four-year-old girl to grow up, gives her presents, and names a boy to look after her; one plate is captioned “A marriageable girl offered by her uncles.” Claude read these as not describing a child in sexual terms (`selection.md` §“Choosing”) and published the book. Say if it should be otherwise.
