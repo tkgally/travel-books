@@ -596,10 +596,8 @@ unchanged, and this case is not a precedent for publishing another author known 
 
 - **2026-12-29, Leith, *A Summer and Winter on Hudson Bay* (1912):** the first author, C. K. Leith, died in September 1956, so in life-plus-70 countries the book is in copyright until 1 January 2027. Claude has held it (drafted, not published) and will finish it on or after that date (assumed). Say if it should be done otherwise.
 
-- **2027-01-01, Kerbey, *The Land of To-morrow* (1906): not published (for your information).** The book describes real
-  children of 10 to 15 in sexual terms and treats a girl of 13 who travelled with the author as a romantic object.
-  Claude will not publish it and has marked it rejected; this was found only at the spot-read, after about $32 of
-  model runs. Nothing of it is on the website. Its draft text was in the public repository (on `main` for a short
-  time, and on a session branch); the files have been removed, but they remain in the git history. Claude has not
-  rewritten history; say if you want it purged. Its page images are in the Drive folder, untouched.
+## 2027-01-01 (Kerbey’s *The Land of To-morrow*)
+
+Claude did not publish it, because it describes real children in sexual terms. Tom: **“Please delete it from this
+project. If there is anything I need to do manually to remove related files, let me know.”**
 
