@@ -1,0 +1,188 @@
+{
+ "kind": "book",
+ "book": "in-india-mitchell",
+ "bookdir": "wip/in-india-mitchell",
+ "version": 1,
+ "seed": "in-india-mitchell v1",
+ "readers": [
+  "opus"
+ ],
+ "corpus_words": 93076,
+ "strata": {
+  "book": {
+   "words": 93076,
+   "pages": 309,
+   "sampled": 21
+  }
+ },
+ "pages": [
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0009a",
+   "words": 126,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0028",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0031",
+   "words": 332,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0038",
+   "words": 330,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0046",
+   "words": 212,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0063",
+   "words": 292,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0095",
+   "words": 337,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0104",
+   "words": 326,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0106",
+   "words": 318,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0112",
+   "words": 324,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0125",
+   "words": 351,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0155",
+   "words": 329,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0176",
+   "words": 244,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0177",
+   "words": 340,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0202",
+   "words": 297,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0205",
+   "words": 127,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0241",
+   "words": 330,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0246",
+   "words": 322,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0266",
+   "words": 327,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0286",
+   "words": 320,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  },
+  {
+   "book": "in-india-mitchell",
+   "leaf": "p0287",
+   "words": 336,
+   "date": "",
+   "scan": "",
+   "stratum": "book"
+  }
+ ]
+}

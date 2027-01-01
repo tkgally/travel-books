@@ -7348,22 +7348,6 @@
    "published": "2026-12-31"
   },
   {
-   "order": 491,
-   "ia": "landoftomorrowne00kerbrich",
-   "slug": "land-of-to-morrow-kerbey",
-   "title": "The Land of To-morrow: A Newspaper Exploration up the Amazon and over the Andes to the California of South America",
-   "author": "J. Orton Kerbey [Joseph Orton Kerbey]",
-   "year": 1906,
-   "place": "New York",
-   "publisher": "W. F. Brainard",
-   "images": 460,
-   "status": "rejected",
-   "checked": "2026-12-31",
-   "eligibility": "Vetted 2026-12-31 (Opus subagent). Rule 2: pg_catalog.csv (whole), The Online Books Page, web searches: no text. Rule 3: no reprint found. Rule 4: first-hand journey of the early 1890s. Not checked: Wikisource (rate-limited: search before starting), Faded Page, WorldCat, Distributed Proofreaders, Open Library. REJECTED 2027-01-01 after the full read: it describes real children in sexual terms and treats a 13-year-old as a romantic object. Not to be published or requeued.",
-   "note": "California scan, 500 ppi, about 105,000 words to p. 405; p. 252 seems misnumbered; 30 illustrations listed (photographs and pen sketches). Full scan check still to do.",
-   "started": "2027-01-01"
-  },
-  {
    "order": 492,
    "from": "jatsi",
    "jatsi": 189,
@@ -7440,10 +7424,11 @@
    "place": "London",
    "publisher": "James Nisbet & Co.",
    "images": 190,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2027-01-01",
    "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Rule 3: Open Library and web searches: 1896 and print on demand (Kessinger, 2007) only. Rule 4: one winter journey through Shandong, told day by day. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
-   "note": "Cornell scan (Kirtas), 300 ppi, to p. 147 and advertisements, about 36,000 words: a short book. About 10 plates outside the page numbers, all with a leaf in the OCR by the page offsets. Chinese words in romanization with apostrophes and accents; a few symbols (a letter Y turned upside down, p. 49). Some mission matter. Title page date reads 1896 in the catalogues, garbled in the OCR: look. Oregon Digital has a PDF of another copy. Full scan check still to do."
+   "note": "Cornell scan (Kirtas), 300 ppi, to p. 147 and advertisements, about 36,000 words: a short book. About 10 plates outside the page numbers, all with a leaf in the OCR by the page offsets. Chinese words in romanization with apostrophes and accents; a few symbols (a letter Y turned upside down, p. 49). Some mission matter. Title page date reads 1896 in the catalogues, garbled in the OCR: look. Oregon Digital has a PDF of another copy. Full scan check still to do.",
+   "started": "2027-01-01"
   }
  ],
  "rejected": [
@@ -9236,6 +9221,11 @@
    "ia": "veryfarwestindeed00john",
    "title": "R. Byron Johnson, Very Far West Indeed (1872)",
    "why": "Long digressions and told tales, and Open Library gives an edition of 1981, not identified (perhaps microform). No other text found. 2027-01-01"
+  },
+  {
+   "ia": "landoftomorrowne00kerbrich",
+   "title": "J. Orton Kerbey, The Land of To-morrow (1906)",
+   "why": "Removed from the project at Tom's instruction, 2027-01-01. Not to be vetted or queued."
   }
  ]
 }
