@@ -1,0 +1,79 @@
+{
+ "p0041": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>salvia postuma sergii de sua pecunia.</sc>",
+   "replace": "SALVIA POSTUMA SERGII DE SUA PECUNIA.",
+   "draft": "<sc>salvia postuma sergii de sua pecunia.</sc>",
+   "verified": "SALVIA POSTUMA SERGII DE SUA PECUNIA.",
+   "context": "and warriors; in the centre is the inscription: ⏎  ⏎ [[center]] <sc>salvia postuma sergii de sua pecunia.</sc> ⏎  ⏎ Just below on each side the arch is a figure of Fame carry"
+  }
+ ],
+ "p0051": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>caffé</i>",
+   "replace": "<i>caffè</i>",
+   "draft": "<i>caffé</i>",
+   "verified": "<i>caffè</i>",
+   "context": "[[page 29]] ⏎  ⏎ [[cont]]despair in a <i>caffé</i>, when the owner of the inn returned and begged us to look a"
+  }
+ ],
+ "p0141": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "adding 3/185",
+   "replace": "adding 3/187",
+   "draft": "adding 3/185",
+   "verified": "adding 3/187",
+   "context": "rd, — | 2¾ | — | adding 7/66. | ⏎ | Jupit. Olymp. — | 2 | — | adding 3/185 | ⏎ "
+  }
+ ],
+ "p0142": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "10 1/〓;",
+   "replace": "10¼;",
+   "draft": "10 1/〓;",
+   "verified": "10¼;",
+   "context": " ones; the diameter is 13 palms, or, according to Reidesel, 10 1/〓; the architrave is 27 palms long, 9 high. ⏎  ⏎ 2nd temple, 240 p"
+  }
+ ],
+ "p0143": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "at Malta.",
+   "replace": "at Malta,",
+   "draft": "at Malta.",
+   "verified": "at Malta,",
+   "context": "ds English. I have reckoned the cane at 8 palms, as they do at Malta. ⏎ "
+  }
+ ],
+ "p0251": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[caption]] Theatre at Taormina.\n[[caption]] Etched by Wm. Cooke Junr.",
+   "replace": "[[caption]] Etched by Wm. Cooke Junr.\n[[caption]] Theatre at Taormina.",
+   "draft": "[[caption]] Theatre at Taormina.\n[[caption]] Etched by Wm. Cooke Junr.",
+   "verified": "[[caption]] Etched by Wm. Cooke Junr.\n[[caption]] Theatre at Taormina.",
+   "context": "ing in the foreground and Mount Etna and the coast beyond]] ⏎ [[caption]] Theatre at Taormina. ⏎ [[caption]] Etched by Wm. Cooke Junr. ⏎ "
+  }
+ ],
+ "p0282": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Our courier",
+   "replace": "Our ccurier",
+   "draft": "Our courier",
+   "verified": "Our ccurier",
+   "context": "and, I hope, a last adieu to these extraordinary countries. Our courier brought us an account of the conclusion of the adventure in"
+  }
+ ]
+}
