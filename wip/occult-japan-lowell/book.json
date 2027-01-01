@@ -1,0 +1,72 @@
+{
+ "id": "occult-japan-lowell",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Occult Japan",
+ "subtitle": "Or, The Way of the Gods: An Esoteric Study of Japanese Personality and Possession",
+ "short_title": "Occult Japan",
+ "authors": [
+  {
+   "name": "Percival Lowell",
+   "sort": "Lowell, Percival",
+   "born": 1855,
+   "died": 1916
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1895,
+ "edition_statement": "The edition of 1895",
+ "collection": "jatsi",
+ "regions": [
+  "Japan"
+ ],
+ "period": "1891",
+ "source": {
+  "ia_identifier": "occultjapanorwa00lowe",
+  "contributor": "Princeton Theological Seminary Library",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   411,
+   412,
+   413,
+   414,
+   415
+  ]
+ },
+ "summary": "In August 1891 Percival Lowell (1855–1916), an American then in Japan, climbed the mountain Ontaké with a friend and saw pilgrims enter trances in which they were believed to be possessed by gods. The book describes what Lowell then sought out and witnessed in Shintō and Buddhist practice: ordeals by boiling water and hot coals, possessions, pilgrim clubs and their pilgrimages, the paper symbol called the gohei, and the shrines of Ise. A long last chapter offers a theory of trance, personality, and the self.",
+ "omitted_from_reading": "",
+ "notes_on_text": [
+  "The section numbers are as printed: the chapters on Ontaké and the shrines of Ise print no number for their first section.",
+  "A former reader’s pencil notes in the last chapter are left out."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations"
+  }
+ ]
+}

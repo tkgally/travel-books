@@ -1,0 +1,158 @@
+[ FAIL (1)] meta: book.json: required fields present and sane
+            - book.json: missing 'summary'
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[FAIL (14)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - missing image file for p0013-1 (Publisher's device of the Riverside Press: a seated youth playing a pipe beneath a tree, with the sun rising behind)
+            - missing image file for p0019-1 (ornamental headpiece with an owl, birds, flowers and foliage)
+            - missing image file for p0033-1 (tailpiece ornament of two long-beaked winged creatures with a snake and foliage)
+            - missing image file for p0034-1 (ornamental headpiece with a merman in a feathered hat among scrolling leaves and flowers)
+            - missing image file for p0053-1 (tailpiece ornament of two crested birds facing each other with a flower between their beaks)
+            - missing image file for p0054-1 (ornamental headpiece with a rabbit, two snails and foliage)
+            - missing image file for p0114-1 (ornamental tailpiece with scrolling foliage and a grotesque horned head)
+            - missing image file for p0115-1 (ornamental headpiece with a bird, flowers and scrolling foliage)
+            - missing image file for p0212-1 (tailpiece ornament of two thistles with spiny leaves)
+            - missing image file for p0213-1 (ornamental headpiece with a bearded old man among flowers and foliage)
+            - missing image file for p0254-1 (ornamental headpiece with a long-necked bird among scrolling foliage and flowers)
+            - missing image file for p0294-1 (ornamental headpiece of thistles and leaves)
+            - missing image file for p0301-1 (ornamental tailpiece with leaves and scrollwork)
+            - missing image file for p0302-1 (ornamental headpiece with a crested bird among flowers and foliage)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 93: …YANDPOSSESSIONBYPERCIVALLOWELLBOSTONANDNEWYORKHOUGHTON,MIFFL… / …YANDPOSSESSIONBYPERCIVALLOWELL[Illustration:Publisher'sdevic…
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (13)] links: every link inside the book's web pages and EPUB has a target
+            - web 01.html: missing image 'images/p0013-1.jpg'
+            - web 05.html: missing image 'images/p0212-1.jpg'
+            - web 05.html: missing image 'images/p0213-1.jpg'
+            - web 02.html: missing image 'images/p0033-1.jpg'
+            - web 02.html: missing image 'images/p0034-1.jpg'
+            - web 03.html: missing image 'images/p0053-1.jpg'
+            - web 03.html: missing image 'images/p0054-1.jpg'
+            - web 08.html: missing image 'images/p0301-1.jpg'
+            - web 08.html: missing image 'images/p0302-1.jpg'
+            - web 04.html: missing image 'images/p0114-1.jpg'
+            - web 04.html: missing image 'images/p0115-1.jpg'
+            - web 07.html: missing image 'images/p0294-1.jpg'
+            - web 06.html: missing image 'images/p0254-1.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (13)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/01.xhtml(14,165): Referenced resource "OEBPS/images/p0013-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/02.xhtml(37,129): Referenced resource "OEBPS/images/p0033-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/02.xhtml(38,138): Referenced resource "OEBPS/images/p0034-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/03.xhtml(53,141): Referenced resource "OEBPS/images/p0053-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/03.xhtml(54,108): Referenced resource "OEBPS/images/p0054-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/04.xhtml(134,121): Referenced resource "OEBPS/images/p0114-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/04.xhtml(135,113): Referenced resource "OEBPS/images/p0115-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/05.xhtml(200,102): Referenced resource "OEBPS/images/p0212-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/05.xhtml(201,119): Referenced resource "OEBPS/images/p0213-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/06.xhtml(83,130): Referenced resource "OEBPS/images/p0254-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/07.xhtml(74,93): Referenced resource "OEBPS/images/p0294-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/08.xhtml(25,97): Referenced resource "OEBPS/images/p0301-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-ixq96evs/books/occult-japan-lowell/occult-japan-lowell.epub/OEBPS/text/08.xhtml(26,116): Referenced resource "OEBPS/images/p0302-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0041: …ance less unin-|vitingly skelet… (hyphen removed; check)
+            - hyphen join at p0052: …e kept Methuse-|lah on the jump… (hyphen removed; check)
+            - hyphen join at p0088: …n the shooting-|stand. The ladd… (hyphen removed; check)
+            - hyphen join at p0091: …n seemed to in-|terfere with hi… (hyphen removed; check)
+            - hyphen join at p0109: …of the Thunder-|God; and when i… (hyphen removed; check) — the book prints “thunder-god” elsewhere: keep_hyphens?
+            - hyphen join at p0128: …erpetual goose-|flesh is his lo… (hyphen removed; check)
+            - hyphen join at p0138: …iration—the in-|spirations appe… (hyphen removed; check)
+            - hyphen join at p0142: …utionary train-|ing. Neverthele… (hyphen removed; check)
+            - hyphen join at p0195: …innately empty-|headed it might… (hyphen removed; check)
+            - hyphen join at p0204: …t and then per-|petuated uninte… (hyphen removed; check)
+            - hyphen join at p0221: … the club pres-|idency, becomin… (hyphen removed; check)
+            - hyphen join at p0256: …orse than igno-|rance; it evolv… (hyphen removed; check)
+            - hyphen join at p0264: …all at overlap-|ping times upon… (hyphen removed; check)
+            - hyphen join at p0297: …e pilgrim pene-|trates no farth… (hyphen removed; check)
+            - hyphen join at p0323: …dicable instru-|ment, if by att… (hyphen removed; check)
+            - hyphen join at p0377: … only starting-|point possible,… (hyphen removed; check) — the book hyphenates other “starting-” words: keep_hyphens?
+            - hyphen join at p0396: …s closely scru-|tinized it will… (hyphen removed; check)
+            - (and 34 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[ FAIL (1)] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+            - p0009: no page file
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[look (11)] contents: entries of the printed contents with no matching heading
+            - p0015: 'Selfhood a Force 285'
+            - p0015: 'Possession 290'
+            - p0015: 'Self as Ideas 304'
+            - p0015: 'Ideas a Mode of Motion 307'
+            - p0015: 'Ideas a Force 317'
+            - p0015: 'Individuality 320'
+            - p0015: 'The Japanese Character 323'
+            - p0015: 'Dreams 332'
+            - p0015: 'Hypnotic Trances 343'
+            - p0015: 'Possession Trances 355'
+            - p0015: 'The Shintō Gods 368'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[ look (8)] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+            - p0019: picture p0019-1 above '# Ontaké.'
+            - p0034: picture p0034-1 above '# Shintō.'
+            - p0054: picture p0054-1 above '# Miracles.'
+            - p0115: picture p0115-1 above '# Incarnations.'
+            - p0213: picture p0213-1 above '# Pilgrimages and the Pilgrim Clubs.'
+            - p0254: picture p0254-1 above '# The Gohei.'
+            - p0294: picture p0294-1 above '# The Shrines of Ise.'
+            - p0302: picture p0302-1 above '# Noumena.'
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (9)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0010, p0014, p0015, p0017, p0019…); à (p0023, p0362)
+            - do: do (p0021, p0031, p0037, p0038, p0039, p0040…); dō (p0086)
+            - inkyo: inkyo (p0249); inkyō (p0290)
+            - ko: ko (p0077, p0164); kō (p0148, p0163, p0219, p0220)
+            - matsuwo: matsuwo (p0172); matsuwō (p0173)
+            - ojin: ojin (p0281); ōjin (p0287)
+            - sake: sake (p0046, p0048, p0122, p0133, p0177, p0345); saké (p0146, p0165, p0232)
+            - shojo: shojo (p0046); shōjō (p0156, p0171, p0174, p0187, p0243)
+            - take: take (p0048, p0078, p0106, p0130, p0131, p0139…); také (p0081)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0090: “stales” — “stables” is common (388; a letter dropped or transposed?)
+            - p0127: “teaing” — “tearing” is common (337; a letter dropped or transposed?)
+            - p0257: “fied” — “fled” is common (842)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[ look (1)] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+            - p0019: a picture and a line of text above the heading, after a left-out division: in no edition; move the picture below the line
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (3)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0192: “the the” in …e seventy somersaults in the the course of…
+            - p0381: “himself himself” in …tized continues to think himself himself unless…
+            - p0403: “great great” in …ore his own indefinitely great great-grandfat…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (7)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0060: “wellnigh” (the book also has it hyphenated, 2×)
+            - p0089: “graybeard” (the book also has it hyphenated, 1×)
+            - p0146: “kamidana” (the book also has it hyphenated, 1×)
+            - p0210: “godhead” (the book also has it hyphenated, 2×)
+            - p0214: “handkerchiefs” (the book also has it hyphenated, 1×)
+            - p0270: “haraibei” (the book also has it hyphenated, 1×)
+            - p0319: “ladylike” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0207: “and She” in …e in doubt, pray to God, and She will help you.…
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: occult-japan-lowell v1 — 44 to fix, 0 waived; to look at: hyphen-joins 18, contents 11, image-before-heading 8, accents 9, rare-forms 3, lines-above-heading 1, doubled-words 3, closed-compounds 7, missing-stop 1 — tools@0d398aa53 2027-01-01
