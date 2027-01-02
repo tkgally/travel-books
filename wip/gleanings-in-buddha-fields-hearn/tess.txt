@@ -1,0 +1,137 @@
+# tess_compare: 299 pages; 84 word items; 25 pitch items; 0 empty items; 23 passage items
+## Passages
+p0008: twice?   the file has words tesseract does not read: “copyright by houghton mifflin and co all rights …” (9 words)
+p0009: lost?    tesseract reads words the file lacks: “page boned crow bs fa ek siregr ee …” (20 words)
+p0009: twice?   the file has words tesseract does not read: “living god ii out of the street iii …” (11 words)
+p0009: twice?   the file has words tesseract does not read: “vi ningyō no haka vii in ōsaka viii …” (9 words)
+p0009: lost?    tesseract reads words the file lacks: “foux pers nes ee reg ie eu meee …” (27 words)
+p0009: twice?   the file has words tesseract does not read: “folk song ix nirvana the rebirth of katsugorō …” (12 words)
+p0043: twice?   the file has words tesseract does not read: “ka ta ka wa ra nu mo …” (7 words)
+p0043: twice?   the file has words tesseract does not read: “wa mi dzu no na ga ré to …” (12 words)
+p0043: twice?   the file has words tesseract does not read: “god age since not changed things as for …” (10 words)
+p0052: lost?    tesseract reads words the file lacks: “me nee yy en ome ar ye tn …” (17 words)
+p0084: twice?   the file has words tesseract does not read: “yu in ton shi chu myō kyō …” (7 words)
+p0149: twice?   the file has words tesseract does not read: “bronze colors gold browns tea colors …” (6 words)
+p0167: twice?   the file has words tesseract does not read: “bell tower two story chinese looking …” (6 words)
+p0202: twice?   the file has words tesseract does not read: “by any means this world in cannot live …” (9 words)
+p0202: twice?   the file has words tesseract does not read: “lotos of palace in new housekeeping …” (6 words)
+p0206: twice?   the file has words tesseract does not read: “because of sincerity not is man …” (6 words)
+p0207: twice?   the file has words tesseract does not read: “this night in storm blow not is it …” (9 words)
+p0210: twice?   the file has words tesseract does not read: “ki butsu kana butsu ishi botoké charming smile …” (14 words)
+p0230: twice?   the file has words tesseract does not read: “nyōrai tathâgata soku shin jō butsu gi …” (7 words)
+p0258: twice?   the file has words tesseract does not read: “state of nothing to take hold of …” (7 words)
+p0261: lost?    tesseract reads words the file lacks: “through uneven girths nirvana reached from the neavens …” (17 words)
+p0262: lost?    tesseract reads words the file lacks: “nirvana reached from the through uneven births heavens …” (37 words)
+p0263: twice?   the file has words tesseract does not read: “meditation outward pouring no obstacle wisdom heaven eye …” (31 words)
+## Pages tesseract finds empty
+## Line pitch
+p0009: pitch 41 against the book's 52 (0.79): small type typed as body text?
+p0046: pitch 45 against the book's 52 (0.87): small type typed as body text?
+p0047: pitch 44 against the book's 52 (0.85): small type typed as body text?
+p0048: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0049: pitch 44 against the book's 52 (0.85): small type typed as body text?
+p0050: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0200: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0202: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0205: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0207: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0208: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0209: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0210: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0212: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0213: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0214: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0215: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0216: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0230: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0267: pitch 41 against the book's 52 (0.79): small type typed as body text?
+p0268: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0296: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0297: pitch 41 against the book's 52 (0.79): small type typed as body text?
+p0298: pitch 42 against the book's 52 (0.81): small type typed as body text?
+p0282: 5 lines set closer from y 1352 (gap under 0.96 of the book's 52): small type typed as body text?
+## Words
+p0007: print?   file “THE”, tesseract “THR”
+p0012: print?   file “Shintō”, tesseract “Shintd”
+p0013: print?   file “Shintō”, tesseract “Shintd”
+p0016: print?   file “because”, tesseract “beeause”
+p0020: print?   file “lilac”, tesseract “lilae”
+p0021: print?   file “cicadæ”, tesseract “cicade”
+p0031: print?   file “Shintō”, tesseract “Shintd”
+p0039: print?   file “These”, tesseract ““Turse,””
+p0043: print?   file “seven”, tesseract “sevén”
+p0046: print?   file “cry”, tesseract “ery”
+p0059: print?   file “and”, tesseract “ahd”
+p0059: print?   file “creation”, tesseract “création,”
+p0065: print?   file “scarcely”, tesseract “searcely”
+p0070: print?   file “æsthetic”, tesseract “xsthetic”
+p0072: print?   file “ultimate”, tesseract “yltimate”
+p0072: print?   file “incalculable”, tesseract “inealeulable”
+p0074: print?   file “illuminations”, tesseract “illumingtions”
+p0076: print?   file “humored”, tesseract “mored,”
+p0082: print?   file “Kyōto”, tesseract “Kyato,”
+p0089: print?   file “humanity”, tesseract “manity”
+p0091: print?   file “æsthetic”, tesseract “xsthetic”
+p0095: print?   file “cicadæ”, tesseract “(cicade),”
+p0120: print?   file “absence”, tesseract “akisence”
+p0128: print?   file “individual”, tesseract “individaal”
+p0129: print?   file “call”, tesseract “eall”
+p0133: print?   file “inspected”, tesseract “spected”
+p0135: print?   file “money”, tesseract “meaey”
+p0142: print?   file “Nearly”, tesseract “Neary”
+p0161: print?   file “anxious”, tesseract “ansious”
+p0163: print?   file “battle”, tesseract “atile”
+p0181: print?   file “inscribed”, tesseract “inseribed”
+p0183: print?   file “Kyōto”, tesseract “Kyato”
+p0188: print?   file “alcove”, tesseract “aleove”
+p0196: print?   file “commonest”, tesseract “eommonest”
+p0208: print?   file “snow”, tesseract “snowA”
+p0216: print?   file “hells”, tesseract “helis”
+p0226: print?   file “Space”, tesseract “Snace”
+p0243: print?   file “immortal”, tesseract “immorta’”
+p0248: print?   file “Erroneous”, tesseract “Hrroneous”
+p0251: print?   file “heaven”, tesseract “heayen,”
+p0277: print?   file “Katsugorō”, tesseract “KATSUGORO”
+p0278: print?   file “Katsugorō”, tesseract “Katsugoro,”
+p0279: print?   file “Katsugorō”, tesseract “Katsugord”
+p0279: print?   file “Katsugorō”, tesseract “Katsugord”
+p0279: print?   file “Katsugorō”, tesseract “Katsugord”
+p0279: print?   file “Katsugorō”, tesseract “Katsugord,”
+p0280: print?   file “Katsugorō”, tesseract “Katsugord”
+p0280: print?   file “Katsugorō”, tesseract “Katsugoro.”
+p0282: print?   file “Katsugorō”, tesseract “Katsugord.”
+p0282: print?   file “Katsugorō”, tesseract “Katsugord.”
+p0282: print?   file “Copy”, tesseract “[Cory.]”
+p0282: print?   file “Rebirth”, tesseract “ResBirtH”
+p0282: print?   file “who”, tesseract “whe”
+p0283: print?   file “Katsugorō”, tesseract “Katsugoré,”
+p0283: print?   file “Katsugorō”, tesseract “Katsugord.”
+p0283: print?   file “Members”, tesseract “Memeers”
+p0284: print?   file “Katsugorō”, tesseract “Katsugord.”
+p0285: print?   file “Katsugorō”, tesseract “Katsugord.”
+p0285: print?   file “Katsugorō”, tesseract “Katsugors.”
+p0285: print?   file “Younger”, tesseract “ounger”
+p0285: print?   file “Katsugorō”, tesseract “Katsugord.”
+p0287: print?   file “Katsugorō”, tesseract “Katsugord”
+p0288: print?   file “Katsugorō”, tesseract “Katsugord”
+p0288: print?   file “Katsugorō”, tesseract “Katsugora.”
+p0288: print?   file “Katsugorō”, tesseract “Katsugord”
+p0289: print?   file “Katsugorō”, tesseract “Katsugord”
+p0289: print?   file “Katsugorō”, tesseract “Katsugord,”
+p0289: print?   file “Katsugorō”, tesseract “Katsugord”
+p0290: print?   file “Katsugorō”, tesseract “Katsugord,”
+p0290: print?   file “Katsugorō”, tesseract “Katsugoro”
+p0293: print?   file “Katsugorō”, tesseract “Katsugoro”
+p0294: print?   file “Katsugorō”, tesseract “Katsugord”
+p0295: print?   file “Katsugorō”, tesseract “Katsugord”
+p0295: print?   file “Katsugorō”, tesseract “Katsugord”
+p0295: print?   file “Katsugorō”, tesseract “Katsugoré”
+p0295: print?   file “Katsugorō”, tesseract “Katsugord”
+p0296: print?   file “Katsugorō”, tesseract “Katsugord”
+p0296: print?   file “Shintō”, tesseract “Shinté”
+p0296: print?   file “Shintō”, tesseract “Shintd”
+p0297: print?   file “rather”, tesseract “aather”
+p0297: print?   file “Shintō”, tesseract “Shintd”
+p0297: print?   file “Shintō”, tesseract “Shintd”
+p0297: print?   file “Shintō”, tesseract “Shintd”
+p0298: print?   file “Katsugorō”, tesseract “Katsugord”
