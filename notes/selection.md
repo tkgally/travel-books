@@ -99,6 +99,9 @@ judgement and taste, sometimes after asking Tom. So:
   alter it; the About page says so once. A book whose main matter is abuse is not chosen, and neither is
   one that describes children in sexual terms, however small a part of it that is (Claude, 2027-01-01): say so
   when vetting, and search the OCR text for such passages before any model run.
+  A keyword search for children’s words alone misses some: search also for ages (“fourteen years”) and for
+  dancers and brides, and have the scan check read the whole OCR text (*March*, 2027-01-02: a dancer of fourteen,
+  found only there, after a vetting had passed the book).
 
 The JATSI books will make Japan the largest single destination on the shelf: that is decided and is not a reason
 to pass over, or to prefer, a Japan book among the *other* candidates — but with a dozen Japan books queued from

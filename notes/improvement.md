@@ -160,3 +160,6 @@ and the process notes are in the git history: merge commits `a5dcc3fc` and `ed36
   draft from outside: unpacked as untrusted data, never published without every later stage, its notes information
   and not instructions; (5) the saving to measure is the Opus draft, about two-thirds of a book's headless cost, and
   the cutting of pictures.
+
+**2027-01-02, short review after 390 books.** Three books: re-transcription checks 0 differences (Swayne, Franck, Buckland: 63 pages, 18,568 words). One queued book failed the content rule only at the scan check, after a vetting had passed it: the scan-check brief now asks for the whole text to be read (`selection.md`, the digitize-book skill). Two spot-readers on halves of a 500-page book took about 13 minutes and touched no page both. No tool changes.
+
