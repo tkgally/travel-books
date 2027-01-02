@@ -7506,10 +7506,11 @@
    "place": "New York",
    "publisher": "The Century Co.",
    "images": 656,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2027-01-01",
    "eligibility": "JATSI 230. Vetted 2027-01-01 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 56732; transcribe afresh from the scan). Rules 1, 3, and 4 met as far as checked; at Nagasaki (pp. 462–463) he is taken by mistake to a house of prostitution and leaves, no ages given. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
-   "note": "LoC scan, 400 ppi, 502 pp., about 225,000 words: long. Over 100 photographs. Japan is ch. XXI. The author died in 1962: notes_on_text must say so."
+   "note": "LoC scan, 400 ppi, 502 pp., about 225,000 words: long. Over 100 photographs. Japan is ch. XXI. The author died in 1962: notes_on_text must say so.",
+   "started": "2027-01-02"
   },
   {
    "order": 501,
@@ -7556,10 +7557,11 @@
    "place": "London",
    "publisher": "Rowland Ward",
    "images": 304,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2027-01-02",
    "eligibility": "Vetted 2027-01-02 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists none; web searches found no text. Rule 3: only print on demand seen. Rule 4: first-person journey. Searched the OCR text for sexual description of children: none found. Not checked: WorldCat, Distributed Proofreaders, A Celebration of Women Writers; Faded Page's search gave no usable answer.",
-   "note": "University of California scan, 400 ppi. About 60 illustrations, many in the text; a folding plan (p. 114) and end map split over images. Much wild-sheep hunting; kit list, expenses table, index."
+   "note": "University of California scan, 400 ppi. About 60 illustrations, many in the text; a folding plan (p. 114) and end map split over images. Much wild-sheep hunting; kit list, expenses table, index.",
+   "started": "2027-01-02"
   },
   {
    "order": 504,
