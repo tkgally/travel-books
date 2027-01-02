@@ -471,6 +471,7 @@
 | Around the Caribbean and Across Panama (Nicholas) v1 | 2027-01-01 | 480 (423 drafted) | Opus draft, tesseract comparison; scan check, spot-read, crops, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 29.1 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,331 | |
 | The Far East Revisited (Angier, JATSI) v1 | 2027-01-02 | 454 (441 drafted) | Opus draft, tesseract comparison; scan check, 40 picture crops, spot-read, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 32.5 | 0 | PASS, 0 waived | re-transcription 1 / 21 / 7,304 | |
 | “Where Chineses Drive” v1 | 2027-01-02 | 292 (284 drafted) | Opus draft, tesseract comparison; scan check, 7 picture crops, spot-read, and rendered look by Opus subagents; Drive uploads by Haiku | — | — | — | 21.2 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 6,041 | |
+| Arctic Alaska and Siberia (Aldrich) v1 | 2027-01-02 | 300 (285 drafted) | Opus draft, tesseract comparison; scan check, 31 picture crops, spot-read, and rendered look by Opus subagents; map and cover from a second scan; Drive uploads by Haiku | — | — | — | 20.3 | 0 | PASS, 0 waived | re-transcription 0 / 21 / 4,308 | |
 
 ## Calibrations
 
