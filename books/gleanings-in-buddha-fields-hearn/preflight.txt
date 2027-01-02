@@ -97,4 +97,4 @@
 [       ok] images: image files not used by any page
 [       ok] hidden-leaves: book.json source has no "hidden_leaves": copy the list from prep_pages.py's leaves.json (an empty list if none), or links to the scan can be a page off
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: gleanings-in-buddha-fields-hearn v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, joins 1, quote-balance 2, contents 1, accents 24, rare-forms 2, serial-commas 1, doubled-words 2, closed-compounds 4 — tools@4e2bd21d1 2027-01-02
+preflight PASS: gleanings-in-buddha-fields-hearn v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, joins 1, quote-balance 2, contents 1, accents 24, rare-forms 2, serial-commas 1, doubled-words 2, closed-compounds 4 — tools@f88e444a0 2027-01-02

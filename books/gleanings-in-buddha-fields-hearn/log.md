@@ -20,6 +20,12 @@ chapters p0011, 39, 53, 94, 107, 134, 142, 195, 221, 277, 301 · drawings p0104 
 Draft: Opus, 300 pages, $19.38. Re-transcription check: 21 pages, 0 differences, $2.09. No page refused.
 
 ## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
 | Version | Date | Preflight | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2027-01-02 | tools@4e2bd21d1 | 0 errors / 21 pages (3,850 words) | first publication |
+| 2 | 2027-01-02 | preflight PASS: gleanings-in-buddha-fields-hearn v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, joins 1, quote-balance 2, contents 1, accents 24, rare-forms 2, serial-commas 1, doubled-words 2, closed-compounds 4 — tools@f88e444a0 2027-01-02 | as before (text unchanged except the listed fix) | The third brush drawing in “Dust” now stands where it is printed, after “or mankind:—”. |
+
+v2 (2027-01-02, tools@f88e444a0): the brush drawing on p. 95 moved to its printed place (rendered look); the v1 merge
+had gone out before the fix took effect (a `sed` pattern did not match).
