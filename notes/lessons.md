@@ -166,6 +166,7 @@ tools"; otherwise one or two lines under the right trigger; when a section passe
 
 ## Trigger: plates (tipped-in leaves) and a frontispiece
 
+- A small picture between two paragraphs, the text after it starting a new sentence: a draft’s `[[cont]]` there moves the picture after that paragraph (*Gleanings in Buddha-Fields* p. 95, typed `[[cont]]Then` with no space; 2027-01-02). After fixing a rendered-look item, grep that the edit took effect before publishing.
 - `frontispiece` moves a picture only from a division left out of the reading editions: one bound inside a chapter stays there. Move its leaf before the title page’s neighbours with `leaf_order` (a list of the leaves in reading order), and look at `01.html` (*Glimpses of East Africa*, 2026-12-30).
 - A plate bound between a sentence ending “like this:” and the drawing it introduces: `leaf_order` reads the plate’s leaf earlier (*Camping in Crete* p. 159, 2026-12-24: caught by the rendered look).
 - A text page missing next to a plate can hide in the numbering: the scan check counted an unnumbered plate as the missing page (*Orchid Hunter* p. 10, 2026-12-23; preflight `folios` passed it too; found by the rendered look, where the sentence did not run on). Compare each plate with the List of Illustrations' “To face page”, and read the join across every plate.
