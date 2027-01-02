@@ -1,0 +1,77 @@
+{
+ "id": "arctic-alaska-and-siberia-aldrich",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "Arctic Alaska and Siberia",
+ "subtitle": "Or, Eight Months with the Arctic Whalemen",
+ "short_title": "Arctic Alaska and Siberia",
+ "authors": [
+  {
+   "name": "Herbert L. Aldrich",
+   "sort": "Aldrich, Herbert L."
+  }
+ ],
+ "place": "Chicago and New York",
+ "publisher": "Rand, McNally & Company",
+ "year": 1889,
+ "edition_statement": "The edition of 1889",
+ "regions": [
+  "Alaska",
+  "Siberia"
+ ],
+ "period": "1887",
+ "source": {
+  "ia_identifier": "arcticalaskasibe00aldr",
+  "contributor": "University of California Libraries",
+  "extra_leaves": {
+   "p0006a": {
+    "ia_identifier": "arcticalaskasib00aldr",
+    "n": 4,
+    "what": "the folding map facing the title page, missing from the copy scanned"
+   }
+  }
+ },
+ "summary": "",
+ "omitted_from_reading": "The half-title, the dedication, the printed contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "The folding map, missing from the copy scanned, is taken from another scan of the same edition, as is the picture of the cover."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0287",
+   "kind": "advertisements"
+  }
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "frontispiece": "p0006a-1"
+}
