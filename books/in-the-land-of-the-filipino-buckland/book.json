@@ -1,0 +1,75 @@
+{
+ "id": "in-the-land-of-the-filipino-buckland",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "In the Land of the Filipino",
+ "short_title": "In the Land of the Filipino",
+ "authors": [
+  {
+   "name": "Ralph Kent Buckland",
+   "sort": "Buckland, Ralph Kent"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Every Where Publishing Company",
+ "year": 1912,
+ "edition_statement": "The edition of 1912",
+ "regions": [
+  "Philippines",
+  "Japan",
+  "Hawaii",
+  "Hong Kong"
+ ],
+ "period": "1903–04",
+ "source": {
+  "ia_identifier": "inlandoffilipino00buckiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   315,
+   316,
+   317,
+   318,
+   319
+  ]
+ },
+ "summary": "Ralph Kent Buckland was an American teacher in the government schools of the Philippines. He sailed from San Francisco in the steamer Doric on December 22, 1903, and the first five chapters describe the voyage by way of Honolulu, Yokohama, Tokyo, Kobe, Nagasaki, and Hong Kong. From Manila he was sent to the province of Capiz, where he taught at Calivo and then supervised village schools from Legatic, or New Washington. He writes about his classes, housekeeping, trips by dugout boat and on horseback, a training school for teachers in 1904, and a vacation in the hill town of Malinao. The later chapters are on children, gambling, dances, weddings, local elections, illness, and funerals. He often speaks of Filipinos and other peoples as inferior, and he thought the Filipinos unready for self-government. The book has photographs.",
+ "omitted_from_reading": "The printed contents is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  }
+ ],
+ "frontispiece": "p0004-1",
+ "keep_hyphens": [
+  "p0091"
+ ],
+ "ornaments": [
+  "p0005-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-02",
+  "pages": 21,
+  "words": 5056,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "in-the-land-of-the-filipino-buckland v1"
+ }
+}

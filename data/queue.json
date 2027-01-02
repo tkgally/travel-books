@@ -7474,11 +7474,13 @@
    "place": "New York",
    "publisher": "Every Where Publishing Company",
    "images": 318,
-   "status": "in progress",
+   "status": "published",
    "checked": "2027-01-01",
    "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists page images only; web searches found no text. Rule 3: 1912 only. Rule 4: first-person account of an American teacher in the Visayas. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
    "note": "California scan, 400 ppi, 244 pp., about 61,000 words; 29 plate leaves. The shelf has a similar book (Freer): take others first.",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "order": 500,
@@ -7584,6 +7586,36 @@
    "checked": "2027-01-02",
    "eligibility": "JATSI 132. Vetted 2027-01-02 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 55681; HTML at sacred-texts.com), so to be transcribed afresh from the scan; rule 3 NOT met (Tuttle; Routledge). Rule 1 met as far as checked: University of Toronto scan, 500 ppi; folios followed through the OCR to p. 296 without a gap, six pages looked at (clean). Rule 4 partly met (mixed): first-person chapters on Kyoto and Osaka, the others essays on Japanese life, art, songs, and Buddhism. OCR text searched for passages describing children in sexual terms: none found. Wikisource search: no text seen. Not checked: Faded Page (connection refused), WorldCat, Distributed Proofreaders.",
    "note": "About 58,000 words, 11 chapters, 296 pages. Diagrams at pp. 251-252 (Nirvana); a few Japanese characters in the text (p. 94); romanized songs with macrons and accents; footnotes, some long. The Boston printing gleaningsinbuddh00hearrich (UC, 400 ppi) has the same paging, for a second look, but seems to have readers' marks in the margins. Full scan check still to do."
+  },
+  {
+   "order": 506,
+   "ia": "agirlswandering01browgoog",
+   "slug": "girls-wanderings-in-hungary-browning",
+   "title": "A Girl's Wanderings in Hungary",
+   "author": "H. Ellen Browning",
+   "year": 1896,
+   "place": "London",
+   "publisher": "Longmans, Green, and Co.",
+   "images": 410,
+   "status": "queued",
+   "checked": "2027-01-02",
+   "eligibility": "Vetted 2027-01-02 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists page images only (the 1897 second edition); web searches found no text. nowheremag.com has a page on the book (2020), which could not be opened: see whether it is more than an excerpt. Rule 3: Open Library gives only Longmans 1896 and 1897 and print on demand (2018, 2022); no real reprint found. Rule 4: first-person account of a long stay with families in Hungary and Transylvania and of journeys there. Searched the whole OCR text for description of children in sexual terms, reading round the hits: none found (a gipsy child playing unclothed and marriages at fifteen and sixteen are mentioned, not in such terms). Not checked: Wikisource (its search refused requests), WorldCat, Faded Page, A Celebration of Women Writers, Distributed Proofreaders.",
+   "note": "First edition, University of Michigan copy, Google scan, black and white, 600 ppi: type sharp on the page looked at, pictures will be harsh. About 332 pp., then Longmans' catalogue. The OCR's page numbers and plate leaves show no gap, but not every folio was read: do the full scan check, and count the plates and map. Second edition (1897, new preface) at agirlswandering00browgoog (Harvard). Much Hungarian in the dialogue (accents). Contains slurs on Jews and gipsies."
+  },
+  {
+   "order": 507,
+   "ia": "captainmusafirsr00mallrich",
+   "slug": "captain-musafirs-rambles-malleson",
+   "title": "Captain Musafir's Rambles in Alpine Lands",
+   "author": "G. B. Malleson [George Bruce Malleson]",
+   "year": 1884,
+   "place": "London",
+   "publisher": "W. H. Allen & Co.",
+   "images": 198,
+   "status": "queued",
+   "checked": "2027-01-02",
+   "eligibility": "Vetted 2027-01-02 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists none; web searches found only raw OCR (distantreader.org). Rule 3: Open Library gives only Allen 1884 and CreateSpace 2016; a second edition of 1885 was seen at a bookseller's; no real reprint found. Rule 4: the author's own holidays of 1863 and after in the Salzkammergut, Bavaria, Switzerland, and Tirol, told in the third person (“Musafir” is Malleson: preface, and the Spectator, 12 July 1884). Searched the whole OCR text for description of children in sexual terms, reading round the hits: none found. Not checked: Wikisource (its search refused requests), WorldCat, Faded Page, A Celebration of Women Writers, Distributed Proofreaders.",
+   "note": "University of California scan, colour, 400 ppi, clear. xiv, 150 pp.; running heads in order through the OCR text. The printed list gives 8 plates: seven plate leaves seen within the text; find the eighth. Short, plain layout, a few footnotes. Lively on inns, guides, and fishing; some general remarks on Anglo-Indians at the start."
   }
  ],
  "rejected": [
@@ -9428,6 +9460,41 @@
    "title": "Sketches and Adventures in Madeira, Portugal, and the Andalusias of Spain",
    "author": "Charles W. March",
    "reason": "sexualized description of a dancer of some fourteen years (p. 220; selection.md §Choosing); found at the scan check, before any transcription. Scan passed; page images cached in Drive folder 1moXvuVbYMV7wLowQsYLTg3X9Fub_aLFx",
+   "checked": "2027-01-02"
+  },
+  {
+   "ia": "winterwithswallo00bethiala",
+   "title": "A Winter with the Swallows",
+   "author": "Matilda Betham-Edwards",
+   "reason": "left out as a precaution: admiring descriptions of young girls, one a bride of thirteen with her bare legs (p. 111; selection.md §Choosing), though not plainly sexual. No other text found; reprints not checked",
+   "checked": "2027-01-02"
+  },
+  {
+   "ia": "acrosscountryli00lentgoog",
+   "title": "Across the Country of the Little King",
+   "author": "William Bement Lent",
+   "reason": "mostly description of sights, little happens, in the pages read. Reprints and texts not checked",
+   "checked": "2027-01-02"
+  },
+  {
+   "ia": "pedallerabroadbe00simorich",
+   "title": "A Pedaller Abroad",
+   "author": "Charles F. A. Simonin",
+   "reason": "mostly a route description with heights and distances, in the pages read. Reprints and texts not checked",
+   "checked": "2027-01-02"
+  },
+  {
+   "ia": "archologicalcr00schw",
+   "title": "An Archæological Cruise in the Levant",
+   "author": "Gustav Henry Schwab",
+   "reason": "mostly description of ruins and museums, in the pages read. Reprints and texts not checked",
+   "checked": "2027-01-02"
+  },
+  {
+   "ia": "tandemtripinspai00jame",
+   "title": "A Tandem-Trip in Spain",
+   "author": "William Hill James",
+   "reason": "too short: 54 images",
    "checked": "2027-01-02"
   }
  ]
