@@ -609,3 +609,12 @@ the Archive offers); purging remains his choice. History left as it is; no rewri
 - **2027-01-01, Nicholas, *Around the Caribbean and Across Panama* (1903), published:** on pp. 47–48 the author declines a village’s offer of twelve wives by saying he will wait for a four-year-old girl to grow up, gives her presents, and names a boy to look after her; one plate is captioned “A marriageable girl offered by her uncles.” Claude read these as not describing a child in sexual terms (`selection.md` §“Choosing”) and published the book. Say if it should be otherwise. **Answered** (Tom, 2027-01-01, in the run’s session): “I agree with you about the Nicholas book.” It stays published.
 
 - **2027-01-02, March, *Sketches and Adventures in Madeira, Portugal, and the Andalusias of Spain* (1856):** rejected at the scan check, before any transcription, under `selection.md` §“Choosing” (no book that describes children in sexual terms): on p. 220 a dancer of some fourteen years is described with attention to the figure and to “voluptuous” movements, not explicitly. Say if it should be done after all.
+
+## 2027-01-02 (March; books that describe children in sexual terms, and the JATSI books)
+
+Tom, answering the question about March: **“Remove the March book from the queue completely. From now one, if similar problems arise with non-JATSI books for this project, use your judgment about whether to exclude them. Regarding JATSI books, I want this project to cover them as completely as possible, including references to prostitution (which was an important social issue at that time). However, if absolutely necessary, we can exclude parts of JATSI books that would run up against your ethical guardrails. Please notify me and consult with me about such cases.”**
+
+- March is not to be done (question closed). Its short entry under `rejected` in `data/queue.json` stays only so that it is not vetted again (assumed).
+- Non-JATSI books: Claude decides, without asking.
+- JATSI books: not left out for such content, and prostitution is never a reason to leave out a book or a part. Where a passage absolutely cannot be reproduced, only that part may be left out; Tom is notified and consulted about each case (the book waits for his answer).
+

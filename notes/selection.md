@@ -98,7 +98,9 @@ judgement and taste, sometimes after asking Tom. So:
 - Books of their time contain views that are offensive now. That is not a reason to leave a book out or to
   alter it; the About page says so once. A book whose main matter is abuse is not chosen, and neither is
   one that describes children in sexual terms, however small a part of it that is (Claude, 2027-01-01): say so
-  when vetting, and search the OCR text for such passages before any model run.
+  when vetting, and search the OCR text for such passages before any model run. For books not from JATSI this
+  is Claude’s judgment, made without asking Tom (Tom, 2027-01-02). **JATSI books are not left out this way**
+  (`jatsi.md` §“Content”); the search is still made, to find any passage that has to be put to him.
   A keyword search for children’s words alone misses some: search also for ages (“fourteen years”) and for
   dancers and brides, and have the scan check read the whole OCR text (*March*, 2027-01-02: a dancer of fourteen,
   found only there, after a vetting had passed the book).
