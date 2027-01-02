@@ -51,6 +51,15 @@ The queue row's `eligibility` says, for each rule, met or not and what was searc
 and begins "JATSI <n>." so that nobody takes an unmet rule for an oversight. Nothing on the site may say of a
 JATSI book that it has no other edition unless that was checked and is true.
 
+## Content (Tom, 2027-01-02)
+
+The JATSI books are to be covered as completely as possible, **references to prostitution included** (an important
+social issue of the time): no book or part is left out for them, and a factual account of the trade, or of the
+children sold into it, is part of that record. If a passage absolutely cannot be reproduced (a description of a
+child in sexual terms), only that part may be left out, never silently: **notify Tom and consult him about each
+such case** (question in `preferences.md`, a notification, the book `waiting` until he answers). The non-JATSI
+rule of `selection.md` §“Choosing” (the whole book is not chosen) does not apply to them.
+
 ## Priority
 
 **Normal priority** — queued like any other book and taken in turn: a JATSI book that meets the project's general
