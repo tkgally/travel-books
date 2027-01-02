@@ -1,0 +1,168 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0034: … such undertak-|ings, a forty-m… (hyphen removed; check)
+            - hyphen join at p0144: …rest of the de-|serters. But th… (hyphen removed; check)
+            - hyphen join at p0164: …rinning, smirk-|ing, running fr… (hyphen removed; check)
+            - hyphen join at p0370: …are. Small hin-|drance these, h… (hyphen removed; check)
+            - hyphen join at p0391: …s. But why pro-|long the argume… (hyphen removed; check)
+            - hyphen join at p0484: …ome after kang-|aroos, and I’ve… (hyphen removed; check)
+            - hyphen join at p0490: …e more convinc-|ingly. The Iris… (hyphen removed; check)
+            - hyphen join at p0546: …low pair of ox-|fords. But even… (hyphen removed; check)
+            - hyphen join at p0573: …rmed into chan-|ticleers during… (hyphen removed; check)
+            - (and 42 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0013: 'XXI. Wanderings in Japan 462'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0013: opening in small capitals ('I. <sc>Preliminary Rambles</sc> <pref>3<'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (19)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0009, p0013, p0015, p0016, p0017…); à (p0052, p0061, p0119, p0130, p0248, p0308…); á (p0511); ă (p0511)
+            - c: c (p0027, p0028, p0050, p0056, p0071, p0338…); ç (p0117)
+            - do: do (p0018, p0031, p0040, p0041, p0050, p0058…); dö (p0520); dō (p0554, p0558)
+            - e: e (p0076, p0222, p0309, p0327, p0332, p0333…); è (p0080, p0090, p0091, p0098, p0101)
+            - he: he (p0015, p0016, p0019, p0027, p0028, p0031…); hé (p0121, p0186)
+            - hola: holà (p0058); hóla (p0126)
+            - hotel: hotel (p0015, p0016, p0026, p0029, p0033, p0068…); hôtel (p0121)
+            - la: la (p0053, p0061, p0062, p0079, p0101, p0107…); là (p0056, p0063, p0117)
+            - melee: mélée (p0133, p0134); mêlée (p0027)
+            - miserable: miserable (p0016, p0044, p0092, p0106, p0114, p0161…); misérable (p0056, p0241)
+            - neglige: negligé (p0332); négligé (p0132)
+            - perche: perche (p0077); perché (p0099)
+            - qua: qua (p0402); quà (p0090)
+            - rade: rade (p0486); râde (p0123, p0143)
+            - refuges: refuges (p0230); réfuges (p0073)
+            - said: said (p0037, p0049, p0051, p0062, p0071, p0077…); saïd (p0017, p0145, p0146, p0148, p0149, p0167…)
+            - sais: sais (p0016, p0251); saïs (p0269, p0473)
+            - scene: scene (p0025, p0032, p0072, p0081, p0112, p0138…); scène (p0348)
+            - shanghaied: shanghaied (p0510); shanghaïed (p0637)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (53)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0025: “crossin” — “crossing” is common (2201; a letter dropped or transposed?)
+            - p0028: “wavin” — “waving” is common (858; a letter dropped or transposed?)
+            - p0028: “bleedin” — “bleeding” is common (193; a letter dropped or transposed?)
+            - p0028: “travelin” — “traveling” is common (399; a letter dropped or transposed?)
+            - p0076: “dritt” — “drift” is common (420)
+            - p0076: “andate” — “mandate” is common (43; a letter dropped or transposed?)
+            - p0107: “bere” — “here” is common (26603)
+            - p0109: “liter” — “litter” is common (188; a letter dropped or transposed?)
+            - p0145: “polishin” — “polishing” is common (96; a letter dropped or transposed?)
+            - p0160: “discus” — “discuss” is common (267; a letter dropped or transposed?)
+            - p0194: “solider” — “soldier” is common (1546; a letter dropped or transposed?)
+            - p0201: “feluca” — “felucca” is common (63; a letter dropped or transposed?)
+            - p0234: “sait” — “salt” is common (1934)
+            - p0250: “roh” — “rob” is common (201)
+            - p0310: “taped” — “tapped” is common (108; a letter dropped or transposed?)
+            - p0328: “omeward” — “homeward” is common (493; a letter dropped or transposed?)
+            - p0345: “longin” — “longing” is common (386; a letter dropped or transposed?)
+            - p0369: “playin” — “playing” is common (1660; a letter dropped or transposed?)
+            - p0376: “climbin” — “climbing” is common (1001; a letter dropped or transposed?)
+            - p0392: “shinin” — “shining” is common (1301; a letter dropped or transposed?)
+            - p0392: “onest” — “honest” is common (991; a letter dropped or transposed?)
+            - p0439: “manœuver” — “manœuvre” is common (103; a letter dropped or transposed?)
+            - p0443: “learnin” — “learning” is common (1196; a letter dropped or transposed?)
+            - p0460: “scrubbin” — “scrubbing” is common (85; a letter dropped or transposed?)
+            - p0460: “hangin” — “hanging” is common (1884; a letter dropped or transposed?)
+            - p0460: “laborin” — “laboring” is common (140; a letter dropped or transposed?)
+            - p0460: “steamin” — “steaming” is common (651; a letter dropped or transposed?)
+            - p0465: “knoked” — “knocked” is common (641; a letter dropped or transposed?)
+            - p0465: “draged” — “dragged” is common (777; a letter dropped or transposed?)
+            - p0479: “thon” — “thou” is common (910)
+            - p0485: “landin” — “landing” is common (1988; a letter dropped or transposed?)
+            - p0486: “payin” — “paying” is common (1153; a letter dropped or transposed?)
+            - p0486: “hunder” — “thunder” is common (894; a letter dropped or transposed?)
+            - p0486: “farthin” — “farthing” is common (154; a letter dropped or transposed?)
+            - p0486: “tuched” — “touched” is common (1300; a letter dropped or transposed?)
+            - p0486: “huggin” — “hugging” is common (61; a letter dropped or transposed?)
+            - p0487: “ilder” — “wilder” is common (192; a letter dropped or transposed?)
+            - p0487: “larned” — “learned” is common (2889; a letter dropped or transposed?)
+            - p0487: “cuntries” — “countries” is common (2780; a letter dropped or transposed?)
+            - p0491: “holdin” — “holding” is common (2200; a letter dropped or transposed?)
+            … 13 more (-v)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ne 1904 to go around the world, carrying money only for photography and living as a laborer.…
+            - book.json notes_on_text: …d in the United States in 1910, is in the public domain there and in Japan; it may sti…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0078: “Chow Chow” in …tention to the merits of Chow Chow Chewing G…
+            - p0078: “Yum Yum” in …Chow Chewing Gum, or the Yum Yum Burlesque…
+            - p0373: “Sing Sing” in …that he had escaped from Sing Sing after ser…
+            - p0373: “Sing Sing” in …his ability to get into Sing Sing. He was c…
+            - p0389: “Sing Sing” in …he erstwhile resident of Sing Sing some cons…
+            - p0593: “Sing Sing” in …us for his adventures in Sing Sing and India…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (34)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0039: “runaway” (the book also has it hyphenated, 1×)
+            - p0040: “homemade” (the book also has it hyphenated, 5×)
+            - p0040: “passerby” (the book also has it hyphenated, 6×)
+            - p0043: “canalside” (the book also has it hyphenated, 1×)
+            - p0043: “overburdened” (the book also has it hyphenated, 4×)
+            - p0067: “makeup” (the book also has it hyphenated, 5×)
+            - p0068: “fireplace” (the book also has it hyphenated, 6×)
+            - p0074: “stagecoaches” (the book also has it hyphenated, 1×)
+            - p0075: “overdrawn” (the book also has it hyphenated, 1×)
+            - p0083: “passerby” (the book also has it hyphenated, 6×)
+            - p0159: “upturned” (the book also has it hyphenated, 1×)
+            - p0160: “incoming” (the book also has it hyphenated, 1×)
+            - p0170: “overburdened” (the book also has it hyphenated, 4×)
+            - p0177: “everchanging” (the book also has it hyphenated, 1×)
+            - p0193: “crosslegged” (the book also has it hyphenated, 4×)
+            - p0253: “merrymakers” (the book also has it hyphenated, 1×)
+            - p0261: “secondhand” (the book also has it hyphenated, 2×)
+            - p0267: “barelegged” (the book also has it hyphenated, 2×)
+            - p0274: “redcoats” (the book also has it hyphenated, 2×)
+            - p0327: “necktie” (the book also has it hyphenated, 1×)
+            - p0382: “pellmell” (the book also has it hyphenated, 3×)
+            - p0445: “crossroad” (the book also has it hyphenated, 2×)
+            - p0456: “homemade” (the book also has it hyphenated, 5×)
+            - p0456: “widespread” (the book also has it hyphenated, 1×)
+            - p0463: “guidebook” (the book also has it hyphenated, 1×)
+            - p0470: “outlived” (the book also has it hyphenated, 1×)
+            - p0502: “housewalls” (the book also has it hyphenated, 1×)
+            - p0519: “bathroom” (the book also has it hyphenated, 1×)
+            - p0588: “daydreams” (the book also has it hyphenated, 2×)
+            - p0606: “singsong” (the book also has it hyphenated, 1×)
+            - p0607: “starlit” (the book also has it hyphenated, 1×)
+            - p0613: “pellmell” (the book also has it hyphenated, 3×)
+            - p0614: “crosslegged” (the book also has it hyphenated, 4×)
+            - p0629: “lookout” (the book also has it hyphenated, 3×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] hidden-leaves: book.json source has no "hidden_leaves": copy the list from prep_pages.py's leaves.json (an empty list if none), or links to the scan can be a page off
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: vagabond-journey-around-the-world-franck v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, contents 1, openings 1, accents 19, rare-forms 53, serial-commas 2, doubled-words 6, closed-compounds 34 — tools@98b397560 2027-01-02
