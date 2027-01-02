@@ -1,0 +1,126 @@
+{
+ "id": "through-the-highlands-of-siberia-swayne",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "Through the Highlands of Siberia",
+ "short_title": "Through the Highlands of Siberia",
+ "authors": [
+  {
+   "name": "H. G. C. Swayne",
+   "sort": "Swayne, H. G. C."
+  }
+ ],
+ "place": "London",
+ "publisher": "Rowland Ward",
+ "year": 1904,
+ "edition_statement": "First edition",
+ "regions": [
+  "Russia",
+  "Siberia",
+  "Mongolia"
+ ],
+ "period": "1903",
+ "source": {
+  "ia_identifier": "throughhighlands00sway",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   301,
+   302,
+   303,
+   304,
+   305
+  ]
+ },
+ "summary": "H. G. C. Swayne, a major in the Royal Engineers serving in India, spent three months of a year’s furlough in 1903 on a journey to shoot wild sheep in the Altai. He went from London to St. Petersburg with his wife, who went no farther than Moscow, and took the Siberian Railway to the Ob with H. W. Seton Karr. With two sons of an English resident they traveled by river steamer to Bisk, and by cart and pony to Kosh-Agatch, near the Mongolian frontier. The book describes the two cities, the railway, Russian settlers, the Kalmuk and Kirghiz people, and about three weeks of hunting sheep and ibex on both sides of the frontier, with a visit to the fair at Nijni-Novgorod on the way home. An appendix gives advice on equipment, passports, dates, and costs.",
+ "omitted_from_reading": "The half-title, the printed contents, the list of illustrations, the index, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  },
+  {
+   "at": "p0019",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0257",
+   "kind": "appendix"
+  },
+  {
+   "at": "p0279",
+   "kind": "index"
+  },
+  {
+   "at": "p0284",
+   "kind": "back",
+   "title": "Map",
+   "reading": true
+  },
+  {
+   "at": "p0285",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p0287",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0010-1",
+ "keep_hyphens": [
+  "p0033",
+  "p0061",
+  "p0159",
+  "p0160",
+  "p0269"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0135",
+   "why": "a folding plan or map photographed folded; the opened shot on the next leaf is used"
+  },
+  {
+   "check": "leaves",
+   "match": "p0283",
+   "why": "a folding plan or map photographed folded; the opened shot on the next leaf is used"
+  }
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-02",
+  "pages": 21,
+  "words": 4817,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "through-the-highlands-of-siberia-swayne v1"
+ }
+}
