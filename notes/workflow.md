@@ -89,7 +89,8 @@ LibreOffice (`soffice`) is in the image; preflight needs it for the ODT check.
    eligibility (`selection.md` §"Before starting"). Set its queue row to `in progress` with `"started": "<date>"`.
 2. `mkdir -p $W`; write `$W/book.json` (keys: `book-json.md`; version 1) and `$W/log.md` from the template in
    `book-json.md`; `$W/source.json` = `{"ia_identifier": "…"}`.
-3. Fetch once from IA into a directory of its own, make the working page images:
+3. Fetch once from IA into a directory of its own, make the working page images (then copy `hidden_leaves` from
+   `$B/pages/leaves.json` into `book.json` `source`, `[]` if none: preflight `hidden-leaves`):
    ```bash
    python3 $R/tools/ia.py meta <identifier>
    python3 $R/tools/ia.py fetch <identifier> $B/src
