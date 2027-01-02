@@ -7652,9 +7652,11 @@
    "images": 336,
    "eligibility": "Vetted 2027-01-02 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page and A Celebration of Women Writers list only page images; Wikisource and web searches found no text. Rule 3: only Tinsley 1881 and print on demand. Rule 4: first-person residence account. OCR searched by pattern for sexual description of children, hits read in context: none found; not read end to end. Not checked: WorldCat, Faded Page, Distributed Proofreaders.",
    "note": "Cornell copy, 300 ppi, text black and white. 314 pp. plus catalogue; no plates, one coloured folding map. Second scan amongsonshannot00hughgoog.",
-   "status": "in progress",
+   "status": "published",
    "checked": "2027-01-02",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "order": 510,
