@@ -190,6 +190,14 @@ class Compile(unittest.TestCase):
         self.assertEqual(b[2]["rows"], [["a", "b"], ["c", "d"]])
 
 
+class HiddenLeaves(unittest.TestCase):
+    def test_source_states_hidden_leaves(self):
+        import preflight
+        self.assertTrue(preflight.check_hidden_leaves({"ia_identifier": "x"}))
+        self.assertEqual(preflight.check_hidden_leaves({"ia_identifier": "x", "hidden_leaves": []}), [])
+        self.assertTrue(preflight.check_hidden_leaves({"items": [{"ia_identifier": "x"}]}))
+
+
 class LongItalics(unittest.TestCase):
     """Tom, 2026-11-19: italics stay in the JSON; the built versions set long italic passages in roman."""
     LONG = "<i>" + "word " * 39 + "end.</i>"

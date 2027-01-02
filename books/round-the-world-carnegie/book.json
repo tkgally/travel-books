@@ -1,7 +1,7 @@
 {
  "id": "round-the-world-carnegie",
- "version": 1,
- "date": "2026-12-27",
+ "version": 2,
+ "date": "2027-01-02",
  "title": "Round the World",
  "short_title": "Round the World",
  "authors": [
@@ -31,7 +31,15 @@
  "summary": "Andrew Carnegie, the Scottish-born American iron and steel manufacturer, left New York in October 1878 with a companion he calls Vandy and travelled westward round the world, returning in June 1879. They crossed the United States by rail and the Pacific in the steamer Belgic, and visited Japan, Shanghai, Hong Kong, Canton, Singapore, Ceylon, India from Madras and Calcutta to Bombay, Egypt, Sicily, Italy, Paris, London, and Scotland. The book is a series of dated notes on sights, wages and prices, trade, religion, caste, the position of women, and British rule in India, with many quotations from Shakespeare, Burns, and other poets. It was first printed for private circulation; this edition was slightly revised, with additions, for the public.",
  "source": {
   "ia_identifier": "roundworld00carn",
-  "contributor": "University of North Carolina at Chapel Hill"
+  "contributor": "University of North Carolina at Chapel Hill",
+  "hidden_leaves": [
+   0,
+   381,
+   382,
+   383,
+   384,
+   385
+  ]
  },
  "divisions": [
   {
@@ -173,17 +181,23 @@
    "version": 1,
    "date": "2026-12-27",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2027-01-02",
+   "note": "Corrected the links to the page scans, which opened the wrong page. The text is unchanged."
   }
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-27",
   "pages": 21,
   "words": 5455,
   "differences": 0,
   "errors": 0,
   "fixed": 0,
-  "seed": "round-the-world-carnegie v1"
+  "seed": "round-the-world-carnegie v1",
+  "note": "text unchanged; scan links corrected"
  }
 }

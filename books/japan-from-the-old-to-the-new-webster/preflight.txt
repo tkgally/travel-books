@@ -80,5 +80,6 @@
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
+[       ok] hidden-leaves: book.json source has no "hidden_leaves": copy the list from prep_pages.py's leaves.json (an empty list if none), or links to the scan can be a page off
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: japan-from-the-old-to-the-new-webster v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, contents 15, openings 1, accents 4, rare-forms 1, serial-commas 3, doubled-words 2, missing-stop 3 — tools@a518556d2 2027-01-01
+preflight PASS: japan-from-the-old-to-the-new-webster v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, contents 15, openings 1, accents 4, rare-forms 1, serial-commas 3, doubled-words 2, missing-stop 3 — tools@d9caa7fc2 2027-01-02
