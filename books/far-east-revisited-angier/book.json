@@ -1,6 +1,6 @@
 {
  "id": "far-east-revisited-angier",
- "version": 1,
+ "version": 2,
  "date": "2027-01-02",
  "title": "The Far East Revisited",
  "subtitle": "Essays on Political, Commercial, Social, and General Conditions in Malaya, China, Korea and Japan",
@@ -26,7 +26,15 @@
  "period": "1906–07",
  "source": {
   "ia_identifier": "fareastrevisited00angiiala",
-  "contributor": "University of California Libraries"
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   451,
+   452,
+   453,
+   454,
+   455
+  ]
  },
  "summary": "Angier, editor of the London and China Telegraph and of the London and China Express, wrote these essays as letters while traveling again through eastern Asia. He goes through Malaya, North Borneo, and the Dutch islands to Bangkok and Manila; then to Hong Kong and the ports and river cities of China, Peking, and Manchuria; and through Korea to Japan as far as Hokkaido. The essays deal chiefly with trade, finance, railways, mines, opium, and politics, with notes on towns and travel between them. The book has plates from photographs and maps, and a preface by Sir Robert Hart.",
  "omitted_from_reading": "The printed contents, list of illustrations, and index are in the JSON only.",
@@ -36,6 +44,11 @@
    "version": 1,
    "date": "2027-01-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2027-01-02",
+   "note": "Corrected the links to the page scans, which opened the wrong page. The text is unchanged."
   }
  ],
  "divisions": [
@@ -95,13 +108,14 @@
  "frontispiece": "p0006-1",
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2027-01-02",
   "pages": 21,
   "words": 7304,
   "differences": 4,
   "errors": 1,
   "fixed": 1,
-  "seed": "far-east-revisited-angier v1"
+  "seed": "far-east-revisited-angier v1",
+  "note": "text unchanged; scan links corrected"
  }
 }

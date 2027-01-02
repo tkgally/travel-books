@@ -80,6 +80,7 @@ CHECKS = collections.OrderedDict([
     ("toc-titles",      ("observe", "a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries (\"toc\": {\"subtitles\": \"all\"}): its entry has no summary; drop the title or give a toc_title")),
     ("two-subtitles",   ("observe", "a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first")),
     ("images",          ("enforce", "image files not used by any page")),
+    ("hidden-leaves",   ("observe", "book.json source has no \"hidden_leaves\": copy the list from prep_pages.py's leaves.json (an empty list if none), or links to the scan can be a page off")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
 ])
 INLINE_TAGS = inline.INLINE
@@ -562,6 +563,13 @@ def check_folios(pages):
             items.append(f"{leaf}: page {n} after page {prev[1]} ({prev[0]})")
         prev = (leaf, n)
     return items
+
+
+def check_hidden_leaves(source):
+    """source.hidden_leaves decides which IA viewer page each scan link opens; it must be stated, even if empty."""
+    if source.get("items"):
+        return [f"item {i.get('ia_identifier')}: no hidden_leaves" for i in source["items"] if "hidden_leaves" not in i]
+    return [] if "hidden_leaves" in source else ["book.json source: no hidden_leaves"]
 
 
 def check_leaves(pages, hidden=(), items=None):
@@ -1469,6 +1477,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["compile"] = [w for w in warnings if not w.startswith("hyphen join")]
         res["folios"] = check_folios(pages)
         res["leaves"] = check_leaves(pages, items=compile_book.scan_items(cfg.get("source") or {}))
+        res["hidden-leaves"] = check_hidden_leaves(cfg.get("source") or {})
         res["joins"] = check_joins(pages)
         res["note-tail"] = check_note_tail(pages)
         res["verse-joins"] = check_verse_joins(pages)

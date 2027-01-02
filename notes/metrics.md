@@ -501,6 +501,7 @@ picture lettering, running heads); items on 11 of 200 ordinary pages. Decision: 
 
 | Date | Check | What happened |
 |---|---|---|
+| 2027-01-02 | hidden-leaves | new (observe): `source.hidden_leaves` not stated in `book.json`; 18 books lacked it, 5 of them with leaves IA hides (wrong scan links) |
 | 2026-11-19 | all | first version; observe: hyphen-joins, joins, folios, quote-balance, contents, images, source |
 | 2026-11-19 | conservation (JSON→ODT) | false alarm on a second mark for one note (ODT `text:note-ref` read as text); fixed in the check, with test; Rajah waiver dropped (v3) |
 | 2026-11-19 | conservation (pages→JSON) | false alarm on images the compiler moves (plate inside a paragraph running over the page; captioned frontispiece) held *Sketches Awheel*; captions now compared apart from the text, and a long text's differences are listed when they lie close together (before: only the first, so no waiver could be narrow); tests `MovedImages`. Rajah v3 verdict unchanged. |

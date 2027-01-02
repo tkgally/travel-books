@@ -25,9 +25,12 @@ Scan check (subagent, 2026-12-27): all sheets looked at; no damage.
 | Re-transcription check | 2026-12-27 | Opus | 21 | 2.2 |
 
 ## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
 | Version | Date | Preflight | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-27 | PASS | 0 errors / 21 pages / 5,455 words | First publication |
+| 2 | 2027-01-02 | preflight PASS: round-the-world-carnegie v2 — 0 to fix, 0 waived; to look at: hyphen-joins 10, verse-joins 2, accents 1, rare-forms 3, serial-commas 4, closed-compounds 3 — tools@d9caa7fc2 2027-01-02 | as before (text unchanged; scan links corrected) | Corrected the links to the page scans, which opened the wrong page. The text is unchanged. |
 
 ## Known issues
 - "December 26" at p0160 is headed Tuesday (it was a Thursday): as printed.

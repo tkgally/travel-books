@@ -13,6 +13,7 @@ p0001 cover (no title: use title page) · p0005 half title · p0006 dedication �
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2027-01-01 | preflight PASS: in-india-mitchell v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, verse-joins 1, accents 15, rare-forms 3, serial-commas 4, closed-compounds 9, missing-stop 5 — tools@2993bca2f 2027-01-01 | re-transcription 0 errors / 21 pages / 6,249 words (0 differences, 0 fixed) | First publication. |
+| 2 | 2027-01-02 | preflight PASS: in-india-mitchell v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, verse-joins 1, accents 15, rare-forms 2, serial-commas 4, closed-compounds 9, missing-stop 5 — tools@d9caa7fc2 2027-01-02 | as before (text unchanged; scan links corrected) | Corrected the links to the page scans, which opened the wrong page. The text is unchanged. |
 
 ## Runs
 Opus draft $22.04; re-transcription check $2.22 (21 pages, 6,249 words, 0 differences).

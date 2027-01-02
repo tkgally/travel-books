@@ -24,5 +24,6 @@ Published v1, 2026-12-25.
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-25 | preflight PASS: ride-in-france-cobbett v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, accents 4, serial-commas 4, closed-compounds 4 — tools@24d7a213c 2026-12-25 | re-transcription 0 errors / 21 pages / 4,620 words (0 differences, 0 fixed) | First publication. |
+| 2 | 2027-01-02 | preflight PASS: ride-in-france-cobbett v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, accents 4, serial-commas 4, closed-compounds 4 — tools@d9caa7fc2 2027-01-02 | as before (text unchanged; scan links corrected) | Corrected the links to the page scans, which opened the wrong page. The text is unchanged. |
 
 ## Known issues

@@ -52,10 +52,9 @@
             - shikar: shikar (p0288); shikār (p0227)
             - tamasha: tamāsha (p0165); tamāshā (p0098)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
             - p0146: “bol” — “hol” is common (66)
-            - p0199: “flowerin” — “flowering” is common (480; a letter dropped or transposed?)
-            - p0312: “aut” — “ant” is common (302)
+            - p0199: “flowerin” — “flowering” is common (482; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: … Church of Scotland missionary, had lived in western India before she and her husband were sen…
@@ -90,5 +89,6 @@
 [       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
 [       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
 [       ok] images: image files not used by any page
+[       ok] hidden-leaves: book.json source has no "hidden_leaves": copy the list from prep_pages.py's leaves.json (an empty list if none), or links to the scan can be a page off
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: in-india-mitchell v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, verse-joins 1, accents 15, rare-forms 3, serial-commas 4, closed-compounds 9, missing-stop 5 — tools@2993bca2f 2027-01-01
+preflight PASS: in-india-mitchell v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, verse-joins 1, accents 15, rare-forms 2, serial-commas 4, closed-compounds 9, missing-stop 5 — tools@d9caa7fc2 2027-01-02

@@ -18,6 +18,7 @@ Captions differ from the list (Hatchiman, Otango-Yama, Norimon, Nursemaid): keep
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2027-01-01 | preflight PASS: japan-from-the-old-to-the-new-webster v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, contents 15, openings 1, accents 4, rare-forms 1, serial-commas 3, doubled-words 2, missing-stop 3 — tools@a518556d2 2027-01-01 | re-transcription 0 errors / 21 pages / 5,535 words (2 differences, 0 fixed) | First publication. |
+| 2 | 2027-01-02 | preflight PASS: japan-from-the-old-to-the-new-webster v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, contents 15, openings 1, accents 4, rare-forms 1, serial-commas 3, doubled-words 2, missing-stop 3 — tools@d9caa7fc2 2027-01-02 | as before (text unchanged; scan links corrected) | Corrected the links to the page scans, which opened the wrong page. The text is unchanged. |
 
 ## Decisions
 - The frontispiece portrait is bound inside ch. II and shown there; said in notes_on_text (assumed).

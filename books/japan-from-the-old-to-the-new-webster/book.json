@@ -1,7 +1,7 @@
 {
  "id": "japan-from-the-old-to-the-new-webster",
- "version": 1,
- "date": "2027-01-01",
+ "version": 2,
+ "date": "2027-01-02",
  "title": "Japan: From the Old to the New",
  "short_title": "Japan: From the Old to the New",
  "authors": [
@@ -21,7 +21,15 @@
  "period": "Early 1870s; written 1905",
  "source": {
   "ia_identifier": "japanfromoldtone00websrich",
-  "contributor": "University of California Libraries"
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   349,
+   350,
+   351,
+   352,
+   353
+  ]
  },
  "summary": "Robert Grant Webster, an English barrister, stayed in Japan in the early 1870s and wrote this book in 1905, after Japan’s war with Russia. Part of it draws on his own visit and quotes his letters home: first impressions, the Tokaido road, Atami, the volcano Asama-yama, and Nikko. The other chapters are compiled accounts of Japanese history, the position of women, the constitution, the wars with China and Russia, and the alliance with Britain. The texts of two treaties of 1905 are added, with sixteen plates and a sketch map.",
  "omitted_from_reading": "The half-title, printed contents, and list of illustrations are in the JSON only.",
@@ -35,6 +43,11 @@
    "version": 1,
    "date": "2027-01-01",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2027-01-02",
+   "note": "Corrected the links to the page scans, which opened the wrong page. The text is unchanged."
   }
  ],
  "divisions": [
@@ -85,13 +98,14 @@
  ],
  "audit": {
   "method": "retranscription",
-  "version": 1,
+  "version": 2,
   "date": "2027-01-01",
   "pages": 21,
   "words": 5535,
   "differences": 2,
   "errors": 0,
   "fixed": 0,
-  "seed": "japan-from-the-old-to-the-new-webster v1"
+  "seed": "japan-from-the-old-to-the-new-webster v1",
+  "note": "text unchanged; scan links corrected"
  }
 }
