@@ -1,0 +1,92 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the re-transcription check of this version, every error found fixed
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0086: …tructed a slip-|way where vesse… (hyphen removed; check)
+            - (and 9 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0018: no [[cont]] but the page before ends …'on the tai-hu, tsinan 183' and this one starts 'signal hill and beach, ch'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0021: opening in full capitals ('IT will be unnecessary to detail the way'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (10)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0013, p0014…); à (p0232)
+            - cheng: cheng (p0332, p0336, p0337); chêng (p0307, p0308, p0312)
+            - chuchow: chuchow (p0229); chüchow (p0228, p0311)
+            - depot: depot (p0082, p0088); depôt (p0108, p0180)
+            - fakumen: fakumen (p0442); fakumên (p0015, p0272, p0291, p0293, p0294, p0296…)
+            - feng: feng (p0345, p0446); fêng (p0292, p0301)
+            - hotel: hotel (p0035, p0200, p0274, p0331, p0346, p0351…); hôtel (p0032)
+            - kobe: kobe (p0351, p0413); kobé (p0016, p0404, p0413, p0414, p0416, p0443)
+            - men: men (p0010, p0016, p0035, p0054, p0055, p0058…); mên (p0273)
+            - soul: soul (p0127); söul (p0016, p0018, p0246, p0367, p0373, p0374…)
+[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0299: “iu” in …en discovered at Hsin Ch’iu. This locality would be…
+            - p0442: “iu” in …aterworks, 122.
+
+Hsin Ch’iu, 233.
+
+Hsinmintun, 225,…
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0135: “changs” — “changes” is common (1206; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Angier, editor of the London and China Telegraph and …
+            - book.json summary: …s through Malaya, North Borneo, and the Dutch islands to Bangkok and Manila; then to Hong…
+            - book.json summary: …ys, mines, opium, and politics, with notes on towns and travel between them.…
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[look (12)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0080: “for for” in …ecessarily not be looked for for some time,…
+            - p0089: “in in” in …ill meagre. Chinese come in in fair number…
+            - p0102: “Sanga Sanga” in …neighbouring district of Sanga Sanga, having…
+            - p0107: “Sanga Sanga” in …half is employed in the Sanga Sanga district…
+            - p0107: “Sanga Sanga” in …nine producing wells at Sanga Sanga, and fiv…
+            - p0107: “Sanga Sanga” in …re 72 producing wells at Sanga Sanga and one…
+            - p0107: “Sanga Sanga” in …oil, and 16 wax oil. At Sanga Sanga is the c…
+            - p0108: “Sanga Sanga” in …ra. The oil produced at Sanga Sanga is conve…
+            - p0108: “Sanga Sanga” in …engine power required at Sanga Sanga has been…
+            - p0109: “Sanga Sanga” in …oom for 100,000 tons. At Sanga Sanga tanks wi…
+            - p0340: “in in” in …nt immigrants are coming in in larger numb…
+            - p0444: “Sanga Sanga” in …30, 136. Sandakan, 53. Sanga Sanga, 69. Sa…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[ look (3)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0101: “hardworking” (the book also has it hyphenated, 3×)
+            - p0292: “beancake” (the book also has it hyphenated, 1×)
+            - p0375: “banknotes” (the book also has it hyphenated, 1×)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: far-east-revisited-angier v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, joins 1, openings 1, accents 10, misprints 2, rare-forms 1, serial-commas 3, doubled-words 12, closed-compounds 3 — tools@aa688a35f 2027-01-02
