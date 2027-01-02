@@ -1,0 +1,76 @@
+# tess_compare: 258 pages; 51 word items; 4 pitch items; 0 empty items; 16 passage items
+## Passages
+p0008: twice?   the file has words tesseract does not read: “copyright by rand mcnally co alaska …” (6 words)
+p0020: twice?   the file has words tesseract does not read: “on the edge of pack page the cakes …” (16 words)
+p0025: lost?    tesseract reads words the file lacks: “were ey peas ye pals raye to ten …” (12 words)
+p0075: lost?    tesseract reads words the file lacks: “ty tied ee oe hast ahi near the …” (11 words)
+p0087: twice?   the file has words tesseract does not read: “towing ashore the empty casks page …” (6 words)
+p0098: twice?   the file has words tesseract does not read: “medicine man’s toopick page the signs indicate that …” (16 words)
+p0141: lost?    tesseract reads words the file lacks: “se rte lf etal ao tal fis end …” (12 words)
+p0167: twice?   the file has words tesseract does not read: “whaleship in the ice trying out oil page …” (8 words)
+p0178: twice?   the file has words tesseract does not read: “the dance hall at point barrow page …” (7 words)
+p0187: twice?   the file has words tesseract does not read: “the most northern habitation of north america page …” (8 words)
+p0198: twice?   the file has words tesseract does not read: “an eskimo blubber oil stove page …” (6 words)
+p0225: twice?   the file has words tesseract does not read: “is na koo she ak to …” (6 words)
+p0238: lost?    tesseract reads words the file lacks: “abc iu thteen pa age ee ee ee …” (8 words)
+p0252: lost?    tesseract reads words the file lacks: “nautical miles braue of ihe great wreck season …” (26 words)
+p0259: lost?    tesseract reads words the file lacks: “ee rot ee et ee re ee ae …” (18 words)
+p0288: lost?    tesseract reads words the file lacks: “al al oe eg ee ae eee …” (7 words)
+## Pages tesseract finds empty
+## Line pitch
+p0287: pitch 37 against the book's 54 (0.69): small type typed as body text?
+p0288: pitch 40 against the book's 54 (0.74): small type typed as body text?
+p0289: pitch 27 against the book's 54 (0.50): small type typed as body text?
+p0290: pitch 30 against the book's 54 (0.56): small type typed as body text?
+## Words
+p0015: print?   file “Phœnix”, tesseract “Phoenix”
+p0016: print?   file “Phœnix”, tesseract “Phoenix”
+p0040: print?   file “cry”, tesseract “ery”
+p0043: print?   file “experience”, tesseract “perience”
+p0054: print?   file “snug”, tesseract “snng’”
+p0055: print?   file “natives”, tesseract “patives”
+p0066: print?   file “pokes”, tesseract “““nokes.’’”
+p0069: print?   file “beach”, tesseract “beagh.”
+p0070: print?   file “loan”, tesseract “Joan”
+p0072: print?   file “kill”, tesseract “kiil”
+p0072: print?   file “hurried”, tesseract “hurriea”
+p0074: print?   file “off”, tesseract “olf”
+p0075: print?   file “clean”, tesseract “ciean”
+p0084: print?   file “allowed”, tesseract “ajlowed”
+p0089: print?   file “never”, tesseract “neyer”
+p0115: print?   file “hauled”, tesseract “hanled”
+p0129: print?   file “shaggy”, tesseract “shage”
+p0133: print?   file “close”, tesseract “olose”
+p0146: print?   file “scattered”, tesseract “seattered”
+p0160: print?   file “casks”, tesseract “vasks,”
+p0165: print?   file “gums”, tesseract “‘‘oums’’”
+p0165: print?   file “volcano”, tesseract “voleano”
+p0166: print?   file “through”, tesseract “threugh”
+p0170: print?   file “good”, tesseract ““eood,’’?”
+p0174: print?   file “about”, tesseract “apout,”
+p0175: print?   file “Captain”, tesseract “OAPTAIN”
+p0179: print?   file “and”, tesseract “afd”
+p0184: print?   file “treated”, tesseract “treafed”
+p0192: print?   file “undoubtedly”, tesseract “undonbtedly”
+p0192: print?   file “spirits”, tesseract “spiriis”
+p0194: print?   file “sufficiency”, tesseract “sufliciency,”
+p0211: print?   file “true”, tesseract “trye”
+p0216: print?   file “harpoon”, tesseract “larpoon”
+p0216: print?   file “happens”, tesseract “happene®”
+p0219: print?   file “made”, tesseract “madé”
+p0236: print?   file “Gulf”, tesseract “Guif”
+p0239: print?   file “understood”, tesseract “wnderstood”
+p0262: print?   file “account”, tesseract “acccunt”
+p0263: print?   file “Finally”, tesseract ““*Binally,”
+p0266: print?   file “pitiable”, tesseract “pitiablé”
+p0268: print?   file “caught”, tesseract “canght,”
+p0269: print?   file “Three”, tesseract “Zhree”
+p0285: print?   file “after”, tesseract “aftér”
+p0285: print?   file “Each”, tesseract ““Bach”
+p0287: print?   file “Field”, tesseract “Fiedd.”
+p0288: print?   file “Battle”, tesseract “Beatle”
+p0288: print?   file “travel”, tesseract “trayel”
+p0288: print?   file “gold”, tesseract “goki”
+p0289: print?   file “Islands”, tesseract “Talands,”
+p0290: print?   file “Illustrated”, tesseract “Illustratec.”
+p0290: print?   file “Illustrated”, tesseract “Tilustrated.”
