@@ -33,7 +33,7 @@
  "summary": "",
  "omitted_from_reading": "The half-titles, the printed contents, and the list of illustrations are in the JSON only.",
  "notes_on_text": [
-  "The author died in 1962. The book is in the public domain in the United States, where it was first published in 1910, and in Japan."
+  "Harry A. Franck died in 1962. The book, first published in the United States in 1910, is in the public domain there and in Japan; it may still be in copyright in countries where the term is the author’s life and 70 years."
  ],
  "history": [
   {
@@ -51,6 +51,27 @@
    "at": "p0009",
    "kind": "titlepage",
    "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "front"
   }
- ]
+ ],
+ "frontispiece": "p0008-1"
 }

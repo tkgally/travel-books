@@ -1,0 +1,443 @@
+[ FAIL (2)] meta: book.json: required fields present and sane
+            - book.json: missing 'regions'
+            - book.json: missing 'summary'
+[ FAIL (1)] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+            - p0103: illegible mark 〓: '[[caption]] Italian peasant〓 〓〓〓〓rning from market-day in the communal'
+[FAIL (111)] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+            - book.json divisions entry matches no division start: at p0005 n 1
+            - missing image file for p0008-1 (portrait photograph of the author in a dark suit and striped tie, with his facsimile signature below)
+            - missing image file for p0009-1 (publisher's device of an open book before a radiant sun, in a square border of leaves)
+            - missing image file for p0029-1 (a man in a bowler hat, striped shirt and braces standing in a yard before a long barn)
+            - missing image file for p0029-2 (a man with close-cropped hair sitting on a rail outside a building with an arched porch, his hat on a post beside him)
+            - missing image file for p0036-1 (three women in shawls standing on a cobbled street corner beside brick buildings)
+            - missing image file for p0036-2 (a bearded sailor in a cap holding a paintbrush on the deck of a ship above wooden cattle-pens)
+            - missing image file for p0045-1 (a man driving a small cart drawn by dogs along a tree-lined road)
+            - missing image file for p0045-2 (women washing clothes on a roofed floating laundry moored in a river)
+            - missing image file for p0060-1 (canal-boats loaded with lumber on a wide river, with a bridge and city buildings beyond)
+            - missing image file for p0060-2 (a broad straight country road lined with trees, running to the horizon)
+            - missing image file for p0065-1 (a man with a walking stick and a pack on his back walking along a road past a house with vines)
+            - missing image file for p0065-2 (two men in hats carrying coats and bundles, standing on a paved footway beside a stone wall and a road)
+            - missing image file for p0088-1 (a bearded man in a cap and ragged clothes standing against a wall beside a panelled door)
+            - missing image file for p0088-2 (a gondolier in a hat and dark suit standing at his oar on the stern of a gondola)
+            - missing image file for p0093-1 (three women carrying water jars along a village road, stone houses behind them)
+            - missing image file for p0093-2 (two robed friars with rope girdles walking on a cobbled street, a man in uniform and a boy at the left)
+            - missing image file for p0103-1 (photograph of long-horned white oxen yoked to carts on open ground, with a woman at left and houses behind)
+            - missing image file for p0103-2 (photograph of three peasants riding donkeys along a country road, with trees and hills behind)
+            - missing image file for p0115-1 (peasants driving mules laden with wooden tubs along a country road, a flat-topped hill behind)
+            - missing image file for p0115-2 (a girl standing at a work-bench under a vine trellis in a tile yard, with rows of tiles drying on the ground and a man behind)
+            - missing image file for p0135-1 (photograph of a man in a cap and corduroy suit standing on a paved street, with carts and trees behind)
+            - missing image file for p0135-2 (photograph of a woman in a long dark skirt and a man in a cap standing on an open road, with trees behind)
+            - missing image file for p0157-1 (photograph of a young man in cap, jacket and worn trousers standing with hands in pockets on open ground, buildings behind)
+            - missing image file for p0172-1 (a road winding along a bare, rocky mountainside, with a lone rider in the distance)
+            - missing image file for p0172-2 (a camel loaded with stone being led by a rope past a building and a wall)
+            - missing image file for p0180-1 (Photograph of a broad street in Damascus with men walking, a laden camel, and shops under awnings)
+            - missing image file for p0180-2 (Photograph of a wood-turner seated at his low bench, working a stick with a bow among wood shavings)
+            - missing image file for p0189-1 (veiled women walking across a stone-paved open space, with a large building at left and a hillside town beyond)
+            - missing image file for p0189-2 (crowded graveyard with carved, inscribed headstones and shrubs growing among the tombs)
+            - missing image file for p0200-1 (photograph of the village of Tyre seen across a stretch of sand and scrub, with low buildings and a minaret on the horizon)
+            - missing image file for p0200-2 (photograph of a man in a headdress ploughing a field with a pair of yoked oxen)
+            - missing image file for p0209-1 (a road-repair gang of women carrying baskets on their heads and backs in open country)
+            - missing image file for p0209-2 (three men wearing fezzes standing on a grassy hilltop, the middle one holding a cane)
+            - missing image file for p0231-1 (two Arab men in robes and headcloths standing side by side on a stony road)
+            - missing image file for p0231-2 (a robed official in white with a staff and his dark-robed servant turning away their faces, another man in the foreground)
+            - missing image file for p0240-1 (view over the rooftops and domes of Jerusalem toward a hillside with a tower)
+            - missing image file for p0240-2 (street sellers seated behind baskets and a table of oranges, with a tray of bread at the right)
+            - missing image file for p0245-1 (a porter carrying a long iron beam on his back along a road beside a building under construction)
+            - missing image file for p0245-2 (two bearded men in long dark coats and hats walking along a street of shops, with other passers-by behind them)
+            - missing image file for p0251-1 (a sailing boat with tall lateen sails on the Nile, low hills behind)
+            - missing image file for p0251-2 (two runners in white ahead of a line of horse-drawn carriages before a long shuttered building in Cairo)
+            - missing image file for p0260-1 (an Arab gardener in a white robe standing among trees and shrubs)
+            - missing image file for p0260-2 (a man in a cap and light jacket standing in a Cairo street, with passers-by, a cart and buildings behind him)
+            - missing image file for p0265-1 (photograph of men seated on wooden benches and chairs outside a café in a sunlit street, one smoking a water-pipe, with others standing nearby)
+            - missing image file for p0271-1 (photograph of a domed mosque with a minaret in the desert, with a line of camels passing in front)
+            - missing image file for p0280-1 (robed and turbaned men working with spinning wheels and trestles on open desert ground, low hills behind)
+            - missing image file for p0280-2 (three men in hats standing before a stone building, the middle one in a long caped coat)
+            - missing image file for p0286-1 (photograph of a crowded open-air market with robed figures and laden donkeys, a row of tall palm trees behind)
+            - missing image file for p0289-1 (a veiled woman in a street of Alexandria carrying a large basket of oranges on her head)
+            - missing image file for p0289-2 (a man in a long robe standing on the stones at the top of the largest pyramid, with another pyramid behind him)
+            - missing image file for p0293-1 (a man working a shadoof beside a canal, with palm trees and prickly pear on the bank)
+            - missing image file for p0293-2 (view down into a barren valley with cliffs, paths and tomb entrances, seen from the hills above)
+            - missing image file for p0299-1 (photograph of a water-carrier with a stick and a full goatskin on his back, walking in a sunlit street)
+            - missing image file for p0305-1 (the massive stone pylons and gateway of the temple at Karnak, with rows of sphinxes and a donkey in front)
+            - missing image file for p0312-1 (photograph of villagers beside a mud hut roofed with reeds, with palm trees behind)
+            - missing image file for p0317-1 (Arab passengers seated on the shaded deck of a Nile steamer)
+            - missing image file for p0317-2 (two bearded Greek priests in black robes and tall hats on a ship's deck, one seated on a chair, one standing)
+            - missing image file for p0324-1 (a steamship at anchor, with a man standing in a rowing boat in the foreground)
+            - missing image file for p0324-2 (travelers standing and sitting among bundles of baggage beside a building)
+            - missing image file for p0339-1 (photograph of men in an outrigger canoe on calm water, with palm trees and a spit of land spread with laundry behind)
+            - missing image file for p0339-2 (photograph of two road-repairers beside a heap of broken stone on a road lined with palm trees)
+            - missing image file for p0352-1 (women in skirts and short white waists standing and squatting among baskets under a large tree)
+            - missing image file for p0352-2 (a woman filling a round jar at a street water-pump, a small child crouching beneath, other children standing by)
+            - missing image file for p0355-1 (a woman standing on a mat before a long thatched hut)
+            - missing image file for p0355-2 (three men standing on a road beside an open shelter with a thatch roof, trees behind)
+            - missing image file for p0359-1 (photograph of a small Singhalese child standing and holding a bowl, between two adults)
+            - missing image file for p0359-2 (photograph of a yogi in a striped waistcloth standing on a road lined with palm trees)
+            - missing image file for p0363-1 (Photograph of men making roof-tiles at a table beside a thatched hut, with palm trees behind)
+            - missing image file for p0363-2 (Photograph of robed priests with umbrellas and a smiling man in white standing in a street)
+            - missing image file for p0371-1 (rickshaw men with umbrellas and a row of rickshaws on a street in Colombo)
+            - missing image file for p0371-2 (five men in hats seated on a bench in a garden)
+            - missing image file for p0386-1 (photograph of an elephant standing beside a man in white clothing under a tree)
+            - missing image file for p0386-2 (photograph of a man in a white jacket and dark hat standing on a road beside a bamboo fence, with another man and a street lamp behind)
+            - missing image file for p0398-1 (photograph of a bare-chested man with a caste-mark on his forehead standing in a street, with other men and a cart behind him)
+            - missing image file for p0403-1 (travellers in turbans with baggage on a station platform beside a long train)
+            - missing image file for p0403-2 (a barber squatting on open ground shaving a man, with bystanders, trees and a thatched hut behind)
+            - missing image file for p0412-1 (two men standing beside a rickshaw on a road)
+            - missing image file for p0412-2 (a basket-weaver seated on the ground under a tree, with finished baskets beside him)
+            - missing image file for p0429-1 (people walking along a broad open road lined with palm trees)
+            - missing image file for p0433-1 (temple entrance with a tall column in front, a tiered domed roof behind, and people in the square)
+            - missing image file for p0437-1 (three figures in white garments walking across an open square, with crowds and buildings behind)
+            - missing image file for p0437-2 (a man weighing wood on a large hanging balance beside a thatched hut, with piles of firewood behind)
+            - missing image file for p0453-1 (large domed granary with an outer stairway curving up its side)
+            - missing image file for p0453-2 (women carrying loads on their heads before an arched city gate)
+            - missing image file for p0458-1 (photograph of stone steps descending past tall buildings to the river at Benares)
+            - missing image file for p0467-1 (the Taj Mahal seen along its reflecting pool, with trees and small cypresses on either side)
+            - missing image file for p0472-1 (photograph of a crowd of men, women and children at an open-air market before a row of low buildings)
+            - missing image file for p0472-2 (photograph of a barefoot man in a white cap sprinkling water on a street from a skin bag)
+            - missing image file for p0475-1 (a covered two-wheeled cart drawn by a bullock in a street before a long low building)
+            - missing image file for p0475-2 (women in wrapped garments standing by a wall, one drinking from a cocoanut, with a basket of cocoanuts behind her)
+            - missing image file for p0505-1 (two bungalows with peaked roofs on a wooded rise, with banana plants and palms)
+            - missing image file for p0505-2 (a woman standing with vessels beside a stone-lined water tank, a thatched house behind)
+            - missing image file for p0560-1 (photograph of a turbaned carrier holding a large load, walking barefoot up a sandy bank beside a shallow river)
+            - missing image file for p0569-1 (a man in a sun helmet standing among dense jungle undergrowth, with tall trees behind)
+            - missing image file for p0579-1 (two laden elephants with riders coming along a jungle path)
+            - missing image file for p0579-2 (the author standing beside three barefoot men, two in uniform, on a rock at the edge of the jungle)
+            - missing image file for p0583-1 (a canal lined with tile-roofed houses and crowded with moored boats)
+            - missing image file for p0599-1 (swimmers in a large pool, with people on the tree-lined bank)
+            - missing image file for p0599-2 (three women bending at work in a flooded rice-field, with a hill behind)
+            - missing image file for p0604-1 (a coolie in a conical straw hat pulling a loaded two-wheeled cart along a street)
+            - missing image file for p0604-2 (two small Japanese children beside a large stone-block wall on a street)
+            - missing image file for p0611-1 (a Japanese woman in a kimono and sandals holding a parasol, standing on open ground with trees behind)
+            - missing image file for p0619-1 (photograph of boats on a canal beside a street of low tiled houses, with coolies on the bank)
+            - missing image file for p0623-1 (Nagoya castle seen across its moat, with stone walls and tall trees)
+            - missing image file for p0623-2 (two people laying out fish on a large slatted drying frame beside wooden buildings)
+            - missing image file for p0628-1 (a uniformed railway employee standing barefoot beside four children on a track)
+            - missing image file for p0628-2 (fishermen hauling ropes along a road by the bay, with a child standing behind)
+            - missing image file for p0635-1 (a two-storey building with a balcony behind trees, hedges and a gate, a person in a hat standing in the road)
+            - missing image file for p0635-2 (two men and a woman carrying a child on her back walking across a paved temple ground, with a stone lantern and trees behind)
+            - missing image file for p0643-1 (a Yokohama street hung with Japanese and American flags, a man with a parasol walking in the foreground)
+[ FAIL (1)] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+            - JSON→ODT text: texts differ from character 257: …tlesmêmes.JeanJacquesRousseau.NEWYORKTHECENTURYCO.1910HarryA… / …tlesmêmes.JeanJacquesRousseau.[Illustration:publisher'sdevic…
+[ FAIL (5)] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+            - text: …'side the walls Italian peasant〓 〓〓〓〓rning from market-day in '…
+            - text: …'de the walls Italian peasant〓 〓〓〓〓rning from market-day in th'…
+            - text: …'e the walls Italian peasant〓 〓〓〓〓rning from market-day in the'…
+            - text: …' the walls Italian peasant〓 〓〓〓〓rning from market-day in the '…
+            - text: …'the walls Italian peasant〓 〓〓〓〓rning from market-day in the c'…
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[FAIL (110)] links: every link inside the book's web pages and EPUB has a target
+            - web 12.html: missing image 'images/p0251-1.jpg'
+            - web 12.html: missing image 'images/p0251-2.jpg'
+            - web 12.html: missing image 'images/p0260-1.jpg'
+            - web 12.html: missing image 'images/p0260-2.jpg'
+            - web 12.html: missing image 'images/p0265-1.jpg'
+            - web 12.html: missing image 'images/p0271-1.jpg'
+            - web 12.html: missing image 'images/p0280-1.jpg'
+            - web 12.html: missing image 'images/p0280-2.jpg'
+            - web 12.html: missing image 'images/p0286-1.jpg'
+            - web 25.html: missing image 'images/p0635-1.jpg'
+            - web 25.html: missing image 'images/p0635-2.jpg'
+            - web 25.html: missing image 'images/p0643-1.jpg'
+            - web 01.html: missing image 'images/p0009-1.jpg'
+            - web 01.html: missing image 'images/p0008-1.jpg'
+            - web 18.html: missing image 'images/p0429-1.jpg'
+            - web 18.html: missing image 'images/p0433-1.jpg'
+            - web 18.html: missing image 'images/p0437-1.jpg'
+            - web 18.html: missing image 'images/p0437-2.jpg'
+            - web 23.html: missing image 'images/p0579-1.jpg'
+            - web 23.html: missing image 'images/p0579-2.jpg'
+            - web 23.html: missing image 'images/p0583-1.jpg'
+            - web 05.html: missing image 'images/p0060-1.jpg'
+            - web 05.html: missing image 'images/p0060-2.jpg'
+            - web 05.html: missing image 'images/p0065-1.jpg'
+            - web 05.html: missing image 'images/p0065-2.jpg'
+            - web 24.html: missing image 'images/p0599-1.jpg'
+            - web 24.html: missing image 'images/p0599-2.jpg'
+            - web 24.html: missing image 'images/p0604-1.jpg'
+            - web 24.html: missing image 'images/p0604-2.jpg'
+            - web 24.html: missing image 'images/p0611-1.jpg'
+            - web 24.html: missing image 'images/p0619-1.jpg'
+            - web 24.html: missing image 'images/p0623-1.jpg'
+            - web 24.html: missing image 'images/p0623-2.jpg'
+            - web 24.html: missing image 'images/p0628-1.jpg'
+            - web 24.html: missing image 'images/p0628-2.jpg'
+            - web 08.html: missing image 'images/p0135-1.jpg'
+            - web 08.html: missing image 'images/p0135-2.jpg'
+            - web 09.html: missing image 'images/p0157-1.jpg'
+            - web 09.html: missing image 'images/p0172-1.jpg'
+            - web 09.html: missing image 'images/p0172-2.jpg'
+            - web 04.html: missing image 'images/p0029-1.jpg'
+            - web 04.html: missing image 'images/p0029-2.jpg'
+            - web 04.html: missing image 'images/p0036-1.jpg'
+            - web 04.html: missing image 'images/p0036-2.jpg'
+            - web 04.html: missing image 'images/p0045-1.jpg'
+            - web 04.html: missing image 'images/p0045-2.jpg'
+            - web 07.html: missing image 'images/p0103-1.jpg'
+            - web 07.html: missing image 'images/p0103-2.jpg'
+            - web 07.html: missing image 'images/p0115-1.jpg'
+            - web 07.html: missing image 'images/p0115-2.jpg'
+            - web 22.html: missing image 'images/p0560-1.jpg'
+            - web 22.html: missing image 'images/p0569-1.jpg'
+            - web 11.html: missing image 'images/p0231-1.jpg'
+            - web 11.html: missing image 'images/p0231-2.jpg'
+            - web 11.html: missing image 'images/p0240-1.jpg'
+            - web 11.html: missing image 'images/p0240-2.jpg'
+            - web 11.html: missing image 'images/p0245-1.jpg'
+            - web 11.html: missing image 'images/p0245-2.jpg'
+            - web 14.html: missing image 'images/p0324-1.jpg'
+            - web 14.html: missing image 'images/p0324-2.jpg'
+            - web 15.html: missing image 'images/p0339-1.jpg'
+            - web 15.html: missing image 'images/p0339-2.jpg'
+            - web 15.html: missing image 'images/p0352-1.jpg'
+            - web 15.html: missing image 'images/p0352-2.jpg'
+            - web 15.html: missing image 'images/p0355-1.jpg'
+            - web 15.html: missing image 'images/p0355-2.jpg'
+            - web 15.html: missing image 'images/p0359-1.jpg'
+            - web 15.html: missing image 'images/p0359-2.jpg'
+            - web 15.html: missing image 'images/p0363-1.jpg'
+            - web 15.html: missing image 'images/p0363-2.jpg'
+            - web 10.html: missing image 'images/p0180-1.jpg'
+            - web 10.html: missing image 'images/p0180-2.jpg'
+            - web 10.html: missing image 'images/p0189-1.jpg'
+            - web 10.html: missing image 'images/p0189-2.jpg'
+            - web 10.html: missing image 'images/p0200-1.jpg'
+            - web 10.html: missing image 'images/p0200-2.jpg'
+            - web 10.html: missing image 'images/p0209-1.jpg'
+            - web 10.html: missing image 'images/p0209-2.jpg'
+            - web 13.html: missing image 'images/p0289-1.jpg'
+            - web 13.html: missing image 'images/p0289-2.jpg'
+            - web 13.html: missing image 'images/p0293-1.jpg'
+            - web 13.html: missing image 'images/p0293-2.jpg'
+            - web 13.html: missing image 'images/p0299-1.jpg'
+            - web 13.html: missing image 'images/p0305-1.jpg'
+            - web 13.html: missing image 'images/p0312-1.jpg'
+            - web 13.html: missing image 'images/p0317-1.jpg'
+            - web 13.html: missing image 'images/p0317-2.jpg'
+            - web 21.html: missing image 'images/p0505-1.jpg'
+            - web 21.html: missing image 'images/p0505-2.jpg'
+            - web 16.html: missing image 'images/p0371-1.jpg'
+            - web 16.html: missing image 'images/p0371-2.jpg'
+            - web 16.html: missing image 'images/p0386-1.jpg'
+            - web 16.html: missing image 'images/p0386-2.jpg'
+            - web 17.html: missing image 'images/p0398-1.jpg'
+            - web 17.html: missing image 'images/p0403-1.jpg'
+            - web 17.html: missing image 'images/p0403-2.jpg'
+            - web 17.html: missing image 'images/p0412-1.jpg'
+            - web 17.html: missing image 'images/p0412-2.jpg'
+            - web 19.html: missing image 'images/p0453-1.jpg'
+            - web 19.html: missing image 'images/p0453-2.jpg'
+            - web 19.html: missing image 'images/p0458-1.jpg'
+            - web 19.html: missing image 'images/p0467-1.jpg'
+            - web 19.html: missing image 'images/p0472-1.jpg'
+            - web 19.html: missing image 'images/p0472-2.jpg'
+            - web 19.html: missing image 'images/p0475-1.jpg'
+            - web 19.html: missing image 'images/p0475-2.jpg'
+            - web 06.html: missing image 'images/p0088-1.jpg'
+            - web 06.html: missing image 'images/p0088-2.jpg'
+            - web 06.html: missing image 'images/p0093-1.jpg'
+            - web 06.html: missing image 'images/p0093-2.jpg'
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[FAIL (30)] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/01.xhtml(14,135): Referenced resource "OEBPS/images/p0009-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/01.xhtml(18,150): Referenced resource "OEBPS/images/p0008-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/04.xhtml(37,135): Referenced resource "OEBPS/images/p0029-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/04.xhtml(38,167): Referenced resource "OEBPS/images/p0029-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/04.xhtml(66,130): Referenced resource "OEBPS/images/p0036-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/04.xhtml(67,143): Referenced resource "OEBPS/images/p0036-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/04.xhtml(115,114): Referenced resource "OEBPS/images/p0045-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/04.xhtml(116,118): Referenced resource "OEBPS/images/p0045-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/05.xhtml(43,137): Referenced resource "OEBPS/images/p0060-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/05.xhtml(44,120): Referenced resource "OEBPS/images/p0060-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/05.xhtml(62,144): Referenced resource "OEBPS/images/p0065-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/05.xhtml(63,152): Referenced resource "OEBPS/images/p0065-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/06.xhtml(78,138): Referenced resource "OEBPS/images/p0088-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/06.xhtml(79,130): Referenced resource "OEBPS/images/p0088-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/06.xhtml(113,128): Referenced resource "OEBPS/images/p0093-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/06.xhtml(114,152): Referenced resource "OEBPS/images/p0093-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/07.xhtml(40,156): Referenced resource "OEBPS/images/p0103-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/07.xhtml(41,143): Referenced resource "OEBPS/images/p0103-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/07.xhtml(113,143): Referenced resource "OEBPS/images/p0115-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/07.xhtml(114,175): Referenced resource "OEBPS/images/p0115-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/08.xhtml(47,152): Referenced resource "OEBPS/images/p0135-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/08.xhtml(48,155): Referenced resource "OEBPS/images/p0135-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/09.xhtml(61,172): Referenced resource "OEBPS/images/p0157-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/09.xhtml(112,132): Referenced resource "OEBPS/images/p0172-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/09.xhtml(113,122): Referenced resource "OEBPS/images/p0172-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/10.xhtml(13,147): Referenced resource "OEBPS/images/p0180-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/10.xhtml(14,149): Referenced resource "OEBPS/images/p0180-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/10.xhtml(49,160): Referenced resource "OEBPS/images/p0189-1.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/10.xhtml(50,136): Referenced resource "OEBPS/images/p0189-2.jpg" could not be found in the EPUB.
+            - ERROR(RSC-007): /tmp/preflight-44qc9_u1/books/vagabond-journey-around-the-world-franck/vagabond-journey-around-the-world-franck.epub/OEBPS/text/10.xhtml(94,172): Referenced resource "OEBPS/images/p0200-1.jpg" could not be found in the EPUB.
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ FAIL (1)] audit: book.json records the re-transcription check of this version, every error found fixed
+            - book.json "audit" must record this version: {"method": "retranscription", "version", "date", "pages", "words", "differences", "errors", "fixed"} (tools/quality_audit.py report --final)
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0034: … such undertak-|ings, a forty-m… (hyphen removed; check)
+            - hyphen join at p0144: …rest of the de-|serters. But th… (hyphen removed; check)
+            - hyphen join at p0164: …rinning, smirk-|ing, running fr… (hyphen removed; check)
+            - hyphen join at p0370: …are. Small hin-|drance these, h… (hyphen removed; check)
+            - hyphen join at p0391: …s. But why pro-|long the argume… (hyphen removed; check)
+            - hyphen join at p0402: … several canoe-|shaped sacks ma… (hyphen removed; check)
+            - hyphen join at p0484: …ome after kang-|aroos, and I’ve… (hyphen removed; check)
+            - hyphen join at p0490: …e more convinc-|ingly. The Iris… (hyphen removed; check)
+            - hyphen join at p0546: …low pair of ox-|fords. But even… (hyphen removed; check)
+            - hyphen join at p0565: … the path well-|marked; but wha… (hyphen removed; check) — the book prints “well-marked” elsewhere: keep_hyphens?
+            - hyphen join at p0568: …of this tumble-|down thorp on t… (hyphen removed; check) — the book prints “tumble-down” elsewhere: keep_hyphens?
+            - hyphen join at p0573: …rmed into chan-|ticleers during… (hyphen removed; check)
+            - hyphen join at p0575: …to a snag equi-|distant from ei… (hyphen removed; check) — the book prints “equi-distant” elsewhere: keep_hyphens?
+            - (and 42 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0446: closing ” with no opening “: 'The sergeant wrote the words slowly and solemnly at my compa'
+            - p0497: closing ” with no opening “: 'White men come rarely to Chittagong. Chatting, like social e'
+            - p0596: closing ” with no opening “: 'SET me down at the Sailors’ Home,” I ordered, stepping into '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] image-splits-open: a picture after text that ends without a stop (a comma, a hyphen, a word such as “for”), whatever follows: a sentence split before a capital, a dash or a quotation? (review after 250 books)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0013: 'Wanderings in Japan 462'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[ look (1)] copyright-note: a JATSI book with someone known to have died after 1955, and no note on the copyright term (notes/jatsi.md)
+            - book.json notes_on_text: no note on the copyright term, though Harry A. Franck died in 1962 (life plus 70 years ends with 2032)
+[       ok] site-tags: book.json text shown on the site: no markup (<i>, [[…]]): the site shows it as typed
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[ FAIL (1)] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+            - images/cover.jpg is missing (the front cover if the title is clearly readable on it, otherwise the title page)
+[look (20)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0008, p0009, p0013, p0015, p0016, p0017…); à (p0052, p0061, p0119, p0130, p0248, p0308…); á (p0511); ă (p0511)
+            - americajin: americajin (p0606); americajín (p0621)
+            - c: c (p0027, p0028, p0050, p0056, p0071, p0338…); ç (p0117)
+            - do: do (p0018, p0031, p0040, p0041, p0050, p0058…); dö (p0520); dō (p0554, p0558)
+            - e: e (p0076, p0222, p0309, p0327, p0332, p0333…); è (p0080, p0090, p0091, p0098, p0101)
+            - he: he (p0015, p0016, p0019, p0027, p0028, p0031…); hé (p0121, p0186)
+            - hola: holà (p0058); hóla (p0126)
+            - hotel: hotel (p0015, p0016, p0026, p0029, p0033, p0068…); hôtel (p0121)
+            - la: la (p0053, p0061, p0062, p0079, p0101, p0107…); là (p0056, p0063, p0117)
+            - melee: mélée (p0133, p0134); mêlée (p0027)
+            - miserable: miserable (p0016, p0044, p0092, p0106, p0114, p0161…); misérable (p0056, p0241)
+            - neglige: negligé (p0332); négligé (p0132)
+            - perche: perche (p0077); perché (p0099)
+            - qua: qua (p0402); quà (p0090)
+            - rade: rade (p0486); râde (p0123, p0143)
+            - refuges: refuges (p0230); réfuges (p0073)
+            - said: said (p0037, p0049, p0051, p0062, p0071, p0077…); saïd (p0017, p0145, p0146, p0148, p0149, p0167…)
+            - sais: sais (p0016, p0251); saïs (p0269, p0473)
+            - scene: scene (p0025, p0032, p0072, p0081, p0112, p0138…); scène (p0348)
+            - shanghaied: shanghaied (p0510); shanghaïed (p0637)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (55)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0025: “crossin” — “crossing” is common (2201; a letter dropped or transposed?)
+            - p0028: “wavin” — “waving” is common (858; a letter dropped or transposed?)
+            - p0028: “bleedin” — “bleeding” is common (193; a letter dropped or transposed?)
+            - p0028: “travelin” — “traveling” is common (399; a letter dropped or transposed?)
+            - p0076: “dritt” — “drift” is common (420)
+            - p0076: “andate” — “mandate” is common (43; a letter dropped or transposed?)
+            - p0107: “bere” — “here” is common (26603)
+            - p0109: “liter” — “litter” is common (188; a letter dropped or transposed?)
+            - p0145: “polishin” — “polishing” is common (96; a letter dropped or transposed?)
+            - p0160: “discus” — “discuss” is common (267; a letter dropped or transposed?)
+            - p0194: “solider” — “soldier” is common (1546; a letter dropped or transposed?)
+            - p0201: “feluca” — “felucca” is common (63; a letter dropped or transposed?)
+            - p0234: “sait” — “salt” is common (1934)
+            - p0250: “roh” — “rob” is common (201)
+            - p0310: “taped” — “tapped” is common (108; a letter dropped or transposed?)
+            - p0328: “omeward” — “homeward” is common (493; a letter dropped or transposed?)
+            - p0345: “longin” — “longing” is common (386; a letter dropped or transposed?)
+            - p0348: “encouragemen” — “encouragement” is common (351; a letter dropped or transposed?)
+            - p0369: “playin” — “playing” is common (1660; a letter dropped or transposed?)
+            - p0376: “climbin” — “climbing” is common (1001; a letter dropped or transposed?)
+            - p0392: “shinin” — “shining” is common (1301; a letter dropped or transposed?)
+            - p0392: “onest” — “honest” is common (991; a letter dropped or transposed?)
+            - p0439: “manœuver” — “manœuvre” is common (103; a letter dropped or transposed?)
+            - p0443: “learnin” — “learning” is common (1196; a letter dropped or transposed?)
+            - p0460: “scrubbin” — “scrubbing” is common (85; a letter dropped or transposed?)
+            - p0460: “hangin” — “hanging” is common (1884; a letter dropped or transposed?)
+            - p0460: “laborin” — “laboring” is common (140; a letter dropped or transposed?)
+            - p0460: “steamin” — “steaming” is common (651; a letter dropped or transposed?)
+            - p0465: “knoked” — “knocked” is common (641; a letter dropped or transposed?)
+            - p0465: “draged” — “dragged” is common (777; a letter dropped or transposed?)
+            - p0479: “thon” — “thou” is common (910)
+            - p0485: “landin” — “landing” is common (1988; a letter dropped or transposed?)
+            - p0486: “payin” — “paying” is common (1153; a letter dropped or transposed?)
+            - p0486: “hunder” — “thunder” is common (894; a letter dropped or transposed?)
+            - p0486: “farthin” — “farthing” is common (154; a letter dropped or transposed?)
+            - p0486: “tuched” — “touched” is common (1300; a letter dropped or transposed?)
+            - p0486: “huggin” — “hugging” is common (61; a letter dropped or transposed?)
+            - p0487: “ilder” — “wilder” is common (192; a letter dropped or transposed?)
+            - p0487: “larned” — “learned” is common (2889; a letter dropped or transposed?)
+            - p0487: “cuntries” — “countries” is common (2780; a letter dropped or transposed?)
+            … 15 more (-v)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] line-breaks: a paragraph line that ends without a stop, followed on the next line by one that starts in lower case: a stray line break splitting a paragraph?
+[       ok] lines-above-heading: a picture above a line of text above a chapter heading, after a left-out division: the picture is in no edition
+[       ok] omitted-edges: the edges of a division left out of the reading editions: lines above its # heading on its first page (they end the division before), and # headings after the start of advertisements, index or back matter with no divisions entry (each becomes a reading chapter)
+[       ok] running-heads: a heading at a page top that repeats a heading of the page before: a running head typed as a heading?
+[ look (6)] doubled-words: a word repeated with nothing between (“of of”), on a page or across a page join: a printer's doubling to mark [[corr]], or a misreading
+            - p0078: “Chow Chow” in …tention to the merits of Chow Chow Chewing G…
+            - p0078: “Yum Yum” in …Chow Chewing Gum, or the Yum Yum Burlesque…
+            - p0373: “Sing Sing” in …that he had escaped from Sing Sing after ser…
+            - p0373: “Sing Sing” in …his ability to get into Sing Sing. He was c…
+            - p0389: “Sing Sing” in …he erstwhile resident of Sing Sing some cons…
+            - p0593: “Sing Sing” in …us for his adventures in Sing Sing and India…
+[       ok] image-titles: a picture whose description names a lettered title or caption but which has no [[caption]] line: is the title in the crop, and in the text?
+[       ok] invisible: invisible characters in the page files (soft hyphen U+00AD, zero-width spaces and joiners, BOM, other format or control characters): a model's line-end hyphen or a pasted character?
+[look (41)] closed-compounds: a word typed closed up (“sightseeing”) that the same book also has with a hyphen (“sight-seeing”): a line-end hyphen of a compound dropped by the models? Look at each on the scan
+            - p0039: “runaway” (the book also has it hyphenated, 1×)
+            - p0040: “homemade” (the book also has it hyphenated, 5×)
+            - p0040: “passerby” (the book also has it hyphenated, 6×)
+            - p0043: “canalside” (the book also has it hyphenated, 1×)
+            - p0043: “overburdened” (the book also has it hyphenated, 3×)
+            - p0067: “makeup” (the book also has it hyphenated, 5×)
+            - p0068: “fireplace” (the book also has it hyphenated, 6×)
+            - p0074: “stagecoaches” (the book also has it hyphenated, 1×)
+            - p0075: “overdrawn” (the book also has it hyphenated, 1×)
+            - p0083: “passerby” (the book also has it hyphenated, 6×)
+            - p0159: “upturned” (the book also has it hyphenated, 1×)
+            - p0160: “incoming” (the book also has it hyphenated, 1×)
+            - p0170: “overburdened” (the book also has it hyphenated, 3×)
+            - p0177: “everchanging” (the book also has it hyphenated, 1×)
+            - p0177: “pigeonhole” (the book also has it hyphenated, 1×)
+            - p0187: “coattails” (the book also has it hyphenated, 3×)
+            - p0188: “woebegone” (the book also has it hyphenated, 1×)
+            - p0193: “crosslegged” (the book also has it hyphenated, 4×)
+            - p0219: “kowtow” (the book also has it hyphenated, 1×)
+            - p0253: “merrymakers” (the book also has it hyphenated, 1×)
+            - p0261: “secondhand” (the book also has it hyphenated, 2×)
+            - p0267: “barelegged” (the book also has it hyphenated, 2×)
+            - p0274: “redcoats” (the book also has it hyphenated, 2×)
+            - p0327: “necktie” (the book also has it hyphenated, 1×)
+            - p0382: “pellmell” (the book also has it hyphenated, 3×)
+            - p0445: “crossroad” (the book also has it hyphenated, 2×)
+            - p0456: “homemade” (the book also has it hyphenated, 5×)
+            - p0456: “widespread” (the book also has it hyphenated, 1×)
+            - p0463: “guidebook” (the book also has it hyphenated, 1×)
+            - p0470: “outlived” (the book also has it hyphenated, 1×)
+            - p0502: “housewalls” (the book also has it hyphenated, 1×)
+            - p0503: “overburdened” (the book also has it hyphenated, 3×)
+            - p0519: “bathroom” (the book also has it hyphenated, 1×)
+            - p0581: “subagent” (the book also has it hyphenated, 1×)
+            - p0588: “daydreams” (the book also has it hyphenated, 2×)
+            - p0606: “singsong” (the book also has it hyphenated, 1×)
+            - p0607: “starlit” (the book also has it hyphenated, 1×)
+            - p0613: “pellmell” (the book also has it hyphenated, 3×)
+            - p0614: “crosslegged” (the book also has it hyphenated, 4×)
+            - p0629: “lookout” (the book also has it hyphenated, 3×)
+            … 1 more (-v)
+[       ok] after-block: a paragraph after </verse> or </blockquote> that starts in lower case without [[cont]]: the sentence runs on after the quotation (flush left in print)?
+[       ok] italic-figures: an ordinal or size typed wholly in italics (<i>26th</i>, <i>8vo</i>): the print usually sets the figures upright and only the letters italic; look at each on the scan
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] toc-titles: a chapter with a `title` in book.json and a printed summary, in a book whose contents show summaries ("toc": {"subtitles": "all"}): its entry has no summary; drop the title or give a toc_title
+[       ok] two-subtitles: a chapter with two or more summary paragraphs and no `toc_title`: its contents entry shows only the first
+[       ok] images: image files not used by any page
+[       ok] hidden-leaves: book.json source has no "hidden_leaves": copy the list from prep_pages.py's leaves.json (an empty list if none), or links to the scan can be a page off
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight FAIL: vagabond-journey-around-the-world-franck v1 — 262 to fix, 0 waived; to look at: hyphen-joins 14, quote-balance 3, contents 1, copyright-note 1, accents 20, rare-forms 55, doubled-words 6, closed-compounds 41 — tools@ad3b9a5e8 2027-01-02
