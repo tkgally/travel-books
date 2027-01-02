@@ -1,0 +1,218 @@
+{
+ "id": "captain-musafirs-rambles-malleson",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "Captain Musafir’s Rambles in Alpine Lands",
+ "short_title": "Captain Musafir’s Rambles in Alpine Lands",
+ "authors": [
+  {
+   "name": "G. B. Malleson",
+   "sort": "Malleson, G. B.",
+   "born": 1825,
+   "died": 1898
+  }
+ ],
+ "place": "London",
+ "publisher": "W. H. Allen & Co.",
+ "year": 1884,
+ "edition_statement": "First edition",
+ "regions": [
+  "Austria",
+  "Germany",
+  "Switzerland",
+  "Italy"
+ ],
+ "period": "1863–64",
+ "summary": "G. B. Malleson, an officer of the army in India, tells of two Alpine holidays in the third person, as the journal of “Captain Musafir” (Persian for traveller). In 1863 he and his wife landed at Trieste and went by rail, carriage, steamer, and on foot through Gratz, Vienna, Linz, and the lakes of the Salzkammergut to Bavaria and Switzerland, where he climbed the Titlis. In 1864 he spent about a month with a friend, walking and driving from Salzburg through Tirol, over the Stelvio into Italy, and across the Bernina to Zurich. The three parts first appeared in the “Calcutta Review” and are addressed to Anglo-Indians, whose manners they discuss. They describe inns, prices, fishing, and a chamois hunt, and end with advice on clothing, maps, expenses, and learning languages.",
+ "source": {
+  "ia_identifier": "captainmusafirsr00mallrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   7,
+   8,
+   195,
+   196,
+   197,
+   198,
+   199
+  ]
+ },
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "contents"
+  },
+  {
+   "at": "p0024",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "toc_title": "I. From India to the Salzkammergut"
+  },
+  {
+   "at": "p0089",
+   "kind": "chapter",
+   "toc_title": "II. In Bavaria and Switzerland"
+  },
+  {
+   "at": "p0135",
+   "kind": "chapter",
+   "toc_title": "III. The Salzkammergut, Tirol, Northern Italy"
+  },
+  {
+   "at": "p0189",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0006-1",
+ "notes_on_text": [
+  "The three parts of the book are headed only by numbers in the text; their titles in the contents here are those of the printed contents. The shorter entries under them were added for this edition.",
+  "The plates are placed where they are bound in the scanned copy, which is not always the page given in the list of illustrations; the frontispiece is “The Krähmeyer’s House”. The illustrations are by G. Strangman Handcock.",
+  "A narrow strip at the edge of one plate (“The First Gosau Lake”) is cut off in the scan."
+ ],
+ "keep_hyphens": [
+  "p0034",
+  "p0075"
+ ],
+ "toc_entries": [
+  {
+   "at": "p0025",
+   "starts": "(WRITTEN IN 1867.)",
+   "title": "Anglo-Indians, and the routes home from India"
+  },
+  {
+   "at": "p0032",
+   "starts": "We gather from the journal that after",
+   "title": "Trieste, Miramare, and Lipizza, May 1863"
+  },
+  {
+   "at": "p0038",
+   "starts": "On the 18th May our travellers left",
+   "title": "The caves of Adelsberg, and Gratz"
+  },
+  {
+   "at": "p0043",
+   "starts": "The Musafirs left Gratz unwillingly",
+   "title": "Vienna, Linz, and Passau"
+  },
+  {
+   "at": "p0051",
+   "starts": "This lovely province of Austria",
+   "title": "Gmunden and the lakes of Langbath"
+  },
+  {
+   "at": "p0063",
+   "starts": "Walking the five miles back to Ebensee",
+   "title": "Ischl and the lake of Grundl"
+  },
+  {
+   "at": "p0075",
+   "starts": "It is the custom in Austria",
+   "title": "Alpine huts, boats, and fishing at the lake of Grundl"
+  },
+  {
+   "at": "p0079",
+   "starts": "At length it became necessary",
+   "title": "Hallstadt, Gosau, and Golling"
+  },
+  {
+   "at": "p0089",
+   "starts": "We left our friends the Musafirs",
+   "title": "Berchtesgaden, Unterstein, and the König’s See"
+  },
+  {
+   "at": "p0098",
+   "starts": "But to return. It had been agreed",
+   "title": "A chamois hunt on the Untersberg"
+  },
+  {
+   "at": "p0106",
+   "starts": "The distance from the little village",
+   "title": "Salzburg, Traunstein, and the Chiem-See"
+  },
+  {
+   "at": "p0112",
+   "starts": "Two days later the Musafirs went on",
+   "title": "Munich, Augsburg, Schaffhausen, and Lucerne"
+  },
+  {
+   "at": "p0118",
+   "starts": "But to return to the Musafirs.",
+   "title": "From Lucerne to the Engstlen Alp by night"
+  },
+  {
+   "at": "p0126",
+   "starts": "The next day some of the inmates",
+   "title": "The ascent of the Titlis"
+  },
+  {
+   "at": "p0130",
+   "starts": "Brienz, a rather uninteresting town",
+   "title": "Brienz, Grindelwald, the St. Gothard road, and Strasbourg"
+  },
+  {
+   "at": "p0135",
+   "starts": "The requests which have reached us",
+   "title": "Plan of the tour; Bamberg, Nuremberg, and Salzburg"
+  },
+  {
+   "at": "p0143",
+   "starts": "On the following morning the tour",
+   "title": "The Mond See and a night on the Schafberg"
+  },
+  {
+   "at": "p0152",
+   "starts": "An hour later the two travellers",
+   "title": "The Atter See, Langbath, and Traunkirchen"
+  },
+  {
+   "at": "p0157",
+   "starts": "We pass over the walk to the Traunfalls",
+   "title": "Ischl, the Grundl See, and Berchtesgaden"
+  },
+  {
+   "at": "p0163",
+   "starts": "In the afternoon the rain came down",
+   "title": "Wildbad Gastein and Innsbruck"
+  },
+  {
+   "at": "p0168",
+   "starts": "The weather became again threatening",
+   "title": "The Finstermünz and Stelvio passes, Bormio, and Puschiavo"
+  },
+  {
+   "at": "p0175",
+   "starts": "Next morning our travellers started",
+   "title": "The Bernina Pass, the Engadin, Ragatz, and Zurich"
+  },
+  {
+   "at": "p0180",
+   "starts": "We now proceed to indicate",
+   "title": "Clothing, maps, expenses, and languages"
+  }
+ ],
+ "omitted_from_reading": "The printed contents, the list of illustrations, and the advertisements at the end are in the JSON only."
+}

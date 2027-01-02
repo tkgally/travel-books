@@ -1,0 +1,36 @@
+# tess_compare: 175 pages; 16 word items; 14 pitch items; 0 empty items; 1 passage items
+## Passages
+p0052: twice?   the file has words tesseract does not read: “fine looking well boned strong backed …” (6 words)
+## Pages tesseract finds empty
+## Line pitch
+p0009: pitch 29 against the book's 47 (0.62): small type typed as body text?
+p0063: pitch 35 against the book's 47 (0.74): small type typed as body text?
+p0189: pitch 29 against the book's 47 (0.62): small type typed as body text?
+p0190: pitch 30 against the book's 47 (0.64): small type typed as body text?
+p0013: 24 lines set closer from y 655 (gap under 0.96 of the book's 47): small type typed as body text?
+p0014: 11 lines set closer from y 302 (gap under 0.96 of the book's 47): small type typed as body text?
+p0015: 32 lines set closer from y 304 (gap under 0.96 of the book's 47): small type typed as body text?
+p0016: 7 lines set closer from y 310 (gap under 0.96 of the book's 47): small type typed as body text?
+p0017: 33 lines set closer from y 293 (gap under 0.96 of the book's 47): small type typed as body text?
+p0018: 31 lines set closer from y 313 (gap under 0.96 of the book's 47): small type typed as body text?
+p0019: 32 lines set closer from y 314 (gap under 0.96 of the book's 47): small type typed as body text?
+p0020: 32 lines set closer from y 307 (gap under 0.96 of the book's 47): small type typed as body text?
+p0021: 32 lines set closer from y 301 (gap under 0.96 of the book's 47): small type typed as body text?
+p0022: 23 lines set closer from y 308 (gap under 0.96 of the book's 47): small type typed as body text?
+## Words
+p0013: print?   file “After”, tesseract “Arrer”
+p0016: print?   file “Eastern”, tesseract “Hastern”
+p0038: print?   file “necessary”, tesseract “necéssary”
+p0054: print?   file “Even”, tesseract “Hyen”
+p0077: print?   file “manœuvre”, tesseract “mancuvre,”
+p0096: print?   file “Eastern”, tesseract “Hastern”
+p0103: print?   file “Jäger”, tesseract “Jiiger”
+p0140: print?   file “Europe”, tesseract “Hurope,”
+p0148: print?   file “manœuvre”, tesseract “maneuvre”
+p0150: print?   file “manœuvre”, tesseract “mancuvre”
+p0153: print?   file “fête”, tesseract “féte”
+p0154: print?   file “Europe”, tesseract “Kurope.”
+p0168: print?   file “After”, tesseract “Aftei”
+p0173: print?   file “Jäger”, tesseract “Jiger”
+p0183: print?   file “never”, tesseract “neyer”
+p0190: print?   file “Six”, tesseract “Siz”
