@@ -1,0 +1,95 @@
+# tess_compare: 282 pages; 71 word items; 8 pitch items; 0 empty items; 11 passage items
+## Passages
+p0010: twice?   the file has words tesseract does not read: “first of chinese china ii european peking early …” (24 words)
+p0022: lost?    tesseract reads words the file lacks: “the first of chinese china ll …” (6 words)
+p0072: twice?   the file has words tesseract does not read: “water spout water fall water wheel …” (6 words)
+p0072: twice?   the file has words tesseract does not read: “humming bird mocking bird love bird …” (6 words)
+p0076: twice?   the file has words tesseract does not read: “than trebled these inflexions are the tones in …” (9 words)
+p0078: lost?    tesseract reads words the file lacks: “be gis at ai ais ai cha cha …” (12 words)
+p0091: lost?    tesseract reads words the file lacks: “fits ae mw en ns oy sy sel …” (20 words)
+p0110: lost?    tesseract reads words the file lacks: “teachers and taught md shy caadenaetlici sp our …” (11 words)
+p0110: twice?   the file has words tesseract does not read: “college two columns of the peking gazette …” (7 words)
+p0122: lost?    tesseract reads words the file lacks: “allegro maestoso sse et seal ore ps pa …” (42 words)
+p0209: twice?   the file has words tesseract does not read: “tea house san shan an’r ta pei ssŭ …” (14 words)
+## Pages tesseract finds empty
+## Line pitch
+p0006: pitch 40 against the book's 48 (0.83): small type typed as body text?
+p0063: pitch 39 against the book's 48 (0.81): small type typed as body text?
+p0092: pitch 31 against the book's 48 (0.65): small type typed as body text?
+p0100: pitch 31 against the book's 48 (0.65): small type typed as body text?
+p0101: pitch 41 against the book's 48 (0.85): small type typed as body text?
+p0114: pitch 37 against the book's 48 (0.77): small type typed as body text?
+p0266: pitch 31 against the book's 48 (0.65): small type typed as body text?
+p0076: 5 lines set closer from y 817 (gap under 0.96 of the book's 48): small type typed as body text?
+## Words
+p0012: print?   file “Chinese”, tesseract “Cuinese”
+p0012: print?   file “China”, tesseract “CaHIna.”
+p0013: print?   file “unspeakable”, tesseract “speakable,”
+p0017: print?   file “détour”, tesseract “déour,”
+p0034: print?   file “Peking”, tesseract “Pexinc:”
+p0035: print?   file “Ellerby”, tesseract “Lllerby”
+p0038: print?   file “Yamên”, tesseract “Yamén”
+p0041: print?   file “European”, tesseract “Kuropean”
+p0047: print?   file “Fawcett”, tesseract “Faweett,”
+p0054: print?   file “Fawcett”, tesseract “Faweett”
+p0061: print?   file “Ellerby”, tesseract “llerby”
+p0066: print?   file “European”, tesseract “Huropean”
+p0067: print?   file “Each”, tesseract “Hach”
+p0069: print?   file “Teachers”, tesseract “Teacners”
+p0069: print?   file “and”, tesseract “anp”
+p0069: print?   file “Taught”, tesseract “Tauaut.”
+p0070: print?   file “European”, tesseract “Huropean,”
+p0070: print?   file “Ssŭ”, tesseract “Ssti”
+p0083: print?   file “his”, tesseract “hig”
+p0086: print?   file “ill”, tesseract “itl”
+p0089: print?   file “scull”, tesseract “gscull”
+p0090: print?   file “before”, tesseract “—hefore”
+p0092: print?   file “Ching”, tesseract “Caine”
+p0100: print?   file “Sung”, tesseract “Sune”
+p0100: print?   file “after”, tesseract “atter”
+p0101: print?   file “European”, tesseract “Kuropean”
+p0111: print?   file “Deux”, tesseract “Deuw”
+p0115: print?   file “Among”, tesseract “Amone”
+p0136: print?   file “marriage”, tesseract “matriage”
+p0139: print?   file “Herington”, tesseract “MHerington,”
+p0145: print?   file “Mên”, tesseract “Mén,”
+p0153: print?   file “before”, tesseract “hefore”
+p0161: print?   file “Free”, tesseract “Frzz”
+p0161: print?   file “Pears”, tesseract “Prars’”
+p0161: print?   file “cue”, tesseract “cte”
+p0165: print?   file “and”, tesseract “anp”
+p0166: print?   file “Mên”, tesseract “Mén,”’”
+p0166: print?   file “Mên”, tesseract “Mén,””
+p0166: print?   file “Mên”, tesseract “Mén.””
+p0166: print?   file “mên”, tesseract “mén”
+p0167: print?   file “Mên”, tesseract “Mén””
+p0167: print?   file “Mên”, tesseract “Mén,””
+p0167: print?   file “Mên”, tesseract “Mén,”
+p0168: print?   file “Mên”, tesseract “Mén,”
+p0175: print?   file “Ellerby”, tesseract “Hllerby”
+p0180: print?   file “Tzŭ”, tesseract “Tzt”
+p0181: print?   file “Tzŭ”, tesseract “Tzii-”
+p0191: print?   file “Each”, tesseract “Hach”
+p0196: print?   file “morrow”, tesseract “motrow”
+p0200: print?   file “round”, tesseract “rownd.”
+p0201: print?   file “round”, tesseract “rownd.”
+p0203: print?   file “Yamên”, tesseract “Yamén,”
+p0204: print?   file “Tzŭ”, tesseract “Tzi-”
+p0208: print?   file “Hills”, tesseract “Hiuzs.”
+p0208: print?   file “Looking”, tesseract “Looxine”
+p0212: print?   file “some”, tesseract “sonie”
+p0217: print?   file “Ssŭ”, tesseract “Ssti”
+p0225: print?   file “changed”, tesseract “changéd,”
+p0236: print?   file “stayed”, tesseract “stayéd”
+p0246: print?   file “useful”, tesseract “uséful”
+p0249: print?   file “Mên”, tesseract “Mén”
+p0252: print?   file “Mên”, tesseract “Mén)”
+p0260: print?   file “custom”, tesseract “custorn”
+p0262: print?   file “Yamên”, tesseract “Yamén.”
+p0266: print?   file “and”, tesseract “anp”
+p0274: print?   file “case”, tesseract “casé”
+p0276: print?   file “Ellerby”, tesseract “llerby”
+p0276: print?   file “Ellerby”, tesseract “Hllerby”
+p0279: print?   file “East”, tesseract “Kast”
+p0284: print?   file “Student”, tesseract “Stupent”
+p0285: print?   file “Paley”, tesseract “Patsy”
