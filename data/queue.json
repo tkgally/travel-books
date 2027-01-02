@@ -7613,11 +7613,13 @@
    "place": "London",
    "publisher": "W. H. Allen & Co.",
    "images": 198,
-   "status": "in progress",
+   "status": "published",
    "checked": "2027-01-02",
    "eligibility": "Vetted 2027-01-02 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists none; web searches found only raw OCR (distantreader.org). Rule 3: Open Library gives only Allen 1884 and CreateSpace 2016; a second edition of 1885 was seen at a bookseller's; no real reprint found. Rule 4: the author's own holidays of 1863 and after in the Salzkammergut, Bavaria, Switzerland, and Tirol, told in the third person (“Musafir” is Malleson: preface, and the Spectator, 12 July 1884). Searched the whole OCR text for description of children in sexual terms, reading round the hits: none found. Not checked: Wikisource (its search refused requests), WorldCat, Faded Page, A Celebration of Women Writers, Distributed Proofreaders.",
    "note": "University of California scan, colour, 400 ppi, clear. xiv, 150 pp.; running heads in order through the OCR text. The printed list gives 8 plates: seven plate leaves seen within the text; find the eighth. Short, plain layout, a few footnotes. Lively on inns, guides, and fishing; some general remarks on Anglo-Indians at the start.",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "order": 508,
