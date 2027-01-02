@@ -1,0 +1,107 @@
+{
+ "id": "vagabond-journey-around-the-world-franck",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "A Vagabond Journey Around the World",
+ "subtitle": "A Narrative of Personal Experience",
+ "short_title": "A Vagabond Journey Around the World",
+ "authors": [
+  {
+   "name": "Harry A. Franck",
+   "sort": "Franck, Harry A.",
+   "born": 1881,
+   "died": 1962
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Century Co.",
+ "year": 1910,
+ "edition_statement": "The edition of 1910",
+ "collection": "jatsi",
+ "regions": [
+  "France",
+  "Italy",
+  "Syria",
+  "Lebanon",
+  "Palestine",
+  "Egypt",
+  "Sri Lanka",
+  "India",
+  "Myanmar",
+  "Thailand",
+  "China",
+  "Japan"
+ ],
+ "period": "1904–05",
+ "source": {
+  "ia_identifier": "vagabondjourneya01fran",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   394,
+   395,
+   657
+  ]
+ },
+ "summary": "Harry A. Franck, a graduate of the University of Michigan who meant to teach modern languages, set out from Detroit in June 1904 to go around the world, carrying money only for photography and living as a laborer. He crossed the Atlantic on a cattle boat, walked through parts of Europe, and went on through Syria, Palestine, Egypt, Ceylon, India, Burma, Siam, and Japan on foot, by train, and by ship, once as a stowaway. He worked as a sailor, a circus clown, and a tram inspector, among other jobs, and came home in October 1905. The book describes the work, lodgings, and people he met, especially other penniless travelers, with his own photographs. Much of the talk is in dialect, and racial insults are common, in the author’s own words as well as in the speech of others.",
+ "omitted_from_reading": "The half-titles, the printed contents, and the list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "Harry A. Franck died in 1962. The book, first published in the United States in 1910, is in the public domain there and in Japan; it may still be in copyright in countries where the term is the author’s life and 70 years.",
+  "Where a speech runs on into a new paragraph, the quotation marks follow modern practice (a closing mark the print has at the end of one inner paragraph is left out)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage",
+   "title": "Title Page"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "illustrations"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface"
+  },
+  {
+   "at": "p0023",
+   "kind": "front"
+  }
+ ],
+ "frontispiece": "p0008-1",
+ "keep_hyphens": [
+  "p0402",
+  "p0565",
+  "p0568",
+  "p0575"
+ ],
+ "ornaments": [
+  "p0009-1"
+ ],
+ "audit": {
+  "method": "retranscription",
+  "version": 1,
+  "date": "2027-01-02",
+  "pages": 21,
+  "words": 8695,
+  "differences": 0,
+  "errors": 0,
+  "fixed": 0,
+  "seed": "vagabond-journey-around-the-world-franck v1"
+ }
+}

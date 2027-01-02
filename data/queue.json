@@ -7393,21 +7393,6 @@
    "published": "2027-01-01"
   },
   {
-   "order": 494,
-   "ia": "sketchesadventur00marciala",
-   "slug": "sketches-in-madeira-march",
-   "title": "Sketches and Adventures in Madeira, Portugal, and the Andalusias of Spain",
-   "author": "Charles W. March [Charles Wainwright March]",
-   "year": 1856,
-   "place": "New York",
-   "publisher": "Harper & Brothers",
-   "images": 468,
-   "status": "queued",
-   "checked": "2027-01-01",
-   "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists only page images at HathiTrust (format note and link read); web searches for the title and for a sentence found no text. Rule 3: Open Library and web searches: 1856 (New York and London) and print on demand only. Rule 4: first-person journey. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
-   "note": "California scan, 400 ppi, to about p. 445, about 130,000 words. An American's journey from Madeira by Portugal to Seville, Ronda, Malaga, and Granada; joking, talkative manner. 12 illustrations listed, some counted in the page numbers: plates not counted one by one. Folios in the OCR keep one offset throughout. Scandata in a zip. Full scan check still to do."
-  },
-  {
    "order": 495,
    "ia": "aroundcaribbeana00nichrich",
    "slug": "around-the-caribbean-nicholas",
@@ -7489,10 +7474,11 @@
    "place": "New York",
    "publisher": "Every Where Publishing Company",
    "images": 318,
-   "status": "queued",
+   "status": "in progress",
    "checked": "2027-01-01",
    "eligibility": "Vetted 2027-01-01 (Opus subagent). Rule 2: pg_catalog.csv (whole) no match; The Online Books Page lists page images only; web searches found no text. Rule 3: 1912 only. Rule 4: first-person account of an American teacher in the Visayas. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
-   "note": "California scan, 400 ppi, 244 pp., about 61,000 words; 29 plate leaves. The shelf has a similar book (Freer): take others first."
+   "note": "California scan, 400 ppi, 244 pp., about 61,000 words; 29 plate leaves. The shelf has a similar book (Freer): take others first.",
+   "started": "2027-01-02"
   },
   {
    "order": 500,
@@ -7506,11 +7492,13 @@
    "place": "New York",
    "publisher": "The Century Co.",
    "images": 656,
-   "status": "in progress",
+   "status": "published",
    "checked": "2027-01-01",
    "eligibility": "JATSI 230. Vetted 2027-01-01 (Opus subagent). Lower priority: rule 2 NOT met (Project Gutenberg 56732; transcribe afresh from the scan). Rules 1, 3, and 4 met as far as checked; at Nagasaki (pp. 462–463) he is taken by mistake to a house of prostitution and leaves, no ages given. Screened by keyword for sexual description of children: none found. Not checked: Faded Page, WorldCat, Distributed Proofreaders; Wikisource (rate-limited: search before starting).",
    "note": "LoC scan, 400 ppi, 502 pp., about 225,000 words: long. Over 100 photographs. Japan is ch. XXI. The author died in 1962: notes_on_text must say so.",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "order": 501,
@@ -9433,6 +9421,13 @@
    "title": "An Island Paradise",
    "author": "H. Spencer Howell",
    "reason": "collected newspaper letters with many copied extracts",
+   "checked": "2027-01-02"
+  },
+  {
+   "ia": "sketchesadventur00marciala",
+   "title": "Sketches and Adventures in Madeira, Portugal, and the Andalusias of Spain",
+   "author": "Charles W. March",
+   "reason": "sexualized description of a dancer of some fourteen years (p. 220; selection.md §Choosing); found at the scan check, before any transcription. Scan passed; page images cached in Drive folder 1moXvuVbYMV7wLowQsYLTg3X9Fub_aLFx",
    "checked": "2027-01-02"
   }
  ]
